@@ -52,6 +52,7 @@ fun PatchRuntime.spoofStreams(activityOnCreate: MethodTarget) {
 
     hookSabrPlayback()
     hookNativePoToken()
+    skipSignedInHeartbeats()
 
     activityOnCreate.before { SpoofVideoStreams.setClientOrderToUse() }
 

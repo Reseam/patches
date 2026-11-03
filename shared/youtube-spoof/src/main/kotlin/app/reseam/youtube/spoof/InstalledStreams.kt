@@ -44,6 +44,12 @@ internal object InstalledStreams {
     }
 
     @Synchronized
+    fun signedIn(videoId: String?): Boolean {
+        prune()
+        return clients[videoId]?.client?.requiresAccount == true
+    }
+
+    @Synchronized
     fun clientName(): String {
         prune()
         return clients[currentVideoId]?.client?.displayName ?: SpoofStrings.spoofClientNative
