@@ -17,6 +17,16 @@ object YouTubeMusicSettings : SettingsGroup(YouTubeMusicStrings) {
     val audioOnlyPlayback by toggle(default = true)
 
     val unlockDownloads by toggle(default = true)
+    val downloadFormat by
+        choice(
+            default = "automatic",
+            choices =
+                listOf(
+                    Choice("automatic", YouTubeMusicStrings.downloadFormatAutomatic),
+                    Choice("mp4", YouTubeMusicStrings.downloadFormatMp4),
+                    Choice("webm", YouTubeMusicStrings.downloadFormatWebm),
+                ),
+        )
 
     val hideVideoAds by toggle(default = true)
 

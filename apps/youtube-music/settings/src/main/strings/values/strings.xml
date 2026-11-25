@@ -85,6 +85,10 @@
     <string name="playback_speed">Playback speed</string>
     <string name="unlock_downloads">Unlock downloads</string>
     <string name="unlock_downloads_summary">Downloads songs, albums and playlists without Premium.</string>
+    <string name="download_format">Download format</string>
+    <string name="download_format_automatic">Automatic</string>
+    <string name="download_format_mp4" translatable="false">M4A (AAC)</string>
+    <string name="download_format_webm" translatable="false">WebM (Opus)</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">Ads</string>
     <string name="section_diagnostics">Diagnostics</string>

@@ -20,7 +20,6 @@ private const val VIDEO_ID = 1
 private const val ADAPTIVE_FORMATS = 3
 private const val FORMAT_MIME_TYPE = 5
 private const val FORMAT_OFFLINE_ELIGIBLE = 58
-private const val OPUS_AUDIO = "audio/webm"
 private const val STATE_TOKEN = 1
 private const val STATE_VALIDITY = 3
 private const val STATE_ACTION = 5
@@ -92,7 +91,39 @@ private fun allowed(refusal: ByteArray): ByteArray =
 
 private fun offlineEligible(streamingData: ByteArray): ByteArray =
     Proto.rewriteLength(streamingData) { number, format ->
-        val mime = if (number == ADAPTIVE_FORMATS) Proto.string(format, FORMAT_MIME_TYPE) else null
-        if (mime == null || mime.startsWith(OPUS_AUDIO)) format
+        if (number != ADAPTIVE_FORMATS) format
         else format + Proto.Writer().number(FORMAT_OFFLINE_ELIGIBLE, 1).toByteArray()
     }
+
+private enum class DownloadContainer(val setting: String, private val videoCodec: String, private val audioCodec: String) {
+    MP4("mp4", "avc1", "mp4a"),
+    WEBM("webm", "vp9", "opus");
+
+    fun holds(mimeType: String): Boolean =
+        mimeType.startsWith("video/$setting;") && videoCodec in mimeType ||
+            mimeType.startsWith("audio/$setting;") && audioCodec in mimeType
+}
+
+/**
+ * The offline response with only the adaptive formats of [format]'s container, or null to keep it: for the automatic
+ * format, and when the container has no eligible video or audio where the response has some. The downloader picks
+ * among the formats it gets by codec, so the others are dropped rather than made ineligible.
+ */
+@Export
+fun withDownloadFormat(playerResponse: ByteArray, format: String): ByteArray? {
+    val container = DownloadContainer.entries.firstOrNull { it.setting == format } ?: return null
+    val streamingData = Proto.bytes(playerResponse, STREAMING_DATA) ?: return null
+    val eligible =
+        Proto.fields(streamingData)
+            .filter { it.number == ADAPTIVE_FORMATS && Proto.number(checkNotNull(it.bytes), FORMAT_OFFLINE_ELIGIBLE, 0) != 0L }
+            .mapNotNull { Proto.string(checkNotNull(it.bytes), FORMAT_MIME_TYPE) }
+    val kept = eligible.filter(container::holds)
+    if (listOf("video/", "audio/").any { kind -> eligible.any { it.startsWith(kind) } && kept.none { it.startsWith(kind) } }) {
+        Logger.info { "Downloads keep their formats: the response has no ${container.name} streams to download" }
+        return null
+    }
+    val chosen = Proto.rewriteLength(streamingData) { number, bytes ->
+        bytes.takeUnless { number == ADAPTIVE_FORMATS && Proto.string(bytes, FORMAT_MIME_TYPE)?.let(container::holds) == false }
+    }
+    return Proto.replace(playerResponse, mapOf(STREAMING_DATA to chosen))
+}

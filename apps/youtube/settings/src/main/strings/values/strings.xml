@@ -469,6 +469,11 @@
     <string name="download_shorts">Download Shorts</string>
     <string name="download_shorts_summary">Adds Download to the menus of Shorts in the player, feeds, search and channels.</string>
     <string name="download_shorts_checking">Checking download…</string>
+    <string name="download_format">Download format</string>
+    <string name="download_format_summary">MP4 plays in more apps but stops at 1080p.</string>
+    <string name="download_format_automatic">Automatic</string>
+    <string name="download_format_mp4" translatable="false">MP4 (H.264, AAC)</string>
+    <string name="download_format_webm" translatable="false">WebM (VP9, Opus)</string>
     <string name="external_downloader_package_name">External downloader package</string>
     <string name="external_downloader_package_name_summary">The package name of the downloader app.</string>
     <string name="disable_autoplay_in_playlists">Disable autoplay in playlists and queue</string>

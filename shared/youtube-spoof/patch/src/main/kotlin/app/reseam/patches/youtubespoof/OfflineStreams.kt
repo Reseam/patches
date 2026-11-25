@@ -16,7 +16,9 @@ import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.methods
 import app.reseam.patch.point
+import app.reseam.patch.settings.ChoiceSetting
 import app.reseam.patch.settings.ToggleSetting
+import app.reseam.patch.settings.valueOf
 import app.reseam.patch.settings.whenEnabled
 import app.reseam.patches.youtubecommon.parseProtobuf
 import app.reseam.patches.youtubecommon.protobufBytes
@@ -57,6 +59,24 @@ fun PatchRuntime.answerAllowedDownloads(setting: ToggleSetting) {
                         val replaced = OfflineStreams.replaceOfflineStreams(protobufBytes(response))
                         whenNotNull(replaced) { param(0).assign(parsePlayerResponse(replaced)) }
                     }
+                }
+            }
+        }
+    }
+}
+
+/**
+ * Leaves only the formats of [setting]'s container to download, in each fresh offline response. A patch that answers
+ * offline responses must be applied first, so this sees its answer.
+ */
+fun PatchRuntime.chooseDownloadFormat(setting: ChoiceSetting) {
+    playerResponseReceiver.before {
+        whenInstanceOf(param(0), playerResponseClass.descriptor) {
+            val response = param(0).cast(playerResponseClass.descriptor)
+            whenNotNull(response.field(offlineStateField)) {
+                whenNotNull(response.field(streamInputField)) {
+                    val chosen = OfflineStreams.withDownloadFormat(protobufBytes(response), valueOf(setting))
+                    whenNotNull(chosen) { param(0).assign(parsePlayerResponse(chosen)) }
                 }
             }
         }

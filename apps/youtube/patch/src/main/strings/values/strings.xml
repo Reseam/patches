@@ -28,6 +28,8 @@
     <string name="double_tap_seek_length_description">Sets how far a double tap skips forward and back, each on its own.</string>
     <string name="download_shorts">Download Shorts</string>
     <string name="download_shorts_description">Adds Download to the menus of Shorts.</string>
+    <string name="download_format">Download format</string>
+    <string name="download_format_description">Downloads videos as MP4 or WebM, the format Save to device keeps.</string>
     <string name="external_downloader">External downloader</string>
     <string name="external_downloader_description">Sends videos to a downloader app of your choice.</string>
     <string name="live_rings_open_channel">Live rings open the channel</string>

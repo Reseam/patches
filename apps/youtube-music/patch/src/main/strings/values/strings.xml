@@ -10,6 +10,8 @@
     <string name="save_to_device_description">Saves downloaded songs and playlists as audio files in a folder you choose.</string>
     <string name="unlock_downloads">Unlock downloads</string>
     <string name="unlock_downloads_description">Downloads songs, albums and playlists without Premium.</string>
+    <string name="download_format">Download format</string>
+    <string name="download_format_description">Downloads songs as M4A or WebM, the format Save to device keeps.</string>
     <string name="hide_action_buttons">Hide action buttons</string>
     <string name="hide_action_buttons_description">Hides chosen buttons below the player.</string>
     <string name="hide_category_bar">Hide category bar</string>
