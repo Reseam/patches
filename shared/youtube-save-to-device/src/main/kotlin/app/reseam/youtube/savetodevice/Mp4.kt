@@ -67,28 +67,37 @@ private fun parse(type: String, payload: ByteArray): Node {
     return Node(type, ByteArray(0), children)
 }
 
-private class Sample(val size: Int, val duration: Long, val sync: Boolean, val compositionOffset: Int)
+internal class Sample(val size: Int, val duration: Long, val sync: Boolean, val compositionOffset: Int)
 
-private class Chunk(val track: Track, val position: Long, val size: Long, val samples: Int, val decodeTime: Long) {
+internal class Run(val position: Long, val size: Long)
+
+// Samples written together; [runs] are where they sit in the track's stream, apart when a container frames each one.
+internal class Chunk(val track: Track, val runs: List<Run>, val samples: Int, val decodeTime: Long) {
+    val size = runs.sumOf { it.size }
+
     val seconds
         get() = decodeTime.toDouble() / track.timescale
+
+    fun copyTo(output: OutputStream, buffer: ByteArray) {
+        runs.singleOrNull()?.let { return track.stream.copyTo(output, it.position, it.size, buffer) }
+        // One read of the whole span keeps the stream's reads in order.
+        val start = runs.first().position
+        val bytes = track.stream.read(start, (runs.last().let { it.position + it.size } - start).toInt())
+        runs.forEach { output.write(bytes, (it.position - start).toInt(), it.size.toInt()) }
+    }
 }
 
-private class Track(val stream: CachedStream, val trak: Node, val movieHeader: ByteArray) {
+internal class Track(val stream: CachedStream, val trak: Node, val movieHeader: ByteArray) {
     val id = ByteBuffer.wrap(trak.require("tkhd").payload).let { it.getInt(if (it.get(0).toInt() == 1) 20 else 12) }
     val timescale = timescale(trak.require("mdia").require("mdhd").payload)
     val samples = mutableListOf<Sample>()
     val chunks = mutableListOf<Chunk>()
 
-    init {
-        // A fragmented file's tables are empty; its samples come with its fragments.
-        readSampleTables(trak.require("mdia").require("minf").require("stbl"))
-    }
-
     val duration
         get() = samples.sumOf { it.duration }
 
-    private fun readSampleTables(stbl: Node) {
+    fun readSampleTables() {
+        val stbl = trak.require("mdia").require("minf").require("stbl")
         val sizes = ByteBuffer.wrap(stbl.require("stsz").payload)
         val fixedSize = sizes.getInt(4)
         val count = sizes.getInt(8)
@@ -115,7 +124,7 @@ private class Track(val stream: CachedStream, val trak: Node, val movieHeader: B
                 decodeTime += duration
                 sample++
             }
-            chunks += Chunk(this, position, size, perChunk, startTime)
+            chunks += Chunk(this, listOf(Run(position, size)), perChunk, startTime)
         }
     }
 
@@ -152,13 +161,15 @@ private class Track(val stream: CachedStream, val trak: Node, val movieHeader: B
                 dataPosition += size
                 decodeTime += sampleDuration
             }
-            chunks += Chunk(this, start, dataPosition - start, count, startTime)
+            chunks += Chunk(this, listOf(Run(start, dataPosition - start)), count, startTime)
         }
     }
 }
 
 // A stream's tracks: a DASH stream carries one, a progressive file its video and audio together.
-private fun tracks(stream: CachedStream): List<Track> {
+private fun tracks(stream: CachedStream): List<Track> = if (isWebm(stream)) listOf(webmTrack(stream)) else mp4Tracks(stream)
+
+private fun mp4Tracks(stream: CachedStream): List<Track> {
     var tracks: List<Track>? = null
     var defaults = emptyMap<Int, ByteBuffer>()
     var position = 0L
@@ -177,7 +188,8 @@ private fun tracks(stream: CachedStream): List<Track> {
             val node = parse(type, stream.read(position + headerSize, (size - headerSize).toInt()))
             if (type == "moov") {
                 val movieHeader = node.require("mvhd").payload
-                tracks = node.children.orEmpty().filter { it.type == "trak" }.map { Track(stream, it, movieHeader) }
+                // A fragmented file's tables are empty; its samples come with its fragments.
+                tracks = node.children.orEmpty().filter { it.type == "trak" }.map { Track(stream, it, movieHeader).apply { readSampleTables() } }
                 defaults =
                     node.child("mvex")?.children.orEmpty().filter { it.type == "trex" }
                         .associate { ByteBuffer.wrap(it.payload).let { trex -> trex.getInt(4) to trex } }
@@ -245,7 +257,7 @@ internal fun writeMp4(
     val buffer = ByteArray(COPY_BUFFER)
     var copied = 0L
     for (chunk in chunks) {
-        chunk.track.stream.copyTo(output, chunk.position, chunk.size, buffer)
+        chunk.copyTo(output, buffer)
         copied += chunk.size
         onProgress(copied.toFloat() / dataSize)
     }

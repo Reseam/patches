@@ -23,6 +23,15 @@ private const val TRACK_ENTRY = 0xAEL
 private const val TRACK_NUMBER = 0xD7L
 private const val TRACK_TYPE = 0x83L
 private const val TRACK_TYPE_VIDEO = 1L
+private const val CODEC_ID = 0x86L
+private const val CODEC_PRIVATE = 0x63A2L
+private const val VIDEO = 0xE0L
+private const val PIXEL_WIDTH = 0xB0L
+private const val PIXEL_HEIGHT = 0xBAL
+private const val COLOUR = 0x55B0L
+private const val MATRIX_COEFFICIENTS = 0x55B1L
+private const val TRANSFER_CHARACTERISTICS = 0x55BAL
+private const val PRIMARIES = 0x55BBL
 private const val CUES = 0x1C53BB6BL
 private const val CUE_POINT = 0xBBL
 private const val CUE_TIME = 0xB3L
@@ -34,6 +43,14 @@ private const val TIMECODE = 0xE7L
 private const val SIMPLE_BLOCK = 0xA3L
 private const val BLOCK_GROUP = 0xA0L
 private const val BLOCK = 0xA1L
+private const val REFERENCE_BLOCK = 0xFBL
+
+// SimpleBlock flags.
+private const val KEYFRAME = 0x80
+private const val LACING = 0x06
+
+// Colour values of ISO/IEC 23091-4, where 2 is unspecified.
+private const val UNSPECIFIED = 2
 
 private const val MAX_HEADER = 12
 private const val POSITION_WIDTH = 8
@@ -43,14 +60,24 @@ private class Element(val id: Long, val start: Long, val dataStart: Long, val en
         get() = end - dataStart
 }
 
-private class Cluster(val source: WebmSource, val start: Long, val end: Long, val timecode: Long)
+internal class Cluster(val source: WebmSource, val start: Long, val end: Long, val timecode: Long)
 
-private class WebmSource(val stream: CachedStream) {
+internal class WebmVideo(val width: Int, val height: Int, val primaries: Int, val transfer: Int, val matrix: Int)
+
+/** A frame of a block, at [time] in the segment's timecode scale. */
+internal class Frame(val time: Long, val position: Long, val size: Int, val keyframe: Boolean)
+
+internal fun isWebm(stream: CachedStream): Boolean = stream.length >= 4 && uint(stream.read(0, 4)) == EBML
+
+internal class WebmSource(val stream: CachedStream) {
     val header: ByteArray
     val info: ByteArray
     val entry: ByteArray
     val trackNumber: Long
     val video: Boolean
+    val codec: String
+    val codecPrivate: ByteArray?
+    val videoSettings: WebmVideo?
     val timecodeScale: Long
     val duration: Double
     val clusters = mutableListOf<Cluster>()
@@ -85,10 +112,54 @@ private class WebmSource(val stream: CachedStream) {
         val fields = contents(this.entry)
         trackNumber = uint(fields.value(this.entry, TRACK_NUMBER) ?: throw IOException("No track number"))
         video = fields.value(this.entry, TRACK_TYPE)?.let(::uint) == TRACK_TYPE_VIDEO
+        codec = fields.value(this.entry, CODEC_ID)?.let { String(it, Charsets.US_ASCII) } ?: throw IOException("No codec")
+        codecPrivate = fields.value(this.entry, CODEC_PRIVATE)
+        videoSettings = fields.firstOrNull { it.id == VIDEO }?.let { videoSettings(this.entry, it) }
         val infoFields = contents(this.info)
         timecodeScale = infoFields.value(this.info, TIMECODE_SCALE)?.let(::uint) ?: 1_000_000L
         duration = infoFields.value(this.info, DURATION)?.let(::float) ?: 0.0
     }
+
+    fun frames(cluster: Cluster): List<Frame> {
+        val bytes = stream.read(cluster.start, (cluster.end - cluster.start).toInt())
+        val top = parseElement(bytes, 0, 0)
+        return children(bytes, top.dataStart.toInt(), top.end.toInt()).mapNotNull { child ->
+            when (child.id) {
+                SIMPLE_BLOCK -> frame(bytes, child, cluster) { flags -> flags and KEYFRAME != 0 }
+                BLOCK_GROUP -> {
+                    val parts = children(bytes, child.dataStart.toInt(), child.end.toInt())
+                    val block = parts.firstOrNull { it.id == BLOCK } ?: throw IOException("A block group without a block")
+                    frame(bytes, block, cluster) { parts.none { it.id == REFERENCE_BLOCK } }
+                }
+                else -> null
+            }
+        }
+    }
+
+    // A block: track number, timecode relative to the cluster's, flags, then the frame.
+    private fun frame(bytes: ByteArray, block: Element, cluster: Cluster, keyframe: (Int) -> Boolean): Frame {
+        val at = block.dataStart.toInt()
+        val (track, length) = vint(bytes, at, keepMarker = false)
+        if (track != trackNumber) throw IOException("A block of another track")
+        val relative = ByteBuffer.wrap(bytes, at + length, 2).short
+        val flags = bytes[at + length + 2].toInt() and 0xFF
+        if (flags and LACING != 0) throw IOException("A laced block")
+        val payload = at + length + 3
+        return Frame(cluster.timecode + relative, cluster.start + payload, block.end.toInt() - payload, keyframe(flags))
+    }
+}
+
+private fun videoSettings(entry: ByteArray, video: Element): WebmVideo {
+    val fields = children(entry, video.dataStart.toInt(), video.end.toInt())
+    val colour = fields.firstOrNull { it.id == COLOUR }?.let { children(entry, it.dataStart.toInt(), it.end.toInt()) }.orEmpty()
+    fun colourValue(id: Long) = colour.value(entry, id)?.let(::uint)?.toInt() ?: UNSPECIFIED
+    return WebmVideo(
+        width = fields.value(entry, PIXEL_WIDTH)?.let(::uint)?.toInt() ?: throw IOException("No pixel width"),
+        height = fields.value(entry, PIXEL_HEIGHT)?.let(::uint)?.toInt() ?: throw IOException("No pixel height"),
+        primaries = colourValue(PRIMARIES),
+        transfer = colourValue(TRANSFER_CHARACTERISTICS),
+        matrix = colourValue(MATRIX_COEFFICIENTS),
+    )
 }
 
 internal fun writeWebm(streams: List<CachedStream>, output: OutputStream, onProgress: (Float) -> Unit) {
