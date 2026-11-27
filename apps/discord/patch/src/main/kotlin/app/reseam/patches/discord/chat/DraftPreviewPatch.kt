@@ -38,21 +38,18 @@ val draftPreview = patch(DiscordPatchStrings.draftPreview) {
 
 /** A round button beside the message box, such as send or attach. */
 private val chatInputActionButton = function {
-    name("")
     strings("CHAT_INPUT_ACTION_BUTTON_SIZE", "CHAT_INPUT_BUTTON_MIN_TOUCH_TARGET_SIZE", "activeIconStyle")
-    paramCount(2)
+    paramCount(1)
 }
 
 /** The send button while voice messages are unavailable. */
 private val sendButton = function {
-    name("")
     strings("SendMessageIcon", "canSendVoiceMessage", "TransitionGroup")
-    paramCount(2)
+    paramCount(1)
 }
 
 /** The send button as one item of the send and voice message transition. */
 private val sendButtonItem = function {
-    name("")
     strings("SendMessageIcon", "BUTTON_SEND_VOICE_MESSAGE", "withBounce")
     paramCount(1)
 }

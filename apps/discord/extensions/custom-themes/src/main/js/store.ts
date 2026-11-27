@@ -5,7 +5,7 @@ import { NativeModules } from "react-native";
 import { refreshTheme } from "discord:modules/user_settings/ThemeActionCreators.tsx";
 import { RESEAM_THEME_DOCUMENT, RESEAM_THEME_ID } from "./reseam";
 import { parseTheme, serializeTheme, type Theme, type ThemeDocument, type ThemeEntry } from "./theme";
-import { nativeColors, setRawColors, type ThemeBackground, themeBackground, themeVariant, variantName } from "./tokens";
+import { setRawColors, type ThemeBackground, themeBackground, themeVariant } from "./tokens";
 
 // Kept in Discord's private storage, so Discord's synced appearance settings never change.
 
@@ -29,7 +29,6 @@ const LIBRARY_VERSION = 1;
 let library: Library | null = null;
 let builtInThemes: ThemeEntry[] | null = null;
 let preview: ThemeEntry | null = null;
-let nativeVariant = "";
 let snapshot = 0;
 let variants: string[] | null = null;
 let background: { entry: ThemeEntry | null; style: BackgroundStyle; value: ThemeBackground | null } = {
@@ -92,26 +91,13 @@ export function appliedTheme(): ThemeEntry | null {
     return id === null ? null : findTheme(id);
 }
 
-export function syncNativeColors() {
-    const applied = appliedTheme();
-    const variant = applied === null ? "" : variantName(applied);
-    if (variant === nativeVariant) return;
-    nativeVariant = variant;
-    NativeModules.ReseamDiscordThemes.applyNativeColors(applied === null ? "" : JSON.stringify(nativeColors(applied)));
-}
-
-// A previewed theme shows in place of the applied one, except in native views.
+// A previewed theme shows in place of the applied one.
 export const shownTheme = () => preview ?? appliedTheme();
 
 function shownThemeChanged() {
     setRawColors(shownTheme()?.theme ?? null);
     refreshTheme();
     notify();
-}
-
-function appliedThemeChanged() {
-    syncNativeColors();
-    shownThemeChanged();
 }
 
 export const backgroundStyle = (id: string): BackgroundStyle => loadLibrary().backgroundStyles[id] ?? "gradient";
@@ -139,7 +125,7 @@ export function applyTheme(id: string | null) {
     if (saved.applied === id) return;
     saved.applied = id;
     saveLibrary(saved);
-    appliedThemeChanged();
+    shownThemeChanged();
 }
 
 const newThemeId = () => `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 8)}`;
@@ -164,7 +150,7 @@ export function updateTheme(id: string, theme: Theme): ThemeEntry {
     const entry = { ...previous, revision: previous.revision + 1, theme };
     saved.themes = saved.themes.map(other => (other === previous ? entry : other));
     saveLibrary(saved);
-    if (saved.applied === id) appliedThemeChanged();
+    if (saved.applied === id) shownThemeChanged();
     else notify();
     return entry;
 }
@@ -176,7 +162,7 @@ export function deleteTheme(id: string) {
     const wasApplied = saved.applied === id;
     if (wasApplied) saved.applied = null;
     saveLibrary(saved);
-    if (wasApplied) appliedThemeChanged();
+    if (wasApplied) shownThemeChanged();
     else notify();
 }
 

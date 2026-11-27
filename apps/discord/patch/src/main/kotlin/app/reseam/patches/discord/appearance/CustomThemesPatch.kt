@@ -6,25 +6,23 @@ package app.reseam.patches.discord.appearance
 import app.reseam.discord.bindings.CustomThemes
 import app.reseam.discord.settings.DiscordSettings
 import app.reseam.discord.settings.DiscordStrings
-import app.reseam.discord.themes.bindings.ThemeColors
 import app.reseam.discord.themes.bindings.ThemesPackage
 import app.reseam.patch.Type
 import app.reseam.patch.after
-import app.reseam.patch.appEntry
+import app.reseam.patch.dex.AccessFlags
 import app.reseam.patch.function
 import app.reseam.patch.klass
-import app.reseam.patch.methods
+import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
-import app.reseam.patch.settings.whenEnabled
 import app.reseam.patches.bundle.moduleExports
 import app.reseam.patches.discord.DiscordPatchStrings
 import app.reseam.patches.discord.core.DISCORD
 import app.reseam.patches.discord.core.createMessageContent
 import app.reseam.patches.discord.core.discordModules
 import app.reseam.patches.discord.core.discordSettings
-import app.reseam.patches.discord.core.getPackages
+import app.reseam.patches.discord.core.reactPackageList
 import app.reseam.patches.discord.core.settingRows
 
 val customThemes = patch(DiscordPatchStrings.customThemes) {
@@ -63,28 +61,21 @@ val customThemes = patch(DiscordPatchStrings.customThemes) {
             handleTapPreviewSharedClientTheme.before {
                 whenTrue(CustomThemes.previewSharedTheme(param(0))) { returnUndefined() }
             }
-            getPackages.after { ThemesPackage.addTo(result) }
+            reactPackageList.after { ThemesPackage.addTo(result) }
         }
-        appEntry { whenEnabled(DiscordSettings.customThemes) { ThemeColors.init(application) } }
-        // One getter per semantic token in each of Discord's native theme classes.
-        for ((themeClass, theme) in nativeThemes) {
-            klass(themeClass).methods { returns(Type.Int); paramCount(0) }.forEach {
-                val token = nativeToken(name)
-                after { returnValue(ThemeColors.color(string(theme), string(token), result)) }
-            }
-        }
+        val packageInterface = reactPackageInterface.owner
+        val themesPackage = klass("app.reseam.discord.themes.ThemesPackage").classDef
+        if (packageInterface !in themesPackage.interfaces) themesPackage.addInterface(packageInterface)
     }
 }
 
-private val nativeThemes = listOf(
-    "com.discord.theme.AshTheme" to "dark",
-    "com.discord.theme.DarkTheme" to "darker",
-    "com.discord.theme.LightTheme" to "light",
-    "com.discord.theme.OnyxTheme" to "midnight",
-)
-
-private fun nativeToken(getter: String) =
-    getter.removePrefix("get").replace(Regex("(?<=[a-z0-9])(?=[A-Z])"), "_").uppercase()
+private val reactPackageInterface =
+    method("ReactPackage.createViewManagers") {
+        name("createViewManagers")
+        params("com.facebook.react.bridge.ReactApplicationContext")
+        returns(Type.List)
+        flags(AccessFlags.ABSTRACT)
+    }
 
 private val colorTokensModule = function {
     name("")

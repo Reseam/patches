@@ -4,43 +4,38 @@
 package app.reseam.patches.discord.update
 
 import app.reseam.patch.Type
+import app.reseam.patch.alwaysReturn
 import app.reseam.patch.alwaysReturnNull
-import app.reseam.patch.field
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
-import app.reseam.patch.replace
 import app.reseam.patches.discord.DiscordPatchStrings
 import app.reseam.patches.discord.core.DISCORD
-
-private const val BUNDLE_UPDATER = "com.discord.bundle_updater.BundleUpdater"
-private const val FUNCTION0 = "kotlin.jvm.functions.Function0"
 
 val keepPatchedBundle = patch(DiscordPatchStrings.keepPatchedBundle) {
     description(DiscordPatchStrings.keepPatchedBundleDescription)
     compatibleWith(DISCORD)
 
     execute {
-        cachedBundle.alwaysReturnNull()
-        updateWorker.replace {
-            param(1).set(checking, bool(false))
-            whenNotNull(param(2)) {
-                param(2).callInterface(FUNCTION0, "invoke", "()Ljava/lang/Object;")
-            }
-            returnVoid()
-        }
+        otaBundleLookup.alwaysReturnNull()
+        otaUpdateCheck.alwaysReturnNull()
+        checkForUpdateAndReload.alwaysReturn()
     }
 }
 
-private val bundleUpdater = klass(BUNDLE_UPDATER)
-private val checking = bundleUpdater.field("otaUpdateChecking")
-
-private val cachedBundle = bundleUpdater.method("getBundle") {
-    params()
-    returns("com.discord.bundle_updater.BundleUpdater\$OtaBundle")
+private val otaBundleLookup = method("otaBundleLookup") {
+    strings("key_android_js_bundle", "key_android_js_bundle_release_name", "ota_version")
+    paramCount(0)
 }
 
-private val updateWorker = bundleUpdater.method("checkForUpdate\$lambda\$11") {
-    params(Type.Int, BUNDLE_UPDATER, FUNCTION0)
-    returns(Type.Void)
+private val otaUpdateCheck = method("otaUpdateCheck") {
+    inClass(klass(otaBundleLookup.owner))
+    returns("java.util.concurrent.Future")
 }
+
+// Its spinner waits for the update check, which no longer runs.
+private val checkForUpdateAndReload =
+    klass("com.discord.bundle_updater.BundleUpdaterManager").method("checkForUpdateAndReload") {
+        params()
+        returns(Type.Void)
+    }

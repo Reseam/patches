@@ -27,6 +27,6 @@ val hideNitroButtons = patch(DiscordPatchStrings.hideNitroButtons) {
 
 private val premiumFeatureUpsellPill = function {
     name("PremiumFeatureUpsellPill")
-    strings("native.PremiumFeatureUpsell", "featureName", "ShinyButton")
+    strings("featureName", "usePremiumUpsellConfig")
     paramCount(1)
 }

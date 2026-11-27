@@ -4,35 +4,19 @@
 package app.reseam.discord.themes
 
 import app.reseam.runtime.Export
-import com.facebook.react.BaseReactPackage
-import com.facebook.react.ReactPackage
 import com.facebook.react.bridge.NativeModule
 import com.facebook.react.bridge.ReactApplicationContext
-import com.facebook.react.module.model.ReactModuleInfo
-import com.facebook.react.module.model.ReactModuleInfoProvider
 
-class ThemesPackage : BaseReactPackage() {
-    override fun getModule(name: String, context: ReactApplicationContext): NativeModule? =
-        if (name == THEMES_MODULE_NAME) ThemesModule(context) else null
+// Names no React Native type, which R8 renames; the patch adds the app's package interface.
+object ThemesPackage {
+    fun createNativeModules(context: ReactApplicationContext): List<NativeModule> =
+        listOf(ThemesModule(context))
 
-    override fun getReactModuleInfoProvider(): ReactModuleInfoProvider {
-        val info =
-            ReactModuleInfo(
-                THEMES_MODULE_NAME,
-                ThemesModule::class.java.name,
-                false,
-                false,
-                false,
-                false,
-            )
-        return ReactModuleInfoProvider { mapOf(THEMES_MODULE_NAME to info) }
-    }
+    fun createViewManagers(context: ReactApplicationContext): List<Any> = emptyList()
 
-    companion object {
-        @Export
-        @JvmStatic
-        fun addTo(packages: MutableList<ReactPackage>) {
-            packages.add(ThemesPackage())
-        }
+    @Export
+    @JvmStatic
+    fun addTo(packages: MutableList<Any?>) {
+        if (packages.none { it === this }) packages.add(this)
     }
 }

@@ -7,7 +7,6 @@ import {
     shownBackground,
     shownTheme,
     subscribe,
-    syncNativeColors,
     themeExperimentsKey,
     themeVariants,
 } from "./store";
@@ -19,7 +18,6 @@ export function tokensLoaded(tokens: Parameters<typeof captureTokens>[0]) {
     captureTokens(tokens);
     const applied = appliedTheme();
     if (applied !== null) setRawColors(applied.theme);
-    syncNativeColors();
 }
 
 export function experimentsLoaded(definitions: Parameters<typeof captureExperiments>[0]) {

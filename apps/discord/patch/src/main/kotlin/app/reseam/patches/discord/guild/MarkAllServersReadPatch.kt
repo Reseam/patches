@@ -32,13 +32,12 @@ val markAllServersRead = patch(DiscordPatchStrings.markAllServersRead) {
 /** The menu a long press on a server in the server list opens. */
 private val guildsBarGuildMenuItems = function {
     name("getGuildsBarGuildMenuItems")
-    strings("shouldShowUseNewNotificationSystem")
     paramCount(1)
 }
 
 /** The first group of a server's options sheet: Mark as read, mute and browse channels. */
 private val guildUnreadAction = function {
     name("GuildUnreadAction")
-    strings("useShouldUseNewNotificationSystem", "ActionSheetRow")
+    strings("ActionSheetRow")
     paramCount(1)
 }

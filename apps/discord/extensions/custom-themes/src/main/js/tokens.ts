@@ -1,7 +1,7 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import { argb, type Color, formatColor, opaqueHex, paletteAt, parseColor, toneOf, withAlpha } from "./color";
+import { type Color, formatColor, opaqueHex, paletteAt, parseColor, toneOf, withAlpha } from "./color";
 import { PALETTE_FAMILIES, type PaletteKey, paletteKeyOf, type Theme, type ThemeBase, type ThemeEntry } from "./theme";
 
 // A theme compiles to a semantic color variant, the kind Discord's resolver picks by the theme
@@ -104,12 +104,6 @@ export function themeSwatch(theme: Theme): string[] {
         swatches.set(theme, swatch);
     }
     return swatch;
-}
-
-/** The colors Discord's native views draw with, as Android ARGB. */
-export function nativeColors(entry: ThemeEntry) {
-    const colors = Object.entries(compiledColors(entry)).map(([token, color]) => [token, argb(color)]);
-    return { base: entry.theme.base, colors: Object.fromEntries(colors) };
 }
 
 /** [entry]'s background as Discord's custom gradient, in its colors or only the first. */

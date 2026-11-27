@@ -5,9 +5,7 @@ package app.reseam.patches.discord.chat
 
 import app.reseam.discord.settings.DiscordSettings
 import app.reseam.discord.settings.DiscordStrings
-import app.reseam.patch.Type
-import app.reseam.patch.klass
-import app.reseam.patch.method
+import app.reseam.patch.function
 import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
@@ -22,12 +20,12 @@ val disableMessageSwipes = patch(DiscordPatchStrings.disableMessageSwipes) {
 
     execute {
         gate(DiscordSettings.disableMessageSwipes) {
-            movementFlags.before { returnValue(int(0)) }
+            messageSwipeActionsEnabled.alwaysReturn(false)
         }
     }
 }
 
-private val movementFlags = klass("com.discord.chat.presentation.list.SwipeHelper").method("getMovementFlags") {
-    params("androidx.recyclerview.widget.RecyclerView", "androidx.recyclerview.widget.RecyclerView\$ViewHolder")
-    returns(Type.Int)
+private val messageSwipeActionsEnabled = function {
+    name("useIsMessageSwipeActionsEnabled")
+    paramCount(0)
 }

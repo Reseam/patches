@@ -12,7 +12,6 @@ import com.facebook.react.bridge.ReactMethod
 import com.facebook.react.module.annotations.ReactModule
 import java.io.File
 import java.io.IOException
-import org.json.JSONException
 
 internal const val THEMES_MODULE_NAME = "ReseamDiscordThemes"
 private const val MIME_TYPE = "application/json"
@@ -29,10 +28,6 @@ class ThemesModule(context: ReactApplicationContext) : ReactContextBaseJavaModul
     @Throws(IOException::class)
     fun writeThemes(json: String) =
         reactApplicationContext.themeFile("themes.json").writeAtomically(json)
-
-    @ReactMethod
-    @Throws(IOException::class, JSONException::class)
-    fun applyNativeColors(json: String) = applyNativePalette(reactApplicationContext, json)
 
     @ReactMethod
     @Throws(IOException::class)

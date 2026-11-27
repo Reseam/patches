@@ -55,7 +55,7 @@ private val questsSettingVisible = function {
 
 private val useIsMobileQuestDockRenderedBase = function {
     name("useIsMobileQuestDockRenderedBase")
-    strings("QUEST_BAR_MOBILE", "getDeliveredAdCreativeId", "NO_FILL")
+    strings("QUEST_BAR_MOBILE", "NO_FILL")
     paramCount(1)
 }
 
@@ -66,7 +66,6 @@ private val useMobileQuestDockHeight = function {
 }
 
 private val profileActions = function {
-    name("")
     strings("navigateToSettings", "getIsEligibleForQuests", "QuestsIcon")
     paramCount(1)
 }

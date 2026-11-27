@@ -7,7 +7,6 @@ import app.reseam.discord.bindings.SettingsRow
 import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.function
-import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.settings.addReactPackage
 import app.reseam.patch.settings.settingsHost
@@ -22,7 +21,7 @@ val discordSettings = settingsHost("discord") {
     about(reseamAbout)
 
     install {
-        getPackages.after { addReactPackage(result) }
+        reactPackageList.after { addReactPackage(result) }
         settingRows.after { SettingsRow.addReseamRow(moduleExports) }
         settingsList.after { returnValue(SettingsRow.withReseamSection(result)) }
     }
@@ -42,6 +41,9 @@ private val settingsList = function {
     paramCount(0)
 }
 
-internal val getPackages = klass("com.discord.bridge.DCDPackageList").method("getPackages") {
+// Hooked here rather than on DefaultReactHostDelegate so the injected runtime classes resolve.
+internal val reactPackageList = method("reactPackageList") {
     returns(Type.ArrayList)
+    strings("NitroFetch-prewarm", "NativeAdsModule")
+    paramCount(0)
 }

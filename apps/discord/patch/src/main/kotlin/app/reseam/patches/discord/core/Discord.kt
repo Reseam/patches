@@ -6,4 +6,4 @@ package app.reseam.patches.discord.core
 import app.reseam.patch.CompatiblePackage
 import app.reseam.patch.invoke
 
-val DISCORD: CompatiblePackage = "com.discord"("347.12 - Stable")
+val DISCORD: CompatiblePackage = "com.discord"("357.0 - Alpha", 357200)
