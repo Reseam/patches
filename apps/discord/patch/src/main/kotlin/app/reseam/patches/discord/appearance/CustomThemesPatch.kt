@@ -7,13 +7,10 @@ import app.reseam.discord.bindings.CustomThemes
 import app.reseam.discord.settings.DiscordSettings
 import app.reseam.discord.settings.DiscordStrings
 import app.reseam.discord.themes.bindings.ThemesPackage
-import app.reseam.patch.Type
 import app.reseam.patch.after
-import app.reseam.patch.dex.AccessFlags
 import app.reseam.patch.function
-import app.reseam.patch.klass
-import app.reseam.patch.method
 import app.reseam.patch.patch
+import app.reseam.patch.settings.addReactPackage
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.bundle.moduleExports
@@ -61,21 +58,10 @@ val customThemes = patch(DiscordPatchStrings.customThemes) {
             handleTapPreviewSharedClientTheme.before {
                 whenTrue(CustomThemes.previewSharedTheme(param(0))) { returnUndefined() }
             }
-            reactPackageList.after { ThemesPackage.addTo(result) }
+            reactPackageList.after { addReactPackage(result, ThemesPackage.addTo) }
         }
-        val packageInterface = reactPackageInterface.owner
-        val themesPackage = klass("app.reseam.discord.themes.ThemesPackage").classDef
-        if (packageInterface !in themesPackage.interfaces) themesPackage.addInterface(packageInterface)
     }
 }
-
-private val reactPackageInterface =
-    method("ReactPackage.createViewManagers") {
-        name("createViewManagers")
-        params("com.facebook.react.bridge.ReactApplicationContext")
-        returns(Type.List)
-        flags(AccessFlags.ABSTRACT)
-    }
 
 private val colorTokensModule = function {
     name("")
