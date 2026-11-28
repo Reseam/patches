@@ -30,16 +30,17 @@ val colorThreadLines = patch(RedditPatchStrings.colorThreadLines) {
 
     execute {
         gate(RedditSettings.colorThreadLines) {
-            // The loop counter, set right after the depth bounds check, is the depth of the line being drawn.
-            val depth = threadLines.point { opcode(Opcode.IF_GT) }
-                .next { opcode(Opcode.MOVE) }
-                .captureAs("depth", Type.Int)
+            // The loop counter, the depth of the line being drawn, starts right after the depth bounds check.
+            val counter = threadLines.point { opcode(Opcode.IF_GT) }.next { opcode(Opcode.MOVE) }
             // Both alpha branches meet at the next move, while most registers are still free.
-            depth.next { opcode(Opcode.MOVE) }
+            counter.next { opcode(Opcode.MOVE) }
                 .captureAs("alpha", Type.Float)
                 .after { capture("alpha").assign(ThreadLines.alpha(capture("alpha"), thisObject.fieldOfType(Type.Boolean))) }
-            // DrawScope.drawLine(color, start, end, strokeWidth, cap, pathEffect, alpha) with its defaults mask.
-            depth.next { invokeStatic { returns(Type.Void); paramCount(DRAW_LINE_PARAMS) } }
+            // Each pass offsets its line by the counter times the spacing, so that multiply holds this pass's depth.
+            counter.next { opcode(Opcode.MUL_INT_LIT8) }
+                .captureArgumentAs("depth", 0, Type.Int)
+                // DrawScope.drawLine(color, start, end, strokeWidth, cap, pathEffect, alpha) with its defaults mask.
+                .next { invokeStatic { returns(Type.Void); paramCount(DRAW_LINE_PARAMS) } }
                 .captureArgumentAs("color", 1, Type.Long)
                 .before { capture("color").assign(ThreadLines.color(capture("depth"))) }
         }
