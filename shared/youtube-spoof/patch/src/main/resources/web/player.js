@@ -5,7 +5,7 @@ const player = (() => {
     const WORKER = `
         onmessage = ({ data: { id, input } }) => {
             try {
-                const output = jsc(input);
+                const output = jsc.default(input);
                 if (output.type !== "result") throw new Error(output.error);
                 postMessage({ id, output });
             } catch (error) {
@@ -40,9 +40,9 @@ const player = (() => {
         }
     });
 
-    /** Starts the solver from ejs's lib and core scripts. */
+    /** Starts the solver from ejs's lib and core scripts; core loads its parser and printer through `require`. */
     const start = (lib, core) => {
-        const source = [lib, "\nObject.assign(globalThis, lib);\n", core, WORKER];
+        const source = [lib, "\nconst require = name => lib.lib[name];\n", core, WORKER];
         const url = URL.createObjectURL(new Blob(source, { type: "text/javascript" }));
         try {
             worker = new Worker(url);
