@@ -45,18 +45,18 @@ val engagementPanelController = classTarget("engagementPanelController") {
 }
 
 /**
- * The panel the request named is looked up through two optionals and cast to the panel type. The
- * cast is what names the register, and the null check right after it is what makes the register
- * safe to read from.
+ * The panel the request named is looked up through two optionals and cast to the panel type. Other
+ * lookups join it at the null check after the cast, so the panel is taken from the first read past
+ * that check, which every path reaches with a panel.
  */
 val engagementPanelShown = engagementPanelShow
     .point("engagementPanelShown") { string(CONTROLLER_UNINITIALISED) }
     .next { invokeVirtual { owner(OPTIONAL); name("orElse") } }
     .next { invokeVirtual { owner(OPTIONAL); name("orElse") } }
     .next { opcode(Opcode.CHECK_CAST) }
-    .captureAs("panel")
     .next { opcode(Opcode.IF_EQZ) }
     .next { opcode(Opcode.IGET_OBJECT) }
+    .captureArgumentAs("panel", 0)
 
 // The same method later reads the panel's identifier to queue it; that read names the field.
 val engagementPanelId = engagementPanelShow
