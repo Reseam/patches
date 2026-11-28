@@ -14,9 +14,11 @@ import app.reseam.discord.phoenix.gateway.MessageReactionAdd
 import app.reseam.discord.phoenix.rest.GetQuestPlacement
 import app.reseam.discord.phoenix.rest.ListCurrentUserQuests
 import app.reseam.discord.phoenix.rest.Rest
+import app.reseam.discord.phoenix.ui.KeyedIds
 import app.reseam.discord.phoenix.ui.View
 import app.reseam.discord.phoenix.ui.ViewMatch
 import app.reseam.discord.phoenix.ui.Views
+import app.reseam.discord.phoenix.ui.accessibilityHidden
 import app.reseam.discord.phoenix.ui.backgroundGradientAxis
 import app.reseam.discord.phoenix.ui.hidden
 import app.reseam.discord.phoenix.ui.view
@@ -28,6 +30,8 @@ private val SHOP_ICON = icon("ic_mana_shop")
 private const val PROFILE_NITRO = "profile-upsell-premium"
 private const val PROFILE_SHOP = "profile-upsell-shop"
 private val GIFT_ART = listOf("bg_light", "bg_dark").map { icon("rn_gift_embed_$it") } + listOf("light", "dark").map { icon("rn_media_poop_$it") }
+private val ThemeSwatch = KeyedIds("settings.appearance.theme:")
+private val EXPRESSION_LIST = view { kind("list"); contains(view { accessibilityIdStartingWith("expression.") }) }
 private val EMOJI_OR_STICKER = Regex("^https://(cdn|media)\\.discordapp\\.(com|net)/(emojis|stickers)/")
 
 @Export
@@ -91,6 +95,25 @@ fun hideGiftCards(gate: Gate) = gate {
     (listOf(view { accessibilityIdStartingWith("gift-embed") }) + GIFT_ART).forEach { part ->
         Views.hide(view { kind("stack"); contains(part); within(MESSAGE_ROW) })
     }
+}
+
+// The Nitro banner Discord shows in a group DM, offering a larger member limit.
+@Export
+fun hideGroupChatPromotion(gate: Gate) = gate {
+    Views.hide(view { accessibilityId("gdm-banner") })
+}
+
+// The Get Nitro banner under emoji and sticker search results.
+@Export
+fun hidePickerPromotions(gate: Gate) = gate {
+    Views.hide(view { child(view { on("press"); contains(NITRO_ICON) }); within(EXPRESSION_LIST) })
+}
+
+// The App Theme preview, a sample DM list beside the theme swatches, opens with a row of activity cards.
+@Export
+fun hideThemeActivityPreviews(gate: Gate) = gate {
+    val preview = view { kind("scroll"); has(View::accessibilityHidden, true); within(view { contains(ThemeSwatch.match) }) }
+    Views.hide(view { kind("hscroll"); within(preview) })
 }
 
 @Export

@@ -15,7 +15,10 @@ import app.reseam.discord.phoenix.gateway.Gateway
 import app.reseam.discord.phoenix.host.Host
 import app.reseam.discord.phoenix.host.MediaTranscoder
 import app.reseam.discord.phoenix.host.Timing
+import app.reseam.discord.phoenix.rest.ModifyUserSettingsProto
+import app.reseam.discord.phoenix.rest.Rest
 import app.reseam.runtime.Export
+import java.util.Base64
 import java.util.concurrent.ConcurrentHashMap
 
 private val ANIMATED_EMOJI = Regex("<a:(\\w+):(\\d+)>")
@@ -40,6 +43,28 @@ fun staticChatGifs(gate: Gate) = gate {
 fun staticStickers(gate: Gate) = gate {
     Messages.edit { message ->
         message.stickerItems?.filter { it.formatType == StickerFormatTypes.APNG }?.forEach { it.formatType = StickerFormatTypes.PNG }
+    }
+}
+
+// Discord's preloaded settings: its text and images group, and in it GIF autoplay and Play animated emoji.
+private const val PRELOADED_SETTINGS = "1"
+private const val TEXT_AND_IMAGES = 6
+private const val GIF_AUTO_PLAY = 11
+private const val ANIMATE_EMOJI = 14
+
+// Phoenix saves a settings change as the fields that changed, so a change of GIF autoplay also sets
+// Play animated emoji to the same value.
+@Export
+fun chatAnimationSwitch(gate: Gate) = gate {
+    Rest.edit(ModifyUserSettingsProto) { change ->
+        if (change.userSettingsProtoType != PRELOADED_SETTINGS) return@edit
+        val settings = protoFields(Base64.getDecoder().decode(change.body.settings))
+        val group = settings.singleOrNull { it.number == TEXT_AND_IMAGES } ?: return@edit
+        val fields = protoFields(group.value)
+        val gif = fields.lastOrNull { it.number == GIF_AUTO_PLAY } ?: return@edit
+        val linked = fields.filter { it.number != ANIMATE_EMOJI } + ProtoField(ANIMATE_EMOJI, gif.type, gif.value)
+        val changed = settings.map { if (it === group) ProtoField(it.number, it.type, protoMessage(linked)) else it }
+        change.body.settings = Base64.getEncoder().encodeToString(protoMessage(changed))
     }
 }
 
