@@ -139,6 +139,8 @@
     <string name="hide_media_menu_grok_summary">Chỉnh sửa ảnh bằng Grok và Tạo video bằng Grok.</string>
     <string name="phone_layout">Bố cục điện thoại trên màn hình lớn</string>
     <string name="phone_layout_summary">Giữ thanh điều hướng ở dưới cùng trên máy tính bảng và điện thoại gập khi mở ra.</string>
+    <string name="glass_navigation_bar">Thanh điều hướng kính</string>
+    <string name="glass_navigation_bar_summary">Hiển thị thanh điều hướng kính mờ của X.</string>
     <string name="double_tap_seek">Tua bằng chạm hai lần</string>
     <string name="double_tap_seek_summary">Khoảng tua khi chạm hai lần vào video.</string>
     <string name="double_tap_seek_3">3 giây</string>

@@ -2,11 +2,22 @@
 <resources>
     <string name="block_video_ads">Блокировать видеорекламу</string>
     <string name="block_embedded_ads">Блокировать встроенную рекламу</string>
-    <string name="block_embedded_ads_summary">Прокси видит ваш IP-адрес и каналы, которые вы смотрите.</string>
+    <string name="block_embedded_ads_summary">Во время воспроизведения стрима без рекламы дропы могут не засчитываться.</string>
+    <string name="embedded_ads_method">Стрим без рекламы</string>
+    <string name="embedded_ads_method_summary">Прокси передаёт весь стрим целиком, а подмена воспроизводит стрим всплывающего плеера Twitch во время рекламных пауз.</string>
+    <string name="embedded_ads_method_proxy">Прокси</string>
+    <string name="embedded_ads_method_swap">Подмена</string>
     <string name="embedded_ads_proxy">Прокси без рекламы</string>
+    <string name="embedded_ads_proxy_summary">Прокси видит ваш IP-адрес и каналы, которые вы смотрите.</string>
     <string name="embedded_ads_proxy_custom">Свой</string>
     <string name="custom_embedded_ads_proxy">Свой прокси</string>
     <string name="custom_embedded_ads_proxy_summary">Адрес прокси, совместимого с Luminous или TTV LOL. Используется, когда для «Прокси без рекламы» выбрано «Свой».</string>
+    <string name="swap_embedded_ads_client_id">Личность для подмены</string>
+    <string name="swap_embedded_ads_client_id_summary">Приложение Twitch, за которое выдаёт себя подмена, запрашивая у Twitch копию стрима. По умолчанию — Web. Если рекламные паузы перестают подменяться, попробуйте другое приложение.</string>
+    <string name="swap_embedded_ads_client_id_web">Веб</string>
+    <string name="swap_embedded_ads_client_id_tv">ТВ</string>
+    <string name="swap_embedded_ads_client_id_developer">Для разработчиков</string>
+    <string name="swap_embedded_ads_client_id_appeals">Appeals</string>
     <string name="ignore_ad_events">Игнорировать рекламные события</string>
     <string name="block_analytics">Блокировать аналитику</string>
     <string name="disable_update_prompts">Отключить предложения обновиться</string>
@@ -22,6 +33,7 @@
     <string name="hide_bits_buttons">Скрыть кнопки Bits</string>
     <string name="hide_channel_points_buttons">Скрыть кнопки баллов канала</string>
     <string name="hide_community_highlights">Скрыть яркие моменты сообщества</string>
+    <string name="hide_unique_chat_banner">Скрыть баннер «Уникальный чат»</string>
     <string name="hide_chat_badges">Скрыть значки в чате</string>
     <string name="hide_welcome_message">Скрыть приветственное сообщение</string>
     <string name="keep_deleted_messages">Сохранять удалённые сообщения</string>
@@ -30,6 +42,8 @@
     <string name="keep_chat_after_a_clear">Сохранять чат после очистки</string>
     <string name="hide_blocked_messages">Скрыть заблокированные сообщения</string>
     <string name="shrink_giant_emotes">Уменьшать гигантские смайлы</string>
+    <string name="third_party_emotes">Сторонние эмоуты</string>
+    <string name="third_party_emotes_summary">Сервисы эмоутов видят ваш IP-адрес и каналы, чей чат вы открываете.</string>
     <string name="hide_sub_and_gift_notices">Скрыть уведомления о подписках и подарках</string>
     <string name="hide_shared_chat_from_other_channels">Скрыть общий чат других каналов</string>
     <string name="hide_watch_streaks">Скрыть серии просмотров</string>
@@ -78,6 +92,7 @@
     <string name="section_chat_buttons">Кнопки чата</string>
     <string name="section_community_highlights">Яркие моменты сообщества</string>
     <string name="section_chat_messages">Сообщения чата</string>
+    <string name="section_emotes">Эмоуты</string>
     <string name="section_video_ads">Видеореклама</string>
     <string name="section_embedded_ads">Встроенная реклама</string>
     <string name="section_promotions">Промоакции</string>

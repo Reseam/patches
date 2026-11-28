@@ -2,11 +2,22 @@
 <resources>
     <string name="block_video_ads">Video reklamlarını engelle</string>
     <string name="block_embedded_ads">Gömülü reklamları engelle</string>
-    <string name="block_embedded_ads_summary">Proxy, IP adresinizi ve izlediğiniz kanalları görür.</string>
+    <string name="block_embedded_ads_summary">Reklamsız bir yayın oynatılırken Drops sayılmayabilir.</string>
+    <string name="embedded_ads_method">Reklamsız yayın</string>
+    <string name="embedded_ads_method_summary">Proxy yayının tamamını sunar; takas ise reklam aralarında Twitch\'in açılır oynatıcısının yayınını oynatır.</string>
+    <string name="embedded_ads_method_proxy">Proxy</string>
+    <string name="embedded_ads_method_swap">Takas</string>
     <string name="embedded_ads_proxy">Reklamsız proxy</string>
+    <string name="embedded_ads_proxy_summary">Proxy, IP adresinizi ve izlediğiniz kanalları görür.</string>
     <string name="embedded_ads_proxy_custom">Özel</string>
     <string name="custom_embedded_ads_proxy">Özel proxy</string>
     <string name="custom_embedded_ads_proxy_summary">Reklamsız proxy Özel olarak ayarlandığında kullanılan, Luminous veya TTV LOL uyumlu bir proxy adresi.</string>
+    <string name="swap_embedded_ads_client_id">Takas kimliği</string>
+    <string name="swap_embedded_ads_client_id_summary">Takasın, Twitch\'ten yayının bir kopyasını isterken kendini tanıttığı Twitch uygulaması. Varsayılan Web\'dir. Reklam araları artık takas edilmiyorsa başka bir uygulama deneyin.</string>
+    <string name="swap_embedded_ads_client_id_web">Web</string>
+    <string name="swap_embedded_ads_client_id_tv">TV</string>
+    <string name="swap_embedded_ads_client_id_developer">Geliştirici</string>
+    <string name="swap_embedded_ads_client_id_appeals">Appeals</string>
     <string name="ignore_ad_events">Reklam olaylarını yok say</string>
     <string name="block_analytics">Analizleri engelle</string>
     <string name="disable_update_prompts">Güncelleme istemlerini kapat</string>
@@ -22,6 +33,7 @@
     <string name="hide_bits_buttons">Bits düğmelerini gizle</string>
     <string name="hide_channel_points_buttons">Kanal Puanları düğmelerini gizle</string>
     <string name="hide_community_highlights">Topluluk öne çıkanlarını gizle</string>
+    <string name="hide_unique_chat_banner">Benzersiz sohbet başlığını gizle</string>
     <string name="hide_chat_badges">Sohbet rozetlerini gizle</string>
     <string name="hide_welcome_message">Hoş geldin mesajını gizle</string>
     <string name="keep_deleted_messages">Silinen mesajları koru</string>
@@ -30,6 +42,8 @@
     <string name="keep_chat_after_a_clear">Temizlemeden sonra sohbeti koru</string>
     <string name="hide_blocked_messages">Engellenen mesajları gizle</string>
     <string name="shrink_giant_emotes">Dev ifadeleri küçült</string>
+    <string name="third_party_emotes">Üçüncü taraf emoteları</string>
+    <string name="third_party_emotes_summary">Emote hizmetleri, IP adresinizi ve sohbetini açtığınız kanalları görür.</string>
     <string name="hide_sub_and_gift_notices">Abonelik ve hediye bildirimlerini gizle</string>
     <string name="hide_shared_chat_from_other_channels">Diğer kanallardan paylaşılan sohbeti gizle</string>
     <string name="hide_watch_streaks">İzleme serilerini gizle</string>
@@ -78,6 +92,7 @@
     <string name="section_chat_buttons">Sohbet düğmeleri</string>
     <string name="section_community_highlights">Topluluk öne çıkanları</string>
     <string name="section_chat_messages">Sohbet mesajları</string>
+    <string name="section_emotes">Emotelar</string>
     <string name="section_video_ads">Video reklamları</string>
     <string name="section_embedded_ads">Gömülü reklamlar</string>
     <string name="section_promotions">Tanıtımlar</string>

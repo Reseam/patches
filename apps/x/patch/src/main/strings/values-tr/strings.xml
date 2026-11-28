@@ -44,6 +44,8 @@
     <string name="hide_media_menu_items_description">Bir fotoğrafa, GIF\'e veya videoya basılı tuttuğunuzda açılan menüdeki seçilen seçenekleri gizler.</string>
     <string name="phone_layout">Büyük ekranlarda telefon düzeni</string>
     <string name="phone_layout_description">Tabletlerde ve açılmış katlanabilir telefonlarda gezinme çubuğunu telefondaki gibi altta tutar.</string>
+    <string name="glass_navigation_bar">Cam gezinme çubuğu</string>
+    <string name="glass_navigation_bar_description">X\'in normalde yalnızca bazı hesaplar için açtığı yarı saydam cam gezinme çubuğunu gösterir.</string>
     <string name="double_tap_seek">Çift dokunarak atlama</string>
     <string name="double_tap_seek_description">Videoya çift dokunduğunuzda ne kadar atlanacağını ayarlar.</string>
     <string name="customize_navigation_bar">Gezinme çubuğunu özelleştir</string>

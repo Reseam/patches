@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">مسدود کردن تبلیغات جاسازی‌شده</string>
-    <string name="block_embedded_ads_description">پخش‌های زنده را بدون تبلیغ و از طریق پراکسی شخص ثالث بار می‌کند؛ این پراکسی نشانی IP شما و کانال‌هایی را که تماشا می‌کنید می‌بیند.</string>
+    <string name="block_embedded_ads_description">پخش زنده را بدون تبلیغات داخل آن اجرا می‌کند، از طریق یک پراکسی شخص‌ثالث یا پخش‌کنندهٔ پاپ‌اوت Twitch.</string>
     <string name="block_video_ads">مسدود کردن تبلیغات ویدیویی</string>
     <string name="block_video_ads_description">تبلیغاتی را که خود Twitch درخواست می‌کند مسدود می‌کند، اما برای تبلیغات داخل پخش زنده به «مسدود کردن تبلیغات جاسازی‌شده» نیاز دارید.</string>
     <string name="ignore_ad_events">نادیده گرفتن رویدادهای تبلیغ</string>
@@ -44,6 +44,8 @@
     <string name="hide_channel_points_buttons_description">دکمهٔ امتیاز کانال را کنار کادر چت و در چت افقی پنهان می‌کند.</string>
     <string name="hide_community_highlights">پنهان کردن برجسته‌های جامعه</string>
     <string name="hide_community_highlights_description">پیام‌های سنجاق‌شده، Hype Train، نظرسنجی‌ها، پیش‌بینی‌ها و دیگر برجسته‌های بالای چت را پنهان می‌کند.</string>
+    <string name="hide_unique_chat_banner">پنهان کردن بنر چت یکتا</string>
+    <string name="hide_unique_chat_banner_description">بنر چت یکتا را بالای کادر چت پنهان می‌کند.</string>
     <string name="hide_chat_badges">پنهان کردن نشان‌های چت</string>
     <string name="hide_chat_badges_description">نشان‌های کنار نام‌ها را در چت پنهان می‌کند.</string>
     <string name="hide_welcome_message">پنهان کردن پیام خوشامد</string>
@@ -56,6 +58,8 @@
     <string name="hide_blocked_messages_description">در کانال‌هایی که نظارت می‌کنید، جای‌نگهداری را که Twitch به‌جای پیام کاربر مسدودشده نشان می‌دهد حذف می‌کند.</string>
     <string name="shrink_giant_emotes">کوچک کردن شکلک‌های غول‌پیکر</string>
     <string name="shrink_giant_emotes_description">شکلک‌هایی را که با Bits بزرگ شده‌اند در اندازهٔ عادی نشان می‌دهد.</string>
+    <string name="third_party_emotes">ایموت‌های شخص‌ثالث</string>
+    <string name="third_party_emotes_description">ایموت‌های 7TV، BetterTTV و FrankerFaceZ را در چت نشان می‌دهد که از همان سرویس‌ها بارگیری می‌شوند.</string>
     <string name="hide_sub_and_gift_notices">پنهان کردن اعلان‌های اشتراک و هدیه</string>
     <string name="hide_sub_and_gift_notices_description">سطرهای چت مربوط به اشتراک، تمدید اشتراک و اشتراک هدیه را پنهان می‌کند.</string>
     <string name="hide_shared_chat_from_other_channels">پنهان کردن چت مشترک کانال‌های دیگر</string>
@@ -70,4 +74,12 @@
     <string name="hide_content_classification_label_description">برچسب‌هایی مثل Intended for certain audiences را بالای پخش‌کننده پنهان می‌کند.</string>
     <string name="skip_mature_content_warnings">رد کردن هشدارهای محتوای بزرگسالان</string>
     <string name="skip_mature_content_warnings_description">پخش‌های زنده و ویدیوهای مخصوص بزرگسالان را بدون صفحهٔ هشدار شروع می‌کند.</string>
+    <string name="theme">زمینه</string>
+    <string name="theme_description">رنگ پس‌زمینهٔ روشن و تیره را تغییر می‌دهد.</string>
+    <string name="theme_dark_theme_background_color">رنگ پس‌زمینهٔ تیره</string>
+    <string name="theme_dark_theme_background_color_description">رنگی که جایگزین پس‌زمینهٔ تیرهٔ Twitch می‌شود، به‌صورت ‎#AARRGGBB.</string>
+    <string name="theme_light_theme_background_color">رنگ پس‌زمینهٔ روشن</string>
+    <string name="theme_light_theme_background_color_description">رنگی که جایگزین پس‌زمینهٔ روشن Twitch می‌شود، به‌صورت ‎#AARRGGBB.</string>
+    <string name="theme_material_you">Material You</string>
+    <string name="theme_material_you_description">به‌جای گزینه‌های رنگ پس‌زمینه از رنگ‌های کاغذدیواری شما استفاده می‌کند. بنفش Twitch و پس‌زمینه‌ها در Android 12 و بالاتر تغییر می‌کنند و کارت‌ها در Android 14 و بالاتر.</string>
 </resources>

@@ -139,6 +139,8 @@
     <string name="hide_media_menu_grok_summary">Grok으로 이미지 편집 및 Grok으로 동영상 만들기.</string>
     <string name="phone_layout">큰 화면에서 휴대폰 레이아웃</string>
     <string name="phone_layout_summary">태블릿과 펼친 폴더블 휴대폰에서도 내비게이션 바를 아래에 둡니다.</string>
+    <string name="glass_navigation_bar">글래스 내비게이션 바</string>
+    <string name="glass_navigation_bar_summary">X의 반투명 글래스 내비게이션 바를 표시합니다.</string>
     <string name="double_tap_seek">두 번 탭 이동</string>
     <string name="double_tap_seek_summary">동영상을 두 번 탭할 때 이동하는 길이입니다.</string>
     <string name="double_tap_seek_3">3초</string>

@@ -2,11 +2,22 @@
 <resources>
     <string name="block_video_ads">บล็อกโฆษณาวิดีโอ</string>
     <string name="block_embedded_ads">บล็อกโฆษณาที่ฝังไว้</string>
-    <string name="block_embedded_ads_summary">พร็อกซีจะเห็นที่อยู่ IP ของคุณและช่องที่คุณดู</string>
+    <string name="block_embedded_ads_summary">Drops อาจไม่ถูกนับขณะที่เล่นสตรีมแบบไม่มีโฆษณา</string>
+    <string name="embedded_ads_method">สตรีมไร้โฆษณา</string>
+    <string name="embedded_ads_method_summary">พร็อกซีจะส่งสตรีมทั้งหมด ส่วนการสลับจะเล่นสตรีมจากเครื่องเล่นป็อปเอาต์ของ Twitch เฉพาะช่วงพักโฆษณา</string>
+    <string name="embedded_ads_method_proxy">พร็อกซี</string>
+    <string name="embedded_ads_method_swap">สลับ</string>
     <string name="embedded_ads_proxy">พร็อกซีไม่มีโฆษณา</string>
+    <string name="embedded_ads_proxy_summary">พร็อกซีจะเห็นที่อยู่ IP ของคุณและช่องที่คุณรับชม</string>
     <string name="embedded_ads_proxy_custom">กำหนดเอง</string>
     <string name="custom_embedded_ads_proxy">พร็อกซีที่กำหนดเอง</string>
     <string name="custom_embedded_ads_proxy_summary">ที่อยู่ของพร็อกซีที่เข้ากันได้กับ Luminous หรือ TTV LOL ใช้เมื่อ \"พร็อกซีไม่มีโฆษณา\" เป็น \"กำหนดเอง\"</string>
+    <string name="swap_embedded_ads_client_id">ตัวตนของการสลับ</string>
+    <string name="swap_embedded_ads_client_id_summary">แอป Twitch ที่การสลับใช้แอบอ้างเมื่อขอสำเนาสตรีมจาก Twitch ค่าเริ่มต้นคือ Web หากช่วงพักโฆษณาไม่ถูกสลับอีกต่อไป ให้ลองแอปอื่น</string>
+    <string name="swap_embedded_ads_client_id_web">เว็บ</string>
+    <string name="swap_embedded_ads_client_id_tv">ทีวี</string>
+    <string name="swap_embedded_ads_client_id_developer">นักพัฒนาซอฟต์แวร์</string>
+    <string name="swap_embedded_ads_client_id_appeals">Appeals</string>
     <string name="ignore_ad_events">ไม่สนใจเหตุการณ์โฆษณา</string>
     <string name="block_analytics">บล็อกการวิเคราะห์</string>
     <string name="disable_update_prompts">ปิดข้อความชวนอัปเดต</string>
@@ -22,6 +33,7 @@
     <string name="hide_bits_buttons">ซ่อนปุ่ม Bits</string>
     <string name="hide_channel_points_buttons">ซ่อนปุ่มแต้มช่อง</string>
     <string name="hide_community_highlights">ซ่อนไฮไลต์ของชุมชน</string>
+    <string name="hide_unique_chat_banner">ซ่อนแบนเนอร์แชตเฉพาะ</string>
     <string name="hide_chat_badges">ซ่อนป้ายในแชท</string>
     <string name="hide_welcome_message">ซ่อนข้อความต้อนรับ</string>
     <string name="keep_deleted_messages">เก็บข้อความที่ถูกลบไว้</string>
@@ -30,6 +42,8 @@
     <string name="keep_chat_after_a_clear">เก็บแชทไว้หลังการล้าง</string>
     <string name="hide_blocked_messages">ซ่อนข้อความที่ถูกบล็อก</string>
     <string name="shrink_giant_emotes">ย่ออีโมตยักษ์</string>
+    <string name="third_party_emotes">อีโมตจากบุคคลที่สาม</string>
+    <string name="third_party_emotes_summary">บริการอีโมตจะเห็นที่อยู่ IP ของคุณและช่องที่คุณเปิดแชต</string>
     <string name="hide_sub_and_gift_notices">ซ่อนประกาศการสมัครสมาชิกและของขวัญ</string>
     <string name="hide_shared_chat_from_other_channels">ซ่อนแชทที่แชร์จากช่องอื่น</string>
     <string name="hide_watch_streaks">ซ่อนสถิติการดูต่อเนื่อง</string>
@@ -78,6 +92,7 @@
     <string name="section_chat_buttons">ปุ่มแชท</string>
     <string name="section_community_highlights">ไฮไลต์ของชุมชน</string>
     <string name="section_chat_messages">ข้อความแชท</string>
+    <string name="section_emotes">อีโมต</string>
     <string name="section_video_ads">โฆษณาวิดีโอ</string>
     <string name="section_embedded_ads">โฆษณาแบบฝัง</string>
     <string name="section_promotions">โปรโมชัน</string>

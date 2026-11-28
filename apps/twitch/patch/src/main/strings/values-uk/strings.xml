@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">Блокувати вбудовану рекламу</string>
-    <string name="block_embedded_ads_description">Завантажує трансляції без реклами через сторонній проксі, який бачить вашу IP-адресу й канали, які ви дивитеся.</string>
+    <string name="block_embedded_ads_description">Відтворює прямі трансляції без вбудованої в них реклами — через сторонній проксі або спливний плеєр Twitch.</string>
     <string name="block_video_ads">Блокувати відеорекламу</string>
     <string name="block_video_ads_description">Блокує рекламу, яку Twitch запитує сам, але для реклами всередині трансляцій потрібне «Блокувати вбудовану рекламу».</string>
     <string name="ignore_ad_events">Ігнорувати рекламні події</string>
@@ -44,6 +44,8 @@
     <string name="hide_channel_points_buttons_description">Ховає кнопку балів каналу біля поля чату й у чаті в альбомній орієнтації.</string>
     <string name="hide_community_highlights">Сховати основні моменти спільноти</string>
     <string name="hide_community_highlights_description">Ховає закріплені повідомлення, Hype Train, опитування, прогнози та інші основні моменти над чатом.</string>
+    <string name="hide_unique_chat_banner">Приховати банер унікального чату</string>
+    <string name="hide_unique_chat_banner_description">Приховує банер унікального чату над полем вводу чату.</string>
     <string name="hide_chat_badges">Сховати значки в чаті</string>
     <string name="hide_chat_badges_description">Ховає значки біля імен у чаті.</string>
     <string name="hide_welcome_message">Сховати привітальне повідомлення</string>
@@ -56,6 +58,8 @@
     <string name="hide_blocked_messages_description">У каналах, які ви модеруєте, прибирає заповнювач, який Twitch показує замість повідомлення заблокованого користувача.</string>
     <string name="shrink_giant_emotes">Зменшувати гігантські емоції</string>
     <string name="shrink_giant_emotes_description">Показує збільшені за Bits емоції у звичайному розмірі.</string>
+    <string name="third_party_emotes">Сторонні емоути</string>
+    <string name="third_party_emotes_description">Показує в чаті емоути 7TV, BetterTTV і FrankerFaceZ, завантажені з цих сервісів.</string>
     <string name="hide_sub_and_gift_notices">Сховати сповіщення про підписки й подарунки</string>
     <string name="hide_sub_and_gift_notices_description">Ховає рядки чату про підписки, поновлення підписок і подаровані підписки.</string>
     <string name="hide_shared_chat_from_other_channels">Сховати спільний чат інших каналів</string>
@@ -70,4 +74,12 @@
     <string name="hide_content_classification_label_description">Ховає мітки на кшталт «Призначено для певної аудиторії» угорі плеєра.</string>
     <string name="skip_mature_content_warnings">Пропускати попередження про вміст для дорослих</string>
     <string name="skip_mature_content_warnings_description">Запускає трансляції та відео для дорослої аудиторії без екрана попередження.</string>
+    <string name="theme">Тема</string>
+    <string name="theme_description">Змінює світлий і темний кольори фону.</string>
+    <string name="theme_dark_theme_background_color">Темний колір фону</string>
+    <string name="theme_dark_theme_background_color_description">Колір, що замінює темний фон Twitch, у форматі #AARRGGBB.</string>
+    <string name="theme_light_theme_background_color">Світлий колір фону</string>
+    <string name="theme_light_theme_background_color_description">Колір, що замінює світлий фон Twitch, у форматі #AARRGGBB.</string>
+    <string name="theme_material_you">Material You</string>
+    <string name="theme_material_you_description">Використовує кольори ваших шпалер замість варіантів кольору фону. Фіолетовий Twitch і фони змінюються на Android 12 і новіших, картки — на Android 14 і новіших.</string>
 </resources>

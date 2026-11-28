@@ -16,6 +16,12 @@
     <string name="colored_names_summary">Tô màu tên theo màu vai trò trong lượt nhắc, trạng thái đang nhập, kênh thoại và danh sách thành viên.</string>
     <string name="custom_themes">Giao diện tùy chỉnh</string>
     <string name="custom_themes_summary">Cho phép bạn tạo, chỉnh sửa và chia sẻ giao diện, kể cả giao diện Reseam.</string>
+    <string name="choose_theme">Chọn giao diện</string>
+    <string name="choose_theme_summary">Chọn giao diện mà cả hai ứng dụng Discord dùng chung.</string>
+    <string name="import_theme">Nhập giao diện</string>
+    <string name="import_theme_summary">Thêm một giao diện từ tệp .reseam-theme.json rồi áp dụng.</string>
+    <string name="default_to_phoenix">Mặc định dùng Phoenix</string>
+    <string name="default_to_phoenix_summary">Khởi động ứng dụng Phoenix gốc của Discord thay vì ứng dụng React Native.</string>
     <string name="delete_without_confirmation">Xóa không cần xác nhận</string>
     <string name="developer_menu">Trình đơn nhà phát triển</string>
     <string name="developer_menu_summary">Hiển thị công cụ dành cho nhà phát triển của Discord trong phần cài đặt.</string>

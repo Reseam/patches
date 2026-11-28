@@ -16,6 +16,12 @@
     <string name="colored_names_summary">نام‌ها را در منشن‌ها، وضعیت تایپ، کانال‌های صوتی و فهرست اعضا با رنگ نقششان نشان می‌دهد.</string>
     <string name="custom_themes">زمینه‌های سفارشی</string>
     <string name="custom_themes_summary">به شما امکان می‌دهد زمینه‌ها، از جمله زمینهٔ Reseam، را بسازید، ویرایش کنید و هم‌رسانی کنید.</string>
+    <string name="choose_theme">انتخاب پوسته</string>
+    <string name="choose_theme_summary">پوسته‌ای را که هر دو کلاینت Discord استفاده می‌کنند انتخاب می‌کند.</string>
+    <string name="import_theme">وارد کردن پوسته</string>
+    <string name="import_theme_summary">پوسته‌ای را از یک فایل ‎.reseam-theme.json اضافه می‌کند و اعمال می‌کند.</string>
+    <string name="default_to_phoenix">پیش‌فرض روی Phoenix</string>
+    <string name="default_to_phoenix_summary">کلاینت بومی Phoenix در Discord را به‌جای کلاینت React Native اجرا می‌کند.</string>
     <string name="delete_without_confirmation">حذف بدون تأیید</string>
     <string name="developer_menu">منوی توسعه‌دهنده</string>
     <string name="developer_menu_summary">ابزارهای توسعه‌دهندهٔ Discord را در تنظیمات نشان می‌دهد.</string>

@@ -140,6 +140,8 @@
     <string name="hide_media_menu_grok_summary">Modifier l’image avec Grok et Créer une vidéo avec Grok.</string>
     <string name="phone_layout">Disposition téléphone sur grand écran</string>
     <string name="phone_layout_summary">Garde la barre de navigation en bas sur les tablettes et les téléphones dépliés.</string>
+    <string name="glass_navigation_bar">Barre de navigation en verre</string>
+    <string name="glass_navigation_bar_summary">Affiche la barre de navigation en verre translucide de X.</string>
     <string name="double_tap_seek">Saut au double appui</string>
     <string name="double_tap_seek_summary">Durée du saut quand vous appuyez deux fois sur une vidéo.</string>
     <string name="double_tap_seek_3">3 secondes</string>

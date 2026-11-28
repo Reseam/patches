@@ -16,6 +16,12 @@
     <string name="colored_names_summary">Koloruje nazwy kolorem roli we wzmiankach, wskaźniku pisania, kanałach głosowych i listach członków.</string>
     <string name="custom_themes">Własne motywy</string>
     <string name="custom_themes_summary">Pozwala tworzyć, edytować i udostępniać motywy, w tym motyw Reseam.</string>
+    <string name="choose_theme">Wybierz motyw</string>
+    <string name="choose_theme_summary">Wybiera motyw używany przez obu klientów Discorda.</string>
+    <string name="import_theme">Importuj motyw</string>
+    <string name="import_theme_summary">Dodaje motyw z pliku .reseam-theme.json i go stosuje.</string>
+    <string name="default_to_phoenix">Domyślnie Phoenix</string>
+    <string name="default_to_phoenix_summary">Uruchamia natywnego klienta Phoenix w Discordzie zamiast klienta React Native.</string>
     <string name="delete_without_confirmation">Usuwanie bez potwierdzenia</string>
     <string name="developer_menu">Menu dewelopera</string>
     <string name="developer_menu_summary">Pokazuje narzędzia deweloperskie Discorda w ustawieniach.</string>

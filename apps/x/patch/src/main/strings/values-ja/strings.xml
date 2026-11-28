@@ -44,6 +44,8 @@
     <string name="hide_media_menu_items_description">写真、GIF、動画を長押ししたときのメニューから、選んだ項目を非表示にします。</string>
     <string name="phone_layout">大画面でスマートフォンのレイアウト</string>
     <string name="phone_layout_description">タブレットや開いた折りたたみスマートフォンでも、スマートフォンと同じくナビゲーションバーを下に表示します。</string>
+    <string name="glass_navigation_bar">ガラス風ナビゲーションバー</string>
+    <string name="glass_navigation_bar_description">X が通常は一部のアカウントにのみ有効にする、半透明のガラス風ナビゲーションバーを表示します。</string>
     <string name="double_tap_seek">ダブルタップのシーク幅</string>
     <string name="double_tap_seek_description">動画をダブルタップしたときに移動する秒数を設定します。</string>
     <string name="customize_navigation_bar">ナビゲーションバーをカスタマイズ</string>

@@ -88,6 +88,12 @@
     <string name="static_stickers_description">스티커를 정지 이미지로 표시합니다.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_description">잠긴 맞춤 이모지를 이미지 링크로 보냅니다.</string>
+    <string name="default_to_phoenix">기본값을 Phoenix로</string>
+    <string name="default_to_phoenix_description">React Native 클라이언트 대신 Discord의 네이티브 Phoenix 클라이언트를 실행하는 설정을 추가합니다. Phoenix가 연속 세 번 실행에 실패하면 Discord는 다시 React Native로 돌아갑니다.</string>
+    <string name="grant_phoenix_access">Phoenix 접근 허용</string>
+    <string name="grant_phoenix_access_description">접근 실험에서 제외될 계정에도 Phoenix를 사용할 수 있게 합니다.</string>
+    <string name="log_phoenix_bridge">Phoenix 브리지 로그 기록</string>
+    <string name="log_phoenix_bridge_description">Phoenix 패치 개발을 위해 Phoenix의 뷰 업데이트와 호스트 호출을 logcat에 기록합니다.</string>
     <string name="local_themes">로컬 테마</string>
     <string name="local_themes_description">이 휴대전화에서 Nitro 테마를 잠금 해제합니다.</string>
     <string name="premium_app_icons">Premium 앱 아이콘</string>

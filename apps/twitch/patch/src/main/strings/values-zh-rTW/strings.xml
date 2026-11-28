@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">封鎖內嵌廣告</string>
-    <string name="block_embedded_ads_description">透過第三方代理伺服器載入無廣告的直播，該代理伺服器看得到你的 IP 位址和你觀看的頻道。</string>
+    <string name="block_embedded_ads_description">透過第三方代理或 Twitch 的彈出式播放器播放直播，去除其中內嵌的廣告。</string>
     <string name="block_video_ads">封鎖影片廣告</string>
     <string name="block_video_ads_description">封鎖 Twitch 自行請求的廣告，但直播中的廣告需要「封鎖內嵌廣告」。</string>
     <string name="ignore_ad_events">忽略廣告事件</string>
@@ -44,6 +44,8 @@
     <string name="hide_channel_points_buttons_description">隱藏聊天輸入框旁和橫向聊天室中的頻道點數按鈕。</string>
     <string name="hide_community_highlights">隱藏社群精彩時刻</string>
     <string name="hide_community_highlights_description">隱藏聊天室上方的釘選訊息、熱力列車、投票、預測和其他精彩時刻。</string>
+    <string name="hide_unique_chat_banner">隱藏獨特聊天橫幅</string>
+    <string name="hide_unique_chat_banner_description">隱藏聊天輸入框上方的獨特聊天橫幅。</string>
     <string name="hide_chat_badges">隱藏聊天徽章</string>
     <string name="hide_chat_badges_description">隱藏聊天室中名稱旁的徽章。</string>
     <string name="hide_welcome_message">隱藏歡迎訊息</string>
@@ -56,6 +58,8 @@
     <string name="hide_blocked_messages_description">在你管理的頻道中，移除 Twitch 為已封鎖使用者的訊息顯示的預留位置。</string>
     <string name="shrink_giant_emotes">縮小巨型表情符號</string>
     <string name="shrink_giant_emotes_description">以正常大小顯示用 Bits 放大的表情符號。</string>
+    <string name="third_party_emotes">第三方表情</string>
+    <string name="third_party_emotes_description">在聊天中顯示 7TV、BetterTTV 和 FrankerFaceZ 表情，從這些服務載入。</string>
     <string name="hide_sub_and_gift_notices">隱藏訂閱和贈送通知</string>
     <string name="hide_sub_and_gift_notices_description">隱藏訂閱、續訂和贈送訂閱的聊天行。</string>
     <string name="hide_shared_chat_from_other_channels">隱藏其他頻道的共享聊天</string>
@@ -70,4 +74,12 @@
     <string name="hide_content_classification_label_description">隱藏播放器頂端類似「適合特定觀眾」的標籤。</string>
     <string name="skip_mature_content_warnings">略過成人內容警告</string>
     <string name="skip_mature_content_warnings_description">直接播放標示為適合成人觀眾的實況和影片，不顯示警告畫面。</string>
+    <string name="theme">主題</string>
+    <string name="theme_description">變更淺色和深色背景顏色。</string>
+    <string name="theme_dark_theme_background_color">深色背景顏色</string>
+    <string name="theme_dark_theme_background_color_description">用於取代 Twitch 深色背景的顏色，格式為 #AARRGGBB。</string>
+    <string name="theme_light_theme_background_color">淺色背景顏色</string>
+    <string name="theme_light_theme_background_color_description">用於取代 Twitch 淺色背景的顏色，格式為 #AARRGGBB。</string>
+    <string name="theme_material_you">Material You</string>
+    <string name="theme_material_you_description">以你桌布中的顏色取代背景顏色選項。Twitch 紫色與背景在 Android 12 及更新版本上改變，卡片在 Android 14 及更新版本上改變。</string>
 </resources>

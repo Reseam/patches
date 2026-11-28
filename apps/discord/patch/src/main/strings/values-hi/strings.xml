@@ -88,6 +88,12 @@
     <string name="static_stickers_description">स्टिकर को स्थिर तस्वीर के रूप में दिखाता है।</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_description">लॉक किए गए कस्टम इमोजी को तस्वीर के लिंक के रूप में भेजता है।</string>
+    <string name="default_to_phoenix">डिफ़ॉल्ट रूप से Phoenix</string>
+    <string name="default_to_phoenix_description">एक सेटिंग जोड़ता है जो Discord के React Native क्लाइंट के बजाय उसका नेटिव Phoenix क्लाइंट शुरू करती है। Phoenix लगातार तीन बार शुरू न होने पर Discord फिर भी React Native पर लौट आता है।</string>
+    <string name="grant_phoenix_access">Phoenix एक्सेस दें</string>
+    <string name="grant_phoenix_access_description">उस खाते के लिए Phoenix खोलता है जिसे एक्सेस एक्सपेरिमेंट अन्यथा बाहर रखता।</string>
+    <string name="log_phoenix_bridge">Phoenix ब्रिज लॉग करें</string>
+    <string name="log_phoenix_bridge_description">Phoenix पैच बनाने के लिए, Phoenix के व्यू अपडेट और होस्ट कॉल को logcat में लिखता है।</string>
     <string name="local_themes">लोकल थीम</string>
     <string name="local_themes_description">इस फ़ोन पर Nitro की थीम अनलॉक करता है।</string>
     <string name="premium_app_icons">प्रीमियम ऐप आइकन</string>

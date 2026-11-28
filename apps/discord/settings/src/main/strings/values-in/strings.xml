@@ -16,6 +16,12 @@
     <string name="colored_names_summary">Mewarnai nama dengan warna perannya di sebutan, indikator mengetik, saluran suara, dan daftar anggota.</string>
     <string name="custom_themes">Tema kustom</string>
     <string name="custom_themes_summary">Memungkinkan Anda membuat, mengedit, dan membagikan tema, termasuk tema Reseam.</string>
+    <string name="choose_theme">Pilih tema</string>
+    <string name="choose_theme_summary">Memilih tema yang dipakai kedua klien Discord.</string>
+    <string name="import_theme">Impor tema</string>
+    <string name="import_theme_summary">Menambahkan tema dari file .reseam-theme.json lalu menerapkannya.</string>
+    <string name="default_to_phoenix">Default ke Phoenix</string>
+    <string name="default_to_phoenix_summary">Menjalankan klien Phoenix asli Discord alih-alih yang React Native.</string>
     <string name="delete_without_confirmation">Hapus tanpa konfirmasi</string>
     <string name="developer_menu">Menu developer</string>
     <string name="developer_menu_summary">Menampilkan alat developer Discord di setelan.</string>

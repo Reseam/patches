@@ -16,6 +16,12 @@
     <string name="colored_names_summary">Colorea los nombres con el color de su rol en menciones, al escribir, en canales de voz y en listas de miembros.</string>
     <string name="custom_themes">Temas personalizados</string>
     <string name="custom_themes_summary">Te permite crear, editar y compartir temas, incluido el tema de Reseam.</string>
+    <string name="choose_theme">Elegir tema</string>
+    <string name="choose_theme_summary">Elige el tema que usan ambos clientes de Discord.</string>
+    <string name="import_theme">Importar tema</string>
+    <string name="import_theme_summary">Añade un tema desde un archivo .reseam-theme.json y lo aplica.</string>
+    <string name="default_to_phoenix">Usar Phoenix por defecto</string>
+    <string name="default_to_phoenix_summary">Inicia el cliente nativo Phoenix de Discord en lugar del de React Native.</string>
     <string name="delete_without_confirmation">Eliminar sin confirmar</string>
     <string name="developer_menu">Menú de desarrollador</string>
     <string name="developer_menu_summary">Muestra las herramientas de desarrollador de Discord en los ajustes.</string>

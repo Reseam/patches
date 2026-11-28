@@ -2,11 +2,22 @@
 <resources>
     <string name="block_video_ads">Blokuj reklamy wideo</string>
     <string name="block_embedded_ads">Blokuj osadzone reklamy</string>
-    <string name="block_embedded_ads_summary">Proxy widzi twój adres IP i oglądane kanały.</string>
+    <string name="block_embedded_ads_summary">Dropy mogą się nie liczyć, gdy odtwarzany jest stream bez reklam.</string>
+    <string name="embedded_ads_method">Stream bez reklam</string>
+    <string name="embedded_ads_method_summary">Proxy dostarcza cały stream, a zamiana odtwarza stream z odłączanego odtwarzacza Twitcha podczas przerw reklamowych.</string>
+    <string name="embedded_ads_method_proxy">Proxy</string>
+    <string name="embedded_ads_method_swap">Zamiana</string>
     <string name="embedded_ads_proxy">Proxy bez reklam</string>
+    <string name="embedded_ads_proxy_summary">Proxy widzi twój adres IP i kanały, które oglądasz.</string>
     <string name="embedded_ads_proxy_custom">Własne</string>
     <string name="custom_embedded_ads_proxy">Własne proxy</string>
     <string name="custom_embedded_ads_proxy_summary">Adres proxy zgodnego z Luminous lub TTV LOL, używany, gdy Proxy bez reklam ma wartość Własne.</string>
+    <string name="swap_embedded_ads_client_id">Tożsamość zamiany</string>
+    <string name="swap_embedded_ads_client_id_summary">Aplikacja Twitcha, za którą podaje się zamiana, prosząc Twitcha o kopię streamu. Domyślnie Web. Jeśli przerwy reklamowe przestają być podmieniane, wypróbuj inną aplikację.</string>
+    <string name="swap_embedded_ads_client_id_web">Web</string>
+    <string name="swap_embedded_ads_client_id_tv">TV</string>
+    <string name="swap_embedded_ads_client_id_developer">Deweloper</string>
+    <string name="swap_embedded_ads_client_id_appeals">Appeals</string>
     <string name="ignore_ad_events">Ignoruj zdarzenia reklamowe</string>
     <string name="block_analytics">Blokuj analitykę</string>
     <string name="disable_update_prompts">Wyłącz prośby o aktualizację</string>
@@ -22,6 +33,7 @@
     <string name="hide_bits_buttons">Ukryj przyciski Bits</string>
     <string name="hide_channel_points_buttons">Ukryj przyciski Punktów kanału</string>
     <string name="hide_community_highlights">Ukryj wyróżnienia społeczności</string>
+    <string name="hide_unique_chat_banner">Ukryj baner unikalnego czatu</string>
     <string name="hide_chat_badges">Ukryj odznaki na czacie</string>
     <string name="hide_welcome_message">Ukryj wiadomość powitalną</string>
     <string name="keep_deleted_messages">Zachowuj usunięte wiadomości</string>
@@ -30,6 +42,8 @@
     <string name="keep_chat_after_a_clear">Zachowuj czat po wyczyszczeniu</string>
     <string name="hide_blocked_messages">Ukryj zablokowane wiadomości</string>
     <string name="shrink_giant_emotes">Zmniejszaj gigantyczne emotki</string>
+    <string name="third_party_emotes">Emotki innych firm</string>
+    <string name="third_party_emotes_summary">Usługi emotek widzą twój adres IP i kanały, których czat otwierasz.</string>
     <string name="hide_sub_and_gift_notices">Ukryj powiadomienia o subach i prezentach</string>
     <string name="hide_shared_chat_from_other_channels">Ukryj wspólny czat innych kanałów</string>
     <string name="hide_watch_streaks">Ukryj serie oglądania</string>
@@ -78,6 +92,7 @@
     <string name="section_chat_buttons">Przyciski czatu</string>
     <string name="section_community_highlights">Wyróżnienia społeczności</string>
     <string name="section_chat_messages">Wiadomości czatu</string>
+    <string name="section_emotes">Emotki</string>
     <string name="section_video_ads">Reklamy wideo</string>
     <string name="section_embedded_ads">Reklamy osadzone</string>
     <string name="section_promotions">Promocje</string>

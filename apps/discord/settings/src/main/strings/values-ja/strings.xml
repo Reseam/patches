@@ -16,6 +16,12 @@
     <string name="colored_names_summary">メンション、入力中表示、ボイスチャンネル、メンバーリストで名前をロールの色にします。</string>
     <string name="custom_themes">カスタムテーマ</string>
     <string name="custom_themes_summary">Reseam テーマを含むテーマを作成、編集、共有できます。</string>
+    <string name="choose_theme">テーマを選択</string>
+    <string name="choose_theme_summary">Discord の両方のクライアントが使うテーマを選びます。</string>
+    <string name="import_theme">テーマをインポート</string>
+    <string name="import_theme_summary">.reseam-theme.json ファイルからテーマを追加して適用します。</string>
+    <string name="default_to_phoenix">デフォルトで Phoenix</string>
+    <string name="default_to_phoenix_summary">React Native クライアントではなく Discord のネイティブ Phoenix クライアントを起動します。</string>
     <string name="delete_without_confirmation">確認なしで削除</string>
     <string name="developer_menu">開発者メニュー</string>
     <string name="developer_menu_summary">設定に Discord の開発者ツールを表示します。</string>

@@ -44,6 +44,8 @@
     <string name="hide_media_menu_items_description">隐藏长按照片、GIF 或视频时出现的菜单中所选的选项。</string>
     <string name="phone_layout">大屏幕上使用手机布局</string>
     <string name="phone_layout_description">在平板和展开的折叠屏手机上，导航栏像在手机上一样保持在底部。</string>
+    <string name="glass_navigation_bar">玻璃质感导航栏</string>
+    <string name="glass_navigation_bar_description">显示 X 的半透明玻璃导航栏，X 通常只为部分账号开启该功能。</string>
     <string name="double_tap_seek">双击快进/快退</string>
     <string name="double_tap_seek_description">设置在视频上双击时跳转的时长。</string>
     <string name="customize_navigation_bar">自定义导航栏</string>

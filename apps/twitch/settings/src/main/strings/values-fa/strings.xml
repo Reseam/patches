@@ -2,11 +2,22 @@
 <resources>
     <string name="block_video_ads">مسدود کردن تبلیغات ویدیویی</string>
     <string name="block_embedded_ads">مسدود کردن تبلیغات جاسازی‌شده</string>
-    <string name="block_embedded_ads_summary">پراکسی نشانی IP شما و کانال‌هایی را که تماشا می‌کنید می‌بیند.</string>
+    <string name="block_embedded_ads_summary">ممکن است هنگام پخش استریم بدون تبلیغ، Drops‌ها حساب نشوند.</string>
+    <string name="embedded_ads_method">استریم بدون تبلیغ</string>
+    <string name="embedded_ads_method_summary">پراکسی کل استریم را سرو می‌کند، در حالی که روش جایگزینی در زمان تبلیغات، استریم پخش‌کنندهٔ پاپ‌اوت Twitch را پخش می‌کند.</string>
+    <string name="embedded_ads_method_proxy">پراکسی</string>
+    <string name="embedded_ads_method_swap">جایگزینی</string>
     <string name="embedded_ads_proxy">پراکسی بدون تبلیغ</string>
+    <string name="embedded_ads_proxy_summary">پراکسی نشانی IP شما و کانال‌هایی را که تماشا می‌کنید می‌بیند.</string>
     <string name="embedded_ads_proxy_custom">سفارشی</string>
     <string name="custom_embedded_ads_proxy">پراکسی سفارشی</string>
     <string name="custom_embedded_ads_proxy_summary">نشانی پراکسی سازگار با Luminous یا TTV LOL، برای وقتی که «پراکسی بدون تبلیغ» روی «سفارشی» است.</string>
+    <string name="swap_embedded_ads_client_id">هویت جایگزینی</string>
+    <string name="swap_embedded_ads_client_id_summary">برنامهٔ Twitch که روش جایگزینی هنگام درخواست یک نسخه از استریم از Twitch، خود را به‌جای آن معرفی می‌کند. وب پیش‌فرض است. اگر تبلیغات دیگر جایگزین نشد، برنامهٔ دیگری را امتحان کنید.</string>
+    <string name="swap_embedded_ads_client_id_web">وب</string>
+    <string name="swap_embedded_ads_client_id_tv">تلویزیون</string>
+    <string name="swap_embedded_ads_client_id_developer">توسعه‌دهنده</string>
+    <string name="swap_embedded_ads_client_id_appeals">Appeals</string>
     <string name="ignore_ad_events">نادیده گرفتن رویدادهای تبلیغ</string>
     <string name="block_analytics">مسدود کردن آمارگیری</string>
     <string name="disable_update_prompts">غیرفعال کردن درخواست‌های به‌روزرسانی</string>
@@ -22,6 +33,7 @@
     <string name="hide_bits_buttons">پنهان کردن دکمه‌های Bits</string>
     <string name="hide_channel_points_buttons">پنهان کردن دکمه‌های امتیاز کانال</string>
     <string name="hide_community_highlights">پنهان کردن برجسته‌های جامعه</string>
+    <string name="hide_unique_chat_banner">پنهان کردن بنر چت یکتا</string>
     <string name="hide_chat_badges">پنهان کردن نشان‌های چت</string>
     <string name="hide_welcome_message">پنهان کردن پیام خوشامد</string>
     <string name="keep_deleted_messages">نگه داشتن پیام‌های حذف‌شده</string>
@@ -30,6 +42,8 @@
     <string name="keep_chat_after_a_clear">نگه داشتن چت پس از پاک شدن</string>
     <string name="hide_blocked_messages">پنهان کردن پیام‌های مسدودشده</string>
     <string name="shrink_giant_emotes">کوچک کردن شکلک‌های غول‌پیکر</string>
+    <string name="third_party_emotes">ایموت‌های شخص‌ثالث</string>
+    <string name="third_party_emotes_summary">سرویس‌های ایموت نشانی IP شما و کانال‌هایی را که چت‌شان را باز می‌کنید می‌بینند.</string>
     <string name="hide_sub_and_gift_notices">پنهان کردن اعلان‌های اشتراک و هدیه</string>
     <string name="hide_shared_chat_from_other_channels">پنهان کردن چت مشترک کانال‌های دیگر</string>
     <string name="hide_watch_streaks">پنهان کردن رکوردهای تماشای پیاپی</string>
@@ -78,6 +92,7 @@
     <string name="section_chat_buttons">دکمه‌های چت</string>
     <string name="section_community_highlights">برجسته‌های جامعه</string>
     <string name="section_chat_messages">پیام‌های چت</string>
+    <string name="section_emotes">ایموت‌ها</string>
     <string name="section_video_ads">تبلیغات ویدیویی</string>
     <string name="section_embedded_ads">تبلیغات جاسازی‌شده</string>
     <string name="section_promotions">تبلیغات ویژه</string>

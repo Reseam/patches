@@ -16,6 +16,12 @@
     <string name="colored_names_summary">मेंशन, टाइपिंग, वॉइस चैनल और सदस्य सूची में नामों को उनके रोल के रंग में दिखाता है।</string>
     <string name="custom_themes">कस्टम थीम</string>
     <string name="custom_themes_summary">थीम बनाने, बदलने और शेयर करने देता है, जिनमें Reseam थीम भी शामिल है।</string>
+    <string name="choose_theme">थीम चुनें</string>
+    <string name="choose_theme_summary">वह थीम चुनता है जिसे Discord के दोनों क्लाइंट इस्तेमाल करते हैं।</string>
+    <string name="import_theme">थीम इंपोर्ट करें</string>
+    <string name="import_theme_summary">.reseam-theme.json फ़ाइल से थीम जोड़ता है और लागू करता है।</string>
+    <string name="default_to_phoenix">डिफ़ॉल्ट रूप से Phoenix</string>
+    <string name="default_to_phoenix_summary">Discord के React Native क्लाइंट के बजाय उसका नेटिव Phoenix क्लाइंट शुरू करता है।</string>
     <string name="delete_without_confirmation">बिना पुष्टि के हटाएँ</string>
     <string name="developer_menu">डेवलपर मेन्यू</string>
     <string name="developer_menu_summary">सेटिंग में Discord के डेवलपर टूल दिखाता है।</string>

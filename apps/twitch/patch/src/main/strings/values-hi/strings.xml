@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">स्ट्रीम में जुड़े विज्ञापन ब्लॉक करें</string>
-    <string name="block_embedded_ads_description">लाइव स्ट्रीम बिना विज्ञापन के किसी तीसरे पक्ष के प्रॉक्सी से लोड करता है, जिसे आपका IP पता और आपके देखे गए चैनल दिखते हैं।</string>
+    <string name="block_embedded_ads_description">लाइव स्ट्रीम को उनके भीतर के विज्ञापनों के बिना चलाता है, किसी थर्ड-पार्टी प्रॉक्सी से या Twitch के पॉपआउट प्लेयर से।</string>
     <string name="block_video_ads">वीडियो विज्ञापन ब्लॉक करें</string>
     <string name="block_video_ads_description">वे विज्ञापन ब्लॉक करता है जिन्हें Twitch ख़ुद माँगता है, लेकिन लाइव स्ट्रीम के अंदर के विज्ञापनों के लिए \"स्ट्रीम में जुड़े विज्ञापन ब्लॉक करें\" चाहिए।</string>
     <string name="ignore_ad_events">विज्ञापन इवेंट अनदेखा करें</string>
@@ -44,6 +44,8 @@
     <string name="hide_channel_points_buttons_description">चैट फ़ील्ड के पास और लैंडस्केप चैट में चैनल पॉइंट बटन छिपाता है।</string>
     <string name="hide_community_highlights">कम्युनिटी हाइलाइट छिपाएँ</string>
     <string name="hide_community_highlights_description">चैट के ऊपर पिन किए मैसेज, हाइप ट्रेन, पोल, प्रेडिक्शन और दूसरे हाइलाइट छिपाता है।</string>
+    <string name="hide_unique_chat_banner">यूनीक चैट बैनर छिपाएँ</string>
+    <string name="hide_unique_chat_banner_description">चैट फ़ील्ड के ऊपर दिखने वाला यूनीक चैट बैनर छिपाता है।</string>
     <string name="hide_chat_badges">चैट बैज छिपाएँ</string>
     <string name="hide_chat_badges_description">चैट में नामों के पास के बैज छिपाता है।</string>
     <string name="hide_welcome_message">वेलकम मैसेज छिपाएँ</string>
@@ -56,6 +58,8 @@
     <string name="hide_blocked_messages_description">आपके मॉडरेट किए चैनलों में, ब्लॉक किए गए यूज़र के मैसेज की जगह Twitch का दिखाया प्लेसहोल्डर हटाता है।</string>
     <string name="shrink_giant_emotes">बहुत बड़े इमोट छोटे करें</string>
     <string name="shrink_giant_emotes_description">Bits से बड़े किए इमोट सामान्य साइज़ में दिखाता है।</string>
+    <string name="third_party_emotes">थर्ड-पार्टी इमोट</string>
+    <string name="third_party_emotes_description">चैट में 7TV, BetterTTV और FrankerFaceZ इमोट दिखाता है, जो उन्हीं सेवाओं से लोड होते हैं।</string>
     <string name="hide_sub_and_gift_notices">सब और गिफ़्ट की सूचनाएँ छिपाएँ</string>
     <string name="hide_sub_and_gift_notices_description">सब, रीसब और गिफ़्ट सब की चैट लाइनें छिपाता है।</string>
     <string name="hide_shared_chat_from_other_channels">दूसरे चैनलों की शेयर्ड चैट छिपाएँ</string>
@@ -70,4 +74,12 @@
     <string name="hide_content_classification_label_description">प्लेयर के ऊपर Intended for certain audiences जैसे लेबल छिपाता है।</string>
     <string name="skip_mature_content_warnings">वयस्क कंटेंट की चेतावनियाँ छोड़ें</string>
     <string name="skip_mature_content_warnings_description">वयस्क दर्शकों के लिए चिह्नित स्ट्रीम और वीडियो चेतावनी स्क्रीन के बिना शुरू करता है।</string>
+    <string name="theme">थीम</string>
+    <string name="theme_description">लाइट और डार्क बैकग्राउंड के रंग बदलता है।</string>
+    <string name="theme_dark_theme_background_color">डार्क बैकग्राउंड का रंग</string>
+    <string name="theme_dark_theme_background_color_description">वह रंग जो Twitch की डार्क बैकग्राउंड की जगह लेता है, #AARRGGBB के रूप में।</string>
+    <string name="theme_light_theme_background_color">लाइट बैकग्राउंड का रंग</string>
+    <string name="theme_light_theme_background_color_description">वह रंग जो Twitch की लाइट बैकग्राउंड की जगह लेता है, #AARRGGBB के रूप में।</string>
+    <string name="theme_material_you">Material You</string>
+    <string name="theme_material_you_description">बैकग्राउंड रंग विकल्पों के बजाय आपके वॉलपेपर के रंगों का उपयोग करता है। Twitch का बैंगनी और बैकग्राउंड Android 12 व उसके बाद बदलते हैं, और कार्ड Android 14 व उसके बाद।</string>
 </resources>

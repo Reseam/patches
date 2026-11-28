@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">Blokuj osadzone reklamy</string>
-    <string name="block_embedded_ads_description">Wczytuje transmisje na żywo bez reklam przez zewnętrzne proxy, które widzi twój adres IP i oglądane kanały.</string>
+    <string name="block_embedded_ads_description">Odtwarza transmisje na żywo bez zawartych w nich reklam, przez zewnętrzny serwer proxy lub odłączany odtwarzacz Twitcha.</string>
     <string name="block_video_ads">Blokuj reklamy wideo</string>
     <string name="block_video_ads_description">Blokuje reklamy, o które Twitch prosi sam, ale reklamy wewnątrz transmisji na żywo wymagają opcji Blokuj osadzone reklamy.</string>
     <string name="ignore_ad_events">Ignoruj zdarzenia reklamowe</string>
@@ -44,6 +44,8 @@
     <string name="hide_channel_points_buttons_description">Ukrywa przycisk Punktów kanału obok pola czatu i w czacie w poziomie.</string>
     <string name="hide_community_highlights">Ukryj wyróżnienia społeczności</string>
     <string name="hide_community_highlights_description">Ukrywa przypięte wiadomości, Hype Train, ankiety, prognozy i inne wyróżnienia nad czatem.</string>
+    <string name="hide_unique_chat_banner">Ukryj baner unikalnego czatu</string>
+    <string name="hide_unique_chat_banner_description">Ukrywa baner unikalnego czatu nad polem czatu.</string>
     <string name="hide_chat_badges">Ukryj odznaki na czacie</string>
     <string name="hide_chat_badges_description">Ukrywa odznaki obok nazw na czacie.</string>
     <string name="hide_welcome_message">Ukryj wiadomość powitalną</string>
@@ -56,6 +58,8 @@
     <string name="hide_blocked_messages_description">Na kanałach, które moderujesz, usuwa symbol zastępczy, który Twitch pokazuje zamiast wiadomości zablokowanego użytkownika.</string>
     <string name="shrink_giant_emotes">Zmniejszaj gigantyczne emotki</string>
     <string name="shrink_giant_emotes_description">Pokazuje w normalnym rozmiarze emotki powiększone za Bits.</string>
+    <string name="third_party_emotes">Emotki innych firm</string>
+    <string name="third_party_emotes_description">Pokazuje na czacie emotki 7TV, BetterTTV i FrankerFaceZ, wczytane z tych usług.</string>
     <string name="hide_sub_and_gift_notices">Ukryj powiadomienia o subach i prezentach</string>
     <string name="hide_sub_and_gift_notices_description">Ukrywa wiersze czatu o subach, przedłużeniach i podarowanych subach.</string>
     <string name="hide_shared_chat_from_other_channels">Ukryj wspólny czat innych kanałów</string>
@@ -70,4 +74,12 @@
     <string name="hide_content_classification_label_description">Ukrywa etykiety takie jak Przeznaczone dla określonych odbiorców u góry odtwarzacza.</string>
     <string name="skip_mature_content_warnings">Pomijaj ostrzeżenia o treściach dla dorosłych</string>
     <string name="skip_mature_content_warnings_description">Uruchamia bez ekranu ostrzeżenia transmisje i filmy oznaczone jako przeznaczone dla dorosłych.</string>
+    <string name="theme">Motyw</string>
+    <string name="theme_description">Zmienia jasny i ciemny kolor tła.</string>
+    <string name="theme_dark_theme_background_color">Ciemny kolor tła</string>
+    <string name="theme_dark_theme_background_color_description">Kolor zastępujący ciemne tło Twitcha, w formacie #AARRGGBB.</string>
+    <string name="theme_light_theme_background_color">Jasny kolor tła</string>
+    <string name="theme_light_theme_background_color_description">Kolor zastępujący jasne tło Twitcha, w formacie #AARRGGBB.</string>
+    <string name="theme_material_you">Material You</string>
+    <string name="theme_material_you_description">Używa kolorów z twojej tapety zamiast opcji koloru tła. Fiolet Twitcha i tła zmieniają się na Androidzie 12 i nowszym, a karty na Androidzie 14 i nowszym.</string>
 </resources>

@@ -88,6 +88,12 @@
     <string name="static_stickers_description">Pokazuje naklejki jako nieruchome obrazy.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_description">Wysyła zablokowane własne emoji jako linki do obrazów.</string>
+    <string name="default_to_phoenix">Domyślnie Phoenix</string>
+    <string name="default_to_phoenix_description">Dodaje opcję, która uruchamia natywnego klienta Phoenix w Discordzie zamiast klienta React Native. Discord i tak wraca do React Native, gdy Phoenix nie uruchomi się trzy razy z rzędu.</string>
+    <string name="grant_phoenix_access">Przyznaj dostęp do Phoenix</string>
+    <string name="grant_phoenix_access_description">Otwiera Phoenix dla konta, które eksperyment dostępu w innym razie by wykluczył.</string>
+    <string name="log_phoenix_bridge">Rejestruj mostek Phoenix</string>
+    <string name="log_phoenix_bridge_description">Zapisuje aktualizacje widoków i wywołania hosta Phoenix do logcat, na potrzeby tworzenia łatek Phoenix.</string>
     <string name="local_themes">Lokalne motywy</string>
     <string name="local_themes_description">Odblokowuje motywy Nitro na tym telefonie.</string>
     <string name="premium_app_icons">Ikony aplikacji Premium</string>

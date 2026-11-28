@@ -140,6 +140,8 @@
     <string name="hide_media_menu_grok_summary">„Bild mit Grok bearbeiten“ und „Video mit Grok erstellen“.</string>
     <string name="phone_layout">Smartphone-Layout auf großen Bildschirmen</string>
     <string name="phone_layout_summary">Behält die Navigationsleiste auf Tablets und aufgeklappten Smartphones unten.</string>
+    <string name="glass_navigation_bar">Glas-Navigationsleiste</string>
+    <string name="glass_navigation_bar_summary">Zeigt die durchscheinende Glas-Navigationsleiste von X.</string>
     <string name="double_tap_seek">Sprungweite beim Doppeltippen</string>
     <string name="double_tap_seek_summary">Wie weit Doppeltippen in einem Video springt.</string>
     <string name="double_tap_seek_3">3 Sekunden</string>

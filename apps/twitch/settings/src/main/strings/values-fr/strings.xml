@@ -2,11 +2,22 @@
 <resources>
     <string name="block_video_ads">Bloquer les publicités vidéo</string>
     <string name="block_embedded_ads">Bloquer les publicités intégrées</string>
-    <string name="block_embedded_ads_summary">Le proxy voit votre adresse IP et les chaînes que vous regardez.</string>
+    <string name="block_embedded_ads_summary">Les drops peuvent ne pas compter pendant la lecture d\'un direct sans publicité.</string>
+    <string name="embedded_ads_method">Direct sans publicité</string>
+    <string name="embedded_ads_method_summary">Un proxy diffuse l\'intégralité du direct, tandis qu\'un basculement lit le direct du lecteur détaché de Twitch pendant les coupures publicitaires.</string>
+    <string name="embedded_ads_method_proxy">Proxy</string>
+    <string name="embedded_ads_method_swap">Basculement</string>
     <string name="embedded_ads_proxy">Proxy sans publicité</string>
+    <string name="embedded_ads_proxy_summary">Le proxy voit votre adresse IP et les chaînes que vous regardez.</string>
     <string name="embedded_ads_proxy_custom">Personnalisé</string>
     <string name="custom_embedded_ads_proxy">Proxy personnalisé</string>
     <string name="custom_embedded_ads_proxy_summary">L’adresse d’un proxy compatible Luminous ou TTV LOL, utilisée quand « Proxy sans publicité » est sur Personnalisé.</string>
+    <string name="swap_embedded_ads_client_id">Identité du basculement</string>
+    <string name="swap_embedded_ads_client_id_summary">L\'app Twitch dont le basculement prend l\'identité lorsqu\'il demande à Twitch une copie du direct. Web est la valeur par défaut. Essayez une autre app si les coupures publicitaires ne sont plus remplacées.</string>
+    <string name="swap_embedded_ads_client_id_web">Web</string>
+    <string name="swap_embedded_ads_client_id_tv">TV</string>
+    <string name="swap_embedded_ads_client_id_developer">Développeur</string>
+    <string name="swap_embedded_ads_client_id_appeals">Appeals</string>
     <string name="ignore_ad_events">Ignorer les événements publicitaires</string>
     <string name="block_analytics">Bloquer les statistiques</string>
     <string name="disable_update_prompts">Désactiver les invites de mise à jour</string>
@@ -22,6 +33,7 @@
     <string name="hide_bits_buttons">Masquer les boutons Bits</string>
     <string name="hide_channel_points_buttons">Masquer les boutons de points de chaîne</string>
     <string name="hide_community_highlights">Masquer les temps forts de la communauté</string>
+    <string name="hide_unique_chat_banner">Masquer la bannière de chat unique</string>
     <string name="hide_chat_badges">Masquer les badges du chat</string>
     <string name="hide_welcome_message">Masquer le message de bienvenue</string>
     <string name="keep_deleted_messages">Garder les messages supprimés</string>
@@ -30,6 +42,8 @@
     <string name="keep_chat_after_a_clear">Garder le chat après un effacement</string>
     <string name="hide_blocked_messages">Masquer les messages bloqués</string>
     <string name="shrink_giant_emotes">Réduire les emotes géantes</string>
+    <string name="third_party_emotes">Emotes tierces</string>
+    <string name="third_party_emotes_summary">Les services d\'emotes voient votre adresse IP et les chaînes dont vous ouvrez le chat.</string>
     <string name="hide_sub_and_gift_notices">Masquer les annonces d’abonnements et de cadeaux</string>
     <string name="hide_shared_chat_from_other_channels">Masquer le chat partagé des autres chaînes</string>
     <string name="hide_watch_streaks">Masquer les séries de visionnage</string>
@@ -78,6 +92,7 @@
     <string name="section_chat_buttons">Boutons du chat</string>
     <string name="section_community_highlights">Temps forts de la communauté</string>
     <string name="section_chat_messages">Messages du chat</string>
+    <string name="section_emotes">Emotes</string>
     <string name="section_video_ads">Publicités vidéo</string>
     <string name="section_embedded_ads">Publicités intégrées</string>
     <string name="section_promotions">Promotions</string>

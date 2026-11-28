@@ -142,6 +142,8 @@
     <string name="hide_media_menu_grok_summary">«Изменить изображение с Grok» и «Создать видео с Grok».</string>
     <string name="phone_layout">Телефонный макет на больших экранах</string>
     <string name="phone_layout_summary">Оставляет панель навигации внизу на планшетах и разложенных телефонах.</string>
+    <string name="glass_navigation_bar">Стеклянная панель навигации</string>
+    <string name="glass_navigation_bar_summary">Показывает полупрозрачную стеклянную панель навигации X.</string>
     <string name="double_tap_seek">Перемотка двойным касанием</string>
     <string name="double_tap_seek_summary">На сколько перематывает двойное касание в видео.</string>
     <string name="double_tap_seek_3">3 секунды</string>

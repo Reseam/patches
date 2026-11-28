@@ -16,6 +16,12 @@
     <string name="colored_names_summary">Bahsetmelerde, yazıyor göstergesinde, ses kanallarında ve üye listelerinde adları rol rengiyle gösterir.</string>
     <string name="custom_themes">Özel temalar</string>
     <string name="custom_themes_summary">Reseam teması dahil temaları oluşturmanızı, düzenlemenizi ve paylaşmanızı sağlar.</string>
+    <string name="choose_theme">Tema seç</string>
+    <string name="choose_theme_summary">Her iki Discord istemcisinin kullandığı temayı seçer.</string>
+    <string name="import_theme">Tema içe aktar</string>
+    <string name="import_theme_summary">Bir .reseam-theme.json dosyasından tema ekler ve uygular.</string>
+    <string name="default_to_phoenix">Varsayılan olarak Phoenix</string>
+    <string name="default_to_phoenix_summary">Discord\'un React Native istemcisi yerine yerel Phoenix istemcisini başlatır.</string>
     <string name="delete_without_confirmation">Onay olmadan sil</string>
     <string name="developer_menu">Geliştirici menüsü</string>
     <string name="developer_menu_summary">Discord\'un geliştirici araçlarını ayarlarda gösterir.</string>

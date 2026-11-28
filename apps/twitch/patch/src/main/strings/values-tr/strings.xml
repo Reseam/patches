@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">Gömülü reklamları engelle</string>
-    <string name="block_embedded_ads_description">Canlı yayınları reklamsız olarak, IP adresinizi ve izlediğiniz kanalları gören üçüncü taraf bir proxy üzerinden yükler.</string>
+    <string name="block_embedded_ads_description">Canlı yayınları içindeki reklamlar olmadan oynatır; üçüncü taraf bir proxy veya Twitch\'in açılır oynatıcısı üzerinden.</string>
     <string name="block_video_ads">Video reklamlarını engelle</string>
     <string name="block_video_ads_description">Twitch\'in kendisinin istediği reklamları engeller, ancak canlı yayınların içindeki reklamlar için Gömülü reklamları engelle gerekir.</string>
     <string name="ignore_ad_events">Reklam olaylarını yok say</string>
@@ -44,6 +44,8 @@
     <string name="hide_channel_points_buttons_description">Sohbet alanının yanındaki ve yatay sohbetteki Kanal Puanları düğmesini gizler.</string>
     <string name="hide_community_highlights">Topluluk öne çıkanlarını gizle</string>
     <string name="hide_community_highlights_description">Sohbetin üstündeki sabitlenmiş mesajları, Hype Train\'leri, anketleri, tahminleri ve diğer öne çıkanları gizler.</string>
+    <string name="hide_unique_chat_banner">Benzersiz sohbet başlığını gizle</string>
+    <string name="hide_unique_chat_banner_description">Sohbet alanının üstündeki benzersiz sohbet başlığını gizler.</string>
     <string name="hide_chat_badges">Sohbet rozetlerini gizle</string>
     <string name="hide_chat_badges_description">Sohbette isimlerin yanındaki rozetleri gizler.</string>
     <string name="hide_welcome_message">Hoş geldin mesajını gizle</string>
@@ -56,6 +58,8 @@
     <string name="hide_blocked_messages_description">Moderatörü olduğun kanallarda, Twitch\'in engellenen kullanıcının mesajı yerine gösterdiği yer tutucuyu kaldırır.</string>
     <string name="shrink_giant_emotes">Dev ifadeleri küçült</string>
     <string name="shrink_giant_emotes_description">Bits ile devleştirilen ifadeleri normal boyutta gösterir.</string>
+    <string name="third_party_emotes">Üçüncü taraf emoteları</string>
+    <string name="third_party_emotes_description">7TV, BetterTTV ve FrankerFaceZ emotelarını, bu hizmetlerden yüklenerek sohbette gösterir.</string>
     <string name="hide_sub_and_gift_notices">Abonelik ve hediye bildirimlerini gizle</string>
     <string name="hide_sub_and_gift_notices_description">Abonelik, yeniden abonelik ve hediye abonelik sohbet satırlarını gizler.</string>
     <string name="hide_shared_chat_from_other_channels">Diğer kanallardan paylaşılan sohbeti gizle</string>
@@ -70,4 +74,12 @@
     <string name="hide_content_classification_label_description">Oynatıcının üstündeki Belirli kitleler için tasarlanmıştır gibi etiketleri gizler.</string>
     <string name="skip_mature_content_warnings">Yetişkin içerik uyarılarını atla</string>
     <string name="skip_mature_content_warnings_description">Yetişkin izleyiciler için işaretlenen yayınları ve videoları uyarı ekranı olmadan başlatır.</string>
+    <string name="theme">Tema</string>
+    <string name="theme_description">Açık ve koyu arka plan renklerini değiştirir.</string>
+    <string name="theme_dark_theme_background_color">Koyu arka plan rengi</string>
+    <string name="theme_dark_theme_background_color_description">Twitch\'in koyu arka planının yerini alan renk, #AARRGGBB biçiminde.</string>
+    <string name="theme_light_theme_background_color">Açık arka plan rengi</string>
+    <string name="theme_light_theme_background_color_description">Twitch\'in açık arka planının yerini alan renk, #AARRGGBB biçiminde.</string>
+    <string name="theme_material_you">Material You</string>
+    <string name="theme_material_you_description">Arka plan rengi seçenekleri yerine duvar kâğıdınızdaki renkleri kullanır. Twitch moru ve arka planlar Android 12 ve sonrasında, kartlar Android 14 ve sonrasında değişir.</string>
 </resources>

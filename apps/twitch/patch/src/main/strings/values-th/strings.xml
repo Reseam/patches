@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">บล็อกโฆษณาที่ฝังไว้</string>
-    <string name="block_embedded_ads_description">โหลดไลฟ์สตรีมที่ไม่มีโฆษณาผ่านพร็อกซีของบุคคลที่สาม ซึ่งจะเห็นที่อยู่ IP ของคุณและช่องที่คุณดู</string>
+    <string name="block_embedded_ads_description">เล่นสตรีมสดโดยไม่มีโฆษณาที่แทรกอยู่ ผ่านพร็อกซีของบุคคลที่สามหรือเครื่องเล่นแบบป็อปเอาต์ของ Twitch</string>
     <string name="block_video_ads">บล็อกโฆษณาวิดีโอ</string>
     <string name="block_video_ads_description">บล็อกโฆษณาที่ Twitch ขอเอง แต่โฆษณาภายในไลฟ์สตรีมต้องใช้ \"บล็อกโฆษณาที่ฝังไว้\"</string>
     <string name="ignore_ad_events">ไม่สนใจเหตุการณ์โฆษณา</string>
@@ -44,6 +44,8 @@
     <string name="hide_channel_points_buttons_description">ซ่อนปุ่มแต้มช่องข้างช่องแชทและในแชทแนวนอน</string>
     <string name="hide_community_highlights">ซ่อนไฮไลต์ของชุมชน</string>
     <string name="hide_community_highlights_description">ซ่อนข้อความที่ปักหมุด Hype Train โพล การทาย และไฮไลต์อื่นๆ เหนือแชท</string>
+    <string name="hide_unique_chat_banner">ซ่อนแบนเนอร์แชตเฉพาะ</string>
+    <string name="hide_unique_chat_banner_description">ซ่อนแบนเนอร์แชตเฉพาะที่อยู่เหนือช่องแชต</string>
     <string name="hide_chat_badges">ซ่อนป้ายในแชท</string>
     <string name="hide_chat_badges_description">ซ่อนป้ายข้างชื่อในแชท</string>
     <string name="hide_welcome_message">ซ่อนข้อความต้อนรับ</string>
@@ -56,6 +58,8 @@
     <string name="hide_blocked_messages_description">ในช่องที่คุณดูแล จะลบตัวยึดตำแหน่งที่ Twitch แสดงแทนข้อความของผู้ใช้ที่ถูกบล็อก</string>
     <string name="shrink_giant_emotes">ย่ออีโมตยักษ์</string>
     <string name="shrink_giant_emotes_description">แสดงอีโมตที่ขยายด้วย Bits ในขนาดปกติ</string>
+    <string name="third_party_emotes">อีโมตจากบุคคลที่สาม</string>
+    <string name="third_party_emotes_description">แสดงอีโมตของ 7TV, BetterTTV และ FrankerFaceZ ในแชต โดยโหลดจากบริการเหล่านั้น</string>
     <string name="hide_sub_and_gift_notices">ซ่อนประกาศการสมัครสมาชิกและของขวัญ</string>
     <string name="hide_sub_and_gift_notices_description">ซ่อนบรรทัดแชทเกี่ยวกับการสมัครสมาชิก การต่ออายุ และการมอบการสมัครสมาชิก</string>
     <string name="hide_shared_chat_from_other_channels">ซ่อนแชทที่แชร์จากช่องอื่น</string>
@@ -70,4 +74,12 @@
     <string name="hide_content_classification_label_description">ซ่อนป้ายอย่าง สำหรับผู้ชมบางกลุ่ม ที่ด้านบนของเครื่องเล่น</string>
     <string name="skip_mature_content_warnings">ข้ามคำเตือนเนื้อหาสำหรับผู้ใหญ่</string>
     <string name="skip_mature_content_warnings_description">เริ่มสตรีมและวิดีโอที่ระบุว่าสำหรับผู้ใหญ่โดยไม่มีหน้าจอคำเตือน</string>
+    <string name="theme">ธีม</string>
+    <string name="theme_description">เปลี่ยนสีพื้นหลังแบบสว่างและแบบมืด</string>
+    <string name="theme_dark_theme_background_color">สีพื้นหลังแบบมืด</string>
+    <string name="theme_dark_theme_background_color_description">สีที่ใช้แทนพื้นหลังมืดของ Twitch ในรูปแบบ #AARRGGBB</string>
+    <string name="theme_light_theme_background_color">สีพื้นหลังแบบสว่าง</string>
+    <string name="theme_light_theme_background_color_description">สีที่ใช้แทนพื้นหลังสว่างของ Twitch ในรูปแบบ #AARRGGBB</string>
+    <string name="theme_material_you">Material You</string>
+    <string name="theme_material_you_description">ใช้สีจากวอลเปเปอร์ของคุณแทนตัวเลือกสีพื้นหลัง สีม่วงของ Twitch และพื้นหลังจะเปลี่ยนบน Android 12 ขึ้นไป ส่วนการ์ดบน Android 14 ขึ้นไป</string>
 </resources>

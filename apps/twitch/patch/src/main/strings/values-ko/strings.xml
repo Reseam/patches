@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">삽입 광고 차단</string>
-    <string name="block_embedded_ads_description">광고 없는 라이브 방송을 서드파티 프록시를 통해 불러옵니다. 프록시는 내 IP 주소와 시청하는 채널을 볼 수 있습니다.</string>
+    <string name="block_embedded_ads_description">방송 안에 들어 있는 광고 없이 라이브 방송을 재생합니다. 서드파티 프록시나 Twitch 팝아웃 플레이어를 이용합니다.</string>
     <string name="block_video_ads">동영상 광고 차단</string>
     <string name="block_video_ads_description">Twitch가 직접 요청하는 광고를 차단하지만, 라이브 방송에 포함된 광고는 \'삽입 광고 차단\'이 필요합니다.</string>
     <string name="ignore_ad_events">광고 이벤트 무시</string>
@@ -44,6 +44,8 @@
     <string name="hide_channel_points_buttons_description">채팅 입력란 옆과 가로 채팅의 채널 포인트 버튼을 숨깁니다.</string>
     <string name="hide_community_highlights">커뮤니티 하이라이트 숨기기</string>
     <string name="hide_community_highlights_description">채팅 위의 고정 메시지, 하이프 트레인, 투표, 예측 및 기타 하이라이트를 숨깁니다.</string>
+    <string name="hide_unique_chat_banner">고유 채팅 배너 숨기기</string>
+    <string name="hide_unique_chat_banner_description">채팅 입력란 위의 고유 채팅 배너를 숨깁니다.</string>
     <string name="hide_chat_badges">채팅 배지 숨기기</string>
     <string name="hide_chat_badges_description">채팅에서 이름 옆의 배지를 숨깁니다.</string>
     <string name="hide_welcome_message">환영 메시지 숨기기</string>
@@ -56,6 +58,8 @@
     <string name="hide_blocked_messages_description">내가 관리하는 채널에서 차단된 사용자의 메시지 대신 Twitch가 표시하는 자리 표시자를 제거합니다.</string>
     <string name="shrink_giant_emotes">거대한 이모티콘 축소</string>
     <string name="shrink_giant_emotes_description">Bits로 커진 이모티콘을 원래 크기로 표시합니다.</string>
+    <string name="third_party_emotes">서드파티 이모트</string>
+    <string name="third_party_emotes_description">7TV, BetterTTV, FrankerFaceZ 이모트를 해당 서비스에서 불러와 채팅에 표시합니다.</string>
     <string name="hide_sub_and_gift_notices">구독 및 선물 알림 숨기기</string>
     <string name="hide_sub_and_gift_notices_description">구독, 재구독, 구독 선물에 대한 채팅 줄을 숨깁니다.</string>
     <string name="hide_shared_chat_from_other_channels">다른 채널의 공유 채팅 숨기기</string>
@@ -70,4 +74,12 @@
     <string name="hide_content_classification_label_description">플레이어 상단의 \'특정 시청자 대상\' 같은 라벨을 숨깁니다.</string>
     <string name="skip_mature_content_warnings">성인용 콘텐츠 경고 건너뛰기</string>
     <string name="skip_mature_content_warnings_description">성인용으로 표시된 방송과 동영상을 경고 화면 없이 시작합니다.</string>
+    <string name="theme">테마</string>
+    <string name="theme_description">밝은 배경 색상과 어두운 배경 색상을 변경합니다.</string>
+    <string name="theme_dark_theme_background_color">어두운 배경 색상</string>
+    <string name="theme_dark_theme_background_color_description">Twitch의 어두운 배경을 대체하는 색상입니다(#AARRGGBB 형식).</string>
+    <string name="theme_light_theme_background_color">밝은 배경 색상</string>
+    <string name="theme_light_theme_background_color_description">Twitch의 밝은 배경을 대체하는 색상입니다(#AARRGGBB 형식).</string>
+    <string name="theme_material_you">Material You</string>
+    <string name="theme_material_you_description">배경색 옵션 대신 배경화면의 색상을 사용합니다. Twitch 보라색과 배경은 Android 12 이상에서, 카드는 Android 14 이상에서 바뀝니다.</string>
 </resources>

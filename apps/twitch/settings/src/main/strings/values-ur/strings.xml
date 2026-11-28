@@ -2,11 +2,22 @@
 <resources>
     <string name="block_video_ads">ویڈیو اشتہارات بلاک کریں</string>
     <string name="block_embedded_ads">ایمبیڈڈ اشتہارات بلاک کریں</string>
-    <string name="block_embedded_ads_summary">پراکسی آپ کا IP پتہ اور آپ کے دیکھے جانے والے چینلز دیکھتی ہے۔</string>
+    <string name="block_embedded_ads_summary">اشتہار سے پاک اسٹریم چلنے کے دوران Drops شمار نہ ہوں، ایسا ممکن ہے۔</string>
+    <string name="embedded_ads_method">اشتہار سے پاک اسٹریم</string>
+    <string name="embedded_ads_method_summary">پراکسی پوری اسٹریم فراہم کرتی ہے، جبکہ سویپ اشتہار وقفوں کے دوران Twitch کے پاپ آؤٹ پلیئر کی اسٹریم چلاتا ہے۔</string>
+    <string name="embedded_ads_method_proxy">پراکسی</string>
+    <string name="embedded_ads_method_swap">سویپ</string>
     <string name="embedded_ads_proxy">اشتہار سے پاک پراکسی</string>
+    <string name="embedded_ads_proxy_summary">پراکسی آپ کا IP پتہ اور آپ کے دیکھے جانے والے چینلز دیکھتا ہے۔</string>
     <string name="embedded_ads_proxy_custom">حسب ضرورت</string>
     <string name="custom_embedded_ads_proxy">حسب ضرورت پراکسی</string>
     <string name="custom_embedded_ads_proxy_summary">Luminous یا TTV LOL سے مطابقت رکھنے والی پراکسی کا پتہ، جو “اشتہار سے پاک پراکسی” کے “حسب ضرورت” ہونے پر استعمال ہوتا ہے۔</string>
+    <string name="swap_embedded_ads_client_id">سویپ شناخت</string>
+    <string name="swap_embedded_ads_client_id_summary">وہ Twitch ایپ جس کی شناخت سویپ تب ظاہر کرتا ہے جب وہ Twitch سے اسٹریم کی نقل مانگتا ہے۔ Web ڈیفالٹ ہے۔ اگر اشتہار وقفوں کا تبادلہ رک جائے تو کوئی اور ایپ آزمائیں۔</string>
+    <string name="swap_embedded_ads_client_id_web">ویب</string>
+    <string name="swap_embedded_ads_client_id_tv">ٹی وی</string>
+    <string name="swap_embedded_ads_client_id_developer">ڈویلپر</string>
+    <string name="swap_embedded_ads_client_id_appeals">Appeals</string>
     <string name="ignore_ad_events">اشتہاری ایونٹس نظر انداز کریں</string>
     <string name="block_analytics">اینالیٹکس بلاک کریں</string>
     <string name="disable_update_prompts">اپ ڈیٹ پرامپٹس غیر فعال کریں</string>
@@ -22,6 +33,7 @@
     <string name="hide_bits_buttons">Bits بٹن چھپائیں</string>
     <string name="hide_channel_points_buttons">چینل پوائنٹس کے بٹن چھپائیں</string>
     <string name="hide_community_highlights">کمیونٹی کی جھلکیاں چھپائیں</string>
+    <string name="hide_unique_chat_banner">یونیک چیٹ بینر چھپائیں</string>
     <string name="hide_chat_badges">چیٹ بیجز چھپائیں</string>
     <string name="hide_welcome_message">خوش آمدید پیغام چھپائیں</string>
     <string name="keep_deleted_messages">حذف شدہ پیغامات رکھیں</string>
@@ -30,6 +42,8 @@
     <string name="keep_chat_after_a_clear">صاف ہونے کے بعد بھی چیٹ رکھیں</string>
     <string name="hide_blocked_messages">بلاک شدہ پیغامات چھپائیں</string>
     <string name="shrink_giant_emotes">بہت بڑے ایموٹس چھوٹے کریں</string>
+    <string name="third_party_emotes">تھرڈ پارٹی ایموٹس</string>
+    <string name="third_party_emotes_summary">ایموٹ سروسز آپ کا IP پتہ اور وہ چینلز دیکھتی ہیں جن کی چیٹ آپ کھولتے ہیں۔</string>
     <string name="hide_sub_and_gift_notices">سب اور تحفے کی اطلاعات چھپائیں</string>
     <string name="hide_shared_chat_from_other_channels">دوسرے چینلز کی مشترکہ چیٹ چھپائیں</string>
     <string name="hide_watch_streaks">واچ اسٹریکس چھپائیں</string>
@@ -78,6 +92,7 @@
     <string name="section_chat_buttons">چیٹ کے بٹن</string>
     <string name="section_community_highlights">کمیونٹی کی جھلکیاں</string>
     <string name="section_chat_messages">چیٹ کے پیغامات</string>
+    <string name="section_emotes">ایموٹس</string>
     <string name="section_video_ads">ویڈیو اشتہارات</string>
     <string name="section_embedded_ads">ایمبیڈ کیے گئے اشتہارات</string>
     <string name="section_promotions">پروموشنز</string>

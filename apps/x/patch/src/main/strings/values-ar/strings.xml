@@ -44,6 +44,8 @@
     <string name="hide_media_menu_items_description">يُخفي الخيارات المحددة في القائمة التي تظهر عند الضغط مع الاستمرار على صورة أو صورة GIF أو فيديو.</string>
     <string name="phone_layout">تخطيط الهاتف على الشاشات الكبيرة</string>
     <string name="phone_layout_description">يُبقي شريط التنقل في الأسفل على الأجهزة اللوحية والهواتف المفتوحة، كما في الهاتف.</string>
+    <string name="glass_navigation_bar">شريط التنقل الزجاجي</string>
+    <string name="glass_navigation_bar_description">يُظهر شريط التنقل الزجاجي الشفاف في X، والذي يفعّله X في العادة لبعض الحسابات فقط.</string>
     <string name="double_tap_seek">قفزة النقر مرتين</string>
     <string name="double_tap_seek_description">يحدد مقدار القفز عند النقر مرتين على فيديو.</string>
     <string name="customize_navigation_bar">تخصيص شريط التنقل</string>

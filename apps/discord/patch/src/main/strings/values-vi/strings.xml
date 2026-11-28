@@ -88,6 +88,12 @@
     <string name="static_stickers_description">Hiển thị nhãn dán dưới dạng ảnh tĩnh.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_description">Gửi biểu tượng cảm xúc tùy chỉnh bị khóa dưới dạng đường liên kết hình ảnh.</string>
+    <string name="default_to_phoenix">Mặc định dùng Phoenix</string>
+    <string name="default_to_phoenix_description">Thêm một tùy chọn khởi động ứng dụng Phoenix gốc của Discord thay vì ứng dụng React Native. Discord vẫn quay lại React Native khi Phoenix không khởi động được ba lần liên tiếp.</string>
+    <string name="grant_phoenix_access">Cấp quyền truy cập Phoenix</string>
+    <string name="grant_phoenix_access_description">Mở Phoenix cho tài khoản mà thử nghiệm truy cập vốn sẽ loại ra.</string>
+    <string name="log_phoenix_bridge">Ghi log cầu nối Phoenix</string>
+    <string name="log_phoenix_bridge_description">Ghi các cập nhật giao diện và lệnh gọi host của Phoenix vào logcat, để phát triển bản vá Phoenix.</string>
     <string name="local_themes">Giao diện cục bộ</string>
     <string name="local_themes_description">Mở khóa giao diện Nitro trên điện thoại này.</string>
     <string name="premium_app_icons">Biểu tượng ứng dụng Premium</string>

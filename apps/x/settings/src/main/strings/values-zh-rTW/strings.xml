@@ -139,6 +139,8 @@
     <string name="hide_media_menu_grok_summary">「用 Grok 編輯圖片」和「用 Grok 製作影片」。</string>
     <string name="phone_layout">大螢幕上使用手機版面</string>
     <string name="phone_layout_summary">在平板和展開的摺疊手機上，導覽列保持在底部。</string>
+    <string name="glass_navigation_bar">玻璃質感導覽列</string>
+    <string name="glass_navigation_bar_summary">顯示 X 的半透明玻璃導覽列。</string>
     <string name="double_tap_seek">雙擊快轉/倒轉</string>
     <string name="double_tap_seek_summary">在影片上雙擊時跳轉的秒數。</string>
     <string name="double_tap_seek_3">3 秒</string>

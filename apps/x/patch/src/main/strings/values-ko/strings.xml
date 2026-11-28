@@ -44,6 +44,8 @@
     <string name="hide_media_menu_items_description">사진, GIF, 동영상을 길게 누르면 나오는 메뉴에서 선택한 옵션을 숨깁니다.</string>
     <string name="phone_layout">큰 화면에서 휴대폰 레이아웃</string>
     <string name="phone_layout_description">태블릿과 펼친 폴더블 휴대폰에서도 휴대폰처럼 내비게이션 바를 아래에 둡니다.</string>
+    <string name="glass_navigation_bar">글래스 내비게이션 바</string>
+    <string name="glass_navigation_bar_description">X가 보통 일부 계정에만 켜 주는 반투명 글래스 내비게이션 바를 표시합니다.</string>
     <string name="double_tap_seek">두 번 탭 이동</string>
     <string name="double_tap_seek_description">동영상을 두 번 탭할 때 이동하는 길이를 설정합니다.</string>
     <string name="customize_navigation_bar">내비게이션 바 맞춤설정</string>

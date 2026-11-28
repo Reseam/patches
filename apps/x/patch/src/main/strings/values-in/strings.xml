@@ -44,6 +44,8 @@
     <string name="hide_media_menu_items_description">Menyembunyikan opsi pilihan di menu yang muncul saat Anda menahan foto, GIF, atau video.</string>
     <string name="phone_layout">Tata letak ponsel di layar besar</string>
     <string name="phone_layout_description">Menjaga bilah navigasi tetap di bawah pada tablet dan ponsel lipat yang terbuka, seperti di ponsel.</string>
+    <string name="glass_navigation_bar">Bilah navigasi kaca</string>
+    <string name="glass_navigation_bar_description">Menampilkan bilah navigasi kaca tembus pandang milik X, yang biasanya hanya diaktifkan X untuk sebagian akun.</string>
     <string name="double_tap_seek">Lompat ketuk dua kali</string>
     <string name="double_tap_seek_description">Mengatur seberapa jauh ketuk dua kali melompat di video.</string>
     <string name="customize_navigation_bar">Sesuaikan bilah navigasi</string>

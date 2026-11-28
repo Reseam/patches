@@ -16,6 +16,12 @@
     <string name="colored_names_summary">Фарбує імена в колір ролі в згадках, індикаторі набору, голосових каналах і списках учасників.</string>
     <string name="custom_themes">Власні теми</string>
     <string name="custom_themes_summary">Дає змогу створювати, редагувати й поширювати теми, зокрема тему Reseam.</string>
+    <string name="choose_theme">Вибрати тему</string>
+    <string name="choose_theme_summary">Вибирає тему, яку використовують обидва клієнти Discord.</string>
+    <string name="import_theme">Імпортувати тему</string>
+    <string name="import_theme_summary">Додає тему з файлу .reseam-theme.json і застосовує її.</string>
+    <string name="default_to_phoenix">Phoenix за замовчуванням</string>
+    <string name="default_to_phoenix_summary">Запускає нативний клієнт Phoenix у Discord замість клієнта React Native.</string>
     <string name="delete_without_confirmation">Видалення без підтвердження</string>
     <string name="developer_menu">Меню розробника</string>
     <string name="developer_menu_summary">Показує інструменти розробника Discord у налаштуваннях.</string>

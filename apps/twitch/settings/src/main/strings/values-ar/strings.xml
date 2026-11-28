@@ -2,11 +2,22 @@
 <resources>
     <string name="block_video_ads">حظر إعلانات الفيديو</string>
     <string name="block_embedded_ads">حظر الإعلانات المضمَّنة</string>
-    <string name="block_embedded_ads_summary">يرى الخادم الوكيل عنوان IP الخاص بك والقنوات التي تشاهدها.</string>
+    <string name="block_embedded_ads_summary">قد لا تُحتسب المكافآت (Drops) أثناء تشغيل بث خالٍ من الإعلانات.</string>
+    <string name="embedded_ads_method">بث بلا إعلانات</string>
+    <string name="embedded_ads_method_summary">يقدّم الخادم الوكيل البث بأكمله، بينما يشغّل التبديل بث مشغّل Twitch المنبثق أثناء فواصل الإعلانات.</string>
+    <string name="embedded_ads_method_proxy">خادم وكيل</string>
+    <string name="embedded_ads_method_swap">تبديل</string>
     <string name="embedded_ads_proxy">خادم وكيل بلا إعلانات</string>
+    <string name="embedded_ads_proxy_summary">يرى الخادم الوكيل عنوان IP الخاص بك والقنوات التي تشاهدها.</string>
     <string name="embedded_ads_proxy_custom">مخصص</string>
     <string name="custom_embedded_ads_proxy">خادم وكيل مخصص</string>
     <string name="custom_embedded_ads_proxy_summary">عنوان خادم وكيل متوافق مع Luminous أو TTV LOL، يُستخدم عندما يكون «خادم وكيل بلا إعلانات» على «مخصص».</string>
+    <string name="swap_embedded_ads_client_id">هوية التبديل</string>
+    <string name="swap_embedded_ads_client_id_summary">تطبيق Twitch الذي ينتحله التبديل عندما يطلب من Twitch نسخة من البث. الويب هو الافتراضي. جرّب تطبيقًا آخر إذا توقّف تبديل فواصل الإعلانات.</string>
+    <string name="swap_embedded_ads_client_id_web">الويب</string>
+    <string name="swap_embedded_ads_client_id_tv">التلفاز</string>
+    <string name="swap_embedded_ads_client_id_developer">المطوّر</string>
+    <string name="swap_embedded_ads_client_id_appeals">Appeals</string>
     <string name="ignore_ad_events">تجاهل أحداث الإعلانات</string>
     <string name="block_analytics">حظر التحليلات</string>
     <string name="disable_update_prompts">تعطيل دعوات التحديث</string>
@@ -22,6 +33,7 @@
     <string name="hide_bits_buttons">إخفاء أزرار Bits</string>
     <string name="hide_channel_points_buttons">إخفاء أزرار نقاط القناة</string>
     <string name="hide_community_highlights">إخفاء أبرز لحظات المجتمع</string>
+    <string name="hide_unique_chat_banner">إخفاء شعار الدردشة الفريدة</string>
     <string name="hide_chat_badges">إخفاء شارات الدردشة</string>
     <string name="hide_welcome_message">إخفاء رسالة الترحيب</string>
     <string name="keep_deleted_messages">الإبقاء على الرسائل المحذوفة</string>
@@ -30,6 +42,8 @@
     <string name="keep_chat_after_a_clear">الإبقاء على الدردشة بعد مسحها</string>
     <string name="hide_blocked_messages">إخفاء الرسائل المحظورة</string>
     <string name="shrink_giant_emotes">تصغير الوجوه التعبيرية العملاقة</string>
+    <string name="third_party_emotes">رموز تعبيرية من جهات خارجية</string>
+    <string name="third_party_emotes_summary">ترى خدمات الرموز التعبيرية عنوان IP الخاص بك والقنوات التي تفتح دردشتها.</string>
     <string name="hide_sub_and_gift_notices">إخفاء إشعارات الاشتراكات والهدايا</string>
     <string name="hide_shared_chat_from_other_channels">إخفاء الدردشة المشتركة من القنوات الأخرى</string>
     <string name="hide_watch_streaks">إخفاء سلاسل المشاهدة</string>
@@ -78,6 +92,7 @@
     <string name="section_chat_buttons">أزرار الدردشة</string>
     <string name="section_community_highlights">أبرز لحظات المجتمع</string>
     <string name="section_chat_messages">رسائل الدردشة</string>
+    <string name="section_emotes">الرموز التعبيرية</string>
     <string name="section_video_ads">إعلانات الفيديو</string>
     <string name="section_embedded_ads">الإعلانات المضمّنة</string>
     <string name="section_promotions">العروض الترويجية</string>

@@ -2,11 +2,22 @@
 <resources>
     <string name="block_video_ads">वीडियो विज्ञापन ब्लॉक करें</string>
     <string name="block_embedded_ads">स्ट्रीम में जुड़े विज्ञापन ब्लॉक करें</string>
-    <string name="block_embedded_ads_summary">प्रॉक्सी को आपका IP पता और आपके देखे गए चैनल दिखते हैं।</string>
+    <string name="block_embedded_ads_summary">विज्ञापन-रहित स्ट्रीम चलने के दौरान Drops गिने न जाएँ, ऐसा हो सकता है।</string>
+    <string name="embedded_ads_method">विज्ञापन-रहित स्ट्रीम</string>
+    <string name="embedded_ads_method_summary">प्रॉक्सी पूरी स्ट्रीम देता है, जबकि स्वैप विज्ञापन-ब्रेक के दौरान Twitch के पॉपआउट प्लेयर की स्ट्रीम चलाता है।</string>
+    <string name="embedded_ads_method_proxy">प्रॉक्सी</string>
+    <string name="embedded_ads_method_swap">स्वैप</string>
     <string name="embedded_ads_proxy">बिना विज्ञापन वाला प्रॉक्सी</string>
+    <string name="embedded_ads_proxy_summary">प्रॉक्सी आपका IP पता और आपके देखे जाने वाले चैनल देखता है।</string>
     <string name="embedded_ads_proxy_custom">कस्टम</string>
     <string name="custom_embedded_ads_proxy">कस्टम प्रॉक्सी</string>
     <string name="custom_embedded_ads_proxy_summary">Luminous या TTV LOL के साथ चलने वाले प्रॉक्सी का पता, जो तब इस्तेमाल होता है जब \"बिना विज्ञापन वाला प्रॉक्सी\" कस्टम पर हो।</string>
+    <string name="swap_embedded_ads_client_id">स्वैप पहचान</string>
+    <string name="swap_embedded_ads_client_id_summary">वह Twitch ऐप जिसकी पहचान स्वैप तब दिखाता है जब वह Twitch से स्ट्रीम की एक कॉपी माँगता है। Web डिफ़ॉल्ट है। अगर विज्ञापन-ब्रेक बदलना बंद हो जाएँ, तो कोई और ऐप आज़माएँ।</string>
+    <string name="swap_embedded_ads_client_id_web">Web</string>
+    <string name="swap_embedded_ads_client_id_tv">TV</string>
+    <string name="swap_embedded_ads_client_id_developer">डेवलपर</string>
+    <string name="swap_embedded_ads_client_id_appeals">Appeals</string>
     <string name="ignore_ad_events">विज्ञापन इवेंट अनदेखा करें</string>
     <string name="block_analytics">एनालिटिक्स ब्लॉक करें</string>
     <string name="disable_update_prompts">अपडेट के सुझाव बंद करें</string>
@@ -22,6 +33,7 @@
     <string name="hide_bits_buttons">Bits बटन छिपाएँ</string>
     <string name="hide_channel_points_buttons">चैनल पॉइंट बटन छिपाएँ</string>
     <string name="hide_community_highlights">कम्युनिटी हाइलाइट छिपाएँ</string>
+    <string name="hide_unique_chat_banner">यूनीक चैट बैनर छिपाएँ</string>
     <string name="hide_chat_badges">चैट बैज छिपाएँ</string>
     <string name="hide_welcome_message">वेलकम मैसेज छिपाएँ</string>
     <string name="keep_deleted_messages">डिलीट किए गए मैसेज रखें</string>
@@ -30,6 +42,8 @@
     <string name="keep_chat_after_a_clear">चैट साफ़ होने के बाद भी रखें</string>
     <string name="hide_blocked_messages">ब्लॉक किए गए मैसेज छिपाएँ</string>
     <string name="shrink_giant_emotes">बहुत बड़े इमोट छोटे करें</string>
+    <string name="third_party_emotes">थर्ड-पार्टी इमोट</string>
+    <string name="third_party_emotes_summary">इमोट सेवाएँ आपका IP पता और वे चैनल देखती हैं जिनकी चैट आप खोलते हैं।</string>
     <string name="hide_sub_and_gift_notices">सब और गिफ़्ट की सूचनाएँ छिपाएँ</string>
     <string name="hide_shared_chat_from_other_channels">दूसरे चैनलों की शेयर्ड चैट छिपाएँ</string>
     <string name="hide_watch_streaks">वॉच स्ट्रीक छिपाएँ</string>
@@ -78,6 +92,7 @@
     <string name="section_chat_buttons">चैट बटन</string>
     <string name="section_community_highlights">कम्युनिटी हाइलाइट</string>
     <string name="section_chat_messages">चैट मैसेज</string>
+    <string name="section_emotes">इमोट</string>
     <string name="section_video_ads">वीडियो विज्ञापन</string>
     <string name="section_embedded_ads">एम्बेड किए विज्ञापन</string>
     <string name="section_promotions">प्रमोशन</string>

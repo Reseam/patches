@@ -44,6 +44,8 @@
     <string name="hide_media_menu_items_description">ซ่อนตัวเลือกที่เลือกไว้ในเมนูที่เปิดขึ้นเมื่อกดค้างที่รูปภาพ GIF หรือวิดีโอ</string>
     <string name="phone_layout">เลย์เอาต์แบบโทรศัพท์บนหน้าจอขนาดใหญ่</string>
     <string name="phone_layout_description">แสดงแถบนำทางไว้ด้านล่างบนแท็บเล็ตและโทรศัพท์แบบพับที่กางออก เหมือนบนโทรศัพท์</string>
+    <string name="glass_navigation_bar">แถบนำทางกระจก</string>
+    <string name="glass_navigation_bar_description">แสดงแถบนำทางกระจกโปร่งแสงของ X ซึ่งปกติ X จะเปิดให้เฉพาะบางบัญชีเท่านั้น</string>
     <string name="double_tap_seek">ข้ามด้วยการแตะสองครั้ง</string>
     <string name="double_tap_seek_description">กำหนดระยะที่ข้ามเมื่อแตะวิดีโอสองครั้ง</string>
     <string name="customize_navigation_bar">ปรับแต่งแถบนำทาง</string>

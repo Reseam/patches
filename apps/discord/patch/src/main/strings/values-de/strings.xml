@@ -88,6 +88,12 @@
     <string name="static_stickers_description">Zeigt Sticker als Standbilder.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_description">Sendet gesperrte eigene Emojis als Bildlinks.</string>
+    <string name="default_to_phoenix">Standardmäßig Phoenix</string>
+    <string name="default_to_phoenix_description">Fügt eine Option hinzu, die Discords nativen Phoenix-Client statt des React-Native-Clients startet. Discord wechselt weiterhin zu React Native, wenn Phoenix dreimal hintereinander nicht startet.</string>
+    <string name="grant_phoenix_access">Phoenix-Zugriff gewähren</string>
+    <string name="grant_phoenix_access_description">Öffnet Phoenix für ein Konto, das das Zugriffsexperiment sonst ausschließen würde.</string>
+    <string name="log_phoenix_bridge">Phoenix-Bridge protokollieren</string>
+    <string name="log_phoenix_bridge_description">Schreibt Phoenix\' View-Updates und Host-Aufrufe ins Logcat, zum Entwickeln von Phoenix-Patches.</string>
     <string name="local_themes">Lokale Designs</string>
     <string name="local_themes_description">Schaltet die Nitro-Designs auf diesem Handy frei.</string>
     <string name="premium_app_icons">Premium-App-Symbole</string>

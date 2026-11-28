@@ -16,6 +16,12 @@
     <string name="colored_names_summary">在提及、正在输入、语音频道和成员列表中，用身份组颜色显示名称。</string>
     <string name="custom_themes">自定义主题</string>
     <string name="custom_themes_summary">可以创建、编辑和分享主题，包括 Reseam 主题。</string>
+    <string name="choose_theme">选择主题</string>
+    <string name="choose_theme_summary">选择两个 Discord 客户端共用的主题。</string>
+    <string name="import_theme">导入主题</string>
+    <string name="import_theme_summary">从 .reseam-theme.json 文件添加主题并应用。</string>
+    <string name="default_to_phoenix">默认使用 Phoenix</string>
+    <string name="default_to_phoenix_summary">启动 Discord 的原生 Phoenix 客户端，而非 React Native 客户端。</string>
     <string name="delete_without_confirmation">无需确认即可删除</string>
     <string name="developer_menu">开发者菜单</string>
     <string name="developer_menu_summary">在设置中显示 Discord 的开发者工具。</string>

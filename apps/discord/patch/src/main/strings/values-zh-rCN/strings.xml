@@ -88,6 +88,12 @@
     <string name="static_stickers_description">将贴纸显示为静态图片。</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_description">将锁定的自定义表情作为图片链接发送。</string>
+    <string name="default_to_phoenix">默认使用 Phoenix</string>
+    <string name="default_to_phoenix_description">添加一个选项，启动 Discord 的原生 Phoenix 客户端，而非 React Native 客户端。若 Phoenix 连续三次启动失败，Discord 仍会回退到 React Native。</string>
+    <string name="grant_phoenix_access">授予 Phoenix 访问权限</string>
+    <string name="grant_phoenix_access_description">为访问实验原本会排除的账号开放 Phoenix。</string>
+    <string name="log_phoenix_bridge">记录 Phoenix 桥接日志</string>
+    <string name="log_phoenix_bridge_description">将 Phoenix 的视图更新和主机调用写入 logcat，用于开发 Phoenix 补丁。</string>
     <string name="local_themes">本地主题</string>
     <string name="local_themes_description">在这部手机上解锁 Nitro 主题。</string>
     <string name="premium_app_icons">高级应用图标</string>

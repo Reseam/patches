@@ -88,6 +88,12 @@
     <string name="static_stickers_description">Показує наліпки як нерухомі зображення.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_description">Надсилає заблоковані власні емодзі як посилання на зображення.</string>
+    <string name="default_to_phoenix">Phoenix за замовчуванням</string>
+    <string name="default_to_phoenix_description">Додає параметр, який запускає нативний клієнт Phoenix у Discord замість клієнта React Native. Discord усе одно повертається до React Native, якщо Phoenix не запускається тричі поспіль.</string>
+    <string name="grant_phoenix_access">Надати доступ до Phoenix</string>
+    <string name="grant_phoenix_access_description">Відкриває Phoenix для облікового запису, який експеримент доступу інакше не допустив би.</string>
+    <string name="log_phoenix_bridge">Журналювати міст Phoenix</string>
+    <string name="log_phoenix_bridge_description">Записує оновлення подань і виклики хоста Phoenix у logcat для розробки патчів Phoenix.</string>
     <string name="local_themes">Локальні теми</string>
     <string name="local_themes_description">Відкриває теми Nitro на цьому телефоні.</string>
     <string name="premium_app_icons">Значки застосунку Premium</string>

@@ -88,6 +88,12 @@
     <string name="static_stickers_description">Menampilkan stiker sebagai gambar diam.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_description">Mengirim emoji kustom yang terkunci sebagai link gambar.</string>
+    <string name="default_to_phoenix">Default ke Phoenix</string>
+    <string name="default_to_phoenix_description">Menambahkan opsi yang menjalankan klien Phoenix asli Discord alih-alih yang React Native. Discord tetap kembali ke React Native jika Phoenix gagal dimulai tiga kali berturut-turut.</string>
+    <string name="grant_phoenix_access">Beri akses Phoenix</string>
+    <string name="grant_phoenix_access_description">Membuka Phoenix untuk akun yang jika tidak akan ditolak oleh eksperimen akses.</string>
+    <string name="log_phoenix_bridge">Catat log bridge Phoenix</string>
+    <string name="log_phoenix_bridge_description">Menulis pembaruan tampilan dan panggilan host Phoenix ke logcat, untuk membangun patch Phoenix.</string>
     <string name="local_themes">Tema lokal</string>
     <string name="local_themes_description">Membuka tema Nitro di ponsel ini.</string>
     <string name="premium_app_icons">Ikon aplikasi Premium</string>

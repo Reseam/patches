@@ -44,6 +44,8 @@
     <string name="hide_media_menu_items_description">Masque les options choisies dans le menu qui s’ouvre quand on maintient le doigt sur une photo, un GIF ou une vidéo.</string>
     <string name="phone_layout">Disposition téléphone sur grand écran</string>
     <string name="phone_layout_description">Garde la barre de navigation en bas sur les tablettes et les téléphones dépliés, comme sur un téléphone.</string>
+    <string name="glass_navigation_bar">Barre de navigation en verre</string>
+    <string name="glass_navigation_bar_description">Affiche la barre de navigation en verre translucide de X, que X n\'active normalement que pour certains comptes.</string>
     <string name="double_tap_seek">Saut au double appui</string>
     <string name="double_tap_seek_description">Règle la durée du saut au double appui sur une vidéo.</string>
     <string name="customize_navigation_bar">Personnaliser la barre de navigation</string>

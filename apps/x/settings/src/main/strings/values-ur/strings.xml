@@ -140,6 +140,8 @@
     <string name="hide_media_menu_grok_summary">Grok سے تصویر میں ترمیم کریں اور Grok سے ویڈیو بنائیں۔</string>
     <string name="phone_layout">بڑی اسکرینز پر فون لے آؤٹ</string>
     <string name="phone_layout_summary">ٹیبلیٹس اور کھلے ہوئے فولڈ ایبل فونز پر نیویگیشن بار کو نیچے رکھتا ہے۔</string>
+    <string name="glass_navigation_bar">گلاس نیویگیشن بار</string>
+    <string name="glass_navigation_bar_summary">X کا نیم شفاف گلاس نیویگیشن بار دکھاتا ہے۔</string>
     <string name="double_tap_seek">ڈبل ٹیپ سیک</string>
     <string name="double_tap_seek_summary">ویڈیو پر ڈبل ٹیپ کتنا آگے یا پیچھے لے جائے۔</string>
     <string name="double_tap_seek_3">3 سیکنڈ</string>

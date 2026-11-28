@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">ایمبیڈڈ اشتہارات بلاک کریں</string>
-    <string name="block_embedded_ads_description">لائیو اسٹریمز کو اشتہارات کے بغیر تھرڈ پارٹی پراکسی کے ذریعے لوڈ کرتا ہے، جو آپ کا IP پتہ اور آپ کے دیکھے جانے والے چینلز دیکھتی ہے۔</string>
+    <string name="block_embedded_ads_description">لائیو اسٹریمز کو اُن کے اندر موجود اشتہارات کے بغیر چلاتا ہے، کسی تھرڈ پارٹی پراکسی سے یا Twitch کے پاپ آؤٹ پلیئر سے۔</string>
     <string name="block_video_ads">ویڈیو اشتہارات بلاک کریں</string>
     <string name="block_video_ads_description">Twitch کے خود منگوائے گئے اشتہارات بلاک کرتا ہے، لیکن لائیو اسٹریمز کے اندر کے اشتہارات کے لیے “ایمبیڈڈ اشتہارات بلاک کریں” درکار ہے۔</string>
     <string name="ignore_ad_events">اشتہاری ایونٹس نظر انداز کریں</string>
@@ -44,6 +44,8 @@
     <string name="hide_channel_points_buttons_description">چیٹ فیلڈ کے ساتھ اور لینڈ اسکیپ چیٹ میں چینل پوائنٹس کا بٹن چھپاتا ہے۔</string>
     <string name="hide_community_highlights">کمیونٹی کی جھلکیاں چھپائیں</string>
     <string name="hide_community_highlights_description">چیٹ کے اوپر پن کیے گئے پیغامات، ہائپ ٹرینز، پولز، پیش گوئیاں اور دیگر جھلکیاں چھپاتا ہے۔</string>
+    <string name="hide_unique_chat_banner">یونیک چیٹ بینر چھپائیں</string>
+    <string name="hide_unique_chat_banner_description">چیٹ فیلڈ کے اوپر موجود یونیک چیٹ بینر کو چھپاتا ہے۔</string>
     <string name="hide_chat_badges">چیٹ بیجز چھپائیں</string>
     <string name="hide_chat_badges_description">چیٹ میں ناموں کے ساتھ والے بیجز چھپاتا ہے۔</string>
     <string name="hide_welcome_message">خوش آمدید پیغام چھپائیں</string>
@@ -56,6 +58,8 @@
     <string name="hide_blocked_messages_description">آپ کے ماڈریٹ کردہ چینلز میں، بلاک شدہ صارف کے پیغام کی جگہ Twitch کا دکھایا گیا پلیس ہولڈر ہٹاتا ہے۔</string>
     <string name="shrink_giant_emotes">بہت بڑے ایموٹس چھوٹے کریں</string>
     <string name="shrink_giant_emotes_description">Bits سے بڑے کیے گئے ایموٹس عام سائز میں دکھاتا ہے۔</string>
+    <string name="third_party_emotes">تھرڈ پارٹی ایموٹس</string>
+    <string name="third_party_emotes_description">چیٹ میں 7TV، BetterTTV اور FrankerFaceZ ایموٹس دکھاتا ہے، جو اُنہی سروسز سے لوڈ ہوتے ہیں۔</string>
     <string name="hide_sub_and_gift_notices">سب اور تحفے کی اطلاعات چھپائیں</string>
     <string name="hide_sub_and_gift_notices_description">سب، ری سب اور گفٹ سب کی چیٹ لائنیں چھپاتا ہے۔</string>
     <string name="hide_shared_chat_from_other_channels">دوسرے چینلز کی مشترکہ چیٹ چھپائیں</string>
@@ -70,4 +74,12 @@
     <string name="hide_content_classification_label_description">پلیئر کے اوپر Intended for certain audiences جیسے لیبل چھپاتا ہے۔</string>
     <string name="skip_mature_content_warnings">بالغ مواد کی وارننگز چھوڑیں</string>
     <string name="skip_mature_content_warnings_description">بالغ ناظرین کے لیے نشان زد اسٹریمز اور ویڈیوز وارننگ اسکرین کے بغیر شروع کرتا ہے۔</string>
+    <string name="theme">تھیم</string>
+    <string name="theme_description">ہلکی اور گہری تھیم میں پس منظر کے رنگ بدلتا ہے۔</string>
+    <string name="theme_dark_theme_background_color">گہری تھیم میں پس منظر کا رنگ</string>
+    <string name="theme_dark_theme_background_color_description">وہ رنگ جو Twitch کے ڈارک بیک گراؤنڈ کی جگہ لیتا ہے، #AARRGGBB کی صورت میں۔</string>
+    <string name="theme_light_theme_background_color">ہلکی تھیم میں پس منظر کا رنگ</string>
+    <string name="theme_light_theme_background_color_description">وہ رنگ جو Twitch کے لائٹ بیک گراؤنڈ کی جگہ لیتا ہے، #AARRGGBB کی صورت میں۔</string>
+    <string name="theme_material_you">Material You</string>
+    <string name="theme_material_you_description">بیک گراؤنڈ رنگ کے اختیارات کے بجائے آپ کے وال پیپر کے رنگ استعمال کرتا ہے۔ Twitch کا جامنی اور بیک گراؤنڈز Android 12 اور اس سے نئے پر بدلتے ہیں، اور کارڈز Android 14 اور اس سے نئے پر۔</string>
 </resources>

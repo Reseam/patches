@@ -44,6 +44,8 @@
     <string name="hide_media_menu_items_description">Oculta as opções escolhidas no menu que aparece ao tocar e segurar uma foto, um GIF ou um vídeo.</string>
     <string name="phone_layout">Layout de celular em telas grandes</string>
     <string name="phone_layout_description">Mantém a barra de navegação embaixo em tablets e celulares dobráveis abertos, como em um celular.</string>
+    <string name="glass_navigation_bar">Barra de navegação de vidro</string>
+    <string name="glass_navigation_bar_description">Mostra a barra de navegação de vidro translúcida do X, que o X normalmente ativa só para algumas contas.</string>
     <string name="double_tap_seek">Pulo com toque duplo</string>
     <string name="double_tap_seek_description">Define quanto um toque duplo pula em um vídeo.</string>
     <string name="customize_navigation_bar">Personalizar barra de navegação</string>

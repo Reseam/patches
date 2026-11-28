@@ -44,6 +44,8 @@
     <string name="hide_media_menu_items_description">Blendet ausgewählte Optionen im Menü aus, das sich öffnet, wenn du ein Foto, GIF oder Video gedrückt hältst.</string>
     <string name="phone_layout">Smartphone-Layout auf großen Bildschirmen</string>
     <string name="phone_layout_description">Behält die Navigationsleiste auf Tablets und aufgeklappten Smartphones unten, wie auf einem Smartphone.</string>
+    <string name="glass_navigation_bar">Glas-Navigationsleiste</string>
+    <string name="glass_navigation_bar_description">Zeigt die durchscheinende Glas-Navigationsleiste von X, die X sonst nur für manche Konten aktiviert.</string>
     <string name="double_tap_seek">Sprungweite beim Doppeltippen</string>
     <string name="double_tap_seek_description">Legt fest, wie weit Doppeltippen in einem Video springt.</string>
     <string name="customize_navigation_bar">Navigationsleiste anpassen</string>

@@ -44,6 +44,8 @@
     <string name="hide_media_menu_items_description">Ẩn các tùy chọn đã chọn trong menu xuất hiện khi bạn nhấn giữ ảnh, GIF hoặc video.</string>
     <string name="phone_layout">Bố cục điện thoại trên màn hình lớn</string>
     <string name="phone_layout_description">Giữ thanh điều hướng ở dưới cùng trên máy tính bảng và điện thoại gập khi mở ra, giống như trên điện thoại.</string>
+    <string name="glass_navigation_bar">Thanh điều hướng kính</string>
+    <string name="glass_navigation_bar_description">Hiển thị thanh điều hướng kính mờ của X, thứ mà X thường chỉ bật cho một số tài khoản.</string>
     <string name="double_tap_seek">Tua bằng chạm hai lần</string>
     <string name="double_tap_seek_description">Đặt khoảng tua khi chạm hai lần vào video.</string>
     <string name="customize_navigation_bar">Tùy chỉnh thanh điều hướng</string>

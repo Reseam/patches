@@ -16,6 +16,12 @@
     <string name="colored_names_summary">يلوّن الأسماء بلون دورها في الإشارات ومؤشر الكتابة والقنوات الصوتية وقوائم الأعضاء.</string>
     <string name="custom_themes">المظاهر المخصصة</string>
     <string name="custom_themes_summary">يتيح لك إنشاء المظاهر وتحريرها ومشاركتها، ومنها مظهر Reseam.</string>
+    <string name="choose_theme">اختيار المظهر</string>
+    <string name="choose_theme_summary">يحدد المظهر الذي يستخدمه عميلا Discord كلاهما.</string>
+    <string name="import_theme">استيراد مظهر</string>
+    <string name="import_theme_summary">يضيف مظهرًا من ملف ‎.reseam-theme.json ويطبّقه.</string>
+    <string name="default_to_phoenix">التشغيل على Phoenix افتراضيًا</string>
+    <string name="default_to_phoenix_summary">يشغّل عميل Phoenix الأصلي في Discord بدلًا من عميل React Native.</string>
     <string name="delete_without_confirmation">الحذف دون تأكيد</string>
     <string name="developer_menu">قائمة المطوّرين</string>
     <string name="developer_menu_summary">يعرض أدوات المطوّرين في Discord ضمن الإعدادات.</string>

@@ -139,6 +139,8 @@
     <string name="hide_media_menu_grok_summary">「Grok で画像を編集」と「Grok で動画を作成」。</string>
     <string name="phone_layout">大画面でスマートフォンのレイアウト</string>
     <string name="phone_layout_summary">タブレットや開いた折りたたみスマートフォンでも、ナビゲーションバーを下に表示します。</string>
+    <string name="glass_navigation_bar">ガラス風ナビゲーションバー</string>
+    <string name="glass_navigation_bar_summary">X の半透明のガラス風ナビゲーションバーを表示します。</string>
     <string name="double_tap_seek">ダブルタップのシーク幅</string>
     <string name="double_tap_seek_summary">動画をダブルタップしたときに移動する秒数。</string>
     <string name="double_tap_seek_3">3 秒</string>

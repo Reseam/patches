@@ -2,11 +2,22 @@
 <resources>
     <string name="block_video_ads">Blokir iklan video</string>
     <string name="block_embedded_ads">Blokir iklan tersemat</string>
-    <string name="block_embedded_ads_summary">Proxy dapat melihat alamat IP Anda dan channel yang Anda tonton.</string>
+    <string name="block_embedded_ads_summary">Drops mungkin tidak terhitung saat stream bebas iklan diputar.</string>
+    <string name="embedded_ads_method">Stream bebas iklan</string>
+    <string name="embedded_ads_method_summary">Proxy menyajikan seluruh stream, sedangkan swap memutar stream dari pemutar popout Twitch saat jeda iklan.</string>
+    <string name="embedded_ads_method_proxy">Proxy</string>
+    <string name="embedded_ads_method_swap">Swap</string>
     <string name="embedded_ads_proxy">Proxy bebas iklan</string>
+    <string name="embedded_ads_proxy_summary">Proxy melihat alamat IP Anda dan channel yang Anda tonton.</string>
     <string name="embedded_ads_proxy_custom">Kustom</string>
     <string name="custom_embedded_ads_proxy">Proxy kustom</string>
     <string name="custom_embedded_ads_proxy_summary">Alamat proxy yang kompatibel dengan Luminous atau TTV LOL, digunakan saat Proxy bebas iklan diatur ke Kustom.</string>
+    <string name="swap_embedded_ads_client_id">Identitas swap</string>
+    <string name="swap_embedded_ads_client_id_summary">Aplikasi Twitch yang disamarkan oleh swap saat meminta salinan stream ke Twitch. Web adalah default. Coba aplikasi lain jika jeda iklan berhenti ditukar.</string>
+    <string name="swap_embedded_ads_client_id_web">Web</string>
+    <string name="swap_embedded_ads_client_id_tv">TV</string>
+    <string name="swap_embedded_ads_client_id_developer">Developer</string>
+    <string name="swap_embedded_ads_client_id_appeals">Appeals</string>
     <string name="ignore_ad_events">Abaikan peristiwa iklan</string>
     <string name="block_analytics">Blokir analitik</string>
     <string name="disable_update_prompts">Nonaktifkan ajakan update</string>
@@ -22,6 +33,7 @@
     <string name="hide_bits_buttons">Sembunyikan tombol Bits</string>
     <string name="hide_channel_points_buttons">Sembunyikan tombol Poin Kanal</string>
     <string name="hide_community_highlights">Sembunyikan sorotan komunitas</string>
+    <string name="hide_unique_chat_banner">Sembunyikan banner Unique Chat</string>
     <string name="hide_chat_badges">Sembunyikan lencana chat</string>
     <string name="hide_welcome_message">Sembunyikan pesan sambutan</string>
     <string name="keep_deleted_messages">Simpan pesan yang dihapus</string>
@@ -30,6 +42,8 @@
     <string name="keep_chat_after_a_clear">Pertahankan chat setelah dibersihkan</string>
     <string name="hide_blocked_messages">Sembunyikan pesan yang diblokir</string>
     <string name="shrink_giant_emotes">Kecilkan emote raksasa</string>
+    <string name="third_party_emotes">Emote pihak ketiga</string>
+    <string name="third_party_emotes_summary">Layanan emote melihat alamat IP Anda dan channel yang chat-nya Anda buka.</string>
     <string name="hide_sub_and_gift_notices">Sembunyikan pemberitahuan langganan dan hadiah</string>
     <string name="hide_shared_chat_from_other_channels">Sembunyikan chat bersama dari kanal lain</string>
     <string name="hide_watch_streaks">Sembunyikan beruntun menonton</string>
@@ -78,6 +92,7 @@
     <string name="section_chat_buttons">Tombol chat</string>
     <string name="section_community_highlights">Sorotan komunitas</string>
     <string name="section_chat_messages">Pesan chat</string>
+    <string name="section_emotes">Emote</string>
     <string name="section_video_ads">Iklan video</string>
     <string name="section_embedded_ads">Iklan tersemat</string>
     <string name="section_promotions">Promosi</string>

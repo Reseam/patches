@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">埋め込み広告をブロック</string>
-    <string name="block_embedded_ads_description">広告のないサードパーティのプロキシ経由でライブ配信を読み込みます。プロキシにはあなたの IP アドレスと視聴するチャンネルが見えます。</string>
+    <string name="block_embedded_ads_description">配信内の広告を抜いてライブ配信を再生します。サードパーティのプロキシ、または Twitch のポップアウトプレーヤーを使います。</string>
     <string name="block_video_ads">動画広告をブロック</string>
     <string name="block_video_ads_description">Twitch 自身が要求する広告をブロックしますが、ライブ配信内の広告には「埋め込み広告をブロック」が必要です。</string>
     <string name="ignore_ad_events">広告イベントを無視</string>
@@ -44,6 +44,8 @@
     <string name="hide_channel_points_buttons_description">チャット入力欄の横と横向きチャットにあるチャンネルポイントのボタンを非表示にします。</string>
     <string name="hide_community_highlights">コミュニティハイライトを非表示</string>
     <string name="hide_community_highlights_description">チャット上部の固定メッセージ、ハイプトレイン、投票、予想などのハイライトを非表示にします。</string>
+    <string name="hide_unique_chat_banner">ユニークチャットのバナーを非表示</string>
+    <string name="hide_unique_chat_banner_description">チャット入力欄の上に表示されるユニークチャットのバナーを非表示にします。</string>
     <string name="hide_chat_badges">チャットのバッジを非表示</string>
     <string name="hide_chat_badges_description">チャットの名前の横にあるバッジを非表示にします。</string>
     <string name="hide_welcome_message">ウェルカムメッセージを非表示</string>
@@ -56,6 +58,8 @@
     <string name="hide_blocked_messages_description">モデレーターを務めるチャンネルで、ブロックしたユーザーのメッセージの代わりに Twitch が表示するプレースホルダーを取り除きます。</string>
     <string name="shrink_giant_emotes">巨大なエモートを縮小</string>
     <string name="shrink_giant_emotes_description">Bits で巨大化したエモートを通常サイズで表示します。</string>
+    <string name="third_party_emotes">サードパーティのエモート</string>
+    <string name="third_party_emotes_description">7TV、BetterTTV、FrankerFaceZ のエモートを、各サービスから読み込んでチャットに表示します。</string>
     <string name="hide_sub_and_gift_notices">サブスクとギフトの通知を非表示</string>
     <string name="hide_sub_and_gift_notices_description">サブスク、サブスク継続、ギフトサブのチャット行を非表示にします。</string>
     <string name="hide_shared_chat_from_other_channels">ほかのチャンネルの共有チャットを非表示</string>
@@ -70,4 +74,12 @@
     <string name="hide_content_classification_label_description">プレーヤー上部の Intended for certain audiences などのラベルを非表示にします。</string>
     <string name="skip_mature_content_warnings">成人向けコンテンツの警告をスキップ</string>
     <string name="skip_mature_content_warnings_description">成人向けと表示された配信と動画を、警告画面なしで開始します。</string>
+    <string name="theme">テーマ</string>
+    <string name="theme_description">ライトとダークの背景色を変更します。</string>
+    <string name="theme_dark_theme_background_color">ダークの背景色</string>
+    <string name="theme_dark_theme_background_color_description">Twitch のダーク背景を置き換える色です（#AARRGGBB 形式）。</string>
+    <string name="theme_light_theme_background_color">ライトの背景色</string>
+    <string name="theme_light_theme_background_color_description">Twitch のライト背景を置き換える色です（#AARRGGBB 形式）。</string>
+    <string name="theme_material_you">Material You</string>
+    <string name="theme_material_you_description">背景色のオプションの代わりに壁紙の色を使います。Twitch の紫と背景は Android 12 以降で、カードは Android 14 以降で変わります。</string>
 </resources>

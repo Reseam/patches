@@ -88,6 +88,12 @@
     <string name="static_stickers_description">スタンプを静止画像で表示します。</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_description">ロックされたカスタム絵文字を画像リンクとして送信します。</string>
+    <string name="default_to_phoenix">デフォルトで Phoenix</string>
+    <string name="default_to_phoenix_description">React Native クライアントではなく Discord のネイティブ Phoenix クライアントを起動する設定を追加します。Phoenix の起動に3回連続で失敗すると、Discord は React Native に戻ります。</string>
+    <string name="grant_phoenix_access">Phoenix へのアクセスを許可</string>
+    <string name="grant_phoenix_access_description">アクセス実験では対象外となるアカウントでも Phoenix を開けるようにします。</string>
+    <string name="log_phoenix_bridge">Phoenix ブリッジをログに記録</string>
+    <string name="log_phoenix_bridge_description">Phoenix パッチの開発用に、Phoenix のビュー更新とホスト呼び出しを logcat に書き込みます。</string>
     <string name="local_themes">ローカルテーマ</string>
     <string name="local_themes_description">このスマートフォンで Nitro のテーマをロック解除します。</string>
     <string name="premium_app_icons">プレミアムアプリアイコン</string>

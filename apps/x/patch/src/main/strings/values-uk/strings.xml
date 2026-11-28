@@ -44,6 +44,8 @@
     <string name="hide_media_menu_items_description">Приховує вибрані пункти в меню, яке відкривається, коли утримуєте фото, GIF або відео.</string>
     <string name="phone_layout">Макет телефона на великих екранах</string>
     <string name="phone_layout_description">Залишає панель навігації внизу на планшетах і розкладених телефонах, як на телефоні.</string>
+    <string name="glass_navigation_bar">Скляна панель навігації</string>
+    <string name="glass_navigation_bar_description">Показує напівпрозору скляну панель навігації X, яку X зазвичай вмикає лише для частини облікових записів.</string>
     <string name="double_tap_seek">Перемотування подвійним дотиком</string>
     <string name="double_tap_seek_description">Задає, на скільки перемотує подвійний дотик у відео.</string>
     <string name="customize_navigation_bar">Налаштувати панель навігації</string>

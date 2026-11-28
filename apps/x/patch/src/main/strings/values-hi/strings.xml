@@ -44,6 +44,8 @@
     <string name="hide_media_menu_items_description">फ़ोटो, GIF या वीडियो को दबाकर रखने पर खुलने वाले मेन्यू में चुने गए विकल्प छिपाता है।</string>
     <string name="phone_layout">बड़ी स्क्रीन पर फ़ोन लेआउट</string>
     <string name="phone_layout_description">टैबलेट और खुले फ़ोल्डेबल फ़ोन पर नेविगेशन बार को फ़ोन की तरह नीचे रखता है।</string>
+    <string name="glass_navigation_bar">ग्लास नेविगेशन बार</string>
+    <string name="glass_navigation_bar_description">X का पारभासी ग्लास नेविगेशन बार दिखाता है, जिसे X आमतौर पर केवल कुछ खातों के लिए चालू करता है।</string>
     <string name="double_tap_seek">दो बार टैप पर सीक</string>
     <string name="double_tap_seek_description">वीडियो पर दो बार टैप करने से कितना आगे-पीछे जाना है, यह तय करता है।</string>
     <string name="customize_navigation_bar">नेविगेशन बार अपने हिसाब से बदलें</string>

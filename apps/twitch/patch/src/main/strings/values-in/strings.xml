@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">Blokir iklan tersemat</string>
-    <string name="block_embedded_ads_description">Memuat siaran live tanpa iklan melalui proxy pihak ketiga, yang dapat melihat alamat IP Anda dan channel yang Anda tonton.</string>
+    <string name="block_embedded_ads_description">Memutar siaran langsung tanpa iklan di dalamnya, melalui proxy pihak ketiga atau pemutar popout Twitch.</string>
     <string name="block_video_ads">Blokir iklan video</string>
     <string name="block_video_ads_description">Memblokir iklan yang diminta Twitch sendiri, tetapi iklan di dalam siaran live memerlukan Blokir iklan tersemat.</string>
     <string name="ignore_ad_events">Abaikan peristiwa iklan</string>
@@ -44,6 +44,8 @@
     <string name="hide_channel_points_buttons_description">Menyembunyikan tombol Poin Kanal di samping kolom chat dan di chat lanskap.</string>
     <string name="hide_community_highlights">Sembunyikan sorotan komunitas</string>
     <string name="hide_community_highlights_description">Menyembunyikan pesan yang disematkan, Hype Train, polling, prediksi, dan sorotan lain di atas chat.</string>
+    <string name="hide_unique_chat_banner">Sembunyikan banner Unique Chat</string>
+    <string name="hide_unique_chat_banner_description">Menyembunyikan banner Unique Chat di atas kolom chat.</string>
     <string name="hide_chat_badges">Sembunyikan lencana chat</string>
     <string name="hide_chat_badges_description">Menyembunyikan lencana di samping nama di chat.</string>
     <string name="hide_welcome_message">Sembunyikan pesan sambutan</string>
@@ -56,6 +58,8 @@
     <string name="hide_blocked_messages_description">Di kanal yang kamu moderasi, menghapus placeholder yang ditampilkan Twitch untuk pesan dari pengguna yang diblokir.</string>
     <string name="shrink_giant_emotes">Kecilkan emote raksasa</string>
     <string name="shrink_giant_emotes_description">Menampilkan emote yang diperbesar dengan Bits dalam ukuran normal.</string>
+    <string name="third_party_emotes">Emote pihak ketiga</string>
+    <string name="third_party_emotes_description">Menampilkan emote 7TV, BetterTTV, dan FrankerFaceZ di chat, dimuat dari layanan tersebut.</string>
     <string name="hide_sub_and_gift_notices">Sembunyikan pemberitahuan langganan dan hadiah</string>
     <string name="hide_sub_and_gift_notices_description">Menyembunyikan baris chat untuk langganan, perpanjangan langganan, dan langganan hadiah.</string>
     <string name="hide_shared_chat_from_other_channels">Sembunyikan chat bersama dari kanal lain</string>
@@ -70,4 +74,12 @@
     <string name="hide_content_classification_label_description">Menyembunyikan label seperti Ditujukan untuk audiens tertentu di bagian atas pemutar.</string>
     <string name="skip_mature_content_warnings">Lewati peringatan konten dewasa</string>
     <string name="skip_mature_content_warnings_description">Memulai siaran dan video yang ditandai untuk penonton dewasa tanpa layar peringatan.</string>
+    <string name="theme">Tema</string>
+    <string name="theme_description">Mengubah warna latar belakang terang dan gelap.</string>
+    <string name="theme_dark_theme_background_color">Warna latar belakang gelap</string>
+    <string name="theme_dark_theme_background_color_description">Warna yang menggantikan latar gelap Twitch, dalam format #AARRGGBB.</string>
+    <string name="theme_light_theme_background_color">Warna latar belakang terang</string>
+    <string name="theme_light_theme_background_color_description">Warna yang menggantikan latar terang Twitch, dalam format #AARRGGBB.</string>
+    <string name="theme_material_you">Material You</string>
+    <string name="theme_material_you_description">Menggunakan warna dari wallpaper Anda menggantikan opsi warna latar. Ungu Twitch dan latar berubah di Android 12 ke atas, dan kartu di Android 14 ke atas.</string>
 </resources>

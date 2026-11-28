@@ -88,6 +88,12 @@
     <string name="static_stickers_description">แสดงสติกเกอร์เป็นภาพนิ่ง</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_description">ส่งอีโมจิที่กำหนดเองที่ถูกล็อกเป็นลิงก์รูปภาพ</string>
+    <string name="default_to_phoenix">ใช้ Phoenix เป็นค่าเริ่มต้น</string>
+    <string name="default_to_phoenix_description">เพิ่มตัวเลือกที่เปิดไคลเอนต์ Phoenix ดั้งเดิมของ Discord แทนไคลเอนต์ React Native ทั้งนี้ Discord จะยังกลับไปใช้ React Native เมื่อ Phoenix เริ่มทำงานไม่สำเร็จสามครั้งติดกัน</string>
+    <string name="grant_phoenix_access">ให้สิทธิ์เข้าถึง Phoenix</string>
+    <string name="grant_phoenix_access_description">เปิด Phoenix ให้บัญชีที่การทดลองการเข้าถึงจะกันออกไปตามปกติ</string>
+    <string name="log_phoenix_bridge">บันทึกบริดจ์ Phoenix</string>
+    <string name="log_phoenix_bridge_description">เขียนการอัปเดตมุมมองและการเรียกโฮสต์ของ Phoenix ลง logcat สำหรับการพัฒนาแพตช์ Phoenix</string>
     <string name="local_themes">ธีมในเครื่อง</string>
     <string name="local_themes_description">ปลดล็อกธีม Nitro บนโทรศัพท์เครื่องนี้</string>
     <string name="premium_app_icons">ไอคอนแอป Premium</string>

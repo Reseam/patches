@@ -88,6 +88,12 @@
     <string name="static_stickers_description">استیکرها را به‌صورت تصویر ثابت نشان می‌دهد.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_description">ایموجی‌های سفارشی قفل‌شده را به‌صورت پیوند تصویر می‌فرستد.</string>
+    <string name="default_to_phoenix">پیش‌فرض روی Phoenix</string>
+    <string name="default_to_phoenix_description">گزینه‌ای اضافه می‌کند که کلاینت بومی Phoenix در Discord را به‌جای کلاینت React Native اجرا می‌کند. اگر Phoenix سه بار پشت‌سرهم اجرا نشود، Discord باز به React Native برمی‌گردد.</string>
+    <string name="grant_phoenix_access">اعطای دسترسی به Phoenix</string>
+    <string name="grant_phoenix_access_description">Phoenix را برای حسابی باز می‌کند که آزمایش دسترسی در غیر این صورت آن را کنار می‌گذاشت.</string>
+    <string name="log_phoenix_bridge">ثبت گزارش پل Phoenix</string>
+    <string name="log_phoenix_bridge_description">به‌روزرسانی‌های نمای Phoenix و فراخوانی‌های میزبان را در logcat می‌نویسد، برای ساخت وصله‌های Phoenix.</string>
     <string name="local_themes">زمینه‌های محلی</string>
     <string name="local_themes_description">قفل زمینه‌های Nitro را روی این تلفن باز می‌کند.</string>
     <string name="premium_app_icons">نمادهای ویژهٔ برنامه</string>

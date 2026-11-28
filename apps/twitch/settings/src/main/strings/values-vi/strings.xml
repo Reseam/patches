@@ -2,11 +2,22 @@
 <resources>
     <string name="block_video_ads">Chặn quảng cáo video</string>
     <string name="block_embedded_ads">Chặn quảng cáo nhúng</string>
-    <string name="block_embedded_ads_summary">Proxy thấy địa chỉ IP của bạn và các kênh bạn xem.</string>
+    <string name="block_embedded_ads_summary">Drops có thể không được tính khi đang phát một luồng không quảng cáo.</string>
+    <string name="embedded_ads_method">Luồng không quảng cáo</string>
+    <string name="embedded_ads_method_summary">Proxy phục vụ toàn bộ luồng, còn swap phát luồng từ trình phát popout của Twitch trong lúc nghỉ quảng cáo.</string>
+    <string name="embedded_ads_method_proxy">Proxy</string>
+    <string name="embedded_ads_method_swap">Swap</string>
     <string name="embedded_ads_proxy">Proxy không quảng cáo</string>
+    <string name="embedded_ads_proxy_summary">Proxy thấy địa chỉ IP của bạn và các kênh bạn xem.</string>
     <string name="embedded_ads_proxy_custom">Tùy chỉnh</string>
     <string name="custom_embedded_ads_proxy">Proxy tùy chỉnh</string>
     <string name="custom_embedded_ads_proxy_summary">Địa chỉ của proxy tương thích với Luminous hoặc TTV LOL, dùng khi Proxy không quảng cáo là Tùy chỉnh.</string>
+    <string name="swap_embedded_ads_client_id">Danh tính swap</string>
+    <string name="swap_embedded_ads_client_id_summary">Ứng dụng Twitch mà swap giả danh khi yêu cầu Twitch cấp một bản sao luồng. Mặc định là Web. Hãy thử ứng dụng khác nếu các đoạn nghỉ quảng cáo không còn được thay thế.</string>
+    <string name="swap_embedded_ads_client_id_web">Web</string>
+    <string name="swap_embedded_ads_client_id_tv">TV</string>
+    <string name="swap_embedded_ads_client_id_developer">Nhà phát triển</string>
+    <string name="swap_embedded_ads_client_id_appeals">Appeals</string>
     <string name="ignore_ad_events">Bỏ qua sự kiện quảng cáo</string>
     <string name="block_analytics">Chặn phân tích</string>
     <string name="disable_update_prompts">Tắt lời nhắc cập nhật</string>
@@ -22,6 +33,7 @@
     <string name="hide_bits_buttons">Ẩn nút Bits</string>
     <string name="hide_channel_points_buttons">Ẩn nút Điểm kênh</string>
     <string name="hide_community_highlights">Ẩn điểm nổi bật cộng đồng</string>
+    <string name="hide_unique_chat_banner">Ẩn biểu ngữ chat độc nhất</string>
     <string name="hide_chat_badges">Ẩn huy hiệu trò chuyện</string>
     <string name="hide_welcome_message">Ẩn tin nhắn chào mừng</string>
     <string name="keep_deleted_messages">Giữ tin nhắn đã xóa</string>
@@ -30,6 +42,8 @@
     <string name="keep_chat_after_a_clear">Giữ trò chuyện sau khi bị xóa sạch</string>
     <string name="hide_blocked_messages">Ẩn tin nhắn bị chặn</string>
     <string name="shrink_giant_emotes">Thu nhỏ emote khổng lồ</string>
+    <string name="third_party_emotes">Emote bên thứ ba</string>
+    <string name="third_party_emotes_summary">Các dịch vụ emote thấy địa chỉ IP của bạn và những kênh mà bạn mở chat.</string>
     <string name="hide_sub_and_gift_notices">Ẩn thông báo đăng ký và quà tặng</string>
     <string name="hide_shared_chat_from_other_channels">Ẩn trò chuyện chung từ các kênh khác</string>
     <string name="hide_watch_streaks">Ẩn chuỗi xem</string>
@@ -78,6 +92,7 @@
     <string name="section_chat_buttons">Nút trò chuyện</string>
     <string name="section_community_highlights">Điểm nổi bật cộng đồng</string>
     <string name="section_chat_messages">Tin nhắn trò chuyện</string>
+    <string name="section_emotes">Emote</string>
     <string name="section_video_ads">Quảng cáo video</string>
     <string name="section_embedded_ads">Quảng cáo nhúng</string>
     <string name="section_promotions">Khuyến mãi</string>

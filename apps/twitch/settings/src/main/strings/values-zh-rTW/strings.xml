@@ -2,11 +2,22 @@
 <resources>
     <string name="block_video_ads">封鎖影片廣告</string>
     <string name="block_embedded_ads">封鎖內嵌廣告</string>
-    <string name="block_embedded_ads_summary">代理伺服器看得到你的 IP 位址和你觀看的頻道。</string>
+    <string name="block_embedded_ads_summary">播放無廣告直播時，掉寶可能不計入。</string>
+    <string name="embedded_ads_method">無廣告直播</string>
+    <string name="embedded_ads_method_summary">代理提供整個直播串流，而切換方式僅在廣告時段播放 Twitch 彈出式播放器的串流。</string>
+    <string name="embedded_ads_method_proxy">代理</string>
+    <string name="embedded_ads_method_swap">切換</string>
     <string name="embedded_ads_proxy">無廣告代理伺服器</string>
+    <string name="embedded_ads_proxy_summary">代理可以看到你的 IP 位址和你觀看的頻道。</string>
     <string name="embedded_ads_proxy_custom">自訂</string>
     <string name="custom_embedded_ads_proxy">自訂代理伺服器</string>
     <string name="custom_embedded_ads_proxy_summary">相容於 Luminous 或 TTV LOL 的代理伺服器位址，在「無廣告代理伺服器」設為「自訂」時使用。</string>
+    <string name="swap_embedded_ads_client_id">切換身分</string>
+    <string name="swap_embedded_ads_client_id_summary">切換在向 Twitch 請求直播副本時所偽裝的 Twitch 應用程式。預設是 Web。若廣告時段不再被替換，可嘗試其他應用程式。</string>
+    <string name="swap_embedded_ads_client_id_web">網頁版</string>
+    <string name="swap_embedded_ads_client_id_tv">電視版</string>
+    <string name="swap_embedded_ads_client_id_developer">開發人員</string>
+    <string name="swap_embedded_ads_client_id_appeals">Appeals</string>
     <string name="ignore_ad_events">忽略廣告事件</string>
     <string name="block_analytics">封鎖分析</string>
     <string name="disable_update_prompts">停用更新提示</string>
@@ -22,6 +33,7 @@
     <string name="hide_bits_buttons">隱藏 Bits 按鈕</string>
     <string name="hide_channel_points_buttons">隱藏頻道點數按鈕</string>
     <string name="hide_community_highlights">隱藏社群精彩時刻</string>
+    <string name="hide_unique_chat_banner">隱藏獨特聊天橫幅</string>
     <string name="hide_chat_badges">隱藏聊天徽章</string>
     <string name="hide_welcome_message">隱藏歡迎訊息</string>
     <string name="keep_deleted_messages">保留已刪除的訊息</string>
@@ -30,6 +42,8 @@
     <string name="keep_chat_after_a_clear">清除後保留聊天</string>
     <string name="hide_blocked_messages">隱藏已封鎖的訊息</string>
     <string name="shrink_giant_emotes">縮小巨型表情符號</string>
+    <string name="third_party_emotes">第三方表情</string>
+    <string name="third_party_emotes_summary">表情服務可以看到你的 IP 位址以及你開啟其聊天的頻道。</string>
     <string name="hide_sub_and_gift_notices">隱藏訂閱和贈送通知</string>
     <string name="hide_shared_chat_from_other_channels">隱藏其他頻道的共享聊天</string>
     <string name="hide_watch_streaks">隱藏連續觀看紀錄</string>
@@ -78,6 +92,7 @@
     <string name="section_chat_buttons">聊天按鈕</string>
     <string name="section_community_highlights">社群精彩時刻</string>
     <string name="section_chat_messages">聊天訊息</string>
+    <string name="section_emotes">表情</string>
     <string name="section_video_ads">影片廣告</string>
     <string name="section_embedded_ads">嵌入式廣告</string>
     <string name="section_promotions">推廣</string>

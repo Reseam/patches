@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">حظر الإعلانات المضمَّنة</string>
-    <string name="block_embedded_ads_description">يحمّل البث المباشر دون إعلانات عبر خادم وكيل تابع لجهة خارجية، يرى عنوان IP الخاص بك والقنوات التي تشاهدها.</string>
+    <string name="block_embedded_ads_description">يشغّل البث المباشر دون الإعلانات التي بداخله، عبر خادم وكيل تابع لجهة خارجية أو من مشغّل Twitch المنبثق.</string>
     <string name="block_video_ads">حظر إعلانات الفيديو</string>
     <string name="block_video_ads_description">يحظر الإعلانات التي يطلبها Twitch بنفسه، لكن الإعلانات داخل البث المباشر تتطلب «حظر الإعلانات المضمَّنة».</string>
     <string name="ignore_ad_events">تجاهل أحداث الإعلانات</string>
@@ -44,6 +44,8 @@
     <string name="hide_channel_points_buttons_description">يخفي زر نقاط القناة بجانب حقل الدردشة وفي الدردشة الأفقية.</string>
     <string name="hide_community_highlights">إخفاء أبرز لحظات المجتمع</string>
     <string name="hide_community_highlights_description">يخفي الرسائل المثبّتة وقطارات الحماس والاستطلاعات والتوقعات وسائر الأبرز فوق الدردشة.</string>
+    <string name="hide_unique_chat_banner">إخفاء شعار الدردشة الفريدة</string>
+    <string name="hide_unique_chat_banner_description">يُخفي شعار الدردشة الفريدة فوق حقل الدردشة.</string>
     <string name="hide_chat_badges">إخفاء شارات الدردشة</string>
     <string name="hide_chat_badges_description">يخفي الشارات بجانب الأسماء في الدردشة.</string>
     <string name="hide_welcome_message">إخفاء رسالة الترحيب</string>
@@ -56,6 +58,8 @@
     <string name="hide_blocked_messages_description">في القنوات التي تشرف عليها، يزيل العنصر النائب الذي يعرضه Twitch مكان رسالة مستخدم محظور.</string>
     <string name="shrink_giant_emotes">تصغير الوجوه التعبيرية العملاقة</string>
     <string name="shrink_giant_emotes_description">يعرض الوجوه التعبيرية المكبّرة بـ Bits بحجمها العادي.</string>
+    <string name="third_party_emotes">رموز تعبيرية من جهات خارجية</string>
+    <string name="third_party_emotes_description">يُظهر رموز 7TV وBetterTTV وFrankerFaceZ التعبيرية في الدردشة، محمّلة من تلك الخدمات.</string>
     <string name="hide_sub_and_gift_notices">إخفاء إشعارات الاشتراكات والهدايا</string>
     <string name="hide_sub_and_gift_notices_description">يخفي أسطر الدردشة الخاصة بالاشتراكات وتجديدها والاشتراكات المُهداة.</string>
     <string name="hide_shared_chat_from_other_channels">إخفاء الدردشة المشتركة من القنوات الأخرى</string>
@@ -70,4 +74,12 @@
     <string name="hide_content_classification_label_description">يخفي تسميات مثل «مخصّص لفئات معيّنة من الجمهور» أعلى المشغّل.</string>
     <string name="skip_mature_content_warnings">تخطّي تحذيرات المحتوى المخصّص للبالغين</string>
     <string name="skip_mature_content_warnings_description">يبدأ البث والفيديوهات المصنّفة للبالغين دون شاشة التحذير.</string>
+    <string name="theme">المظهر</string>
+    <string name="theme_description">يغيّر ألوان الخلفية الفاتحة والداكنة.</string>
+    <string name="theme_dark_theme_background_color">لون الخلفية الداكنة</string>
+    <string name="theme_dark_theme_background_color_description">اللون الذي يحل محل الخلفية الداكنة لـ Twitch، بصيغة ‎#AARRGGBB.</string>
+    <string name="theme_light_theme_background_color">لون الخلفية الفاتحة</string>
+    <string name="theme_light_theme_background_color_description">اللون الذي يحل محل الخلفية الفاتحة لـ Twitch، بصيغة ‎#AARRGGBB.</string>
+    <string name="theme_material_you">Material You</string>
+    <string name="theme_material_you_description">يستخدم ألوانًا من خلفية شاشتك بدلًا من خيارات لون الخلفية. يتغيّر بنفسجي Twitch والخلفيات على Android 12 والأحدث، والبطاقات على Android 14 والأحدث.</string>
 </resources>

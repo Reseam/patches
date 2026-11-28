@@ -88,6 +88,12 @@
     <string name="static_stickers_description">يعرض الملصقات كصور ثابتة.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_description">يرسل الرموز التعبيرية المخصصة المقفلة كروابط صور.</string>
+    <string name="default_to_phoenix">التشغيل على Phoenix افتراضيًا</string>
+    <string name="default_to_phoenix_description">يضيف خيارًا يشغّل عميل Phoenix الأصلي في Discord بدلًا من عميل React Native. ولا يزال Discord يعود إلى React Native عند فشل بدء Phoenix ثلاث مرات متتالية.</string>
+    <string name="grant_phoenix_access">منح الوصول إلى Phoenix</string>
+    <string name="grant_phoenix_access_description">يفتح Phoenix لحساب كانت تجربة الوصول ستمنعه منه.</string>
+    <string name="log_phoenix_bridge">تسجيل جسر Phoenix</string>
+    <string name="log_phoenix_bridge_description">يكتب تحديثات عرض Phoenix ونداءات المضيف إلى logcat، لتطوير تعديلات Phoenix.</string>
     <string name="local_themes">المظاهر المحلية</string>
     <string name="local_themes_description">يفتح مظاهر Nitro على هذا الهاتف.</string>
     <string name="premium_app_icons">أيقونات التطبيق المميزة</string>

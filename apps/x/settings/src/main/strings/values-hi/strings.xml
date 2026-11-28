@@ -140,6 +140,8 @@
     <string name="hide_media_menu_grok_summary">Grok से इमेज बदलें और Grok से वीडियो बनाएँ।</string>
     <string name="phone_layout">बड़ी स्क्रीन पर फ़ोन लेआउट</string>
     <string name="phone_layout_summary">टैबलेट और खुले फ़ोल्डेबल फ़ोन पर नेविगेशन बार को नीचे रखता है।</string>
+    <string name="glass_navigation_bar">ग्लास नेविगेशन बार</string>
+    <string name="glass_navigation_bar_summary">X का पारभासी ग्लास नेविगेशन बार दिखाता है।</string>
     <string name="double_tap_seek">दो बार टैप पर सीक</string>
     <string name="double_tap_seek_summary">वीडियो पर दो बार टैप करने से कितना आगे-पीछे जाना है।</string>
     <string name="double_tap_seek_3">3 सेकंड</string>

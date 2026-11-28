@@ -88,6 +88,12 @@
     <string name="static_stickers_description">Çıkartmaları hareketsiz resim olarak gösterir.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_description">Kilitli özel emojileri resim bağlantısı olarak gönderir.</string>
+    <string name="default_to_phoenix">Varsayılan olarak Phoenix</string>
+    <string name="default_to_phoenix_description">Discord\'un React Native istemcisi yerine yerel Phoenix istemcisini başlatan bir ayar ekler. Phoenix art arda üç kez başlatılamazsa Discord yine de React Native\'e döner.</string>
+    <string name="grant_phoenix_access">Phoenix erişimi ver</string>
+    <string name="grant_phoenix_access_description">Erişim denemesinin normalde dışarıda bırakacağı bir hesaba Phoenix\'i açar.</string>
+    <string name="log_phoenix_bridge">Phoenix köprüsünü günlüğe yaz</string>
+    <string name="log_phoenix_bridge_description">Phoenix yamaları geliştirmek için Phoenix\'in görünüm güncellemelerini ve host çağrılarını logcat\'e yazar.</string>
     <string name="local_themes">Yerel temalar</string>
     <string name="local_themes_description">Nitro temalarının kilidini bu telefonda açar.</string>
     <string name="premium_app_icons">Premium uygulama simgeleri</string>

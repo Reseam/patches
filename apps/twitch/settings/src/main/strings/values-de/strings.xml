@@ -2,11 +2,22 @@
 <resources>
     <string name="block_video_ads">Videowerbung blockieren</string>
     <string name="block_embedded_ads">Eingebettete Werbung blockieren</string>
-    <string name="block_embedded_ads_summary">Der Proxy sieht deine IP-Adresse und die Kanäle, die du ansiehst.</string>
+    <string name="block_embedded_ads_summary">Drops zählen möglicherweise nicht, während ein werbefreier Stream läuft.</string>
+    <string name="embedded_ads_method">Werbefreier Stream</string>
+    <string name="embedded_ads_method_summary">Ein Proxy liefert den gesamten Stream, während ein Wechsel während der Werbepausen den Stream von Twitchs Popout-Player abspielt.</string>
+    <string name="embedded_ads_method_proxy">Proxy</string>
+    <string name="embedded_ads_method_swap">Wechseln</string>
     <string name="embedded_ads_proxy">Werbefreier Proxy</string>
+    <string name="embedded_ads_proxy_summary">Der Proxy sieht deine IP-Adresse und die Kanäle, die du ansiehst.</string>
     <string name="embedded_ads_proxy_custom">Benutzerdefiniert</string>
     <string name="custom_embedded_ads_proxy">Eigener Proxy</string>
     <string name="custom_embedded_ads_proxy_summary">Die Adresse eines mit Luminous oder TTV LOL kompatiblen Proxys. Wird verwendet, wenn „Werbefreier Proxy“ auf Benutzerdefiniert steht.</string>
+    <string name="swap_embedded_ads_client_id">Wechsel-Identität</string>
+    <string name="swap_embedded_ads_client_id_summary">Die Twitch-App, als die sich ein Wechsel ausgibt, wenn er Twitch um eine Kopie des Streams bittet. Web ist die Standardeinstellung. Probiere eine andere App, wenn Werbepausen nicht mehr gewechselt werden.</string>
+    <string name="swap_embedded_ads_client_id_web">Web</string>
+    <string name="swap_embedded_ads_client_id_tv">TV</string>
+    <string name="swap_embedded_ads_client_id_developer">Entwickler</string>
+    <string name="swap_embedded_ads_client_id_appeals">Appeals</string>
     <string name="ignore_ad_events">Werbeereignisse ignorieren</string>
     <string name="block_analytics">Analysedaten blockieren</string>
     <string name="disable_update_prompts">Update-Hinweise deaktivieren</string>
@@ -22,6 +33,7 @@
     <string name="hide_bits_buttons">Bits-Schaltflächen ausblenden</string>
     <string name="hide_channel_points_buttons">Kanalpunkte-Schaltflächen ausblenden</string>
     <string name="hide_community_highlights">Community-Highlights ausblenden</string>
+    <string name="hide_unique_chat_banner">Banner „Einzigartiger Chat“ ausblenden</string>
     <string name="hide_chat_badges">Chat-Abzeichen ausblenden</string>
     <string name="hide_welcome_message">Willkommensnachricht ausblenden</string>
     <string name="keep_deleted_messages">Gelöschte Nachrichten behalten</string>
@@ -30,6 +42,8 @@
     <string name="keep_chat_after_a_clear">Chat nach dem Leeren behalten</string>
     <string name="hide_blocked_messages">Blockierte Nachrichten ausblenden</string>
     <string name="shrink_giant_emotes">Riesige Emotes verkleinern</string>
+    <string name="third_party_emotes">Emotes von Drittanbietern</string>
+    <string name="third_party_emotes_summary">Die Emote-Dienste sehen deine IP-Adresse und die Kanäle, deren Chat du öffnest.</string>
     <string name="hide_sub_and_gift_notices">Abo- und Geschenkhinweise ausblenden</string>
     <string name="hide_shared_chat_from_other_channels">Geteilten Chat anderer Kanäle ausblenden</string>
     <string name="hide_watch_streaks">Zuschauserien ausblenden</string>
@@ -78,6 +92,7 @@
     <string name="section_chat_buttons">Chat-Schaltflächen</string>
     <string name="section_community_highlights">Community-Highlights</string>
     <string name="section_chat_messages">Chatnachrichten</string>
+    <string name="section_emotes">Emotes</string>
     <string name="section_video_ads">Videowerbung</string>
     <string name="section_embedded_ads">Eingebettete Werbung</string>
     <string name="section_promotions">Werbeangebote</string>

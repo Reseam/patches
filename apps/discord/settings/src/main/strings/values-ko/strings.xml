@@ -16,6 +16,12 @@
     <string name="colored_names_summary">멘션, 입력 중 표시, 음성 채널, 멤버 목록에서 이름을 역할 색상으로 표시합니다.</string>
     <string name="custom_themes">맞춤 테마</string>
     <string name="custom_themes_summary">Reseam 테마를 포함한 테마를 만들고, 편집하고, 공유할 수 있습니다.</string>
+    <string name="choose_theme">테마 선택</string>
+    <string name="choose_theme_summary">두 Discord 클라이언트가 함께 사용하는 테마를 선택합니다.</string>
+    <string name="import_theme">테마 가져오기</string>
+    <string name="import_theme_summary">.reseam-theme.json 파일에서 테마를 추가하고 적용합니다.</string>
+    <string name="default_to_phoenix">기본값을 Phoenix로</string>
+    <string name="default_to_phoenix_summary">React Native 클라이언트 대신 Discord의 네이티브 Phoenix 클라이언트를 실행합니다.</string>
     <string name="delete_without_confirmation">확인 없이 삭제</string>
     <string name="developer_menu">개발자 메뉴</string>
     <string name="developer_menu_summary">설정에 Discord의 개발자 도구를 표시합니다.</string>

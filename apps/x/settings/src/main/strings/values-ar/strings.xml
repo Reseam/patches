@@ -141,6 +141,8 @@
     <string name="hide_media_menu_grok_summary">«تعديل الصورة باستخدام Grok» و«إنشاء فيديو باستخدام Grok».</string>
     <string name="phone_layout">تخطيط الهاتف على الشاشات الكبيرة</string>
     <string name="phone_layout_summary">يُبقي شريط التنقل في الأسفل على الأجهزة اللوحية والهواتف المفتوحة.</string>
+    <string name="glass_navigation_bar">شريط التنقل الزجاجي</string>
+    <string name="glass_navigation_bar_summary">يُظهر شريط التنقل الزجاجي الشفاف في X.</string>
     <string name="double_tap_seek">قفزة النقر مرتين</string>
     <string name="double_tap_seek_summary">مقدار القفز عند النقر مرتين على فيديو.</string>
     <string name="double_tap_seek_3">٣ ثوانٍ</string>

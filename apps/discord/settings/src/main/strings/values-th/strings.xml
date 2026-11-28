@@ -16,6 +16,12 @@
     <string name="colored_names_summary">แสดงชื่อด้วยสีของบทบาทในการกล่าวถึง สถานะกำลังพิมพ์ ช่องเสียง และรายชื่อสมาชิก</string>
     <string name="custom_themes">ธีมที่กำหนดเอง</string>
     <string name="custom_themes_summary">สร้าง แก้ไข และแชร์ธีมได้ รวมถึงธีม Reseam</string>
+    <string name="choose_theme">เลือกธีม</string>
+    <string name="choose_theme_summary">เลือกธีมที่ไคลเอนต์ Discord ทั้งสองใช้</string>
+    <string name="import_theme">นำเข้าธีม</string>
+    <string name="import_theme_summary">เพิ่มธีมจากไฟล์ .reseam-theme.json แล้วนำไปใช้</string>
+    <string name="default_to_phoenix">ใช้ Phoenix เป็นค่าเริ่มต้น</string>
+    <string name="default_to_phoenix_summary">เปิดไคลเอนต์ Phoenix ดั้งเดิมของ Discord แทนไคลเอนต์ React Native</string>
     <string name="delete_without_confirmation">ลบโดยไม่ต้องยืนยัน</string>
     <string name="developer_menu">เมนูนักพัฒนาซอฟต์แวร์</string>
     <string name="developer_menu_summary">แสดงเครื่องมือนักพัฒนาซอฟต์แวร์ของ Discord ในการตั้งค่า</string>

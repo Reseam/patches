@@ -140,6 +140,8 @@
     <string name="hide_media_menu_grok_summary">Görseli Grok ile düzenle ve Grok ile video oluştur.</string>
     <string name="phone_layout">Büyük ekranlarda telefon düzeni</string>
     <string name="phone_layout_summary">Tabletlerde ve açılmış katlanabilir telefonlarda gezinme çubuğunu altta tutar.</string>
+    <string name="glass_navigation_bar">Cam gezinme çubuğu</string>
+    <string name="glass_navigation_bar_summary">X\'in yarı saydam cam gezinme çubuğunu gösterir.</string>
     <string name="double_tap_seek">Çift dokunarak atlama</string>
     <string name="double_tap_seek_summary">Videoya çift dokunduğunuzda ne kadar atlanacağı.</string>
     <string name="double_tap_seek_3">3 saniye</string>

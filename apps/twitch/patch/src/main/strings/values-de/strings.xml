@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">Eingebettete Werbung blockieren</string>
-    <string name="block_embedded_ads_description">Lädt Livestreams werbefrei über einen Drittanbieter-Proxy, der deine IP-Adresse und die Kanäle sieht, die du ansiehst.</string>
+    <string name="block_embedded_ads_description">Spielt Livestreams ohne die darin enthaltenen Werbeanzeigen ab, über einen Drittanbieter-Proxy oder Twitchs Popout-Player.</string>
     <string name="block_video_ads">Videowerbung blockieren</string>
     <string name="block_video_ads_description">Blockiert die Werbung, die Twitch selbst anfordert, aber Werbung in Livestreams braucht „Eingebettete Werbung blockieren“.</string>
     <string name="ignore_ad_events">Werbeereignisse ignorieren</string>
@@ -44,6 +44,8 @@
     <string name="hide_channel_points_buttons_description">Blendet die Kanalpunkte-Schaltfläche neben dem Chatfeld und im Querformat-Chat aus.</string>
     <string name="hide_community_highlights">Community-Highlights ausblenden</string>
     <string name="hide_community_highlights_description">Blendet angeheftete Nachrichten, Hype Trains, Umfragen, Vorhersagen und andere Highlights über dem Chat aus.</string>
+    <string name="hide_unique_chat_banner">Banner „Einzigartiger Chat“ ausblenden</string>
+    <string name="hide_unique_chat_banner_description">Blendet das Banner „Einzigartiger Chat“ über dem Chatfeld aus.</string>
     <string name="hide_chat_badges">Chat-Abzeichen ausblenden</string>
     <string name="hide_chat_badges_description">Blendet die Abzeichen neben Namen im Chat aus.</string>
     <string name="hide_welcome_message">Willkommensnachricht ausblenden</string>
@@ -56,6 +58,8 @@
     <string name="hide_blocked_messages_description">Entfernt in Kanälen, die du moderierst, den Platzhalter, den Twitch für Nachrichten blockierter Nutzer zeigt.</string>
     <string name="shrink_giant_emotes">Riesige Emotes verkleinern</string>
     <string name="shrink_giant_emotes_description">Zeigt mit Bits vergrößerte Emotes in normaler Größe.</string>
+    <string name="third_party_emotes">Emotes von Drittanbietern</string>
+    <string name="third_party_emotes_description">Zeigt Emotes von 7TV, BetterTTV und FrankerFaceZ im Chat, geladen von diesen Diensten.</string>
     <string name="hide_sub_and_gift_notices">Abo- und Geschenkhinweise ausblenden</string>
     <string name="hide_sub_and_gift_notices_description">Blendet die Chatzeilen für Abos, erneute Abos und Geschenkabos aus.</string>
     <string name="hide_shared_chat_from_other_channels">Geteilten Chat anderer Kanäle ausblenden</string>
@@ -70,4 +74,12 @@
     <string name="hide_content_classification_label_description">Blendet Hinweise wie „Für bestimmte Zielgruppen vorgesehen“ oben im Player aus.</string>
     <string name="skip_mature_content_warnings">Warnungen zu Inhalten für Erwachsene überspringen</string>
     <string name="skip_mature_content_warnings_description">Startet Streams und Videos, die für ein erwachsenes Publikum gekennzeichnet sind, ohne Warnbildschirm.</string>
+    <string name="theme">Design</string>
+    <string name="theme_description">Ändert die helle und die dunkle Hintergrundfarbe.</string>
+    <string name="theme_dark_theme_background_color">Dunkle Hintergrundfarbe</string>
+    <string name="theme_dark_theme_background_color_description">Die Farbe, die den dunklen Hintergrund von Twitch ersetzt, als #AARRGGBB.</string>
+    <string name="theme_light_theme_background_color">Helle Hintergrundfarbe</string>
+    <string name="theme_light_theme_background_color_description">Die Farbe, die den hellen Hintergrund von Twitch ersetzt, als #AARRGGBB.</string>
+    <string name="theme_material_you">Material You</string>
+    <string name="theme_material_you_description">Verwendet Farben aus deinem Hintergrundbild statt der Hintergrundfarboptionen. Twitch-Lila und die Hintergründe ändern sich ab Android 12, Karten ab Android 14.</string>
 </resources>

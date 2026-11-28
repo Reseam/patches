@@ -2,11 +2,22 @@
 <resources>
     <string name="block_video_ads">動画広告をブロック</string>
     <string name="block_embedded_ads">埋め込み広告をブロック</string>
-    <string name="block_embedded_ads_summary">プロキシにはあなたの IP アドレスと視聴するチャンネルが見えます。</string>
+    <string name="block_embedded_ads_summary">広告なし配信の再生中は、Drops がカウントされないことがあります。</string>
+    <string name="embedded_ads_method">広告なし配信</string>
+    <string name="embedded_ads_method_summary">プロキシは配信全体を配信し、スワップは広告の間だけ Twitch のポップアウトプレーヤーの配信を再生します。</string>
+    <string name="embedded_ads_method_proxy">プロキシ</string>
+    <string name="embedded_ads_method_swap">スワップ</string>
     <string name="embedded_ads_proxy">広告なしプロキシ</string>
+    <string name="embedded_ads_proxy_summary">プロキシはあなたの IP アドレスと視聴するチャンネルを把握します。</string>
     <string name="embedded_ads_proxy_custom">カスタム</string>
     <string name="custom_embedded_ads_proxy">カスタムプロキシ</string>
     <string name="custom_embedded_ads_proxy_summary">Luminous または TTV LOL 互換のプロキシのアドレス。「広告なしプロキシ」がカスタムのときに使われます。</string>
+    <string name="swap_embedded_ads_client_id">スワップの識別</string>
+    <string name="swap_embedded_ads_client_id_summary">スワップが Twitch に配信のコピーを要求するときに名乗る Twitch アプリです。既定は Web です。広告が差し替えられなくなったら別のアプリを試してください。</string>
+    <string name="swap_embedded_ads_client_id_web">Web</string>
+    <string name="swap_embedded_ads_client_id_tv">TV</string>
+    <string name="swap_embedded_ads_client_id_developer">開発者</string>
+    <string name="swap_embedded_ads_client_id_appeals">Appeals</string>
     <string name="ignore_ad_events">広告イベントを無視</string>
     <string name="block_analytics">アナリティクスをブロック</string>
     <string name="disable_update_prompts">アップデートの案内を無効にする</string>
@@ -22,6 +33,7 @@
     <string name="hide_bits_buttons">Bits ボタンを非表示</string>
     <string name="hide_channel_points_buttons">チャンネルポイントのボタンを非表示</string>
     <string name="hide_community_highlights">コミュニティハイライトを非表示</string>
+    <string name="hide_unique_chat_banner">ユニークチャットのバナーを非表示</string>
     <string name="hide_chat_badges">チャットのバッジを非表示</string>
     <string name="hide_welcome_message">ウェルカムメッセージを非表示</string>
     <string name="keep_deleted_messages">削除されたメッセージを残す</string>
@@ -30,6 +42,8 @@
     <string name="keep_chat_after_a_clear">クリア後もチャットを残す</string>
     <string name="hide_blocked_messages">ブロックしたメッセージを非表示</string>
     <string name="shrink_giant_emotes">巨大なエモートを縮小</string>
+    <string name="third_party_emotes">サードパーティのエモート</string>
+    <string name="third_party_emotes_summary">エモートサービスは、あなたの IP アドレスと、チャットを開いたチャンネルを把握します。</string>
     <string name="hide_sub_and_gift_notices">サブスクとギフトの通知を非表示</string>
     <string name="hide_shared_chat_from_other_channels">ほかのチャンネルの共有チャットを非表示</string>
     <string name="hide_watch_streaks">視聴ストリークを非表示</string>
@@ -78,6 +92,7 @@
     <string name="section_chat_buttons">チャットのボタン</string>
     <string name="section_community_highlights">コミュニティハイライト</string>
     <string name="section_chat_messages">チャットのメッセージ</string>
+    <string name="section_emotes">エモート</string>
     <string name="section_video_ads">動画広告</string>
     <string name="section_embedded_ads">埋め込み広告</string>
     <string name="section_promotions">プロモーション</string>

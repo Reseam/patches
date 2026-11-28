@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">Bloquear anuncios integrados</string>
-    <string name="block_embedded_ads_description">Carga las transmisiones en vivo sin anuncios a través de un proxy de terceros, que ve tu dirección IP y los canales que miras.</string>
+    <string name="block_embedded_ads_description">Reproduce directos sin los anuncios que llevan dentro, mediante un proxy de terceros o el reproductor emergente de Twitch.</string>
     <string name="block_video_ads">Bloquear anuncios de video</string>
     <string name="block_video_ads_description">Bloquea los anuncios que el propio Twitch solicita, pero los anuncios dentro de las transmisiones en vivo necesitan \"Bloquear anuncios integrados\".</string>
     <string name="ignore_ad_events">Ignorar eventos de anuncios</string>
@@ -44,6 +44,8 @@
     <string name="hide_channel_points_buttons_description">Oculta el botón de puntos de canal junto al campo del chat y en el chat horizontal.</string>
     <string name="hide_community_highlights">Ocultar destacados de la comunidad</string>
     <string name="hide_community_highlights_description">Oculta los mensajes fijados, hype trains, encuestas, predicciones y demás destacados sobre el chat.</string>
+    <string name="hide_unique_chat_banner">Ocultar el banner de chat único</string>
+    <string name="hide_unique_chat_banner_description">Oculta el banner de chat único que aparece sobre el campo de chat.</string>
     <string name="hide_chat_badges">Ocultar insignias del chat</string>
     <string name="hide_chat_badges_description">Oculta las insignias junto a los nombres en el chat.</string>
     <string name="hide_welcome_message">Ocultar mensaje de bienvenida</string>
@@ -56,6 +58,8 @@
     <string name="hide_blocked_messages_description">En los canales que moderas, quita el marcador que muestra Twitch para el mensaje de un usuario bloqueado.</string>
     <string name="shrink_giant_emotes">Reducir emotes gigantes</string>
     <string name="shrink_giant_emotes_description">Muestra en tamaño normal los emotes agrandados con Bits.</string>
+    <string name="third_party_emotes">Emotes de terceros</string>
+    <string name="third_party_emotes_description">Muestra los emotes de 7TV, BetterTTV y FrankerFaceZ en el chat, cargados desde esos servicios.</string>
     <string name="hide_sub_and_gift_notices">Ocultar avisos de suscripciones y regalos</string>
     <string name="hide_sub_and_gift_notices_description">Oculta las líneas del chat de suscripciones, renovaciones y suscripciones de regalo.</string>
     <string name="hide_shared_chat_from_other_channels">Ocultar chat compartido de otros canales</string>
@@ -70,4 +74,12 @@
     <string name="hide_content_classification_label_description">Oculta etiquetas como Intended for certain audiences en la parte superior del reproductor.</string>
     <string name="skip_mature_content_warnings">Omitir advertencias de contenido para adultos</string>
     <string name="skip_mature_content_warnings_description">Inicia sin pantalla de advertencia las transmisiones y videos marcados para público adulto.</string>
+    <string name="theme">Tema</string>
+    <string name="theme_description">Cambia los colores de fondo claro y oscuro.</string>
+    <string name="theme_dark_theme_background_color">Color de fondo oscuro</string>
+    <string name="theme_dark_theme_background_color_description">El color que reemplaza el fondo oscuro de Twitch, en formato #AARRGGBB.</string>
+    <string name="theme_light_theme_background_color">Color de fondo claro</string>
+    <string name="theme_light_theme_background_color_description">El color que reemplaza el fondo claro de Twitch, en formato #AARRGGBB.</string>
+    <string name="theme_material_you">Material You</string>
+    <string name="theme_material_you_description">Usa colores de tu fondo de pantalla en lugar de las opciones de color de fondo. El morado de Twitch y los fondos cambian en Android 12 o posterior, y las tarjetas en Android 14 o posterior.</string>
 </resources>

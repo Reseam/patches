@@ -16,6 +16,12 @@
     <string name="colored_names_summary">Окрашивает имена в цвет роли в упоминаниях, индикаторе набора, голосовых каналах и списках участников.</string>
     <string name="custom_themes">Свои темы</string>
     <string name="custom_themes_summary">Позволяет создавать, изменять и отправлять темы, включая тему Reseam.</string>
+    <string name="choose_theme">Выбрать тему</string>
+    <string name="choose_theme_summary">Выбирает тему, которую используют оба клиента Discord.</string>
+    <string name="import_theme">Импортировать тему</string>
+    <string name="import_theme_summary">Добавляет тему из файла .reseam-theme.json и применяет её.</string>
+    <string name="default_to_phoenix">Phoenix по умолчанию</string>
+    <string name="default_to_phoenix_summary">Запускает нативный клиент Phoenix в Discord вместо клиента на React Native.</string>
     <string name="delete_without_confirmation">Удалять без подтверждения</string>
     <string name="developer_menu">Меню разработчика</string>
     <string name="developer_menu_summary">Показывает инструменты разработчика Discord в настройках.</string>

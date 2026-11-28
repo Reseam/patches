@@ -2,11 +2,22 @@
 <resources>
     <string name="block_video_ads">동영상 광고 차단</string>
     <string name="block_embedded_ads">삽입 광고 차단</string>
-    <string name="block_embedded_ads_summary">프록시는 내 IP 주소와 시청하는 채널을 볼 수 있습니다.</string>
+    <string name="block_embedded_ads_summary">광고 없는 방송이 재생되는 동안에는 드롭스가 집계되지 않을 수 있습니다.</string>
+    <string name="embedded_ads_method">광고 없는 방송</string>
+    <string name="embedded_ads_method_summary">프록시는 방송 전체를 제공하고, 스왑은 광고 시간에만 Twitch 팝아웃 플레이어의 방송을 재생합니다.</string>
+    <string name="embedded_ads_method_proxy">프록시</string>
+    <string name="embedded_ads_method_swap">스왑</string>
     <string name="embedded_ads_proxy">광고 없는 프록시</string>
+    <string name="embedded_ads_proxy_summary">프록시는 사용자의 IP 주소와 시청하는 채널을 알 수 있습니다.</string>
     <string name="embedded_ads_proxy_custom">사용자 지정</string>
     <string name="custom_embedded_ads_proxy">사용자 지정 프록시</string>
     <string name="custom_embedded_ads_proxy_summary">Luminous 또는 TTV LOL 호환 프록시 주소로, \'광고 없는 프록시\'가 \'사용자 지정\'일 때 사용합니다.</string>
+    <string name="swap_embedded_ads_client_id">스왑 신원</string>
+    <string name="swap_embedded_ads_client_id_summary">스왑이 Twitch에 방송 사본을 요청할 때 사칭하는 Twitch 앱입니다. 기본값은 Web입니다. 광고 시간이 더 이상 교체되지 않으면 다른 앱을 시도해 보세요.</string>
+    <string name="swap_embedded_ads_client_id_web">Web</string>
+    <string name="swap_embedded_ads_client_id_tv">TV</string>
+    <string name="swap_embedded_ads_client_id_developer">개발자</string>
+    <string name="swap_embedded_ads_client_id_appeals">Appeals</string>
     <string name="ignore_ad_events">광고 이벤트 무시</string>
     <string name="block_analytics">분석 차단</string>
     <string name="disable_update_prompts">업데이트 안내 사용 중지</string>
@@ -22,6 +33,7 @@
     <string name="hide_bits_buttons">Bits 버튼 숨기기</string>
     <string name="hide_channel_points_buttons">채널 포인트 버튼 숨기기</string>
     <string name="hide_community_highlights">커뮤니티 하이라이트 숨기기</string>
+    <string name="hide_unique_chat_banner">고유 채팅 배너 숨기기</string>
     <string name="hide_chat_badges">채팅 배지 숨기기</string>
     <string name="hide_welcome_message">환영 메시지 숨기기</string>
     <string name="keep_deleted_messages">삭제된 메시지 유지</string>
@@ -30,6 +42,8 @@
     <string name="keep_chat_after_a_clear">채팅 지우기 후에도 유지</string>
     <string name="hide_blocked_messages">차단된 메시지 숨기기</string>
     <string name="shrink_giant_emotes">거대한 이모티콘 축소</string>
+    <string name="third_party_emotes">서드파티 이모트</string>
+    <string name="third_party_emotes_summary">이모트 서비스는 사용자의 IP 주소와 채팅을 연 채널을 알 수 있습니다.</string>
     <string name="hide_sub_and_gift_notices">구독 및 선물 알림 숨기기</string>
     <string name="hide_shared_chat_from_other_channels">다른 채널의 공유 채팅 숨기기</string>
     <string name="hide_watch_streaks">시청 연속 기록 숨기기</string>
@@ -78,6 +92,7 @@
     <string name="section_chat_buttons">채팅 버튼</string>
     <string name="section_community_highlights">커뮤니티 하이라이트</string>
     <string name="section_chat_messages">채팅 메시지</string>
+    <string name="section_emotes">이모트</string>
     <string name="section_video_ads">동영상 광고</string>
     <string name="section_embedded_ads">삽입 광고</string>
     <string name="section_promotions">프로모션</string>

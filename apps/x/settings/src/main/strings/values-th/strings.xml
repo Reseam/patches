@@ -139,6 +139,8 @@
     <string name="hide_media_menu_grok_summary">แก้ไขรูปภาพด้วย Grok และสร้างวิดีโอด้วย Grok</string>
     <string name="phone_layout">เลย์เอาต์แบบโทรศัพท์บนหน้าจอขนาดใหญ่</string>
     <string name="phone_layout_summary">แสดงแถบนำทางไว้ด้านล่างบนแท็บเล็ตและโทรศัพท์แบบพับที่กางออก</string>
+    <string name="glass_navigation_bar">แถบนำทางกระจก</string>
+    <string name="glass_navigation_bar_summary">แสดงแถบนำทางกระจกโปร่งแสงของ X</string>
     <string name="double_tap_seek">ข้ามด้วยการแตะสองครั้ง</string>
     <string name="double_tap_seek_summary">ระยะที่ข้ามเมื่อแตะวิดีโอสองครั้ง</string>
     <string name="double_tap_seek_3">3 วินาที</string>
