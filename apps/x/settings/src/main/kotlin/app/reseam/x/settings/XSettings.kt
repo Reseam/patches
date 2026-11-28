@@ -61,6 +61,7 @@ object XSettings : SettingsGroup(XStrings) {
     val hideDiscoverMore by toggle(default = false, icon = Vector.lucide("messages-square"))
     val hideSensitivePosts by toggle(default = false, icon = Vector.lucide("eye-off"))
     val phoneLayout by toggle(default = false, icon = Vector.lucide("smartphone"))
+    val glassNavigationBar by toggle(default = false, icon = Vector.lucide("panel-bottom"))
     val hideMediaMenuPost by toggle(default = false, icon = Vector.lucide("square-pen"))
     val hideMediaMenuOfflineVideos by toggle(default = false, icon = Vector.lucide("cloud-off"))
     val hideMediaMenuGrok by toggle(default = false, icon = Vector.lucide("sparkles"))

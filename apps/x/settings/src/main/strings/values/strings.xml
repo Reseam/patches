@@ -144,6 +144,8 @@
     <string name="hide_media_menu_grok_summary">Edit Image with Grok and Make Video with Grok.</string>
     <string name="phone_layout">Phone layout on large screens</string>
     <string name="phone_layout_summary">Keeps the navigation bar at the bottom on tablets and unfolded phones.</string>
+    <string name="glass_navigation_bar">Glass navigation bar</string>
+    <string name="glass_navigation_bar_summary">Shows X\'s translucent glass navigation bar.</string>
     <string name="double_tap_seek">Double-tap seek</string>
     <string name="double_tap_seek_summary">How far a double tap on a video jumps.</string>
     <string name="double_tap_seek_3">3 seconds</string>
