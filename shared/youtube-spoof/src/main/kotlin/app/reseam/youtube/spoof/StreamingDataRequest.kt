@@ -63,6 +63,8 @@ internal object StreamingDataRequest {
 
     @Synchronized fun usesWebPlayer(): Boolean = configuration.clients.any { it.usesWebPlayer }
 
+    @Synchronized fun prefersNative(): Boolean = configuration.clients[0].native
+
     val clientOsName: String?
         @Synchronized get() = configuration.clients[0].osName
 

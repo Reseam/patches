@@ -36,10 +36,11 @@ internal object InstalledStreams {
         currentVideoId = videoId
     }
 
+    /** Whether the playing video plays natively; null before any video has started. */
     @Synchronized
-    fun currentIsNative(): Boolean {
+    fun currentIsNative(): Boolean? {
         prune()
-        return clients[currentVideoId]?.client?.native == true
+        return currentVideoId?.let { clients[it]?.client?.native == true }
     }
 
     @Synchronized

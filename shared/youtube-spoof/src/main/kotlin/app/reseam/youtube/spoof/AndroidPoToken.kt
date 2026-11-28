@@ -56,7 +56,10 @@ internal object NativeTokens {
  */
 @Export
 fun mintNativePoToken(binding: ByteArray?, mode: Int): ByteArray? {
-    if (mode != INTEGRITY_MODE || binding == null || !InstalledStreams.currentIsNative()) return null
+    if (mode != INTEGRITY_MODE || binding == null || !isSpoofingEnabled()) return null
+    // The token is bound to the account and serves the session. YouTube Music asks for it once, at
+    // startup, before any video plays, so it gets one then only if the chosen client is the native one.
+    if (!(InstalledStreams.currentIsNative() ?: StreamingDataRequest.prefersNative())) return null
     // The native client mints off the main thread; never block it if that ever changes.
     if (isMainThread()) return null
     return try {
