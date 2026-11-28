@@ -7,6 +7,7 @@ import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.appEntry
 import app.reseam.patch.before
+import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.points
@@ -84,10 +85,13 @@ val showAiLabels = patch(AiLabelsPatchStrings.showAiLabels) {
     }
 }
 
-// The composable that lays out one photo in a post: the photo, then X's badges over it.
+private val mediaTileFrame = klass("mediaTileFrame") { strings("MediaTileFrame(shape=") }
+
+// The composable that lays out one photo in its tile frame: the photo, then X's badges over it.
 private val photoBox = method("photoBox") {
-    strings("LocalSharedAnimationScope not provided")
     param(0, mediaPhoto.descriptor)
+    hasParam(mediaTileFrame.descriptor)
+    hasParam(COMPOSER)
 }
 
 private fun implementPalette() {

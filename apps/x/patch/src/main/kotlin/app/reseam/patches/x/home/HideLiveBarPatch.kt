@@ -34,6 +34,6 @@ val hideLiveBar = patch(XPatchStrings.hideLiveBar) {
             liveBar.alwaysReturn()
         }
         disableFeatureSwitches(XSettings.hideLiveBar, "x_lite_livestream_pill_enabled")
-        disableFeatureSwitches(XSettings.hideLiveAvatarRings, "x_lite_live_avatar_ring_enabled", "x_lite_sports_live_profile_rings_enabled")
+        disableFeatureSwitches(XSettings.hideLiveAvatarRings, "x_lite_live_avatar_ring_enabled")
     }
 }

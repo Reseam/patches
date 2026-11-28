@@ -26,11 +26,7 @@ val defaultToFollowing = patch(XPatchStrings.defaultToFollowing) {
     settings(xSettings, section(XSettingsPages.Home, XStrings.sectionHome, XSettings.defaultToFollowing))
 
     execute {
-        disableFeatureSwitches(
-            XSettings.defaultToFollowing,
-            "android_home_back_open_for_you_on_app_restart_enabled",
-            "android_home_back_to_for_you_enabled",
-        )
+        disableFeatureSwitches(XSettings.defaultToFollowing, "android_home_back_open_for_you_on_app_restart_enabled")
 
         // Every path through the lookup, including its fallbacks to For You, returns the starting tab.
         gate(XSettings.defaultToFollowing) {

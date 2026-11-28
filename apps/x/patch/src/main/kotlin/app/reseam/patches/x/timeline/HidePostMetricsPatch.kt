@@ -64,10 +64,11 @@ val hidePostMetrics = patch(XPatchStrings.hidePostMetrics) {
             }
         }
 
-        // The detail line appends "N Views" only for a non-null count.
-        val viewCount = resources.id("string", "view_count") ?: error("string/view_count missing")
+        // The detail line formats "N Views" only for a non-null count.
+        val viewCount = resources.id("plurals", "post_detail_view_count") ?: error("plurals/post_detail_view_count missing")
+        val viewCountText = method("viewCountText") { literals(viewCount.toLong()) }
         gate(XSettings.hideViewCounts) {
-            methods("focalViewCount") { literals(viewCount.toLong()) }.forEach {
+            methods("focalViewCount") { calls(viewCountText) }.forEach {
                 before { paramOfType("java.lang.Long").assign(nullObject) }
             }
         }

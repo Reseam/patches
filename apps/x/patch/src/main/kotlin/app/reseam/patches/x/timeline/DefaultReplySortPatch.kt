@@ -4,6 +4,7 @@
 package app.reseam.patches.x.timeline
 
 import app.reseam.patch.after
+import app.reseam.patch.before
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
@@ -27,16 +28,14 @@ val defaultReplySort = patch(XPatchStrings.defaultReplySort) {
         // Post detail starts the conversation prefetch, the timeline repository and the header's
         // sort label each from their own Relevance read; a sort picked there updates the
         // repository and the label.
-        for (start in listOf(conversationPrefetch, conversationTimeline, replySortLabel)) {
+        for (start in listOf(conversationPrefetch, timelineRepositoryDefaults, replySortLabel)) {
             start.point { field { owner(replySort.descriptor); name("Relevance") } }
                 .captureAs("sort", replySort.descriptor)
                 .after { capture("sort").assign(ReplySort.initial(capture("sort")).cast(replySort.descriptor)) }
         }
 
         gate(XSettings.rememberReplySort) {
-            changeReplySorting.point { checkCast(replySort.descriptor) }
-                .captureAs("sort", replySort.descriptor)
-                .after { ReplySort.remember(capture("sort")) }
+            changeReplySorting.before { ReplySort.remember(param(0)) }
         }
     }
 }
@@ -53,6 +52,12 @@ private val conversationTimeline = method("conversationTimeline") {
     strings("changeReplySorting(Lcom/x/models/TimelineRankingMode;)V")
 }
 
+// The repository factory's default-arguments stub it calls, which passes Relevance when no sort is given.
+private val timelineRepositoryDefaults = method("timelineRepositoryDefaults") {
+    calledBy(conversationTimeline)
+    accesses { owner(replySort.descriptor); name("Relevance") }
+}
+
 // The header's `rememberSaveable { mutableStateOf(Relevance) }` initializer.
 private val replySortLabel = method("replySortLabel") {
     name("invoke")
@@ -60,9 +65,8 @@ private val replySortLabel = method("replySortLabel") {
     accesses { owner(replySort.descriptor); name("Relevance") }
 }
 
-// The changeReplySorting reference, inlined into a merged lambda: it casts the picked sort, then stores it in the
-// repository. The other user of both lateinit names is the coroutine that builds them.
+// The header's sort callback: it stores the picked sort in the repository, then refreshes the timeline.
 private val changeReplySorting = method("changeReplySorting") {
-    name("invoke")
+    params(replySort.descriptor)
     strings("timelineRepository", "defaultUrtTimelineComponent")
 }

@@ -47,11 +47,13 @@ val saveMedia = patch(XPatchStrings.saveMedia) {
     }
 }
 
-val gallery = klass("mediaGallery") { strings("offline_videos_download_fallback", "video_download") }
-
-val gallerySave = method("gallerySave") { inClass(gallery); strings("offline_videos_download_fallback", "video_download") }
-
 val mediaGalleryArgs = klass("mediaGalleryArgs") { strings("MediaGalleryArgs(media=") }
+
+// The one flag of its args the media viewer checks: allowFreeVideoDownload.
+val gallerySave = method("gallerySave") {
+    strings("offline_videos_download_fallback")
+    accesses { owner(mediaGalleryArgs.descriptor); type(Type.Boolean) }
+}
 
 private class SaveArgs(val method: MethodTarget, val url: Int, val mime: Int, val headers: Int, val name: Int)
 

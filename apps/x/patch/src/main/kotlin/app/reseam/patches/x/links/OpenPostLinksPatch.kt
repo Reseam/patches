@@ -3,25 +3,31 @@
 
 package app.reseam.patches.x.links
 
+import app.reseam.patch.Type
+import app.reseam.patch.method
 import app.reseam.patch.patch
+import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
-import app.reseam.patches.x.featureswitches.disableFeatureSwitches
-import app.reseam.patches.x.featureswitches.featureSwitchOverrides
 import app.reseam.x.settings.XSettings
 import app.reseam.x.settings.XStrings
 
 val openPostLinks = patch(XPatchStrings.openPostLinks) {
     description(XPatchStrings.openPostLinksDescription)
     compatibleWith(X)
-    dependsOn(featureSwitchOverrides)
     settings(xSettings, section(XSettingsPages.Links, XStrings.sectionLinks, XSettings.openPostLinks))
 
     execute {
-        // The status link matcher hands the post to Home as a timeline injection while this switch is on.
-        disableFeatureSwitches(XSettings.openPostLinks, "android_home_timeline_status_injections_deeplink_enabled")
+        gate(XSettings.openPostLinks) { injectionOptedOut.alwaysReturn(true) }
     }
+}
+
+// The status link matcher hands the post to Home as a timeline injection unless this says the user opted out:
+// X's opt-out switch together with its own navigation setting.
+private val injectionOptedOut = method("postInjectionOptedOut") {
+    strings("android_home_timeline_status_injections_opt_out_setting_enabled", "navigation_post_injection")
+    returns(Type.Boolean)
 }

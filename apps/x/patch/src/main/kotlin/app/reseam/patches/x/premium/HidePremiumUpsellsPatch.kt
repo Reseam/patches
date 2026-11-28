@@ -45,7 +45,6 @@ val hidePremiumUpsells = patch(XPatchStrings.hidePremiumUpsells) {
             "subscriptions_upsells_verified_profile_visitor_upsell_enabled",
             "subscriptions_upsells_verified_profile_visitor_upsell_redesign_enabled",
             "subscriptions_upsell_visitor_verified_profile",
-            "subscriptions_upsells_analytics_profile_enabled",
             "subscriptions_upsells_full_hd_video_upload_composer_enabled",
             "subscriptions_upsells_full_hd_video_upload_discount_enabled",
             "subscriptions_upsells_4k_video_upload_composer_enabled",
@@ -75,9 +74,13 @@ val homeNavUpgrade = method("homeNavUpgrade") {
     returns(Type.Object)
 }
 
-// Loads the discount that feeds the "N% off" pills in the drawer and the composer.
-val premiumOffer = method("premiumOffer") {
-    strings("Failed to load catalog for drawer discount pill: ")
+// Fetches the ComPlat offer behind the "N% off" pills in the drawer and the composer.
+private val premiumOfferLoad = method("premiumOfferLoad") { strings("Failed to load ComPlat upsell offer: ") }
+
+// Returns the offer, fetching it once; null when there is none.
+private val premiumOffer = method("premiumOffer") {
+    calls(premiumOfferLoad)
+    params("Lkotlin/coroutines/Continuation;")
     returns(Type.Object)
 }
 

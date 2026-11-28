@@ -30,8 +30,9 @@ val hideNotificationPrompts = patch(XPatchStrings.hideNotificationPrompts) {
         disableFeatureSwitches(
             XSettings.hideNotificationPrompts,
             PROMPT_SWITCH,
-            "x_lite_notifications_permission_fullscreen_prompt_enabled",
             "x_lite_notifications_permission_banner_enabled",
+            "x_lite_notifications_permission_immersive_page_enabled",
+            "x_lite_notifications_permission_conversation_card_enabled",
         )
         // With its own prompt switched off, X asks Android for the permission at startup instead,
         // so this one read keeps reporting the switch as on.
@@ -44,4 +45,8 @@ val hideNotificationPrompts = patch(XPatchStrings.hideNotificationPrompts) {
     }
 }
 
-private val startupTasks = method("startupTasks") { strings(PROMPT_SWITCH, "pending_token_checkin") }
+// X's startup lambda. The only other reader is the prompt state getter, which returns a Boolean.
+private val startupTasks = method("startupTasks") {
+    strings(PROMPT_SWITCH)
+    returns(Type.Object)
+}

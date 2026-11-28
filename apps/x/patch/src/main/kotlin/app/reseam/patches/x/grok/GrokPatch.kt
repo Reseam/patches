@@ -16,6 +16,8 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
+import app.reseam.patches.x.core.drawerItems
+import app.reseam.x.navigation.bindings.Drawer
 import app.reseam.x.settings.XSettings
 import app.reseam.patches.x.core.xSettings
 import app.reseam.patches.x.featureswitches.disableFeatureSwitches
@@ -54,11 +56,8 @@ val grok = patch(XPatchStrings.grok) {
             }
         }
 
-        // The drawer entry is its own composable, located by the two labels it can show.
-        val getGrok = resources.id("string", "drawer_get_grok") ?: error("string/drawer_get_grok missing")
-        val openGrok = resources.id("string", "drawer_open_grok") ?: error("string/drawer_open_grok missing")
         gate(XSettings.hideGrokDrawerEntry) {
-            method("drawerGrokEntry") { literals(getGrok.toLong(), openGrok.toLong()) }.alwaysReturn()
+            drawerItems.after { returnValue(Drawer.withoutGrok(result)) }
         }
         disableFeatureSwitches(XSettings.hideGrokDrawerEntry, "android_grok_bot_sidebar_enabled")
 

@@ -15,6 +15,7 @@ import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
+import app.reseam.patches.x.core.forceFlagWhen
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
 import app.reseam.x.home.bindings.HomeTabs
@@ -39,9 +40,8 @@ val customizeHomeTabs = patch(XPatchStrings.customizeHomeTabs) {
             homeTabsUpdate.point { field { type(topicsUpsellHomeTab.descriptor) } }
                 .next { invokeInterface { name("add") } }
                 .skip()
-            // Features(showTimelineSettings, showAddTabButton, showTrailingAddButton, ...): the + after the tabs.
-            homeFeatures.before { param(2).assign(bool(false)) }
         }
+        forceFlagWhen(TRAILING_ADD_BUTTON, XSettings.hideAddTab, false)
     }
 }
 
@@ -57,9 +57,15 @@ private val topicsUpsellHomeTab = klass("topicsUpsellHomeTab") {
     extends(initialHomeTab.returnType)
 }
 
-private val homeFeatures = klass("homeFeatures") { strings("Features(showTimelineSettings=") }.method("<init>")
+// The + after the tabs.
+private const val TRAILING_ADD_BUTTON = "Features(showTrailingAddButton="
 
-private val homeTabbed = method("homeTabbed") { calls(homeFeatures) }
+private val homeFeatures = klass("homeFeatures") { strings(TRAILING_ADD_BUTTON) }.method("<init>")
+
+private val homeTabbed = method("homeTabbed") {
+    name("<init>")
+    calls(homeFeatures)
+}
 
 private val homeTabsUpdate = method("homeTabsUpdate") {
     calls { owner(homeTab.descriptor); name("<init>") }

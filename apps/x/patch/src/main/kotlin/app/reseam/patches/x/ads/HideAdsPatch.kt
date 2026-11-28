@@ -24,7 +24,7 @@ val hideAds = patch(XPatchStrings.hideAds) {
     settings(xSettings, section(XSettingsPages.Ads, XStrings.sectionAds, XSettings.hideAds))
 
     execute {
-        disableFeatureSwitches(XSettings.hideAds, "android_x_lite_ssp_ads_enabled", "ssp_ads_home_enabled")
+        disableFeatureSwitches(XSettings.hideAds, "android_x_lite_ssp_ads_enabled")
 
         appEntry {
             TimelineQueryFilter.hidePromoted(string(XSettings.hideAds.key), bool(XSettings.hideAds.default))

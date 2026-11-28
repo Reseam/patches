@@ -7,6 +7,7 @@ import app.reseam.patch.appEntry
 import app.reseam.patch.before
 import app.reseam.patch.dex.ref
 import app.reseam.patch.fieldTarget
+import app.reseam.patch.klass
 import app.reseam.patch.patch
 import app.reseam.patch.settings.section
 import app.reseam.patches.x.XPatchStrings
@@ -39,7 +40,7 @@ val saveAllMedia = patch(XPatchStrings.saveAllMedia) {
 }
 
 private val galleryArgs = fieldTarget("galleryArgs") {
-    gallery.classDef.instanceFields.single { it.fieldType == mediaGalleryArgs.descriptor }.ref
+    klass(gallerySave.owner).classDef.instanceFields.single { it.fieldType == mediaGalleryArgs.descriptor }.ref
 }
 
 private val galleryMedia = fieldTarget("galleryMedia") {

@@ -3,17 +3,14 @@
 
 package app.reseam.patches.x.core
 
-import app.reseam.patch.PatchRuntime
-import app.reseam.patch.PointTarget
-import app.reseam.patch.Type
+import app.reseam.patch.klass
 import app.reseam.patch.method
-import app.reseam.patch.point
 
-/** The drawer is one composable that makes a fixed row call per entry, each right after loading the row's [label]. */
-fun PatchRuntime.drawerRow(label: String): PointTarget {
-    fun id(name: String) = resources.id("string", name)?.toLong() ?: error("string/$name missing")
-    val labelId = id(label)
-    return method("drawerMenu") { literals(id("drawer_settings_title")) }
-        .point { literal(labelId) }
-        .next { invokeStatic { returns(Type.Void); hasParam(Type.String) } }
+private val drawerState = klass("drawerState") { strings("DrawerState(accounts=") }
+
+/** Maps the drawer's state to the items it shows, leaving out the null ones. */
+val drawerItems = method("drawerItems") {
+    name("invoke")
+    accesses { owner(drawerState.descriptor) }
+    calls { name("listOfNotNull") }
 }

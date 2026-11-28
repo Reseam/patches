@@ -3,19 +3,15 @@
 
 package app.reseam.patches.x.navigation
 
-import app.reseam.patch.Type
-import app.reseam.patch.dex.Opcode
-import app.reseam.patch.klass
-import app.reseam.patch.method
+import app.reseam.patch.after
 import app.reseam.patch.patch
-import app.reseam.patch.points
-import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
-import app.reseam.patches.x.core.drawerRow
+import app.reseam.patches.x.core.drawerItems
 import app.reseam.patches.x.core.xSettings
+import app.reseam.x.navigation.bindings.Drawer
 import app.reseam.x.settings.XSettings
 import app.reseam.x.settings.XStrings
 
@@ -46,40 +42,6 @@ val hideDrawerItems = patch(XPatchStrings.hideDrawerItems) {
     )
 
     execute {
-        val rows = mapOf(
-            XSettings.hideDrawerMoney to "drawer_money_title",
-            XSettings.hideDrawerCommunities to "drawer_communities_title",
-            XSettings.hideDrawerSports to "drawer_sports_title",
-            // The same row reads History when X shows bookmarks inside History.
-            XSettings.hideDrawerBookmarks to "bookmarks_title",
-            XSettings.hideDrawerCommunityNotes to "birdwatch_pivot_header_title",
-            XSettings.hideDrawerOffline to "offline_videos_title",
-            XSettings.hideDrawerLists to "drawer_lists",
-            XSettings.hideDrawerBoost to "quick_promote_boost_button_text",
-            XSettings.hideDrawerSpaces to "spaces_tab_name",
-            XSettings.hideDrawerMonetization to "monetization_drawer_menu_title",
-            XSettings.hideDrawerCreatorStudio to "creator_studio_drawer_menu_title",
-            XSettings.hideDrawerAnalytics to "subscriptions_drawer_menu_group_analytics",
-            XSettings.hideDrawerHelpCenter to "help_center",
-            XSettings.hideDrawerFeedback to "drawer_feedback_and_issues",
-        )
-        // Several rows have no flag in the drawer state, so the row call itself is skipped.
-        for ((toggle, label) in rows) gate(toggle) { drawerRow(label).skip() }
-
-        // The Premium row's label comes from the server (Premium, Premium+, Subscription, a product
-        // title), so its state is set to the Hidden one the drawer starts with: the defaults
-        // constructor's only static read.
-        val hiddenPremium = drawerFeaturesWithDefaults.points { opcode(Opcode.SGET_OBJECT) }.all.single().field("hiddenPremium")
-        val premiumState = bytecode.findClass(hiddenPremium.type)?.interfaces?.single() ?: error("${hiddenPremium.type} missing")
-        gate(XSettings.hideDrawerPremium) {
-            drawerFeatures.before { paramOfType(premiumState).assign(staticField(hiddenPremium)) }
-        }
+        drawerItems.after { returnValue(Drawer.visible(result)) }
     }
 }
-
-private val drawerFeaturesClass = klass("drawerFeatures") { strings("DrawerFeatures(cardDiscountPercent=") }
-
-// The constructor taking a defaults mask delegates here, as does copy.
-private val drawerFeatures = drawerFeaturesClass.method("<init>") { custom { Type.Int !in parameterTypes } }
-
-private val drawerFeaturesWithDefaults = drawerFeaturesClass.method("<init>") { hasParam(Type.Int) }
