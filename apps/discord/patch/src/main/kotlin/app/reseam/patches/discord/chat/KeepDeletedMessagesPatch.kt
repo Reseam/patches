@@ -4,6 +4,7 @@
 package app.reseam.patches.discord.chat
 
 import app.reseam.discord.bindings.MessageHistory
+import app.reseam.discord.phoenix.features.bindings.Chat
 import app.reseam.discord.settings.DiscordSettings
 import app.reseam.discord.settings.DiscordStrings
 import app.reseam.patch.function
@@ -13,15 +14,18 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.discord.DiscordPatchStrings
 import app.reseam.patches.discord.core.DISCORD
 import app.reseam.patches.discord.core.discordSettings
+import app.reseam.patches.discord.phoenix.phoenix
+import app.reseam.patches.discord.phoenix.phoenixRuntime
 
 val keepDeletedMessages = patch(DiscordPatchStrings.keepDeletedMessages) {
     description(DiscordPatchStrings.keepDeletedMessagesDescription)
     compatibleWith(DISCORD)
-    dependsOn(messageHistory)
+    dependsOn(messageHistory, phoenixRuntime)
     settings(discordSettings, section(DiscordStrings.sectionChat, DiscordSettings.keepDeletedMessages))
 
     execute {
         gate(DiscordSettings.keepDeletedMessages) {
+            phoenix(Chat.keepDeletedMessages)
             handleMessageDelete.before {
                 whenTrue(MessageHistory.keepDeletedMessage(param(0))) { returnTrue() }
             }

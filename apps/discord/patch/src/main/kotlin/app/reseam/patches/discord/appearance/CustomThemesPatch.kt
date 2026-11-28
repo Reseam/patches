@@ -4,14 +4,18 @@
 package app.reseam.patches.discord.appearance
 
 import app.reseam.discord.bindings.CustomThemes
+import app.reseam.discord.phoenix.bridge.bindings.PhoenixBridge
+import app.reseam.discord.phoenix.features.bindings.Appearance
 import app.reseam.discord.settings.DiscordSettings
 import app.reseam.discord.settings.DiscordStrings
+import app.reseam.discord.themes.bindings.ThemeActions
 import app.reseam.discord.themes.bindings.ThemesPackage
 import app.reseam.patch.after
 import app.reseam.patch.function
 import app.reseam.patch.patch
 import app.reseam.patch.settings.addReactPackage
 import app.reseam.patch.settings.gate
+import app.reseam.patch.settings.onAction
 import app.reseam.patch.settings.section
 import app.reseam.patches.bundle.moduleExports
 import app.reseam.patches.discord.DiscordPatchStrings
@@ -21,15 +25,25 @@ import app.reseam.patches.discord.core.discordModules
 import app.reseam.patches.discord.core.discordSettings
 import app.reseam.patches.discord.core.reactPackageList
 import app.reseam.patches.discord.core.settingRows
+import app.reseam.patches.discord.phoenix.phoenix
+import app.reseam.patches.discord.phoenix.phoenixRuntime
 
 val customThemes = patch(DiscordPatchStrings.customThemes) {
     description(DiscordPatchStrings.customThemesDescription)
     compatibleWith(DISCORD)
-    dependsOn(discordModules)
-    settings(discordSettings, section(DiscordStrings.sectionAppearance, DiscordSettings.customThemes))
+    dependsOn(discordModules, phoenixRuntime)
+    settings(
+        discordSettings,
+        section(DiscordStrings.sectionAppearance, DiscordSettings.customThemes, DiscordSettings.chooseTheme, DiscordSettings.importTheme),
+    )
 
     execute {
+        onAction(DiscordSettings.chooseTheme) { ThemeActions.chooseTheme(activity) }
+        onAction(DiscordSettings.importTheme) { ThemeActions.importTheme(activity) }
+        val palette = resources.names("color").filter(PALETTE_COLOR::matches).joinToString(" ")
+        PhoenixBridge.paletteColors.implement { returnValue(string(palette)) }
         gate(DiscordSettings.customThemes) {
+            phoenix(Appearance.customThemes)
             colorTokensModule.after { CustomThemes.tokensLoaded(moduleExports) }
             colorExperimentsModule.after { CustomThemes.experimentsLoaded(moduleExports) }
             rootThemeContextProvider.before { param(0).assign(CustomThemes.useThemeContextProps(param(0))) }
@@ -62,6 +76,9 @@ val customThemes = patch(DiscordPatchStrings.customThemes) {
         }
     }
 }
+
+// Discord's raw palette colors, such as primary_630.
+private val PALETTE_COLOR = Regex("^[a-z_]+_\\d+$")
 
 private val colorTokensModule = function {
     name("")

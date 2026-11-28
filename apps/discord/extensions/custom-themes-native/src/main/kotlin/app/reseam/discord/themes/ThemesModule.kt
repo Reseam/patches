@@ -29,6 +29,14 @@ class ThemesModule(context: ReactApplicationContext) : ReactContextBaseJavaModul
     fun writeThemes(json: String) =
         reactApplicationContext.themeFile("themes.json").writeAtomically(json)
 
+    @ReactMethod(isBlockingSynchronousMethod = true)
+    fun reseamTheme(): String = RESEAM_THEME
+
+    // An empty document means Discord's own theme.
+    @ReactMethod
+    @Throws(IOException::class)
+    fun writeApplied(document: String) = writeApplied(reactApplicationContext, document.ifEmpty { null })
+
     @ReactMethod
     @Throws(IOException::class)
     fun share(fileName: String, json: String, title: String?) {

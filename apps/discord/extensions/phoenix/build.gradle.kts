@@ -3,4 +3,5 @@
 
 dependencies {
     compileOnly(project(":shared:bundle"))
+    implementation("app.reseam:phoenix-runtime:0.1.0")
 }

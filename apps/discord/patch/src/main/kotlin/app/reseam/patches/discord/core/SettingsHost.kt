@@ -4,8 +4,10 @@
 package app.reseam.patches.discord.core
 
 import app.reseam.discord.bindings.SettingsRow
+import app.reseam.discord.phoenix.features.bindings.Settings
 import app.reseam.patch.Type
 import app.reseam.patch.after
+import app.reseam.patch.appEntry
 import app.reseam.patch.function
 import app.reseam.patch.method
 import app.reseam.patch.settings.addReactPackage
@@ -13,10 +15,11 @@ import app.reseam.patch.settings.settingsHost
 import app.reseam.patches.bundle.moduleExports
 import app.reseam.patches.bundle.reseamAbout
 import app.reseam.patches.bundle.reseamBrand
+import app.reseam.patches.discord.phoenix.phoenixRuntime
 
 val discordSettings = settingsHost("discord") {
     compatibleWith(DISCORD)
-    dependsOn(discordModules)
+    dependsOn(discordModules, phoenixRuntime)
     brand(reseamBrand)
     about(reseamAbout)
 
@@ -24,6 +27,7 @@ val discordSettings = settingsHost("discord") {
         reactPackageList.after { addReactPackage(result) }
         settingRows.after { SettingsRow.addReseamRow(moduleExports) }
         settingsList.after { returnValue(SettingsRow.withReseamSection(result)) }
+        appEntry { Settings.reseamSettings() }
     }
 }
 

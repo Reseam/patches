@@ -4,6 +4,7 @@
 package app.reseam.patches.discord.premium
 
 import app.reseam.discord.bindings.Freemoji
+import app.reseam.discord.phoenix.features.bindings.Premium
 import app.reseam.discord.settings.DiscordSettings
 import app.reseam.discord.settings.DiscordStrings
 import app.reseam.patch.function
@@ -14,15 +15,18 @@ import app.reseam.patches.discord.DiscordPatchStrings
 import app.reseam.patches.discord.core.DISCORD
 import app.reseam.patches.discord.core.discordModules
 import app.reseam.patches.discord.core.discordSettings
+import app.reseam.patches.discord.phoenix.phoenix
+import app.reseam.patches.discord.phoenix.phoenixRuntime
 
 val freemoji = patch(DiscordPatchStrings.freemoji) {
     description(DiscordPatchStrings.freemojiDescription)
     compatibleWith(DISCORD)
-    dependsOn(discordModules)
+    dependsOn(discordModules, phoenixRuntime)
     settings(discordSettings, section(DiscordStrings.sectionNitro, DiscordSettings.freemoji))
 
     execute {
         gate(DiscordSettings.freemoji) {
+            phoenix(Premium.freemoji)
             canUseEmojisEverywhere.before { whenFalse(Freemoji.isCheckingRealNitro()) { returnTrue() } }
             canUseAnimatedEmojis.before { whenFalse(Freemoji.isCheckingRealNitro()) { returnTrue() } }
             getEmojiUnavailableReason.before { Freemoji.checkRealNitro() }

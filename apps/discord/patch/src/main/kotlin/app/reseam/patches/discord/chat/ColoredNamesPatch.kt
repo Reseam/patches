@@ -4,6 +4,7 @@
 package app.reseam.patches.discord.chat
 
 import app.reseam.discord.bindings.ColoredNames
+import app.reseam.discord.phoenix.features.bindings.Chat
 import app.reseam.discord.settings.DiscordSettings
 import app.reseam.discord.settings.DiscordStrings
 import app.reseam.patch.function
@@ -14,15 +15,18 @@ import app.reseam.patches.discord.DiscordPatchStrings
 import app.reseam.patches.discord.core.DISCORD
 import app.reseam.patches.discord.core.discordModules
 import app.reseam.patches.discord.core.discordSettings
+import app.reseam.patches.discord.phoenix.phoenix
+import app.reseam.patches.discord.phoenix.phoenixRuntime
 
 val coloredNames = patch(DiscordPatchStrings.coloredNames) {
     description(DiscordPatchStrings.coloredNamesDescription)
     compatibleWith(DISCORD)
-    dependsOn(discordModules)
+    dependsOn(discordModules, phoenixRuntime)
     settings(discordSettings, section(DiscordStrings.sectionChat, DiscordSettings.coloredNames))
 
     execute {
         gate(DiscordSettings.coloredNames) {
+            phoenix(Chat.coloredNames)
             hydrateUserMention.after { returnValue(ColoredNames.colorMention(result)) }
             useTypingText.after { returnValue(ColoredNames.colorTypingText(result, param(0))) }
             voiceUserNameItem.after { returnValue(ColoredNames.colorVoiceName(result, param(0))) }

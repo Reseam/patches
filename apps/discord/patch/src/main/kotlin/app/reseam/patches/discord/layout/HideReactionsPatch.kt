@@ -3,6 +3,7 @@
 
 package app.reseam.patches.discord.layout
 
+import app.reseam.discord.phoenix.features.bindings.Layout
 import app.reseam.discord.settings.DiscordSettings
 import app.reseam.discord.settings.DiscordStrings
 import app.reseam.patch.patch
@@ -12,14 +13,18 @@ import app.reseam.patches.discord.DiscordPatchStrings
 import app.reseam.patches.discord.core.DISCORD
 import app.reseam.patches.discord.core.createMessageContent
 import app.reseam.patches.discord.core.discordSettings
+import app.reseam.patches.discord.phoenix.phoenix
+import app.reseam.patches.discord.phoenix.phoenixRuntime
 
 val hideReactions = patch(DiscordPatchStrings.hideReactions) {
     description(DiscordPatchStrings.hideReactionsDescription)
     compatibleWith(DISCORD)
+    dependsOn(phoenixRuntime)
     settings(discordSettings, section(DiscordStrings.sectionLayout, DiscordSettings.hideReactions))
 
     execute {
         gate(DiscordSettings.hideReactions) {
+            phoenix(Layout.hideReactions)
             createMessageContent.setArgument(0, "options.renderReactions", false)
         }
     }

@@ -4,6 +4,7 @@
 package app.reseam.patches.discord.guild
 
 import app.reseam.discord.bindings.ServerDetails
+import app.reseam.discord.phoenix.features.bindings.Guild
 import app.reseam.discord.settings.DiscordSettings
 import app.reseam.discord.settings.DiscordStrings
 import app.reseam.patch.function
@@ -14,15 +15,18 @@ import app.reseam.patches.discord.DiscordPatchStrings
 import app.reseam.patches.discord.core.DISCORD
 import app.reseam.patches.discord.core.discordModules
 import app.reseam.patches.discord.core.discordSettings
+import app.reseam.patches.discord.phoenix.phoenix
+import app.reseam.patches.discord.phoenix.phoenixRuntime
 
 val serverDetails = patch(DiscordPatchStrings.serverDetails) {
     description(DiscordPatchStrings.serverDetailsDescription)
     compatibleWith(DISCORD)
-    dependsOn(discordModules)
+    dependsOn(discordModules, phoenixRuntime)
     settings(discordSettings, section(DiscordStrings.sectionServers, DiscordSettings.serverDetails))
 
     execute {
         gate(DiscordSettings.serverDetails) {
+            phoenix(Guild.serverDetails)
             guildActionSheetSecondaryActions.after {
                 returnValue(ServerDetails.withDetails(result, param(0)))
             }

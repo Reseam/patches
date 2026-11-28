@@ -4,6 +4,7 @@
 package app.reseam.patches.discord.premium
 
 import app.reseam.discord.bindings.StickerLinks
+import app.reseam.discord.phoenix.features.bindings.Premium
 import app.reseam.discord.settings.DiscordSettings
 import app.reseam.discord.settings.DiscordStrings
 import app.reseam.patch.function
@@ -14,15 +15,18 @@ import app.reseam.patches.discord.DiscordPatchStrings
 import app.reseam.patches.discord.core.DISCORD
 import app.reseam.patches.discord.core.discordModules
 import app.reseam.patches.discord.core.discordSettings
+import app.reseam.patches.discord.phoenix.phoenix
+import app.reseam.patches.discord.phoenix.phoenixRuntime
 
 val stickerLinks = patch(DiscordPatchStrings.stickerLinks) {
     description(DiscordPatchStrings.stickerLinksDescription)
     compatibleWith(DISCORD)
-    dependsOn(discordModules)
+    dependsOn(discordModules, phoenixRuntime)
     settings(discordSettings, section(DiscordStrings.sectionNitro, DiscordSettings.stickerLinks))
 
     execute {
         gate(DiscordSettings.stickerLinks) {
+            phoenix(Premium.stickerLinks)
             getStickerSendability.after {
                 returnValue(StickerLinks.sendability(result, param(0), param(2)))
             }

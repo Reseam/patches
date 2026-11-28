@@ -5,6 +5,7 @@ package app.reseam.discord.settings
 
 import app.reseam.patch.settings.SettingsGroup
 import app.reseam.patch.settings.Vector
+import app.reseam.patch.settings.action
 import app.reseam.patch.settings.toggle
 
 object DiscordSettings : SettingsGroup(DiscordStrings) {
@@ -17,6 +18,8 @@ object DiscordSettings : SettingsGroup(DiscordStrings) {
     val cleanOutgoingLinks by toggle(default = true, icon = Vector.lucide("link"))
     val coloredNames by toggle(default = true, icon = Vector.lucide("at-sign"))
     val customThemes by toggle(default = true, icon = Vector.lucide("swatch-book"))
+    val chooseTheme by action(icon = Vector.lucide("palette"))
+    val importTheme by action(icon = Vector.lucide("file-input"))
     val deleteWithoutConfirmation by toggle(default = false, icon = Vector.lucide("trash"))
     val developerMenu by toggle(default = false, icon = Vector.lucide("square-terminal"))
     val disableCallIdle by toggle(default = true, icon = Vector.lucide("timer-off"))

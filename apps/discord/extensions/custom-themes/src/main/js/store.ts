@@ -3,7 +3,7 @@
 
 import { NativeModules } from "react-native";
 import { refreshTheme } from "discord:modules/user_settings/ThemeActionCreators.tsx";
-import { RESEAM_THEME_DOCUMENT, RESEAM_THEME_ID } from "./reseam";
+import { RESEAM_THEME_ID } from "./reseam";
 import { parseTheme, serializeTheme, type Theme, type ThemeDocument, type ThemeEntry } from "./theme";
 import { setRawColors, type ThemeBackground, themeBackground, themeVariant } from "./tokens";
 
@@ -61,10 +61,12 @@ function saveLibrary(saved: Library) {
         backgroundStyles: saved.backgroundStyles,
     };
     NativeModules.ReseamDiscordThemes.writeThemes(JSON.stringify(document));
+    const applied = saved.applied === null ? null : findTheme(saved.applied);
+    NativeModules.ReseamDiscordThemes.writeApplied(applied === null ? "" : JSON.stringify(serializeTheme(applied.theme)));
 }
 
 function builtIns(): ThemeEntry[] {
-    builtInThemes ??= [{ id: RESEAM_THEME_ID, revision: 1, builtIn: true, theme: parseTheme(RESEAM_THEME_DOCUMENT) }];
+    builtInThemes ??= [{ id: RESEAM_THEME_ID, revision: 1, builtIn: true, theme: parseTheme(JSON.parse(NativeModules.ReseamDiscordThemes.reseamTheme())) }];
     return builtInThemes;
 }
 

@@ -3,6 +3,7 @@
 
 package app.reseam.patches.discord.media
 
+import app.reseam.discord.phoenix.features.bindings.Media
 import app.reseam.discord.settings.DiscordSettings
 import app.reseam.discord.settings.DiscordStrings
 import app.reseam.patch.patch
@@ -12,14 +13,18 @@ import app.reseam.patches.discord.DiscordPatchStrings
 import app.reseam.patches.discord.core.DISCORD
 import app.reseam.patches.discord.core.createMessageContent
 import app.reseam.patches.discord.core.discordSettings
+import app.reseam.patches.discord.phoenix.phoenix
+import app.reseam.patches.discord.phoenix.phoenixRuntime
 
 val staticChatGifs = patch(DiscordPatchStrings.staticChatGifs) {
     description(DiscordPatchStrings.staticChatGifsDescription)
     compatibleWith(DISCORD)
+    dependsOn(phoenixRuntime)
     settings(discordSettings, section(DiscordStrings.sectionMedia, DiscordSettings.staticChatGifs))
 
     execute {
         gate(DiscordSettings.staticChatGifs) {
+            phoenix(Media.staticChatGifs)
             createMessageContent.setArgument(0, "options.gifAutoPlay", false)
         }
     }
