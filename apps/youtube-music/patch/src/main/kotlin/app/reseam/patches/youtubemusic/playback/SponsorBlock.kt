@@ -5,10 +5,7 @@ package app.reseam.patches.youtubemusic.playback
 
 import app.reseam.patch.after
 import app.reseam.patch.before
-import app.reseam.patch.dex.AccessFlags
-import app.reseam.patch.klass
 import app.reseam.patch.method
-import app.reseam.patch.methods
 import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patch.settings.ChoiceSetting
@@ -23,6 +20,7 @@ import app.reseam.patches.youtubecommon.videoIdGetter
 import app.reseam.patches.youtubemusic.YouTubeMusicPatchStrings
 import app.reseam.patches.youtubemusic.core.YOUTUBE_MUSIC
 import app.reseam.patches.youtubemusic.core.YouTubeMusicSettingsPages
+import app.reseam.patches.youtubemusic.core.videoStageEventConstructor
 import app.reseam.patches.youtubemusic.core.youTubeMusicSettings
 import app.reseam.youtubecommon.settings.SponsorBlockSettings
 import app.reseam.youtubecommon.settings.YouTubeCommonStrings
@@ -79,16 +77,6 @@ private fun ChoiceSetting.automatic() =
         default = default.takeIf { it == "skip" || it == "skip-once" } ?: "ignore",
         choices = choices.filter { it.value == "skip" || it.value == "skip-once" || it.value == "ignore" },
     )
-
-// The player broadcasts this event at each stage of a video. The video-ID hook YouTube uses reads it
-// on the watch screen, which is gone while only the playback service runs, such as after the app is
-// closed or on Android Auto.
-private val videoStageEvent = klass("videoStageEvent") { strings("VideoStageEvent{stage=") }
-
-private val videoStageEventConstructor = videoStageEvent.methods("videoStageEventConstructor") {
-    flags(AccessFlags.CONSTRUCTOR)
-    custom { !isStatic }
-}.single { true }
 
 // The media session wrapper hands every playback state on to the framework session here.
 private val mediaSessionState = method("mediaSessionStateSetter") {
