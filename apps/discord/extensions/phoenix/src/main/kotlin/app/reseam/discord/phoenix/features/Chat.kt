@@ -9,14 +9,10 @@ import app.reseam.discord.phoenix.Messages
 import app.reseam.discord.phoenix.WireValue
 import app.reseam.discord.phoenix.bridge.Gate
 import app.reseam.discord.phoenix.discord.AllowedMentions
-import app.reseam.discord.phoenix.gateway.Gateway
-import app.reseam.discord.phoenix.gateway.MessageDelete
-import app.reseam.discord.phoenix.gateway.MessageDeleteBulk
 import app.reseam.discord.phoenix.rest.CreateMessage
 import app.reseam.discord.phoenix.rest.Rest
 import app.reseam.discord.phoenix.snowflakeTime
 import app.reseam.discord.phoenix.ui.Views
-import app.reseam.discord.phoenix.ui.background
 import app.reseam.discord.phoenix.ui.field
 import app.reseam.discord.phoenix.ui.text
 import app.reseam.discord.phoenix.ui.view
@@ -24,8 +20,6 @@ import app.reseam.discord.phoenix.ui.with
 import app.reseam.discord.phoenix.wire
 import app.reseam.runtime.Export
 import java.util.concurrent.ConcurrentHashMap
-
-private const val DELETED_BACKGROUND = 0x33F23F43L
 
 // An h:mm clock that has no seconds yet.
 private val CLOCK = Regex("(?<![:\\d])(\\d{1,2}:\\d{2})(?![:\\d])")
@@ -76,17 +70,7 @@ fun instantChatJumps(gate: Gate) = gate {
 fun jumpToFirstMessage(gate: Gate) = gate { JumpToFirstMessage }
 
 @Export
-fun keepDeletedMessages(gate: Gate) = gate {
-    val deleted = ConcurrentHashMap.newKeySet<String>()
-    fun keep(ids: Collection<String>): Boolean {
-        deleted += ids
-        Views.refresh()
-        return false
-    }
-    Gateway.on(MessageDelete) { keep(listOf(it.id)) }
-    Gateway.on(MessageDeleteBulk) { keep(it.ids) }
-    Views.edit(MessageContent) { message -> if (message in deleted) background = DELETED_BACKGROUND }
-}
+fun keepDeletedMessages(gate: Gate) = gate { DeletedMessages }
 
 @Export
 fun localEditHistory(gate: Gate) = gate { EditHistory }
