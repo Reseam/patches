@@ -62,6 +62,7 @@ internal class StreamRequest(
                     continue
                 }
                 Logger.debug { "Native playback with a server integrity token for $videoId" }
+                SessionToken.nativePlaybackStarted()
                 return StreamingData(client)
             }
             // The preferred client is also the slowest to start (web runtime, TV profile), so each attempt gets half

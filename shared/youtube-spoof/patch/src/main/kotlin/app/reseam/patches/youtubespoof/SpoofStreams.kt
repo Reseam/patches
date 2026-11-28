@@ -14,6 +14,7 @@ import app.reseam.patch.classTarget
 import app.reseam.patch.dex.AccessFlags
 import app.reseam.patch.dex.Opcode
 import app.reseam.patch.klass
+import app.reseam.patch.methods
 import app.reseam.patch.method
 import app.reseam.patch.point
 import app.reseam.patches.youtubecommon.videoIdGetter
@@ -117,6 +118,26 @@ private fun PatchRuntime.hookNativePoToken() {
         val token = AndroidPoToken.mintNativePoToken(param(0), param(1))
         whenNotNull(token) { returnValue(newInstance(integrityResult.descriptor, "([B)V", token)) }
     }
+    tokenHolderConstructor.after { AndroidPoToken.setTokenHolder(thisObject) }
+    AndroidPoToken.refreshToken.implement {
+        param(0).cast(tokenHolder.descriptor).call(tokenHolderRefresh)
+        returnVoid()
+    }
+}
+
+// Caches the session's integrity token; its refresh cancels a mint in flight, drops the token and mints again.
+private val tokenHolder = klass("integrity token holder") { strings("Token creation already in progress.") }
+
+private val tokenHolderConstructor = tokenHolder.methods("integrity token holder constructor") {
+    flags(AccessFlags.CONSTRUCTOR)
+    custom { !isStatic }
+}.single { true }
+
+private val tokenHolderRefresh = method("integrity token holder refresh") {
+    inClass(tokenHolder)
+    params()
+    returns(Type.Void)
+    calls { owner("com.google.common.util.concurrent.ListenableFuture"); name("cancel") }
 }
 
 private val integrityTokenManager = klass("integrity token manager") {

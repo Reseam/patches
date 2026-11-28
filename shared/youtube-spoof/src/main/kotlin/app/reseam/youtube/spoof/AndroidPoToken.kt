@@ -51,6 +51,47 @@ internal object NativeTokens {
 }
 
 /**
+ * The app's session token: whether it is ours, and the holder that caches it. When playback first
+ * falls back to the native client in a session the app started without our token, the holder is
+ * asked to mint again, and that mint gets ours.
+ */
+internal object SessionToken {
+    private var holder: Any? = null
+    private var supplied = false
+    private var requested = false
+
+    @Synchronized
+    fun held(by: Any) {
+        holder = by
+    }
+
+    @Synchronized
+    fun supplied() {
+        supplied = true
+        requested = false
+    }
+
+    @Synchronized
+    fun requested() = requested
+
+    fun nativePlaybackStarted() {
+        val holder =
+            synchronized(this) {
+                if (supplied || requested) return
+                holder?.also { requested = true }
+            } ?: return
+        Logger.debug { "Asking the app for a new integrity token for native playback" }
+        refreshToken(holder)
+    }
+}
+
+@Export
+fun setTokenHolder(holder: Any) = SessionToken.held(holder)
+
+// The holder's own refresh: it drops the cached token and mints again.
+@Export external fun refreshToken(holder: Any)
+
+/**
  * Supplies the integrity token the native Android client needs, minted by the Reseam token server
  * from a genuine Play Services session. The app keeps its own streams; only the token is replaced.
  */
@@ -59,11 +100,13 @@ fun mintNativePoToken(binding: ByteArray?, mode: Int): ByteArray? {
     if (mode != INTEGRITY_MODE || binding == null || !isSpoofingEnabled()) return null
     // The token is bound to the account and serves the session. YouTube Music asks for it once, at
     // startup, before any video plays, so it gets one then only if the chosen client is the native one.
-    if (!(InstalledStreams.currentIsNative() ?: StreamingDataRequest.prefersNative())) return null
+    val native = InstalledStreams.currentIsNative() ?: StreamingDataRequest.prefersNative()
+    if (!native && !SessionToken.requested()) return null
     // The native client mints off the main thread; never block it if that ever changes.
     if (isMainThread()) return null
     return try {
         val token = mintAndroidToken(binding, SystemClock.elapsedRealtime() + MINT_TIMEOUT_MILLISECONDS)
+        SessionToken.supplied()
         Logger.debug { "Supplied a server integrity token for native playback" }
         Base64.decode(token, Base64.URL_SAFE or Base64.NO_PADDING or Base64.NO_WRAP)
     } catch (exception: Exception) {
