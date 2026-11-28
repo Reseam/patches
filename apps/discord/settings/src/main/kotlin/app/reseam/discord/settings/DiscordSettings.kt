@@ -20,6 +20,7 @@ object DiscordSettings : SettingsGroup(DiscordStrings) {
     val customThemes by toggle(default = true, icon = Vector.lucide("swatch-book"))
     val chooseTheme by action(icon = Vector.lucide("palette"))
     val importTheme by action(icon = Vector.lucide("file-input"))
+    val defaultToPhoenix by toggle(default = false, icon = Vector.lucide("rocket"))
     val deleteWithoutConfirmation by toggle(default = false, icon = Vector.lucide("trash"))
     val developerMenu by toggle(default = false, icon = Vector.lucide("square-terminal"))
     val disableCallIdle by toggle(default = true, icon = Vector.lucide("timer-off"))

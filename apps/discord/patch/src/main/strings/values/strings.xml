@@ -89,7 +89,7 @@
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_description">Sends locked custom emoji as image links.</string>
     <string name="default_to_phoenix">Default to Phoenix</string>
-    <string name="default_to_phoenix_description">Starts Discord\'s native Phoenix client instead of the React Native one. Discord still falls back to React Native when Phoenix fails to start three times in a row.</string>
+    <string name="default_to_phoenix_description">Adds a setting that starts Discord\'s native Phoenix client instead of the React Native one. Discord still falls back to React Native when Phoenix fails to start three times in a row.</string>
     <string name="grant_phoenix_access">Grant Phoenix access</string>
     <string name="grant_phoenix_access_description">Opens Phoenix for an account the access experiment would otherwise keep out.</string>
     <string name="log_phoenix_bridge">Log Phoenix bridge</string>

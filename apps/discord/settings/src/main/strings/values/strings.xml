@@ -20,6 +20,8 @@
     <string name="choose_theme_summary">Picks the theme both Discord clients use.</string>
     <string name="import_theme">Import theme</string>
     <string name="import_theme_summary">Adds a theme from a .reseam-theme.json file and applies it.</string>
+    <string name="default_to_phoenix">Default to Phoenix</string>
+    <string name="default_to_phoenix_summary">Starts Discord\'s native Phoenix client instead of the React Native one.</string>
     <string name="delete_without_confirmation">Delete without confirmation</string>
     <string name="developer_menu">Developer menu</string>
     <string name="developer_menu_summary">Shows Discord\'s developer tools in settings.</string>

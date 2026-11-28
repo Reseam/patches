@@ -3,6 +3,8 @@
 
 package app.reseam.patches.discord.phoenix
 
+import app.reseam.discord.settings.DiscordSettings
+import app.reseam.discord.settings.DiscordStrings
 import app.reseam.patch.NativeAbi
 import app.reseam.patch.Type
 import app.reseam.patch.before
@@ -11,13 +13,15 @@ import app.reseam.patch.method
 import app.reseam.patch.nativeFunction
 import app.reseam.patch.patch
 import app.reseam.patch.replaceBytes
+import app.reseam.patch.settings.gate
+import app.reseam.patch.settings.section
 import app.reseam.patches.discord.DiscordPatchStrings
 import app.reseam.patches.discord.core.DISCORD
+import app.reseam.patches.discord.core.discordSettings
 
 val grantPhoenixAccess = patch(DiscordPatchStrings.grantPhoenixAccess) {
     description(DiscordPatchStrings.grantPhoenixAccessDescription)
     compatibleWith(DISCORD)
-    enabledByDefault(false)
 
     execute {
         appAccessCheck.replaceBytes(
@@ -36,10 +40,12 @@ val defaultToPhoenix = patch(DiscordPatchStrings.defaultToPhoenix) {
     description(DiscordPatchStrings.defaultToPhoenixDescription)
     compatibleWith(DISCORD)
     dependsOn(grantPhoenixAccess)
-    enabledByDefault(false)
+    settings(discordSettings, section(DiscordStrings.sectionDeveloper, DiscordSettings.defaultToPhoenix))
 
     execute {
-        launchClientNamed.before { whenNull(param(0)) { param(0).assign(string("phoenix")) } }
+        gate(DiscordSettings.defaultToPhoenix) {
+            launchClientNamed.before { whenNull(param(0)) { param(0).assign(string("phoenix")) } }
+        }
     }
 }
 
