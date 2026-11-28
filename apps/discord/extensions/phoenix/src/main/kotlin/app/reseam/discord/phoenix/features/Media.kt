@@ -84,6 +84,9 @@ private const val HIGH_QUALITY = "high"
 
 // Phoenix asks Java to transcode an upload at a quality preset; this asks for Nitro's.
 @Export
+fun betterStreamQuality(gate: Gate) = LocalNitro.enableFor(gate)
+
+@Export
 fun betterVideoQuality(gate: Gate) = gate {
     Host.edit(MediaTranscoder.TranscodeVideo) { it.config.quality = HIGH_QUALITY }
     Host.edit(MediaTranscoder.VideoEncodingSupport) { it.config.quality = HIGH_QUALITY }

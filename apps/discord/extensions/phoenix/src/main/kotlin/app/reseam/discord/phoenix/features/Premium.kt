@@ -25,6 +25,9 @@ private val STICKER_IMAGE = Regex("^(https://media\\.discordapp\\.net/stickers/\
 @Export
 fun premiumAppIcons(gate: Gate) = gate { AppIcons }
 
+@Export
+fun localThemes(gate: Gate) = LocalNitro.enableFor(gate)
+
 // A locked emoji goes into the message as a link to its image, pasted the way Discord takes pasted text.
 @Export
 fun freemoji(gate: Gate) = gate {
