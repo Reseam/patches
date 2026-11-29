@@ -6,8 +6,7 @@ package app.reseam.patches.discord.phoenix
 import app.reseam.discord.settings.DiscordSettings
 import app.reseam.discord.settings.DiscordStrings
 import app.reseam.patch.NativeAbi
-import app.reseam.patch.Type
-import app.reseam.patch.before
+import app.reseam.patch.alwaysReturn
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.nativeFunction
@@ -44,7 +43,7 @@ val defaultToPhoenix = patch(DiscordPatchStrings.defaultToPhoenix) {
 
     execute {
         gate(DiscordSettings.defaultToPhoenix) {
-            launchClientNamed.before { whenNull(param(0)) { param(0).assign(string("phoenix")) } }
+            launchDecision.alwaysReturn(true)
         }
     }
 }
@@ -58,13 +57,12 @@ private val appAccessCheck = nativeFunction("phoenixAccessEvaluator") {
     nth(1)
 }
 
-private val launchClientGate = method("launchClientGate") {
+// Decides whether this launch runs Phoenix: it needs the stored launch_client to name Phoenix and
+// fewer than three unhealthy launches. The counter only clears on a healthy Phoenix launch, so once
+// React Native is forced, by a stored choice or three crash fallbacks, the toggle alone never brings
+// Phoenix back. Forcing it makes the toggle the real switch; the launch still falls back to React
+// Native when Phoenix fails to start.
+private val launchDecision = method("launchDecision") {
     inClass(klass("com.discord.phoenix_launch.PhoenixLaunch"))
     strings("launch_client", "Phoenix didn't stay up for 3 launches; launching React Native")
-}
-
-// Only an unset choice becomes Phoenix: the crash fallback and Discord's own switch store a name.
-private val launchClientNamed = method("launchClientNamed") {
-    calledBy(launchClientGate)
-    params(Type.String)
 }
