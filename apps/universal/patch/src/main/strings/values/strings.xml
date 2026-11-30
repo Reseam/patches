@@ -8,6 +8,10 @@
     <string name="change_package_name_description">Installs the app under another package name, so it runs next to the original. Some apps don\'t work this way.</string>
     <string name="change_package_name_package_name">Package name</string>
     <string name="change_package_name_package_name_description">The new package name. Empty adds .reseam to the original.</string>
+    <string name="change_version_code">Change version code</string>
+    <string name="change_version_code_description">Sets the version code Android and Google Play see for the app.</string>
+    <string name="change_version_code_version_code">Version code</string>
+    <string name="change_version_code_version_code_description">A whole number. Android installs an app over another copy only when its version code is the same or higher.</string>
     <string name="disable_play_store_updates">Disable Play Store updates</string>
     <string name="disable_play_store_updates_description">Hides the app from Google Play\'s updates.</string>
     <string name="enable_debugging">Enable debugging</string>
