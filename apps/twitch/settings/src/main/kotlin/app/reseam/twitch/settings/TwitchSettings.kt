@@ -15,11 +15,11 @@ object AdsSettings : SettingsGroup(TwitchStrings) {
     val blockEmbeddedAds by toggle(default = false, icon = Vector.lucide("monitor-off"))
     val embeddedAdsMethod by
         choice(
-            default = "proxy",
+            default = "swap",
             choices =
                 listOf(
-                    Choice("proxy", TwitchStrings.embeddedAdsMethodProxy),
                     Choice("swap", TwitchStrings.embeddedAdsMethodSwap),
+                    Choice("proxy", TwitchStrings.embeddedAdsMethodProxy),
                 ),
             icon = Vector.lucide("arrow-right-left"),
         )
