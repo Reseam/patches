@@ -29,9 +29,10 @@ fun playlistUrl(url: String?): String? {
 }
 
 // The proxy gets none of the player's headers, so none of its tokens.
+// Request.setHeader puts each header into the map that getHeaders returns, so each call needs a new map.
 @Export
 fun playlistHeaders(url: String?, headers: Map<String, String>?): Map<String, String>? =
-    if (url?.let(::proxiedChannel) != null) emptyMap() else headers
+    if (url?.let(::proxiedChannel) != null) mutableMapOf() else headers
 
 @Export
 fun onResponse(status: Int, url: String?) {
