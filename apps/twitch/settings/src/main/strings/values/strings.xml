@@ -11,15 +11,7 @@
     <string name="embedded_ads_proxy_summary">The proxy sees your IP address and the channels you watch.</string>
     <string name="embedded_ads_proxy_eu_luminous" translatable="false">eu.luminous.dev</string>
     <string name="embedded_ads_proxy_eu2_luminous" translatable="false">eu2.luminous.dev</string>
-    <string name="embedded_ads_proxy_eu3_luminous" translatable="false">eu3.luminous.dev</string>
     <string name="embedded_ads_proxy_as_luminous" translatable="false">as.luminous.dev</string>
-    <string name="embedded_ads_proxy_eu_perfprod" translatable="false">lb-eu.cdn-perfprod.com</string>
-    <string name="embedded_ads_proxy_eu2_perfprod" translatable="false">lb-eu2.cdn-perfprod.com</string>
-    <string name="embedded_ads_proxy_eu3_perfprod" translatable="false">lb-eu3.cdn-perfprod.com</string>
-    <string name="embedded_ads_proxy_eu4_perfprod" translatable="false">lb-eu4.cdn-perfprod.com</string>
-    <string name="embedded_ads_proxy_eu5_perfprod" translatable="false">lb-eu5.cdn-perfprod.com</string>
-    <string name="embedded_ads_proxy_na_perfprod" translatable="false">lb-na.cdn-perfprod.com</string>
-    <string name="embedded_ads_proxy_sa_perfprod" translatable="false">lb-sa.cdn-perfprod.com</string>
     <string name="embedded_ads_proxy_as_perfprod" translatable="false">lb-as.cdn-perfprod.com</string>
     <string name="embedded_ads_proxy_nadeko" translatable="false">twitch.nadeko.net</string>
     <string name="embedded_ads_proxy_al_nadeko" translatable="false">twitch-al.nadeko.net</string>
