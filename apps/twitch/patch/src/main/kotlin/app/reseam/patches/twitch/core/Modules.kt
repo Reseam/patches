@@ -24,6 +24,13 @@ internal val twitchModules = patch {
                     paramCount(1)
                 }.module,
             )
+            module(
+                "twitch:design/CoreText",
+                function {
+                    name("CoreText")
+                    paramCount(1)
+                }.module,
+            )
         }
     }
 }

@@ -21,14 +21,16 @@ class EmotesModule(context: ReactApplicationContext) : ReactContextBaseJavaModul
 
     /**
      * Returns a JSON array of the third-party emotes that chat shows in [channelId], global ones first and each
-     * provider after those it overrides, or null while one of them has not answered yet.
+     * provider after those it overrides, or null while one of them has not answered yet. Each emote's `channelEmote`
+     * says whether the channel's own set holds it. The emote picker's sections and the emote card read it.
      */
     @ReactMethod(isBlockingSynchronousMethod = true)
     fun emotes(channelId: String): String? {
         val providers = Provider.entries.filter { it.enabled }
-        val lists = listOf(GLOBAL, channelId).flatMap { channel -> providers.map { reactApplicationContext.emotes(it, channel) } }
-        if (lists.any { it == null }) return null
-        return JSONArray(lists.flatMap { it.orEmpty() }.map(Emote::toJson)).toString()
+        val lists = listOf(GLOBAL, channelId).flatMap { channel -> providers.map { channel to reactApplicationContext.emotes(it, channel) } }
+        if (lists.any { it.second == null }) return null
+        val emotes = lists.flatMap { (channel, list) -> list.orEmpty().map { it.toJson().put("channelEmote", channel != GLOBAL) } }
+        return JSONArray(emotes).toString()
     }
 
     companion object {

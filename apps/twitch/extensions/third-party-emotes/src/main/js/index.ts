@@ -2,37 +2,25 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import { type ReactNode, cloneElement, isValidElement } from "react";
-import { NativeModules, type StyleProp, StyleSheet, type ViewStyle } from "react-native";
+import { type StyleProp, StyleSheet, type ViewStyle } from "react-native";
+import { type Emote, PROVIDERS, emotesById, emotesOf } from "./emotes";
 
-type Emote = { code: string; id: string; url: string; aspectRatio: number };
+export { withThirdPartyCard } from "./card";
+export { withProviderLabel, withThirdPartySections, withThirdPartyTabs, withThirdPartyTypeLabel } from "./picker";
+
 type EmotePosition = { id: string; start: number; end: number };
 type ChatMessage = { body?: string | null; emotes?: readonly EmotePosition[] | null; sourceRoomID?: string | null };
 type RowProps = { message?: ChatMessage | null; channelID?: string | null };
 type EmotePartProps = { emoteId?: string | null };
-type PartNodeProps = { onPress?: unknown; src?: string; style?: StyleProp<ViewStyle>; children?: ReactNode };
+type PartNodeProps = { src?: string; style?: StyleProp<ViewStyle>; children?: ReactNode };
 
-const emotesByChannel = new Map<string, Map<string, Emote>>();
-const emotesById = new Map<string, Emote>();
+// makeEmoteURL builds this address from an emote id, a format, a theme and a scale.
+const TWITCH_EMOTE_URL = "https://static-cdn.jtvnw.net/emoticons/v2/";
+
 const messageCopies = new WeakMap<ChatMessage, ChatMessage>();
 
-// Later emotes override earlier ones with the same code.
-function emotesOf(channelId: string) {
-    let emotes = emotesByChannel.get(channelId);
-    if (emotes === undefined) {
-        const list = NativeModules.ReseamTwitchEmotes.emotes(channelId);
-        if (list == null) return undefined;
-        emotes = new Map();
-        for (const emote of JSON.parse(list) as Emote[]) {
-            emotes.set(emote.code, emote);
-            emotesById.set(emote.id, emote);
-        }
-        emotesByChannel.set(channelId, emotes);
-    }
-    return emotes;
-}
-
 // Twitch counts emote positions in code points, with an inclusive end.
-function withEmotes(message: ChatMessage, body: string, emotes: Map<string, Emote>): ChatMessage {
+function withEmotes(message: ChatMessage, body: string, emotes: ReadonlyMap<string, Emote>): ChatMessage {
     const twitchEmotes = message.emotes ?? [];
     const added: EmotePosition[] = [];
     const characters = Array.from(body);
@@ -58,17 +46,16 @@ export function withThirdPartyEmotes(props: RowProps | null | undefined) {
     if (copy === undefined) {
         const emotes = emotesOf(channelId);
         if (emotes === undefined) return props;
-        copy = withEmotes(message, body, emotes);
+        copy = withEmotes(message, body, emotes.byCode);
         messageCopies.set(message, copy);
     }
     return copy === message ? props : { ...props, message: copy };
 }
 
-// Twitch's emote card knows only Twitch emotes, so a third-party emote loses the press that opens it.
+// EmotePart draws the image inside a pressable text, whose press opens the emote card that withThirdPartyCard fills in.
 function drawn(node: ReactNode, emote: Emote): ReactNode {
     if (!isValidElement<PartNodeProps>(node)) return node;
-    const { onPress, src, style, children } = node.props;
-    if (onPress) return drawn(children, emote);
+    const { src, style, children } = node.props;
     const height = StyleSheet.flatten(style)?.height;
     const sized = typeof height === "number" ? [style, { width: height * emote.aspectRatio }] : style;
     return src === undefined ? cloneElement(node, { style: sized }, drawn(children, emote)) : cloneElement(node, { src: emote.url, style: sized });
@@ -78,4 +65,16 @@ function drawn(node: ReactNode, emote: Emote): ReactNode {
 export function thirdPartyEmotePart(props: EmotePartProps | null | undefined, part: ReactNode) {
     const emote = props?.emoteId == null ? undefined : emotesById.get(props.emoteId);
     return emote === undefined ? part : drawn(part, emote);
+}
+
+/** Points the address that the emote picker, its preview or the emote card built for a third-party emote at its image. */
+export function withThirdPartyUrl(url: unknown) {
+    if (typeof url !== "string" || !url.startsWith(TWITCH_EMOTE_URL)) return url;
+    const start = TWITCH_EMOTE_URL.length;
+    // Every Twitch emote comes here too, and leaves before anything is built for it.
+    if (!PROVIDERS.some(provider => url.startsWith(provider, start))) return url;
+    const end = url.indexOf("/", start);
+    const segment = url.slice(start, end === -1 ? undefined : end);
+    // makeEmoteURL may percent-encode the colons of a third-party id.
+    return emotesById.get(segment.includes("%") ? decodeURIComponent(segment) : segment)?.url ?? url;
 }

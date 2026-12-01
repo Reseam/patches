@@ -41,6 +41,13 @@ val thirdPartyEmotes = patch(TwitchPatchStrings.thirdPartyEmotes) {
             chatMessageRow.before { param(0).assign(ThirdPartyEmotes.withThirdPartyEmotes(param(0))) }
             // The part runs its React hooks before its emote is swapped in.
             emotePart.after { returnValue(ThirdPartyEmotes.thirdPartyEmotePart(param(0), result)) }
+            emoteCard.after { returnValue(ThirdPartyEmotes.withThirdPartyCard(result, param(0))) }
+
+            emotePicker.before { param(0).assign(ThirdPartyEmotes.withThirdPartySections(param(0))) }
+            emotePickerTabs.after { returnValue(ThirdPartyEmotes.withThirdPartyTabs(result, param(1))) }
+            emotePickerTab.after { returnValue(ThirdPartyEmotes.withProviderLabel(result, param(0))) }
+            emoteTypeLabel.after { returnValue(ThirdPartyEmotes.withThirdPartyTypeLabel(result, param(1))) }
+            emoteUrl.after { returnValue(ThirdPartyEmotes.withThirdPartyUrl(result)) }
         }
     }
 }
@@ -48,5 +55,39 @@ val thirdPartyEmotes = patch(TwitchPatchStrings.thirdPartyEmotes) {
 // Draws one emote of a chat message, from the emote's position in the message.
 private val emotePart = function {
     name("EmotePart")
+    paramCount(1)
+}
+
+// The sheet that a tap on an emote in chat opens.
+private val emoteCard = function {
+    name("EmoteCardHost")
+    paramCount(1)
+}
+
+private val emotePicker = function {
+    name("EmotePickerTray")
+    paramCount(1)
+}
+
+// The tabs above the emote picker's grid, each of which jumps to a section.
+private val emotePickerTabs = function {
+    name("buildNavCategories")
+    paramCount(3)
+}
+
+private val emotePickerTab = function {
+    name("NavTabComponent")
+    paramCount(1)
+}
+
+// The emote picker's preview names an emote's type under its name.
+private val emoteTypeLabel = function {
+    name("emoteTypeLabel")
+    paramCount(2)
+}
+
+// The emote picker, its preview and the emote card get emote addresses here.
+private val emoteUrl = function {
+    name("makeEmoteURL")
     paramCount(1)
 }
