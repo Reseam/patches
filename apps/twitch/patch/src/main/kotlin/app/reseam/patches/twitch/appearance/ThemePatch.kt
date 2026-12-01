@@ -65,7 +65,6 @@ val theme = patch(TwitchPatchStrings.theme) {
     execute {
         resources.addColor(DARK_BACKGROUND, options[darkThemeBackgroundColor])
         resources.addColor(LIGHT_BACKGROUND, options[lightThemeBackgroundColor])
-        // React Native screens write Twitch's purples and greys as hex, so they find each step by its value in the APK.
         val (purples, greys) = if (options[materialYou]) {
             resources.addColor(DARK_BACKGROUND, "@android:color/system_neutral1_900", DYNAMIC_COLORS)
             resources.addColor(LIGHT_BACKGROUND, "@android:color/system_neutral1_50", DYNAMIC_COLORS)
@@ -73,6 +72,8 @@ val theme = patch(TwitchPatchStrings.theme) {
             // those containers are built around.
             resources.addColor(DARK_BACKGROUND, "@android:color/system_surface_dark", SURFACE_COLORS)
             resources.addColor(LIGHT_BACKGROUND, "@android:color/system_surface_light", SURFACE_COLORS)
+            // React Native screens write Twitch's purples and greys as hex, so the theme extension finds each step by
+            // the value the APK ships.
             val purpleSteps = purpleTones.map { (purple, tone) -> recolorStep(purple, "@android:color/system_accent1_$tone", DYNAMIC_COLORS) }
             // Twitch paints the areas behind the system bars and some lists with the ends of its grey scale, which
             // are also the backgrounds it ships. Text uses them too, so a custom background color leaves them alone.
@@ -261,12 +262,10 @@ private fun PatchRuntime.pointStylesheetPurplesAtVariables(): Int {
     return changed
 }
 
-/**
- * Points the color [name] at [color] where the resource qualifier [qualifier] applies, and returns the value it ships
- * with and its name as `#rrggbb=name`.
- */
+/** Points the color [name] at [color] under [qualifier], and returns its shipped value and name as `#rrggbb=name`. */
 private fun PatchRuntime.recolorStep(name: String, color: String, qualifier: String): String {
     val shipped = requireNotNull(resources.getRaw("color", name)) { "color/$name is missing" }
+    require(shipped ushr 24 == 0xFFL) { "color/$name is not an opaque color" }
     resources.addColor(name, color, qualifier)
     return "#%06x=%s".format(shipped and 0xFFFFFFL, name)
 }
