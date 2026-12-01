@@ -46,6 +46,8 @@
     <string name="hide_community_highlights_description">Hides pinned messages, hype trains, polls, predictions and the other highlights above chat.</string>
     <string name="hide_unique_chat_banner">Hide unique chat banner</string>
     <string name="hide_unique_chat_banner_description">Hides the Unique Chat banner above the chat field.</string>
+    <string name="hide_extensions">Hide extensions</string>
+    <string name="hide_extensions_description">Hides the buttons of extensions such as Tangia Interactions above chat and on channel pages.</string>
     <string name="hide_chat_badges">Hide chat badges</string>
     <string name="hide_chat_badges_description">Hides the badges next to names in chat.</string>
     <string name="hide_welcome_message">Hide welcome message</string>

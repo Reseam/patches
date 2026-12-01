@@ -98,6 +98,7 @@ object ChatSettings : SettingsGroup(TwitchStrings) {
     val hideChannelPointsButtons by toggle(default = false, icon = Vector.lucide("coins"))
     val hideCommunityHighlights by toggle(default = false, icon = Vector.lucide("pin-off"))
     val hideUniqueChatBanner by toggle(default = false, icon = Vector.lucide("copy-x"))
+    val hideExtensions by toggle(default = false, icon = Vector.lucide("puzzle"))
     val hideChatBadges by toggle(default = false, icon = Vector.lucide("badge-x"))
     val hideWelcomeMessage by toggle(default = true, icon = Vector.lucide("message-square-off"))
     val keepDeletedMessages by toggle(default = true, icon = Vector.lucide("message-square-x"))

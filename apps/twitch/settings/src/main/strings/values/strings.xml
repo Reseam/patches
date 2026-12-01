@@ -50,6 +50,7 @@
     <string name="hide_channel_points_buttons">Hide channel points buttons</string>
     <string name="hide_community_highlights">Hide community highlights</string>
     <string name="hide_unique_chat_banner">Hide unique chat banner</string>
+    <string name="hide_extensions">Hide extensions</string>
     <string name="hide_chat_badges">Hide chat badges</string>
     <string name="hide_welcome_message">Hide welcome message</string>
     <string name="keep_deleted_messages">Keep deleted messages</string>
