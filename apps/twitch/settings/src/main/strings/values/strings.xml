@@ -52,7 +52,7 @@
     <string name="hide_blocked_messages">Hide blocked messages</string>
     <string name="blacklist_keywords_in_chat">Blacklist keywords in chat</string>
     <string name="blacklisted_keywords">Blacklisted keywords</string>
-    <string name="blacklisted_keywords_summary">One word or phrase per line. Each matches in any letter case, also inside longer words.</string>
+    <string name="blacklisted_keywords_summary">One word or phrase per line. A keyword matches in any letter case, and also inside a longer word. Takes effect after restarting Twitch.</string>
     <string name="shrink_giant_emotes">Shrink giant emotes</string>
     <string name="third_party_emotes">Third-party emotes</string>
     <string name="third_party_emotes_summary">The emote services see your IP address and the channels whose chat you open.</string>

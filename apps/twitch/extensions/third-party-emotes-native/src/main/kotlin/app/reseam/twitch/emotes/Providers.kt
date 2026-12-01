@@ -27,7 +27,7 @@ internal class Emote(
             .put("original", original)
 
     companion object {
-        // Cache files from before the emote card have no owner or original name.
+        // Cache files written before the emote card showed third-party emotes have no owner or original name.
         fun fromJson(json: JSONObject) =
             Emote(
                 json.getString("code"),
@@ -100,7 +100,7 @@ private fun sevenTvEmote(json: JSONObject): Emote? {
         "https:${host.getString("url")}/$fileName",
         file.getDouble("width") / file.getDouble("height"),
         data.optJSONObject("owner")?.optText("display_name"),
-        // A channel's emote set can rename an emote, while data keeps the emote's own name.
+        // A channel's emote set can rename an emote, while `data` keeps the emote's own name.
         data.optText("name")?.takeIf { it != code },
     )
 }

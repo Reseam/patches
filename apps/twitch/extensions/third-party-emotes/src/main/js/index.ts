@@ -52,7 +52,7 @@ export function withThirdPartyEmotes(props: RowProps | null | undefined) {
     return copy === message ? props : { ...props, message: copy };
 }
 
-// EmotePart draws the image inside a pressable text, whose press opens the emote card that withThirdPartyCard fills in.
+// EmotePart draws the image inside a pressable text. Pressing it opens the emote card, which withThirdPartyCard fills in.
 function drawn(node: ReactNode, emote: Emote): ReactNode {
     if (!isValidElement<PartNodeProps>(node)) return node;
     const { src, style, children } = node.props;
@@ -67,11 +67,11 @@ export function thirdPartyEmotePart(props: EmotePartProps | null | undefined, pa
     return emote === undefined ? part : drawn(part, emote);
 }
 
-/** Points the address that the emote picker, its preview or the emote card built for a third-party emote at its image. */
+/** Returns the image address of the third-party emote that [url] names, or [url] itself for any other address. */
 export function withThirdPartyUrl(url: unknown) {
     if (typeof url !== "string" || !url.startsWith(TWITCH_EMOTE_URL)) return url;
     const start = TWITCH_EMOTE_URL.length;
-    // Every Twitch emote comes here too, and leaves before anything is built for it.
+    // This runs for every address that makeEmoteURL builds, so it returns here for a Twitch emote before any other work.
     if (!PROVIDERS.some(provider => url.startsWith(provider, start))) return url;
     const end = url.indexOf("/", start);
     const segment = url.slice(start, end === -1 ? undefined : end);

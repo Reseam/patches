@@ -12,7 +12,7 @@ export type Emote = {
     id: string;
     url: string;
     aspectRatio: number;
-    /** Whether the channel's own emote set holds the emote, rather than the provider's global set. */
+    /** Whether the emote comes from the channel's own emote set rather than the provider's global set. */
     channelEmote: boolean;
     owner?: string;
     /** The emote's own name, when the channel's emote set renamed it. */
@@ -41,7 +41,7 @@ export function emotesOf(channelId: string) {
         // Later emotes override earlier ones with the same code.
         const byCode = new Map<string, Emote>();
         for (const emote of list) {
-            // Channels can hold the same emote under other names, so the id of a channel's emote names the channel.
+            // Channels can add the same emote under other names, so a channel emote's id ends with the channel's id.
             if (emote.channelEmote) emote.id = `${emote.id}:${channelId}`;
             byCode.set(emote.code, emote);
             emotesById.set(emote.id, emote);

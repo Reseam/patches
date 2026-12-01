@@ -18,7 +18,7 @@ const typeOf = (provider: Provider, channelEmote: boolean) => `reseam_${provider
 /** Names an emote picker section the way Twitch does, such as `7TV Global Emotes`. */
 const sectionTitle = (provider: Provider, channelEmotes: boolean) => `${kindLabel(provider, channelEmotes)}s`;
 
-// A tab of the emote picker is 36 wide, so it names its provider short.
+// An emote picker tab is 36 dp wide, so its label is a short provider name.
 const TAB_LABELS = new Map<string, string>([
     [categoryOf("7tv"), "7TV"],
     [categoryOf("bttv"), "BTTV"],
@@ -29,15 +29,15 @@ const TYPE_LABELS = new Map<string, string>(
     PROVIDERS.flatMap(provider => [true, false].map(channelEmote => [typeOf(provider, channelEmote), kindLabel(provider, channelEmote)] as const)),
 );
 
-// A channel's emotes stay the same while the app runs, so its sections are built once.
+// A channel's emotes stay the same while the app runs, so the extension builds each channel's sections once.
 const sectionsByChannel = new Map<string, readonly object[]>();
 
 /** The picker sections of [channel]'s third-party emotes: each provider's channel emotes, then its global ones. */
 function thirdPartySections(channel: string): readonly object[] {
     const built = sectionsByChannel.get(channel);
     if (built !== undefined) return built;
-    // Nothing draws the tray again when the providers answer, so a picker that opened before them shows their emotes the
-    // next time it opens.
+    // Nothing draws the tray again when the providers answer. A picker that opened before they answered shows their
+    // emotes the next time it opens.
     const emotes = emotesOf(channel)?.list;
     if (emotes === undefined) return [];
     const sections = PROVIDERS.flatMap(provider =>
@@ -79,7 +79,7 @@ export function withThirdPartySections(props: TrayProps | null | undefined) {
     return { ...props, sections: copy.sections };
 }
 
-/** Adds a tab per provider to the emote picker's tabs, which jumps to the provider's first section. */
+/** Adds a tab for each provider to the emote picker. Each tab jumps to its provider's first section. */
 export function withThirdPartyTabs(categories: readonly NavCategory[] | null | undefined, sections: readonly Section[] | null | undefined) {
     if (!Array.isArray(categories) || !Array.isArray(sections)) return categories;
     const tabs: NavCategory[] = [];

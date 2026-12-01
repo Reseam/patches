@@ -9,10 +9,10 @@ type LineProps = { line?: { body?: unknown } | null };
 
 let lowercaseKeywords: string[] | undefined;
 
-// Chat renders a line many times, so the extension remembers each line's verdict.
+// Chat renders a line many times, so the extension remembers whether each line matched a keyword.
 const verdicts = new WeakMap<object, boolean>();
 
-/** Returns the blacklisted keywords in lowercase, read once because a change to them applies after a restart. */
+/** Returns the blacklisted keywords in lowercase. It reads them once, so a change to them applies after a restart. */
 function blacklistedKeywords(): string[] {
     lowercaseKeywords ??= (NativeModules.ReseamTwitchChatKeywords?.blacklistedKeywords() ?? "")
         .split("\n")

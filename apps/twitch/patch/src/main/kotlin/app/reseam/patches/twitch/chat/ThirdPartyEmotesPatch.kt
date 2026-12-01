@@ -58,7 +58,7 @@ private val emotePart = function {
     paramCount(1)
 }
 
-// The sheet that a tap on an emote in chat opens.
+// Draws the sheet that opens when the user taps an emote in chat.
 private val emoteCard = function {
     name("EmoteCardHost")
     paramCount(1)
@@ -69,7 +69,7 @@ private val emotePicker = function {
     paramCount(1)
 }
 
-// The tabs above the emote picker's grid, each of which jumps to a section.
+// Builds the tabs above the emote picker's grid. Each tab jumps to a section.
 private val emotePickerTabs = function {
     name("buildNavCategories")
     paramCount(3)

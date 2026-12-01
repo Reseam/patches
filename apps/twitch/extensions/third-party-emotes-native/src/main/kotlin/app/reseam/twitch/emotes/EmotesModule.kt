@@ -22,7 +22,7 @@ class EmotesModule(context: ReactApplicationContext) : ReactContextBaseJavaModul
     /**
      * Returns a JSON array of the third-party emotes that chat shows in [channelId], global ones first and each
      * provider after those it overrides, or null while one of them has not answered yet. Each emote's `channelEmote`
-     * says whether the channel's own set holds it. The emote picker's sections and the emote card read it.
+     * says whether the emote comes from the channel's own set. The emote picker's sections and the emote card read it.
      */
     @ReactMethod(isBlockingSynchronousMethod = true)
     fun emotes(channelId: String): String? {
