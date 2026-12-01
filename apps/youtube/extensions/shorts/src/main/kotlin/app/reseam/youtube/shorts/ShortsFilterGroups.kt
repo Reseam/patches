@@ -4,6 +4,8 @@
 
 package app.reseam.youtube.shorts
 
+import app.reseam.youtube.core.Endpoints
+import app.reseam.youtube.core.Proto
 import app.reseam.youtube.litho.FilterGroup.ByteArrayFilterGroup
 import app.reseam.youtube.litho.FilterGroupList.ByteArrayFilterGroupList
 import app.reseam.youtube.litho.FilterRule
@@ -31,7 +33,7 @@ private val playerOverlayPrefixes =
 internal class ShortsFilterGroups {
     private val channelHeaderBuffer =
         ByteArrayFilterGroup(ShortsSettings.hideShortsChannel, "Shorts")
-    private val compactVideoBuffer = ByteArrayFilterGroup(null, "/frame0.jpg")
+    private val firstFrameThumbnail = ByteArrayFilterGroup(null, "/frame0.jpg")
     private val shortsShelfHeader = ByteArrayFilterGroup(null, "ic_youtube_shorts")
     private val useSoundBuffer = ByteArrayFilterGroup(null, "yt_outline_camera_")
     // Ask buttons name the chat panel they open.
@@ -132,6 +134,23 @@ internal class ShortsFilterGroups {
             !NavigationBar.isSearchBarActive &&
             !PlayerType.current.isMaximizedOrFullscreen
 
+    // A Short's card opens the Shorts player with its first frame as the placeholder. A video's card gains a
+    // first-frame watch command too, in the comments teaser added during inline playback.
+    private fun opensShortsPlayer(message: ByteArray): Boolean {
+        if (!firstFrameThumbnail.check(message).isFiltered) return false
+        val fields = try {
+            Proto.fields(message)
+        } catch (_: IllegalArgumentException) {
+            return false
+        }
+        return fields.any { field ->
+            val value = field.bytes
+            field.wireType == Proto.WIRE_LENGTH && value != null &&
+                (field.number == Endpoints.REEL_WATCH && firstFrameThumbnail.check(value).isFiltered ||
+                    opensShortsPlayer(value))
+        }
+    }
+
     val identifierGroups =
         arrayOf(
             FilterRule(null, "shorts_shelf", "inline_shorts", "shorts_grid", "shorts_video_cell") {
@@ -152,7 +171,7 @@ internal class ShortsFilterGroups {
                 "video_lockup_with_attachment.e",
                 "video_card.e",
             ) {
-                shouldHideShortsFeedItems() && compactVideoBuffer.check(it.elementBuffer).isFiltered
+                shouldHideShortsFeedItems() && opensShortsPlayer(it.elementBuffer)
             },
             FilterRule(ShortsSettings.hideShortsJoinButton, "sponsor_button") {
                 it.isPlayerOverlay
