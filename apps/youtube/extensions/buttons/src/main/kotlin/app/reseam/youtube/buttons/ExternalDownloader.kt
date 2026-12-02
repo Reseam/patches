@@ -15,12 +15,12 @@ import android.net.Uri
 import android.view.View
 import android.widget.Toast
 import app.reseam.bundle.Logger
+import app.reseam.bundle.findActivity
 import app.reseam.bundle.showToast
 import app.reseam.runtime.Export
 import app.reseam.youtube.controls.playerControlButton
 import app.reseam.youtube.core.YouTubeContext
 import app.reseam.youtube.core.debug
-import app.reseam.youtube.core.findActivity
 import app.reseam.youtube.settings.DownloadSettings
 import app.reseam.youtube.settings.YouTubeStrings
 import app.reseam.youtube.video.VideoInformation
