@@ -18,6 +18,7 @@ import app.reseam.patches.youtube.misc.spoofVideoStreams
 import app.reseam.patches.youtubecommon.parseProtobuf
 import app.reseam.patches.youtubecommon.protobufBytes
 import app.reseam.patches.youtubespoof.answerRefusedDownloads
+import app.reseam.patches.youtubespoof.requestStreamsInPieces
 import app.reseam.youtube.downloads.bindings.DownloadOptions
 import app.reseam.youtube.downloads.bindings.QualityPicker
 import app.reseam.youtube.settings.DownloadSettings
@@ -60,6 +61,7 @@ val unlockDownloads = patch(YouTubePatchStrings.unlockDownloads) {
 
     execute {
         answerRefusedDownloads(DownloadSettings.unlockDownloads)
+        requestStreamsInPieces(DownloadSettings.unlockDownloads)
         downloadActionRequest.before {
             whenEnabled(DownloadSettings.unlockDownloads) { QualityPicker.requested(protobufBytes(param(0))) }
         }
