@@ -25,6 +25,7 @@ import app.reseam.patches.youtube.core.youTubeSettings
 import app.reseam.patches.youtube.internal.mainActivityHook
 import app.reseam.patches.youtube.internal.menuSheetTap
 import app.reseam.patches.youtube.internal.routeEndpoint
+import app.reseam.patches.bundle.addNativeLibrary
 import app.reseam.patches.youtubecommon.parseProtobuf
 import app.reseam.patches.youtubecommon.protobufBytes
 import app.reseam.patches.youtubesavetodevice.saveNewDownloads
@@ -44,12 +45,14 @@ val saveToDevice = patch(YouTubePatchStrings.saveToDevice) {
             YouTubeSettingsPages.Downloads,
             SaveToDeviceStrings.sectionSaveToDevice,
             SaveToDeviceSettings.saveFolder,
+            SaveToDeviceSettings.saveAs,
             SaveToDeviceSettings.saveNewDownloads,
         ),
     )
 
     execute {
         saveNewDownloads()
+        addNativeLibrary("reseam_mp3")
 
         // Every menu for a downloaded video adds Delete from downloads, built from the menu's item for the video;
         // Save to device follows it, built from the Delete item.

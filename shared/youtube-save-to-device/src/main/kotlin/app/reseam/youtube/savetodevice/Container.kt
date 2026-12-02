@@ -7,13 +7,14 @@ import java.io.IOException
 
 internal class UnsupportedFormatException(formats: List<String>) : IOException("No container for $formats")
 
-internal enum class Container(val subtype: String, private val audioExtension: String) {
+internal enum class Container(val subtype: String, private val audioExtension: String, private val holdsVideo: Boolean = true) {
     MP4("mp4", "m4a"),
-    WEBM("webm", "webm");
+    WEBM("webm", "webm"),
+    MP3("mpeg", "mp3", holdsVideo = false);
 
-    fun mimeType(audioOnly: Boolean): String = (if (audioOnly) "audio/" else "video/") + subtype
+    fun mimeType(audioOnly: Boolean): String = (if (audioOnly || !holdsVideo) "audio/" else "video/") + subtype
 
-    fun extension(audioOnly: Boolean): String = if (audioOnly) audioExtension else subtype
+    fun extension(audioOnly: Boolean): String = if (audioOnly || !holdsVideo) audioExtension else subtype
 
     companion object {
         // WebM holds only WebM streams; MP4 holds any mix, a WebM stream's track rewritten as an MP4 track.

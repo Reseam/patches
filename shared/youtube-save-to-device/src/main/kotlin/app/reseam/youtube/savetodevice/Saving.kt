@@ -14,6 +14,7 @@ import android.system.ErrnoException
 import android.system.OsConstants
 import app.reseam.bundle.Logger
 import app.reseam.bundle.ProgressNotifications
+import app.reseam.youtubesavetodevice.settings.SaveToDeviceSettings
 import app.reseam.youtubesavetodevice.settings.SaveToDeviceStrings
 import java.io.ByteArrayOutputStream
 import java.io.File
@@ -108,9 +109,11 @@ private fun save(
     var streams = emptyList<CachedStream>()
     try {
         if (track == null) notifications.progress(id, video.title, SaveToDeviceStrings.saving(video.title), 0f)
-        val container = Container.of(video.streams)
+        val mp3 = SaveToDeviceSettings.saveAs.value == "mp3"
+        val container = if (mp3) Container.MP3 else Container.of(video.streams)
         val key = store.key
-        streams = video.streams.map { openStream(it, key) }
+        val sources = if (mp3) listOf(video.streams.firstOrNull { it.mimeType.startsWith("audio/") } ?: video.streams.first()) else video.streams
+        streams = sources.map { openStream(it, key) }
         val audioOnly = video.streams.all { it.mimeType.startsWith("audio/") }
         val name = fileName(if (audioOnly && video.artist != null) "${video.artist} - ${video.title}" else video.title)
         val created =
@@ -120,14 +123,13 @@ private fun save(
         val onProgress: (Float) -> Unit = { fraction ->
             if (track == null) notifications.progress(id, video.title, SaveToDeviceStrings.saving(video.title), fraction)
         }
+        fun tags() = Tags(video.title, video.artist, video.album, track, cover(video.cover))
         val output = resolver.openOutputStream(created, "w") ?: throw FileNotFoundException("No output stream")
         output.buffered(COPY_BUFFER).use { stream ->
             when (container) {
-                Container.MP4 -> {
-                    val tags = Tags(video.title, video.artist, video.album, track, cover(video.cover))
-                    writeMp4(streams, stream, tags, audioOnly, onProgress)
-                }
+                Container.MP4 -> writeMp4(streams, stream, tags(), audioOnly, onProgress)
                 Container.WEBM -> writeWebm(streams, stream, onProgress)
+                Container.MP3 -> writeMp3(streams.single(), stream, tags(), onProgress)
             }
         }
         return created

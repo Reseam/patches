@@ -14,6 +14,7 @@ import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patch.reserveLocal
 import app.reseam.patch.settings.section
+import app.reseam.patches.bundle.addNativeLibrary
 import app.reseam.patches.youtubecommon.parseProtobuf
 import app.reseam.patches.youtubecommon.protobufBytes
 import app.reseam.patches.youtubemusic.YouTubeMusicPatchStrings
@@ -35,12 +36,14 @@ val saveToDevice = patch(YouTubeMusicPatchStrings.saveToDevice) {
             YouTubeMusicSettingsPages.Playback,
             YouTubeMusicStrings.sectionDownloads,
             SaveToDeviceSettings.saveFolder,
+            SaveToDeviceSettings.saveAs,
             SaveToDeviceSettings.saveNewDownloads,
         ),
     )
 
     execute {
         saveNewDownloads()
+        addNativeLibrary("reseam_mp3")
         SaveToDeviceMenu.itemBytes.implement { returnValue(protobufBytes(param(0).cast(menuItem.descriptor))) }
         SaveToDeviceMenu.parseItem.implement { returnValue(parseProtobuf(menuItem, "menu item", param(0))) }
         menuItems.after { SaveToDeviceMenu.addItems(thisObject.fieldOfType(Type.Context), result) }

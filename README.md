@@ -29,7 +29,7 @@ The `app.reseam.workspace` Gradle plugin configures every module from this layou
 
 You need:
 
-- JDK 17, and the Android SDK with `ANDROID_HOME` set.
+- JDK 17, and the Android SDK with `ANDROID_HOME` set and the NDK installed (or `ANDROID_NDK_HOME` set).
 - The `reseam` CLI at the same version as the plugin, on `PATH` or in `RESEAM_BIN`.
 - A signing key: `reseam bundle keygen --out ~/.reseam/bundle-signing.key`.
 

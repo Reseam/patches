@@ -3,6 +3,9 @@
     <string name="section_save_to_device">Save to device</string>
     <string name="save_folder">Save folder</string>
     <string name="save_folder_summary">Where saved files go. You choose it the first time you save.</string>
+    <string name="save_as">Save as</string>
+    <string name="save_as_original">Original</string>
+    <string name="save_as_mp3" translatable="false">MP3</string>
     <string name="save_new_downloads">Save new downloads to device</string>
     <string name="save_new_downloads_summary">Also saves every download when it finishes.</string>
     <string name="save_to_device">Save to device</string>
