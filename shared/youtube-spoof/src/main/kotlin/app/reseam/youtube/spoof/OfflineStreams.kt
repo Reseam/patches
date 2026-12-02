@@ -5,6 +5,7 @@
 
 package app.reseam.youtube.spoof
 
+import android.net.Uri
 import android.util.LruCache
 import app.reseam.bundle.Logger
 import app.reseam.runtime.Export
@@ -30,6 +31,7 @@ private val validitySeconds = 30.days.inWholeSeconds
 private val retryMilliseconds = 30.seconds.inWholeMilliseconds
 private val expiryMarginMilliseconds = 30.minutes.inWholeMilliseconds
 private const val REMEMBERED_VIDEOS = 32
+private const val REQUEST_BYTES = 10L * 1024 * 1024
 
 private data class Answer(val response: ByteArray?, val validUntil: Long)
 
@@ -60,6 +62,11 @@ fun allowRefusedState(state: ByteArray): ByteArray? =
         ACTION_UNKNOWN, ACTION_DISABLE -> allowed(state)
         else -> null
     }
+
+/** How much of [length] to request at once: the server slows a direct stream that is requested in one large piece. */
+@Export
+fun requestLength(uri: Uri?, length: Long): Long =
+    if (length > REQUEST_BYTES && uri != null && issuedDirectUrl(uri)) REQUEST_BYTES else length
 
 private fun answer(videoId: String, refusal: ByteArray): Answer {
     val streams = fetchOfflineStreams(videoId)

@@ -25,6 +25,8 @@ import app.reseam.patches.youtubecommon.protobufBytes
 import app.reseam.patches.youtubecommon.videoIdGetter
 import app.reseam.youtube.spoof.bindings.OfflineStreams
 
+private const val CHECK_CACHE_BYTES = 102400L
+
 fun PatchRuntime.answerRefusedDownloads(setting: ToggleSetting) {
     fun CodeScope.answer(response: ValueRef, target: ValueRef) = whenEnabled(setting) {
         whenNotNull(response.field(offlineStateField)) {
@@ -83,6 +85,20 @@ fun PatchRuntime.chooseDownloadFormat(setting: ChoiceSetting) {
     }
 }
 
+/** Requests direct streams in pieces. The cache opens the next request by itself until it has all of a stream. */
+fun PatchRuntime.requestStreamsInPieces(setting: ToggleSetting) {
+    openNextSource.point("cache request store") {
+        opcode(Opcode.IPUT_OBJECT)
+        field { type(cacheRequest.type) }
+    }.captureAs("request", cacheRequest.type).before {
+        whenEnabled(setting) {
+            val request = capture("request")
+            val length = OfflineStreams.requestLength(request.fieldOfType("android.net.Uri"), request.field(requestLength))
+            request.assign(request.call(requestSubrange, long(0), length))
+        }
+    }
+}
+
 /** Runs [code] after the app wraps each player response in its model, with the video ID and the response. */
 fun PatchRuntime.afterPlayerResponse(code: CodeScope.(videoId: ValueRef, response: ValueRef) -> Unit) {
     playerResponseModel.methods("player response models") {
@@ -106,6 +122,24 @@ fun PatchRuntime.answerRefusedOfflineStates(setting: ToggleSetting) {
         }
     }
 }
+
+// Reads a stream from the cache or, where it has none, opens a request and caches what comes back.
+private val openNextSource = method("cache open next source") {
+    strings("exo_redir")
+    literals(CHECK_CACHE_BYTES)
+    params(Type.Boolean)
+    returns(Type.Void)
+}
+
+private val cacheRequest = openNextSource.point("cache request") { opcode(Opcode.IGET_OBJECT) }.field("cache request field")
+
+private val requestSubrange = method("request subrange") {
+    inClass(classTarget("request") { bytecode.findClass(cacheRequest.type) ?: error("The request class is missing") })
+    params(Type.Long, Type.Long)
+    returns(cacheRequest.type)
+}
+
+private val requestLength = requestSubrange.point("request length") { opcode(Opcode.IGET_WIDE) }.field("request length field")
 
 private val offlinePolicyUpdates = methods("offline video policy updates") { strings("updateVideoPolicy") }
 

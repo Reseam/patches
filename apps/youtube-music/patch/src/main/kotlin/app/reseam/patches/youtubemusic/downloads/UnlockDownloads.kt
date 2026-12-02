@@ -24,6 +24,7 @@ import app.reseam.patches.youtubemusic.misc.spoofVideoStreams
 import app.reseam.patches.youtubespoof.answerAllowedDownloads
 import app.reseam.patches.youtubespoof.answerRefusedDownloads
 import app.reseam.patches.youtubespoof.answerRefusedOfflineStates
+import app.reseam.patches.youtubespoof.requestStreamsInPieces
 import app.reseam.youtubemusic.downloads.bindings.OfflineUpsell
 import app.reseam.youtubemusic.settings.YouTubeMusicSettings
 import app.reseam.youtubemusic.settings.YouTubeMusicStrings
@@ -47,6 +48,7 @@ val unlockDownloads = patch(YouTubeMusicPatchStrings.unlockDownloads) {
         // YouTube Music's own offline URLs answer a plain download with 403.
         answerAllowedDownloads(YouTubeMusicSettings.unlockDownloads)
         answerRefusedOfflineStates(YouTubeMusicSettings.unlockDownloads)
+        requestStreamsInPieces(YouTubeMusicSettings.unlockDownloads)
         val upsellVideoId = offlineUpsellCommand.reserveLocal("upsellVideoId", Type.String)
         val upsellPlaylistId = offlineUpsellCommand.reserveLocal("upsellPlaylistId", Type.String)
         gate(YouTubeMusicSettings.unlockDownloads) {
