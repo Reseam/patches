@@ -60,6 +60,9 @@ internal class SavedVideo(
 
 internal class SavedPlaylist(val title: String, val videos: List<SavedVideo>)
 
+// A signed-in account's library: its name, and the folder its streams are in.
+private class Account(val identity: String, val streamFolder: String)
+
 /**
  * The app's offline library as its downloader lays it out: per signed-in account, a database named after the
  * account and a stream cache in a folder the shared preferences map it to.
@@ -74,33 +77,30 @@ internal class OfflineStore(private val context: Context) {
                 "AES",
             )
 
-    private val accounts: List<Pair<String, String>>
+    private val accounts: List<Account>
         get() =
             preferences.all.mapNotNull { (name, folder) ->
                 if (name.startsWith(ACCOUNT_FOLDER_PREFIX) && folder is String)
-                    name.removePrefix(ACCOUNT_FOLDER_PREFIX) to folder
+                    Account(name.removePrefix(ACCOUNT_FOLDER_PREFIX), folder)
                 else null
             }
 
     // Menus ask these while they open, so they read only the stream rows.
     fun isSaved(videoId: String): Boolean =
-        accounts.any { (identity, _) -> read(identity) { it.exists(SAVED_VIDEO, videoId) } == true }
+        accounts.any { account -> read(account) { it.exists(SAVED_VIDEO, videoId) } == true }
 
     fun isPlaylistSaved(playlistId: String): Boolean =
-        accounts.any { (identity, _) -> read(identity) { it.exists(SAVED_PLAYLIST_VIDEO, playlistId) } == true }
+        accounts.any { account -> read(account) { it.exists(SAVED_PLAYLIST_VIDEO, playlistId) } == true }
 
     fun video(videoId: String): SavedVideo? =
-        accounts.firstNotNullOfOrNull { (identity, folder) ->
-            read(identity) { database -> video(database, videoId, streamFolders(folder)) }
-        }
+        accounts.firstNotNullOfOrNull { account -> read(account) { video(it, videoId, account) } }
 
     fun playlist(playlistId: String): SavedPlaylist? =
-        accounts.firstNotNullOfOrNull { (identity, folder) ->
-            read(identity) { database ->
+        accounts.firstNotNullOfOrNull { account ->
+            read(account) { database ->
                 val record =
                     database.blob("SELECT offline_playlist_data_proto FROM playlistsV13 WHERE id = ?", playlistId)
                         ?: return@read null
-                val folders = streamFolders(folder)
                 val videos =
                     database
                         .rawQuery(
@@ -108,24 +108,25 @@ internal class OfflineStore(private val context: Context) {
                             arrayOf(playlistId),
                         )
                         .use { rows -> buildList { while (rows.moveToNext()) add(rows.getString(0)) } }
-                        .mapNotNull { video(database, it, folders) }
+                        .mapNotNull { video(database, it, account) }
                 SavedPlaylist(Proto.string(record, PLAYLIST_TITLE) ?: playlistId, videos)
             }
         }
 
     // Storage locations the downloader can choose: each external files directory, then internal storage.
-    private fun streamFolders(folder: String): List<File> =
+    private fun streamFolders(account: Account): List<File> =
         (context.getExternalFilesDirs(null).filterNotNull() + context.filesDir).map {
-            File(it, "offline/$folder/streams")
+            File(it, "offline/${account.streamFolder}/streams")
         }
 
-    private fun <T> read(identity: String, query: (SQLiteDatabase) -> T?): T? {
-        val path = context.getDatabasePath("offline.$identity.db")
+    private fun <T> read(account: Account, query: (SQLiteDatabase) -> T?): T? {
+        val path = context.getDatabasePath("offline.${account.identity}.db")
         if (!path.exists()) return null
         return SQLiteDatabase.openDatabase(path.path, null, SQLiteDatabase.OPEN_READONLY).use(query)
     }
 
-    private fun video(database: SQLiteDatabase, videoId: String, folders: List<File>): SavedVideo? {
+    private fun video(database: SQLiteDatabase, videoId: String, account: Account): SavedVideo? {
+        val folders = streamFolders(account)
         val streams =
             database
                 .rawQuery(
@@ -160,7 +161,7 @@ internal class OfflineStore(private val context: Context) {
             title = music?.text(MUSIC_TITLE) ?: fields.text(DETAILS_TITLE) ?: videoId,
             artist = music?.text(MUSIC_ARTIST) ?: fields.text(DETAILS_AUTHOR),
             album = music?.text(MUSIC_ALBUM),
-            cover = fields.bytes(DETAILS_THUMBNAIL)?.let(::localThumbnail),
+            cover = fields.bytes(DETAILS_THUMBNAIL)?.let { thumbnail(it, account) },
             streams = streams,
         )
     }
@@ -179,18 +180,17 @@ internal class OfflineStore(private val context: Context) {
         )
     }
 
-    // The downloader keeps the largest thumbnail it saved as a local file next to the record.
-    private fun localThumbnail(thumbnail: ByteArray): File? =
-        Proto.fields(thumbnail)
+    // The largest of a video's images that the downloader keeps. Each is a file named after the hash of its URL and the
+    // URL's extension, which can carry the query.
+    private fun thumbnail(thumbnail: ByteArray, account: Account): File? {
+        val images = File(context.filesDir, "offline/${account.identity}/data/images")
+        val files = images.listFiles().orEmpty().associateBy { it.name.substringBefore('.') }
+        return Proto.fields(thumbnail)
             .filter { it.number == THUMBNAIL_IMAGES && it.bytes != null }
             .map { Proto.fields(checkNotNull(it.bytes)) }
-            .mapNotNull { image ->
-                val url = image.string(IMAGE_URL) ?: return@mapNotNull null
-                if (!url.startsWith("file://")) return@mapNotNull null
-                File(url.removePrefix("file://")).takeIf(File::isFile)?.let { it to (image.number(IMAGE_WIDTH) ?: 0) }
-            }
-            .maxByOrNull { it.second }
-            ?.first
+            .sortedByDescending { it.number(IMAGE_WIDTH) ?: 0 }
+            .firstNotNullOfOrNull { image -> image.string(IMAGE_URL)?.let { files[it.hashCode().toString()] } }
+    }
 }
 
 private const val COMPLETE_STREAMS =
