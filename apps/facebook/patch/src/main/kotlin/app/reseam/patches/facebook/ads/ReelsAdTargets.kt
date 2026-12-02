@@ -110,15 +110,12 @@ internal val reelPageAnnounce = method("reelPageAnnounce") {
     paramCount(2)
 }
 
-// The controller reads each fetched section's own item list, and the screen keeps reading that list.
-internal val reelSectionItemsRead = method("reelSections") {
+// Each fetched section's own item list, which the controller and the screen keep reading.
+internal val reelSectionItems = method("reelSections") {
     inClass(klass(reelsAdInsert.owner))
     params(Type.List)
     returns(Type.Boolean)
 }.point { opcode(Opcode.CHECK_CAST) }
-    .captureAs("section")
     .next { field { type(Type.List) } }
-    .captureAs("items")
-
-internal val reelSectionItems = reelSectionItemsRead.field("reelSectionItems")
+    .field("reelSectionItems")
 

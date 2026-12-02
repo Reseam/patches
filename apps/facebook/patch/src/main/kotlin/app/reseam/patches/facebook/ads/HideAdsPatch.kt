@@ -78,10 +78,9 @@ val hideAds = patch(FacebookPatchStrings.hideAds) {
             reelPageAnnounce.before { paramOfType(COLLECTION).assign(ReelsAds.page(paramOfType(COLLECTION))) }
             reelItemPlace.before { whenTrue(ReelsAds.isAdItem(param(0))) { returnVoid() } }
             reelPageInserts.forEach { before { paramOfType(COLLECTION).assign(ReelsAds.page(paramOfType(COLLECTION))) } }
-            reelSectionItemsRead.after {
-                val kept = ReelsAds.sectionItems(capture("items"))
-                capture("items").assign(kept)
-                capture("section").set(reelSectionItems, kept)
+            // The field is final, so only the section's own constructor may write it.
+            klass(reelSectionItems.owner).method("<init>") { hasParam(Type.List) }.after {
+                thisObject.set(reelSectionItems, ReelsAds.sectionItems(param(1)))
             }
             reelsAdPoolVends.forEach { alwaysReturnNull() }
             shortsAdPoolVend.alwaysReturnNull()
