@@ -4,6 +4,7 @@
 package app.reseam.patches.universal
 
 import app.reseam.patch.patch
+import app.reseam.patches.bundle.redirectInstanceCalls
 import app.reseam.universal.installer.bindings.PlayStoreInstaller
 
 private const val PACKAGE_MANAGER = "android.content.pm.PackageManager"

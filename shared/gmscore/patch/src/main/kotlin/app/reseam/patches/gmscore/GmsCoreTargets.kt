@@ -5,10 +5,11 @@ package app.reseam.patches.gmscore
 
 import app.reseam.patch.Type
 import app.reseam.patch.method
+import app.reseam.patch.methods
 
 // GooglePlayServicesUtil.ensurePlayServicesAvailable, which throws when they are not. Newer
 // releases take the minimum version as a second parameter.
-internal val playServicesCheck = method("playServicesCheck") {
+internal val playServicesChecks = methods("playServicesChecks") {
     strings("Google Play Services not available")
     returns(Type.Void)
     param(0, Type.Context)

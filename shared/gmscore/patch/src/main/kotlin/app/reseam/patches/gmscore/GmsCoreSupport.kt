@@ -4,10 +4,12 @@
 package app.reseam.patches.gmscore
 
 import app.reseam.gmscore.bindings.GmsCoreSupport
+import app.reseam.patch.CodeScope
 import app.reseam.patch.CompatiblePackage
 import app.reseam.patch.MethodTarget
 import app.reseam.patch.PatchRuntime
 import app.reseam.patch.ReseamPatch
+import app.reseam.patch.ValueRef
 import app.reseam.patch.after
 import app.reseam.patch.alwaysReturn
 import app.reseam.patch.patch
@@ -18,6 +20,8 @@ private const val GMS_CORE_MISSING_ACTIVITY = "app.reseam.gmscore.GmsCoreMissing
 /**
  * [signature] is the SHA-1 of the certificate Google's servers know the app by. [settings] starts
  * the app runtime and ships [GmsCoreStrings], which the startup check's dialogs read.
+ * [availabilityCheck] replaces the default target for apps whose optimizer moved its key string out of it.
+ * [activity] reads the activity when [mainActivityOnCreate] runs on an object that only holds it.
  */
 fun gmsCoreSupportFor(
     app: CompatiblePackage,
@@ -25,11 +29,15 @@ fun gmsCoreSupportFor(
     signature: String,
     defaultPackageName: String,
     mainActivityOnCreate: MethodTarget,
+    enabledByDefault: Boolean = true,
+    availabilityCheck: MethodTarget = playServicesAvailability,
+    activity: CodeScope.() -> ValueRef = { thisObject },
     extra: PatchRuntime.() -> Unit = {},
 ): ReseamPatch = patch(GmsCorePatchStrings.gmsCoreSupport) {
     description(GmsCorePatchStrings.gmsCoreSupportDescription)
     compatibleWith(app)
     dependsOn(settings)
+    enabledByDefault(enabledByDefault)
     val vendorGroupId = stringOption(
         "gmsCoreVendorGroupId",
         title = GmsCorePatchStrings.gmsCoreSupportGmsCoreVendorGroupId,
@@ -95,13 +103,14 @@ fun gmsCoreSupportFor(
         log.info("Rewrote $uris content:// URIs")
 
         // Play Services is not installed, so every check for it has to stop reporting that.
-        playServicesCheck.alwaysReturn()
-        playServicesAvailability.alwaysReturn(0)
+        // Builds that inline the check into its callers leave no method to match; the availability code covers them.
+        playServicesChecks.forEach { alwaysReturn() }
+        availabilityCheck.alwaysReturn(0)
 
         GmsCoreSupport.vendorGroupId.implement { returnValue(string(vendor)) }
         GmsCoreSupport.originalPackageName.implement { returnValue(string(originalPackage)) }
 
-        mainActivityOnCreate.after { GmsCoreSupport.check(thisObject) }
+        mainActivityOnCreate.after { GmsCoreSupport.check(activity()) }
         // An empty affinity puts it in its own task, out of reach of the app closing its own.
         manifest.addActivity(GMS_CORE_MISSING_ACTIVITY) {
             this["android:theme"] = "@android:style/Theme.Translucent.NoTitleBar"
