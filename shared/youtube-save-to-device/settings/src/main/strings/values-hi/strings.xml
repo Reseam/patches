@@ -3,6 +3,8 @@
     <string name="section_save_to_device">डिवाइस में सेव करें</string>
     <string name="save_folder">सेव करने का फ़ोल्डर</string>
     <string name="save_folder_summary">सेव की गई फ़ाइलें कहाँ जाएँ। पहली बार सेव करते समय आप इसे चुनते हैं।</string>
+    <string name="save_as">इस रूप में सेव करें</string>
+    <string name="save_as_original">मूल</string>
     <string name="save_new_downloads">नए डाउनलोड डिवाइस में सेव करें</string>
     <string name="save_new_downloads_summary">हर डाउनलोड पूरा होने पर उसे भी सेव करता है।</string>
     <string name="save_to_device">डिवाइस में सेव करें</string>

@@ -28,6 +28,8 @@
     <string name="double_tap_seek_length_description">Отдельно задаёт, насколько двойное нажатие перематывает вперёд и назад.</string>
     <string name="download_shorts">Скачивать Shorts</string>
     <string name="download_shorts_description">Добавляет «Скачать» в меню Shorts.</string>
+    <string name="download_format">Формат загрузки</string>
+    <string name="download_format_description">Скачивает видео в MP4 или WebM, в формате, который сохраняет «Сохранять на устройство».</string>
     <string name="external_downloader">Внешний загрузчик</string>
     <string name="external_downloader_description">Отправляет видео в выбранное вами приложение-загрузчик.</string>
     <string name="live_rings_open_channel">Кольца эфира открывают канал</string>

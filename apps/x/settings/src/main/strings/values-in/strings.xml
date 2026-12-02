@@ -121,6 +121,20 @@
     <string name="disable_ad_tracking">Nonaktifkan pelacakan iklan</string>
     <string name="disable_ad_tracking_summary">Menonaktifkan ID iklan dan pelaporan analitik otomatis.</string>
     <string name="feature_switch_overrides">Penggantian feature flag</string>
+    <string name="feature_switches">Feature flag</string>
+    <string name="feature_switches_summary">Aktifkan atau nonaktifkan feature flag X, atau ubah nilainya.</string>
+    <string name="feature_switches_search">Cari flag</string>
+    <string name="feature_switches_loading">Memuat flag…</string>
+    <string name="feature_switches_changed">Diubah</string>
+    <string name="feature_switches_all">Semua flag</string>
+    <string name="feature_switches_add">Tambahkan flag</string>
+    <string name="feature_switch_key">Kunci</string>
+    <string name="feature_switch_value">Nilai</string>
+    <string name="feature_switch_value_format">Nilai berupa true, false, angka, [a, b] untuk daftar, atau teks.</string>
+    <string name="feature_switch_save">Simpan</string>
+    <string name="feature_switch_reset">Reset</string>
+    <string name="feature_switch_set_by_x">Diatur oleh X</string>
+    <string name="feature_switch_changed_value"><xliff:g id="value">%1$s</xliff:g>, X menggunakan <xliff:g id="app_value">%2$s</xliff:g></string>
     <string name="canonical_links">Buka link lengkap</string>
     <string name="canonical_links_summary">Membuka tujuan link secara langsung, tanpa melewati t.co.</string>
     <string name="custom_url_handling">Buka link mirror di aplikasi</string>

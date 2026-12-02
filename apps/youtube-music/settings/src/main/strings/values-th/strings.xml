@@ -84,6 +84,8 @@
     <string name="playback_speed">ความเร็วในการเล่น</string>
     <string name="unlock_downloads">ปลดล็อกการดาวน์โหลด</string>
     <string name="unlock_downloads_summary">ดาวน์โหลดเพลง อัลบั้ม และเพลย์ลิสต์ได้โดยไม่ต้องมี Premium</string>
+    <string name="download_format">รูปแบบการดาวน์โหลด</string>
+    <string name="download_format_automatic">อัตโนมัติ</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">โฆษณา</string>
     <string name="section_diagnostics">การวินิจฉัย</string>

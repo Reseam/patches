@@ -124,6 +124,20 @@
     <string name="disable_ad_tracking">Отключить рекламное отслеживание</string>
     <string name="disable_ad_tracking_summary">Отключает рекламный идентификатор и автоматическую отправку аналитики.</string>
     <string name="feature_switch_overrides">Переопределение флагов функций</string>
+    <string name="feature_switches">Флаги функций</string>
+    <string name="feature_switches_summary">Включайте и отключайте флаги функций X или меняйте их значения.</string>
+    <string name="feature_switches_search">Поиск флагов</string>
+    <string name="feature_switches_loading">Загрузка флагов…</string>
+    <string name="feature_switches_changed">Изменённые</string>
+    <string name="feature_switches_all">Все флаги</string>
+    <string name="feature_switches_add">Добавить флаг</string>
+    <string name="feature_switch_key">Ключ</string>
+    <string name="feature_switch_value">Значение</string>
+    <string name="feature_switch_value_format">Значение: true, false, число, [a, b] для списка или текст.</string>
+    <string name="feature_switch_save">Сохранить</string>
+    <string name="feature_switch_reset">Сбросить</string>
+    <string name="feature_switch_set_by_x">Задано X</string>
+    <string name="feature_switch_changed_value"><xliff:g id="value">%1$s</xliff:g>, X использует <xliff:g id="app_value">%2$s</xliff:g></string>
     <string name="canonical_links">Открывать полные ссылки</string>
     <string name="canonical_links_summary">Открывает адрес назначения ссылки, а не переход через t.co.</string>
     <string name="custom_url_handling">Открывать ссылки-зеркала в приложении</string>

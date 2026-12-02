@@ -3,6 +3,8 @@
     <string name="section_save_to_device">Enregistrer sur l’appareil</string>
     <string name="save_folder">Dossier d’enregistrement</string>
     <string name="save_folder_summary">Où vont les fichiers enregistrés. Vous le choisissez au premier enregistrement.</string>
+    <string name="save_as">Enregistrer sous</string>
+    <string name="save_as_original">D’origine</string>
     <string name="save_new_downloads">Enregistrer les nouveaux téléchargements sur l’appareil</string>
     <string name="save_new_downloads_summary">Enregistre aussi chaque téléchargement une fois terminé.</string>
     <string name="save_to_device">Enregistrer sur l’appareil</string>

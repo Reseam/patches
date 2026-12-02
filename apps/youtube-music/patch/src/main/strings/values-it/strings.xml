@@ -10,6 +10,8 @@
     <string name="save_to_device_description">Salva i brani e le playlist scaricati come file audio in una cartella a tua scelta.</string>
     <string name="unlock_downloads">Sblocca i download</string>
     <string name="unlock_downloads_description">Scarica brani, album e playlist senza Premium.</string>
+    <string name="download_format">Formato di download</string>
+    <string name="download_format_description">Scarica i brani in M4A o WebM, il formato che mantiene Salva sul dispositivo.</string>
     <string name="hide_action_buttons">Nascondi i pulsanti di azione</string>
     <string name="hide_action_buttons_description">Nasconde i pulsanti che scegli sotto il player.</string>
     <string name="hide_category_bar">Nascondi la barra delle categorie</string>

@@ -466,6 +466,9 @@
     <string name="download_shorts">Download Shorts</string>
     <string name="download_shorts_summary">Menambahkan Download ke menu Shorts di pemutar, feed, penelusuran, dan channel.</string>
     <string name="download_shorts_checking">Memeriksa download…</string>
+    <string name="download_format">Format unduhan</string>
+    <string name="download_format_summary">MP4 bisa diputar di lebih banyak aplikasi, tetapi hanya sampai 1080p.</string>
+    <string name="download_format_automatic">Otomatis</string>
     <string name="external_downloader_package_name">Paket downloader eksternal</string>
     <string name="external_downloader_package_name_summary">Nama paket aplikasi downloader.</string>
     <string name="disable_autoplay_in_playlists">Nonaktifkan putar otomatis di playlist dan antrean</string>

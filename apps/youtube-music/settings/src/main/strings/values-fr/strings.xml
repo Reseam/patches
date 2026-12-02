@@ -84,6 +84,8 @@
     <string name="playback_speed">Vitesse de lecture</string>
     <string name="unlock_downloads">Débloquer les téléchargements</string>
     <string name="unlock_downloads_summary">Télécharge des titres, des albums et des playlists sans Premium.</string>
+    <string name="download_format">Format de téléchargement</string>
+    <string name="download_format_automatic">Automatique</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">Publicités</string>
     <string name="section_diagnostics">Diagnostic</string>

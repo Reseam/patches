@@ -10,6 +10,8 @@
     <string name="save_to_device_description">آهنگ‌ها و فهرست‌های پخش بارگیری‌شده را به‌صورت فایل صوتی در پوشه‌ای که انتخاب می‌کنید ذخیره می‌کند.</string>
     <string name="unlock_downloads">باز کردن قفل بارگیری</string>
     <string name="unlock_downloads_description">آهنگ‌ها، آلبوم‌ها و فهرست‌های پخش را بدون Premium بارگیری می‌کند.</string>
+    <string name="download_format">قالب بارگیری</string>
+    <string name="download_format_description">آهنگ‌ها را به‌صورت M4A یا WebM بارگیری می‌کند، قالبی که «ذخیره در دستگاه» نگه می‌دارد.</string>
     <string name="hide_action_buttons">پنهان کردن دکمه‌های کنش</string>
     <string name="hide_action_buttons_description">دکمه‌های انتخابی زیر پخش‌کننده را پنهان می‌کند.</string>
     <string name="hide_category_bar">پنهان کردن نوار دسته‌بندی</string>

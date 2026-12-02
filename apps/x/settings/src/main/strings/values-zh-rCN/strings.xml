@@ -121,6 +121,20 @@
     <string name="disable_ad_tracking">停用广告跟踪</string>
     <string name="disable_ad_tracking_summary">关闭广告 ID 和自动分析报告。</string>
     <string name="feature_switch_overrides">功能开关覆盖</string>
+    <string name="feature_switches">功能开关</string>
+    <string name="feature_switches_summary">开启或关闭 X 的功能开关，或更改它们的值。</string>
+    <string name="feature_switches_search">搜索开关</string>
+    <string name="feature_switches_loading">正在加载开关…</string>
+    <string name="feature_switches_changed">已更改</string>
+    <string name="feature_switches_all">全部开关</string>
+    <string name="feature_switches_add">添加开关</string>
+    <string name="feature_switch_key">键</string>
+    <string name="feature_switch_value">值</string>
+    <string name="feature_switch_value_format">值可以是 true、false、数字、表示列表的 [a, b] 或文本。</string>
+    <string name="feature_switch_save">保存</string>
+    <string name="feature_switch_reset">重置</string>
+    <string name="feature_switch_set_by_x">由 X 设置</string>
+    <string name="feature_switch_changed_value"><xliff:g id="value">%1$s</xliff:g>，X 使用 <xliff:g id="app_value">%2$s</xliff:g></string>
     <string name="canonical_links">打开完整链接</string>
     <string name="canonical_links_summary">直接打开链接的目标地址，不经过 t.co。</string>
     <string name="custom_url_handling">在应用中打开镜像链接</string>

@@ -8,6 +8,10 @@
     <string name="change_package_name_description">Installa l’app con un altro nome del pacchetto, così funziona accanto all’originale. Alcune app non funzionano in questo modo.</string>
     <string name="change_package_name_package_name">Nome del pacchetto</string>
     <string name="change_package_name_package_name_description">Il nuovo nome del pacchetto. Vuoto aggiunge .reseam all’originale.</string>
+    <string name="change_version_code">Cambia il codice di versione</string>
+    <string name="change_version_code_description">Imposta il codice di versione che Android e Google Play vedono per l’app.</string>
+    <string name="change_version_code_version_code">Codice di versione</string>
+    <string name="change_version_code_version_code_description">Un numero intero. Android installa un’app sopra un’altra copia solo se il suo codice di versione è uguale o superiore.</string>
     <string name="disable_play_store_updates">Disattiva gli aggiornamenti del Play Store</string>
     <string name="disable_play_store_updates_description">Nasconde l’app agli aggiornamenti di Google Play.</string>
     <string name="enable_debugging">Attiva il debug</string>

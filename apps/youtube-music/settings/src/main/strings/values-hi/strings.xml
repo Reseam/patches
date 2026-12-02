@@ -84,6 +84,8 @@
     <string name="playback_speed">चलाने की स्पीड</string>
     <string name="unlock_downloads">डाउनलोड अनलॉक करें</string>
     <string name="unlock_downloads_summary">गाने, एल्बम और प्लेलिस्ट बिना Premium के डाउनलोड करता है।</string>
+    <string name="download_format">डाउनलोड फ़ॉर्मैट</string>
+    <string name="download_format_automatic">अपने-आप</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">विज्ञापन</string>
     <string name="section_diagnostics">डायग्नोस्टिक्स</string>

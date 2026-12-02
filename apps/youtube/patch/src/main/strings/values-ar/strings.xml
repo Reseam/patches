@@ -28,6 +28,8 @@
     <string name="double_tap_seek_length_description">يحدد مقدار القفز للأمام وللخلف عند النقر مرتين، كلٌّ على حدة.</string>
     <string name="download_shorts">تنزيل Shorts</string>
     <string name="download_shorts_description">يضيف «تنزيل» إلى قوائم Shorts.</string>
+    <string name="download_format">صيغة التنزيل</string>
+    <string name="download_format_description">ينزّل الفيديوهات بصيغة MP4 أو WebM، وهي الصيغة التي يحتفظ بها «الحفظ على الجهاز».</string>
     <string name="external_downloader">أداة تنزيل خارجية</string>
     <string name="external_downloader_description">يرسل الفيديوهات إلى تطبيق تنزيل تختاره.</string>
     <string name="live_rings_open_channel">فتح القناة من حلقات البث المباشر</string>

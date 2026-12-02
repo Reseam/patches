@@ -10,6 +10,8 @@
     <string name="save_to_device_description">डाउनलोड किए गए गाने और प्लेलिस्ट आपके चुने फ़ोल्डर में ऑडियो फ़ाइल के रूप में सेव करता है।</string>
     <string name="unlock_downloads">डाउनलोड अनलॉक करें</string>
     <string name="unlock_downloads_description">गाने, एल्बम और प्लेलिस्ट बिना Premium के डाउनलोड करता है।</string>
+    <string name="download_format">डाउनलोड फ़ॉर्मैट</string>
+    <string name="download_format_description">गाने M4A या WebM में डाउनलोड करता है, यानी उस फ़ॉर्मैट में जिसे डिवाइस में सेव करें बनाए रखता है।</string>
     <string name="hide_action_buttons">एक्शन बटन छिपाएँ</string>
     <string name="hide_action_buttons_description">प्लेयर के नीचे के चुने हुए बटन छिपाता है।</string>
     <string name="hide_category_bar">कैटेगरी बार छिपाएँ</string>

@@ -8,6 +8,10 @@
     <string name="change_package_name_description">以另一個套件名稱安裝應用程式，使它能與原版並存。有些應用程式這樣會無法運作。</string>
     <string name="change_package_name_package_name">套件名稱</string>
     <string name="change_package_name_package_name_description">新的套件名稱。留空則在原名稱後加上 .reseam。</string>
+    <string name="change_version_code">變更版本代碼</string>
+    <string name="change_version_code_description">設定 Android 和 Google Play 看到的應用程式版本代碼。</string>
+    <string name="change_version_code_version_code">版本代碼</string>
+    <string name="change_version_code_version_code_description">一個整數。只有在版本代碼相同或更高時，Android 才會將應用程式安裝在另一個副本之上。</string>
     <string name="disable_play_store_updates">停用 Play 商店更新</string>
     <string name="disable_play_store_updates_description">不讓 Google Play 更新這個應用程式。</string>
     <string name="enable_debugging">啟用偵錯</string>

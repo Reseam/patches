@@ -466,6 +466,9 @@
     <string name="download_shorts">ดาวน์โหลด Shorts</string>
     <string name="download_shorts_summary">เพิ่ม \"ดาวน์โหลด\" ในเมนูของ Shorts ในโปรแกรมเล่น ฟีด การค้นหา และช่อง</string>
     <string name="download_shorts_checking">กำลังตรวจสอบการดาวน์โหลด…</string>
+    <string name="download_format">รูปแบบการดาวน์โหลด</string>
+    <string name="download_format_summary">MP4 เล่นได้ในแอปมากกว่า แต่สูงสุดแค่ 1080p</string>
+    <string name="download_format_automatic">อัตโนมัติ</string>
     <string name="external_downloader_package_name">แพ็กเกจของตัวดาวน์โหลดภายนอก</string>
     <string name="external_downloader_package_name_summary">ชื่อแพ็กเกจของแอปดาวน์โหลด</string>
     <string name="disable_autoplay_in_playlists">ปิดการเล่นอัตโนมัติในเพลย์ลิสต์และคิว</string>

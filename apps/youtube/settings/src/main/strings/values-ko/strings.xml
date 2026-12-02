@@ -466,6 +466,9 @@
     <string name="download_shorts">Shorts 다운로드</string>
     <string name="download_shorts_summary">플레이어, 피드, 검색, 채널에서 Shorts 메뉴에 \'다운로드\'를 추가합니다.</string>
     <string name="download_shorts_checking">다운로드 확인 중…</string>
+    <string name="download_format">다운로드 형식</string>
+    <string name="download_format_summary">MP4는 더 많은 앱에서 재생되지만 1080p까지만 지원합니다.</string>
+    <string name="download_format_automatic">자동</string>
     <string name="external_downloader_package_name">외부 다운로더 패키지</string>
     <string name="external_downloader_package_name_summary">다운로더 앱의 패키지 이름입니다.</string>
     <string name="disable_autoplay_in_playlists">재생목록 및 현재 재생목록 자동 재생 사용 중지</string>

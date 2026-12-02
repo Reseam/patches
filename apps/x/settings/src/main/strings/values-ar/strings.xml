@@ -123,6 +123,20 @@
     <string name="disable_ad_tracking">تعطيل تتبع الإعلانات</string>
     <string name="disable_ad_tracking_summary">يوقف المعرّف الإعلاني والإرسال التلقائي لبيانات التحليلات.</string>
     <string name="feature_switch_overrides">تجاوزات علامات الميزات</string>
+    <string name="feature_switches">علامات الميزات</string>
+    <string name="feature_switches_summary">شغّل علامات الميزات في X أو أوقفها، أو غيّر قيمها.</string>
+    <string name="feature_switches_search">البحث في العلامات</string>
+    <string name="feature_switches_loading">جارٍ تحميل العلامات…</string>
+    <string name="feature_switches_changed">المتغيّرة</string>
+    <string name="feature_switches_all">كل العلامات</string>
+    <string name="feature_switches_add">إضافة علامة</string>
+    <string name="feature_switch_key">المفتاح</string>
+    <string name="feature_switch_value">القيمة</string>
+    <string name="feature_switch_value_format">القيمة هي true أو false أو رقم أو [a, b] لقائمة أو نص.</string>
+    <string name="feature_switch_save">حفظ</string>
+    <string name="feature_switch_reset">إعادة الضبط</string>
+    <string name="feature_switch_set_by_x">عيّنها X</string>
+    <string name="feature_switch_changed_value"><xliff:g id="value">%1$s</xliff:g>، يستخدم X <xliff:g id="app_value">%2$s</xliff:g></string>
     <string name="canonical_links">فتح الروابط الكاملة</string>
     <string name="canonical_links_summary">يفتح وجهة الرابط مباشرة دون المرور عبر t.co.</string>
     <string name="custom_url_handling">فتح الروابط البديلة في التطبيق</string>

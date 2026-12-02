@@ -122,6 +122,20 @@
     <string name="disable_ad_tracking">Reklam izlemeyi kapat</string>
     <string name="disable_ad_tracking_summary">Reklam kimliğini ve otomatik analiz raporlamasını kapatır.</string>
     <string name="feature_switch_overrides">Özellik bayrağı geçersiz kılmaları</string>
+    <string name="feature_switches">Özellik bayrakları</string>
+    <string name="feature_switches_summary">X\'in özellik bayraklarını açın veya kapatın ya da değerlerini değiştirin.</string>
+    <string name="feature_switches_search">Bayrak ara</string>
+    <string name="feature_switches_loading">Bayraklar yükleniyor…</string>
+    <string name="feature_switches_changed">Değiştirilenler</string>
+    <string name="feature_switches_all">Tüm bayraklar</string>
+    <string name="feature_switches_add">Bayrak ekle</string>
+    <string name="feature_switch_key">Anahtar</string>
+    <string name="feature_switch_value">Değer</string>
+    <string name="feature_switch_value_format">Bir değer true, false, bir sayı, liste için [a, b] ya da metindir.</string>
+    <string name="feature_switch_save">Kaydet</string>
+    <string name="feature_switch_reset">Sıfırla</string>
+    <string name="feature_switch_set_by_x">X tarafından ayarlandı</string>
+    <string name="feature_switch_changed_value"><xliff:g id="value">%1$s</xliff:g>, X <xliff:g id="app_value">%2$s</xliff:g> kullanıyor</string>
     <string name="canonical_links">Tam bağlantıları aç</string>
     <string name="canonical_links_summary">t.co üzerinden geçmek yerine bağlantının hedefini açar.</string>
     <string name="custom_url_handling">Yansı bağlantılarını uygulamada aç</string>

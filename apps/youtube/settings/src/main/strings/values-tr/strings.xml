@@ -466,6 +466,9 @@
     <string name="download_shorts">Shorts\'u indir</string>
     <string name="download_shorts_summary">Oynatıcıda, akışlarda, aramada ve kanallarda Shorts menülerine İndir seçeneğini ekler.</string>
     <string name="download_shorts_checking">İndirme denetleniyor…</string>
+    <string name="download_format">İndirme biçimi</string>
+    <string name="download_format_summary">MP4 daha çok uygulamada oynar ama 1080p\'de durur.</string>
+    <string name="download_format_automatic">Otomatik</string>
     <string name="external_downloader_package_name">Harici indirici paketi</string>
     <string name="external_downloader_package_name_summary">İndirici uygulamanın paket adı.</string>
     <string name="disable_autoplay_in_playlists">Oynatma listelerinde ve sırada otomatik oynatmayı kapat</string>

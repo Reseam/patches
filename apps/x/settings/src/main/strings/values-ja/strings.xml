@@ -121,6 +121,20 @@
     <string name="disable_ad_tracking">広告トラッキングを無効にする</string>
     <string name="disable_ad_tracking_summary">広告 ID とアナリティクスの自動送信をオフにします。</string>
     <string name="feature_switch_overrides">機能フラグの上書き</string>
+    <string name="feature_switches">機能フラグ</string>
+    <string name="feature_switches_summary">X の機能フラグをオン・オフしたり、値を変更したりします。</string>
+    <string name="feature_switches_search">フラグを検索</string>
+    <string name="feature_switches_loading">フラグを読み込み中…</string>
+    <string name="feature_switches_changed">変更済み</string>
+    <string name="feature_switches_all">すべてのフラグ</string>
+    <string name="feature_switches_add">フラグを追加</string>
+    <string name="feature_switch_key">キー</string>
+    <string name="feature_switch_value">値</string>
+    <string name="feature_switch_value_format">値は true、false、数値、リストの場合は [a, b]、またはテキストです。</string>
+    <string name="feature_switch_save">保存</string>
+    <string name="feature_switch_reset">リセット</string>
+    <string name="feature_switch_set_by_x">X による設定</string>
+    <string name="feature_switch_changed_value"><xliff:g id="value">%1$s</xliff:g>、X は <xliff:g id="app_value">%2$s</xliff:g> を使用</string>
     <string name="canonical_links">完全なリンクを開く</string>
     <string name="canonical_links_summary">t.co を経由せず、リンク先を直接開きます。</string>
     <string name="custom_url_handling">ミラーリンクをアプリで開く</string>

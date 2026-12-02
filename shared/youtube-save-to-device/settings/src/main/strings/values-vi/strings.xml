@@ -3,6 +3,8 @@
     <string name="section_save_to_device">Lưu vào thiết bị</string>
     <string name="save_folder">Thư mục lưu</string>
     <string name="save_folder_summary">Nơi lưu tệp. Bạn chọn thư mục này vào lần lưu đầu tiên.</string>
+    <string name="save_as">Lưu dưới dạng</string>
+    <string name="save_as_original">Gốc</string>
     <string name="save_new_downloads">Lưu nội dung tải xuống mới vào thiết bị</string>
     <string name="save_new_downloads_summary">Lưu cả mọi nội dung tải xuống khi tải xong.</string>
     <string name="save_to_device">Lưu vào thiết bị</string>

@@ -466,6 +466,9 @@
     <string name="download_shorts">Descargar Shorts</string>
     <string name="download_shorts_summary">Añade Descargar a los menús de los Shorts en el reproductor, los feeds, la búsqueda y los canales.</string>
     <string name="download_shorts_checking">Comprobando la descarga…</string>
+    <string name="download_format">Formato de descarga</string>
+    <string name="download_format_summary">MP4 se reproduce en más apps, pero llega solo hasta 1080p.</string>
+    <string name="download_format_automatic">Automática</string>
     <string name="external_downloader_package_name">Paquete del descargador externo</string>
     <string name="external_downloader_package_name_summary">El nombre de paquete de la app de descargas.</string>
     <string name="disable_autoplay_in_playlists">Desactivar reproducción automática en playlists y en la cola</string>

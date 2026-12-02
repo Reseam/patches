@@ -28,6 +28,8 @@
     <string name="double_tap_seek_length_description">Legt getrennt fest, wie weit Doppeltippen vor- und zurückspringt.</string>
     <string name="download_shorts">Shorts herunterladen</string>
     <string name="download_shorts_description">Fügt den Menüs von Shorts „Herunterladen“ hinzu.</string>
+    <string name="download_format">Download-Format</string>
+    <string name="download_format_description">Lädt Videos als MP4 oder WebM herunter, das Format, das „Auf dem Gerät speichern“ behält.</string>
     <string name="external_downloader">Externer Downloader</string>
     <string name="external_downloader_description">Sendet Videos an eine Downloader-App deiner Wahl.</string>
     <string name="live_rings_open_channel">Live-Ringe öffnen den Kanal</string>

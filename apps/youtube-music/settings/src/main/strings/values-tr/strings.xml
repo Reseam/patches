@@ -84,6 +84,8 @@
     <string name="playback_speed">Oynatma hızı</string>
     <string name="unlock_downloads">İndirmelerin kilidini aç</string>
     <string name="unlock_downloads_summary">Şarkıları, albümleri ve oynatma listelerini Premium olmadan indirir.</string>
+    <string name="download_format">İndirme biçimi</string>
+    <string name="download_format_automatic">Otomatik</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">Reklamlar</string>
     <string name="section_diagnostics">Tanılama</string>

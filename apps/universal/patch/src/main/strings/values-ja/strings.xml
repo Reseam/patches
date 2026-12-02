@@ -8,6 +8,10 @@
     <string name="change_package_name_description">別のパッケージ名でアプリをインストールし、元のアプリと並べて使えるようにします。この方法では動作しないアプリもあります。</string>
     <string name="change_package_name_package_name">パッケージ名</string>
     <string name="change_package_name_package_name_description">新しいパッケージ名。空欄の場合は元の名前に .reseam を付けます。</string>
+    <string name="change_version_code">バージョンコードを変更</string>
+    <string name="change_version_code_description">Android と Google Play から見えるアプリのバージョンコードを設定します。</string>
+    <string name="change_version_code_version_code">バージョンコード</string>
+    <string name="change_version_code_version_code_description">整数。Android は、バージョンコードが同じかそれ以上の場合にのみ、別のコピーの上にアプリをインストールします。</string>
     <string name="disable_play_store_updates">Play ストアのアップデートを無効にする</string>
     <string name="disable_play_store_updates_description">Google Play のアップデート対象からアプリを隠します。</string>
     <string name="enable_debugging">デバッグを有効にする</string>

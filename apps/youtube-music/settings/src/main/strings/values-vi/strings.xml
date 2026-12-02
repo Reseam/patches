@@ -84,6 +84,8 @@
     <string name="playback_speed">Tốc độ phát</string>
     <string name="unlock_downloads">Mở khóa tải xuống</string>
     <string name="unlock_downloads_summary">Tải xuống bài hát, đĩa nhạc và danh sách phát mà không cần Premium.</string>
+    <string name="download_format">Định dạng tải xuống</string>
+    <string name="download_format_automatic">Tự động</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">Quảng cáo</string>
     <string name="section_diagnostics">Chẩn đoán</string>

@@ -466,6 +466,9 @@
     <string name="download_shorts">Télécharger les Shorts</string>
     <string name="download_shorts_summary">Ajoute Télécharger aux menus des Shorts dans le lecteur, les fils, la recherche et les chaînes.</string>
     <string name="download_shorts_checking">Vérification du téléchargement…</string>
+    <string name="download_format">Format de téléchargement</string>
+    <string name="download_format_summary">Le MP4 se lit dans plus d’applications mais s’arrête à 1080p.</string>
+    <string name="download_format_automatic">Automatique</string>
     <string name="external_downloader_package_name">Paquet du téléchargeur externe</string>
     <string name="external_downloader_package_name_summary">Le nom de paquet de l’application de téléchargement.</string>
     <string name="disable_autoplay_in_playlists">Désactiver la lecture automatique dans les playlists et la file d’attente</string>

@@ -28,6 +28,8 @@
     <string name="double_tap_seek_length_description">Çift dokunmanın ileri ve geri ne kadar atlayacağını ayrı ayrı belirler.</string>
     <string name="download_shorts">Shorts\'u indir</string>
     <string name="download_shorts_description">Shorts\'un menülerine İndir seçeneğini ekler.</string>
+    <string name="download_format">İndirme biçimi</string>
+    <string name="download_format_description">Videoları MP4 veya WebM olarak, yani Cihaza kaydet\'in koruduğu biçimde indirir.</string>
     <string name="external_downloader">Harici indirici</string>
     <string name="external_downloader_description">Videoları seçtiğiniz bir indirici uygulamaya gönderir.</string>
     <string name="live_rings_open_channel">Canlı halkaları kanalı açar</string>

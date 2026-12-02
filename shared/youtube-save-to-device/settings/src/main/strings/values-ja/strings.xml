@@ -3,6 +3,8 @@
     <string name="section_save_to_device">デバイスに保存</string>
     <string name="save_folder">保存フォルダ</string>
     <string name="save_folder_summary">保存したファイルの保存先。初めて保存するときに選びます。</string>
+    <string name="save_as">名前を付けて保存</string>
+    <string name="save_as_original">オリジナル</string>
     <string name="save_new_downloads">新しいオフライン保存をデバイスにも保存</string>
     <string name="save_new_downloads_summary">オフライン保存が完了するたびに、ファイルとしても保存します。</string>
     <string name="save_to_device">デバイスに保存</string>

@@ -466,6 +466,9 @@
     <string name="download_shorts">Tải xuống Shorts</string>
     <string name="download_shorts_summary">Thêm Tải xuống vào trình đơn của Shorts trên trình phát, bảng feed, tìm kiếm và kênh.</string>
     <string name="download_shorts_checking">Đang kiểm tra tải xuống…</string>
+    <string name="download_format">Định dạng tải xuống</string>
+    <string name="download_format_summary">MP4 phát được trên nhiều ứng dụng hơn nhưng chỉ đến 1080p.</string>
+    <string name="download_format_automatic">Tự động</string>
     <string name="external_downloader_package_name">Gói trình tải xuống bên ngoài</string>
     <string name="external_downloader_package_name_summary">Tên gói của ứng dụng tải xuống.</string>
     <string name="disable_autoplay_in_playlists">Tắt tự động phát trong danh sách phát và hàng đợi</string>

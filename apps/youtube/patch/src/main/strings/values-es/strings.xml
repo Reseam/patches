@@ -28,6 +28,8 @@
     <string name="double_tap_seek_length_description">Define por separado cuánto avanza y retrocede un doble toque.</string>
     <string name="download_shorts">Descargar Shorts</string>
     <string name="download_shorts_description">Añade Descargar a los menús de los Shorts.</string>
+    <string name="download_format">Formato de descarga</string>
+    <string name="download_format_description">Descarga los videos en MP4 o WebM, el formato que mantiene Guardar en el dispositivo.</string>
     <string name="external_downloader">Descargador externo</string>
     <string name="external_downloader_description">Envía los videos a la app de descargas que elijas.</string>
     <string name="live_rings_open_channel">Los círculos de En vivo abren el canal</string>

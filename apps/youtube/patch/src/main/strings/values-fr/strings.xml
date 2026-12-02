@@ -28,6 +28,8 @@
     <string name="double_tap_seek_length_description">Règle séparément la durée du saut en avant et en arrière au double appui.</string>
     <string name="download_shorts">Télécharger les Shorts</string>
     <string name="download_shorts_description">Ajoute Télécharger aux menus des Shorts.</string>
+    <string name="download_format">Format de téléchargement</string>
+    <string name="download_format_description">Télécharge les vidéos en MP4 ou WebM, le format que garde Enregistrer sur l’appareil.</string>
     <string name="external_downloader">Téléchargeur externe</string>
     <string name="external_downloader_description">Envoie les vidéos à l’application de téléchargement de votre choix.</string>
     <string name="live_rings_open_channel">Les cercles de direct ouvrent la chaîne</string>

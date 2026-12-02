@@ -121,6 +121,20 @@
     <string name="disable_ad_tracking">停用廣告追蹤</string>
     <string name="disable_ad_tracking_summary">關閉廣告 ID 和自動分析回報。</string>
     <string name="feature_switch_overrides">功能旗標覆寫</string>
+    <string name="feature_switches">功能旗標</string>
+    <string name="feature_switches_summary">開啟或關閉 X 的功能旗標，或變更它們的值。</string>
+    <string name="feature_switches_search">搜尋旗標</string>
+    <string name="feature_switches_loading">正在載入旗標…</string>
+    <string name="feature_switches_changed">已變更</string>
+    <string name="feature_switches_all">所有旗標</string>
+    <string name="feature_switches_add">新增旗標</string>
+    <string name="feature_switch_key">鍵</string>
+    <string name="feature_switch_value">值</string>
+    <string name="feature_switch_value_format">值可以是 true、false、數字、表示清單的 [a, b] 或文字。</string>
+    <string name="feature_switch_save">儲存</string>
+    <string name="feature_switch_reset">重設</string>
+    <string name="feature_switch_set_by_x">由 X 設定</string>
+    <string name="feature_switch_changed_value"><xliff:g id="value">%1$s</xliff:g>，X 使用 <xliff:g id="app_value">%2$s</xliff:g></string>
     <string name="canonical_links">開啟完整連結</string>
     <string name="canonical_links_summary">直接開啟連結的目的地，不經過 t.co。</string>
     <string name="custom_url_handling">在應用程式中開啟鏡像連結</string>

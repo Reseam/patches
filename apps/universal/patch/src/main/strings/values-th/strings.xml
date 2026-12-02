@@ -8,6 +8,10 @@
     <string name="change_package_name_description">ติดตั้งแอปด้วยชื่อแพ็กเกจอื่นเพื่อให้ทำงานควบคู่กับต้นฉบับ บางแอปใช้วิธีนี้ไม่ได้</string>
     <string name="change_package_name_package_name">ชื่อแพ็กเกจ</string>
     <string name="change_package_name_package_name_description">ชื่อแพ็กเกจใหม่ หากเว้นว่างจะเติม .reseam ต่อท้ายชื่อเดิม</string>
+    <string name="change_version_code">เปลี่ยนรหัสเวอร์ชัน</string>
+    <string name="change_version_code_description">ตั้งรหัสเวอร์ชันที่ Android และ Google Play เห็นสำหรับแอป</string>
+    <string name="change_version_code_version_code">รหัสเวอร์ชัน</string>
+    <string name="change_version_code_version_code_description">จำนวนเต็ม Android จะติดตั้งแอปทับสำเนาอื่นก็ต่อเมื่อรหัสเวอร์ชันเท่ากันหรือสูงกว่า</string>
     <string name="disable_play_store_updates">ปิดการอัปเดตจาก Play Store</string>
     <string name="disable_play_store_updates_description">ซ่อนแอปจากการอัปเดตของ Google Play</string>
     <string name="enable_debugging">เปิดการดีบัก</string>

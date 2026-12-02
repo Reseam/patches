@@ -121,6 +121,20 @@
     <string name="disable_ad_tracking">광고 추적 사용 중지</string>
     <string name="disable_ad_tracking_summary">광고 ID와 자동 분석 보고를 끕니다.</string>
     <string name="feature_switch_overrides">기능 플래그 재정의</string>
+    <string name="feature_switches">기능 플래그</string>
+    <string name="feature_switches_summary">X의 기능 플래그를 켜거나 끄고 값을 변경합니다.</string>
+    <string name="feature_switches_search">플래그 검색</string>
+    <string name="feature_switches_loading">플래그 불러오는 중…</string>
+    <string name="feature_switches_changed">변경됨</string>
+    <string name="feature_switches_all">모든 플래그</string>
+    <string name="feature_switches_add">플래그 추가</string>
+    <string name="feature_switch_key">키</string>
+    <string name="feature_switch_value">값</string>
+    <string name="feature_switch_value_format">값은 true, false, 숫자, 목록이면 [a, b], 또는 텍스트입니다.</string>
+    <string name="feature_switch_save">저장</string>
+    <string name="feature_switch_reset">재설정</string>
+    <string name="feature_switch_set_by_x">X가 설정함</string>
+    <string name="feature_switch_changed_value"><xliff:g id="value">%1$s</xliff:g>, X는 <xliff:g id="app_value">%2$s</xliff:g> 사용</string>
     <string name="canonical_links">전체 링크 열기</string>
     <string name="canonical_links_summary">t.co를 거치지 않고 링크의 목적지를 엽니다.</string>
     <string name="custom_url_handling">미러 링크를 앱에서 열기</string>

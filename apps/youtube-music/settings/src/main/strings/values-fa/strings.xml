@@ -84,6 +84,8 @@
     <string name="playback_speed">سرعت پخش</string>
     <string name="unlock_downloads">باز کردن قفل بارگیری</string>
     <string name="unlock_downloads_summary">آهنگ‌ها، آلبوم‌ها و فهرست‌های پخش را بدون Premium بارگیری می‌کند.</string>
+    <string name="download_format">قالب بارگیری</string>
+    <string name="download_format_automatic">خودکار</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">تبلیغات</string>
     <string name="section_diagnostics">عیب‌یابی</string>

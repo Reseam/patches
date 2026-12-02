@@ -28,6 +28,8 @@
     <string name="double_tap_seek_length_description">Imposta separatamente di quanto il doppio tocco salta avanti e indietro.</string>
     <string name="download_shorts">Scarica gli Shorts</string>
     <string name="download_shorts_description">Aggiunge Scarica ai menu degli Shorts.</string>
+    <string name="download_format">Formato di download</string>
+    <string name="download_format_description">Scarica i video in MP4 o WebM, il formato che mantiene Salva sul dispositivo.</string>
     <string name="external_downloader">Downloader esterno</string>
     <string name="external_downloader_description">Invia i video a un’app di download a tua scelta.</string>
     <string name="live_rings_open_channel">I cerchi di diretta aprono il canale</string>

@@ -10,6 +10,8 @@
     <string name="save_to_device_description">将下载的歌曲和播放列表作为音频文件保存到你选择的文件夹。</string>
     <string name="unlock_downloads">解锁下载</string>
     <string name="unlock_downloads_description">无需 Premium 即可下载歌曲、专辑和播放列表。</string>
+    <string name="download_format">下载格式</string>
+    <string name="download_format_description">以 M4A 或 WebM 下载歌曲，即“保存到设备”保留的格式。</string>
     <string name="hide_action_buttons">隐藏操作按钮</string>
     <string name="hide_action_buttons_description">隐藏播放器下方选定的按钮。</string>
     <string name="hide_category_bar">隐藏类别栏</string>

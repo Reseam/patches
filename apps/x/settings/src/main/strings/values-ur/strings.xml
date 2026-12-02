@@ -122,6 +122,20 @@
     <string name="disable_ad_tracking">اشتہاری ٹریکنگ غیر فعال کریں</string>
     <string name="disable_ad_tracking_summary">اشتہاری ID اور خودکار تجزیاتی رپورٹنگ بند کرتا ہے۔</string>
     <string name="feature_switch_overrides">فیچر فلیگ اوور رائیڈز</string>
+    <string name="feature_switches">فیچر فلیگز</string>
+    <string name="feature_switches_summary">X کے فیچر فلیگز آن یا آف کریں، یا ان کی ویلیوز بدلیں۔</string>
+    <string name="feature_switches_search">فلیگز تلاش کریں</string>
+    <string name="feature_switches_loading">فلیگز لوڈ ہو رہے ہیں…</string>
+    <string name="feature_switches_changed">تبدیل شدہ</string>
+    <string name="feature_switches_all">تمام فلیگز</string>
+    <string name="feature_switches_add">فلیگ شامل کریں</string>
+    <string name="feature_switch_key">کی</string>
+    <string name="feature_switch_value">ویلیو</string>
+    <string name="feature_switch_value_format">ویلیو true، false، کوئی عدد، فہرست کے لیے [a, b]، یا متن ہوتی ہے۔</string>
+    <string name="feature_switch_save">محفوظ کریں</string>
+    <string name="feature_switch_reset">ری سیٹ کریں</string>
+    <string name="feature_switch_set_by_x">X نے سیٹ کیا</string>
+    <string name="feature_switch_changed_value"><xliff:g id="value">%1$s</xliff:g>، X <xliff:g id="app_value">%2$s</xliff:g> استعمال کرتا ہے</string>
     <string name="canonical_links">مکمل لنکس کھولیں</string>
     <string name="canonical_links_summary">t.co سے گزرنے کے بجائے سیدھا لنک کی منزل کھولتا ہے۔</string>
     <string name="custom_url_handling">مرر لنکس ایپ میں کھولیں</string>

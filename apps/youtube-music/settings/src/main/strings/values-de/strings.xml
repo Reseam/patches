@@ -84,6 +84,8 @@
     <string name="playback_speed">Wiedergabegeschwindigkeit</string>
     <string name="unlock_downloads">Downloads freischalten</string>
     <string name="unlock_downloads_summary">Lädt Songs, Alben und Playlists ohne Premium herunter.</string>
+    <string name="download_format">Download-Format</string>
+    <string name="download_format_automatic">Automatisch</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">Werbung</string>
     <string name="section_diagnostics">Diagnose</string>

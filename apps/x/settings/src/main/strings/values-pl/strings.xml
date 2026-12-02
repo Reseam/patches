@@ -124,6 +124,20 @@
     <string name="disable_ad_tracking">Wyłącz śledzenie reklamowe</string>
     <string name="disable_ad_tracking_summary">Wyłącza identyfikator reklamowy i automatyczne raporty analityczne.</string>
     <string name="feature_switch_overrides">Nadpisywanie flag funkcji</string>
+    <string name="feature_switches">Flagi funkcji</string>
+    <string name="feature_switches_summary">Włączaj i wyłączaj flagi funkcji X lub zmieniaj ich wartości.</string>
+    <string name="feature_switches_search">Szukaj flag</string>
+    <string name="feature_switches_loading">Wczytywanie flag…</string>
+    <string name="feature_switches_changed">Zmienione</string>
+    <string name="feature_switches_all">Wszystkie flagi</string>
+    <string name="feature_switches_add">Dodaj flagę</string>
+    <string name="feature_switch_key">Klucz</string>
+    <string name="feature_switch_value">Wartość</string>
+    <string name="feature_switch_value_format">Wartość to true, false, liczba, [a, b] dla listy albo tekst.</string>
+    <string name="feature_switch_save">Zapisz</string>
+    <string name="feature_switch_reset">Resetuj</string>
+    <string name="feature_switch_set_by_x">Ustawione przez X</string>
+    <string name="feature_switch_changed_value"><xliff:g id="value">%1$s</xliff:g>, X używa <xliff:g id="app_value">%2$s</xliff:g></string>
     <string name="canonical_links">Otwieraj pełne linki</string>
     <string name="canonical_links_summary">Otwiera docelowy adres linku bez przechodzenia przez t.co.</string>
     <string name="custom_url_handling">Otwieraj linki lustrzane w aplikacji</string>

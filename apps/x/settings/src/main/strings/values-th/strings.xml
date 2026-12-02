@@ -121,6 +121,20 @@
     <string name="disable_ad_tracking">ปิดการติดตามโฆษณา</string>
     <string name="disable_ad_tracking_summary">ปิดรหัสโฆษณาและการรายงานข้อมูลวิเคราะห์อัตโนมัติ</string>
     <string name="feature_switch_overrides">การแทนที่แฟล็กฟีเจอร์</string>
+    <string name="feature_switches">แฟล็กฟีเจอร์</string>
+    <string name="feature_switches_summary">เปิดหรือปิดแฟล็กฟีเจอร์ของ X หรือเปลี่ยนค่า</string>
+    <string name="feature_switches_search">ค้นหาแฟล็ก</string>
+    <string name="feature_switches_loading">กำลังโหลดแฟล็ก…</string>
+    <string name="feature_switches_changed">ที่เปลี่ยนแล้ว</string>
+    <string name="feature_switches_all">แฟล็กทั้งหมด</string>
+    <string name="feature_switches_add">เพิ่มแฟล็ก</string>
+    <string name="feature_switch_key">คีย์</string>
+    <string name="feature_switch_value">ค่า</string>
+    <string name="feature_switch_value_format">ค่าเป็น true, false, ตัวเลข, [a, b] สำหรับรายการ หรือข้อความ</string>
+    <string name="feature_switch_save">บันทึก</string>
+    <string name="feature_switch_reset">รีเซ็ต</string>
+    <string name="feature_switch_set_by_x">ตั้งค่าโดย X</string>
+    <string name="feature_switch_changed_value"><xliff:g id="value">%1$s</xliff:g>, X ใช้ <xliff:g id="app_value">%2$s</xliff:g></string>
     <string name="canonical_links">เปิดลิงก์เต็ม</string>
     <string name="canonical_links_summary">เปิดปลายทางของลิงก์โดยไม่ผ่าน t.co</string>
     <string name="custom_url_handling">เปิดลิงก์มิเรอร์ในแอป</string>

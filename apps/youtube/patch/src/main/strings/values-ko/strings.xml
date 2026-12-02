@@ -28,6 +28,8 @@
     <string name="double_tap_seek_length_description">두 번 탭으로 앞으로 및 뒤로 이동하는 길이를 각각 설정합니다.</string>
     <string name="download_shorts">Shorts 다운로드</string>
     <string name="download_shorts_description">Shorts 메뉴에 \'다운로드\'를 추가합니다.</string>
+    <string name="download_format">다운로드 형식</string>
+    <string name="download_format_description">동영상을 MP4 또는 WebM으로 다운로드합니다. 기기에 저장이 유지하는 형식입니다.</string>
     <string name="external_downloader">외부 다운로더</string>
     <string name="external_downloader_description">동영상을 선택한 다운로더 앱으로 보냅니다.</string>
     <string name="live_rings_open_channel">라이브 링으로 채널 열기</string>

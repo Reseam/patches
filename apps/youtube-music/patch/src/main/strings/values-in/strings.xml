@@ -10,6 +10,8 @@
     <string name="save_to_device_description">Menyimpan lagu dan playlist yang didownload sebagai file audio di folder pilihan Anda.</string>
     <string name="unlock_downloads">Buka download</string>
     <string name="unlock_downloads_description">Mendownload lagu, album, dan playlist tanpa Premium.</string>
+    <string name="download_format">Format unduhan</string>
+    <string name="download_format_description">Mengunduh lagu sebagai M4A atau WebM, format yang dipertahankan Simpan ke perangkat.</string>
     <string name="hide_action_buttons">Sembunyikan tombol tindakan</string>
     <string name="hide_action_buttons_description">Menyembunyikan tombol yang dipilih di bawah pemutar.</string>
     <string name="hide_category_bar">Sembunyikan bilah kategori</string>

@@ -10,6 +10,8 @@
     <string name="save_to_device_description">Lưu bài hát và danh sách phát đã tải xuống dưới dạng tệp âm thanh trong thư mục bạn chọn.</string>
     <string name="unlock_downloads">Mở khóa tải xuống</string>
     <string name="unlock_downloads_description">Tải xuống bài hát, đĩa nhạc và danh sách phát mà không cần Premium.</string>
+    <string name="download_format">Định dạng tải xuống</string>
+    <string name="download_format_description">Tải bài hát ở định dạng M4A hoặc WebM, là định dạng mà Lưu vào thiết bị giữ lại.</string>
     <string name="hide_action_buttons">Ẩn nút thao tác</string>
     <string name="hide_action_buttons_description">Ẩn các nút đã chọn bên dưới trình phát.</string>
     <string name="hide_category_bar">Ẩn thanh danh mục</string>

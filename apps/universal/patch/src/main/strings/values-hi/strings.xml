@@ -8,6 +8,10 @@
     <string name="change_package_name_description">ऐप को दूसरे पैकेज नाम से इंस्टॉल करता है, ताकि वह असली ऐप के साथ चल सके। कुछ ऐप इस तरह काम नहीं करते।</string>
     <string name="change_package_name_package_name">पैकेज नाम</string>
     <string name="change_package_name_package_name_description">नया पैकेज नाम। खाली रखने पर मूल नाम में .reseam जुड़ जाता है।</string>
+    <string name="change_version_code">वर्शन कोड बदलें</string>
+    <string name="change_version_code_description">Android और Google Play को ऐप के लिए दिखने वाला वर्शन कोड सेट करता है।</string>
+    <string name="change_version_code_version_code">वर्शन कोड</string>
+    <string name="change_version_code_version_code_description">एक पूर्ण संख्या। Android किसी ऐप को दूसरी कॉपी के ऊपर तभी इंस्टॉल करता है जब उसका वर्शन कोड बराबर या ज़्यादा हो।</string>
     <string name="disable_play_store_updates">Play Store के अपडेट बंद करें</string>
     <string name="disable_play_store_updates_description">ऐप को Google Play के अपडेट से छिपाता है।</string>
     <string name="enable_debugging">डीबगिंग चालू करें</string>

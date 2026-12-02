@@ -28,6 +28,8 @@
     <string name="double_tap_seek_length_description">ڈبل ٹیپ پر آگے اور پیچھے جانے کی مدت الگ الگ طے کرتا ہے۔</string>
     <string name="download_shorts">Shorts ڈاؤن لوڈ کریں</string>
     <string name="download_shorts_description">Shorts کے مینوز میں ڈاؤن لوڈ شامل کرتا ہے۔</string>
+    <string name="download_format">ڈاؤن لوڈ فارمیٹ</string>
+    <string name="download_format_description">ویڈیوز MP4 یا WebM میں ڈاؤن لوڈ کرتا ہے، یعنی اس فارمیٹ میں جسے “آلے میں محفوظ کریں” برقرار رکھتا ہے۔</string>
     <string name="external_downloader">بیرونی ڈاؤن لوڈر</string>
     <string name="external_downloader_description">ویڈیوز آپ کی پسند کی ڈاؤن لوڈر ایپ کو بھیجتا ہے۔</string>
     <string name="live_rings_open_channel">لائیو دائروں سے چینل کھولیں</string>

@@ -28,6 +28,8 @@
     <string name="double_tap_seek_length_description">Mengatur seberapa jauh ketuk dua kali melompat maju dan mundur, masing-masing terpisah.</string>
     <string name="download_shorts">Download Shorts</string>
     <string name="download_shorts_description">Menambahkan Download ke menu Shorts.</string>
+    <string name="download_format">Format unduhan</string>
+    <string name="download_format_description">Mengunduh video sebagai MP4 atau WebM, format yang dipertahankan Simpan ke perangkat.</string>
     <string name="external_downloader">Downloader eksternal</string>
     <string name="external_downloader_description">Mengirim video ke aplikasi downloader pilihan Anda.</string>
     <string name="live_rings_open_channel">Lingkaran live membuka channel</string>

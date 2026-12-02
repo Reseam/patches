@@ -466,6 +466,9 @@
     <string name="download_shorts">Завантажувати Shorts</string>
     <string name="download_shorts_summary">Додає «Завантажити» в меню Shorts у плеєрі, стрічках, пошуку й каналах.</string>
     <string name="download_shorts_checking">Перевірка завантаження…</string>
+    <string name="download_format">Формат завантаження</string>
+    <string name="download_format_summary">MP4 відкривається в більшій кількості застосунків, але лише до 1080p.</string>
+    <string name="download_format_automatic">Автоматично</string>
     <string name="external_downloader_package_name">Пакет зовнішнього завантажувача</string>
     <string name="external_downloader_package_name_summary">Назва пакета застосунку для завантаження.</string>
     <string name="disable_autoplay_in_playlists">Вимкнути автовідтворення в плейлистах і черзі</string>

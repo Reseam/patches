@@ -124,6 +124,20 @@
     <string name="disable_ad_tracking">Вимкнути рекламне відстеження</string>
     <string name="disable_ad_tracking_summary">Вимикає рекламний ідентифікатор і автоматичні аналітичні звіти.</string>
     <string name="feature_switch_overrides">Перевизначення прапорців функцій</string>
+    <string name="feature_switches">Прапорці функцій</string>
+    <string name="feature_switches_summary">Вмикайте й вимикайте прапорці функцій X або змінюйте їхні значення.</string>
+    <string name="feature_switches_search">Пошук прапорців</string>
+    <string name="feature_switches_loading">Завантаження прапорців…</string>
+    <string name="feature_switches_changed">Змінені</string>
+    <string name="feature_switches_all">Усі прапорці</string>
+    <string name="feature_switches_add">Додати прапорець</string>
+    <string name="feature_switch_key">Ключ</string>
+    <string name="feature_switch_value">Значення</string>
+    <string name="feature_switch_value_format">Значення: true, false, число, [a, b] для списку або текст.</string>
+    <string name="feature_switch_save">Зберегти</string>
+    <string name="feature_switch_reset">Скинути</string>
+    <string name="feature_switch_set_by_x">Задано X</string>
+    <string name="feature_switch_changed_value"><xliff:g id="value">%1$s</xliff:g>, X використовує <xliff:g id="app_value">%2$s</xliff:g></string>
     <string name="canonical_links">Відкривати повні посилання</string>
     <string name="canonical_links_summary">Відкриває кінцеву адресу посилання без переходу через t.co.</string>
     <string name="custom_url_handling">Відкривати дзеркальні посилання в застосунку</string>

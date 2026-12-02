@@ -466,6 +466,9 @@
     <string name="download_shorts">Shorts ڈاؤن لوڈ کریں</string>
     <string name="download_shorts_summary">پلیئر، فیڈز، تلاش اور چینلز میں Shorts کے مینو میں ڈاؤن لوڈ شامل کرتا ہے۔</string>
     <string name="download_shorts_checking">ڈاؤن لوڈ چیک ہو رہا ہے…</string>
+    <string name="download_format">ڈاؤن لوڈ فارمیٹ</string>
+    <string name="download_format_summary">MP4 زیادہ ایپس میں چلتا ہے لیکن صرف 1080p تک۔</string>
+    <string name="download_format_automatic">خودکار</string>
     <string name="external_downloader_package_name">بیرونی ڈاؤن لوڈر کا پیکیج</string>
     <string name="external_downloader_package_name_summary">ڈاؤن لوڈر ایپ کا پیکیج نام۔</string>
     <string name="disable_autoplay_in_playlists">پلے لسٹس اور قطار میں آٹو پلے غیر فعال کریں</string>

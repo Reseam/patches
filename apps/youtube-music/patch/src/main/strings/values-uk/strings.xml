@@ -10,6 +10,8 @@
     <string name="save_to_device_description">Зберігає завантажені пісні й плейлисти як аудіофайли у вибраній вами папці.</string>
     <string name="unlock_downloads">Відкрити завантаження</string>
     <string name="unlock_downloads_description">Завантажує пісні, альбоми й плейлисти без Premium.</string>
+    <string name="download_format">Формат завантаження</string>
+    <string name="download_format_description">Завантажує пісні в M4A або WebM, у форматі, який зберігає «Зберегти на пристрій».</string>
     <string name="hide_action_buttons">Приховати кнопки дій</string>
     <string name="hide_action_buttons_description">Приховує вибрані кнопки під плеєром.</string>
     <string name="hide_category_bar">Приховати панель категорій</string>

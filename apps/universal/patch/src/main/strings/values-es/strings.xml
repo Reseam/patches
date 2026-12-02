@@ -8,6 +8,10 @@
     <string name="change_package_name_description">Instala la app con otro nombre de paquete, para que funcione junto a la original. Algunas apps no funcionan así.</string>
     <string name="change_package_name_package_name">Nombre del paquete</string>
     <string name="change_package_name_package_name_description">El nuevo nombre de paquete. Vacío añade .reseam al original.</string>
+    <string name="change_version_code">Cambiar código de versión</string>
+    <string name="change_version_code_description">Define el código de versión que Android y Google Play ven para la app.</string>
+    <string name="change_version_code_version_code">Código de versión</string>
+    <string name="change_version_code_version_code_description">Un número entero. Android solo instala una app sobre otra copia cuando su código de versión es igual o mayor.</string>
     <string name="disable_play_store_updates">Desactivar actualizaciones de Play Store</string>
     <string name="disable_play_store_updates_description">Oculta la app de las actualizaciones de Google Play.</string>
     <string name="enable_debugging">Activar depuración</string>

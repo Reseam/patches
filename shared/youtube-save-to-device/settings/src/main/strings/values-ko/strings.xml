@@ -3,6 +3,8 @@
     <string name="section_save_to_device">기기에 저장</string>
     <string name="save_folder">저장 폴더</string>
     <string name="save_folder_summary">저장한 파일이 저장되는 위치입니다. 처음 저장할 때 선택합니다.</string>
+    <string name="save_as">다른 이름으로 저장</string>
+    <string name="save_as_original">원본</string>
     <string name="save_new_downloads">새 다운로드를 기기에 저장</string>
     <string name="save_new_downloads_summary">다운로드가 끝날 때마다 함께 저장합니다.</string>
     <string name="save_to_device">기기에 저장</string>

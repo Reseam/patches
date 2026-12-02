@@ -28,6 +28,8 @@
     <string name="double_tap_seek_length_description">กำหนดแยกกันว่าการแตะสองครั้งจะข้ามไปข้างหน้าและย้อนกลับเท่าใด</string>
     <string name="download_shorts">ดาวน์โหลด Shorts</string>
     <string name="download_shorts_description">เพิ่ม \"ดาวน์โหลด\" ในเมนูของ Shorts</string>
+    <string name="download_format">รูปแบบการดาวน์โหลด</string>
+    <string name="download_format_description">ดาวน์โหลดวิดีโอเป็น MP4 หรือ WebM ซึ่งเป็นรูปแบบที่ \"บันทึกลงในอุปกรณ์\" คงไว้</string>
     <string name="external_downloader">ตัวดาวน์โหลดภายนอก</string>
     <string name="external_downloader_description">ส่งวิดีโอไปยังแอปดาวน์โหลดที่คุณเลือก</string>
     <string name="live_rings_open_channel">วงไลฟ์เปิดช่อง</string>

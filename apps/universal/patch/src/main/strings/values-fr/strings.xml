@@ -8,6 +8,10 @@
     <string name="change_package_name_description">Installe l’application sous un autre nom de paquet, pour qu’elle fonctionne à côté de l’originale. Certaines applications ne fonctionnent pas ainsi.</string>
     <string name="change_package_name_package_name">Nom du paquet</string>
     <string name="change_package_name_package_name_description">Le nouveau nom de paquet. Vide ajoute .reseam à l’original.</string>
+    <string name="change_version_code">Modifier le code de version</string>
+    <string name="change_version_code_description">Définit le code de version qu’Android et Google Play voient pour l’application.</string>
+    <string name="change_version_code_version_code">Code de version</string>
+    <string name="change_version_code_version_code_description">Un nombre entier. Android n’installe une application par-dessus une autre copie que si son code de version est identique ou supérieur.</string>
     <string name="disable_play_store_updates">Désactiver les mises à jour du Play Store</string>
     <string name="disable_play_store_updates_description">Cache l’application aux mises à jour de Google Play.</string>
     <string name="enable_debugging">Activer le débogage</string>

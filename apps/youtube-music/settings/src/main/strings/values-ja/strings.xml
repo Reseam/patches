@@ -84,6 +84,8 @@
     <string name="playback_speed">再生速度</string>
     <string name="unlock_downloads">オフライン保存をロック解除</string>
     <string name="unlock_downloads_summary">Premium なしで曲、アルバム、プレイリストをオフラインに保存します。</string>
+    <string name="download_format">ダウンロード形式</string>
+    <string name="download_format_automatic">自動</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">広告</string>
     <string name="section_diagnostics">診断</string>

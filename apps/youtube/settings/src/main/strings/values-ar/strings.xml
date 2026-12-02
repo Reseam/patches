@@ -466,6 +466,9 @@
     <string name="download_shorts">تنزيل Shorts</string>
     <string name="download_shorts_summary">يضيف «تنزيل» إلى قوائم Shorts في المشغّل والخلاصات والبحث والقنوات.</string>
     <string name="download_shorts_checking">جارٍ التحقق من التنزيل…</string>
+    <string name="download_format">صيغة التنزيل</string>
+    <string name="download_format_summary">يعمل MP4 في تطبيقات أكثر لكنه يتوقف عند 1080p.</string>
+    <string name="download_format_automatic">تلقائي</string>
     <string name="external_downloader_package_name">اسم حزمة أداة التنزيل الخارجية</string>
     <string name="external_downloader_package_name_summary">اسم حزمة تطبيق التنزيل.</string>
     <string name="disable_autoplay_in_playlists">تعطيل التشغيل التلقائي في قوائم التشغيل وقائمة الانتظار</string>

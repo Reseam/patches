@@ -28,6 +28,8 @@
     <string name="double_tap_seek_length_description">Osobno ustawia, jak daleko dwukrotne kliknięcie przewija do przodu i do tyłu.</string>
     <string name="download_shorts">Pobieraj Shorts</string>
     <string name="download_shorts_description">Dodaje opcję Pobierz do menu Shorts.</string>
+    <string name="download_format">Format pobierania</string>
+    <string name="download_format_description">Pobiera filmy jako MP4 lub WebM, czyli w formacie, który zachowuje Zapisz na urządzeniu.</string>
     <string name="external_downloader">Zewnętrzny program do pobierania</string>
     <string name="external_downloader_description">Wysyła filmy do wybranej aplikacji do pobierania.</string>
     <string name="live_rings_open_channel">Kółka na żywo otwierają kanał</string>

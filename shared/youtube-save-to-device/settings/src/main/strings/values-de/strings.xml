@@ -3,6 +3,8 @@
     <string name="section_save_to_device">Auf dem Gerät speichern</string>
     <string name="save_folder">Speicherordner</string>
     <string name="save_folder_summary">Wohin gespeicherte Dateien kommen. Du wählst ihn beim ersten Speichern.</string>
+    <string name="save_as">Speichern als</string>
+    <string name="save_as_original">Original</string>
     <string name="save_new_downloads">Neue Downloads auf dem Gerät speichern</string>
     <string name="save_new_downloads_summary">Speichert außerdem jeden Download, sobald er fertig ist.</string>
     <string name="save_to_device">Auf dem Gerät speichern</string>

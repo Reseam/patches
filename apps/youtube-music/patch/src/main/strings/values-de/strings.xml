@@ -10,6 +10,8 @@
     <string name="save_to_device_description">Speichert heruntergeladene Songs und Playlists als Audiodateien in einem Ordner deiner Wahl.</string>
     <string name="unlock_downloads">Downloads freischalten</string>
     <string name="unlock_downloads_description">Lädt Songs, Alben und Playlists ohne Premium herunter.</string>
+    <string name="download_format">Download-Format</string>
+    <string name="download_format_description">Lädt Songs als M4A oder WebM herunter, das Format, das „Auf dem Gerät speichern“ behält.</string>
     <string name="hide_action_buttons">Aktionsschaltflächen ausblenden</string>
     <string name="hide_action_buttons_description">Blendet ausgewählte Schaltflächen unter dem Player aus.</string>
     <string name="hide_category_bar">Kategorieleiste ausblenden</string>

@@ -122,6 +122,20 @@
     <string name="disable_ad_tracking">Disattiva il tracciamento pubblicitario</string>
     <string name="disable_ad_tracking_summary">Disattiva l’ID pubblicità e l’invio automatico delle statistiche.</string>
     <string name="feature_switch_overrides">Sostituzione dei flag delle funzioni</string>
+    <string name="feature_switches">Flag delle funzioni</string>
+    <string name="feature_switches_summary">Attiva o disattiva i flag delle funzioni di X, o cambiane i valori.</string>
+    <string name="feature_switches_search">Cerca flag</string>
+    <string name="feature_switches_loading">Caricamento dei flag…</string>
+    <string name="feature_switches_changed">Modificati</string>
+    <string name="feature_switches_all">Tutti i flag</string>
+    <string name="feature_switches_add">Aggiungi un flag</string>
+    <string name="feature_switch_key">Chiave</string>
+    <string name="feature_switch_value">Valore</string>
+    <string name="feature_switch_value_format">Un valore è true, false, un numero, [a, b] per un elenco, o testo.</string>
+    <string name="feature_switch_save">Salva</string>
+    <string name="feature_switch_reset">Reimposta</string>
+    <string name="feature_switch_set_by_x">Impostato da X</string>
+    <string name="feature_switch_changed_value"><xliff:g id="value">%1$s</xliff:g>, X usa <xliff:g id="app_value">%2$s</xliff:g></string>
     <string name="canonical_links">Apri i link completi</string>
     <string name="canonical_links_summary">Apre la destinazione di un link invece di passare da t.co.</string>
     <string name="custom_url_handling">Apri i link mirror nell’app</string>

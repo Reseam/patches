@@ -3,6 +3,8 @@
     <string name="section_save_to_device">الحفظ على الجهاز</string>
     <string name="save_folder">مجلد الحفظ</string>
     <string name="save_folder_summary">مكان حفظ الملفات. تختاره في أول مرة تحفظ فيها.</string>
+    <string name="save_as">حفظ باسم</string>
+    <string name="save_as_original">الأصلي</string>
     <string name="save_new_downloads">حفظ التنزيلات الجديدة على الجهاز</string>
     <string name="save_new_downloads_summary">يحفظ أيضًا كل تنزيل عند اكتماله.</string>
     <string name="save_to_device">الحفظ على الجهاز</string>

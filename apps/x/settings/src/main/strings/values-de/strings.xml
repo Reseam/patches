@@ -122,6 +122,20 @@
     <string name="disable_ad_tracking">Werbe-Tracking deaktivieren</string>
     <string name="disable_ad_tracking_summary">Schaltet die Werbe-ID und das automatische Senden von Analysedaten ab.</string>
     <string name="feature_switch_overrides">Feature-Flags überschreiben</string>
+    <string name="feature_switches">Feature-Flags</string>
+    <string name="feature_switches_summary">Schalte die Feature-Flags von X ein oder aus oder ändere ihre Werte.</string>
+    <string name="feature_switches_search">Flags suchen</string>
+    <string name="feature_switches_loading">Flags werden geladen…</string>
+    <string name="feature_switches_changed">Geändert</string>
+    <string name="feature_switches_all">Alle Flags</string>
+    <string name="feature_switches_add">Flag hinzufügen</string>
+    <string name="feature_switch_key">Schlüssel</string>
+    <string name="feature_switch_value">Wert</string>
+    <string name="feature_switch_value_format">Ein Wert ist true, false, eine Zahl, [a, b] für eine Liste oder Text.</string>
+    <string name="feature_switch_save">Speichern</string>
+    <string name="feature_switch_reset">Zurücksetzen</string>
+    <string name="feature_switch_set_by_x">Von X festgelegt</string>
+    <string name="feature_switch_changed_value"><xliff:g id="value">%1$s</xliff:g>, X verwendet <xliff:g id="app_value">%2$s</xliff:g></string>
     <string name="canonical_links">Vollständige Links öffnen</string>
     <string name="canonical_links_summary">Öffnet das Ziel eines Links, statt über t.co zu gehen.</string>
     <string name="custom_url_handling">Mirror-Links in der App öffnen</string>

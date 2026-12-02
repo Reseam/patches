@@ -10,6 +10,8 @@
     <string name="save_to_device_description">Salva as músicas e playlists baixadas como arquivos de áudio em uma pasta que você escolhe.</string>
     <string name="unlock_downloads">Desbloquear downloads</string>
     <string name="unlock_downloads_description">Baixa músicas, álbuns e playlists sem o Premium.</string>
+    <string name="download_format">Formato de download</string>
+    <string name="download_format_description">Baixa músicas em M4A ou WebM, o formato que Salvar no dispositivo mantém.</string>
     <string name="hide_action_buttons">Ocultar botões de ação</string>
     <string name="hide_action_buttons_description">Oculta os botões escolhidos abaixo do player.</string>
     <string name="hide_category_bar">Ocultar barra de categorias</string>

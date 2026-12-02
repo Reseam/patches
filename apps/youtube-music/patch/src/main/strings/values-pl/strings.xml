@@ -10,6 +10,8 @@
     <string name="save_to_device_description">Zapisuje pobrane utwory i playlisty jako pliki audio w wybranym folderze.</string>
     <string name="unlock_downloads">Odblokuj pobieranie</string>
     <string name="unlock_downloads_description">Pobiera utwory, albumy i playlisty bez Premium.</string>
+    <string name="download_format">Format pobierania</string>
+    <string name="download_format_description">Pobiera utwory jako M4A lub WebM, czyli w formacie, który zachowuje Zapisz na urządzeniu.</string>
     <string name="hide_action_buttons">Ukryj przyciski akcji</string>
     <string name="hide_action_buttons_description">Ukrywa wybrane przyciski pod odtwarzaczem.</string>
     <string name="hide_category_bar">Ukryj pasek kategorii</string>

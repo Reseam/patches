@@ -122,6 +122,20 @@
     <string name="disable_ad_tracking">विज्ञापन ट्रैकिंग बंद करें</string>
     <string name="disable_ad_tracking_summary">विज्ञापन ID और अपने-आप होने वाली एनालिटिक्स रिपोर्टिंग बंद करता है।</string>
     <string name="feature_switch_overrides">फ़ीचर फ़्लैग बदलें</string>
+    <string name="feature_switches">फ़ीचर फ़्लैग</string>
+    <string name="feature_switches_summary">X के फ़ीचर फ़्लैग चालू या बंद करें, या उनकी वैल्यू बदलें।</string>
+    <string name="feature_switches_search">फ़्लैग खोजें</string>
+    <string name="feature_switches_loading">फ़्लैग लोड हो रहे हैं…</string>
+    <string name="feature_switches_changed">बदले गए</string>
+    <string name="feature_switches_all">सभी फ़्लैग</string>
+    <string name="feature_switches_add">फ़्लैग जोड़ें</string>
+    <string name="feature_switch_key">की</string>
+    <string name="feature_switch_value">वैल्यू</string>
+    <string name="feature_switch_value_format">वैल्यू true, false, कोई संख्या, सूची के लिए [a, b] या टेक्स्ट होती है।</string>
+    <string name="feature_switch_save">सेव करें</string>
+    <string name="feature_switch_reset">रीसेट करें</string>
+    <string name="feature_switch_set_by_x">X ने सेट किया</string>
+    <string name="feature_switch_changed_value"><xliff:g id="value">%1$s</xliff:g>, X <xliff:g id="app_value">%2$s</xliff:g> इस्तेमाल करता है</string>
     <string name="canonical_links">पूरे लिंक खोलें</string>
     <string name="canonical_links_summary">t.co से होकर जाने के बजाय लिंक की असली जगह खोलता है।</string>
     <string name="custom_url_handling">मिरर लिंक ऐप में खोलें</string>

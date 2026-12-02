@@ -10,6 +10,8 @@
     <string name="save_to_device_description">ڈاؤن لوڈ کیے گئے گانے اور پلے لسٹس آپ کے چنے ہوئے فولڈر میں آڈیو فائلیں کے طور پر محفوظ کرتا ہے۔</string>
     <string name="unlock_downloads">ڈاؤن لوڈز ان لاک کریں</string>
     <string name="unlock_downloads_description">Premium کے بغیر گانے، البمز اور پلے لسٹس ڈاؤن لوڈ کرتا ہے۔</string>
+    <string name="download_format">ڈاؤن لوڈ فارمیٹ</string>
+    <string name="download_format_description">گانے M4A یا WebM میں ڈاؤن لوڈ کرتا ہے، یعنی اس فارمیٹ میں جسے “آلے میں محفوظ کریں” برقرار رکھتا ہے۔</string>
     <string name="hide_action_buttons">ایکشن بٹنز چھپائیں</string>
     <string name="hide_action_buttons_description">پلیئر کے نیچے منتخب بٹنز چھپاتا ہے۔</string>
     <string name="hide_category_bar">زمرہ بار چھپائیں</string>

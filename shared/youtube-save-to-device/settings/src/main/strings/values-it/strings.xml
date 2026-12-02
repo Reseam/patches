@@ -3,6 +3,8 @@
     <string name="section_save_to_device">Salva sul dispositivo</string>
     <string name="save_folder">Cartella di salvataggio</string>
     <string name="save_folder_summary">Dove finiscono i file salvati. La scegli la prima volta che salvi.</string>
+    <string name="save_as">Salva come</string>
+    <string name="save_as_original">Originale</string>
     <string name="save_new_downloads">Salva i nuovi download sul dispositivo</string>
     <string name="save_new_downloads_summary">Salva anche ogni download quando finisce.</string>
     <string name="save_to_device">Salva sul dispositivo</string>

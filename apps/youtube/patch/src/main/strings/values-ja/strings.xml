@@ -28,6 +28,8 @@
     <string name="double_tap_seek_length_description">ダブルタップで進む秒数と戻る秒数を別々に設定します。</string>
     <string name="download_shorts">ショートをダウンロード</string>
     <string name="download_shorts_description">ショートのメニューに「ダウンロード」を追加します。</string>
+    <string name="download_format">ダウンロード形式</string>
+    <string name="download_format_description">動画を MP4 または WebM でダウンロードします。「デバイスに保存」で保持される形式です。</string>
     <string name="external_downloader">外部ダウンローダー</string>
     <string name="external_downloader_description">選んだダウンローダーアプリに動画を送ります。</string>
     <string name="live_rings_open_channel">ライブリングでチャンネルを開く</string>

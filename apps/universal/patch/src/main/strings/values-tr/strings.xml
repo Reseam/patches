@@ -8,6 +8,10 @@
     <string name="change_package_name_description">Uygulamayı başka bir paket adıyla yükler, böylece orijinalin yanında çalışır. Bazı uygulamalar bu şekilde çalışmaz.</string>
     <string name="change_package_name_package_name">Paket adı</string>
     <string name="change_package_name_package_name_description">Yeni paket adı. Boş bırakılırsa orijinalin sonuna .reseam eklenir.</string>
+    <string name="change_version_code">Sürüm kodunu değiştir</string>
+    <string name="change_version_code_description">Android ve Google Play\'in uygulama için gördüğü sürüm kodunu ayarlar.</string>
+    <string name="change_version_code_version_code">Sürüm kodu</string>
+    <string name="change_version_code_version_code_description">Bir tam sayı. Android bir uygulamayı başka bir kopyanın üzerine yalnızca sürüm kodu aynı veya daha yüksekse yükler.</string>
     <string name="disable_play_store_updates">Play Store güncellemelerini kapat</string>
     <string name="disable_play_store_updates_description">Uygulamayı Google Play güncellemelerinden gizler.</string>
     <string name="enable_debugging">Hata ayıklamayı etkinleştir</string>

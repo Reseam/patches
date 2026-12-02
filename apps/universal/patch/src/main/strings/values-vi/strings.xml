@@ -8,6 +8,10 @@
     <string name="change_package_name_description">Cài ứng dụng với tên gói khác để chạy song song với bản gốc. Một số ứng dụng không hoạt động theo cách này.</string>
     <string name="change_package_name_package_name">Tên gói</string>
     <string name="change_package_name_package_name_description">Tên gói mới. Để trống thì thêm .reseam vào tên gốc.</string>
+    <string name="change_version_code">Đổi mã phiên bản</string>
+    <string name="change_version_code_description">Đặt mã phiên bản mà Android và Google Play thấy cho ứng dụng.</string>
+    <string name="change_version_code_version_code">Mã phiên bản</string>
+    <string name="change_version_code_version_code_description">Một số nguyên. Android chỉ cài ứng dụng đè lên bản khác khi mã phiên bản bằng hoặc cao hơn.</string>
     <string name="disable_play_store_updates">Tắt cập nhật từ Cửa hàng Play</string>
     <string name="disable_play_store_updates_description">Ẩn ứng dụng khỏi các bản cập nhật của Google Play.</string>
     <string name="enable_debugging">Bật gỡ lỗi</string>

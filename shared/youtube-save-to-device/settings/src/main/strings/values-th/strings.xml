@@ -3,6 +3,8 @@
     <string name="section_save_to_device">บันทึกลงในอุปกรณ์</string>
     <string name="save_folder">โฟลเดอร์ที่บันทึก</string>
     <string name="save_folder_summary">ตำแหน่งที่บันทึกไฟล์ คุณจะเลือกในการบันทึกครั้งแรก</string>
+    <string name="save_as">บันทึกเป็น</string>
+    <string name="save_as_original">ต้นฉบับ</string>
     <string name="save_new_downloads">บันทึกการดาวน์โหลดใหม่ลงในอุปกรณ์</string>
     <string name="save_new_downloads_summary">บันทึกทุกการดาวน์โหลดเมื่อดาวน์โหลดเสร็จด้วย</string>
     <string name="save_to_device">บันทึกลงในอุปกรณ์</string>

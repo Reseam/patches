@@ -3,6 +3,8 @@
     <string name="section_save_to_device">آلے میں محفوظ کریں</string>
     <string name="save_folder">محفوظ کرنے کا فولڈر</string>
     <string name="save_folder_summary">محفوظ کی گئی فائلیں یہاں جاتی ہیں۔ آپ پہلی بار محفوظ کرتے وقت اسے منتخب کرتے ہیں۔</string>
+    <string name="save_as">اس طرح محفوظ کریں</string>
+    <string name="save_as_original">اصل</string>
     <string name="save_new_downloads">نئے ڈاؤن لوڈز آلے پر محفوظ کریں</string>
     <string name="save_new_downloads_summary">ہر ڈاؤن لوڈ مکمل ہونے پر اسے بھی محفوظ کرتا ہے۔</string>
     <string name="save_to_device">آلے میں محفوظ کریں</string>

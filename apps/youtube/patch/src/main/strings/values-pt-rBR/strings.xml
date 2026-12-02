@@ -28,6 +28,8 @@
     <string name="double_tap_seek_length_description">Define separadamente quanto o toque duplo avança e volta.</string>
     <string name="download_shorts">Baixar Shorts</string>
     <string name="download_shorts_description">Adiciona Baixar aos menus dos Shorts.</string>
+    <string name="download_format">Formato de download</string>
+    <string name="download_format_description">Baixa vídeos em MP4 ou WebM, o formato que Salvar no dispositivo mantém.</string>
     <string name="external_downloader">App de download externo</string>
     <string name="external_downloader_description">Envia os vídeos para um app de download à sua escolha.</string>
     <string name="live_rings_open_channel">Anéis de ao vivo abrem o canal</string>

@@ -28,6 +28,8 @@
     <string name="double_tap_seek_length_description">दो बार टैप करने पर आगे और पीछे कितना जाना है, अलग-अलग तय करता है।</string>
     <string name="download_shorts">Shorts डाउनलोड करें</string>
     <string name="download_shorts_description">Shorts के मेन्यू में डाउनलोड जोड़ता है।</string>
+    <string name="download_format">डाउनलोड फ़ॉर्मैट</string>
+    <string name="download_format_description">वीडियो को MP4 या WebM में डाउनलोड करता है, यानी उस फ़ॉर्मैट में जिसे डिवाइस में सेव करें बनाए रखता है।</string>
     <string name="external_downloader">बाहरी डाउनलोडर</string>
     <string name="external_downloader_description">वीडियो आपकी पसंद के डाउनलोडर ऐप को भेजता है।</string>
     <string name="live_rings_open_channel">लाइव रिंग से चैनल खोलें</string>

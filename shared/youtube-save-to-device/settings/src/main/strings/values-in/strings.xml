@@ -3,6 +3,8 @@
     <string name="section_save_to_device">Simpan ke perangkat</string>
     <string name="save_folder">Folder penyimpanan</string>
     <string name="save_folder_summary">Tempat file yang disimpan. Anda memilihnya saat pertama kali menyimpan.</string>
+    <string name="save_as">Simpan sebagai</string>
+    <string name="save_as_original">Asli</string>
     <string name="save_new_downloads">Simpan download baru ke perangkat</string>
     <string name="save_new_downloads_summary">Juga menyimpan setiap download setelah selesai.</string>
     <string name="save_to_device">Simpan ke perangkat</string>

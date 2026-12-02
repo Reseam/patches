@@ -84,6 +84,8 @@
     <string name="playback_speed">Kecepatan putar</string>
     <string name="unlock_downloads">Buka download</string>
     <string name="unlock_downloads_summary">Mendownload lagu, album, dan playlist tanpa Premium.</string>
+    <string name="download_format">Format unduhan</string>
+    <string name="download_format_automatic">Otomatis</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">Iklan</string>
     <string name="section_diagnostics">Diagnostik</string>

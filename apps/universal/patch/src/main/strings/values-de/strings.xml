@@ -8,6 +8,10 @@
     <string name="change_package_name_description">Installiert die App unter einem anderen Paketnamen, sodass sie neben dem Original läuft. Manche Apps funktionieren so nicht.</string>
     <string name="change_package_name_package_name">Paketname</string>
     <string name="change_package_name_package_name_description">Der neue Paketname. Leer hängt .reseam an das Original an.</string>
+    <string name="change_version_code">Versionscode ändern</string>
+    <string name="change_version_code_description">Legt den Versionscode fest, den Android und Google Play für die App sehen.</string>
+    <string name="change_version_code_version_code">Versionscode</string>
+    <string name="change_version_code_version_code_description">Eine ganze Zahl. Android installiert eine App nur dann über eine andere Kopie, wenn ihr Versionscode gleich oder höher ist.</string>
     <string name="disable_play_store_updates">Play-Store-Updates deaktivieren</string>
     <string name="disable_play_store_updates_description">Verbirgt die App vor den Updates von Google Play.</string>
     <string name="enable_debugging">Debugging aktivieren</string>

@@ -3,6 +3,8 @@
     <string name="section_save_to_device">ذخیره در دستگاه</string>
     <string name="save_folder">پوشهٔ ذخیره</string>
     <string name="save_folder_summary">جایی که فایل‌های ذخیره‌شده می‌روند. اولین بار که ذخیره می‌کنید آن را انتخاب می‌کنید.</string>
+    <string name="save_as">ذخیره با نام</string>
+    <string name="save_as_original">اصلی</string>
     <string name="save_new_downloads">ذخیرهٔ بارگیری‌های جدید در دستگاه</string>
     <string name="save_new_downloads_summary">هر بارگیری را هم پس از تمام شدن ذخیره می‌کند.</string>
     <string name="save_to_device">ذخیره در دستگاه</string>

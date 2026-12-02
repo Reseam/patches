@@ -10,6 +10,8 @@
     <string name="save_to_device_description">다운로드한 노래와 재생목록을 선택한 폴더에 오디오 파일로 저장합니다.</string>
     <string name="unlock_downloads">다운로드 잠금 해제</string>
     <string name="unlock_downloads_description">Premium 없이 노래, 앨범, 재생목록을 다운로드합니다.</string>
+    <string name="download_format">다운로드 형식</string>
+    <string name="download_format_description">노래를 M4A 또는 WebM으로 다운로드합니다. 기기에 저장이 유지하는 형식입니다.</string>
     <string name="hide_action_buttons">작업 버튼 숨기기</string>
     <string name="hide_action_buttons_description">플레이어 아래에서 선택한 버튼을 숨깁니다.</string>
     <string name="hide_category_bar">카테고리 바 숨기기</string>

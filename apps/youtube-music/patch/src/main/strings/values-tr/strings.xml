@@ -10,6 +10,8 @@
     <string name="save_to_device_description">İndirilen şarkıları ve oynatma listelerini seçtiğiniz bir klasöre ses dosyası olarak kaydeder.</string>
     <string name="unlock_downloads">İndirmelerin kilidini aç</string>
     <string name="unlock_downloads_description">Şarkıları, albümleri ve oynatma listelerini Premium olmadan indirir.</string>
+    <string name="download_format">İndirme biçimi</string>
+    <string name="download_format_description">Şarkıları M4A veya WebM olarak, yani Cihaza kaydet\'in koruduğu biçimde indirir.</string>
     <string name="hide_action_buttons">İşlem düğmelerini gizle</string>
     <string name="hide_action_buttons_description">Oynatıcının altındaki seçilen düğmeleri gizler.</string>
     <string name="hide_category_bar">Kategori çubuğunu gizle</string>

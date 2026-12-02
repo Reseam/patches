@@ -466,6 +466,9 @@
     <string name="download_shorts">بارگیری Shorts</string>
     <string name="download_shorts_summary">گزینهٔ «بارگیری» را به منوهای Shorts در پخش‌کننده، فیدها، جستجو و کانال‌ها اضافه می‌کند.</string>
     <string name="download_shorts_checking">در حال بررسی بارگیری…</string>
+    <string name="download_format">قالب بارگیری</string>
+    <string name="download_format_summary">MP4 در برنامه‌های بیشتری پخش می‌شود اما فقط تا 1080p.</string>
+    <string name="download_format_automatic">خودکار</string>
     <string name="external_downloader_package_name">بستهٔ بارگیرندهٔ خارجی</string>
     <string name="external_downloader_package_name_summary">نام بستهٔ برنامهٔ بارگیرنده.</string>
     <string name="disable_autoplay_in_playlists">غیرفعال کردن پخش خودکار در فهرست‌های پخش و صف</string>

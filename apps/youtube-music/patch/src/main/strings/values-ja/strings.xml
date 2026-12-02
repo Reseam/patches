@@ -10,6 +10,8 @@
     <string name="save_to_device_description">オフラインに一時保存した曲とプレイリストを、選んだフォルダに音声ファイルとして保存します。</string>
     <string name="unlock_downloads">オフライン保存をロック解除</string>
     <string name="unlock_downloads_description">Premium なしで曲、アルバム、プレイリストをオフラインに保存します。</string>
+    <string name="download_format">ダウンロード形式</string>
+    <string name="download_format_description">曲を M4A または WebM でダウンロードします。「デバイスに保存」で保持される形式です。</string>
     <string name="hide_action_buttons">操作ボタンを非表示</string>
     <string name="hide_action_buttons_description">プレーヤーの下の選んだボタンを非表示にします。</string>
     <string name="hide_category_bar">カテゴリバーを非表示</string>

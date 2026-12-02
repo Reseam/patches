@@ -466,6 +466,9 @@
     <string name="download_shorts">下載 Shorts</string>
     <string name="download_shorts_summary">在播放器、動態、搜尋和頻道中，於 Shorts 的選單新增「下載」。</string>
     <string name="download_shorts_checking">正在檢查下載…</string>
+    <string name="download_format">下載格式</string>
+    <string name="download_format_summary">MP4 可在更多應用程式中播放，但最高只到 1080p。</string>
+    <string name="download_format_automatic">自動</string>
     <string name="external_downloader_package_name">外部下載工具套件</string>
     <string name="external_downloader_package_name_summary">下載工具應用程式的套件名稱。</string>
     <string name="disable_autoplay_in_playlists">停用播放清單和佇列中的自動播放</string>

@@ -122,6 +122,20 @@
     <string name="disable_ad_tracking">Desactivar rastreo publicitario</string>
     <string name="disable_ad_tracking_summary">Desactiva el ID de publicidad y el envío automático de analíticas.</string>
     <string name="feature_switch_overrides">Cambiar indicadores de funciones</string>
+    <string name="feature_switches">Indicadores de funciones</string>
+    <string name="feature_switches_summary">Activa o desactiva los indicadores de funciones de X, o cambia sus valores.</string>
+    <string name="feature_switches_search">Buscar indicadores</string>
+    <string name="feature_switches_loading">Cargando indicadores…</string>
+    <string name="feature_switches_changed">Cambiados</string>
+    <string name="feature_switches_all">Todos los indicadores</string>
+    <string name="feature_switches_add">Añadir un indicador</string>
+    <string name="feature_switch_key">Clave</string>
+    <string name="feature_switch_value">Valor</string>
+    <string name="feature_switch_value_format">Un valor es true, false, un número, [a, b] para una lista, o texto.</string>
+    <string name="feature_switch_save">Guardar</string>
+    <string name="feature_switch_reset">Restablecer</string>
+    <string name="feature_switch_set_by_x">Definido por X</string>
+    <string name="feature_switch_changed_value"><xliff:g id="value">%1$s</xliff:g>, X usa <xliff:g id="app_value">%2$s</xliff:g></string>
     <string name="canonical_links">Abrir enlaces completos</string>
     <string name="canonical_links_summary">Abre el destino de un enlace en lugar de pasar por t.co.</string>
     <string name="custom_url_handling">Abrir enlaces espejo en la app</string>

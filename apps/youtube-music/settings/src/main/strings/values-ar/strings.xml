@@ -84,6 +84,8 @@
     <string name="playback_speed">سرعة التشغيل</string>
     <string name="unlock_downloads">فتح التنزيلات</string>
     <string name="unlock_downloads_summary">ينزّل الأغاني والألبومات وقوائم التشغيل بدون Premium.</string>
+    <string name="download_format">صيغة التنزيل</string>
+    <string name="download_format_automatic">تلقائي</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">الإعلانات</string>
     <string name="section_diagnostics">التشخيص</string>

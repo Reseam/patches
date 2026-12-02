@@ -10,6 +10,8 @@
     <string name="save_to_device_description">Сохраняет скачанные треки и плейлисты как аудиофайлы в выбранную вами папку.</string>
     <string name="unlock_downloads">Разблокировать скачивание</string>
     <string name="unlock_downloads_description">Скачивает треки, альбомы и плейлисты без Premium.</string>
+    <string name="download_format">Формат загрузки</string>
+    <string name="download_format_description">Скачивает песни в M4A или WebM, в формате, который сохраняет «Сохранять на устройство».</string>
     <string name="hide_action_buttons">Скрыть кнопки действий</string>
     <string name="hide_action_buttons_description">Скрывает выбранные кнопки под плеером.</string>
     <string name="hide_category_bar">Скрыть панель категорий</string>

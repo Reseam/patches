@@ -3,6 +3,8 @@
     <string name="section_save_to_device">Zapisz na urządzeniu</string>
     <string name="save_folder">Folder zapisu</string>
     <string name="save_folder_summary">Miejsce zapisu plików. Wybierasz je przy pierwszym zapisie.</string>
+    <string name="save_as">Zapisz jako</string>
+    <string name="save_as_original">Oryginalna</string>
     <string name="save_new_downloads">Zapisuj nowe pobrane pliki na urządzeniu</string>
     <string name="save_new_downloads_summary">Zapisuje też każde pobranie po jego zakończeniu.</string>
     <string name="save_to_device">Zapisz na urządzeniu</string>

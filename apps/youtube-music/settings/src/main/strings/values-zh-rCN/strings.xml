@@ -84,6 +84,8 @@
     <string name="playback_speed">播放速度</string>
     <string name="unlock_downloads">解锁下载</string>
     <string name="unlock_downloads_summary">无需 Premium 即可下载歌曲、专辑和播放列表。</string>
+    <string name="download_format">下载格式</string>
+    <string name="download_format_automatic">自动</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">广告</string>
     <string name="section_diagnostics">诊断</string>

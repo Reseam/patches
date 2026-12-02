@@ -8,6 +8,10 @@
     <string name="change_package_name_description">يثبّت التطبيق باسم حزمة آخر ليعمل بجانب التطبيق الأصلي. بعض التطبيقات لا تعمل بهذه الطريقة.</string>
     <string name="change_package_name_package_name">اسم الحزمة</string>
     <string name="change_package_name_package_name_description">اسم الحزمة الجديد. تركه فارغًا يضيف .reseam إلى الاسم الأصلي.</string>
+    <string name="change_version_code">تغيير رمز الإصدار</string>
+    <string name="change_version_code_description">يحدد رمز الإصدار الذي يراه Android وGoogle Play للتطبيق.</string>
+    <string name="change_version_code_version_code">رمز الإصدار</string>
+    <string name="change_version_code_version_code_description">عدد صحيح. لا يثبّت Android تطبيقًا فوق نسخة أخرى إلا إذا كان رمز إصداره مساويًا أو أعلى.</string>
     <string name="disable_play_store_updates">تعطيل تحديثات متجر Play</string>
     <string name="disable_play_store_updates_description">يُخفي التطبيق من تحديثات Google Play.</string>
     <string name="enable_debugging">تفعيل تصحيح الأخطاء</string>

@@ -8,6 +8,10 @@
     <string name="change_package_name_description">برنامه را با نام بستهٔ دیگری نصب می‌کند تا کنار نسخهٔ اصلی اجرا شود. برخی برنامه‌ها این‌طور کار نمی‌کنند.</string>
     <string name="change_package_name_package_name">نام بسته</string>
     <string name="change_package_name_package_name_description">نام بستهٔ جدید. اگر خالی باشد، .reseam به نام اصلی اضافه می‌شود.</string>
+    <string name="change_version_code">تغییر کد نسخه</string>
+    <string name="change_version_code_description">کد نسخه‌ای را که Android و Google Play برای برنامه می‌بینند تعیین می‌کند.</string>
+    <string name="change_version_code_version_code">کد نسخه</string>
+    <string name="change_version_code_version_code_description">یک عدد صحیح. Android فقط وقتی برنامه را روی نسخهٔ دیگری نصب می‌کند که کد نسخه‌اش برابر یا بالاتر باشد.</string>
     <string name="disable_play_store_updates">غیرفعال کردن به‌روزرسانی‌های Play Store</string>
     <string name="disable_play_store_updates_description">برنامه را از به‌روزرسانی‌های Google Play پنهان می‌کند.</string>
     <string name="enable_debugging">فعال کردن اشکال‌زدایی</string>

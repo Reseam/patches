@@ -10,6 +10,8 @@
     <string name="save_to_device_description">يحفظ الأغاني وقوائم التشغيل التي تم تنزيلها كملفات صوتية في مجلد تختاره.</string>
     <string name="unlock_downloads">فتح التنزيلات</string>
     <string name="unlock_downloads_description">ينزّل الأغاني والألبومات وقوائم التشغيل بدون Premium.</string>
+    <string name="download_format">صيغة التنزيل</string>
+    <string name="download_format_description">ينزّل الأغاني بصيغة M4A أو WebM، وهي الصيغة التي يحتفظ بها «الحفظ على الجهاز».</string>
     <string name="hide_action_buttons">إخفاء أزرار الإجراءات</string>
     <string name="hide_action_buttons_description">يُخفي أزرارًا تختارها أسفل المشغّل.</string>
     <string name="hide_category_bar">إخفاء شريط الفئات</string>

@@ -122,6 +122,20 @@
     <string name="disable_ad_tracking">غیرفعال کردن ردیابی تبلیغاتی</string>
     <string name="disable_ad_tracking_summary">شناسهٔ تبلیغاتی و ارسال خودکار گزارش‌های تحلیلی را خاموش می‌کند.</string>
     <string name="feature_switch_overrides">بازنویسی پرچم‌های ویژگی</string>
+    <string name="feature_switches">پرچم‌های ویژگی</string>
+    <string name="feature_switches_summary">پرچم‌های ویژگی X را روشن یا خاموش کنید یا مقدارشان را تغییر دهید.</string>
+    <string name="feature_switches_search">جستجوی پرچم‌ها</string>
+    <string name="feature_switches_loading">در حال بارگیری پرچم‌ها…</string>
+    <string name="feature_switches_changed">تغییریافته</string>
+    <string name="feature_switches_all">همهٔ پرچم‌ها</string>
+    <string name="feature_switches_add">افزودن پرچم</string>
+    <string name="feature_switch_key">کلید</string>
+    <string name="feature_switch_value">مقدار</string>
+    <string name="feature_switch_value_format">مقدار true، false، یک عدد، [a, b] برای فهرست، یا متن است.</string>
+    <string name="feature_switch_save">ذخیره</string>
+    <string name="feature_switch_reset">بازنشانی</string>
+    <string name="feature_switch_set_by_x">تعیین‌شده توسط X</string>
+    <string name="feature_switch_changed_value"><xliff:g id="value">%1$s</xliff:g>، X از <xliff:g id="app_value">%2$s</xliff:g> استفاده می‌کند</string>
     <string name="canonical_links">باز کردن پیوندهای کامل</string>
     <string name="canonical_links_summary">مقصد پیوند را مستقیم باز می‌کند، بدون عبور از t.co.</string>
     <string name="custom_url_handling">باز کردن پیوندهای آینه در برنامه</string>

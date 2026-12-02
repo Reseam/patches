@@ -28,6 +28,8 @@
     <string name="double_tap_seek_length_description">分別設定輕觸兩下快轉和倒轉的時間。</string>
     <string name="download_shorts">下載 Shorts</string>
     <string name="download_shorts_description">在 Shorts 的選單中新增「下載」。</string>
+    <string name="download_format">下載格式</string>
+    <string name="download_format_description">以 MP4 或 WebM 下載影片，也就是「儲存到裝置」保留的格式。</string>
     <string name="external_downloader">外部下載工具</string>
     <string name="external_downloader_description">將影片傳送到你選擇的下載工具應用程式。</string>
     <string name="live_rings_open_channel">直播光環開啟頻道</string>

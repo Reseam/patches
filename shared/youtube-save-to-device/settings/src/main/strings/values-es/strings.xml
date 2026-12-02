@@ -3,6 +3,8 @@
     <string name="section_save_to_device">Guardar en el dispositivo</string>
     <string name="save_folder">Carpeta de guardado</string>
     <string name="save_folder_summary">Adónde van los archivos guardados. La eliges la primera vez que guardas.</string>
+    <string name="save_as">Guardar como</string>
+    <string name="save_as_original">Original</string>
     <string name="save_new_downloads">Guardar descargas nuevas en el dispositivo</string>
     <string name="save_new_downloads_summary">También guarda cada descarga cuando termina.</string>
     <string name="save_to_device">Guardar en el dispositivo</string>

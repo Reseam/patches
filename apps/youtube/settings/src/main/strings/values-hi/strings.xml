@@ -466,6 +466,9 @@
     <string name="download_shorts">Shorts डाउनलोड करें</string>
     <string name="download_shorts_summary">प्लेयर, फ़ीड, खोज और चैनल में Shorts के मेन्यू में डाउनलोड जोड़ता है।</string>
     <string name="download_shorts_checking">डाउनलोड की जाँच हो रही है…</string>
+    <string name="download_format">डाउनलोड फ़ॉर्मैट</string>
+    <string name="download_format_summary">MP4 ज़्यादा ऐप में चलता है, लेकिन 1080p तक ही।</string>
+    <string name="download_format_automatic">अपने-आप</string>
     <string name="external_downloader_package_name">बाहरी डाउनलोडर का पैकेज</string>
     <string name="external_downloader_package_name_summary">डाउनलोडर ऐप का पैकेज नाम।</string>
     <string name="disable_autoplay_in_playlists">प्लेलिस्ट और सूची में अपने-आप चलना बंद करें</string>

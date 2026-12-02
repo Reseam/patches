@@ -8,6 +8,10 @@
     <string name="change_package_name_description">Устанавливает приложение под другим именем пакета, чтобы оно работало рядом с оригиналом. Некоторые приложения так не работают.</string>
     <string name="change_package_name_package_name">Имя пакета</string>
     <string name="change_package_name_package_name_description">Новое имя пакета. Если пусто, к исходному добавляется .reseam.</string>
+    <string name="change_version_code">Изменить код версии</string>
+    <string name="change_version_code_description">Задаёт код версии, который Android и Google Play видят у приложения.</string>
+    <string name="change_version_code_version_code">Код версии</string>
+    <string name="change_version_code_version_code_description">Целое число. Android устанавливает приложение поверх другой копии, только если его код версии такой же или выше.</string>
     <string name="disable_play_store_updates">Отключить обновления из Play Маркета</string>
     <string name="disable_play_store_updates_description">Скрывает приложение от обновлений Google Play.</string>
     <string name="enable_debugging">Включить отладку</string>

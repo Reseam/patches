@@ -466,6 +466,9 @@
     <string name="download_shorts">ショートをダウンロード</string>
     <string name="download_shorts_summary">プレーヤー、フィード、検索、チャンネルのショートのメニューに「ダウンロード」を追加します。</string>
     <string name="download_shorts_checking">ダウンロードを確認中…</string>
+    <string name="download_format">ダウンロード形式</string>
+    <string name="download_format_summary">MP4 は多くのアプリで再生できますが、1080p までです。</string>
+    <string name="download_format_automatic">自動</string>
     <string name="external_downloader_package_name">外部ダウンローダーのパッケージ</string>
     <string name="external_downloader_package_name_summary">ダウンローダーアプリのパッケージ名。</string>
     <string name="disable_autoplay_in_playlists">プレイリストとキューの自動再生を無効にする</string>

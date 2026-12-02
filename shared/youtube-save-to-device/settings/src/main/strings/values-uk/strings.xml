@@ -3,6 +3,8 @@
     <string name="section_save_to_device">Зберегти на пристрій</string>
     <string name="save_folder">Папка для збереження</string>
     <string name="save_folder_summary">Куди зберігаються файли. Ви вибираєте її під час першого збереження.</string>
+    <string name="save_as">Зберегти як</string>
+    <string name="save_as_original">Оригінальна</string>
     <string name="save_new_downloads">Зберігати нові завантаження на пристрій</string>
     <string name="save_new_downloads_summary">Також зберігає кожне завантаження після його завершення.</string>
     <string name="save_to_device">Зберегти на пристрій</string>

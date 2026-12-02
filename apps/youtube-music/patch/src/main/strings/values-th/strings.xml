@@ -10,6 +10,8 @@
     <string name="save_to_device_description">บันทึกเพลงและเพลย์ลิสต์ที่ดาวน์โหลดเป็นไฟล์เสียงในโฟลเดอร์ที่คุณเลือก</string>
     <string name="unlock_downloads">ปลดล็อกการดาวน์โหลด</string>
     <string name="unlock_downloads_description">ดาวน์โหลดเพลง อัลบั้ม และเพลย์ลิสต์ได้โดยไม่ต้องมี Premium</string>
+    <string name="download_format">รูปแบบการดาวน์โหลด</string>
+    <string name="download_format_description">ดาวน์โหลดเพลงเป็น M4A หรือ WebM ซึ่งเป็นรูปแบบที่ \"บันทึกลงในอุปกรณ์\" คงไว้</string>
     <string name="hide_action_buttons">ซ่อนปุ่มการทำงาน</string>
     <string name="hide_action_buttons_description">ซ่อนปุ่มที่เลือกใต้โปรแกรมเล่น</string>
     <string name="hide_category_bar">ซ่อนแถบหมวดหมู่</string>

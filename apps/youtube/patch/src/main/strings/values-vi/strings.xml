@@ -28,6 +28,8 @@
     <string name="double_tap_seek_length_description">Đặt riêng mức tua tới và tua lại khi nhấn đúp.</string>
     <string name="download_shorts">Tải xuống Shorts</string>
     <string name="download_shorts_description">Thêm Tải xuống vào trình đơn của Shorts.</string>
+    <string name="download_format">Định dạng tải xuống</string>
+    <string name="download_format_description">Tải video ở định dạng MP4 hoặc WebM, là định dạng mà Lưu vào thiết bị giữ lại.</string>
     <string name="external_downloader">Trình tải xuống bên ngoài</string>
     <string name="external_downloader_description">Gửi video đến ứng dụng tải xuống bạn chọn.</string>
     <string name="live_rings_open_channel">Vòng trực tiếp mở kênh</string>

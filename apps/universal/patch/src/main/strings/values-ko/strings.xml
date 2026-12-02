@@ -8,6 +8,10 @@
     <string name="change_package_name_description">다른 패키지 이름으로 앱을 설치해 원본과 함께 실행합니다. 일부 앱은 이 방식으로 작동하지 않습니다.</string>
     <string name="change_package_name_package_name">패키지 이름</string>
     <string name="change_package_name_package_name_description">새 패키지 이름입니다. 비워 두면 원래 이름에 .reseam을 붙입니다.</string>
+    <string name="change_version_code">버전 코드 변경</string>
+    <string name="change_version_code_description">Android와 Google Play에 표시되는 앱의 버전 코드를 설정합니다.</string>
+    <string name="change_version_code_version_code">버전 코드</string>
+    <string name="change_version_code_version_code_description">정수입니다. Android는 버전 코드가 같거나 높을 때만 다른 사본 위에 앱을 설치합니다.</string>
     <string name="disable_play_store_updates">Play 스토어 업데이트 사용 중지</string>
     <string name="disable_play_store_updates_description">Google Play 업데이트에서 앱을 숨깁니다.</string>
     <string name="enable_debugging">디버깅 사용</string>
