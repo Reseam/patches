@@ -7,7 +7,7 @@
     <string name="settings_entry">ورودی تنظیمات Reseam</string>
     <string name="settings_entry_description">«تنظیمات Reseam» را به تنظیمات YouTube Music اضافه می‌کند.</string>
     <string name="save_to_device">ذخیره در دستگاه</string>
-    <string name="save_to_device_description">آهنگ‌ها و فهرست‌های پخش بارگیری‌شده را به‌صورت فایل صوتی در پوشه‌ای که انتخاب می‌کنید ذخیره می‌کند.</string>
+    <string name="save_to_device_description">آهنگ‌ها، آلبوم‌ها و فهرست‌های پخش را به‌صورت فایل صوتی در پوشه‌ای که انتخاب می‌کنید ذخیره می‌کند.</string>
     <string name="unlock_downloads">باز کردن قفل بارگیری</string>
     <string name="unlock_downloads_description">آهنگ‌ها، آلبوم‌ها و فهرست‌های پخش را بدون Premium بارگیری می‌کند.</string>
     <string name="download_format">قالب بارگیری</string>

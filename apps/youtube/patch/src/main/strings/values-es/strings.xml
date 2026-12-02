@@ -41,7 +41,7 @@
     <string name="restore_cast_queue">Recuperar diálogo Reproducir/Poner en cola al transmitir</string>
     <string name="restore_cast_queue_description">Pregunta si reproducir o poner en cola un video mientras transmites, y mantiene la sesión de transmisión.</string>
     <string name="save_to_device">Guardar en el dispositivo</string>
-    <string name="save_to_device_description">Guarda los videos descargados como archivos de video en la carpeta que elijas.</string>
+    <string name="save_to_device_description">Guarda los videos y las playlists como archivos de video en la carpeta que elijas.</string>
     <string name="search_inside_channels">Buscar dentro de canales</string>
     <string name="search_inside_channels_description">Las búsquedas hechas en la página de un canal muestran solo los videos de ese canal.</string>
     <string name="seekbar">Barra de progreso</string>

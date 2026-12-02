@@ -9,6 +9,9 @@
     <string name="save_new_downloads_summary">Enregistre aussi chaque téléchargement une fois terminé.</string>
     <string name="save_to_device">Enregistrer sur l’appareil</string>
     <string name="notification_channel">Téléchargements enregistrés</string>
+    <string name="saving_to_device">Enregistrement sur l’appareil…</string>
+    <string name="saving_after_download">Sera enregistré sur votre appareil après le téléchargement.</string>
+    <string name="already_saving">Enregistrement déjà en cours.</string>
     <string name="saving">Enregistrement de <xliff:g id="title">%1$s</xliff:g></string>
     <string name="saving_progress">Enregistrement de <xliff:g id="done">%1$d</xliff:g> sur <xliff:g id="total">%2$d</xliff:g></string>
     <string name="saved"><xliff:g id="title">%1$s</xliff:g> enregistré</string>
@@ -17,6 +20,7 @@
         <item quantity="other"><xliff:g id="count">%1$d</xliff:g> téléchargements enregistrés</item>
     </plurals>
     <string name="save_failed">Impossible d’enregistrer <xliff:g id="title">%1$s</xliff:g></string>
+    <string name="save_failed_download">Impossible d’enregistrer. Le téléchargement a échoué.</string>
     <string name="save_failed_unsupported">Le format de ce téléchargement ne peut pas être enregistré en fichier.</string>
     <string name="save_failed_incomplete">Le téléchargement n’est pas terminé.</string>
     <string name="save_failed_folder">Le dossier d’enregistrement n’est plus disponible. Choisissez-le à nouveau dans Paramètres Reseam.</string>

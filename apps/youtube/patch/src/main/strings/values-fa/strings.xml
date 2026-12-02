@@ -41,7 +41,7 @@
     <string name="restore_cast_queue">بازگرداندن کادر پخش/صف هنگام ارسال محتوا</string>
     <string name="restore_cast_queue_description">هنگام ارسال محتوا می‌پرسد ویدیو پخش شود یا به صف برود، و جلسهٔ ارسال محتوا را حفظ می‌کند.</string>
     <string name="save_to_device">ذخیره در دستگاه</string>
-    <string name="save_to_device_description">ویدیوهای بارگیری‌شده را به‌صورت فایل ویدیویی در پوشه‌ای که انتخاب می‌کنید ذخیره می‌کند.</string>
+    <string name="save_to_device_description">ویدیوها و فهرست‌های پخش را به‌صورت فایل ویدیویی در پوشه‌ای که انتخاب می‌کنید ذخیره می‌کند.</string>
     <string name="search_inside_channels">جستجو درون کانال‌ها</string>
     <string name="search_inside_channels_description">جستجو در صفحهٔ کانال فقط ویدیوهای همان کانال را نشان می‌دهد.</string>
     <string name="seekbar">نوار پیشرفت</string>

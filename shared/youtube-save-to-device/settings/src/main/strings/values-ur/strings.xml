@@ -9,6 +9,9 @@
     <string name="save_new_downloads_summary">ہر ڈاؤن لوڈ مکمل ہونے پر اسے بھی محفوظ کرتا ہے۔</string>
     <string name="save_to_device">آلے میں محفوظ کریں</string>
     <string name="notification_channel">محفوظ کردہ ڈاؤن لوڈز</string>
+    <string name="saving_to_device">آلے میں محفوظ ہو رہا ہے…</string>
+    <string name="saving_after_download">ڈاؤن لوڈ کے بعد آپ کے آلے میں محفوظ ہو جائے گا۔</string>
+    <string name="already_saving">یہ پہلے ہی محفوظ ہو رہا ہے۔</string>
     <string name="saving"><xliff:g id="title">%1$s</xliff:g> محفوظ ہو رہا ہے</string>
     <string name="saving_progress"><xliff:g id="total">%2$d</xliff:g> میں سے <xliff:g id="done">%1$d</xliff:g> محفوظ ہو رہا ہے</string>
     <string name="saved"><xliff:g id="title">%1$s</xliff:g> محفوظ ہو گیا</string>
@@ -17,6 +20,7 @@
         <item quantity="other"><xliff:g id="count">%1$d</xliff:g> ڈاؤن لوڈز محفوظ ہو گئے</item>
     </plurals>
     <string name="save_failed"><xliff:g id="title">%1$s</xliff:g> محفوظ نہیں ہو سکا</string>
+    <string name="save_failed_download">محفوظ نہیں ہو سکا۔ ڈاؤن لوڈ ناکام ہو گیا۔</string>
     <string name="save_failed_unsupported">ڈاؤن لوڈ کا فارمیٹ فائل کے طور پر محفوظ نہیں ہو سکتا۔</string>
     <string name="save_failed_incomplete">ڈاؤن لوڈ ابھی مکمل نہیں ہوا۔</string>
     <string name="save_failed_folder">محفوظ کرنے کا فولڈر اب دستیاب نہیں۔ Reseam ترتیبات میں اسے دوبارہ منتخب کریں۔</string>

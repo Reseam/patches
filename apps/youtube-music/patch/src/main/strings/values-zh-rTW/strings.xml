@@ -7,7 +7,7 @@
     <string name="settings_entry">Reseam 設定入口</string>
     <string name="settings_entry_description">在 YouTube Music 的設定中新增 Reseam 設定。</string>
     <string name="save_to_device">儲存到裝置</string>
-    <string name="save_to_device_description">將下載的歌曲和播放清單以音訊檔案儲存到你選擇的資料夾。</string>
+    <string name="save_to_device_description">將歌曲、專輯和播放清單以音訊檔案儲存到你選擇的資料夾。</string>
     <string name="unlock_downloads">解鎖下載</string>
     <string name="unlock_downloads_description">不需 Premium 即可下載歌曲、專輯和播放清單。</string>
     <string name="download_format">下載格式</string>

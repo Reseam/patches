@@ -9,6 +9,9 @@
     <string name="save_new_downloads_summary">हर डाउनलोड पूरा होने पर उसे भी सेव करता है।</string>
     <string name="save_to_device">डिवाइस में सेव करें</string>
     <string name="notification_channel">सेव किए गए डाउनलोड</string>
+    <string name="saving_to_device">डिवाइस में सेव हो रहा है…</string>
+    <string name="saving_after_download">डाउनलोड होने के बाद आपके डिवाइस में सेव होगा।</string>
+    <string name="already_saving">यह पहले से सेव हो रहा है।</string>
     <string name="saving"><xliff:g id="title">%1$s</xliff:g> सेव हो रहा है</string>
     <string name="saving_progress"><xliff:g id="total">%2$d</xliff:g> में से <xliff:g id="done">%1$d</xliff:g> सेव हो रहा है</string>
     <string name="saved"><xliff:g id="title">%1$s</xliff:g> सेव हो गया</string>
@@ -17,6 +20,7 @@
         <item quantity="other"><xliff:g id="count">%1$d</xliff:g> डाउनलोड सेव हुए</item>
     </plurals>
     <string name="save_failed"><xliff:g id="title">%1$s</xliff:g> सेव नहीं हो सका</string>
+    <string name="save_failed_download">सेव नहीं हो सका। डाउनलोड पूरा नहीं हुआ।</string>
     <string name="save_failed_unsupported">इस डाउनलोड का फ़ॉर्मैट फ़ाइल के रूप में सेव नहीं हो सकता।</string>
     <string name="save_failed_incomplete">डाउनलोड अभी पूरा नहीं हुआ है।</string>
     <string name="save_failed_folder">सेव करने का फ़ोल्डर अब उपलब्ध नहीं है। उसे Reseam सेटिंग में दोबारा चुनें।</string>

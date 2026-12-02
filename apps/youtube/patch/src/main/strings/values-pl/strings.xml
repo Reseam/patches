@@ -41,7 +41,7 @@
     <string name="restore_cast_queue">Przywróć okno Odtwórz/Dodaj do kolejki przy przesyłaniu</string>
     <string name="restore_cast_queue_description">Podczas przesyłania pyta, czy odtworzyć film, czy dodać go do kolejki, i utrzymuje sesję Cast.</string>
     <string name="save_to_device">Zapisz na urządzeniu</string>
-    <string name="save_to_device_description">Zapisuje pobrane filmy jako pliki wideo w wybranym folderze.</string>
+    <string name="save_to_device_description">Zapisuje filmy i playlisty jako pliki wideo w wybranym folderze.</string>
     <string name="search_inside_channels">Szukaj na kanałach</string>
     <string name="search_inside_channels_description">Wyszukiwanie ze strony kanału pokazuje tylko filmy tego kanału.</string>
     <string name="seekbar">Pasek przewijania</string>

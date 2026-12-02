@@ -41,7 +41,7 @@
     <string name="restore_cast_queue">Kembalikan dialog Putar/Antrekan Cast</string>
     <string name="restore_cast_queue_description">Menanyakan apakah video akan diputar atau dimasukkan ke antrean saat cast, dan mempertahankan sesi Cast.</string>
     <string name="save_to_device">Simpan ke perangkat</string>
-    <string name="save_to_device_description">Menyimpan video yang didownload sebagai file video di folder pilihan Anda.</string>
+    <string name="save_to_device_description">Menyimpan video dan playlist sebagai file video di folder pilihan Anda.</string>
     <string name="search_inside_channels">Telusuri di dalam channel</string>
     <string name="search_inside_channels_description">Pencarian dari halaman channel hanya menampilkan video channel tersebut.</string>
     <string name="seekbar">Bilah putar</string>

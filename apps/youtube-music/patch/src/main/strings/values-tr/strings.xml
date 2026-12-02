@@ -7,7 +7,7 @@
     <string name="settings_entry">Reseam ayarları girişi</string>
     <string name="settings_entry_description">YouTube Music\'in ayarlarına Reseam Ayarları\'nı ekler.</string>
     <string name="save_to_device">Cihaza kaydet</string>
-    <string name="save_to_device_description">İndirilen şarkıları ve oynatma listelerini seçtiğiniz bir klasöre ses dosyası olarak kaydeder.</string>
+    <string name="save_to_device_description">Şarkıları, albümleri ve oynatma listelerini seçtiğiniz bir klasöre ses dosyası olarak kaydeder.</string>
     <string name="unlock_downloads">İndirmelerin kilidini aç</string>
     <string name="unlock_downloads_description">Şarkıları, albümleri ve oynatma listelerini Premium olmadan indirir.</string>
     <string name="download_format">İndirme biçimi</string>

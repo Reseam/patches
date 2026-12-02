@@ -7,7 +7,7 @@
     <string name="settings_entry">Voce Impostazioni di Reseam</string>
     <string name="settings_entry_description">Aggiunge Impostazioni di Reseam alle impostazioni di YouTube Music.</string>
     <string name="save_to_device">Salva sul dispositivo</string>
-    <string name="save_to_device_description">Salva i brani e le playlist scaricati come file audio in una cartella a tua scelta.</string>
+    <string name="save_to_device_description">Salva i brani, gli album e le playlist come file audio in una cartella a tua scelta.</string>
     <string name="unlock_downloads">Sblocca i download</string>
     <string name="unlock_downloads_description">Scarica brani, album e playlist senza Premium.</string>
     <string name="download_format">Formato di download</string>

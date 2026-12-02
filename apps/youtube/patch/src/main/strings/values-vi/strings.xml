@@ -41,7 +41,7 @@
     <string name="restore_cast_queue">Khôi phục hộp thoại Phát/Thêm vào hàng đợi khi truyền</string>
     <string name="restore_cast_queue_description">Hỏi nên phát hay thêm video vào hàng đợi khi đang truyền, và giữ phiên Cast.</string>
     <string name="save_to_device">Lưu vào thiết bị</string>
-    <string name="save_to_device_description">Lưu video đã tải xuống dưới dạng tệp video trong thư mục bạn chọn.</string>
+    <string name="save_to_device_description">Lưu video và danh sách phát dưới dạng tệp video trong thư mục bạn chọn.</string>
     <string name="search_inside_channels">Tìm kiếm trong kênh</string>
     <string name="search_inside_channels_description">Tìm kiếm từ trang kênh chỉ hiện video của kênh đó.</string>
     <string name="seekbar">Thanh tiến trình</string>

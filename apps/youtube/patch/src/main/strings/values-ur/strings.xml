@@ -41,7 +41,7 @@
     <string name="restore_cast_queue">کاسٹ کا چلائیں/قطار ڈائیلاگ بحال کریں</string>
     <string name="restore_cast_queue_description">کاسٹ کرتے وقت پوچھتا ہے کہ ویڈیو چلائیں یا قطار میں لگائیں، اور کاسٹ سیشن برقرار رکھتا ہے۔</string>
     <string name="save_to_device">آلے میں محفوظ کریں</string>
-    <string name="save_to_device_description">ڈاؤن لوڈ کی گئی ویڈیوز آپ کے چنے ہوئے فولڈر میں ویڈیو فائلیں کے طور پر محفوظ کرتا ہے۔</string>
+    <string name="save_to_device_description">ویڈیوز اور پلے لسٹس کو آپ کے چنے ہوئے فولڈر میں ویڈیو فائلوں کے طور پر محفوظ کرتا ہے۔</string>
     <string name="search_inside_channels">چینلز کے اندر تلاش کریں</string>
     <string name="search_inside_channels_description">چینل کے صفحے پر کی گئی تلاش صرف اسی چینل کی ویڈیوز دکھاتی ہے۔</string>
     <string name="seekbar">سیک بار</string>

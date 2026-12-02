@@ -41,7 +41,7 @@
     <string name="restore_cast_queue">นำกล่องโต้ตอบ \"เล่น/เพิ่มลงในคิว\" ขณะแคสต์กลับมา</string>
     <string name="restore_cast_queue_description">ถามว่าจะเล่นวิดีโอหรือเพิ่มลงในคิวขณะแคสต์ และคงเซสชัน Cast ไว้</string>
     <string name="save_to_device">บันทึกลงในอุปกรณ์</string>
-    <string name="save_to_device_description">บันทึกวิดีโอที่ดาวน์โหลดเป็นไฟล์วิดีโอในโฟลเดอร์ที่คุณเลือก</string>
+    <string name="save_to_device_description">บันทึกวิดีโอและเพลย์ลิสต์เป็นไฟล์วิดีโอในโฟลเดอร์ที่คุณเลือก</string>
     <string name="search_inside_channels">ค้นหาภายในช่อง</string>
     <string name="search_inside_channels_description">การค้นหาจากหน้าช่องจะแสดงเฉพาะวิดีโอของช่องนั้น</string>
     <string name="seekbar">แถบเลื่อน</string>

@@ -41,7 +41,7 @@
     <string name="restore_cast_queue">キャストの「再生/キューに追加」ダイアログを復元</string>
     <string name="restore_cast_queue_description">キャスト中に動画を再生するかキューに追加するかを確認し、キャストのセッションを維持します。</string>
     <string name="save_to_device">デバイスに保存</string>
-    <string name="save_to_device_description">オフラインに一時保存した動画を、選んだフォルダに動画ファイルとして保存します。</string>
+    <string name="save_to_device_description">動画と再生リストを、選んだフォルダに動画ファイルとして保存します。</string>
     <string name="search_inside_channels">チャンネル内を検索</string>
     <string name="search_inside_channels_description">チャンネルページで行った検索に、そのチャンネルの動画だけを表示します。</string>
     <string name="seekbar">シークバー</string>

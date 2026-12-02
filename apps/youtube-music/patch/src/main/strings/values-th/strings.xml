@@ -7,7 +7,7 @@
     <string name="settings_entry">รายการการตั้งค่า Reseam</string>
     <string name="settings_entry_description">เพิ่มการตั้งค่า Reseam ในการตั้งค่าของ YouTube Music</string>
     <string name="save_to_device">บันทึกลงในอุปกรณ์</string>
-    <string name="save_to_device_description">บันทึกเพลงและเพลย์ลิสต์ที่ดาวน์โหลดเป็นไฟล์เสียงในโฟลเดอร์ที่คุณเลือก</string>
+    <string name="save_to_device_description">บันทึกเพลง อัลบั้ม และเพลย์ลิสต์เป็นไฟล์เสียงในโฟลเดอร์ที่คุณเลือก</string>
     <string name="unlock_downloads">ปลดล็อกการดาวน์โหลด</string>
     <string name="unlock_downloads_description">ดาวน์โหลดเพลง อัลบั้ม และเพลย์ลิสต์ได้โดยไม่ต้องมี Premium</string>
     <string name="download_format">รูปแบบการดาวน์โหลด</string>

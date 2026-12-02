@@ -41,7 +41,7 @@
     <string name="restore_cast_queue">Yayınla Oynat/Sıraya ekle iletişim kutusunu geri getir</string>
     <string name="restore_cast_queue_description">Yayınlarken bir videonun oynatılmasını mı yoksa sıraya eklenmesini mi istediğinizi sorar ve Cast oturumunu korur.</string>
     <string name="save_to_device">Cihaza kaydet</string>
-    <string name="save_to_device_description">İndirilen videoları seçtiğiniz bir klasöre video dosyası olarak kaydeder.</string>
+    <string name="save_to_device_description">Videoları ve oynatma listelerini seçtiğiniz bir klasöre video dosyası olarak kaydeder.</string>
     <string name="search_inside_channels">Kanallar içinde ara</string>
     <string name="search_inside_channels_description">Bir kanal sayfasında yapılan aramalar yalnızca o kanalın videolarını gösterir.</string>
     <string name="seekbar">İlerleme çubuğu</string>

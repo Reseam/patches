@@ -41,7 +41,7 @@
     <string name="restore_cast_queue">Cast-Dialog „Abspielen/Wiedergabeliste“ wiederherstellen</string>
     <string name="restore_cast_queue_description">Fragt beim Streamen, ob ein Video abgespielt oder eingereiht werden soll, und behält die Cast-Sitzung.</string>
     <string name="save_to_device">Auf dem Gerät speichern</string>
-    <string name="save_to_device_description">Speichert heruntergeladene Videos als Videodateien in einem Ordner deiner Wahl.</string>
+    <string name="save_to_device_description">Speichert Videos und Playlists als Videodateien in einem Ordner deiner Wahl.</string>
     <string name="search_inside_channels">In Kanälen suchen</string>
     <string name="search_inside_channels_description">Suchen auf einer Kanalseite zeigen nur die Videos dieses Kanals.</string>
     <string name="seekbar">Fortschrittsleiste</string>

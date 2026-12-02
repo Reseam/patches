@@ -9,6 +9,9 @@
     <string name="save_new_downloads_summary">Speichert außerdem jeden Download, sobald er fertig ist.</string>
     <string name="save_to_device">Auf dem Gerät speichern</string>
     <string name="notification_channel">Gespeicherte Downloads</string>
+    <string name="saving_to_device">Wird auf dem Gerät gespeichert…</string>
+    <string name="saving_after_download">Wird nach dem Download auf deinem Gerät gespeichert.</string>
+    <string name="already_saving">Wird bereits gespeichert.</string>
     <string name="saving"><xliff:g id="title">%1$s</xliff:g> wird gespeichert</string>
     <string name="saving_progress"><xliff:g id="done">%1$d</xliff:g> von <xliff:g id="total">%2$d</xliff:g> wird gespeichert</string>
     <string name="saved"><xliff:g id="title">%1$s</xliff:g> gespeichert</string>
@@ -17,6 +20,7 @@
         <item quantity="other"><xliff:g id="count">%1$d</xliff:g> Downloads gespeichert</item>
     </plurals>
     <string name="save_failed"><xliff:g id="title">%1$s</xliff:g> konnte nicht gespeichert werden</string>
+    <string name="save_failed_download">Konnte nicht gespeichert werden. Der Download ist fehlgeschlagen.</string>
     <string name="save_failed_unsupported">Das Format des Downloads lässt sich nicht als Datei speichern.</string>
     <string name="save_failed_incomplete">Der Download ist noch nicht fertig.</string>
     <string name="save_failed_folder">Der Speicherordner ist nicht mehr verfügbar. Wähle ihn in den Reseam-Einstellungen neu.</string>

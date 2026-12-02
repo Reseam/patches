@@ -41,7 +41,7 @@
     <string name="restore_cast_queue">استعادة مربع حوار التشغيل/الإضافة إلى قائمة الانتظار عند البث</string>
     <string name="restore_cast_queue_description">يسألك هل تريد تشغيل الفيديو أو إضافته إلى قائمة الانتظار أثناء البث، ويحافظ على جلسة البث.</string>
     <string name="save_to_device">الحفظ على الجهاز</string>
-    <string name="save_to_device_description">يحفظ الفيديوهات التي تم تنزيلها كملفات فيديو في مجلد تختاره.</string>
+    <string name="save_to_device_description">يحفظ الفيديوهات وقوائم التشغيل كملفات فيديو في مجلد تختاره.</string>
     <string name="search_inside_channels">البحث داخل القنوات</string>
     <string name="search_inside_channels_description">عمليات البحث في صفحة القناة تعرض فيديوهات تلك القناة فقط.</string>
     <string name="seekbar">شريط التقدم</string>

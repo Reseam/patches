@@ -9,6 +9,9 @@
     <string name="save_new_downloads_summary">บันทึกทุกการดาวน์โหลดเมื่อดาวน์โหลดเสร็จด้วย</string>
     <string name="save_to_device">บันทึกลงในอุปกรณ์</string>
     <string name="notification_channel">การดาวน์โหลดที่บันทึกไว้</string>
+    <string name="saving_to_device">กำลังบันทึกลงในอุปกรณ์…</string>
+    <string name="saving_after_download">จะบันทึกลงในอุปกรณ์ของคุณหลังดาวน์โหลดเสร็จ</string>
+    <string name="already_saving">กำลังบันทึกรายการนี้อยู่แล้ว</string>
     <string name="saving">กำลังบันทึก <xliff:g id="title">%1$s</xliff:g></string>
     <string name="saving_progress">กำลังบันทึก <xliff:g id="done">%1$d</xliff:g> จาก <xliff:g id="total">%2$d</xliff:g></string>
     <string name="saved">บันทึก <xliff:g id="title">%1$s</xliff:g> แล้ว</string>
@@ -16,6 +19,7 @@
         <item quantity="other">บันทึกการดาวน์โหลด <xliff:g id="count">%1$d</xliff:g> รายการแล้ว</item>
     </plurals>
     <string name="save_failed">บันทึก <xliff:g id="title">%1$s</xliff:g> ไม่ได้</string>
+    <string name="save_failed_download">บันทึกไม่ได้ ดาวน์โหลดไม่สำเร็จ</string>
     <string name="save_failed_unsupported">รูปแบบของการดาวน์โหลดนี้บันทึกเป็นไฟล์ไม่ได้</string>
     <string name="save_failed_incomplete">การดาวน์โหลดยังไม่เสร็จ</string>
     <string name="save_failed_folder">ใช้โฟลเดอร์ที่บันทึกไม่ได้อีกต่อไป เลือกใหม่ในการตั้งค่า Reseam</string>

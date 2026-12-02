@@ -41,7 +41,7 @@
     <string name="restore_cast_queue">कास्ट का चलाएँ/सूची में जोड़ें डायलॉग वापस लाएँ</string>
     <string name="restore_cast_queue_description">कास्ट करते समय पूछता है कि वीडियो चलाना है या सूची में जोड़ना है, और कास्ट सेशन बनाए रखता है।</string>
     <string name="save_to_device">डिवाइस में सेव करें</string>
-    <string name="save_to_device_description">डाउनलोड किए गए वीडियो आपके चुने फ़ोल्डर में वीडियो फ़ाइल के रूप में सेव करता है।</string>
+    <string name="save_to_device_description">वीडियो और प्लेलिस्ट आपके चुने फ़ोल्डर में वीडियो फ़ाइल के रूप में सेव करता है।</string>
     <string name="search_inside_channels">चैनल के अंदर खोजें</string>
     <string name="search_inside_channels_description">चैनल पेज पर की गई खोज में सिर्फ़ उसी चैनल के वीडियो दिखते हैं।</string>
     <string name="seekbar">प्रोग्रेस बार</string>

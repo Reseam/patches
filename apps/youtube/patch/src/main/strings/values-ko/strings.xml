@@ -41,7 +41,7 @@
     <string name="restore_cast_queue">전송 시 재생/현재 재생목록 대화상자 복원</string>
     <string name="restore_cast_queue_description">전송 중에 동영상을 재생할지 현재 재생목록에 추가할지 묻고, Cast 세션을 유지합니다.</string>
     <string name="save_to_device">기기에 저장</string>
-    <string name="save_to_device_description">다운로드한 동영상을 선택한 폴더에 동영상 파일로 저장합니다.</string>
+    <string name="save_to_device_description">동영상과 재생목록을 선택한 폴더에 동영상 파일로 저장합니다.</string>
     <string name="search_inside_channels">채널 내 검색</string>
     <string name="search_inside_channels_description">채널 페이지에서 검색하면 해당 채널의 동영상만 표시합니다.</string>
     <string name="seekbar">탐색 바</string>

@@ -41,7 +41,7 @@
     <string name="restore_cast_queue">恢复投放“播放/加入队列”对话框</string>
     <string name="restore_cast_queue_description">投放时询问是播放视频还是将其加入队列，并保持投放会话。</string>
     <string name="save_to_device">保存到设备</string>
-    <string name="save_to_device_description">将下载的视频作为视频文件保存到你选择的文件夹。</string>
+    <string name="save_to_device_description">将视频和播放列表作为视频文件保存到你选择的文件夹。</string>
     <string name="search_inside_channels">在频道内搜索</string>
     <string name="search_inside_channels_description">在频道页面上搜索时只显示该频道的视频。</string>
     <string name="seekbar">进度条</string>

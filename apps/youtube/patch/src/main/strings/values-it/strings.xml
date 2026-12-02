@@ -41,7 +41,7 @@
     <string name="restore_cast_queue">Ripristina la finestra Riproduci/Metti in coda di Cast</string>
     <string name="restore_cast_queue_description">Durante la trasmissione chiede se riprodurre un video o metterlo in coda e mantiene la sessione Cast.</string>
     <string name="save_to_device">Salva sul dispositivo</string>
-    <string name="save_to_device_description">Salva i video scaricati come file video in una cartella a tua scelta.</string>
+    <string name="save_to_device_description">Salva i video e le playlist come file video in una cartella a tua scelta.</string>
     <string name="search_inside_channels">Cerca nei canali</string>
     <string name="search_inside_channels_description">Le ricerche fatte dalla pagina di un canale mostrano solo i video di quel canale.</string>
     <string name="seekbar">Barra di avanzamento</string>

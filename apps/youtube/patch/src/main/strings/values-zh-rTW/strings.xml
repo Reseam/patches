@@ -41,7 +41,7 @@
     <string name="restore_cast_queue">恢復投放的「播放/加入佇列」對話方塊</string>
     <string name="restore_cast_queue_description">投放時詢問要播放影片還是加入佇列，並保持投放工作階段。</string>
     <string name="save_to_device">儲存到裝置</string>
-    <string name="save_to_device_description">將下載的影片以影片檔案儲存到你選擇的資料夾。</string>
+    <string name="save_to_device_description">將影片和播放清單以影片檔案儲存到你選擇的資料夾。</string>
     <string name="search_inside_channels">在頻道內搜尋</string>
     <string name="search_inside_channels_description">在頻道頁面上搜尋時只顯示該頻道的影片。</string>
     <string name="seekbar">進度列</string>

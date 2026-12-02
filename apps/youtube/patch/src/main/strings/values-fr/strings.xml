@@ -41,7 +41,7 @@
     <string name="restore_cast_queue">Rétablir la boîte de dialogue Lire/Mettre en file d’attente de Cast</string>
     <string name="restore_cast_queue_description">Demande s’il faut lire une vidéo ou la mettre en file d’attente pendant la diffusion, et garde la session Cast.</string>
     <string name="save_to_device">Enregistrer sur l’appareil</string>
-    <string name="save_to_device_description">Enregistre les vidéos téléchargées en fichiers vidéo dans le dossier de votre choix.</string>
+    <string name="save_to_device_description">Enregistre les vidéos et les playlists en fichiers vidéo dans le dossier de votre choix.</string>
     <string name="search_inside_channels">Rechercher dans les chaînes</string>
     <string name="search_inside_channels_description">Les recherches faites sur une page de chaîne n’affichent que les vidéos de cette chaîne.</string>
     <string name="seekbar">Barre de progression</string>

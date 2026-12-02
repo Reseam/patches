@@ -9,6 +9,9 @@
     <string name="save_new_downloads_summary">每次下載完成時也一併儲存。</string>
     <string name="save_to_device">儲存到裝置</string>
     <string name="notification_channel">已儲存的下載內容</string>
+    <string name="saving_to_device">正在儲存到裝置…</string>
+    <string name="saving_after_download">下載完成後會儲存到你的裝置。</string>
+    <string name="already_saving">已在儲存中。</string>
     <string name="saving">正在儲存 <xliff:g id="title">%1$s</xliff:g></string>
     <string name="saving_progress">正在儲存第 <xliff:g id="done">%1$d</xliff:g> 個，共 <xliff:g id="total">%2$d</xliff:g> 個</string>
     <string name="saved">已儲存 <xliff:g id="title">%1$s</xliff:g></string>
@@ -16,6 +19,7 @@
         <item quantity="other">已儲存 <xliff:g id="count">%1$d</xliff:g> 個下載內容</item>
     </plurals>
     <string name="save_failed">無法儲存 <xliff:g id="title">%1$s</xliff:g></string>
+    <string name="save_failed_download">無法儲存。下載失敗。</string>
     <string name="save_failed_unsupported">這個下載內容的格式無法儲存為檔案。</string>
     <string name="save_failed_incomplete">下載尚未完成。</string>
     <string name="save_failed_folder">儲存資料夾已無法使用。請在 Reseam 設定中重新選擇。</string>

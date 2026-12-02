@@ -7,7 +7,7 @@
     <string name="settings_entry">Reseam 설정 항목</string>
     <string name="settings_entry_description">YouTube Music 설정에 Reseam 설정을 추가합니다.</string>
     <string name="save_to_device">기기에 저장</string>
-    <string name="save_to_device_description">다운로드한 노래와 재생목록을 선택한 폴더에 오디오 파일로 저장합니다.</string>
+    <string name="save_to_device_description">노래, 앨범, 재생목록을 선택한 폴더에 오디오 파일로 저장합니다.</string>
     <string name="unlock_downloads">다운로드 잠금 해제</string>
     <string name="unlock_downloads_description">Premium 없이 노래, 앨범, 재생목록을 다운로드합니다.</string>
     <string name="download_format">다운로드 형식</string>

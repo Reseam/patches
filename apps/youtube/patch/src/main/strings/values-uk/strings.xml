@@ -41,7 +41,7 @@
     <string name="restore_cast_queue">Повернути діалог «Відтворити/В чергу» під час трансляції</string>
     <string name="restore_cast_queue_description">Під час трансляції запитує, відтворити відео чи додати його в чергу, і зберігає сеанс Cast.</string>
     <string name="save_to_device">Зберегти на пристрій</string>
-    <string name="save_to_device_description">Зберігає завантажені відео як відеофайли у вибраній вами папці.</string>
+    <string name="save_to_device_description">Зберігає відео й плейлисти як відеофайли у вибраній вами папці.</string>
     <string name="search_inside_channels">Пошук у каналах</string>
     <string name="search_inside_channels_description">Пошук зі сторінки каналу показує лише відео цього каналу.</string>
     <string name="seekbar">Повзунок</string>

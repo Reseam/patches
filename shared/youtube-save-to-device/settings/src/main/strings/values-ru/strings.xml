@@ -9,6 +9,9 @@
     <string name="save_new_downloads_summary">Также сохраняет каждую загрузку, когда она завершается.</string>
     <string name="save_to_device">Сохранять на устройство</string>
     <string name="notification_channel">Сохранённые загрузки</string>
+    <string name="saving_to_device">Сохранение на устройство…</string>
+    <string name="saving_after_download">Будет сохранено на устройство после загрузки.</string>
+    <string name="already_saving">Уже сохраняется.</string>
     <string name="saving">Сохранение: <xliff:g id="title">%1$s</xliff:g></string>
     <string name="saving_progress">Сохранение <xliff:g id="done">%1$d</xliff:g> из <xliff:g id="total">%2$d</xliff:g></string>
     <string name="saved">Сохранено: <xliff:g id="title">%1$s</xliff:g></string>
@@ -19,6 +22,7 @@
         <item quantity="other">Сохранено <xliff:g id="count">%1$d</xliff:g> загрузки</item>
     </plurals>
     <string name="save_failed">Не удалось сохранить: <xliff:g id="title">%1$s</xliff:g></string>
+    <string name="save_failed_download">Не удалось сохранить. Ошибка загрузки.</string>
     <string name="save_failed_unsupported">Формат этой загрузки нельзя сохранить в виде файла.</string>
     <string name="save_failed_incomplete">Загрузка ещё не завершена.</string>
     <string name="save_failed_folder">Папка сохранения больше недоступна. Выберите её заново в «Настройках Reseam».</string>

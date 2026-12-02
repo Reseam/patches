@@ -9,6 +9,9 @@
     <string name="save_new_downloads_summary">オフライン保存が完了するたびに、ファイルとしても保存します。</string>
     <string name="save_to_device">デバイスに保存</string>
     <string name="notification_channel">保存済みのダウンロード</string>
+    <string name="saving_to_device">デバイスに保存中…</string>
+    <string name="saving_after_download">ダウンロード後にデバイスに保存します。</string>
+    <string name="already_saving">すでに保存中です。</string>
     <string name="saving"><xliff:g id="title">%1$s</xliff:g> を保存中</string>
     <string name="saving_progress"><xliff:g id="total">%2$d</xliff:g> 件中 <xliff:g id="done">%1$d</xliff:g> 件を保存中</string>
     <string name="saved"><xliff:g id="title">%1$s</xliff:g> を保存しました</string>
@@ -16,6 +19,7 @@
         <item quantity="other"><xliff:g id="count">%1$d</xliff:g> 件のダウンロードを保存しました</item>
     </plurals>
     <string name="save_failed"><xliff:g id="title">%1$s</xliff:g> を保存できませんでした</string>
+    <string name="save_failed_download">保存できませんでした。ダウンロードに失敗しました。</string>
     <string name="save_failed_unsupported">このダウンロードの形式はファイルとして保存できません。</string>
     <string name="save_failed_incomplete">ダウンロードがまだ完了していません。</string>
     <string name="save_failed_folder">保存フォルダを利用できなくなりました。Reseam 設定で選び直してください。</string>

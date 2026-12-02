@@ -9,6 +9,9 @@
     <string name="save_new_downloads_summary">Також зберігає кожне завантаження після його завершення.</string>
     <string name="save_to_device">Зберегти на пристрій</string>
     <string name="notification_channel">Збережені завантаження</string>
+    <string name="saving_to_device">Збереження на пристрій…</string>
+    <string name="saving_after_download">Буде збережено на пристрій після завантаження.</string>
+    <string name="already_saving">Уже зберігається.</string>
     <string name="saving">Збереження: <xliff:g id="title">%1$s</xliff:g></string>
     <string name="saving_progress">Збереження <xliff:g id="done">%1$d</xliff:g> з <xliff:g id="total">%2$d</xliff:g></string>
     <string name="saved">Збережено: <xliff:g id="title">%1$s</xliff:g></string>
@@ -19,6 +22,7 @@
         <item quantity="other">Збережено <xliff:g id="count">%1$d</xliff:g> завантаження</item>
     </plurals>
     <string name="save_failed">Не вдалося зберегти: <xliff:g id="title">%1$s</xliff:g></string>
+    <string name="save_failed_download">Не вдалося зберегти. Помилка завантаження.</string>
     <string name="save_failed_unsupported">Формат цього завантаження не можна зберегти як файл.</string>
     <string name="save_failed_incomplete">Завантаження ще не завершено.</string>
     <string name="save_failed_folder">Папка для збереження більше недоступна. Виберіть її знову в «Налаштуваннях Reseam».</string>

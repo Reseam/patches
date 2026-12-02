@@ -7,7 +7,7 @@
     <string name="settings_entry">Entri setelan Reseam</string>
     <string name="settings_entry_description">Menambahkan Setelan Reseam ke setelan YouTube Music.</string>
     <string name="save_to_device">Simpan ke perangkat</string>
-    <string name="save_to_device_description">Menyimpan lagu dan playlist yang didownload sebagai file audio di folder pilihan Anda.</string>
+    <string name="save_to_device_description">Menyimpan lagu, album, dan playlist sebagai file audio di folder pilihan Anda.</string>
     <string name="unlock_downloads">Buka download</string>
     <string name="unlock_downloads_description">Mendownload lagu, album, dan playlist tanpa Premium.</string>
     <string name="download_format">Format unduhan</string>
