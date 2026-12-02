@@ -29,9 +29,11 @@ private enum class Quality(val value: Long, val label: String) {
 
 @Export
 fun requested(command: ByteArray) {
-    val action = Proto.bytes(command, GET_DOWNLOAD_ACTION) ?: return
-    Proto.string(action, 1)?.let { requestedVideoId = it }
+    requestedVideo(command)?.let { requestedVideoId = it }
 }
+
+/** The video a download command asks the server about. */
+internal fun requestedVideo(command: ByteArray): String? = Proto.bytes(command, GET_DOWNLOAD_ACTION)?.let { Proto.string(it, 1) }
 
 internal fun replaceUpsell(response: ByteArray): ByteArray? {
     val command = Proto.bytes(response, RESPONSE_COMMAND)

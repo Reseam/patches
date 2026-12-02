@@ -9,6 +9,7 @@ object Endpoints {
     const val BROWSE_ID = 2
     const val WATCH = 48687757
     const val WATCH_VIDEO_ID = 1
+    const val WATCH_PLAYLIST_ID = 2
     const val WATCH_PARAMS = 9
     const val REEL_WATCH = 139608561
 }

@@ -9,7 +9,7 @@ import app.reseam.youtube.core.Endpoints
 import app.reseam.youtube.core.Proto
 import java.lang.ref.WeakReference
 
-/** Runs navigation commands through the app's command router, as a tap inside YouTube does. */
+/** Runs commands through the app's command router, as a tap inside YouTube does. */
 object Commands {
     @Volatile private var router = WeakReference<Any>(null)
 
@@ -33,13 +33,16 @@ object Commands {
                 .message(Endpoints.BROWSE, Proto.Writer().string(Endpoints.BROWSE_ID, channelId))
         )
 
-    private fun route(endpoint: Proto.Writer): Boolean {
+    /** Runs a command. Call on the main thread. */
+    fun route(endpoint: Proto.Writer): Boolean = route(endpoint.toByteArray())
+
+    fun route(endpoint: ByteArray): Boolean {
         val current = router.get() ?: return false
         return try {
-            dispatch(current, endpoint.toByteArray())
+            dispatch(current, endpoint)
             true
         } catch (e: RuntimeException) {
-            Logger.error(e) { "Could not route a navigation command" }
+            Logger.error(e) { "Could not route a command" }
             false
         }
     }

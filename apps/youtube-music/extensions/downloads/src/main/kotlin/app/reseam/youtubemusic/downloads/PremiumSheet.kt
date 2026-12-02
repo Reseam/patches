@@ -10,13 +10,14 @@ import app.reseam.bundle.identifier
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.Proto
 import app.reseam.youtube.core.bytes
+import app.reseam.youtube.core.contains
 import java.lang.ref.WeakReference
 
 private const val ENDPOINT_TAG = "com.google.android.libraries.youtube.innertube.endpoint.tag"
 private const val SENDER_VIEW = "com.google.android.libraries.youtube.rendering.elements.sender_view"
 
 // Some accounts' Download opens a Premium sheet that names no song.
-private val PREMIUM_SHEET = "premium_upsell".toByteArray()
+internal val PREMIUM_SHEET = "premium_upsell".toByteArray()
 
 // A command that opens a menu, and one that wraps an element's command: a sheet to show, or a list the app runs
 // one by one.
@@ -28,10 +29,10 @@ private const val MENU_ITEMS = 1
 private const val ITEM_COMMAND = 3
 private const val QUEUE_ADD_ENDPOINT = 163162354
 private const val QUEUE_TARGET = 1
-private const val TARGET_VIDEO_ID = 1
-private const val TARGET_PLAYLIST_ID = 2
+internal const val TARGET_VIDEO_ID = 1
+internal const val TARGET_PLAYLIST_ID = 2
 
-private val QUEUE_ADD_TAG = Proto.Writer().bytes(QUEUE_ADD_ENDPOINT, ByteArray(0)).toByteArray().dropLast(1).toByteArray()
+internal val QUEUE_ADD_TAG = fieldTag(QUEUE_ADD_ENDPOINT)
 
 // A playlist's or album's ID behind its length byte. A page also names its mix, RDAMPL and the ID, which is another list.
 private val PLAYLIST_ID = Regex("[\\x0b-\\x40](?=((?:PL|OLAK5uy_|RDCLAK5uy_)[\\w-]+))")
@@ -90,7 +91,7 @@ private fun holdsOtherCommands(command: ByteArray): Boolean {
 }
 
 // The menu's Play next and Add to queue name the song, playlist or album the menu is about.
-private fun queueTarget(menu: ByteArray): ByteArray? =
+internal fun queueTarget(menu: ByteArray): ByteArray? =
     Proto.fields(menu)
         .filter { it.number == MENU_ITEMS }
         .mapNotNull { it.bytes }
@@ -113,5 +114,4 @@ private fun View.isInside(id: String): Boolean {
     return generateSequence(this) { it.parent as? View }.any { it.id == parentId }
 }
 
-private fun ByteArray.contains(part: ByteArray): Boolean =
-    (0..size - part.size).any { start -> part.indices.all { this[start + it] == part[it] } }
+internal fun fieldTag(number: Int): ByteArray = Proto.Writer().bytes(number, ByteArray(0)).toByteArray().dropLast(1).toByteArray()

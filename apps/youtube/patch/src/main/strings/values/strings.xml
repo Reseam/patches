@@ -41,7 +41,7 @@
     <string name="restore_cast_queue">Restore Cast Play/Queue dialog</string>
     <string name="restore_cast_queue_description">Asks whether to play or queue a video while casting, and keeps the Cast session.</string>
     <string name="save_to_device">Save to device</string>
-    <string name="save_to_device_description">Saves downloaded videos as video files in a folder you choose.</string>
+    <string name="save_to_device_description">Saves videos and playlists as video files in a folder you choose.</string>
     <string name="search_inside_channels">Search inside channels</string>
     <string name="search_inside_channels_description">Searches made on a channel page show only that channel\'s videos.</string>
     <string name="seekbar">Seekbar</string>

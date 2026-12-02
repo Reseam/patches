@@ -10,7 +10,7 @@ import android.util.Base64
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.Proto
 
-private const val OFFLINE_UPSELL_ENDPOINT = 133724106
+internal const val OFFLINE_UPSELL_ENDPOINT = 133724106
 private const val ENDPOINT_PARAMS = 1
 private const val PARAMS_VIDEO_ID = 4
 private const val PARAMS_COLLECTION = 5

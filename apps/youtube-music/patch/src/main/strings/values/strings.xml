@@ -7,7 +7,7 @@
     <string name="settings_entry">Reseam settings entry</string>
     <string name="settings_entry_description">Adds Reseam Settings to YouTube Music\'s settings.</string>
     <string name="save_to_device">Save to device</string>
-    <string name="save_to_device_description">Saves downloaded songs and playlists as audio files in a folder you choose.</string>
+    <string name="save_to_device_description">Saves songs, albums and playlists as audio files in a folder you choose.</string>
     <string name="unlock_downloads">Unlock downloads</string>
     <string name="unlock_downloads_description">Downloads songs, albums and playlists without Premium.</string>
     <string name="download_format">Download format</string>

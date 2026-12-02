@@ -22,32 +22,48 @@ import java.io.FileNotFoundException
 import java.io.IOException
 import java.util.concurrent.Executors
 
-internal sealed class SaveTarget(val label: String) {
-    class Video(val videoId: String) : SaveTarget(videoId)
+internal sealed interface SaveTarget {
+    val id: String
 
-    class Playlist(val playlistId: String) : SaveTarget(playlistId)
+    data class Video(override val id: String) : SaveTarget
+
+    data class Playlist(override val id: String) : SaveTarget
 }
+
+/** How a save ended, with the [message] that tells the user. */
+internal class SaveResult(val saved: Boolean, val message: String)
 
 private val executor = Executors.newSingleThreadExecutor { Thread(it, "reseam-save-to-device") }
 private val UNSAFE_NAME = Regex("""[\\/:*?"<>|\p{Cntrl}]""")
 private const val MAX_NAME = 120
 
-/** Saves on one background thread, in the order asked, into the save folder [tree]. */
-internal fun enqueue(context: Context, tree: Uri, target: SaveTarget) {
+/** Runs [work] on one background thread, after the work given before. */
+internal fun runInOrder(work: () -> Unit) = executor.execute {
+    // An exception leaving an executor thread would end the app's process.
+    try {
+        work()
+    } catch (exception: Exception) {
+        Logger.error(exception) { "Could not read the offline library" }
+    }
+}
+
+/** Saves into the save folder [tree], in the order asked. */
+internal fun enqueue(context: Context, tree: Uri, target: SaveTarget, onFinished: (SaveResult) -> Unit = {}) {
     val notifications = saveNotifications(context)
     executor.execute {
-        // An exception leaving an executor thread would end the app's process.
         val id = notifications.newId()
-        try {
-            val store = OfflineStore(context)
-            when (target) {
-                is SaveTarget.Video -> saveVideo(context, store, notifications, id, tree, target.videoId)
-                is SaveTarget.Playlist -> savePlaylist(context, store, notifications, id, tree, target.playlistId)
+        val result =
+            try {
+                val store = OfflineStore(context)
+                when (target) {
+                    is SaveTarget.Video -> saveVideo(context, store, notifications, id, tree, target.id)
+                    is SaveTarget.Playlist -> savePlaylist(context, store, notifications, id, tree, target)
+                }
+            } catch (exception: Exception) {
+                Logger.error(exception) { "Could not read the offline library" }
+                notifications.saveFailed(id, target.id, null)
             }
-        } catch (exception: Exception) {
-            Logger.error(exception) { "Could not read the offline library" }
-            notifications.saveFailed(id, target.label, null)
-        }
+        onFinished(result)
     }
 }
 
@@ -58,10 +74,13 @@ private fun saveVideo(
     id: Int,
     tree: Uri,
     videoId: String,
-) {
+): SaveResult {
     val video = store.video(videoId) ?: return notifications.saveFailed(id, videoId, SaveToDeviceStrings.saveFailedIncomplete)
-    val document = save(context, store, notifications, id, video, tree.root(), null) ?: return
+    val document =
+        save(context, store, notifications, id, video, tree.root(), null)
+            ?: return SaveResult(saved = false, SaveToDeviceStrings.saveFailed(video.title))
     notifications.saved(id, video.title, document, context.contentResolver.getType(document))
+    return SaveResult(saved = true, SaveToDeviceStrings.saved(video.title))
 }
 
 private fun savePlaylist(
@@ -70,28 +89,35 @@ private fun savePlaylist(
     notifications: ProgressNotifications,
     id: Int,
     tree: Uri,
-    playlistId: String,
-) {
-    val playlist = store.playlist(playlistId)
-    if (playlist == null || playlist.videos.isEmpty()) {
-        notifications.saveFailed(id, playlistId, SaveToDeviceStrings.saveFailedIncomplete)
-        return
-    }
+    target: SaveTarget.Playlist,
+): SaveResult {
+    val pending = PendingSaves(context)
+    val playlist = store.playlist(target.id)
+    if (playlist == null || playlist.videos.isEmpty())
+        return notifications.saveFailed(id, target.id, SaveToDeviceStrings.saveFailedIncomplete)
     val folder =
         try {
             context.contentResolver.childFolder(tree, tree.root(), fileName(playlist.title))
         } catch (exception: Exception) {
             Logger.error(exception) { "Could not create the folder for ${playlist.title}" }
-            notifications.saveFailed(id, playlist.title, SaveToDeviceStrings.saveFailedFolder)
-            return
+            return notifications.saveFailed(id, playlist.title, SaveToDeviceStrings.saveFailedFolder)
         }
     val total = playlist.videos.size
     var saved = 0
     playlist.videos.forEachIndexed { index, video ->
         notifications.progress(id, playlist.title, SaveToDeviceStrings.savingProgress(index + 1, total), index.toFloat() / total)
-        if (save(context, store, notifications, notifications.newId(), video, folder, index + 1 to total) != null) saved++
+        val isSaved =
+            pending.hasSavedSong(target, video.videoId) ||
+                save(context, store, notifications, notifications.newId(), video, folder, index + 1 to total) != null
+        if (isSaved) {
+            saved++
+            pending.addSavedSong(target, video.videoId)
+        }
     }
     notifications.savedFolder(id, SaveToDeviceStrings.savedCount(saved), folder)
+    val message =
+        if (saved == playlist.size) SaveToDeviceStrings.saved(playlist.title) else SaveToDeviceStrings.savedCount(saved)
+    return SaveResult(saved = saved == total, message)
 }
 
 /** The saved document, or null after posting why it failed. */
@@ -105,6 +131,7 @@ private fun save(
     track: Pair<Int, Int>?,
 ): Uri? {
     val resolver = context.contentResolver
+    val pending = PendingSaves(context)
     var document: Uri? = null
     var streams = emptyList<CachedStream>()
     try {
@@ -120,6 +147,7 @@ private fun save(
             DocumentsContract.createDocument(resolver, parent, container.mimeType(audioOnly), "$name.${container.extension(audioOnly)}")
                 ?: throw FileNotFoundException("The save folder refused a new file")
         document = created
+        pending.addFile(created)
         val onProgress: (Float) -> Unit = { fraction ->
             if (track == null) notifications.progress(id, video.title, SaveToDeviceStrings.saving(video.title), fraction)
         }
@@ -132,15 +160,21 @@ private fun save(
                 Container.MP3 -> writeMp3(streams.single(), stream, tags(), onProgress)
             }
         }
+        pending.removeFile(created)
         return created
     } catch (exception: Exception) {
         Logger.error(exception) { "Could not save ${video.videoId}" }
-        document?.let { runCatching { DocumentsContract.deleteDocument(resolver, it) } }
+        document?.let { deleteUnfinished(context, pending, it) }
         notifications.saveFailed(id, video.title, reason(exception))
         return null
     } finally {
         streams.forEach(CachedStream::close)
     }
+}
+
+internal fun deleteUnfinished(context: Context, pending: PendingSaves, file: Uri) {
+    runCatching { DocumentsContract.deleteDocument(context.contentResolver, file) }
+    pending.removeFile(file)
 }
 
 private fun reason(exception: Exception): String? =
@@ -209,5 +243,8 @@ private fun ProgressNotifications.savedFolder(id: Int, text: String, folder: Uri
         SaveToDeviceStrings.open,
     )
 
-private fun ProgressNotifications.saveFailed(id: Int, title: String, reason: String?) =
-    failed(id, SaveToDeviceStrings.saveFailed(title), reason)
+private fun ProgressNotifications.saveFailed(id: Int, title: String, reason: String?): SaveResult {
+    val message = SaveToDeviceStrings.saveFailed(title)
+    failed(id, message, reason)
+    return SaveResult(saved = false, message)
+}

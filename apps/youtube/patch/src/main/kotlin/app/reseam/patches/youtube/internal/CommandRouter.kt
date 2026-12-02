@@ -36,7 +36,7 @@ private val intentResolver = klass("intentResolver") {
     strings("com.google.android.apps.wellbeing.VIEW_APP_USAGE")
 }
 
-private val intentResolverConstructor = intentResolver.methods("intentResolverConstructor") {
+internal val intentResolverConstructor = intentResolver.methods("intentResolverConstructor") {
     flags(AccessFlags.CONSTRUCTOR)
 }.single { true }
 

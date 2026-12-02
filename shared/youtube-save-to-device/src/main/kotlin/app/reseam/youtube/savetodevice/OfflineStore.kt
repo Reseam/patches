@@ -58,7 +58,8 @@ internal class SavedVideo(
     val streams: List<SavedStream>,
 )
 
-internal class SavedPlaylist(val title: String, val videos: List<SavedVideo>)
+/** A playlist's downloaded [videos], of the [size] it has. */
+internal class SavedPlaylist(val title: String, val videos: List<SavedVideo>, val size: Int)
 
 // A signed-in account's library: its name, and the folder its streams are in.
 private class Account(val identity: String, val streamFolder: String)
@@ -85,12 +86,38 @@ internal class OfflineStore(private val context: Context) {
                 else null
             }
 
-    // Menus ask these while they open, so they read only the stream rows.
-    fun isSaved(videoId: String): Boolean =
-        accounts.any { account -> read(account) { it.exists(SAVED_VIDEO, videoId) } == true }
+    /** Whether a video, or any video of a playlist, is stored. Menus ask while they open, so this reads only the stream rows. */
+    fun isSaved(target: SaveTarget): Boolean =
+        when (target) {
+            is SaveTarget.Video -> inAnyAccount { it.exists(SAVED_VIDEO, target.id) }
+            is SaveTarget.Playlist -> inAnyAccount { it.exists(SAVED_PLAYLIST_VIDEO, target.id) }
+        }
 
-    fun isPlaylistSaved(playlistId: String): Boolean =
-        accounts.any { account -> read(account) { it.exists(SAVED_PLAYLIST_VIDEO, playlistId) } == true }
+    /** Whether the library has [target], stored or still downloading. */
+    operator fun contains(target: SaveTarget): Boolean =
+        when (target) {
+            is SaveTarget.Video -> inAnyAccount { it.exists(VIDEO, target.id) }
+            is SaveTarget.Playlist -> inAnyAccount { it.exists(PLAYLIST, target.id) }
+        }
+
+    /** Whether a video, or every video of a playlist that has not [failed], is stored. */
+    fun isDownloaded(target: SaveTarget, failed: (String) -> Boolean): Boolean =
+        when (target) {
+            is SaveTarget.Video -> isSaved(target)
+            is SaveTarget.Playlist ->
+                inAnyAccount { database ->
+                    val videos = playlistVideos(database, target.id)
+                    videos.isNotEmpty() && videos.all { database.exists(SAVED_VIDEO, it) || failed(it) }
+                }
+        }
+
+    private fun inAnyAccount(query: (SQLiteDatabase) -> Boolean): Boolean =
+        accounts.any { read(it, query) == true }
+
+    private fun playlistVideos(database: SQLiteDatabase, playlistId: String): List<String> =
+        database
+            .rawQuery("SELECT video_id FROM playlist_video WHERE playlist_id = ? ORDER BY index_in_playlist", arrayOf(playlistId))
+            .use { rows -> buildList { while (rows.moveToNext()) add(rows.getString(0)) } }
 
     fun video(videoId: String): SavedVideo? =
         accounts.firstNotNullOfOrNull { account -> read(account) { video(it, videoId, account) } }
@@ -101,15 +128,9 @@ internal class OfflineStore(private val context: Context) {
                 val record =
                     database.blob("SELECT offline_playlist_data_proto FROM playlistsV13 WHERE id = ?", playlistId)
                         ?: return@read null
-                val videos =
-                    database
-                        .rawQuery(
-                            "SELECT video_id FROM playlist_video WHERE playlist_id = ? ORDER BY index_in_playlist",
-                            arrayOf(playlistId),
-                        )
-                        .use { rows -> buildList { while (rows.moveToNext()) add(rows.getString(0)) } }
-                        .mapNotNull { video(database, it, account) }
-                SavedPlaylist(Proto.string(record, PLAYLIST_TITLE) ?: playlistId, videos)
+                val videos = playlistVideos(database, playlistId)
+                val saved = videos.mapNotNull { video(database, it, account) }
+                SavedPlaylist(Proto.string(record, PLAYLIST_TITLE) ?: playlistId, saved, videos.size)
             }
         }
 
@@ -195,6 +216,8 @@ internal class OfflineStore(private val context: Context) {
 
 private const val COMPLETE_STREAMS =
     "SELECT video_id FROM streams GROUP BY video_id HAVING MIN(bytes_total > 0 AND bytes_transferred >= bytes_total) = 1"
+private const val VIDEO = "SELECT 1 FROM videosV2 WHERE id = ? AND deleted = 0 LIMIT 1"
+private const val PLAYLIST = "SELECT 1 FROM playlistsV13 WHERE id = ? LIMIT 1"
 private const val SAVED_VIDEO =
     "SELECT 1 FROM videosV2 WHERE id = ? AND deleted = 0 AND id IN ($COMPLETE_STREAMS) LIMIT 1"
 private const val SAVED_PLAYLIST_VIDEO =

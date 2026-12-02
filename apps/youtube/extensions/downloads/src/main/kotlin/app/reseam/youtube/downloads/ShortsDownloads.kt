@@ -7,6 +7,7 @@ package app.reseam.youtube.downloads
 
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.Proto
+import app.reseam.youtube.core.contains
 import app.reseam.youtube.settings.DownloadSettings
 import app.reseam.youtube.settings.YouTubeStrings
 import app.reseam.youtube.video.VideoInformation
@@ -156,6 +157,3 @@ private fun offlineCommand(videoId: String, offlineability: ByteArray): ByteArra
             .bytes(ENDPOINT_OFFLINEABILITY, offlineability)
     return Proto.Writer().message(OFFLINE_VIDEO_ENDPOINT, endpoint).toByteArray()
 }
-
-private fun ByteArray.contains(part: ByteArray): Boolean =
-    (0..size - part.size).any { start -> part.indices.all { this[start + it] == part[it] } }

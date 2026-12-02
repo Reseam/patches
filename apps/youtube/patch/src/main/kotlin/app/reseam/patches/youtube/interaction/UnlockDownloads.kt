@@ -45,7 +45,7 @@ private val downloadActionResponse = method("download action response handler") 
     param(0, downloadActionCommand.parameterTypes[1])
 }
 
-private val downloadActionRequest = method("download action request") {
+internal val downloadActionRequest = method("download action request") {
     inClass(downloadActionResolver)
     params(downloadActionCommand.parameterTypes[0], "java.util.Map")
 }

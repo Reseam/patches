@@ -83,12 +83,10 @@ val unlockDownloads = patch(YouTubeMusicPatchStrings.unlockDownloads) {
             }
             // A download item carries an upsell for free accounts; an entitled account's upsell downloads what
             // the item's tag names. A song menu's tag names no video, so a song's upsell supplies it.
-            offlineUpsellCommand.point { opcode(Opcode.IGET_OBJECT); field { type(Type.String) } }
-                .captureAs("params", Type.String)
-                .after {
-                    local(upsellVideoId).assign(OfflineUpsell.videoId(capture("params")))
-                    local(upsellPlaylistId).assign(OfflineUpsell.playlistId(capture("params")))
-                }
+            offlineUpsellParams.captureAs("params", Type.String).after {
+                local(upsellVideoId).assign(OfflineUpsell.videoId(capture("params")))
+                local(upsellPlaylistId).assign(OfflineUpsell.playlistId(capture("params")))
+            }
             offlineUpsellCommand.point { string(INTERACTION_LOGGER) }
                 .next { invokeVirtual { returns(Type.Boolean); params() } }
                 .next { resultOf(Type.Boolean) }
@@ -120,7 +118,7 @@ private val resolveCommand = method("resolve command") {
     returns(Type.Void)
 }
 
-private val command = classTarget("command") {
+internal val command = classTarget("command") {
     bytecode.findClass(resolveCommand.parameterTypes[0]) ?: error("The command class is missing")
 }
 
@@ -149,6 +147,11 @@ private val offlineUpsellRequest = klass("offline upsell request") { strings("yp
 private val offlineUpsellCommand = method("offline upsell command") {
     calls(offlineUpsellRequest.method("<init>"))
     hasParam(Type.Map)
+}
+
+internal val offlineUpsellParams = offlineUpsellCommand.point("offline upsell params") {
+    opcode(Opcode.IGET_OBJECT)
+    field { type(Type.String) }
 }
 
 private val downloader = klass("offline downloader") {

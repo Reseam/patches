@@ -135,3 +135,7 @@ fun List<Proto.Field>.number(number: Int): Long? = lastOrNull {
     it.number == number && it.wireType == Proto.WIRE_VARINT
 }
     ?.varint
+
+/** Whether [part] occurs anywhere, such as a field's tag or a text a message holds at some depth. */
+fun ByteArray.contains(part: ByteArray): Boolean =
+    (0..size - part.size).any { start -> part.indices.all { this[start + it] == part[it] } }
