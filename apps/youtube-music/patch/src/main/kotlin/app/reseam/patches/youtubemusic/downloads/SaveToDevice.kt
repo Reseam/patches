@@ -61,7 +61,7 @@ val saveToDevice = patch(YouTubeMusicPatchStrings.saveToDevice) {
 private val menuSheet = klass("menu sheet") { strings("MUSIC_MENU_BOTTOM_SHEET_FRAGMENT_TAG") }
 
 // Builds the items a menu sheet shows from the menu renderer, for the object the menu is about.
-private val menuItems = method("menu items") {
+internal val menuItems = method("menu items") {
     inClass(menuSheet)
     returns(Type.List)
     paramCount(2)
