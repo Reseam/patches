@@ -3,9 +3,9 @@
 
 package app.reseam.patches.instagram.links
 
-import app.reseam.instagram.links.bindings.ExternalLinks
 import app.reseam.instagram.settings.InstagramStrings
 import app.reseam.instagram.settings.LinkSettings
+import app.reseam.meta.bindings.ExternalLinks
 import app.reseam.patch.Type
 import app.reseam.patch.dex.Opcode
 import app.reseam.patch.klass
@@ -34,7 +34,7 @@ val openLinksExternally = patch(InstagramPatchStrings.openLinksExternally) {
         gate(LinkSettings.openExternally) {
             browserLaunch.before {
                 val launcher = paramOfType(browserLaunch.owner)
-                whenTrue(ExternalLinks.open(launcher.fieldOfType(Type.Context), launcher.field(launcherUrl))) {
+                whenTrue(ExternalLinks.openUrl(launcher.fieldOfType(Type.Context), launcher.field(launcherUrl))) {
                     returnValue(staticField(launchedInExternalBrowser))
                 }
             }

@@ -7,8 +7,8 @@ package app.reseam.youtubemusic.downloads
 
 import android.content.Context
 import android.view.View
+import app.reseam.bundle.findActivity
 import app.reseam.runtime.Export
-import app.reseam.youtube.core.findActivity
 import app.reseam.youtube.savetodevice.onMenuItemClick
 import app.reseam.youtube.savetodevice.register
 import app.reseam.youtube.savetodevice.saveMenuItem

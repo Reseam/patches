@@ -4,6 +4,7 @@
 package app.reseam.patches.universal
 
 import app.reseam.patch.patch
+import app.reseam.patches.bundle.redirectInstanceCalls
 import app.reseam.universal.location.bindings.MockLocation
 
 private const val LOCATION = "android.location.Location"

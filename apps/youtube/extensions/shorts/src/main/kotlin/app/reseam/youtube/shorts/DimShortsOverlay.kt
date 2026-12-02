@@ -14,9 +14,9 @@ import android.view.ViewTreeObserver
 import android.view.Window
 import android.view.WindowInsets
 import android.view.WindowInsetsController
+import app.reseam.bundle.findActivity
 import app.reseam.bundle.identifier
 import app.reseam.runtime.Export
-import app.reseam.youtube.core.findActivity
 import app.reseam.youtube.player.ShortsPlayer
 import app.reseam.youtube.settings.ShortsSettings
 import java.util.WeakHashMap
