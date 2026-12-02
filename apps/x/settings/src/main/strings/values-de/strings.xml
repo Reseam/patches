@@ -122,7 +122,6 @@
     <string name="disable_ad_tracking">Werbe-Tracking deaktivieren</string>
     <string name="disable_ad_tracking_summary">Schaltet die Werbe-ID und das automatische Senden von Analysedaten ab.</string>
     <string name="feature_switch_overrides">Feature-Flags überschreiben</string>
-    <string name="feature_switch_overrides_summary">Ein Schlüssel=Wert pro Zeile, etwa x_lite_spaces_enabled=true. Ein Wert ist true, false, eine Zahl, [a, b] für eine Liste oder Text.</string>
     <string name="canonical_links">Vollständige Links öffnen</string>
     <string name="canonical_links_summary">Öffnet das Ziel eines Links, statt über t.co zu gehen.</string>
     <string name="custom_url_handling">Mirror-Links in der App öffnen</string>

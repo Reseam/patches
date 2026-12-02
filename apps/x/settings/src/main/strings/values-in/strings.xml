@@ -121,7 +121,6 @@
     <string name="disable_ad_tracking">Nonaktifkan pelacakan iklan</string>
     <string name="disable_ad_tracking_summary">Menonaktifkan ID iklan dan pelaporan analitik otomatis.</string>
     <string name="feature_switch_overrides">Penggantian feature flag</string>
-    <string name="feature_switch_overrides_summary">Satu kunci=nilai per baris, misalnya x_lite_spaces_enabled=true. Nilainya true, false, angka, [a, b] untuk daftar, atau teks.</string>
     <string name="canonical_links">Buka link lengkap</string>
     <string name="canonical_links_summary">Membuka tujuan link secara langsung, tanpa melewati t.co.</string>
     <string name="custom_url_handling">Buka link mirror di aplikasi</string>

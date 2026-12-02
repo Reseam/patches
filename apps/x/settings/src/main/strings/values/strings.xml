@@ -126,7 +126,20 @@
     <string name="disable_ad_tracking">Disable ad tracking</string>
     <string name="disable_ad_tracking_summary">Turns off the advertising ID and automatic analytics reporting.</string>
     <string name="feature_switch_overrides">Feature flag overrides</string>
-    <string name="feature_switch_overrides_summary">One key=value per line, such as x_lite_spaces_enabled=true. A value is true, false, a number, [a, b] for a list, or text.</string>
+    <string name="feature_switches">Feature flags</string>
+    <string name="feature_switches_summary">Turn X\'s feature flags on or off, or change their values.</string>
+    <string name="feature_switches_search">Search flags</string>
+    <string name="feature_switches_loading">Loading flags…</string>
+    <string name="feature_switches_changed">Changed</string>
+    <string name="feature_switches_all">All flags</string>
+    <string name="feature_switches_add">Add a flag</string>
+    <string name="feature_switch_key">Key</string>
+    <string name="feature_switch_value">Value</string>
+    <string name="feature_switch_value_format">A value is true, false, a number, [a, b] for a list, or text.</string>
+    <string name="feature_switch_save">Save</string>
+    <string name="feature_switch_reset">Reset</string>
+    <string name="feature_switch_set_by_x">Set by X</string>
+    <string name="feature_switch_changed_value"><xliff:g id="value">%1$s</xliff:g>, X uses <xliff:g id="app_value">%2$s</xliff:g></string>
     <string name="canonical_links">Open full links</string>
     <string name="canonical_links_summary">Opens a link\'s destination instead of going through t.co.</string>
     <string name="custom_url_handling">Open mirror links in the app</string>

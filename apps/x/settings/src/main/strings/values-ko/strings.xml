@@ -121,7 +121,6 @@
     <string name="disable_ad_tracking">광고 추적 사용 중지</string>
     <string name="disable_ad_tracking_summary">광고 ID와 자동 분석 보고를 끕니다.</string>
     <string name="feature_switch_overrides">기능 플래그 재정의</string>
-    <string name="feature_switch_overrides_summary">키=값을 한 줄에 하나씩 입력합니다(예: x_lite_spaces_enabled=true). 값은 true, false, 숫자, 목록용 [a, b], 또는 텍스트입니다.</string>
     <string name="canonical_links">전체 링크 열기</string>
     <string name="canonical_links_summary">t.co를 거치지 않고 링크의 목적지를 엽니다.</string>
     <string name="custom_url_handling">미러 링크를 앱에서 열기</string>

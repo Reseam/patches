@@ -122,7 +122,6 @@
     <string name="disable_ad_tracking">विज्ञापन ट्रैकिंग बंद करें</string>
     <string name="disable_ad_tracking_summary">विज्ञापन ID और अपने-आप होने वाली एनालिटिक्स रिपोर्टिंग बंद करता है।</string>
     <string name="feature_switch_overrides">फ़ीचर फ़्लैग बदलें</string>
-    <string name="feature_switch_overrides_summary">हर लाइन में एक key=value, जैसे x_lite_spaces_enabled=true। मान true, false, कोई संख्या, सूची के लिए [a, b] या टेक्स्ट हो सकता है।</string>
     <string name="canonical_links">पूरे लिंक खोलें</string>
     <string name="canonical_links_summary">t.co से होकर जाने के बजाय लिंक की असली जगह खोलता है।</string>
     <string name="custom_url_handling">मिरर लिंक ऐप में खोलें</string>

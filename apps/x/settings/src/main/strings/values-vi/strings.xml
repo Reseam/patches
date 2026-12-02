@@ -121,7 +121,6 @@
     <string name="disable_ad_tracking">Tắt theo dõi quảng cáo</string>
     <string name="disable_ad_tracking_summary">Tắt mã nhận dạng quảng cáo và tính năng tự động báo cáo số liệu phân tích.</string>
     <string name="feature_switch_overrides">Ghi đè cờ tính năng</string>
-    <string name="feature_switch_overrides_summary">Mỗi dòng một khóa=giá trị, ví dụ x_lite_spaces_enabled=true. Giá trị là true, false, một số, [a, b] cho danh sách, hoặc văn bản.</string>
     <string name="canonical_links">Mở đường liên kết đầy đủ</string>
     <string name="canonical_links_summary">Mở thẳng đích đến của đường liên kết thay vì đi qua t.co.</string>
     <string name="custom_url_handling">Mở đường liên kết bản sao trong ứng dụng</string>

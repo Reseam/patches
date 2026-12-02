@@ -121,7 +121,6 @@
     <string name="disable_ad_tracking">停用廣告追蹤</string>
     <string name="disable_ad_tracking_summary">關閉廣告 ID 和自動分析回報。</string>
     <string name="feature_switch_overrides">功能旗標覆寫</string>
-    <string name="feature_switch_overrides_summary">每行一個 key=value，例如 x_lite_spaces_enabled=true。值可以是 true、false、數字、代表清單的 [a, b]，或文字。</string>
     <string name="canonical_links">開啟完整連結</string>
     <string name="canonical_links_summary">直接開啟連結的目的地，不經過 t.co。</string>
     <string name="custom_url_handling">在應用程式中開啟鏡像連結</string>

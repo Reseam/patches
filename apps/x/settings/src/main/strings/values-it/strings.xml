@@ -122,7 +122,6 @@
     <string name="disable_ad_tracking">Disattiva il tracciamento pubblicitario</string>
     <string name="disable_ad_tracking_summary">Disattiva l’ID pubblicità e l’invio automatico delle statistiche.</string>
     <string name="feature_switch_overrides">Sostituzione dei flag delle funzioni</string>
-    <string name="feature_switch_overrides_summary">Una coppia chiave=valore per riga, per esempio x_lite_spaces_enabled=true. Un valore è true, false, un numero, [a, b] per un elenco oppure testo.</string>
     <string name="canonical_links">Apri i link completi</string>
     <string name="canonical_links_summary">Apre la destinazione di un link invece di passare da t.co.</string>
     <string name="custom_url_handling">Apri i link mirror nell’app</string>

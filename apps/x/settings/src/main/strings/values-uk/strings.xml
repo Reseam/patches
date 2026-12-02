@@ -124,7 +124,6 @@
     <string name="disable_ad_tracking">Вимкнути рекламне відстеження</string>
     <string name="disable_ad_tracking_summary">Вимикає рекламний ідентифікатор і автоматичні аналітичні звіти.</string>
     <string name="feature_switch_overrides">Перевизначення прапорців функцій</string>
-    <string name="feature_switch_overrides_summary">Один ключ=значення в рядку, наприклад x_lite_spaces_enabled=true. Значення — true, false, число, [a, b] для списку або текст.</string>
     <string name="canonical_links">Відкривати повні посилання</string>
     <string name="canonical_links_summary">Відкриває кінцеву адресу посилання без переходу через t.co.</string>
     <string name="custom_url_handling">Відкривати дзеркальні посилання в застосунку</string>

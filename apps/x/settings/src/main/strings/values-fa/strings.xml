@@ -122,7 +122,6 @@
     <string name="disable_ad_tracking">غیرفعال کردن ردیابی تبلیغاتی</string>
     <string name="disable_ad_tracking_summary">شناسهٔ تبلیغاتی و ارسال خودکار گزارش‌های تحلیلی را خاموش می‌کند.</string>
     <string name="feature_switch_overrides">بازنویسی پرچم‌های ویژگی</string>
-    <string name="feature_switch_overrides_summary">در هر خط یک key=value، مانند x_lite_spaces_enabled=true. مقدار می‌تواند true، false، یک عدد، [a, b] برای فهرست، یا متن باشد.</string>
     <string name="canonical_links">باز کردن پیوندهای کامل</string>
     <string name="canonical_links_summary">مقصد پیوند را مستقیم باز می‌کند، بدون عبور از t.co.</string>
     <string name="custom_url_handling">باز کردن پیوندهای آینه در برنامه</string>

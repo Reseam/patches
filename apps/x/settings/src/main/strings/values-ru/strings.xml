@@ -124,7 +124,6 @@
     <string name="disable_ad_tracking">Отключить рекламное отслеживание</string>
     <string name="disable_ad_tracking_summary">Отключает рекламный идентификатор и автоматическую отправку аналитики.</string>
     <string name="feature_switch_overrides">Переопределение флагов функций</string>
-    <string name="feature_switch_overrides_summary">По одной паре ключ=значение в строке, например x_lite_spaces_enabled=true. Значение — true, false, число, [a, b] для списка или текст.</string>
     <string name="canonical_links">Открывать полные ссылки</string>
     <string name="canonical_links_summary">Открывает адрес назначения ссылки, а не переход через t.co.</string>
     <string name="custom_url_handling">Открывать ссылки-зеркала в приложении</string>

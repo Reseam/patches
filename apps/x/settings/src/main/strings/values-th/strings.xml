@@ -121,7 +121,6 @@
     <string name="disable_ad_tracking">ปิดการติดตามโฆษณา</string>
     <string name="disable_ad_tracking_summary">ปิดรหัสโฆษณาและการรายงานข้อมูลวิเคราะห์อัตโนมัติ</string>
     <string name="feature_switch_overrides">การแทนที่แฟล็กฟีเจอร์</string>
-    <string name="feature_switch_overrides_summary">หนึ่ง key=value ต่อบรรทัด เช่น x_lite_spaces_enabled=true ค่าเป็น true, false, ตัวเลข, [a, b] สำหรับรายการ หรือข้อความ</string>
     <string name="canonical_links">เปิดลิงก์เต็ม</string>
     <string name="canonical_links_summary">เปิดปลายทางของลิงก์โดยไม่ผ่าน t.co</string>
     <string name="custom_url_handling">เปิดลิงก์มิเรอร์ในแอป</string>

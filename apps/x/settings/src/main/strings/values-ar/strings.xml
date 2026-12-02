@@ -123,7 +123,6 @@
     <string name="disable_ad_tracking">تعطيل تتبع الإعلانات</string>
     <string name="disable_ad_tracking_summary">يوقف المعرّف الإعلاني والإرسال التلقائي لبيانات التحليلات.</string>
     <string name="feature_switch_overrides">تجاوزات علامات الميزات</string>
-    <string name="feature_switch_overrides_summary">زوج key=value واحد في كل سطر، مثل x_lite_spaces_enabled=true. القيمة تكون true أو false أو رقمًا أو [a, b] للقائمة أو نصًا.</string>
     <string name="canonical_links">فتح الروابط الكاملة</string>
     <string name="canonical_links_summary">يفتح وجهة الرابط مباشرة دون المرور عبر t.co.</string>
     <string name="custom_url_handling">فتح الروابط البديلة في التطبيق</string>

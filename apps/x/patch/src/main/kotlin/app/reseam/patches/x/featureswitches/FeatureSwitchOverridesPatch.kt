@@ -12,11 +12,14 @@ import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.settings.ChoiceSetting
 import app.reseam.patch.settings.ToggleSetting
+import app.reseam.patch.settings.onAction
 import app.reseam.patch.settings.section
+import app.reseam.patch.settings.stored
 import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
+import app.reseam.x.featureswitches.bindings.FeatureSwitchList
 import app.reseam.x.featureswitches.bindings.FeatureSwitchOverrides
 import app.reseam.x.settings.XSettings
 import app.reseam.x.settings.XStrings
@@ -27,7 +30,7 @@ val featureSwitchOverrides = patch {
     execute {
         // Every typed getter funnels through this one lookup.
         featureSwitchValue.before {
-            val override = FeatureSwitchOverrides.lookup(param(0))
+            val override = FeatureSwitchOverrides.lookup(thisObject, param(0))
             whenNotNull(override) { returnValue(override) }
         }
     }
@@ -37,10 +40,16 @@ val userFeatureSwitches = patch(XPatchStrings.userFeatureSwitches) {
     description(XPatchStrings.userFeatureSwitchesDescription)
     compatibleWith(X)
     dependsOn(featureSwitchOverrides)
-    settings(xSettings, section(XSettingsPages.Advanced, XStrings.sectionAdvanced, XSettings.featureSwitchOverrides))
+    settings(
+        xSettings,
+        section(XSettingsPages.Advanced, XStrings.sectionAdvanced, XSettings.featureSwitches),
+        stored(XSettings.featureSwitchOverrides),
+    )
 
     execute {
+        files.write(FEATURE_SWITCH_CATALOG, featureSwitchCatalog().encodeToByteArray())
         appEntry { FeatureSwitchOverrides.applyUserOverrides() }
+        onAction(XSettings.featureSwitches) { FeatureSwitchList.open(activity) }
     }
 }
 

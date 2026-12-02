@@ -124,7 +124,6 @@
     <string name="disable_ad_tracking">Wyłącz śledzenie reklamowe</string>
     <string name="disable_ad_tracking_summary">Wyłącza identyfikator reklamowy i automatyczne raporty analityczne.</string>
     <string name="feature_switch_overrides">Nadpisywanie flag funkcji</string>
-    <string name="feature_switch_overrides_summary">Jeden klucz=wartość w wierszu, np. x_lite_spaces_enabled=true. Wartość to true, false, liczba, [a, b] dla listy lub tekst.</string>
     <string name="canonical_links">Otwieraj pełne linki</string>
     <string name="canonical_links_summary">Otwiera docelowy adres linku bez przechodzenia przez t.co.</string>
     <string name="custom_url_handling">Otwieraj linki lustrzane w aplikacji</string>

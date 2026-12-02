@@ -121,7 +121,6 @@
     <string name="disable_ad_tracking">停用广告跟踪</string>
     <string name="disable_ad_tracking_summary">关闭广告 ID 和自动分析报告。</string>
     <string name="feature_switch_overrides">功能开关覆盖</string>
-    <string name="feature_switch_overrides_summary">每行一个 key=value，例如 x_lite_spaces_enabled=true。值可以是 true、false、数字、表示列表的 [a, b]，或文本。</string>
     <string name="canonical_links">打开完整链接</string>
     <string name="canonical_links_summary">直接打开链接的目标地址，不经过 t.co。</string>
     <string name="custom_url_handling">在应用中打开镜像链接</string>

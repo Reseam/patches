@@ -122,7 +122,6 @@
     <string name="disable_ad_tracking">اشتہاری ٹریکنگ غیر فعال کریں</string>
     <string name="disable_ad_tracking_summary">اشتہاری ID اور خودکار تجزیاتی رپورٹنگ بند کرتا ہے۔</string>
     <string name="feature_switch_overrides">فیچر فلیگ اوور رائیڈز</string>
-    <string name="feature_switch_overrides_summary">ہر لائن میں ایک key=value، جیسے x_lite_spaces_enabled=true۔ ویلیو true، false، کوئی نمبر، فہرست کے لیے [a, b]، یا متن ہو سکتی ہے۔</string>
     <string name="canonical_links">مکمل لنکس کھولیں</string>
     <string name="canonical_links_summary">t.co سے گزرنے کے بجائے سیدھا لنک کی منزل کھولتا ہے۔</string>
     <string name="custom_url_handling">مرر لنکس ایپ میں کھولیں</string>

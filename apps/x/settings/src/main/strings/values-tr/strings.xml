@@ -122,7 +122,6 @@
     <string name="disable_ad_tracking">Reklam izlemeyi kapat</string>
     <string name="disable_ad_tracking_summary">Reklam kimliğini ve otomatik analiz raporlamasını kapatır.</string>
     <string name="feature_switch_overrides">Özellik bayrağı geçersiz kılmaları</string>
-    <string name="feature_switch_overrides_summary">Her satıra bir anahtar=değer, örneğin x_lite_spaces_enabled=true. Değer true, false, bir sayı, liste için [a, b] veya metin olabilir.</string>
     <string name="canonical_links">Tam bağlantıları aç</string>
     <string name="canonical_links_summary">t.co üzerinden geçmek yerine bağlantının hedefini açar.</string>
     <string name="custom_url_handling">Yansı bağlantılarını uygulamada aç</string>

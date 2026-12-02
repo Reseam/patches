@@ -121,7 +121,6 @@
     <string name="disable_ad_tracking">広告トラッキングを無効にする</string>
     <string name="disable_ad_tracking_summary">広告 ID とアナリティクスの自動送信をオフにします。</string>
     <string name="feature_switch_overrides">機能フラグの上書き</string>
-    <string name="feature_switch_overrides_summary">x_lite_spaces_enabled=true のような key=value を 1 行に 1 つ入力します。値は true、false、数値、リストの [a, b]、またはテキストです。</string>
     <string name="canonical_links">完全なリンクを開く</string>
     <string name="canonical_links_summary">t.co を経由せず、リンク先を直接開きます。</string>
     <string name="custom_url_handling">ミラーリンクをアプリで開く</string>

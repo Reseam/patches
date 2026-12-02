@@ -122,7 +122,6 @@
     <string name="disable_ad_tracking">Desactivar rastreo publicitario</string>
     <string name="disable_ad_tracking_summary">Desactiva el ID de publicidad y el envío automático de analíticas.</string>
     <string name="feature_switch_overrides">Cambiar indicadores de funciones</string>
-    <string name="feature_switch_overrides_summary">Un clave=valor por línea, como x_lite_spaces_enabled=true. El valor es true, false, un número, [a, b] para una lista o texto.</string>
     <string name="canonical_links">Abrir enlaces completos</string>
     <string name="canonical_links_summary">Abre el destino de un enlace en lugar de pasar por t.co.</string>
     <string name="custom_url_handling">Abrir enlaces espejo en la app</string>

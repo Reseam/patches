@@ -11,10 +11,13 @@ import app.reseam.runtime.ChoiceValue
 import app.reseam.runtime.Export
 import app.reseam.runtime.ToggleValue
 import app.reseam.x.settings.XSettings
+import com.x.featureswitches.FeatureSwitchesRepository
 import java.util.concurrent.ConcurrentHashMap
 
 private val overrides = ConcurrentHashMap<String, () -> Any?>()
 @Volatile private var userOverrides = emptyMap<String, Any>()
+@Volatile private var lastRepository: FeatureSwitchesRepository? = null
+@Volatile private var readingAppValues: Thread? = null
 
 /** Forces the switch [key] to [value], written as in the user overrides, while the toggle is on. */
 @Export
@@ -43,7 +46,26 @@ fun applyUserOverrides() {
 
 /** Null keeps the app's own value. The user's overrides win over the ones patches set. */
 @Export
-fun lookup(key: String): Any? = userOverrides[key] ?: overrides[key]?.invoke()
+fun lookup(repository: FeatureSwitchesRepository, key: String): Any? {
+    // X keeps a repository per account, so the flag list reads the one X used last.
+    lastRepository = repository
+    if (readingAppValues === Thread.currentThread()) return null
+    return userOverrides[key] ?: overrides[key]?.invoke()
+}
+
+/** The switches X's server sent, with X's own values. */
+internal fun appValues(): Map<String, Any?> {
+    val repository = lastRepository ?: return emptyMap()
+    readingAppValues = Thread.currentThread()
+    try {
+        return repository.featureSwitches
+    } finally {
+        readingAppValues = null
+    }
+}
+
+/** The value a patch forces [key] to right now, if any. */
+internal fun forcedValue(key: String): Any? = overrides[key]?.invoke()
 
 private fun typed(value: String): Any = when {
     value.equals("true", ignoreCase = true) -> true

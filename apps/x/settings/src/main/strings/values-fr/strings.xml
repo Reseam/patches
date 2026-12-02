@@ -122,7 +122,6 @@
     <string name="disable_ad_tracking">Désactiver le suivi publicitaire</string>
     <string name="disable_ad_tracking_summary">Désactive l’identifiant publicitaire et l’envoi automatique de statistiques.</string>
     <string name="feature_switch_overrides">Remplacement des indicateurs de fonctionnalités</string>
-    <string name="feature_switch_overrides_summary">Une paire clé=valeur par ligne, par exemple x_lite_spaces_enabled=true. Une valeur est true, false, un nombre, [a, b] pour une liste, ou du texte.</string>
     <string name="canonical_links">Ouvrir les liens complets</string>
     <string name="canonical_links_summary">Ouvre la destination d’un lien au lieu de passer par t.co.</string>
     <string name="custom_url_handling">Ouvrir les liens miroirs dans l’application</string>
