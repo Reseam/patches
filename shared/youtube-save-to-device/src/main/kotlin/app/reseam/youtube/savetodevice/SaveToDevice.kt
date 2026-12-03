@@ -82,10 +82,11 @@ fun onDownloadStatus(videoId: String?, status: String?) {
     val video = SaveTarget.Video(videoId)
     when (status) {
         COMPLETE ->
-            if (video in pending) savePending(context, pending, video)
-            else if (SaveToDeviceSettings.saveNewDownloads.value) saveFolder(context)?.let { enqueue(context, it, video) }
+            if (video in pending.waiting) savePending(context, pending, video)
+            else if (video !in pending && SaveToDeviceSettings.saveNewDownloads.value)
+                saveFolder(context)?.let { enqueue(context, it, video) }
         in FAILED ->
-            if (video in pending) {
+            if (video in pending.waiting) {
                 pending.remove(video)
                 showToast(SaveToDeviceStrings.saveFailedDownload)
             }
@@ -97,7 +98,7 @@ fun onDownloadStatus(videoId: String?, status: String?) {
     runInOrder {
         val store = OfflineStore(context)
         playlists
-            .filter { it in pending && store.isDownloaded(it, pending::hasFailed) }
+            .filter { it in pending.waiting && store.isDownloaded(it, pending::hasFailed) }
             .forEach { savePending(context, pending, it) }
     }
 }
