@@ -53,8 +53,10 @@ internal class GmsCoreNames(private val vendor: String, private val newPackage: 
             if (element.tag in PERMISSION_DECLARATIONS) rewriteAttribute(element, "android:name")
             PERMISSION_ATTRIBUTES.forEach { rewriteAttribute(element, it) }
             element["android:authorities"]?.let { authorities ->
-                element["android:authorities"] = authorities.split(";").joinToString(";") { authority ->
-                    rename(authority)?.also { renamed += authority } ?: authority
+                // Messenger puts a space after one separator, which Android keeps as part of the name.
+                element["android:authorities"] = authorities.split(";").joinToString(";") { entry ->
+                    val authority = entry.trim()
+                    rename(authority)?.let { renamed += authority; entry.replace(authority, it) } ?: entry
                 }
             }
         }
