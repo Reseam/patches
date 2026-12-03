@@ -9,6 +9,7 @@ import android.content.pm.PackageInfo
 import android.content.pm.PackageManager
 import android.content.pm.Signature
 import android.content.pm.SigningInfo
+import android.os.Build
 import app.reseam.runtime.Export
 import java.security.MessageDigest
 import java.util.Collections
@@ -65,7 +66,7 @@ fun hasMultipleSigners(info: SigningInfo): Boolean =
 private fun spoofed(info: PackageInfo): PackageInfo {
     if (checkNotNull(info.packageName) { "Package info has no name" } != ownPackage()) return info
     if (info.signatures != null) info.signatures = originalSignatures.clone()
-    info.signingInfo?.let(own::add)
+    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) info.signingInfo?.let(own::add)
     return info
 }
 
