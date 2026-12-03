@@ -24,6 +24,7 @@ import app.reseam.patches.youtubemusic.core.musicActivityOnCreate
 import app.reseam.patches.youtubemusic.core.youTubeMusicSettings
 import app.reseam.patches.youtubemusic.layout.bindMenuRow
 import app.reseam.patches.youtubesavetodevice.saveNewDownloads
+import app.reseam.patches.youtubesavetodevice.useOneTransferExecutor
 import app.reseam.youtube.savetodevice.bindings.SaveToDevice
 import app.reseam.youtubemusic.downloads.bindings.SaveToDeviceMenu
 import app.reseam.youtubesavetodevice.settings.SaveToDeviceSettings
@@ -46,6 +47,7 @@ val saveToDevice = patch(YouTubeMusicPatchStrings.saveToDevice) {
 
     execute {
         saveNewDownloads()
+        useOneTransferExecutor()
         addNativeLibrary("reseam_mp3")
         SaveToDeviceMenu.itemBytes.implement { returnValue(protobufBytes(param(0).cast(menuItem.descriptor))) }
         SaveToDeviceMenu.parseItem.implement { returnValue(parseProtobuf(menuItem, "menu item", param(0))) }
