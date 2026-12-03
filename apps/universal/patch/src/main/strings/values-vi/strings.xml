@@ -22,12 +22,6 @@
     <string name="override_certificate_pinning_description">Tin cậy chứng chỉ của riêng bạn, để proxy có thể kiểm tra lưu lượng của ứng dụng.</string>
     <string name="remove_ads">Chặn quảng cáo</string>
     <string name="remove_ads_description">Ngăn ứng dụng tải quảng cáo từ các mạng quảng cáo phổ biến.</string>
-    <string name="remove_pairip">Gỡ Pairip</string>
-    <string name="remove_pairip_description">Gỡ tính năng bảo vệ tính toàn vẹn tự động của Google Play. Các bước kiểm tra phía máy chủ vẫn áp dụng.</string>
-    <string name="remove_pairip_kill_vm">Dừng máy ảo Pairip</string>
-    <string name="remove_pairip_kill_vm_description">Chỉ dành cho ứng dụng có máy ảo Pairip chỉ dùng để kiểm tra giấy phép. Làm hỏng các ứng dụng chạy mã riêng trong đó.</string>
-    <string name="remove_pairip_spoof_installer">Giả mạo kiểm tra trình cài đặt</string>
-    <string name="remove_pairip_spoof_installer_description">Khiến các bước kiểm tra trình cài đặt còn lại báo cáo là Google Play.</string>
     <string name="report_play_store_installer">Báo cáo Cửa hàng Play là trình cài đặt</string>
     <string name="report_play_store_installer_description">Khiến ứng dụng coi như mình được cài từ Google Play.</string>
     <string name="spoof_signature">Giả mạo chữ ký</string>

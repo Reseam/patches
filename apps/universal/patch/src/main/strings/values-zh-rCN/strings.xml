@@ -22,12 +22,6 @@
     <string name="override_certificate_pinning_description">信任你自己的证书，以便代理可以检查应用的流量。</string>
     <string name="remove_ads">阻止广告</string>
     <string name="remove_ads_description">阻止应用从常见广告网络加载广告。</string>
-    <string name="remove_pairip">移除 Pairip</string>
-    <string name="remove_pairip_description">移除 Google Play 的自动完整性保护。服务器端的检查仍然有效。</string>
-    <string name="remove_pairip_kill_vm">停止 Pairip 虚拟机</string>
-    <string name="remove_pairip_kill_vm_description">仅适用于 Pairip 虚拟机只用于检查许可的应用。会导致在其中运行自身代码的应用无法使用。</string>
-    <string name="remove_pairip_spoof_installer">伪装安装来源检查</string>
-    <string name="remove_pairip_spoof_installer_description">让剩余的安装来源检查报告为 Google Play。</string>
     <string name="report_play_store_installer">将 Play 商店报告为安装来源</string>
     <string name="report_play_store_installer_description">让应用认为自己是从 Google Play 安装的。</string>
     <string name="spoof_signature">伪装签名</string>

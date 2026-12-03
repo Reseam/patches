@@ -22,12 +22,6 @@
     <string name="override_certificate_pinning_description">يثق بشهاداتك الخاصة، ليتمكن خادم وكيل من فحص حركة بيانات التطبيق.</string>
     <string name="remove_ads">حظر الإعلانات</string>
     <string name="remove_ads_description">يمنع التطبيق من تحميل الإعلانات من شبكات الإعلانات الشائعة.</string>
-    <string name="remove_pairip">إزالة Pairip</string>
-    <string name="remove_pairip_description">يزيل حماية السلامة التلقائية من Google Play. تظل عمليات التحقق من جهة الخادم سارية.</string>
-    <string name="remove_pairip_kill_vm">إيقاف آلة Pairip الافتراضية</string>
-    <string name="remove_pairip_kill_vm_description">فقط للتطبيقات التي لا تفعل فيها آلة Pairip الافتراضية سوى التحقق من الترخيص. يُعطّل التطبيقات التي تشغّل فيها كودها الخاص.</string>
-    <string name="remove_pairip_spoof_installer">انتحال عمليات التحقق من المثبِّت</string>
-    <string name="remove_pairip_spoof_installer_description">يجعل عمليات التحقق المتبقية من المثبِّت تُبلغ عن Google Play.</string>
     <string name="report_play_store_installer">الإبلاغ عن متجر Play كمثبِّت</string>
     <string name="report_play_store_installer_description">يجعل التطبيق يرى نفسه مثبَّتًا من Google Play.</string>
     <string name="spoof_signature">انتحال التوقيع</string>

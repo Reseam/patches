@@ -22,12 +22,6 @@
     <string name="override_certificate_pinning_description">آپ کے اپنے سرٹیفکیٹس پر بھروسہ کرتا ہے تاکہ پراکسی ایپ کے ٹریفک کا معائنہ کر سکے۔</string>
     <string name="remove_ads">اشتہارات بلاک کریں</string>
     <string name="remove_ads_description">ایپ کو عام اشتہاری نیٹ ورکس سے اشتہارات لوڈ کرنے سے روکتا ہے۔</string>
-    <string name="remove_pairip">Pairip ہٹائیں</string>
-    <string name="remove_pairip_description">Google Play کا خودکار انٹیگریٹی تحفظ ہٹاتا ہے۔ سرور کی جانب سے ہونے والی جانچیں پھر بھی لاگو رہتی ہیں۔</string>
-    <string name="remove_pairip_kill_vm">Pairip VM روکیں</string>
-    <string name="remove_pairip_kill_vm_description">صرف ان ایپس کے لیے جن کا Pairip VM لائسنس چیک کرنے کے سوا کچھ نہیں کرتا۔ جو ایپس اس میں اپنا کوڈ چلاتی ہیں وہ خراب ہو جاتی ہیں۔</string>
-    <string name="remove_pairip_spoof_installer">انسٹالر کی جانچیں جعلی ظاہر کریں</string>
-    <string name="remove_pairip_spoof_installer_description">باقی رہ جانے والی انسٹالر کی جانچوں میں Google Play ظاہر کرتا ہے۔</string>
     <string name="report_play_store_installer">Play Store کو انسٹالر ظاہر کریں</string>
     <string name="report_play_store_installer_description">ایپ کو یہ دکھاتا ہے کہ وہ Google Play سے انسٹال ہوئی ہے۔</string>
     <string name="spoof_signature">دستخط جعلی ظاہر کریں</string>

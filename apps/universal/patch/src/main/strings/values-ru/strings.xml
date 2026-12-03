@@ -22,12 +22,6 @@
     <string name="override_certificate_pinning_description">Доверяет вашим сертификатам, чтобы прокси мог просматривать трафик приложения.</string>
     <string name="remove_ads">Блокировать рекламу</string>
     <string name="remove_ads_description">Не даёт приложению загружать рекламу из распространённых рекламных сетей.</string>
-    <string name="remove_pairip">Удалить Pairip</string>
-    <string name="remove_pairip_description">Удаляет автоматическую защиту целостности Google Play. Проверки на стороне сервера остаются.</string>
-    <string name="remove_pairip_kill_vm">Остановить ВМ Pairip</string>
-    <string name="remove_pairip_kill_vm_description">Только для приложений, в которых ВМ Pairip лишь проверяет лицензию. Ломает приложения, которые выполняют в ней свой код.</string>
-    <string name="remove_pairip_spoof_installer">Подменить проверки установщика</string>
-    <string name="remove_pairip_spoof_installer_description">Оставшиеся проверки установщика сообщают Google Play.</string>
     <string name="report_play_store_installer">Сообщать Play Маркет как установщик</string>
     <string name="report_play_store_installer_description">Приложение считает, что установлено из Google Play.</string>
     <string name="spoof_signature">Подменить подпись</string>

@@ -22,12 +22,6 @@
     <string name="override_certificate_pinning_description">เชื่อถือใบรับรองของคุณเอง เพื่อให้พร็อกซีตรวจสอบการรับส่งข้อมูลของแอปได้</string>
     <string name="remove_ads">บล็อกโฆษณา</string>
     <string name="remove_ads_description">ป้องกันไม่ให้แอปโหลดโฆษณาจากเครือข่ายโฆษณาทั่วไป</string>
-    <string name="remove_pairip">นำ Pairip ออก</string>
-    <string name="remove_pairip_description">นำการป้องกันความสมบูรณ์อัตโนมัติของ Google Play ออก การตรวจสอบฝั่งเซิร์ฟเวอร์ยังคงมีผล</string>
-    <string name="remove_pairip_kill_vm">หยุด Pairip VM</string>
-    <string name="remove_pairip_kill_vm_description">สำหรับแอปที่ Pairip VM ใช้ตรวจสอบใบอนุญาตเท่านั้น จะทำให้แอปที่รันโค้ดของตัวเองใน VM ใช้งานไม่ได้</string>
-    <string name="remove_pairip_spoof_installer">ปลอมการตรวจสอบตัวติดตั้ง</string>
-    <string name="remove_pairip_spoof_installer_description">ทำให้การตรวจสอบตัวติดตั้งที่เหลือรายงานว่าเป็น Google Play</string>
     <string name="report_play_store_installer">รายงานว่า Play Store เป็นตัวติดตั้ง</string>
     <string name="report_play_store_installer_description">ทำให้แอปเห็นว่าตัวเองติดตั้งจาก Google Play</string>
     <string name="spoof_signature">ปลอมลายเซ็น</string>

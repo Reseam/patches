@@ -22,12 +22,6 @@
     <string name="override_certificate_pinning_description">Memercayai sertifikat Anda sendiri, sehingga proxy dapat memeriksa lalu lintas aplikasi.</string>
     <string name="remove_ads">Blokir iklan</string>
     <string name="remove_ads_description">Mencegah aplikasi memuat iklan dari jaringan iklan umum.</string>
-    <string name="remove_pairip">Hapus Pairip</string>
-    <string name="remove_pairip_description">Menghapus perlindungan integritas otomatis Google Play. Pemeriksaan sisi server tetap berlaku.</string>
-    <string name="remove_pairip_kill_vm">Hentikan VM Pairip</string>
-    <string name="remove_pairip_kill_vm_description">Hanya untuk aplikasi yang VM Pairip-nya hanya memeriksa lisensi. Merusak aplikasi yang menjalankan kodenya sendiri di dalamnya.</string>
-    <string name="remove_pairip_spoof_installer">Palsukan pemeriksaan penginstal</string>
-    <string name="remove_pairip_spoof_installer_description">Membuat sisa pemeriksaan penginstal melaporkan Google Play.</string>
     <string name="report_play_store_installer">Laporkan Play Store sebagai penginstal</string>
     <string name="report_play_store_installer_description">Membuat aplikasi menganggap dirinya dipasang dari Google Play.</string>
     <string name="spoof_signature">Palsukan tanda tangan</string>

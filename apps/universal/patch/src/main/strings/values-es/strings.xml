@@ -22,12 +22,6 @@
     <string name="override_certificate_pinning_description">Confía en tus propios certificados, para que un proxy pueda inspeccionar el tráfico de la app.</string>
     <string name="remove_ads">Bloquear anuncios</string>
     <string name="remove_ads_description">Evita que la app cargue anuncios de las redes publicitarias habituales.</string>
-    <string name="remove_pairip">Quitar Pairip</string>
-    <string name="remove_pairip_description">Quita la protección de integridad automática de Google Play. Las comprobaciones del servidor se siguen aplicando.</string>
-    <string name="remove_pairip_kill_vm">Detener la VM de Pairip</string>
-    <string name="remove_pairip_kill_vm_description">Solo para apps cuya VM de Pairip no hace más que comprobar la licencia. Rompe las apps que ejecutan su propio código en ella.</string>
-    <string name="remove_pairip_spoof_installer">Falsear comprobaciones del instalador</string>
-    <string name="remove_pairip_spoof_installer_description">Hace que las comprobaciones de instalador restantes indiquen Google Play.</string>
     <string name="report_play_store_installer">Indicar Play Store como instalador</string>
     <string name="report_play_store_installer_description">Hace que la app se vea como instalada desde Google Play.</string>
     <string name="spoof_signature">Falsear firma</string>
