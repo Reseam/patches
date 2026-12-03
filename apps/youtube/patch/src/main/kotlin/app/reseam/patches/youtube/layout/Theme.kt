@@ -76,7 +76,8 @@ val theme = patch(YouTubePatchStrings.theme) {
         listOf("" to LIGHT.color, "night" to DARK.color).forEach { (qualifier, color) ->
             resources.addColor(SPLASH_COLOR, "@color/$color", qualifier)
             val selector = if (qualifier.isEmpty()) SELECTOR_DRAWABLES else "$qualifier-$SELECTOR_DRAWABLES"
-            resources.addFile("color", SPLASH_COLOR, "res/color-$selector/$SPLASH_COLOR.xml",
+            // Android 10 reads a file outside res/color/ as a drawable, which a color selector is not.
+            resources.addFile("color", SPLASH_COLOR, "res/color/$SPLASH_COLOR-$selector.xml",
                 """<selector xmlns:android="http://schemas.android.com/apk/res/android"><item android:color="@color/$color" /></selector>""".toByteArray(),
                 selector)
         }
