@@ -23,8 +23,9 @@ import app.reseam.discord.phoenix.ui.text
 import app.reseam.discord.phoenix.ui.view
 import java.text.DateFormat
 import java.text.NumberFormat
-import java.time.OffsetDateTime
+import java.text.SimpleDateFormat
 import java.util.Date
+import java.util.Locale
 import java.util.concurrent.ConcurrentHashMap
 
 // A server's sheet: its action tabs, then groups of rows, one of them holding switches.
@@ -69,7 +70,7 @@ internal object ServerDetails {
                 listOfNotNull(
                     "Owner" to "@${owner.body.username}",
                     "Created" to date(snowflakeTime(server)),
-                    "Joined" to date(OffsetDateTime.parse(member.body.joinedAt).toInstant().toEpochMilli()),
+                    "Joined" to date(isoTime(member.body.joinedAt)),
                     guild.approximateMemberCount?.let { "Members" to NumberFormat.getIntegerInstance().format(it) },
                     "Roles" to guild.roles.size.toString(),
                     "Channels" to channels.toString(),
@@ -114,3 +115,7 @@ internal object ServerDetails {
         )
     }
 }
+
+// Discord's times carry microseconds, which SimpleDateFormat would read as milliseconds.
+private fun isoTime(time: String): Long =
+    checkNotNull(SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ssXXX", Locale.ROOT).parse(time.replace(Regex("""\.\d+"""), ""))).time

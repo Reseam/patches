@@ -9,6 +9,7 @@ import android.app.NotificationManager
 import android.app.PendingIntent
 import android.content.Context
 import android.content.Intent
+import android.os.Build
 import android.os.SystemClock
 import java.util.concurrent.atomic.AtomicInteger
 
@@ -24,7 +25,8 @@ class ProgressNotifications(private val context: Context, private val channel: S
     private val progressPosted = HashMap<Int, Long>()
 
     init {
-        manager.createNotificationChannel(NotificationChannel(channel, channelName, NotificationManager.IMPORTANCE_LOW))
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O)
+            manager.createNotificationChannel(NotificationChannel(channel, channelName, NotificationManager.IMPORTANCE_LOW))
     }
 
     fun newId(): Int = nextId.incrementAndGet()
@@ -70,7 +72,9 @@ class ProgressNotifications(private val context: Context, private val channel: S
     }
 
     private fun builder(icon: Int, title: String): Notification.Builder =
-        Notification.Builder(context, channel).setSmallIcon(icon).setContentTitle(title)
+        (if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) Notification.Builder(context, channel) else @Suppress("DEPRECATION") Notification.Builder(context))
+            .setSmallIcon(icon)
+            .setContentTitle(title)
 
     private fun post(id: Int, builder: Notification.Builder) = manager.notify(id, builder.build())
 }

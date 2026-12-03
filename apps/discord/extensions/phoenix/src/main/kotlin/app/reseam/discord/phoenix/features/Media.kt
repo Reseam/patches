@@ -5,6 +5,7 @@
 
 package app.reseam.discord.phoenix.features
 
+import android.util.Base64
 import app.reseam.discord.phoenix.Messages
 import app.reseam.discord.phoenix.bridge.Gate
 import app.reseam.discord.phoenix.discord.EmbedType
@@ -18,7 +19,6 @@ import app.reseam.discord.phoenix.host.Timing
 import app.reseam.discord.phoenix.rest.ModifyUserSettingsProto
 import app.reseam.discord.phoenix.rest.Rest
 import app.reseam.runtime.Export
-import java.util.Base64
 import java.util.concurrent.ConcurrentHashMap
 
 private val ANIMATED_EMOJI = Regex("<a:(\\w+):(\\d+)>")
@@ -58,13 +58,13 @@ private const val ANIMATE_EMOJI = 14
 fun chatAnimationSwitch(gate: Gate) = gate {
     Rest.edit(ModifyUserSettingsProto) { change ->
         if (change.userSettingsProtoType != PRELOADED_SETTINGS) return@edit
-        val settings = protoFields(Base64.getDecoder().decode(change.body.settings))
+        val settings = protoFields(Base64.decode(change.body.settings, Base64.DEFAULT))
         val group = settings.singleOrNull { it.number == TEXT_AND_IMAGES } ?: return@edit
         val fields = protoFields(group.value)
         val gif = fields.lastOrNull { it.number == GIF_AUTO_PLAY } ?: return@edit
         val linked = fields.filter { it.number != ANIMATE_EMOJI } + ProtoField(ANIMATE_EMOJI, gif.type, gif.value)
         val changed = settings.map { if (it === group) ProtoField(it.number, it.type, protoMessage(linked)) else it }
-        change.body.settings = Base64.getEncoder().encodeToString(protoMessage(changed))
+        change.body.settings = Base64.encodeToString(protoMessage(changed), Base64.NO_WRAP)
     }
 }
 

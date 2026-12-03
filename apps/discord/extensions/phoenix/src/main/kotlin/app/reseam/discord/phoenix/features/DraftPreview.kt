@@ -17,7 +17,10 @@ import app.reseam.discord.phoenix.ui.Views
 import app.reseam.discord.phoenix.ui.field
 import app.reseam.discord.phoenix.ui.on
 import app.reseam.discord.phoenix.ui.view
-import java.time.Instant
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+import java.util.TimeZone
 
 // A long press on send shows the draft as a message only this phone sees, the way Discord shows its own ephemeral replies.
 internal object DraftPreview {
@@ -49,7 +52,7 @@ internal object DraftPreview {
             channelId = channel
             this.author = PartialUser(author.json)
             content = draft
-            timestamp = Instant.ofEpochMilli(now).toString()
+            timestamp = isoTime(now)
             editedTimestamp = null
             tts = false
             mentionEveryone = false
@@ -65,3 +68,6 @@ internal object DraftPreview {
         Gateway.dispatch(MessageCreate, MessageCreate(message.json))
     }
 }
+
+private fun isoTime(time: Long): String =
+    SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'", Locale.ROOT).apply { timeZone = TimeZone.getTimeZone("UTC") }.format(Date(time))
