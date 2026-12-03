@@ -7,8 +7,10 @@ import android.app.Activity
 import android.app.Fragment
 import android.content.Context
 import android.content.Intent
+import android.graphics.Typeface
 import android.graphics.fonts.Font
 import android.net.Uri
+import android.os.Build
 import android.widget.Toast
 import app.reseam.bundle.showToast
 import app.reseam.fonts.settings.FontSettings
@@ -63,10 +65,11 @@ private fun store(context: Context, uri: Uri) {
 
 private fun isFont(file: File): Boolean =
     try {
-        Font.Builder(file).build()
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q) Font.Builder(file).build() else Typeface.createFromFile(file)
+        FontData(map(file), 0)
         true
     } catch (_: IOException) {
         false
-    } catch (_: IllegalArgumentException) {
+    } catch (_: RuntimeException) {
         false
     }
