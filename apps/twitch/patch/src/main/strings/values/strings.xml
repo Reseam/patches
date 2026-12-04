@@ -19,7 +19,7 @@
     <string name="hide_stories_shelf">Hide stories shelf</string>
     <string name="hide_stories_shelf_description">Hides the row of stories at the top of Home.</string>
     <string name="hide_recaps">Hide recaps</string>
-    <string name="hide_recaps_description">Hides the Recaps shelf at the top of category pages.</string>
+    <string name="hide_recaps_description">Hides the Recaps shelves on category and channel pages.</string>
     <string name="fix_push_notifications">Fix push notifications</string>
     <string name="fix_push_notifications_description">Makes push notifications arrive after patching.</string>
     <string name="block_analytics">Block analytics</string>

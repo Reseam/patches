@@ -110,7 +110,7 @@
     <string name="page_ads">Ads</string>
     <string name="page_ads_summary">Video ads, embedded ads and promotions</string>
     <string name="page_appearance">Appearance</string>
-    <string name="page_appearance_summary">Start page, navigation, Home feed and category pages</string>
+    <string name="page_appearance_summary">Start page, navigation, Home feed, category and channel pages</string>
     <string name="page_advanced">Advanced</string>
     <string name="page_advanced_summary">Privacy, updates and debug mode</string>
     <string name="section_video_quality">Video quality</string>
@@ -130,6 +130,6 @@
     <string name="section_updates">Updates</string>
     <string name="section_navigation">Navigation</string>
     <string name="section_home_feed">Home feed</string>
-    <string name="section_category_pages">Category pages</string>
+    <string name="section_category_and_channel_pages">Category and channel pages</string>
     <string name="section_developer">Developer</string>
 </resources>
