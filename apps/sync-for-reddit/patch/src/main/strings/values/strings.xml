@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fix_thumbnails">Fix thumbnails</string>
+    <string name="fix_thumbnails_description">Makes thumbnails of links, imgur albums and Redgifs videos load again.</string>
+</resources>
