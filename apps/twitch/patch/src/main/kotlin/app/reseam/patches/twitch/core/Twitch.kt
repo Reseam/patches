@@ -13,6 +13,8 @@ import app.reseam.patch.point
 
 const val TWITCH_PACKAGE = "tv.twitch.android.app"
 
+const val TWITCH_SIGNATURE = "8c68c13822723a2b1fa844bed340031beb1f9463"
+
 val TWITCH: CompatiblePackage = TWITCH_PACKAGE("32.1.0", "32.2.0")
 
 // The base class of every native player's presenter.
