@@ -4,33 +4,22 @@
 package app.reseam.patches.twitch.appearance
 
 import app.reseam.patch.PatchRuntime
-import app.reseam.patch.Type
 import app.reseam.patch.after
-import app.reseam.patch.before
 import app.reseam.patch.function
-import app.reseam.patch.method
-import app.reseam.patch.methods
 import app.reseam.patch.patch
-import app.reseam.patch.point
 import app.reseam.patches.bundle.moduleExports
 import app.reseam.patches.twitch.TwitchPatchStrings
 import app.reseam.patches.twitch.core.TWITCH
 import app.reseam.patches.twitch.core.reactNativeModules
-import app.reseam.patches.twitch.core.resourceId
 import app.reseam.patches.twitch.core.twitchModules
 import app.reseam.twitch.bindings.Theme
-import app.reseam.twitch.theme.bindings.ComposeColors
 import app.reseam.twitch.theme.bindings.ThemeModule
-import app.reseam.twitch.theme.bindings.WebTheme
 
 private const val DARK_DEFAULT = "#FF0E0E10"
 private const val LIGHT_DEFAULT = "#FFF7F7F8"
-private const val DARK_BACKGROUND = "reseam_twitch_theme_dark_background"
-private const val LIGHT_BACKGROUND = "reseam_twitch_theme_light_background"
-private const val GREY = "hinted_grey_"
-private const val WEB_ASSETS = "assets/public/assets/"
-private const val WEB_VIEW = "Landroid/webkit/WebView;"
-private const val SET = "Ljava/util/Set;"
+internal const val DARK_BACKGROUND = "reseam_twitch_theme_dark_background"
+internal const val LIGHT_BACKGROUND = "reseam_twitch_theme_light_background"
+internal const val GREY = "hinted_grey_"
 
 // System dynamic colors exist from Android 12.
 private const val DYNAMIC_COLORS = "v31"
@@ -95,35 +84,16 @@ val theme = patch(TwitchPatchStrings.theme) {
             Theme.applyTheme(moduleExports, string(purples), string(greys), string(DARK_BACKGROUND), string(LIGHT_BACKGROUND))
         }
 
-        // Twitch's web pages read the same colors from a style that their web view clients add.
-        val pageRequests = localPageRequests.all
-        require(pageRequests.isNotEmpty()) { "No web view client serves Twitch's local web pages" }
-        pageRequests.forEach { pageRequest ->
-            pageRequest.after { returnValue(WebTheme.withTheme(result, param(0), string(DARK_BACKGROUND), string(LIGHT_BACKGROUND))) }
-        }
-        // WebView loads some pages, such as the notification settings, from twitch.tv, because the clients pass those
-        // requests through. Each bridge also adds a script that runs at the start of every page it opens, through one
-        // shared helper.
-        val bridgeScriptAdder = bridgeScriptSetups.all
-            .ifEmpty { error("No Capacitor bridge adds a document start script") }
-            .map { it.point { invokeStatic { params(WEB_VIEW, Type.String, SET) } }.callee() }
-            .distinctBy { it.descriptor }
-            .singleOrNull() ?: error("Twitch's bridges no longer add their page script through one helper")
-        bridgeScriptAdder.before {
-            param(1).assign(WebTheme.withThemeScript(param(1), param(0), string(DARK_BACKGROUND), string(LIGHT_BACKGROUND)))
-        }
+        val webViewClients = themeWebPages()
 
         // Only Material You changes the purple and grey steps. React Native components and web stylesheets also write
         // the purple steps themselves, and Compose screens such as Settings write the grey steps.
         if (options[materialYou]) {
             normalizeColor.after { returnValue(Theme.recolorNormalized(result, string(purples))) }
-            composeGreys.forEach { (step, composeGrey) ->
-                val grey = resourceId("color", "$GREY$step").toInt()
-                composeGrey.after { capture("greyStep$step").assign(ComposeColors.appColor(capture("greyStep$step"), int(grey))) }
-            }
+            recolorComposeGreys()
         }
         val stylesheetPurples = if (options[materialYou]) pointStylesheetPurplesAtVariables() else 0
-        log.info("Themed the web pages of ${pageRequests.size} web view clients, and $stylesheetPurples purple colors in their stylesheets")
+        log.info("Themed the web pages of $webViewClients web view clients, and $stylesheetPurples purple colors in their stylesheets")
     }
 }
 
@@ -169,97 +139,11 @@ private val themeTokens = function {
     paramCount(7)
 }
 
-// Both web view clients of Twitch's portals serve /wv/ paths from local portals-<path>.html or portals.html files.
-private val localPageRequests = methods("localPageRequests") {
-    name("shouldInterceptRequest")
-    strings("/wv/", "portals-")
-}
-
-// Twitch's Capacitor bridges hand their bridge script to AndroidX WebKit's addDocumentStartJavaScript. R8 renames
-// both bridge classes, so the target finds every bridge and the patch checks that they share the helper it hooks.
-private val bridgeScriptSetups = methods("bridgeScriptSetups") {
-    strings("DOCUMENT_START_SCRIPT")
-    calls { params(WEB_VIEW, Type.String, SET) }
-}
-
 // React Native's normalizeColor turns each color of a style into a number, 0xrrggbbaa.
 private val normalizeColor = function {
     name("normalizeColor")
     strings("normalizeColorObject")
     paramCount(1)
-}
-
-// The grey steps that Twitch's Compose tokens build from their own ARGB value and keep. The class also builds steps 5
-// and 11 without keeping them.
-private val composeGreyArgbs = mapOf(
-    1 to 0xFF0E0E10,
-    2 to 0xFF18181B,
-    3 to 0xFF1F1F23,
-    4 to 0xFF26262C,
-    6 to 0xFF3B3B44,
-    12 to 0xFFDEDEE3,
-    13 to 0xFFE6E6EA,
-    15 to 0xFFF7F7F8,
-)
-
-// Twitch's Compose color tokens build every color once, in the token class's initializer.
-private val composeColorTokens = method("composeColorTokens") {
-    name("<clinit>")
-    literals(composeGreyArgbs.getValue(1), composeGreyArgbs.getValue(15))
-}
-
-private val composeGreyArgbPoints = composeGreyArgbs.mapValues { (step, argb) ->
-    composeColorTokens.point("greyStep${step}Argb") { literal(argb) }
-}
-
-// The class builds step 14 from a register it loaded for an earlier color, so its color is the last result before
-// the ARGB value of step 15.
-private val composeGreys = composeGreyArgbPoints.map { (step, argbPoint) -> step to argbPoint.next { resultOf(Type.Long) } }
-    .plus(14 to composeGreyArgbPoints.getValue(15).previous { resultOf(Type.Long) })
-    .map { (step, result) -> step to result.captureAs("greyStep$step", Type.Long) }
-
-// Twitch's purple scale as its web stylesheets write it, by step. Step 1 has no app color.
-private val stylesheetPurpleSteps = mapOf(
-    "0d031c" to 2,
-    "15052e" to 3,
-    "23094e" to 4,
-    "330c6e" to 5,
-    "451093" to 6,
-    "5c16c5" to 7,
-    "772ce8" to 8,
-    "9147ff" to 9,
-    "a970ff" to 10,
-    "bf94ff" to 11,
-    "d1b3ff" to 12,
-    "e3d1ff" to 13,
-    "ede0ff" to 14,
-    "f3ebff" to 15,
-)
-
-// The lookahead skips translucent colors such as #9147ff40, which start with a step.
-private val stylesheetPurple = Regex(
-    "#(${stylesheetPurpleSteps.keys.joinToString("|")})(?![0-9a-f])",
-    RegexOption.IGNORE_CASE,
-)
-
-/** Points the purple steps that the web stylesheets hard-code at the pages' purple variables, and returns how many it changed. */
-private fun PatchRuntime.pointStylesheetPurplesAtVariables(): Int {
-    var changed = 0
-    for (path in files.list()) {
-        if (!path.startsWith(WEB_ASSETS) || !path.endsWith(".css")) continue
-        val stylesheet = files.read(path)?.decodeToString() ?: error("Cannot read $path")
-        var purples = 0
-        // The hard-coded color stays as the fallback.
-        val themed = stylesheetPurple.replace(stylesheet) { purple ->
-            purples++
-            "var(--color-twitch-purple-${stylesheetPurpleSteps.getValue(purple.groupValues[1].lowercase())},${purple.value})"
-        }
-        if (purples == 0) continue
-        files.write(path, themed.encodeToByteArray())
-        changed += purples
-    }
-    require(changed > 0) { "The web stylesheets no longer hard-code Twitch purple" }
-    return changed
 }
 
 /** Points the color [name] at [color] under [qualifier], and returns its shipped value and name as `#rrggbb=name`. */
