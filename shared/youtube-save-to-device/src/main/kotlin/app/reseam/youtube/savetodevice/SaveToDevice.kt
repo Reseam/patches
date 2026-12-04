@@ -71,6 +71,9 @@ fun resumeSaves() {
         pending.waiting.forEach {
             if (it !in store) pending.remove(it) else if (store.isDownloaded(it, pending::hasFailed)) savePending(context, pending, it)
         }
+        pending.requested.forEach {
+            if (it !in store || store.isDownloaded(it, pending::hasFailed)) pending.removeRequested(it)
+        }
     }
 }
 
@@ -83,33 +86,52 @@ fun onDownloadStatus(videoId: String?, status: String?) {
     when (status) {
         COMPLETE ->
             if (video in pending.waiting) savePending(context, pending, video)
-            else if (video !in pending && SaveToDeviceSettings.saveNewDownloads.value)
-                saveFolder(context)?.let { enqueue(context, it, video) }
-        in FAILED ->
+            else runInOrder { saveNewDownload(context, pending, video) }
+        in FAILED -> {
+            pending.removeRequested(video)
             if (video in pending.waiting) {
                 pending.remove(video)
                 showToast(SaveToDeviceStrings.saveFailedDownload)
             }
+        }
         else -> return
     }
-    val playlists = pending.waiting.filterIsInstance<SaveTarget.Playlist>()
-    if (playlists.isEmpty()) return
+    val waiting = pending.waiting.filterIsInstance<SaveTarget.Playlist>()
+    val requested = pending.requested.filterIsInstance<SaveTarget.Playlist>()
+    if (waiting.isEmpty() && requested.isEmpty()) return
     if (status in FAILED) pending.addFailed(videoId)
     runInOrder {
         val store = OfflineStore(context)
-        playlists
+        waiting
             .filter { it in pending.waiting && store.isDownloaded(it, pending::hasFailed) }
             .forEach { savePending(context, pending, it) }
+        requested.filter { store.isDownloaded(it, pending::hasFailed) }.forEach(pending::removeRequested)
     }
 }
 
-/** A download the user starts. One that a save does not start is kept in the app, whatever was asked before. */
+// The app also downloads by itself, and reports a stored download complete again when it refreshes it. Only a download
+// the user started, alone or in a playlist, is new.
+private fun saveNewDownload(context: Context, pending: PendingSaves, video: SaveTarget.Video) {
+    val started =
+        pending.removeRequested(video) ||
+            pending.requested.any { it is SaveTarget.Playlist && OfflineStore(context).inPlaylist(it, video.id) }
+    if (started && video !in pending && SaveToDeviceSettings.saveNewDownloads.value)
+        saveFolder(context)?.let { enqueue(context, it, video) }
+}
+
+/**
+ * A download the user starts. One that a save does not start is kept in the app, whatever was asked before, and is
+ * saved when it finishes if Save new downloads is on then.
+ */
 fun onVideoDownloadRequested(videoId: String) = keep(SaveTarget.Video(videoId))
 
 fun onPlaylistDownloadRequested(playlistId: String) = keep(SaveTarget.Playlist(playlistId))
 
 private fun keep(target: SaveTarget) {
-    if (target != starting) PendingSaves(YouTubeContext.applicationContext).remove(target)
+    if (target == starting) return
+    val pending = PendingSaves(YouTubeContext.applicationContext)
+    pending.remove(target)
+    pending.addRequested(target)
 }
 
 // A download whose save fails stays in the app, where it can be saved again.

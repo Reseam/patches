@@ -111,6 +111,10 @@ internal class OfflineStore(private val context: Context) {
                 }
         }
 
+    /** Whether the library has [videoId] in [playlist]. */
+    fun inPlaylist(playlist: SaveTarget.Playlist, videoId: String): Boolean =
+        inAnyAccount { it.exists(PLAYLIST_VIDEO, playlist.id, videoId) }
+
     private fun inAnyAccount(query: (SQLiteDatabase) -> Boolean): Boolean =
         accounts.any { read(it, query) == true }
 
@@ -218,6 +222,7 @@ private const val COMPLETE_STREAMS =
     "SELECT video_id FROM streams GROUP BY video_id HAVING MIN(bytes_total > 0 AND bytes_transferred >= bytes_total) = 1"
 private const val VIDEO = "SELECT 1 FROM videosV2 WHERE id = ? AND deleted = 0 LIMIT 1"
 private const val PLAYLIST = "SELECT 1 FROM playlistsV13 WHERE id = ? LIMIT 1"
+private const val PLAYLIST_VIDEO = "SELECT 1 FROM playlist_video WHERE playlist_id = ? AND video_id = ? LIMIT 1"
 private const val SAVED_VIDEO =
     "SELECT 1 FROM videosV2 WHERE id = ? AND deleted = 0 AND id IN ($COMPLETE_STREAMS) LIMIT 1"
 private const val SAVED_PLAYLIST_VIDEO =
@@ -226,8 +231,8 @@ private const val SAVED_PLAYLIST_VIDEO =
 // Records leave unknown metadata as empty strings.
 private fun List<Proto.Field>.text(number: Int): String? = string(number)?.takeIf(String::isNotBlank)
 
-private fun SQLiteDatabase.exists(sql: String, argument: String): Boolean =
-    rawQuery(sql, arrayOf(argument)).use { it.moveToFirst() }
+private fun SQLiteDatabase.exists(sql: String, vararg arguments: String): Boolean =
+    rawQuery(sql, arguments).use { it.moveToFirst() }
 
 private fun SQLiteDatabase.blob(sql: String, argument: String): ByteArray? =
     rawQuery(sql, arrayOf(argument)).use { if (it.moveToFirst()) it.getBlob(0) else null }

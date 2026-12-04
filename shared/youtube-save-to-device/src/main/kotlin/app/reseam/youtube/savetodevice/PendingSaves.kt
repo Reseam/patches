@@ -12,8 +12,12 @@ private const val PLAYLIST = "playlist:"
 private const val FAILED = "failed:"
 private const val SAVED_SONG = "song:"
 private const val FILE = "file:"
+private const val REQUESTED = "requested:"
 
-/** Downloads made only to be saved, and the files being written, kept until each is done so a restart can finish them. */
+/**
+ * Downloads made only to be saved, the files being written, and the downloads the user started, kept until each is done
+ * so a restart can finish them.
+ */
 internal class PendingSaves(context: Context) {
     private val preferences = context.getSharedPreferences("reseam_pending_saves", Context.MODE_PRIVATE)
 
@@ -39,6 +43,10 @@ internal class PendingSaves(context: Context) {
     val files: List<Uri>
         get() = keys(FILE).map(Uri::parse)
 
+    /** Downloads the user started, which Save new downloads saves. A playlist stays here while the app keeps it. */
+    val requested: List<SaveTarget>
+        get() = keys(REQUESTED + VIDEO).map(SaveTarget::Video) + keys(REQUESTED + PLAYLIST).map(SaveTarget::Playlist)
+
     private fun targets(saved: Boolean): List<SaveTarget> =
         keys(VIDEO) { it == saved }.map(SaveTarget::Video) + keys(PLAYLIST) { it == saved }.map(SaveTarget::Playlist)
 
@@ -54,13 +62,20 @@ internal class PendingSaves(context: Context) {
     fun remove(target: SaveTarget) {
         val edit = preferences.edit().remove(target.key)
         if (target is SaveTarget.Playlist) removeAll(edit, target.songs)
-        if (waiting.none { it is SaveTarget.Playlist && it != target }) removeAll(edit, FAILED)
+        forgetFailedUnlessPlaylists(edit, target.key)
         edit.apply()
+    }
+
+    // Failed songs are kept while a playlist other than [removed] waits to be saved or downloads for Save new downloads.
+    private fun forgetFailedUnlessPlaylists(edit: SharedPreferences.Editor, removed: String) {
+        val waiting = keys(PLAYLIST) { it == false }.map { PLAYLIST + it }
+        val requested = keys(REQUESTED + PLAYLIST).map { REQUESTED + PLAYLIST + it }
+        if ((waiting + requested).all { it == removed }) removeAll(edit, FAILED)
     }
 
     private fun removeAll(edit: SharedPreferences.Editor, prefix: String) = keys(prefix).forEach { edit.remove(prefix + it) }
 
-    /** A song of a waiting playlist that will not download, which the playlist's save does not wait for. */
+    /** A song of a playlist that will not download, which the playlist's save does not wait for. */
     fun addFailed(videoId: String) = preferences.edit().putBoolean(FAILED + videoId, true).apply()
 
     fun hasFailed(videoId: String): Boolean = preferences.contains(FAILED + videoId)
@@ -72,6 +87,18 @@ internal class PendingSaves(context: Context) {
 
     fun hasSavedSong(playlist: SaveTarget.Playlist, videoId: String): Boolean =
         preferences.contains(playlist.songs + videoId)
+
+    fun addRequested(target: SaveTarget) = preferences.edit().putBoolean(REQUESTED + target.key, true).apply()
+
+    /** Forgets that the user started [target], and tells whether they had. */
+    fun removeRequested(target: SaveTarget): Boolean {
+        val key = REQUESTED + target.key
+        if (!preferences.contains(key)) return false
+        val edit = preferences.edit().remove(key)
+        forgetFailedUnlessPlaylists(edit, key)
+        edit.apply()
+        return true
+    }
 
     fun addFile(file: Uri) = preferences.edit().putBoolean(FILE + file, true).apply()
 
