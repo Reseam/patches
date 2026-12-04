@@ -22,12 +22,6 @@
     <string name="override_certificate_pinning_description">あなた自身の証明書を信頼し、プロキシでアプリの通信を調べられるようにします。</string>
     <string name="remove_ads">広告をブロック</string>
     <string name="remove_ads_description">一般的な広告ネットワークからの広告をアプリが読み込まないようにします。</string>
-    <string name="remove_pairip">Pairip を削除</string>
-    <string name="remove_pairip_description">Google Play の自動整合性保護を取り除きます。サーバー側のチェックは引き続き適用されます。</string>
-    <string name="remove_pairip_kill_vm">Pairip VM を停止</string>
-    <string name="remove_pairip_kill_vm_description">Pairip VM がライセンス確認しか行わないアプリ専用です。VM 内で独自のコードを実行するアプリは動かなくなります。</string>
-    <string name="remove_pairip_spoof_installer">インストーラーのチェックを偽装</string>
-    <string name="remove_pairip_spoof_installer_description">残っているインストーラーのチェックに Google Play と答えさせます。</string>
     <string name="report_play_store_installer">インストーラーを Play ストアと申告</string>
     <string name="report_play_store_installer_description">アプリに、Google Play からインストールされたと認識させます。</string>
     <string name="spoof_signature">署名を偽装</string>

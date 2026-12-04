@@ -22,12 +22,6 @@
     <string name="override_certificate_pinning_description">Kendi sertifikalarınıza güvenir, böylece bir proxy uygulamanın trafiğini inceleyebilir.</string>
     <string name="remove_ads">Reklamları engelle</string>
     <string name="remove_ads_description">Uygulamanın yaygın reklam ağlarından reklam yüklemesini durdurur.</string>
-    <string name="remove_pairip">Pairip\'i kaldır</string>
-    <string name="remove_pairip_description">Google Play\'in otomatik bütünlük korumasını kaldırır. Sunucu taraflı denetimler geçerli kalır.</string>
-    <string name="remove_pairip_kill_vm">Pairip VM\'yi durdur</string>
-    <string name="remove_pairip_kill_vm_description">Yalnızca Pairip VM\'si lisans denetiminden başka bir şey yapmayan uygulamalar için. Kendi kodunu onun içinde çalıştıran uygulamaları bozar.</string>
-    <string name="remove_pairip_spoof_installer">Yükleyici denetimlerini taklit et</string>
-    <string name="remove_pairip_spoof_installer_description">Kalan yükleyici denetimlerinin Google Play bildirmesini sağlar.</string>
     <string name="report_play_store_installer">Yükleyici olarak Play Store bildir</string>
     <string name="report_play_store_installer_description">Uygulamanın kendisini Google Play\'den yüklenmiş görmesini sağlar.</string>
     <string name="spoof_signature">İmzayı taklit et</string>

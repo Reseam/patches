@@ -22,12 +22,6 @@
     <string name="override_certificate_pinning_description">به گواهی‌های خودتان اعتماد می‌کند تا پراکسی بتواند ترافیک برنامه را بررسی کند.</string>
     <string name="remove_ads">مسدود کردن تبلیغات</string>
     <string name="remove_ads_description">نمی‌گذارد برنامه از شبکه‌های تبلیغاتی رایج تبلیغ بار کند.</string>
-    <string name="remove_pairip">حذف Pairip</string>
-    <string name="remove_pairip_description">محافظت خودکار یکپارچگی Google Play را حذف می‌کند. بررسی‌های سمت سرور همچنان اعمال می‌شوند.</string>
-    <string name="remove_pairip_kill_vm">متوقف کردن ماشین مجازی Pairip</string>
-    <string name="remove_pairip_kill_vm_description">فقط برای برنامه‌هایی که ماشین مجازی Pairip آن‌ها کاری جز بررسی مجوز نمی‌کند. برنامه‌هایی را که کد خودشان را در آن اجرا می‌کنند خراب می‌کند.</string>
-    <string name="remove_pairip_spoof_installer">جعل بررسی‌های نصب‌کننده</string>
-    <string name="remove_pairip_spoof_installer_description">کاری می‌کند که بررسی‌های باقی‌ماندهٔ نصب‌کننده، Google Play را گزارش کنند.</string>
     <string name="report_play_store_installer">معرفی Play Store به‌عنوان نصب‌کننده</string>
     <string name="report_play_store_installer_description">کاری می‌کند که برنامه خودش را نصب‌شده از Google Play ببیند.</string>
     <string name="spoof_signature">جعل امضا</string>
