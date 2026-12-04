@@ -48,6 +48,8 @@ val thirdPartyEmotes = patch(TwitchPatchStrings.thirdPartyEmotes) {
             emotePickerTab.after { returnValue(ThirdPartyEmotes.withProviderLabel(result, param(0))) }
             emoteTypeLabel.after { returnValue(ThirdPartyEmotes.withThirdPartyTypeLabel(result, param(1))) }
             emoteUrl.after { returnValue(ThirdPartyEmotes.withThirdPartyUrl(result)) }
+
+            chatComposer.before { param(0).assign(ThirdPartyEmotes.withThirdPartySuggestions(param(0))) }
         }
     }
 }
@@ -86,8 +88,14 @@ private val emoteTypeLabel = function {
     paramCount(2)
 }
 
-// The emote picker, its preview and the emote card get emote addresses here.
+// The emote picker, its preview, the emote card and the chat autocomplete get emote addresses here.
 private val emoteUrl = function {
     name("makeEmoteURL")
+    paramCount(1)
+}
+
+// The chat input's autocomplete matches what the user types against this hook's emoteSuggestions.
+private val chatComposer = function {
+    name("useChatComposer")
     paramCount(1)
 }

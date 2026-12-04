@@ -5,6 +5,7 @@ import { type ReactNode, cloneElement, isValidElement } from "react";
 import { type StyleProp, StyleSheet, type ViewStyle } from "react-native";
 import { type Emote, PROVIDERS, emotesById, emotesOf } from "./emotes";
 
+export { withThirdPartySuggestions } from "./autocomplete";
 export { withThirdPartyCard } from "./card";
 export { withProviderLabel, withThirdPartySections, withThirdPartyTabs, withThirdPartyTypeLabel } from "./picker";
 
