@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="disable_app_rate_prompt">Masquer la demande de note</string>
+    <string name="disable_app_rate_prompt_description">Empêche BaconReader de vous demander de le noter.</string>
+    <string name="show_request_errors">Afficher les erreurs de requête</string>
+    <string name="show_request_errors_description">Indique pourquoi une requête a échoué, au lieu du message d’adieu de BaconReader.</string>
+</resources>

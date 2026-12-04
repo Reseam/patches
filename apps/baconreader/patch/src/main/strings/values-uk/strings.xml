@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="disable_app_rate_prompt">Приховати запит оцінки</string>
+    <string name="disable_app_rate_prompt_description">BaconReader більше не просить оцінити застосунок.</string>
+    <string name="show_request_errors">Показувати помилки запитів</string>
+    <string name="show_request_errors_description">Показує, чому запит не вдався, замість прощального повідомлення BaconReader.</string>
+</resources>

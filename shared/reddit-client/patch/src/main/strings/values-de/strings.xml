@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spoof_client">Client vortäuschen</string>
+    <string name="spoof_client_description">Meldet Reddit den API-Schlüssel einer anderen App, da Reddit den Schlüssel dieser App gesperrt hat.</string>
+    <string name="spoof_client_client_id">Client-ID</string>
+    <string name="spoof_client_client_id_description">Der API-Schlüssel einer bei Reddit registrierten installierten App.</string>
+    <string name="spoof_client_redirect_uri">Weiterleitungs-URI</string>
+    <string name="spoof_client_redirect_uri_description">Die mit der Client-ID registrierte Weiterleitungs-URI.</string>
+    <string name="spoof_client_user_agent">User-Agent</string>
+    <string name="spoof_client_user_agent_description">Der User-Agent, der mit Anfragen an Reddit gesendet wird.</string>
+    <string name="fix_comments_and_galleries">Kommentare und Galerien reparieren</string>
+    <string name="fix_comments_and_galleries_description">Sorgt dafür, dass weitere Kommentare und Galerien wieder laden.</string>
+    <string name="hide_shutdown_notice">Hinweis zur Einstellung ausblenden</string>
+    <string name="hide_shutdown_notice_description">Blendet den Hinweis zur Einstellung beim Start aus.</string>
+    <string name="hide_ads">Werbung ausblenden</string>
+    <string name="hide_ads_description">Blendet Werbung und den Platz dafür aus.</string>
+    <string name="fix_redgifs">Redgifs reparieren</string>
+    <string name="fix_redgifs_description">Sorgt dafür, dass Redgifs-Videos wieder mit Ton abgespielt werden.</string>
+    <string name="fix_share_links">Teilen-Links reparieren</string>
+    <string name="fix_share_links_description">Öffnet Teilen-Links von Reddit in der App.</string>
+    <string name="fix_imgur">imgur reparieren</string>
+    <string name="fix_imgur_description">Sorgt dafür, dass imgur-Alben und ihre Vorschaubilder wieder laden.</string>
+    <string name="fix_video_downloads">Video-Downloads reparieren</string>
+    <string name="fix_video_downloads_description">Speichert Reddit-Videos wieder mit Ton.</string>
+    <string name="hide_random_feeds">Random-Feeds ausblenden</string>
+    <string name="hide_random_feeds_description">Blendet die Random-Feeds aus, die Reddit entfernt hat.</string>
+</resources>

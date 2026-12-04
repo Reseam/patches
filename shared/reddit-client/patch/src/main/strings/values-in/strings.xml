@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spoof_client">Palsukan klien</string>
+    <string name="spoof_client_description">Melaporkan kunci API aplikasi lain ke Reddit, karena Reddit mencabut kunci aplikasi ini.</string>
+    <string name="spoof_client_client_id">ID klien</string>
+    <string name="spoof_client_client_id_description">Kunci API aplikasi terinstal yang terdaftar di Reddit.</string>
+    <string name="spoof_client_redirect_uri">URI pengalihan</string>
+    <string name="spoof_client_redirect_uri_description">URI pengalihan yang terdaftar dengan ID klien.</string>
+    <string name="spoof_client_user_agent">User agent</string>
+    <string name="spoof_client_user_agent_description">User agent yang dikirim bersama permintaan ke Reddit.</string>
+    <string name="fix_comments_and_galleries">Perbaiki komentar dan galeri</string>
+    <string name="fix_comments_and_galleries_description">Membuat komentar lanjutan dan galeri bisa dimuat lagi.</string>
+    <string name="hide_shutdown_notice">Sembunyikan pemberitahuan penutupan</string>
+    <string name="hide_shutdown_notice_description">Menyembunyikan pemberitahuan penutupan saat aplikasi dibuka.</string>
+    <string name="hide_ads">Sembunyikan iklan</string>
+    <string name="hide_ads_description">Menyembunyikan iklan dan ruang yang dipakainya.</string>
+    <string name="fix_redgifs">Perbaiki Redgifs</string>
+    <string name="fix_redgifs_description">Membuat video Redgifs bisa diputar lagi dengan suara.</string>
+    <string name="fix_share_links">Perbaiki link berbagi</string>
+    <string name="fix_share_links_description">Membuka link berbagi Reddit di aplikasi.</string>
+    <string name="fix_imgur">Perbaiki imgur</string>
+    <string name="fix_imgur_description">Membuat album imgur dan thumbnail-nya bisa dimuat lagi.</string>
+    <string name="fix_video_downloads">Perbaiki unduhan video</string>
+    <string name="fix_video_downloads_description">Menyimpan video Reddit dengan suara lagi.</string>
+    <string name="hide_random_feeds">Sembunyikan feed Random</string>
+    <string name="hide_random_feeds_description">Menyembunyikan feed Random, yang sudah dihapus Reddit.</string>
+</resources>

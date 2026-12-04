@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spoof_client">کلائنٹ جعلی ظاہر کریں</string>
+    <string name="spoof_client_description">Reddit کو کسی دوسری ایپ کی API کلید ظاہر کرتا ہے، کیونکہ Reddit نے اس ایپ کی کلید منسوخ کر دی ہے۔</string>
+    <string name="spoof_client_client_id">کلائنٹ ID</string>
+    <string name="spoof_client_client_id_description">Reddit پر رجسٹرڈ انسٹال شدہ ایپ کی API کلید۔</string>
+    <string name="spoof_client_redirect_uri">ری ڈائریکٹ URI</string>
+    <string name="spoof_client_redirect_uri_description">کلائنٹ ID کے ساتھ رجسٹر کیا گیا ری ڈائریکٹ URI۔</string>
+    <string name="spoof_client_user_agent">یوزر ایجنٹ</string>
+    <string name="spoof_client_user_agent_description">Reddit کو بھیجی جانے والی درخواستوں کے ساتھ جانے والا یوزر ایجنٹ۔</string>
+    <string name="fix_comments_and_galleries">تبصرے اور گیلریاں ٹھیک کریں</string>
+    <string name="fix_comments_and_galleries_description">مزید تبصرے اور گیلریاں دوبارہ لوڈ کرتا ہے۔</string>
+    <string name="hide_shutdown_notice">بند ہونے کی اطلاع چھپائیں</string>
+    <string name="hide_shutdown_notice_description">ایپ شروع ہونے پر بند ہونے کی اطلاع چھپاتا ہے۔</string>
+    <string name="hide_ads">اشتہارات چھپائیں</string>
+    <string name="hide_ads_description">اشتہارات اور ان کی جگہ چھپاتا ہے۔</string>
+    <string name="fix_redgifs">Redgifs ٹھیک کریں</string>
+    <string name="fix_redgifs_description">Redgifs ویڈیوز دوبارہ آواز کے ساتھ چلاتا ہے۔</string>
+    <string name="fix_share_links">شیئر لنکس ٹھیک کریں</string>
+    <string name="fix_share_links_description">Reddit کے شیئر لنکس ایپ میں کھولتا ہے۔</string>
+    <string name="fix_imgur">imgur ٹھیک کریں</string>
+    <string name="fix_imgur_description">imgur البمز اور ان کے تھمب نیلز دوبارہ لوڈ کرتا ہے۔</string>
+    <string name="fix_video_downloads">ویڈیو ڈاؤن لوڈز ٹھیک کریں</string>
+    <string name="fix_video_downloads_description">Reddit ویڈیوز دوبارہ آواز کے ساتھ محفوظ کرتا ہے۔</string>
+    <string name="hide_random_feeds">Random فیڈز چھپائیں</string>
+    <string name="hide_random_feeds_description">Random فیڈز چھپاتا ہے، جنہیں Reddit نے ہٹا دیا ہے۔</string>
+</resources>

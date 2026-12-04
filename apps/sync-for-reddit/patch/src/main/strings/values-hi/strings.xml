@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fix_thumbnails">थंबनेल ठीक करें</string>
+    <string name="fix_thumbnails_description">लिंक, imgur एल्बम और Redgifs वीडियो के थंबनेल फिर से लोड करता है।</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="disable_app_rate_prompt">ریٹنگ کا پرامپٹ چھپائیں</string>
+    <string name="disable_app_rate_prompt_description">BaconReader کو آپ سے ریٹنگ مانگنے سے روکتا ہے۔</string>
+    <string name="show_request_errors">درخواست کی خرابیاں دکھائیں</string>
+    <string name="show_request_errors_description">BaconReader کے الوداعی پیغام کے بجائے دکھاتا ہے کہ درخواست کیوں ناکام ہوئی۔</string>
+</resources>

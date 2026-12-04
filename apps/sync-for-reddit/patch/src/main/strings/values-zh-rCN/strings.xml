@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fix_thumbnails">修复缩略图</string>
+    <string name="fix_thumbnails_description">让链接、imgur 相册和 Redgifs 视频的缩略图重新加载。</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spoof_client">جعل کلاینت</string>
+    <string name="spoof_client_description">کلید API یک برنامهٔ دیگر را به Reddit اعلام می‌کند، چون Reddit کلید این برنامه را باطل کرده است.</string>
+    <string name="spoof_client_client_id">شناسهٔ کلاینت</string>
+    <string name="spoof_client_client_id_description">کلید API یک برنامهٔ نصب‌شده که در Reddit ثبت شده است.</string>
+    <string name="spoof_client_redirect_uri">URI بازگشت</string>
+    <string name="spoof_client_redirect_uri_description">URI بازگشتی که با شناسهٔ کلاینت ثبت شده است.</string>
+    <string name="spoof_client_user_agent">عامل کاربر</string>
+    <string name="spoof_client_user_agent_description">عامل کاربری که با درخواست‌ها به Reddit فرستاده می‌شود.</string>
+    <string name="fix_comments_and_galleries">رفع مشکل نظرها و گالری‌ها</string>
+    <string name="fix_comments_and_galleries_description">بارگیری نظرهای بیشتر و گالری‌ها را دوباره ممکن می‌کند.</string>
+    <string name="hide_shutdown_notice">پنهان کردن اعلان تعطیلی</string>
+    <string name="hide_shutdown_notice_description">اعلان تعطیلی را هنگام شروع پنهان می‌کند.</string>
+    <string name="hide_ads">پنهان کردن تبلیغات</string>
+    <string name="hide_ads_description">تبلیغات و فضایی را که می‌گیرند پنهان می‌کند.</string>
+    <string name="fix_redgifs">رفع مشکل Redgifs</string>
+    <string name="fix_redgifs_description">پخش ویدیوهای Redgifs را دوباره همراه با صدا ممکن می‌کند.</string>
+    <string name="fix_share_links">رفع مشکل پیوندهای اشتراک</string>
+    <string name="fix_share_links_description">پیوندهای اشتراک Reddit را در برنامه باز می‌کند.</string>
+    <string name="fix_imgur">رفع مشکل imgur</string>
+    <string name="fix_imgur_description">بارگیری آلبوم‌های imgur و تصویرهای کوچک آن‌ها را دوباره ممکن می‌کند.</string>
+    <string name="fix_video_downloads">رفع مشکل دانلود ویدیو</string>
+    <string name="fix_video_downloads_description">ویدیوهای Reddit را دوباره با صدا ذخیره می‌کند.</string>
+    <string name="hide_random_feeds">پنهان کردن فیدهای Random</string>
+    <string name="hide_random_feeds_description">فیدهای Random را که Reddit حذف کرده است پنهان می‌کند.</string>
+</resources>

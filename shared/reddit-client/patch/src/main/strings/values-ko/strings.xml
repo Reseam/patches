@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spoof_client">클라이언트 위장</string>
+    <string name="spoof_client_description">Reddit이 이 앱의 API 키를 취소했기 때문에 다른 앱의 API 키로 Reddit에 보고합니다.</string>
+    <string name="spoof_client_client_id">클라이언트 ID</string>
+    <string name="spoof_client_client_id_description">Reddit에 등록된 설치형 앱의 API 키입니다.</string>
+    <string name="spoof_client_redirect_uri">리디렉션 URI</string>
+    <string name="spoof_client_redirect_uri_description">클라이언트 ID에 등록된 리디렉션 URI입니다.</string>
+    <string name="spoof_client_user_agent">사용자 에이전트</string>
+    <string name="spoof_client_user_agent_description">Reddit에 보내는 요청에 함께 보내는 사용자 에이전트입니다.</string>
+    <string name="fix_comments_and_galleries">댓글 및 갤러리 수정</string>
+    <string name="fix_comments_and_galleries_description">더 많은 댓글과 갤러리를 다시 불러오게 합니다.</string>
+    <string name="hide_shutdown_notice">서비스 종료 안내 숨기기</string>
+    <string name="hide_shutdown_notice_description">시작할 때 나오는 서비스 종료 안내를 숨깁니다.</string>
+    <string name="hide_ads">광고 숨기기</string>
+    <string name="hide_ads_description">광고와 광고가 차지하는 공간을 숨깁니다.</string>
+    <string name="fix_redgifs">Redgifs 수정</string>
+    <string name="fix_redgifs_description">Redgifs 동영상이 소리와 함께 다시 재생되게 합니다.</string>
+    <string name="fix_share_links">공유 링크 수정</string>
+    <string name="fix_share_links_description">Reddit 공유 링크를 앱에서 엽니다.</string>
+    <string name="fix_imgur">imgur 수정</string>
+    <string name="fix_imgur_description">imgur 앨범과 썸네일을 다시 불러오게 합니다.</string>
+    <string name="fix_video_downloads">동영상 다운로드 수정</string>
+    <string name="fix_video_downloads_description">Reddit 동영상을 다시 소리와 함께 저장합니다.</string>
+    <string name="hide_random_feeds">Random 피드 숨기기</string>
+    <string name="hide_random_feeds_description">Reddit이 없앤 Random 피드를 숨깁니다.</string>
+</resources>

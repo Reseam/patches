@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="disable_app_rate_prompt">평가 안내 숨기기</string>
+    <string name="disable_app_rate_prompt_description">BaconReader가 평가를 요청하지 않게 합니다.</string>
+    <string name="show_request_errors">요청 오류 표시</string>
+    <string name="show_request_errors_description">BaconReader의 작별 메시지 대신 요청이 실패한 이유를 보여줍니다.</string>
+</resources>

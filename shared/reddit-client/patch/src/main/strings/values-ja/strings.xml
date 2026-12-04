@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spoof_client">クライアントを偽装</string>
+    <string name="spoof_client_description">Reddit がこのアプリの API キーを無効にしたため、別のアプリの API キーを Reddit に申告します。</string>
+    <string name="spoof_client_client_id">クライアント ID</string>
+    <string name="spoof_client_client_id_description">Reddit に登録されたインストール済みアプリの API キー。</string>
+    <string name="spoof_client_redirect_uri">リダイレクト URI</string>
+    <string name="spoof_client_redirect_uri_description">クライアント ID に登録されたリダイレクト URI。</string>
+    <string name="spoof_client_user_agent">ユーザー エージェント</string>
+    <string name="spoof_client_user_agent_description">Reddit へのリクエストで送るユーザー エージェント。</string>
+    <string name="fix_comments_and_galleries">コメントとギャラリーを修正</string>
+    <string name="fix_comments_and_galleries_description">続きのコメントとギャラリーを再び読み込めるようにします。</string>
+    <string name="hide_shutdown_notice">サービス終了のお知らせを非表示</string>
+    <string name="hide_shutdown_notice_description">起動時のサービス終了のお知らせを非表示にします。</string>
+    <string name="hide_ads">広告を非表示</string>
+    <string name="hide_ads_description">広告とその表示領域を非表示にします。</string>
+    <string name="fix_redgifs">Redgifs を修正</string>
+    <string name="fix_redgifs_description">Redgifs の動画を再び音声付きで再生できるようにします。</string>
+    <string name="fix_share_links">共有リンクを修正</string>
+    <string name="fix_share_links_description">Reddit の共有リンクをアプリ内で開きます。</string>
+    <string name="fix_imgur">imgur を修正</string>
+    <string name="fix_imgur_description">imgur のアルバムとサムネイルを再び読み込めるようにします。</string>
+    <string name="fix_video_downloads">動画のダウンロードを修正</string>
+    <string name="fix_video_downloads_description">Reddit の動画を再び音声付きで保存します。</string>
+    <string name="hide_random_feeds">Random フィードを非表示</string>
+    <string name="hide_random_feeds_description">Reddit が削除した Random フィードを非表示にします。</string>
+</resources>

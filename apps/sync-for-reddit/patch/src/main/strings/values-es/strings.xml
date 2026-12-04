@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fix_thumbnails">Arreglar miniaturas</string>
+    <string name="fix_thumbnails_description">Hace que vuelvan a cargar las miniaturas de enlaces, álbumes de imgur y videos de Redgifs.</string>
+</resources>

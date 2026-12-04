@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spoof_client">偽裝用戶端</string>
+    <string name="spoof_client_description">由於 Reddit 已撤銷這個應用程式的 API 金鑰，改向 Reddit 回報另一個應用程式的 API 金鑰。</string>
+    <string name="spoof_client_client_id">用戶端 ID</string>
+    <string name="spoof_client_client_id_description">在 Reddit 註冊的已安裝應用程式的 API 金鑰。</string>
+    <string name="spoof_client_redirect_uri">重新導向 URI</string>
+    <string name="spoof_client_redirect_uri_description">與用戶端 ID 一起註冊的重新導向 URI。</string>
+    <string name="spoof_client_user_agent">使用者代理程式</string>
+    <string name="spoof_client_user_agent_description">向 Reddit 傳送請求時附帶的使用者代理程式。</string>
+    <string name="fix_comments_and_galleries">修正留言和圖庫</string>
+    <string name="fix_comments_and_galleries_description">讓更多留言和圖庫重新載入。</string>
+    <string name="hide_shutdown_notice">隱藏停止服務通知</string>
+    <string name="hide_shutdown_notice_description">隱藏啟動時的停止服務通知。</string>
+    <string name="hide_ads">隱藏廣告</string>
+    <string name="hide_ads_description">隱藏廣告及其佔用的空間。</string>
+    <string name="fix_redgifs">修正 Redgifs</string>
+    <string name="fix_redgifs_description">讓 Redgifs 影片重新播放，並帶有聲音。</string>
+    <string name="fix_share_links">修正分享連結</string>
+    <string name="fix_share_links_description">在應用程式中開啟 Reddit 分享連結。</string>
+    <string name="fix_imgur">修正 imgur</string>
+    <string name="fix_imgur_description">讓 imgur 相簿及其縮圖重新載入。</string>
+    <string name="fix_video_downloads">修正影片下載</string>
+    <string name="fix_video_downloads_description">重新儲存有聲音的 Reddit 影片。</string>
+    <string name="hide_random_feeds">隱藏 Random 動態</string>
+    <string name="hide_random_feeds_description">隱藏 Reddit 已移除的 Random 動態。</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spoof_client">Fałszuj klienta</string>
+    <string name="spoof_client_description">Zgłasza Redditowi klucz API innej aplikacji, bo Reddit unieważnił klucz tej aplikacji.</string>
+    <string name="spoof_client_client_id">ID klienta</string>
+    <string name="spoof_client_client_id_description">Klucz API zainstalowanej aplikacji zarejestrowanej w Reddicie.</string>
+    <string name="spoof_client_redirect_uri">URI przekierowania</string>
+    <string name="spoof_client_redirect_uri_description">URI przekierowania zarejestrowany z ID klienta.</string>
+    <string name="spoof_client_user_agent">User agent</string>
+    <string name="spoof_client_user_agent_description">User agent wysyłany w żądaniach do Reddita.</string>
+    <string name="fix_comments_and_galleries">Napraw komentarze i galerie</string>
+    <string name="fix_comments_and_galleries_description">Sprawia, że dalsze komentarze i galerie znów się wczytują.</string>
+    <string name="hide_shutdown_notice">Ukryj informację o zamknięciu</string>
+    <string name="hide_shutdown_notice_description">Ukrywa informację o zamknięciu przy uruchomieniu.</string>
+    <string name="hide_ads">Ukryj reklamy</string>
+    <string name="hide_ads_description">Ukrywa reklamy i miejsce, które zajmują.</string>
+    <string name="fix_redgifs">Napraw Redgifs</string>
+    <string name="fix_redgifs_description">Sprawia, że filmy z Redgifs znów się odtwarzają, z dźwiękiem.</string>
+    <string name="fix_share_links">Napraw linki udostępniania</string>
+    <string name="fix_share_links_description">Otwiera linki udostępniania Reddita w aplikacji.</string>
+    <string name="fix_imgur">Napraw imgur</string>
+    <string name="fix_imgur_description">Sprawia, że albumy imgur i ich miniatury znów się wczytują.</string>
+    <string name="fix_video_downloads">Napraw pobieranie filmów</string>
+    <string name="fix_video_downloads_description">Znów zapisuje filmy z Reddita z dźwiękiem.</string>
+    <string name="hide_random_feeds">Ukryj kanały Random</string>
+    <string name="hide_random_feeds_description">Ukrywa kanały Random, które Reddit usunął.</string>
+</resources>

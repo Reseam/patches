@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="disable_app_rate_prompt">Puanlama istemini gizle</string>
+    <string name="disable_app_rate_prompt_description">BaconReader\'ın sizden puan istemesini durdurur.</string>
+    <string name="show_request_errors">İstek hatalarını göster</string>
+    <string name="show_request_errors_description">BaconReader\'ın veda mesajı yerine isteğin neden başarısız olduğunu gösterir.</string>
+</resources>

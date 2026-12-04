@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fix_thumbnails">رفع مشکل تصویرهای کوچک</string>
+    <string name="fix_thumbnails_description">بارگیری تصویرهای کوچک پیوندها، آلبوم‌های imgur و ویدیوهای Redgifs را دوباره ممکن می‌کند.</string>
+</resources>

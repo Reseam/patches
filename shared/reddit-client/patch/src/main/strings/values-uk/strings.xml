@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spoof_client">Підробити клієнт</string>
+    <string name="spoof_client_description">Повідомляє Reddit API-ключ іншого застосунку, бо Reddit відкликав ключ цього застосунку.</string>
+    <string name="spoof_client_client_id">ID клієнта</string>
+    <string name="spoof_client_client_id_description">API-ключ встановленого застосунку, зареєстрованого в Reddit.</string>
+    <string name="spoof_client_redirect_uri">URI перенаправлення</string>
+    <string name="spoof_client_redirect_uri_description">URI перенаправлення, зареєстрований разом з ID клієнта.</string>
+    <string name="spoof_client_user_agent">User agent</string>
+    <string name="spoof_client_user_agent_description">User agent, який надсилається в запитах до Reddit.</string>
+    <string name="fix_comments_and_galleries">Виправити коментарі та галереї</string>
+    <string name="fix_comments_and_galleries_description">Додаткові коментарі та галереї знову завантажуються.</string>
+    <string name="hide_shutdown_notice">Приховати повідомлення про закриття</string>
+    <string name="hide_shutdown_notice_description">Приховує повідомлення про закриття під час запуску.</string>
+    <string name="hide_ads">Приховати рекламу</string>
+    <string name="hide_ads_description">Приховує рекламу і місце, яке вона займає.</string>
+    <string name="fix_redgifs">Виправити Redgifs</string>
+    <string name="fix_redgifs_description">Відео Redgifs знову відтворюються зі звуком.</string>
+    <string name="fix_share_links">Виправити посилання для поширення</string>
+    <string name="fix_share_links_description">Відкриває посилання Reddit для поширення в застосунку.</string>
+    <string name="fix_imgur">Виправити imgur</string>
+    <string name="fix_imgur_description">Альбоми imgur та їхні мініатюри знову завантажуються.</string>
+    <string name="fix_video_downloads">Виправити завантаження відео</string>
+    <string name="fix_video_downloads_description">Знову зберігає відео Reddit зі звуком.</string>
+    <string name="hide_random_feeds">Приховати стрічки Random</string>
+    <string name="hide_random_feeds_description">Приховує стрічки Random, які Reddit видалив.</string>
+</resources>

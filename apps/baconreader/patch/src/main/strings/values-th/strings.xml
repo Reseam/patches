@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="disable_app_rate_prompt">ซ่อนข้อความชวนให้คะแนน</string>
+    <string name="disable_app_rate_prompt_description">ไม่ให้ BaconReader ขอให้คุณให้คะแนน</string>
+    <string name="show_request_errors">แสดงข้อผิดพลาดของคำขอ</string>
+    <string name="show_request_errors_description">แสดงสาเหตุที่คำขอล้มเหลว แทนข้อความอำลาของ BaconReader</string>
+</resources>

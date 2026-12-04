@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fix_thumbnails">Perbaiki thumbnail</string>
+    <string name="fix_thumbnails_description">Membuat thumbnail link, album imgur, dan video Redgifs bisa dimuat lagi.</string>
+</resources>

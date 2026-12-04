@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spoof_client">क्लाइंट बदलकर दिखाएँ</string>
+    <string name="spoof_client_description">Reddit को किसी दूसरे ऐप की API key बताता है, क्योंकि Reddit ने इस ऐप की अपनी key रद्द कर दी है।</string>
+    <string name="spoof_client_client_id">क्लाइंट ID</string>
+    <string name="spoof_client_client_id_description">Reddit पर रजिस्टर किए गए इंस्टॉल ऐप की API key।</string>
+    <string name="spoof_client_redirect_uri">रीडायरेक्ट URI</string>
+    <string name="spoof_client_redirect_uri_description">क्लाइंट ID के साथ रजिस्टर किया गया रीडायरेक्ट URI।</string>
+    <string name="spoof_client_user_agent">यूज़र एजेंट</string>
+    <string name="spoof_client_user_agent_description">Reddit को भेजे जाने वाले अनुरोधों के साथ जाने वाला यूज़र एजेंट।</string>
+    <string name="fix_comments_and_galleries">कमेंट और गैलरी ठीक करें</string>
+    <string name="fix_comments_and_galleries_description">और कमेंट और गैलरी फिर से लोड करता है।</string>
+    <string name="hide_shutdown_notice">बंद होने की सूचना छिपाएँ</string>
+    <string name="hide_shutdown_notice_description">ऐप शुरू होने पर बंद होने की सूचना छिपाता है।</string>
+    <string name="hide_ads">विज्ञापन छिपाएँ</string>
+    <string name="hide_ads_description">विज्ञापन और उनकी जगह छिपाता है।</string>
+    <string name="fix_redgifs">Redgifs ठीक करें</string>
+    <string name="fix_redgifs_description">Redgifs वीडियो फिर से आवाज़ के साथ चलाता है।</string>
+    <string name="fix_share_links">शेयर लिंक ठीक करें</string>
+    <string name="fix_share_links_description">Reddit के शेयर लिंक ऐप में खोलता है।</string>
+    <string name="fix_imgur">imgur ठीक करें</string>
+    <string name="fix_imgur_description">imgur एल्बम और उनके थंबनेल फिर से लोड करता है।</string>
+    <string name="fix_video_downloads">वीडियो डाउनलोड ठीक करें</string>
+    <string name="fix_video_downloads_description">Reddit वीडियो फिर से आवाज़ के साथ सेव करता है।</string>
+    <string name="hide_random_feeds">Random फ़ीड छिपाएँ</string>
+    <string name="hide_random_feeds_description">Random फ़ीड छिपाता है, जिन्हें Reddit ने हटा दिया है।</string>
+</resources>

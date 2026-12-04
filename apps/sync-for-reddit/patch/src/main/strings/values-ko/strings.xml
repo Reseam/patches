@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fix_thumbnails">썸네일 수정</string>
+    <string name="fix_thumbnails_description">링크, imgur 앨범, Redgifs 동영상의 썸네일을 다시 불러오게 합니다.</string>
+</resources>

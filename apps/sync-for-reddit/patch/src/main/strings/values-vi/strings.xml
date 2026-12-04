@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fix_thumbnails">Sửa lỗi hình thu nhỏ</string>
+    <string name="fix_thumbnails_description">Giúp tải lại hình thu nhỏ của liên kết, album imgur và video Redgifs.</string>
+</resources>

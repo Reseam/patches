@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fix_thumbnails">Исправить миниатюры</string>
+    <string name="fix_thumbnails_description">Миниатюры ссылок, альбомов imgur и видео Redgifs снова загружаются.</string>
+</resources>

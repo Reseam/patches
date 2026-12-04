@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="disable_app_rate_prompt">隐藏评分提示</string>
+    <string name="disable_app_rate_prompt_description">不再让 BaconReader 请你评分。</string>
+    <string name="show_request_errors">显示请求错误</string>
+    <string name="show_request_errors_description">显示请求失败的原因，而不是 BaconReader 的告别消息。</string>
+</resources>

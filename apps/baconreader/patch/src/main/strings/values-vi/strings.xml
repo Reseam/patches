@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="disable_app_rate_prompt">Ẩn lời mời đánh giá</string>
+    <string name="disable_app_rate_prompt_description">Ngăn BaconReader đề nghị bạn đánh giá.</string>
+    <string name="show_request_errors">Hiện lỗi yêu cầu</string>
+    <string name="show_request_errors_description">Cho biết lý do yêu cầu thất bại, thay vì lời chào tạm biệt của BaconReader.</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spoof_client">Giả mạo ứng dụng khách</string>
+    <string name="spoof_client_description">Báo cáo khóa API của ứng dụng khác với Reddit, vì Reddit đã thu hồi khóa của ứng dụng này.</string>
+    <string name="spoof_client_client_id">ID ứng dụng khách</string>
+    <string name="spoof_client_client_id_description">Khóa API của một ứng dụng đã cài đặt được đăng ký trên Reddit.</string>
+    <string name="spoof_client_redirect_uri">URI chuyển hướng</string>
+    <string name="spoof_client_redirect_uri_description">URI chuyển hướng đã đăng ký cùng ID ứng dụng khách.</string>
+    <string name="spoof_client_user_agent">User agent</string>
+    <string name="spoof_client_user_agent_description">User agent được gửi kèm các yêu cầu đến Reddit.</string>
+    <string name="fix_comments_and_galleries">Sửa lỗi bình luận và thư viện ảnh</string>
+    <string name="fix_comments_and_galleries_description">Giúp tải lại thêm bình luận và thư viện ảnh.</string>
+    <string name="hide_shutdown_notice">Ẩn thông báo ngừng hoạt động</string>
+    <string name="hide_shutdown_notice_description">Ẩn thông báo ngừng hoạt động khi khởi động.</string>
+    <string name="hide_ads">Ẩn quảng cáo</string>
+    <string name="hide_ads_description">Ẩn quảng cáo và khoảng trống chúng chiếm.</string>
+    <string name="fix_redgifs">Sửa lỗi Redgifs</string>
+    <string name="fix_redgifs_description">Giúp video Redgifs phát lại được, có âm thanh.</string>
+    <string name="fix_share_links">Sửa lỗi liên kết chia sẻ</string>
+    <string name="fix_share_links_description">Mở liên kết chia sẻ Reddit trong ứng dụng.</string>
+    <string name="fix_imgur">Sửa lỗi imgur</string>
+    <string name="fix_imgur_description">Giúp tải lại album imgur và hình thu nhỏ của chúng.</string>
+    <string name="fix_video_downloads">Sửa lỗi tải video</string>
+    <string name="fix_video_downloads_description">Lưu lại video Reddit kèm âm thanh.</string>
+    <string name="hide_random_feeds">Ẩn bảng tin Random</string>
+    <string name="hide_random_feeds_description">Ẩn các bảng tin Random mà Reddit đã gỡ bỏ.</string>
+</resources>

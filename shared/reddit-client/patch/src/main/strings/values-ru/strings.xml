@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spoof_client">Подменить клиент</string>
+    <string name="spoof_client_description">Сообщает Reddit API-ключ другого приложения, так как Reddit отозвал ключ этого приложения.</string>
+    <string name="spoof_client_client_id">ID клиента</string>
+    <string name="spoof_client_client_id_description">API-ключ установленного приложения, зарегистрированного в Reddit.</string>
+    <string name="spoof_client_redirect_uri">URI перенаправления</string>
+    <string name="spoof_client_redirect_uri_description">URI перенаправления, зарегистрированный вместе с ID клиента.</string>
+    <string name="spoof_client_user_agent">User agent</string>
+    <string name="spoof_client_user_agent_description">User agent, который отправляется в запросах к Reddit.</string>
+    <string name="fix_comments_and_galleries">Исправить комментарии и галереи</string>
+    <string name="fix_comments_and_galleries_description">Дополнительные комментарии и галереи снова загружаются.</string>
+    <string name="hide_shutdown_notice">Скрыть уведомление о закрытии</string>
+    <string name="hide_shutdown_notice_description">Скрывает уведомление о закрытии при запуске.</string>
+    <string name="hide_ads">Скрыть рекламу</string>
+    <string name="hide_ads_description">Скрывает рекламу и место, которое она занимает.</string>
+    <string name="fix_redgifs">Исправить Redgifs</string>
+    <string name="fix_redgifs_description">Видео Redgifs снова воспроизводятся со звуком.</string>
+    <string name="fix_share_links">Исправить ссылки для обмена</string>
+    <string name="fix_share_links_description">Открывает ссылки Reddit для обмена в приложении.</string>
+    <string name="fix_imgur">Исправить imgur</string>
+    <string name="fix_imgur_description">Альбомы imgur и их миниатюры снова загружаются.</string>
+    <string name="fix_video_downloads">Исправить скачивание видео</string>
+    <string name="fix_video_downloads_description">Снова сохраняет видео Reddit со звуком.</string>
+    <string name="hide_random_feeds">Скрыть ленты Random</string>
+    <string name="hide_random_feeds_description">Скрывает ленты Random, которые Reddit удалил.</string>
+</resources>

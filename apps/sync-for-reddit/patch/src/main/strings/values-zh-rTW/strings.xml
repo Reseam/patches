@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="fix_thumbnails">修正縮圖</string>
+    <string name="fix_thumbnails_description">讓連結、imgur 相簿和 Redgifs 影片的縮圖重新載入。</string>
+</resources>

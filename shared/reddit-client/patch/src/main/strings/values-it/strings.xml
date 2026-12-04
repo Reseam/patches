@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spoof_client">Simula il client</string>
+    <string name="spoof_client_description">Dichiara a Reddit la chiave API di un’altra app, perché Reddit ha revocato quella di questa app.</string>
+    <string name="spoof_client_client_id">ID client</string>
+    <string name="spoof_client_client_id_description">La chiave API di un’app installata registrata su Reddit.</string>
+    <string name="spoof_client_redirect_uri">URI di reindirizzamento</string>
+    <string name="spoof_client_redirect_uri_description">L’URI di reindirizzamento registrato con l’ID client.</string>
+    <string name="spoof_client_user_agent">User agent</string>
+    <string name="spoof_client_user_agent_description">Lo user agent inviato con le richieste a Reddit.</string>
+    <string name="fix_comments_and_galleries">Ripara commenti e gallerie</string>
+    <string name="fix_comments_and_galleries_description">Fa caricare di nuovo altri commenti e le gallerie.</string>
+    <string name="hide_shutdown_notice">Nascondi l’avviso di chiusura</string>
+    <string name="hide_shutdown_notice_description">Nasconde l’avviso di chiusura all’avvio.</string>
+    <string name="hide_ads">Nascondi gli annunci</string>
+    <string name="hide_ads_description">Nasconde gli annunci e lo spazio che occupano.</string>
+    <string name="fix_redgifs">Ripara Redgifs</string>
+    <string name="fix_redgifs_description">Fa riprodurre di nuovo i video di Redgifs con l\'audio.</string>
+    <string name="fix_share_links">Ripara i link di condivisione</string>
+    <string name="fix_share_links_description">Apre nell’app i link di condivisione di Reddit.</string>
+    <string name="fix_imgur">Ripara imgur</string>
+    <string name="fix_imgur_description">Fa caricare di nuovo gli album di imgur e le loro miniature.</string>
+    <string name="fix_video_downloads">Ripara i download dei video</string>
+    <string name="fix_video_downloads_description">Salva di nuovo i video di Reddit con l’audio.</string>
+    <string name="hide_random_feeds">Nascondi i feed Random</string>
+    <string name="hide_random_feeds_description">Nasconde i feed Random, che Reddit ha rimosso.</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spoof_client">Falsear cliente</string>
+    <string name="spoof_client_description">Indica a Reddit la clave de API de otra app, ya que Reddit revocó la de esta app.</string>
+    <string name="spoof_client_client_id">ID de cliente</string>
+    <string name="spoof_client_client_id_description">La clave de API de una app instalada registrada en Reddit.</string>
+    <string name="spoof_client_redirect_uri">URI de redirección</string>
+    <string name="spoof_client_redirect_uri_description">La URI de redirección registrada con el ID de cliente.</string>
+    <string name="spoof_client_user_agent">Agente de usuario</string>
+    <string name="spoof_client_user_agent_description">El agente de usuario que se envía en las solicitudes a Reddit.</string>
+    <string name="fix_comments_and_galleries">Arreglar comentarios y galerías</string>
+    <string name="fix_comments_and_galleries_description">Hace que vuelvan a cargar más comentarios y las galerías.</string>
+    <string name="hide_shutdown_notice">Ocultar aviso de cierre</string>
+    <string name="hide_shutdown_notice_description">Oculta el aviso de cierre al iniciar.</string>
+    <string name="hide_ads">Ocultar anuncios</string>
+    <string name="hide_ads_description">Oculta los anuncios y el espacio que ocupan.</string>
+    <string name="fix_redgifs">Arreglar Redgifs</string>
+    <string name="fix_redgifs_description">Hace que los videos de Redgifs vuelvan a reproducirse con sonido.</string>
+    <string name="fix_share_links">Arreglar enlaces compartidos</string>
+    <string name="fix_share_links_description">Abre en la app los enlaces compartidos de Reddit.</string>
+    <string name="fix_imgur">Arreglar imgur</string>
+    <string name="fix_imgur_description">Hace que los álbumes de imgur y sus miniaturas vuelvan a cargar.</string>
+    <string name="fix_video_downloads">Arreglar descargas de videos</string>
+    <string name="fix_video_downloads_description">Vuelve a guardar los videos de Reddit con sonido.</string>
+    <string name="hide_random_feeds">Ocultar feeds Random</string>
+    <string name="hide_random_feeds_description">Oculta los feeds Random, que Reddit eliminó.</string>
+</resources>

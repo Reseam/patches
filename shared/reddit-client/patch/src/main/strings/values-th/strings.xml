@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spoof_client">ปลอมไคลเอนต์</string>
+    <string name="spoof_client_description">รายงานคีย์ API ของแอปอื่นต่อ Reddit เพราะ Reddit เพิกถอนคีย์ของแอปนี้แล้ว</string>
+    <string name="spoof_client_client_id">รหัสไคลเอนต์</string>
+    <string name="spoof_client_client_id_description">คีย์ API ของแอปที่ติดตั้งซึ่งลงทะเบียนไว้กับ Reddit</string>
+    <string name="spoof_client_redirect_uri">URI เปลี่ยนเส้นทาง</string>
+    <string name="spoof_client_redirect_uri_description">URI เปลี่ยนเส้นทางที่ลงทะเบียนไว้กับรหัสไคลเอนต์</string>
+    <string name="spoof_client_user_agent">User agent</string>
+    <string name="spoof_client_user_agent_description">User agent ที่ส่งไปกับคำขอถึง Reddit</string>
+    <string name="fix_comments_and_galleries">แก้ไขความคิดเห็นและแกลเลอรี</string>
+    <string name="fix_comments_and_galleries_description">ทำให้ความคิดเห็นเพิ่มเติมและแกลเลอรีโหลดได้อีกครั้ง</string>
+    <string name="hide_shutdown_notice">ซ่อนประกาศปิดให้บริการ</string>
+    <string name="hide_shutdown_notice_description">ซ่อนประกาศปิดให้บริการเมื่อเปิดแอป</string>
+    <string name="hide_ads">ซ่อนโฆษณา</string>
+    <string name="hide_ads_description">ซ่อนโฆษณาและพื้นที่ที่โฆษณาใช้</string>
+    <string name="fix_redgifs">แก้ไข Redgifs</string>
+    <string name="fix_redgifs_description">ทำให้วิดีโอ Redgifs เล่นได้อีกครั้งพร้อมเสียง</string>
+    <string name="fix_share_links">แก้ไขลิงก์แชร์</string>
+    <string name="fix_share_links_description">เปิดลิงก์แชร์ของ Reddit ในแอป</string>
+    <string name="fix_imgur">แก้ไข imgur</string>
+    <string name="fix_imgur_description">ทำให้อัลบั้ม imgur และภาพขนาดย่อโหลดได้อีกครั้ง</string>
+    <string name="fix_video_downloads">แก้ไขการดาวน์โหลดวิดีโอ</string>
+    <string name="fix_video_downloads_description">บันทึกวิดีโอ Reddit พร้อมเสียงได้อีกครั้ง</string>
+    <string name="hide_random_feeds">ซ่อนฟีด Random</string>
+    <string name="hide_random_feeds_description">ซ่อนฟีด Random ที่ Reddit นำออกแล้ว</string>
+</resources>

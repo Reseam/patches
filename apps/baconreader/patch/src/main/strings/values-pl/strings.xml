@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="disable_app_rate_prompt">Ukryj prośbę o ocenę</string>
+    <string name="disable_app_rate_prompt_description">BaconReader nie prosi już o ocenę aplikacji.</string>
+    <string name="show_request_errors">Pokazuj błędy żądań</string>
+    <string name="show_request_errors_description">Pokazuje, dlaczego żądanie się nie powiodło, zamiast pożegnalnej wiadomości BaconReader.</string>
+</resources>

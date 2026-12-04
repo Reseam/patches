@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spoof_client">Falsificar cliente</string>
+    <string name="spoof_client_description">Informa ao Reddit a chave de API de outro app, já que o Reddit revogou a deste app.</string>
+    <string name="spoof_client_client_id">ID do cliente</string>
+    <string name="spoof_client_client_id_description">A chave de API de um app instalado registrado no Reddit.</string>
+    <string name="spoof_client_redirect_uri">URI de redirecionamento</string>
+    <string name="spoof_client_redirect_uri_description">A URI de redirecionamento registrada com o ID do cliente.</string>
+    <string name="spoof_client_user_agent">User agent</string>
+    <string name="spoof_client_user_agent_description">O user agent enviado nas solicitações ao Reddit.</string>
+    <string name="fix_comments_and_galleries">Corrigir comentários e galerias</string>
+    <string name="fix_comments_and_galleries_description">Faz mais comentários e as galerias carregarem de novo.</string>
+    <string name="hide_shutdown_notice">Ocultar aviso de encerramento</string>
+    <string name="hide_shutdown_notice_description">Oculta o aviso de encerramento ao abrir.</string>
+    <string name="hide_ads">Ocultar anúncios</string>
+    <string name="hide_ads_description">Oculta os anúncios e o espaço que ocupam.</string>
+    <string name="fix_redgifs">Corrigir Redgifs</string>
+    <string name="fix_redgifs_description">Faz os vídeos do Redgifs tocarem de novo, com som.</string>
+    <string name="fix_share_links">Corrigir links de compartilhamento</string>
+    <string name="fix_share_links_description">Abre no app os links de compartilhamento do Reddit.</string>
+    <string name="fix_imgur">Corrigir imgur</string>
+    <string name="fix_imgur_description">Faz os álbuns do imgur e suas miniaturas carregarem de novo.</string>
+    <string name="fix_video_downloads">Corrigir downloads de vídeos</string>
+    <string name="fix_video_downloads_description">Volta a salvar vídeos do Reddit com som.</string>
+    <string name="hide_random_feeds">Ocultar feeds Random</string>
+    <string name="hide_random_feeds_description">Oculta os feeds Random, que o Reddit removeu.</string>
+</resources>

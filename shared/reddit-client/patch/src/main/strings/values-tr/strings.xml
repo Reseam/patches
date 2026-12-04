@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spoof_client">İstemciyi taklit et</string>
+    <string name="spoof_client_description">Reddit bu uygulamanın anahtarını iptal ettiği için Reddit\'e başka bir uygulamanın API anahtarını bildirir.</string>
+    <string name="spoof_client_client_id">İstemci kimliği</string>
+    <string name="spoof_client_client_id_description">Reddit\'e kayıtlı, yüklü bir uygulamanın API anahtarı.</string>
+    <string name="spoof_client_redirect_uri">Yönlendirme URI\'si</string>
+    <string name="spoof_client_redirect_uri_description">İstemci kimliğiyle kaydedilen yönlendirme URI\'si.</string>
+    <string name="spoof_client_user_agent">Kullanıcı aracısı</string>
+    <string name="spoof_client_user_agent_description">Reddit\'e gönderilen isteklerle giden kullanıcı aracısı.</string>
+    <string name="fix_comments_and_galleries">Yorumları ve galerileri düzelt</string>
+    <string name="fix_comments_and_galleries_description">Daha fazla yorumun ve galerilerin yeniden yüklenmesini sağlar.</string>
+    <string name="hide_shutdown_notice">Kapanış bildirimini gizle</string>
+    <string name="hide_shutdown_notice_description">Açılıştaki kapanış bildirimini gizler.</string>
+    <string name="hide_ads">Reklamları gizle</string>
+    <string name="hide_ads_description">Reklamları ve kapladıkları alanı gizler.</string>
+    <string name="fix_redgifs">Redgifs\'i düzelt</string>
+    <string name="fix_redgifs_description">Redgifs videolarının yeniden sesli oynamasını sağlar.</string>
+    <string name="fix_share_links">Paylaşım bağlantılarını düzelt</string>
+    <string name="fix_share_links_description">Reddit paylaşım bağlantılarını uygulamada açar.</string>
+    <string name="fix_imgur">imgur\'u düzelt</string>
+    <string name="fix_imgur_description">imgur albümlerinin ve küçük resimlerinin yeniden yüklenmesini sağlar.</string>
+    <string name="fix_video_downloads">Video indirmelerini düzelt</string>
+    <string name="fix_video_downloads_description">Reddit videolarını yeniden sesiyle birlikte kaydeder.</string>
+    <string name="hide_random_feeds">Random akışlarını gizle</string>
+    <string name="hide_random_feeds_description">Reddit\'in kaldırdığı Random akışlarını gizler.</string>
+</resources>

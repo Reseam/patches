@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spoof_client">انتحال العميل</string>
+    <string name="spoof_client_description">يعرّف Reddit بمفتاح API لتطبيق آخر، لأن Reddit ألغى مفتاح هذا التطبيق.</string>
+    <string name="spoof_client_client_id">معرّف العميل</string>
+    <string name="spoof_client_client_id_description">مفتاح API لتطبيق مثبّت مسجّل على Reddit.</string>
+    <string name="spoof_client_redirect_uri">عنوان URI لإعادة التوجيه</string>
+    <string name="spoof_client_redirect_uri_description">عنوان URI لإعادة التوجيه المسجّل مع معرّف العميل.</string>
+    <string name="spoof_client_user_agent">وكيل المستخدم</string>
+    <string name="spoof_client_user_agent_description">وكيل المستخدم المُرسل مع الطلبات إلى Reddit.</string>
+    <string name="fix_comments_and_galleries">إصلاح التعليقات والمعارض</string>
+    <string name="fix_comments_and_galleries_description">يجعل المزيد من التعليقات والمعارض يُحمَّل مجددًا.</string>
+    <string name="hide_shutdown_notice">إخفاء إشعار الإغلاق</string>
+    <string name="hide_shutdown_notice_description">يُخفي إشعار الإغلاق عند بدء التشغيل.</string>
+    <string name="hide_ads">إخفاء الإعلانات</string>
+    <string name="hide_ads_description">يُخفي الإعلانات والمساحة التي تشغلها.</string>
+    <string name="fix_redgifs">إصلاح Redgifs</string>
+    <string name="fix_redgifs_description">يجعل مقاطع Redgifs تعمل مجددًا مع الصوت.</string>
+    <string name="fix_share_links">إصلاح روابط المشاركة</string>
+    <string name="fix_share_links_description">يفتح روابط مشاركة Reddit داخل التطبيق.</string>
+    <string name="fix_imgur">إصلاح imgur</string>
+    <string name="fix_imgur_description">يجعل ألبومات imgur وصورها المصغّرة تُحمَّل مجددًا.</string>
+    <string name="fix_video_downloads">إصلاح تنزيل الفيديو</string>
+    <string name="fix_video_downloads_description">يحفظ مقاطع فيديو Reddit مع الصوت مجددًا.</string>
+    <string name="hide_random_feeds">إخفاء خلاصات Random</string>
+    <string name="hide_random_feeds_description">يُخفي خلاصات Random التي أزالها Reddit.</string>
+</resources>

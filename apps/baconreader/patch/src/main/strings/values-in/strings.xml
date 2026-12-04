@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="disable_app_rate_prompt">Sembunyikan ajakan memberi rating</string>
+    <string name="disable_app_rate_prompt_description">Mencegah BaconReader meminta Anda memberi rating.</string>
+    <string name="show_request_errors">Tampilkan error permintaan</string>
+    <string name="show_request_errors_description">Menampilkan alasan permintaan gagal, bukan pesan perpisahan BaconReader.</string>
+</resources>

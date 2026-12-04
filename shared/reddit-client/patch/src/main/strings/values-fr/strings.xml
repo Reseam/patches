@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spoof_client">Simuler le client</string>
+    <string name="spoof_client_description">Déclare à Reddit la clé d’API d’une autre application, car Reddit a révoqué celle de cette application.</string>
+    <string name="spoof_client_client_id">ID client</string>
+    <string name="spoof_client_client_id_description">La clé d’API d’une application installée enregistrée sur Reddit.</string>
+    <string name="spoof_client_redirect_uri">URI de redirection</string>
+    <string name="spoof_client_redirect_uri_description">L’URI de redirection enregistrée avec l’ID client.</string>
+    <string name="spoof_client_user_agent">User-agent</string>
+    <string name="spoof_client_user_agent_description">Le user-agent envoyé avec les requêtes à Reddit.</string>
+    <string name="fix_comments_and_galleries">Réparer les commentaires et les galeries</string>
+    <string name="fix_comments_and_galleries_description">Fait de nouveau charger plus de commentaires et les galeries.</string>
+    <string name="hide_shutdown_notice">Masquer l’annonce de fermeture</string>
+    <string name="hide_shutdown_notice_description">Masque l’annonce de fermeture au démarrage.</string>
+    <string name="hide_ads">Masquer les publicités</string>
+    <string name="hide_ads_description">Masque les publicités et l’espace qu’elles occupent.</string>
+    <string name="fix_redgifs">Réparer Redgifs</string>
+    <string name="fix_redgifs_description">Fait de nouveau lire les vidéos Redgifs, avec le son.</string>
+    <string name="fix_share_links">Réparer les liens de partage</string>
+    <string name="fix_share_links_description">Ouvre les liens de partage Reddit dans l’application.</string>
+    <string name="fix_imgur">Réparer imgur</string>
+    <string name="fix_imgur_description">Fait de nouveau charger les albums imgur et leurs miniatures.</string>
+    <string name="fix_video_downloads">Réparer les téléchargements de vidéos</string>
+    <string name="fix_video_downloads_description">Enregistre de nouveau les vidéos Reddit avec le son.</string>
+    <string name="hide_random_feeds">Masquer les flux Random</string>
+    <string name="hide_random_feeds_description">Masque les flux Random, que Reddit a supprimés.</string>
+</resources>

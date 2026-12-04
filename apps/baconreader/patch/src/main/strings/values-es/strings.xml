@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="disable_app_rate_prompt">Ocultar petición de valoración</string>
+    <string name="disable_app_rate_prompt_description">Evita que BaconReader te pida que lo valores.</string>
+    <string name="show_request_errors">Mostrar errores de solicitud</string>
+    <string name="show_request_errors_description">Muestra por qué falló una solicitud, en lugar del mensaje de despedida de BaconReader.</string>
+</resources>

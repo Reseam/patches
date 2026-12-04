@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="disable_app_rate_prompt">Скрыть просьбу об оценке</string>
+    <string name="disable_app_rate_prompt_description">BaconReader больше не просит оценить приложение.</string>
+    <string name="show_request_errors">Показывать ошибки запросов</string>
+    <string name="show_request_errors_description">Показывает, почему запрос не удался, вместо прощального сообщения BaconReader.</string>
+</resources>
