@@ -12,24 +12,24 @@ let lowercaseKeywords: string[] | undefined;
 // Chat renders a line many times, so the extension remembers whether each line matched a keyword.
 const verdicts = new WeakMap<object, boolean>();
 
-/** Returns the blacklisted keywords in lowercase. It reads them once, so a change to them applies after a restart. */
-function blacklistedKeywords(): string[] {
-    lowercaseKeywords ??= (NativeModules.ReseamTwitchChatKeywords?.blacklistedKeywords() ?? "")
+/** Returns the hidden keywords in lowercase. It reads them once, so a change to them applies after a restart. */
+function hiddenKeywords(): string[] {
+    lowercaseKeywords ??= (NativeModules.ReseamTwitchChatKeywords?.hiddenKeywords() ?? "")
         .split("\n")
         .map(keyword => keyword.trim().toLowerCase())
         .filter(keyword => keyword !== "");
     return lowercaseKeywords;
 }
 
-export function isBlacklisted(props: LineProps | null | undefined) {
+export function hasHiddenKeyword(props: LineProps | null | undefined) {
     const line = props?.line;
-    const keywords = blacklistedKeywords();
+    const keywords = hiddenKeywords();
     if (line == null || typeof line.body !== "string" || keywords.length === 0) return false;
-    let blacklisted = verdicts.get(line);
-    if (blacklisted === undefined) {
+    let hidden = verdicts.get(line);
+    if (hidden === undefined) {
         const body = line.body.toLowerCase();
-        blacklisted = keywords.some(keyword => body.includes(keyword));
-        verdicts.set(line, blacklisted);
+        hidden = keywords.some(keyword => body.includes(keyword));
+        verdicts.set(line, hidden);
     }
-    return blacklisted;
+    return hidden;
 }

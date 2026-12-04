@@ -64,8 +64,8 @@
     <string name="keep_chat_after_a_clear_description">Keeps the messages in chat when a moderator clears it, without Twitch\'s Chat was cleared by a moderator line.</string>
     <string name="hide_blocked_messages">Hide blocked messages</string>
     <string name="hide_blocked_messages_description">In channels you moderate, removes the placeholder Twitch shows for a blocked user\'s message.</string>
-    <string name="blacklist_keywords_in_chat">Blacklist keywords in chat</string>
-    <string name="blacklist_keywords_in_chat_description">Hides chat messages and notices whose text contains a keyword you blacklist.</string>
+    <string name="hide_messages_with_keywords">Hide messages with keywords</string>
+    <string name="hide_messages_with_keywords_description">Hides chat messages and notices that contain a word or phrase you list.</string>
     <string name="shrink_giant_emotes">Shrink giant emotes</string>
     <string name="shrink_giant_emotes_description">Shows emotes gigantified with Bits at normal size.</string>
     <string name="third_party_emotes">Third-party emotes</string>

@@ -19,9 +19,9 @@ private const val CHAT_KEYWORDS_MODULE_NAME = "ReseamTwitchChatKeywords"
 class ChatKeywordsModule(context: ReactApplicationContext) : ReactContextBaseJavaModule(context) {
     override fun getName(): String = CHAT_KEYWORDS_MODULE_NAME
 
-    /** Returns the keywords the user blacklisted, one per line. */
+    /** Returns the keywords whose messages the user hides, one per line. */
     @ReactMethod(isBlockingSynchronousMethod = true)
-    fun blacklistedKeywords(): String = ChatSettings.blacklistedKeywords.value
+    fun hiddenKeywords(): String = ChatSettings.hiddenKeywords.value
 
     companion object {
         @Export

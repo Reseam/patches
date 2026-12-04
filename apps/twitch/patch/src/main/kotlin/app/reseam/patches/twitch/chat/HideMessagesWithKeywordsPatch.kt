@@ -18,8 +18,8 @@ import app.reseam.twitch.chatkeywords.bindings.ChatKeywordsModule
 import app.reseam.twitch.settings.ChatSettings
 import app.reseam.twitch.settings.TwitchStrings
 
-val blacklistKeywordsInChat = patch(TwitchPatchStrings.blacklistKeywordsInChat) {
-    description(TwitchPatchStrings.blacklistKeywordsInChatDescription)
+val hideMessagesWithKeywords = patch(TwitchPatchStrings.hideMessagesWithKeywords) {
+    description(TwitchPatchStrings.hideMessagesWithKeywordsDescription)
     compatibleWith(TWITCH)
     dependsOn(twitchModules)
     settings(
@@ -27,19 +27,19 @@ val blacklistKeywordsInChat = patch(TwitchPatchStrings.blacklistKeywordsInChat) 
         section(
             TwitchSettingsPages.Chat,
             TwitchStrings.sectionChatMessages,
-            ChatSettings.blacklistKeywordsInChat,
-            ChatSettings.blacklistedKeywords,
+            ChatSettings.hideMessagesWithKeywords,
+            ChatSettings.hiddenKeywords,
         ),
     )
 
     execute {
-        gate(ChatSettings.blacklistKeywordsInChat) {
+        gate(ChatSettings.hideMessagesWithKeywords) {
             // Hermes hooks read only toggles, so the chat extension reads the keywords through a Reseam module.
             reactNativeModules.after { returnValue(ChatKeywordsModule.withChatKeywordsModule(result, param(0))) }
 
             // A line keeps its text, chat never recycles its component, and the extension reads the keywords once,
             // so skipping its React hooks is safe.
-            chatLine.before { whenTrue(ChatKeywords.isBlacklisted(param(0))) { returnNull() } }
+            chatLine.before { whenTrue(ChatKeywords.hasHiddenKeyword(param(0))) { returnNull() } }
         }
     }
 }
