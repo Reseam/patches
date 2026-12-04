@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="disable_app_rate_prompt">Hide rating prompt</string>
+    <string name="disable_app_rate_prompt_description">Stops BaconReader from asking you to rate it.</string>
+    <string name="show_request_errors">Show request errors</string>
+    <string name="show_request_errors_description">Shows why a request failed instead of BaconReader\'s farewell message.</string>
+</resources>
