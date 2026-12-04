@@ -3,6 +3,7 @@
 
 package app.reseam.patches.universal
 
+import app.reseam.patch.ResourceScope
 import app.reseam.patch.XmlElement
 import app.reseam.patch.methods
 import app.reseam.patch.patch
@@ -99,6 +100,13 @@ val changePackageName = patch(UniversalPatchStrings.changePackageName) {
 
         val count = literals.sumOf { old -> rename(old)?.let { bytecode.replaceAllStrings(old, it) } ?: 0 }
 
+        // Code also reads them from string resources, the form a build-time resValue takes.
+        val pooled = resources.components().map(resources::component).sumOf { table ->
+            table.poolStrings().filter { (_, value) -> value in literals }
+                .onEach { (index, value) -> table.poolSet(index, renameName(value)) }
+                .count()
+        }
+
         // The package name has other uses, so only account API callers get the new type.
         val typeLiterals = accountTypes.entries.sumOf { (old, new) ->
             if (old != original) return@sumOf bytecode.replaceAllStrings(old, new)
@@ -116,7 +124,7 @@ val changePackageName = patch(UniversalPatchStrings.changePackageName) {
         }
 
         log.info(
-            "Renamed $original to $renamed across ${literals.size} names, $count literals, " +
+            "Renamed $original to $renamed across ${literals.size} names, $count literals, $pooled resource strings, " +
                 "$uris content:// URIs, $intents intents and ${accountTypes.size} account types " +
                 "($typeLiterals literals)",
         )
@@ -128,6 +136,9 @@ private const val TARGET_PACKAGE = "android:targetPackage"
 private const val ACCOUNT_TYPE = "android:accountType"
 private val ACCOUNT_TYPE_DECLARATIONS = listOf("account-authenticator", "sync-adapter")
 private val ACCOUNT_APIS = listOf("android.accounts.AccountManager", "android.accounts.Account")
+
+private fun ResourceScope.poolStrings(): Sequence<Pair<UInt, String>> =
+    generateSequence(0u, UInt::inc).map { index -> poolGet(index)?.let { index to it } }.takeWhile { it != null }.filterNotNull()
 
 private fun XmlElement.descendants(): Sequence<XmlElement> =
     sequenceOf(this) + children.asSequence().flatMap { it.descendants() }
