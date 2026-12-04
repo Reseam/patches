@@ -18,6 +18,10 @@
     <string name="hide_create_button_description">Ukrywa przycisk Utwórz na dolnym pasku i w panelu bocznym.</string>
     <string name="hide_stories_shelf">Ukryj rząd relacji</string>
     <string name="hide_stories_shelf_description">Ukrywa rząd relacji u góry Strony głównej.</string>
+    <string name="hide_recaps">Ukryj podsumowania</string>
+    <string name="hide_recaps_description">Ukrywa rzędy podsumowań na stronach kategorii i kanałów.</string>
+    <string name="fix_push_notifications">Napraw powiadomienia push</string>
+    <string name="fix_push_notifications_description">Sprawia, że powiadomienia push docierają po załataniu.</string>
     <string name="block_analytics">Blokuj analitykę</string>
     <string name="block_analytics_description">Zatrzymuje comScore, Nielsen, Sentry, Crashlytics, Sprig i Branch.</string>
     <string name="disable_update_prompts">Wyłącz prośby o aktualizację</string>
@@ -32,6 +36,8 @@
     <string name="refresh_stream_description">Ponownie wczytuje zawieszoną transmisję, tak jak przycisk Spróbuj ponownie w Twitchu.</string>
     <string name="show_vod_chapters">Pokazuj rozdziały VOD</string>
     <string name="show_vod_chapters_description">Dodaje do odtwarzacza VOD przycisk Rozdziały, który pokazuje zmiany kategorii transmisji i przechodzi do wybranej.</string>
+    <string name="show_low_latency_toggle">Pokaż przełącznik niskiego opóźnienia</string>
+    <string name="show_low_latency_toggle_description">Dodaje ukryty przełącznik odtwarzacza z niskim opóźnieniem Twitcha do ustawień transmisji na żywo, aby można było wyłączyć niskie opóźnienie jak na stronie.</string>
     <string name="hide_subscription_upsells">Ukryj zachęty do subskrypcji</string>
     <string name="hide_subscription_upsells_description">Ukrywa przyciski Subskrybuj i Podaruj suba oraz oferty Turbo.</string>
     <string name="hide_player_overlay_buttons">Ukryj przyciski na odtwarzaczu</string>
@@ -46,6 +52,8 @@
     <string name="hide_community_highlights_description">Ukrywa przypięte wiadomości, Hype Train, ankiety, prognozy i inne wyróżnienia nad czatem.</string>
     <string name="hide_unique_chat_banner">Ukryj baner unikalnego czatu</string>
     <string name="hide_unique_chat_banner_description">Ukrywa baner unikalnego czatu nad polem czatu.</string>
+    <string name="hide_extensions">Ukryj rozszerzenia</string>
+    <string name="hide_extensions_description">Ukrywa przyciski rozszerzeń takich jak Tangia Interactions nad czatem i na stronach kanałów.</string>
     <string name="hide_chat_badges">Ukryj odznaki na czacie</string>
     <string name="hide_chat_badges_description">Ukrywa odznaki obok nazw na czacie.</string>
     <string name="hide_welcome_message">Ukryj wiadomość powitalną</string>
@@ -56,10 +64,12 @@
     <string name="keep_chat_after_a_clear_description">Zachowuje wiadomości na czacie, gdy moderator go czyści, bez wiersza Twitcha Czat został wyczyszczony przez moderatora.</string>
     <string name="hide_blocked_messages">Ukryj zablokowane wiadomości</string>
     <string name="hide_blocked_messages_description">Na kanałach, które moderujesz, usuwa symbol zastępczy, który Twitch pokazuje zamiast wiadomości zablokowanego użytkownika.</string>
+    <string name="hide_messages_with_keywords">Ukryj wiadomości ze słowami kluczowymi</string>
+    <string name="hide_messages_with_keywords_description">Ukrywa wiadomości i powiadomienia czatu zawierające słowo lub frazę z Twojej listy.</string>
     <string name="shrink_giant_emotes">Zmniejszaj gigantyczne emotki</string>
     <string name="shrink_giant_emotes_description">Pokazuje w normalnym rozmiarze emotki powiększone za Bits.</string>
     <string name="third_party_emotes">Emotki innych firm</string>
-    <string name="third_party_emotes_description">Pokazuje na czacie emotki 7TV, BetterTTV i FrankerFaceZ, wczytane z tych usług.</string>
+    <string name="third_party_emotes_description">Pokazuje emotki 7TV, BetterTTV i FrankerFaceZ na czacie i w wyborze emotek, a te usługi widzą Twój adres IP i otwierane kanały.</string>
     <string name="hide_sub_and_gift_notices">Ukryj powiadomienia o subach i prezentach</string>
     <string name="hide_sub_and_gift_notices_description">Ukrywa wiersze czatu o subach, przedłużeniach i podarowanych subach.</string>
     <string name="hide_shared_chat_from_other_channels">Ukryj wspólny czat innych kanałów</string>

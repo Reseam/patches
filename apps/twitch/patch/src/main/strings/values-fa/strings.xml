@@ -18,6 +18,10 @@
     <string name="hide_create_button_description">دکمهٔ Create را در نوار پایین و نوار کناری پنهان می‌کند.</string>
     <string name="hide_stories_shelf">پنهان کردن ردیف استوری‌ها</string>
     <string name="hide_stories_shelf_description">ردیف استوری‌های بالای Home را پنهان می‌کند.</string>
+    <string name="hide_recaps">پنهان کردن خلاصه‌ها</string>
+    <string name="hide_recaps_description">ردیف‌های خلاصه را در صفحه‌های دسته و کانال پنهان می‌کند.</string>
+    <string name="fix_push_notifications">رفع مشکل اعلان‌ها</string>
+    <string name="fix_push_notifications_description">کاری می‌کند که اعلان‌ها پس از وصله کردن برسند.</string>
     <string name="block_analytics">مسدود کردن آمارگیری</string>
     <string name="block_analytics_description">comScore، Nielsen، Sentry، Crashlytics، Sprig و Branch را متوقف می‌کند.</string>
     <string name="disable_update_prompts">غیرفعال کردن درخواست‌های به‌روزرسانی</string>
@@ -32,6 +36,8 @@
     <string name="refresh_stream_description">پخش گیرکرده را مثل دکمهٔ Retry در Twitch دوباره بارگیری می‌کند.</string>
     <string name="show_vod_chapters">نمایش فصل‌های VOD</string>
     <string name="show_vod_chapters_description">به پخش‌کنندهٔ VOD دکمهٔ «فصل‌ها» را اضافه می‌کند که تغییرهای دستهٔ پخش را فهرست می‌کند و به موردی که انتخاب کنید می‌رود.</string>
+    <string name="show_low_latency_toggle">نمایش کلید تأخیر کم</string>
+    <string name="show_low_latency_toggle_description">کلید پنهان پخش‌کنندهٔ تأخیر کم Twitch را به تنظیمات پخش زنده اضافه می‌کند تا بتوانید مثل وب‌سایت تأخیر کم را خاموش کنید.</string>
     <string name="hide_subscription_upsells">پنهان کردن پیشنهادهای اشتراک</string>
     <string name="hide_subscription_upsells_description">دکمه‌های Subscribe و Gift a Sub و پیشنهادهای Turbo را پنهان می‌کند.</string>
     <string name="hide_player_overlay_buttons">پنهان کردن دکمه‌های روی پخش‌کننده</string>
@@ -46,6 +52,8 @@
     <string name="hide_community_highlights_description">پیام‌های سنجاق‌شده، Hype Train، نظرسنجی‌ها، پیش‌بینی‌ها و دیگر برجسته‌های بالای چت را پنهان می‌کند.</string>
     <string name="hide_unique_chat_banner">پنهان کردن بنر چت یکتا</string>
     <string name="hide_unique_chat_banner_description">بنر چت یکتا را بالای کادر چت پنهان می‌کند.</string>
+    <string name="hide_extensions">پنهان کردن افزونه‌ها</string>
+    <string name="hide_extensions_description">دکمه‌های افزونه‌هایی مانند Tangia Interactions را بالای چت و در صفحه‌های کانال پنهان می‌کند.</string>
     <string name="hide_chat_badges">پنهان کردن نشان‌های چت</string>
     <string name="hide_chat_badges_description">نشان‌های کنار نام‌ها را در چت پنهان می‌کند.</string>
     <string name="hide_welcome_message">پنهان کردن پیام خوشامد</string>
@@ -56,10 +64,12 @@
     <string name="keep_chat_after_a_clear_description">وقتی ناظری چت را پاک می‌کند پیام‌ها را نگه می‌دارد، بدون سطر Chat was cleared by a moderator در Twitch.</string>
     <string name="hide_blocked_messages">پنهان کردن پیام‌های مسدودشده</string>
     <string name="hide_blocked_messages_description">در کانال‌هایی که نظارت می‌کنید، جای‌نگهداری را که Twitch به‌جای پیام کاربر مسدودشده نشان می‌دهد حذف می‌کند.</string>
+    <string name="hide_messages_with_keywords">پنهان کردن پیام‌های دارای کلیدواژه</string>
+    <string name="hide_messages_with_keywords_description">پیام‌ها و اعلان‌های چت را که واژه یا عبارتی از فهرست شما را دارند پنهان می‌کند.</string>
     <string name="shrink_giant_emotes">کوچک کردن شکلک‌های غول‌پیکر</string>
     <string name="shrink_giant_emotes_description">شکلک‌هایی را که با Bits بزرگ شده‌اند در اندازهٔ عادی نشان می‌دهد.</string>
     <string name="third_party_emotes">ایموت‌های شخص‌ثالث</string>
-    <string name="third_party_emotes_description">ایموت‌های 7TV، BetterTTV و FrankerFaceZ را در چت نشان می‌دهد که از همان سرویس‌ها بارگیری می‌شوند.</string>
+    <string name="third_party_emotes_description">شکلک‌های 7TV، BetterTTV و FrankerFaceZ را در چت و انتخابگر شکلک نشان می‌دهد و این سرویس‌ها نشانی IP شما و کانال‌هایی را که باز می‌کنید می‌بینند.</string>
     <string name="hide_sub_and_gift_notices">پنهان کردن اعلان‌های اشتراک و هدیه</string>
     <string name="hide_sub_and_gift_notices_description">سطرهای چت مربوط به اشتراک، تمدید اشتراک و اشتراک هدیه را پنهان می‌کند.</string>
     <string name="hide_shared_chat_from_other_channels">پنهان کردن چت مشترک کانال‌های دیگر</string>

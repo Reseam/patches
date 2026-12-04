@@ -18,6 +18,10 @@
     <string name="hide_create_button_description">下部バーとサイドレールの Create ボタンを非表示にします。</string>
     <string name="hide_stories_shelf">ストーリーの列を非表示</string>
     <string name="hide_stories_shelf_description">Home の上部にあるストーリーの列を非表示にします。</string>
+    <string name="hide_recaps">リキャップを非表示</string>
+    <string name="hide_recaps_description">カテゴリページとチャンネルページのリキャップの列を非表示にします。</string>
+    <string name="fix_push_notifications">プッシュ通知を修正</string>
+    <string name="fix_push_notifications_description">パッチ適用後もプッシュ通知が届くようにします。</string>
     <string name="block_analytics">アナリティクスをブロック</string>
     <string name="block_analytics_description">comScore、Nielsen、Sentry、Crashlytics、Sprig、Branch を止めます。</string>
     <string name="disable_update_prompts">アップデートの案内を無効にする</string>
@@ -32,6 +36,8 @@
     <string name="refresh_stream_description">止まった配信を Twitch の Retry ボタンと同じように再読み込みします。</string>
     <string name="show_vod_chapters">VOD のチャプターを表示</string>
     <string name="show_vod_chapters_description">VOD プレーヤーにチャプターボタンを追加し、配信のカテゴリ変更を一覧表示して、選んだ位置に移動します。</string>
+    <string name="show_low_latency_toggle">低遅延の切り替えを表示</string>
+    <string name="show_low_latency_toggle_description">Twitch の隠れた低遅延プレーヤーのスイッチをライブ配信の設定に追加し、ウェブサイトと同じように低遅延をオフにできるようにします。</string>
     <string name="hide_subscription_upsells">サブスクの勧誘を非表示</string>
     <string name="hide_subscription_upsells_description">Subscribe と Gift a Sub のボタン、Turbo の案内を非表示にします。</string>
     <string name="hide_player_overlay_buttons">プレーヤー上のボタンを非表示</string>
@@ -46,6 +52,8 @@
     <string name="hide_community_highlights_description">チャット上部の固定メッセージ、ハイプトレイン、投票、予想などのハイライトを非表示にします。</string>
     <string name="hide_unique_chat_banner">ユニークチャットのバナーを非表示</string>
     <string name="hide_unique_chat_banner_description">チャット入力欄の上に表示されるユニークチャットのバナーを非表示にします。</string>
+    <string name="hide_extensions">拡張機能を非表示</string>
+    <string name="hide_extensions_description">チャットの上とチャンネルページにある Tangia Interactions などの拡張機能のボタンを非表示にします。</string>
     <string name="hide_chat_badges">チャットのバッジを非表示</string>
     <string name="hide_chat_badges_description">チャットの名前の横にあるバッジを非表示にします。</string>
     <string name="hide_welcome_message">ウェルカムメッセージを非表示</string>
@@ -56,10 +64,12 @@
     <string name="keep_chat_after_a_clear_description">モデレーターがチャットをクリアしてもメッセージを残し、Twitch の Chat was cleared by a moderator の行を表示しません。</string>
     <string name="hide_blocked_messages">ブロックしたメッセージを非表示</string>
     <string name="hide_blocked_messages_description">モデレーターを務めるチャンネルで、ブロックしたユーザーのメッセージの代わりに Twitch が表示するプレースホルダーを取り除きます。</string>
+    <string name="hide_messages_with_keywords">キーワードを含むメッセージを非表示</string>
+    <string name="hide_messages_with_keywords_description">リストに入れた単語やフレーズを含むチャットメッセージとお知らせを非表示にします。</string>
     <string name="shrink_giant_emotes">巨大なエモートを縮小</string>
     <string name="shrink_giant_emotes_description">Bits で巨大化したエモートを通常サイズで表示します。</string>
     <string name="third_party_emotes">サードパーティのエモート</string>
-    <string name="third_party_emotes_description">7TV、BetterTTV、FrankerFaceZ のエモートを、各サービスから読み込んでチャットに表示します。</string>
+    <string name="third_party_emotes_description">7TV、BetterTTV、FrankerFaceZ のエモートをチャットとエモートピッカーに表示します。これらのサービスは、あなたの IP アドレスと開いたチャンネルを把握します。</string>
     <string name="hide_sub_and_gift_notices">サブスクとギフトの通知を非表示</string>
     <string name="hide_sub_and_gift_notices_description">サブスク、サブスク継続、ギフトサブのチャット行を非表示にします。</string>
     <string name="hide_shared_chat_from_other_channels">ほかのチャンネルの共有チャットを非表示</string>

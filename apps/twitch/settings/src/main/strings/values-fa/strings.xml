@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="block_video_ads">مسدود کردن تبلیغات ویدیویی</string>
     <string name="block_embedded_ads">مسدود کردن تبلیغات جاسازی‌شده</string>
     <string name="block_embedded_ads_summary">ممکن است هنگام پخش استریم بدون تبلیغ، Drops‌ها حساب نشوند.</string>
@@ -28,12 +28,14 @@
     <string name="startup_tab_profile">نمایه</string>
     <string name="hide_create_button">پنهان کردن دکمهٔ ساختن</string>
     <string name="hide_stories_shelf">پنهان کردن ردیف استوری‌ها</string>
+    <string name="hide_recaps">پنهان کردن خلاصه‌ها</string>
     <string name="auto_claim_rewards">دریافت خودکار پاداش‌ها</string>
     <string name="hide_leaderboards">پنهان کردن جدول‌های رده‌بندی</string>
     <string name="hide_bits_buttons">پنهان کردن دکمه‌های Bits</string>
     <string name="hide_channel_points_buttons">پنهان کردن دکمه‌های امتیاز کانال</string>
     <string name="hide_community_highlights">پنهان کردن برجسته‌های جامعه</string>
     <string name="hide_unique_chat_banner">پنهان کردن بنر چت یکتا</string>
+    <string name="hide_extensions">پنهان کردن افزونه‌ها</string>
     <string name="hide_chat_badges">پنهان کردن نشان‌های چت</string>
     <string name="hide_welcome_message">پنهان کردن پیام خوشامد</string>
     <string name="keep_deleted_messages">نگه داشتن پیام‌های حذف‌شده</string>
@@ -41,9 +43,18 @@
     <string name="show_timeout_length_summary">به «نگه داشتن پیام‌های حذف‌شده» نیاز دارد.</string>
     <string name="keep_chat_after_a_clear">نگه داشتن چت پس از پاک شدن</string>
     <string name="hide_blocked_messages">پنهان کردن پیام‌های مسدودشده</string>
+    <string name="hide_messages_with_keywords">پنهان کردن پیام‌های دارای کلیدواژه</string>
+    <string name="hidden_keywords">کلیدواژه‌های پنهان</string>
+    <string name="hidden_keywords_summary">در هر خط یک واژه یا عبارت. کوچکی و بزرگی حروف مهم نیست و درون واژه‌ای بلندتر هم پیدا می‌شود. پس از راه‌اندازی دوبارهٔ Twitch اعمال می‌شود.</string>
     <string name="shrink_giant_emotes">کوچک کردن شکلک‌های غول‌پیکر</string>
     <string name="third_party_emotes">ایموت‌های شخص‌ثالث</string>
     <string name="third_party_emotes_summary">سرویس‌های ایموت نشانی IP شما و کانال‌هایی را که چت‌شان را باز می‌کنید می‌بینند.</string>
+    <string name="emote_kind_channel">شکلک کانال <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_kind_global">شکلک سراسری <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_section_channel">شکلک‌های کانال <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_section_global">شکلک‌های سراسری <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_alias_of">نام دیگر <xliff:g id="name">%1$s</xliff:g></string>
+    <string name="emote_owner">از <xliff:g id="owner">%1$s</xliff:g></string>
     <string name="hide_sub_and_gift_notices">پنهان کردن اعلان‌های اشتراک و هدیه</string>
     <string name="hide_shared_chat_from_other_channels">پنهان کردن چت مشترک کانال‌های دیگر</string>
     <string name="hide_watch_streaks">پنهان کردن رکوردهای تماشای پیاپی</string>
@@ -63,6 +74,8 @@
     <string name="show_vod_chapters">نمایش فصل‌های VOD</string>
     <string name="show_vod_chapters_summary">این دکمه روی ویدیوهایی با دو فصل یا بیشتر نمایش داده می‌شود.</string>
     <string name="vod_chapters">فصل‌ها</string>
+    <string name="show_low_latency_toggle">نمایش کلید تأخیر کم</string>
+    <string name="show_low_latency_toggle_summary">با نام پخش‌کنندهٔ تأخیر کم در تنظیمات پخش زنده دیده می‌شود.</string>
     <string name="hide_clip_button">پنهان کردن دکمهٔ کلیپ</string>
     <string name="hide_cast_button">پنهان کردن دکمهٔ پخش روی دستگاه</string>
     <string name="hide_share_button">پنهان کردن دکمهٔ هم‌رسانی</string>
@@ -81,7 +94,7 @@
     <string name="page_ads">تبلیغات</string>
     <string name="page_ads_summary">تبلیغات ویدیویی، تبلیغات جاسازی‌شده و تبلیغات ویژه</string>
     <string name="page_appearance">ظاهر</string>
-    <string name="page_appearance_summary">صفحهٔ شروع، پیمایش و فید Home</string>
+    <string name="page_appearance_summary">صفحهٔ شروع، پیمایش، فید Home و صفحه‌های دسته و کانال</string>
     <string name="page_advanced">پیشرفته</string>
     <string name="page_advanced_summary">حریم خصوصی، به‌روزرسانی‌ها و حالت اشکال‌زدایی</string>
     <string name="section_video_quality">کیفیت ویدیو</string>
@@ -101,5 +114,6 @@
     <string name="section_updates">به‌روزرسانی‌ها</string>
     <string name="section_navigation">پیمایش</string>
     <string name="section_home_feed">فید Home</string>
+    <string name="section_category_and_channel_pages">صفحه‌های دسته و کانال</string>
     <string name="section_developer">توسعه‌دهنده</string>
 </resources>

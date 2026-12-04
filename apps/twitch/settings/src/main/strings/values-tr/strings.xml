@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="block_video_ads">Video reklamlarını engelle</string>
     <string name="block_embedded_ads">Gömülü reklamları engelle</string>
     <string name="block_embedded_ads_summary">Reklamsız bir yayın oynatılırken Drops sayılmayabilir.</string>
@@ -28,12 +28,14 @@
     <string name="startup_tab_profile">Profil</string>
     <string name="hide_create_button">Oluştur düğmesini gizle</string>
     <string name="hide_stories_shelf">Hikâye rafını gizle</string>
+    <string name="hide_recaps">Özetleri gizle</string>
     <string name="auto_claim_rewards">Ödülleri otomatik al</string>
     <string name="hide_leaderboards">Lider tablolarını gizle</string>
     <string name="hide_bits_buttons">Bits düğmelerini gizle</string>
     <string name="hide_channel_points_buttons">Kanal Puanları düğmelerini gizle</string>
     <string name="hide_community_highlights">Topluluk öne çıkanlarını gizle</string>
     <string name="hide_unique_chat_banner">Benzersiz sohbet başlığını gizle</string>
+    <string name="hide_extensions">Uzantıları gizle</string>
     <string name="hide_chat_badges">Sohbet rozetlerini gizle</string>
     <string name="hide_welcome_message">Hoş geldin mesajını gizle</string>
     <string name="keep_deleted_messages">Silinen mesajları koru</string>
@@ -41,9 +43,18 @@
     <string name="show_timeout_length_summary">Silinen mesajları koru gerekir.</string>
     <string name="keep_chat_after_a_clear">Temizlemeden sonra sohbeti koru</string>
     <string name="hide_blocked_messages">Engellenen mesajları gizle</string>
+    <string name="hide_messages_with_keywords">Anahtar kelime içeren mesajları gizle</string>
+    <string name="hidden_keywords">Gizlenen anahtar kelimeler</string>
+    <string name="hidden_keywords_summary">Her satıra bir kelime veya ifade. Büyük-küçük harf fark etmez ve daha uzun bir kelimenin içinde de eşleşir. Twitch yeniden başlatılınca geçerli olur.</string>
     <string name="shrink_giant_emotes">Dev ifadeleri küçült</string>
     <string name="third_party_emotes">Üçüncü taraf emoteları</string>
     <string name="third_party_emotes_summary">Emote hizmetleri, IP adresinizi ve sohbetini açtığınız kanalları görür.</string>
+    <string name="emote_kind_channel"><xliff:g id="provider">%1$s</xliff:g> kanal ifadesi</string>
+    <string name="emote_kind_global"><xliff:g id="provider">%1$s</xliff:g> genel ifadesi</string>
+    <string name="emote_section_channel"><xliff:g id="provider">%1$s</xliff:g> kanal ifadeleri</string>
+    <string name="emote_section_global"><xliff:g id="provider">%1$s</xliff:g> genel ifadeleri</string>
+    <string name="emote_alias_of"><xliff:g id="name">%1$s</xliff:g> için takma ad</string>
+    <string name="emote_owner"><xliff:g id="owner">%1$s</xliff:g> tarafından</string>
     <string name="hide_sub_and_gift_notices">Abonelik ve hediye bildirimlerini gizle</string>
     <string name="hide_shared_chat_from_other_channels">Diğer kanallardan paylaşılan sohbeti gizle</string>
     <string name="hide_watch_streaks">İzleme serilerini gizle</string>
@@ -63,6 +74,8 @@
     <string name="show_vod_chapters">VOD bölümlerini göster</string>
     <string name="show_vod_chapters_summary">Düğme, iki veya daha fazla bölümü olan videolarda görünür.</string>
     <string name="vod_chapters">Bölümler</string>
+    <string name="show_low_latency_toggle">Düşük gecikme düğmesini göster</string>
+    <string name="show_low_latency_toggle_summary">Canlı yayın ayarlarında düşük gecikmeli oynatıcı olarak görünür.</string>
     <string name="hide_clip_button">Klip düğmesini gizle</string>
     <string name="hide_cast_button">Yayınlama düğmesini gizle</string>
     <string name="hide_share_button">Paylaş düğmesini gizle</string>
@@ -81,7 +94,7 @@
     <string name="page_ads">Reklamlar</string>
     <string name="page_ads_summary">Video reklamları, gömülü reklamlar ve tanıtımlar</string>
     <string name="page_appearance">Görünüm</string>
-    <string name="page_appearance_summary">Başlangıç sayfası, gezinme ve Ana Sayfa akışı</string>
+    <string name="page_appearance_summary">Başlangıç sayfası, gezinme, Ana Sayfa akışı, kategori ve kanal sayfaları</string>
     <string name="page_advanced">Gelişmiş</string>
     <string name="page_advanced_summary">Gizlilik, güncellemeler ve hata ayıklama modu</string>
     <string name="section_video_quality">Video kalitesi</string>
@@ -101,5 +114,6 @@
     <string name="section_updates">Güncellemeler</string>
     <string name="section_navigation">Gezinme</string>
     <string name="section_home_feed">Ana Sayfa akışı</string>
+    <string name="section_category_and_channel_pages">Kategori ve kanal sayfaları</string>
     <string name="section_developer">Geliştirici</string>
 </resources>

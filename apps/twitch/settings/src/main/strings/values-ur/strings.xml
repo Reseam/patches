@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="block_video_ads">ویڈیو اشتہارات بلاک کریں</string>
     <string name="block_embedded_ads">ایمبیڈڈ اشتہارات بلاک کریں</string>
     <string name="block_embedded_ads_summary">اشتہار سے پاک اسٹریم چلنے کے دوران Drops شمار نہ ہوں، ایسا ممکن ہے۔</string>
@@ -28,12 +28,14 @@
     <string name="startup_tab_profile">پروفائل</string>
     <string name="hide_create_button">بنانے کا بٹن چھپائیں</string>
     <string name="hide_stories_shelf">اسٹوریز کی قطار چھپائیں</string>
+    <string name="hide_recaps">ریکیپس چھپائیں</string>
     <string name="auto_claim_rewards">انعامات خودکار طور پر حاصل کریں</string>
     <string name="hide_leaderboards">لیڈر بورڈز چھپائیں</string>
     <string name="hide_bits_buttons">Bits بٹن چھپائیں</string>
     <string name="hide_channel_points_buttons">چینل پوائنٹس کے بٹن چھپائیں</string>
     <string name="hide_community_highlights">کمیونٹی کی جھلکیاں چھپائیں</string>
     <string name="hide_unique_chat_banner">یونیک چیٹ بینر چھپائیں</string>
+    <string name="hide_extensions">ایکسٹینشنز چھپائیں</string>
     <string name="hide_chat_badges">چیٹ بیجز چھپائیں</string>
     <string name="hide_welcome_message">خوش آمدید پیغام چھپائیں</string>
     <string name="keep_deleted_messages">حذف شدہ پیغامات رکھیں</string>
@@ -41,9 +43,18 @@
     <string name="show_timeout_length_summary">حذف شدہ پیغامات رکھیں ضروری ہے۔</string>
     <string name="keep_chat_after_a_clear">صاف ہونے کے بعد بھی چیٹ رکھیں</string>
     <string name="hide_blocked_messages">بلاک شدہ پیغامات چھپائیں</string>
+    <string name="hide_messages_with_keywords">کلیدی الفاظ والے پیغامات چھپائیں</string>
+    <string name="hidden_keywords">چھپائے گئے کلیدی الفاظ</string>
+    <string name="hidden_keywords_summary">ہر سطر میں ایک لفظ یا فقرہ۔ کلیدی لفظ چھوٹے بڑے حروف کا لحاظ کیے بغیر ملتا ہے، کسی لمبے لفظ کے اندر بھی۔ Twitch دوبارہ شروع کرنے کے بعد لاگو ہوتا ہے۔</string>
     <string name="shrink_giant_emotes">بہت بڑے ایموٹس چھوٹے کریں</string>
     <string name="third_party_emotes">تھرڈ پارٹی ایموٹس</string>
     <string name="third_party_emotes_summary">ایموٹ سروسز آپ کا IP پتہ اور وہ چینلز دیکھتی ہیں جن کی چیٹ آپ کھولتے ہیں۔</string>
+    <string name="emote_kind_channel"><xliff:g id="provider">%1$s</xliff:g> چینل ایموٹ</string>
+    <string name="emote_kind_global"><xliff:g id="provider">%1$s</xliff:g> عالمی ایموٹ</string>
+    <string name="emote_section_channel"><xliff:g id="provider">%1$s</xliff:g> چینل ایموٹس</string>
+    <string name="emote_section_global"><xliff:g id="provider">%1$s</xliff:g> عالمی ایموٹس</string>
+    <string name="emote_alias_of"><xliff:g id="name">%1$s</xliff:g> کا متبادل نام</string>
+    <string name="emote_owner">از <xliff:g id="owner">%1$s</xliff:g></string>
     <string name="hide_sub_and_gift_notices">سب اور تحفے کی اطلاعات چھپائیں</string>
     <string name="hide_shared_chat_from_other_channels">دوسرے چینلز کی مشترکہ چیٹ چھپائیں</string>
     <string name="hide_watch_streaks">واچ اسٹریکس چھپائیں</string>
@@ -63,6 +74,8 @@
     <string name="show_vod_chapters">VOD ابواب دکھائیں</string>
     <string name="show_vod_chapters_summary">بٹن دو یا زیادہ ابواب والی ویڈیوز پر دکھتا ہے۔</string>
     <string name="vod_chapters">ابواب</string>
+    <string name="show_low_latency_toggle">کم تاخیر کا ٹوگل دکھائیں</string>
+    <string name="show_low_latency_toggle_summary">لائیو اسٹریم کی ترتیبات میں کم تاخیر والے پلیئر کے طور پر نظر آتا ہے۔</string>
     <string name="hide_clip_button">کلپ بٹن چھپائیں</string>
     <string name="hide_cast_button">کاسٹ بٹن چھپائیں</string>
     <string name="hide_share_button">شیئر بٹن چھپائیں</string>
@@ -81,7 +94,7 @@
     <string name="page_ads">اشتہارات</string>
     <string name="page_ads_summary">ویڈیو اشتہارات، ایمبیڈ کیے گئے اشتہارات اور پروموشنز</string>
     <string name="page_appearance">ظاہری شکل</string>
-    <string name="page_appearance_summary">آغاز کا صفحہ، نیویگیشن اور Home فیڈ</string>
+    <string name="page_appearance_summary">آغاز کا صفحہ، نیویگیشن، Home فیڈ، زمرے اور چینل کے صفحات</string>
     <string name="page_advanced">اعلیٰ ترتیبات</string>
     <string name="page_advanced_summary">رازداری، اپ ڈیٹس اور ڈیبگ موڈ</string>
     <string name="section_video_quality">ویڈیو کوالٹی</string>
@@ -101,5 +114,6 @@
     <string name="section_updates">اپ ڈیٹس</string>
     <string name="section_navigation">نیویگیشن</string>
     <string name="section_home_feed">Home فیڈ</string>
+    <string name="section_category_and_channel_pages">زمرے اور چینل کے صفحات</string>
     <string name="section_developer">ڈویلپر</string>
 </resources>

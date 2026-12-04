@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="block_video_ads">Блокувати відеорекламу</string>
     <string name="block_embedded_ads">Блокувати вбудовану рекламу</string>
     <string name="block_embedded_ads_summary">Поки відтворюється трансляція без реклами, дропи можуть не зараховуватися.</string>
@@ -28,12 +28,14 @@
     <string name="startup_tab_profile">Профіль</string>
     <string name="hide_create_button">Сховати кнопку «Створити»</string>
     <string name="hide_stories_shelf">Сховати ряд історій</string>
+    <string name="hide_recaps">Сховати рекапи</string>
     <string name="auto_claim_rewards">Автоматично отримувати нагороди</string>
     <string name="hide_leaderboards">Сховати таблиці лідерів</string>
     <string name="hide_bits_buttons">Сховати кнопки Bits</string>
     <string name="hide_channel_points_buttons">Сховати кнопки балів каналу</string>
     <string name="hide_community_highlights">Сховати основні моменти спільноти</string>
     <string name="hide_unique_chat_banner">Приховати банер унікального чату</string>
+    <string name="hide_extensions">Сховати розширення</string>
     <string name="hide_chat_badges">Сховати значки в чаті</string>
     <string name="hide_welcome_message">Сховати привітальне повідомлення</string>
     <string name="keep_deleted_messages">Зберігати видалені повідомлення</string>
@@ -41,9 +43,18 @@
     <string name="show_timeout_length_summary">Потрібне «Зберігати видалені повідомлення».</string>
     <string name="keep_chat_after_a_clear">Зберігати чат після очищення</string>
     <string name="hide_blocked_messages">Сховати заблоковані повідомлення</string>
+    <string name="hide_messages_with_keywords">Сховати повідомлення з ключовими словами</string>
+    <string name="hidden_keywords">Приховані ключові слова</string>
+    <string name="hidden_keywords_summary">Одне слово або фраза в рядку. Регістр не важливий, збіг знаходиться й усередині довшого слова. Діє після перезапуску Twitch.</string>
     <string name="shrink_giant_emotes">Зменшувати гігантські емоції</string>
     <string name="third_party_emotes">Сторонні емоути</string>
     <string name="third_party_emotes_summary">Сервіси емоутів бачать вашу IP-адресу та канали, чий чат ви відкриваєте.</string>
+    <string name="emote_kind_channel">Емоут каналу <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_kind_global">Глобальний емоут <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_section_channel">Емоути каналу <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_section_global">Глобальні емоути <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_alias_of">Псевдонім <xliff:g id="name">%1$s</xliff:g></string>
+    <string name="emote_owner">Автор: <xliff:g id="owner">%1$s</xliff:g></string>
     <string name="hide_sub_and_gift_notices">Сховати сповіщення про підписки й подарунки</string>
     <string name="hide_shared_chat_from_other_channels">Сховати спільний чат інших каналів</string>
     <string name="hide_watch_streaks">Сховати серії переглядів</string>
@@ -63,6 +74,8 @@
     <string name="show_vod_chapters">Показувати розділи VOD</string>
     <string name="show_vod_chapters_summary">Кнопка з’являється на відео з двома розділами або більше.</string>
     <string name="vod_chapters">Розділи</string>
+    <string name="show_low_latency_toggle">Показати перемикач низької затримки</string>
+    <string name="show_low_latency_toggle_summary">Показується як плеєр з низькою затримкою в налаштуваннях трансляції.</string>
     <string name="hide_clip_button">Сховати кнопку кліпу</string>
     <string name="hide_cast_button">Сховати кнопку трансляції на пристрій</string>
     <string name="hide_share_button">Сховати кнопку поширення</string>
@@ -81,7 +94,7 @@
     <string name="page_ads">Реклама</string>
     <string name="page_ads_summary">Відеореклама, вбудована реклама та промоакції</string>
     <string name="page_appearance">Вигляд</string>
-    <string name="page_appearance_summary">Стартова сторінка, навігація та стрічка «Головної»</string>
+    <string name="page_appearance_summary">Стартова сторінка, навігація, стрічка «Головної», сторінки категорій і каналів</string>
     <string name="page_advanced">Додатково</string>
     <string name="page_advanced_summary">Конфіденційність, оновлення та режим налагодження</string>
     <string name="section_video_quality">Якість відео</string>
@@ -101,5 +114,6 @@
     <string name="section_updates">Оновлення</string>
     <string name="section_navigation">Навігація</string>
     <string name="section_home_feed">Стрічка «Головної»</string>
+    <string name="section_category_and_channel_pages">Сторінки категорій і каналів</string>
     <string name="section_developer">Розробник</string>
 </resources>

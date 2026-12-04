@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="block_video_ads">Chặn quảng cáo video</string>
     <string name="block_embedded_ads">Chặn quảng cáo nhúng</string>
     <string name="block_embedded_ads_summary">Drops có thể không được tính khi đang phát một luồng không quảng cáo.</string>
@@ -28,12 +28,14 @@
     <string name="startup_tab_profile">Hồ sơ</string>
     <string name="hide_create_button">Ẩn nút tạo</string>
     <string name="hide_stories_shelf">Ẩn hàng tin</string>
+    <string name="hide_recaps">Ẩn bản tóm tắt</string>
     <string name="auto_claim_rewards">Tự động nhận phần thưởng</string>
     <string name="hide_leaderboards">Ẩn bảng xếp hạng</string>
     <string name="hide_bits_buttons">Ẩn nút Bits</string>
     <string name="hide_channel_points_buttons">Ẩn nút Điểm kênh</string>
     <string name="hide_community_highlights">Ẩn điểm nổi bật cộng đồng</string>
     <string name="hide_unique_chat_banner">Ẩn biểu ngữ chat độc nhất</string>
+    <string name="hide_extensions">Ẩn tiện ích mở rộng</string>
     <string name="hide_chat_badges">Ẩn huy hiệu trò chuyện</string>
     <string name="hide_welcome_message">Ẩn tin nhắn chào mừng</string>
     <string name="keep_deleted_messages">Giữ tin nhắn đã xóa</string>
@@ -41,9 +43,18 @@
     <string name="show_timeout_length_summary">Cần Giữ tin nhắn đã xóa.</string>
     <string name="keep_chat_after_a_clear">Giữ trò chuyện sau khi bị xóa sạch</string>
     <string name="hide_blocked_messages">Ẩn tin nhắn bị chặn</string>
+    <string name="hide_messages_with_keywords">Ẩn tin nhắn chứa từ khóa</string>
+    <string name="hidden_keywords">Từ khóa bị ẩn</string>
+    <string name="hidden_keywords_summary">Mỗi dòng một từ hoặc cụm từ. Từ khóa khớp không phân biệt chữ hoa chữ thường, kể cả bên trong một từ dài hơn. Có hiệu lực sau khi khởi động lại Twitch.</string>
     <string name="shrink_giant_emotes">Thu nhỏ emote khổng lồ</string>
     <string name="third_party_emotes">Emote bên thứ ba</string>
     <string name="third_party_emotes_summary">Các dịch vụ emote thấy địa chỉ IP của bạn và những kênh mà bạn mở chat.</string>
+    <string name="emote_kind_channel">Biểu tượng cảm xúc kênh <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_kind_global">Biểu tượng cảm xúc chung <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_section_channel">Biểu tượng cảm xúc kênh <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_section_global">Biểu tượng cảm xúc chung <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_alias_of">Tên khác của <xliff:g id="name">%1$s</xliff:g></string>
+    <string name="emote_owner">Bởi <xliff:g id="owner">%1$s</xliff:g></string>
     <string name="hide_sub_and_gift_notices">Ẩn thông báo đăng ký và quà tặng</string>
     <string name="hide_shared_chat_from_other_channels">Ẩn trò chuyện chung từ các kênh khác</string>
     <string name="hide_watch_streaks">Ẩn chuỗi xem</string>
@@ -63,6 +74,8 @@
     <string name="show_vod_chapters">Hiện chương VOD</string>
     <string name="show_vod_chapters_summary">Nút hiển thị trên video có từ hai chương trở lên.</string>
     <string name="vod_chapters">Chương</string>
+    <string name="show_low_latency_toggle">Hiện nút độ trễ thấp</string>
+    <string name="show_low_latency_toggle_summary">Hiển thị là trình phát độ trễ thấp trong cài đặt của luồng trực tiếp.</string>
     <string name="hide_clip_button">Ẩn nút clip</string>
     <string name="hide_cast_button">Ẩn nút truyền</string>
     <string name="hide_share_button">Ẩn nút chia sẻ</string>
@@ -81,7 +94,7 @@
     <string name="page_ads">Quảng cáo</string>
     <string name="page_ads_summary">Quảng cáo video, quảng cáo nhúng và khuyến mãi</string>
     <string name="page_appearance">Giao diện</string>
-    <string name="page_appearance_summary">Trang khởi động, điều hướng và nguồn cấp Trang chủ</string>
+    <string name="page_appearance_summary">Trang khởi động, điều hướng, nguồn cấp Trang chủ, trang danh mục và trang kênh</string>
     <string name="page_advanced">Nâng cao</string>
     <string name="page_advanced_summary">Quyền riêng tư, cập nhật và chế độ gỡ lỗi</string>
     <string name="section_video_quality">Chất lượng video</string>
@@ -101,5 +114,6 @@
     <string name="section_updates">Cập nhật</string>
     <string name="section_navigation">Điều hướng</string>
     <string name="section_home_feed">Nguồn cấp Trang chủ</string>
+    <string name="section_category_and_channel_pages">Trang danh mục và trang kênh</string>
     <string name="section_developer">Nhà phát triển</string>
 </resources>

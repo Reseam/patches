@@ -18,6 +18,10 @@
     <string name="hide_create_button_description">يخفي زر «إنشاء» في الشريط السفلي والشريط الجانبي.</string>
     <string name="hide_stories_shelf">إخفاء صف القصص</string>
     <string name="hide_stories_shelf_description">يخفي صف القصص أعلى «الرئيسية».</string>
+    <string name="hide_recaps">إخفاء الملخّصات</string>
+    <string name="hide_recaps_description">يُخفي رفوف الملخّصات في صفحات الفئات والقنوات.</string>
+    <string name="fix_push_notifications">إصلاح الإشعارات الفورية</string>
+    <string name="fix_push_notifications_description">يجعل الإشعارات الفورية تصل بعد التعديل.</string>
     <string name="block_analytics">حظر التحليلات</string>
     <string name="block_analytics_description">يوقف comScore وNielsen وSentry وCrashlytics وSprig وBranch.</string>
     <string name="disable_update_prompts">تعطيل دعوات التحديث</string>
@@ -32,6 +36,8 @@
     <string name="refresh_stream_description">يعيد تحميل البث المتوقف كما يفعل زر «إعادة المحاولة» في Twitch.</string>
     <string name="show_vod_chapters">عرض فصول الفيديو المسجّل</string>
     <string name="show_vod_chapters_description">يضيف زر «الفصول» إلى مشغّل الفيديو المسجّل، فيعرض تغييرات فئة البث وينتقل إلى ما تختاره.</string>
+    <string name="show_low_latency_toggle">إظهار مفتاح زمن الانتقال المنخفض</string>
+    <string name="show_low_latency_toggle_description">يضيف مفتاح مشغّل زمن الانتقال المنخفض المخفي في Twitch إلى إعدادات البث المباشر، لتتمكّن من إيقاف زمن الانتقال المنخفض كما على الموقع.</string>
     <string name="hide_subscription_upsells">إخفاء عروض الاشتراك</string>
     <string name="hide_subscription_upsells_description">يخفي زرّي «اشتراك» و«إهداء اشتراك» وعروض Turbo.</string>
     <string name="hide_player_overlay_buttons">إخفاء أزرار المشغّل</string>
@@ -46,6 +52,8 @@
     <string name="hide_community_highlights_description">يخفي الرسائل المثبّتة وقطارات الحماس والاستطلاعات والتوقعات وسائر الأبرز فوق الدردشة.</string>
     <string name="hide_unique_chat_banner">إخفاء شعار الدردشة الفريدة</string>
     <string name="hide_unique_chat_banner_description">يُخفي شعار الدردشة الفريدة فوق حقل الدردشة.</string>
+    <string name="hide_extensions">إخفاء الإضافات</string>
+    <string name="hide_extensions_description">يُخفي أزرار الإضافات مثل Tangia Interactions فوق الدردشة وفي صفحات القنوات.</string>
     <string name="hide_chat_badges">إخفاء شارات الدردشة</string>
     <string name="hide_chat_badges_description">يخفي الشارات بجانب الأسماء في الدردشة.</string>
     <string name="hide_welcome_message">إخفاء رسالة الترحيب</string>
@@ -56,10 +64,12 @@
     <string name="keep_chat_after_a_clear_description">يبقي الرسائل في الدردشة عندما يمسحها مشرف، دون سطر Twitch «مسح أحد المشرفين الدردشة».</string>
     <string name="hide_blocked_messages">إخفاء الرسائل المحظورة</string>
     <string name="hide_blocked_messages_description">في القنوات التي تشرف عليها، يزيل العنصر النائب الذي يعرضه Twitch مكان رسالة مستخدم محظور.</string>
+    <string name="hide_messages_with_keywords">إخفاء الرسائل التي تحتوي على كلمات</string>
+    <string name="hide_messages_with_keywords_description">يُخفي رسائل الدردشة والإشعارات التي تحتوي على كلمة أو عبارة تضيفها إلى القائمة.</string>
     <string name="shrink_giant_emotes">تصغير الوجوه التعبيرية العملاقة</string>
     <string name="shrink_giant_emotes_description">يعرض الوجوه التعبيرية المكبّرة بـ Bits بحجمها العادي.</string>
     <string name="third_party_emotes">رموز تعبيرية من جهات خارجية</string>
-    <string name="third_party_emotes_description">يُظهر رموز 7TV وBetterTTV وFrankerFaceZ التعبيرية في الدردشة، محمّلة من تلك الخدمات.</string>
+    <string name="third_party_emotes_description">يعرض الوجوه التعبيرية من 7TV وBetterTTV وFrankerFaceZ في الدردشة ومنتقي الوجوه التعبيرية، وترى تلك الخدمات عنوان IP الخاص بك والقنوات التي تفتحها.</string>
     <string name="hide_sub_and_gift_notices">إخفاء إشعارات الاشتراكات والهدايا</string>
     <string name="hide_sub_and_gift_notices_description">يخفي أسطر الدردشة الخاصة بالاشتراكات وتجديدها والاشتراكات المُهداة.</string>
     <string name="hide_shared_chat_from_other_channels">إخفاء الدردشة المشتركة من القنوات الأخرى</string>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="block_video_ads">वीडियो विज्ञापन ब्लॉक करें</string>
     <string name="block_embedded_ads">स्ट्रीम में जुड़े विज्ञापन ब्लॉक करें</string>
     <string name="block_embedded_ads_summary">विज्ञापन-रहित स्ट्रीम चलने के दौरान Drops गिने न जाएँ, ऐसा हो सकता है।</string>
@@ -28,12 +28,14 @@
     <string name="startup_tab_profile">Profile</string>
     <string name="hide_create_button">क्रिएट बटन छिपाएँ</string>
     <string name="hide_stories_shelf">स्टोरीज़ की पंक्ति छिपाएँ</string>
+    <string name="hide_recaps">रीकैप छिपाएं</string>
     <string name="auto_claim_rewards">रिवॉर्ड अपने-आप क्लेम करें</string>
     <string name="hide_leaderboards">लीडरबोर्ड छिपाएँ</string>
     <string name="hide_bits_buttons">Bits बटन छिपाएँ</string>
     <string name="hide_channel_points_buttons">चैनल पॉइंट बटन छिपाएँ</string>
     <string name="hide_community_highlights">कम्युनिटी हाइलाइट छिपाएँ</string>
     <string name="hide_unique_chat_banner">यूनीक चैट बैनर छिपाएँ</string>
+    <string name="hide_extensions">एक्सटेंशन छिपाएं</string>
     <string name="hide_chat_badges">चैट बैज छिपाएँ</string>
     <string name="hide_welcome_message">वेलकम मैसेज छिपाएँ</string>
     <string name="keep_deleted_messages">डिलीट किए गए मैसेज रखें</string>
@@ -41,9 +43,18 @@
     <string name="show_timeout_length_summary">डिलीट किए गए मैसेज रखें ज़रूरी है।</string>
     <string name="keep_chat_after_a_clear">चैट साफ़ होने के बाद भी रखें</string>
     <string name="hide_blocked_messages">ब्लॉक किए गए मैसेज छिपाएँ</string>
+    <string name="hide_messages_with_keywords">कीवर्ड वाले मैसेज छिपाएं</string>
+    <string name="hidden_keywords">छिपाए गए कीवर्ड</string>
+    <string name="hidden_keywords_summary">हर लाइन में एक शब्द या वाक्यांश। कीवर्ड छोटे-बड़े अक्षरों का ध्यान रखे बिना मेल खाता है, किसी लंबे शब्द के अंदर भी। Twitch को फिर से शुरू करने के बाद लागू होता है।</string>
     <string name="shrink_giant_emotes">बहुत बड़े इमोट छोटे करें</string>
     <string name="third_party_emotes">थर्ड-पार्टी इमोट</string>
     <string name="third_party_emotes_summary">इमोट सेवाएँ आपका IP पता और वे चैनल देखती हैं जिनकी चैट आप खोलते हैं।</string>
+    <string name="emote_kind_channel"><xliff:g id="provider">%1$s</xliff:g> चैनल इमोट</string>
+    <string name="emote_kind_global"><xliff:g id="provider">%1$s</xliff:g> ग्लोबल इमोट</string>
+    <string name="emote_section_channel"><xliff:g id="provider">%1$s</xliff:g> चैनल इमोट</string>
+    <string name="emote_section_global"><xliff:g id="provider">%1$s</xliff:g> ग्लोबल इमोट</string>
+    <string name="emote_alias_of"><xliff:g id="name">%1$s</xliff:g> का उपनाम</string>
+    <string name="emote_owner"><xliff:g id="owner">%1$s</xliff:g> द्वारा</string>
     <string name="hide_sub_and_gift_notices">सब और गिफ़्ट की सूचनाएँ छिपाएँ</string>
     <string name="hide_shared_chat_from_other_channels">दूसरे चैनलों की शेयर्ड चैट छिपाएँ</string>
     <string name="hide_watch_streaks">वॉच स्ट्रीक छिपाएँ</string>
@@ -63,6 +74,8 @@
     <string name="show_vod_chapters">VOD चैप्टर दिखाएँ</string>
     <string name="show_vod_chapters_summary">बटन दो या ज़्यादा चैप्टर वाले वीडियो पर दिखता है।</string>
     <string name="vod_chapters">चैप्टर</string>
+    <string name="show_low_latency_toggle">लो लेटेंसी टॉगल दिखाएं</string>
+    <string name="show_low_latency_toggle_summary">लाइव स्ट्रीम की सेटिंग्स में लो लेटेंसी प्लेयर के रूप में दिखता है।</string>
     <string name="hide_clip_button">क्लिप बटन छिपाएँ</string>
     <string name="hide_cast_button">कास्ट बटन छिपाएँ</string>
     <string name="hide_share_button">शेयर बटन छिपाएँ</string>
@@ -81,7 +94,7 @@
     <string name="page_ads">विज्ञापन</string>
     <string name="page_ads_summary">वीडियो विज्ञापन, एम्बेड किए विज्ञापन और प्रमोशन</string>
     <string name="page_appearance">दिखावट</string>
-    <string name="page_appearance_summary">शुरुआती पेज, नेविगेशन और Home फ़ीड</string>
+    <string name="page_appearance_summary">शुरुआती पेज, नेविगेशन, Home फ़ीड, कैटेगरी और चैनल पेज</string>
     <string name="page_advanced">एडवांस्ड</string>
     <string name="page_advanced_summary">प्राइवेसी, अपडेट और डीबग मोड</string>
     <string name="section_video_quality">वीडियो क्वालिटी</string>
@@ -101,5 +114,6 @@
     <string name="section_updates">अपडेट</string>
     <string name="section_navigation">नेविगेशन</string>
     <string name="section_home_feed">Home फ़ीड</string>
+    <string name="section_category_and_channel_pages">कैटेगरी और चैनल पेज</string>
     <string name="section_developer">डेवलपर</string>
 </resources>

@@ -18,6 +18,10 @@
     <string name="hide_create_button_description">Ховає кнопку «Створити» на нижній панелі та бічній панелі.</string>
     <string name="hide_stories_shelf">Сховати ряд історій</string>
     <string name="hide_stories_shelf_description">Ховає ряд історій угорі «Головної».</string>
+    <string name="hide_recaps">Сховати рекапи</string>
+    <string name="hide_recaps_description">Ховає ряди рекапів на сторінках категорій і каналів.</string>
+    <string name="fix_push_notifications">Виправити push-сповіщення</string>
+    <string name="fix_push_notifications_description">Push-сповіщення надходять і після патчування.</string>
     <string name="block_analytics">Блокувати аналітику</string>
     <string name="block_analytics_description">Зупиняє comScore, Nielsen, Sentry, Crashlytics, Sprig і Branch.</string>
     <string name="disable_update_prompts">Вимкнути запити оновлення</string>
@@ -32,6 +36,8 @@
     <string name="refresh_stream_description">Перезавантажує трансляцію, що зависла, як кнопка «Повторити» у Twitch.</string>
     <string name="show_vod_chapters">Показувати розділи VOD</string>
     <string name="show_vod_chapters_description">Додає до плеєра VOD кнопку «Розділи», що показує зміни категорії трансляції й переходить до вибраної.</string>
+    <string name="show_low_latency_toggle">Показати перемикач низької затримки</string>
+    <string name="show_low_latency_toggle_description">Додає прихований перемикач плеєра з низькою затримкою Twitch до налаштувань трансляцій, щоб вимикати низьку затримку, як на сайті.</string>
     <string name="hide_subscription_upsells">Сховати пропозиції підписки</string>
     <string name="hide_subscription_upsells_description">Ховає кнопки «Підписатися» й «Подарувати підписку» та пропозиції Turbo.</string>
     <string name="hide_player_overlay_buttons">Сховати кнопки поверх плеєра</string>
@@ -46,6 +52,8 @@
     <string name="hide_community_highlights_description">Ховає закріплені повідомлення, Hype Train, опитування, прогнози та інші основні моменти над чатом.</string>
     <string name="hide_unique_chat_banner">Приховати банер унікального чату</string>
     <string name="hide_unique_chat_banner_description">Приховує банер унікального чату над полем вводу чату.</string>
+    <string name="hide_extensions">Сховати розширення</string>
+    <string name="hide_extensions_description">Ховає кнопки розширень, як-от Tangia Interactions, над чатом і на сторінках каналів.</string>
     <string name="hide_chat_badges">Сховати значки в чаті</string>
     <string name="hide_chat_badges_description">Ховає значки біля імен у чаті.</string>
     <string name="hide_welcome_message">Сховати привітальне повідомлення</string>
@@ -56,10 +64,12 @@
     <string name="keep_chat_after_a_clear_description">Зберігає повідомлення в чаті, коли модератор його очищає, без рядка Twitch «Чат очищено модератором».</string>
     <string name="hide_blocked_messages">Сховати заблоковані повідомлення</string>
     <string name="hide_blocked_messages_description">У каналах, які ви модеруєте, прибирає заповнювач, який Twitch показує замість повідомлення заблокованого користувача.</string>
+    <string name="hide_messages_with_keywords">Сховати повідомлення з ключовими словами</string>
+    <string name="hide_messages_with_keywords_description">Ховає повідомлення й сповіщення чату, що містять слово або фразу з вашого списку.</string>
     <string name="shrink_giant_emotes">Зменшувати гігантські емоції</string>
     <string name="shrink_giant_emotes_description">Показує збільшені за Bits емоції у звичайному розмірі.</string>
     <string name="third_party_emotes">Сторонні емоути</string>
-    <string name="third_party_emotes_description">Показує в чаті емоути 7TV, BetterTTV і FrankerFaceZ, завантажені з цих сервісів.</string>
+    <string name="third_party_emotes_description">Показує емоути 7TV, BetterTTV і FrankerFaceZ у чаті та у виборі емоутів, а ці сервіси бачать вашу IP-адресу й канали, які ви відкриваєте.</string>
     <string name="hide_sub_and_gift_notices">Сховати сповіщення про підписки й подарунки</string>
     <string name="hide_sub_and_gift_notices_description">Ховає рядки чату про підписки, поновлення підписок і подаровані підписки.</string>
     <string name="hide_shared_chat_from_other_channels">Сховати спільний чат інших каналів</string>

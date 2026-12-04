@@ -18,6 +18,10 @@
     <string name="hide_create_button_description">Oculta o botão Criar na barra inferior e na barra lateral.</string>
     <string name="hide_stories_shelf">Ocultar fileira de stories</string>
     <string name="hide_stories_shelf_description">Oculta a fileira de stories no topo do Início.</string>
+    <string name="hide_recaps">Ocultar resumos</string>
+    <string name="hide_recaps_description">Oculta as fileiras de resumos nas páginas de categorias e de canais.</string>
+    <string name="fix_push_notifications">Corrigir notificações push</string>
+    <string name="fix_push_notifications_description">Faz as notificações push chegarem depois da aplicação dos patches.</string>
     <string name="block_analytics">Bloquear analytics</string>
     <string name="block_analytics_description">Desativa comScore, Nielsen, Sentry, Crashlytics, Sprig e Branch.</string>
     <string name="disable_update_prompts">Desativar avisos de atualização</string>
@@ -32,6 +36,8 @@
     <string name="refresh_stream_description">Recarrega uma transmissão travada como faz o botão Tentar novamente da Twitch.</string>
     <string name="show_vod_chapters">Mostrar capítulos de VOD</string>
     <string name="show_vod_chapters_description">Adiciona ao player de VOD um botão Capítulos que lista as mudanças de categoria da transmissão e pula para a que você escolher.</string>
+    <string name="show_low_latency_toggle">Mostrar o botão de baixa latência</string>
+    <string name="show_low_latency_toggle_description">Adiciona o botão oculto do player de baixa latência da Twitch às configurações das lives, para você desativar a baixa latência como no site.</string>
     <string name="hide_subscription_upsells">Ocultar ofertas de inscrição</string>
     <string name="hide_subscription_upsells_description">Oculta os botões Inscrever-se e Presentear inscrição e as ofertas do Turbo.</string>
     <string name="hide_player_overlay_buttons">Ocultar botões sobrepostos do player</string>
@@ -46,6 +52,8 @@
     <string name="hide_community_highlights_description">Oculta mensagens fixadas, Hype Trains, enquetes, palpites e os outros destaques acima do chat.</string>
     <string name="hide_unique_chat_banner">Ocultar o banner de chat único</string>
     <string name="hide_unique_chat_banner_description">Oculta o banner de chat único acima do campo de chat.</string>
+    <string name="hide_extensions">Ocultar extensões</string>
+    <string name="hide_extensions_description">Oculta os botões de extensões como Tangia Interactions acima do chat e nas páginas de canais.</string>
     <string name="hide_chat_badges">Ocultar emblemas do chat</string>
     <string name="hide_chat_badges_description">Oculta os emblemas ao lado dos nomes no chat.</string>
     <string name="hide_welcome_message">Ocultar mensagem de boas-vindas</string>
@@ -56,10 +64,12 @@
     <string name="keep_chat_after_a_clear_description">Mantém as mensagens no chat quando um moderador o limpa, sem a linha O chat foi limpo por um moderador da Twitch.</string>
     <string name="hide_blocked_messages">Ocultar mensagens bloqueadas</string>
     <string name="hide_blocked_messages_description">Nos canais que você modera, remove o aviso que a Twitch mostra no lugar da mensagem de um usuário bloqueado.</string>
+    <string name="hide_messages_with_keywords">Ocultar mensagens com palavras-chave</string>
+    <string name="hide_messages_with_keywords_description">Oculta mensagens e avisos do chat que contêm uma palavra ou frase da sua lista.</string>
     <string name="shrink_giant_emotes">Reduzir emotes gigantes</string>
     <string name="shrink_giant_emotes_description">Mostra em tamanho normal os emotes gigantes feitos com Bits.</string>
     <string name="third_party_emotes">Emotes de terceiros</string>
-    <string name="third_party_emotes_description">Mostra os emotes do 7TV, BetterTTV e FrankerFaceZ no chat, carregados desses serviços.</string>
+    <string name="third_party_emotes_description">Mostra emotes do 7TV, BetterTTV e FrankerFaceZ no chat e no seletor de emotes, e esses serviços veem seu endereço IP e os canais que você abre.</string>
     <string name="hide_sub_and_gift_notices">Ocultar avisos de inscrições e presentes</string>
     <string name="hide_sub_and_gift_notices_description">Oculta as linhas do chat de inscrições, renovações e inscrições de presente.</string>
     <string name="hide_shared_chat_from_other_channels">Ocultar chat compartilhado de outros canais</string>

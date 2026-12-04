@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="block_video_ads">阻止视频广告</string>
     <string name="block_embedded_ads">阻止嵌入式广告</string>
     <string name="block_embedded_ads_summary">播放无广告直播时，掉宝可能不计入。</string>
@@ -28,12 +28,14 @@
     <string name="startup_tab_profile">个人资料</string>
     <string name="hide_create_button">隐藏创建按钮</string>
     <string name="hide_stories_shelf">隐藏快拍栏</string>
+    <string name="hide_recaps">隐藏精彩回顾</string>
     <string name="auto_claim_rewards">自动领取奖励</string>
     <string name="hide_leaderboards">隐藏排行榜</string>
     <string name="hide_bits_buttons">隐藏 Bits 按钮</string>
     <string name="hide_channel_points_buttons">隐藏频道积分按钮</string>
     <string name="hide_community_highlights">隐藏社区亮点</string>
     <string name="hide_unique_chat_banner">隐藏独特聊天横幅</string>
+    <string name="hide_extensions">隐藏扩展</string>
     <string name="hide_chat_badges">隐藏聊天徽章</string>
     <string name="hide_welcome_message">隐藏欢迎消息</string>
     <string name="keep_deleted_messages">保留已删除的消息</string>
@@ -41,9 +43,18 @@
     <string name="show_timeout_length_summary">需要开启“保留已删除的消息”。</string>
     <string name="keep_chat_after_a_clear">清空后保留聊天</string>
     <string name="hide_blocked_messages">隐藏已屏蔽的消息</string>
+    <string name="hide_messages_with_keywords">隐藏含关键词的消息</string>
+    <string name="hidden_keywords">隐藏的关键词</string>
+    <string name="hidden_keywords_summary">每行一个词语或短语。不区分大小写，也会匹配较长单词中的部分。重启 Twitch 后生效。</string>
     <string name="shrink_giant_emotes">缩小巨型表情</string>
     <string name="third_party_emotes">第三方表情</string>
     <string name="third_party_emotes_summary">表情服务可以看到你的 IP 地址以及你打开其聊天的频道。</string>
+    <string name="emote_kind_channel"><xliff:g id="provider">%1$s</xliff:g> 频道表情</string>
+    <string name="emote_kind_global"><xliff:g id="provider">%1$s</xliff:g> 全局表情</string>
+    <string name="emote_section_channel"><xliff:g id="provider">%1$s</xliff:g> 频道表情</string>
+    <string name="emote_section_global"><xliff:g id="provider">%1$s</xliff:g> 全局表情</string>
+    <string name="emote_alias_of"><xliff:g id="name">%1$s</xliff:g> 的别名</string>
+    <string name="emote_owner">作者：<xliff:g id="owner">%1$s</xliff:g></string>
     <string name="hide_sub_and_gift_notices">隐藏订阅和赠送通知</string>
     <string name="hide_shared_chat_from_other_channels">隐藏来自其他频道的共享聊天</string>
     <string name="hide_watch_streaks">隐藏连续观看记录</string>
@@ -63,6 +74,8 @@
     <string name="show_vod_chapters">显示 VOD 章节</string>
     <string name="show_vod_chapters_summary">该按钮在有两个或更多章节的视频上显示。</string>
     <string name="vod_chapters">章节</string>
+    <string name="show_low_latency_toggle">显示低延迟开关</string>
+    <string name="show_low_latency_toggle_summary">在直播设置中显示为低延迟播放器。</string>
     <string name="hide_clip_button">隐藏剪辑按钮</string>
     <string name="hide_cast_button">隐藏投放按钮</string>
     <string name="hide_share_button">隐藏分享按钮</string>
@@ -81,7 +94,7 @@
     <string name="page_ads">广告</string>
     <string name="page_ads_summary">视频广告、嵌入广告和推广</string>
     <string name="page_appearance">外观</string>
-    <string name="page_appearance_summary">启动页、导航和“首页”信息流</string>
+    <string name="page_appearance_summary">启动页、导航、“首页”信息流、分类页和频道页</string>
     <string name="page_advanced">高级</string>
     <string name="page_advanced_summary">隐私、更新和调试模式</string>
     <string name="section_video_quality">视频画质</string>
@@ -101,5 +114,6 @@
     <string name="section_updates">更新</string>
     <string name="section_navigation">导航</string>
     <string name="section_home_feed">“首页”信息流</string>
+    <string name="section_category_and_channel_pages">分类页和频道页</string>
     <string name="section_developer">开发者</string>
 </resources>

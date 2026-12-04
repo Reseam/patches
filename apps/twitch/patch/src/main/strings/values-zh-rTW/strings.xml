@@ -18,6 +18,10 @@
     <string name="hide_create_button_description">隱藏底部列和側邊欄中的「建立」按鈕。</string>
     <string name="hide_stories_shelf">隱藏限時動態列</string>
     <string name="hide_stories_shelf_description">隱藏「首頁」頂端的一排限時動態。</string>
+    <string name="hide_recaps">隱藏精彩回顧</string>
+    <string name="hide_recaps_description">隱藏分類頁面和頻道頁面上的精彩回顧列。</string>
+    <string name="fix_push_notifications">修正推播通知</string>
+    <string name="fix_push_notifications_description">讓修補後的應用程式也能收到推播通知。</string>
     <string name="block_analytics">封鎖分析</string>
     <string name="block_analytics_description">阻止 comScore、Nielsen、Sentry、Crashlytics、Sprig 和 Branch。</string>
     <string name="disable_update_prompts">停用更新提示</string>
@@ -32,6 +36,8 @@
     <string name="refresh_stream_description">像 Twitch 的「重試」按鈕一樣重新載入卡住的實況。</string>
     <string name="show_vod_chapters">顯示 VOD 章節</string>
     <string name="show_vod_chapters_description">在 VOD 播放器中新增「章節」按鈕，列出實況的分類變更，並跳到你選擇的位置。</string>
+    <string name="show_low_latency_toggle">顯示低延遲開關</string>
+    <string name="show_low_latency_toggle_description">在直播設定中加入 Twitch 隱藏的低延遲播放器開關，讓你能像在網站上一樣關閉低延遲。</string>
     <string name="hide_subscription_upsells">隱藏訂閱推廣</string>
     <string name="hide_subscription_upsells_description">隱藏「訂閱」和「贈送訂閱」按鈕以及 Turbo 推廣。</string>
     <string name="hide_player_overlay_buttons">隱藏播放器上的按鈕</string>
@@ -46,6 +52,8 @@
     <string name="hide_community_highlights_description">隱藏聊天室上方的釘選訊息、熱力列車、投票、預測和其他精彩時刻。</string>
     <string name="hide_unique_chat_banner">隱藏獨特聊天橫幅</string>
     <string name="hide_unique_chat_banner_description">隱藏聊天輸入框上方的獨特聊天橫幅。</string>
+    <string name="hide_extensions">隱藏擴充功能</string>
+    <string name="hide_extensions_description">隱藏聊天室上方和頻道頁面上 Tangia Interactions 等擴充功能的按鈕。</string>
     <string name="hide_chat_badges">隱藏聊天徽章</string>
     <string name="hide_chat_badges_description">隱藏聊天室中名稱旁的徽章。</string>
     <string name="hide_welcome_message">隱藏歡迎訊息</string>
@@ -56,10 +64,12 @@
     <string name="keep_chat_after_a_clear_description">管理員清除聊天室時保留其中的訊息，且不顯示 Twitch 的「聊天室已被管理員清除」這一行。</string>
     <string name="hide_blocked_messages">隱藏已封鎖的訊息</string>
     <string name="hide_blocked_messages_description">在你管理的頻道中，移除 Twitch 為已封鎖使用者的訊息顯示的預留位置。</string>
+    <string name="hide_messages_with_keywords">隱藏含關鍵字的訊息</string>
+    <string name="hide_messages_with_keywords_description">隱藏包含你列出的字詞或片語的聊天室訊息和通知。</string>
     <string name="shrink_giant_emotes">縮小巨型表情符號</string>
     <string name="shrink_giant_emotes_description">以正常大小顯示用 Bits 放大的表情符號。</string>
     <string name="third_party_emotes">第三方表情</string>
-    <string name="third_party_emotes_description">在聊天中顯示 7TV、BetterTTV 和 FrankerFaceZ 表情，從這些服務載入。</string>
+    <string name="third_party_emotes_description">在聊天室和表情符號選擇器中顯示 7TV、BetterTTV 和 FrankerFaceZ 表情符號，這些服務會看到你的 IP 位址和你開啟的頻道。</string>
     <string name="hide_sub_and_gift_notices">隱藏訂閱和贈送通知</string>
     <string name="hide_sub_and_gift_notices_description">隱藏訂閱、續訂和贈送訂閱的聊天行。</string>
     <string name="hide_shared_chat_from_other_channels">隱藏其他頻道的共享聊天</string>

@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="block_video_ads">Блокировать видеорекламу</string>
     <string name="block_embedded_ads">Блокировать встроенную рекламу</string>
     <string name="block_embedded_ads_summary">Во время воспроизведения стрима без рекламы дропы могут не засчитываться.</string>
@@ -28,12 +28,14 @@
     <string name="startup_tab_profile">Профиль</string>
     <string name="hide_create_button">Скрыть кнопку создания</string>
     <string name="hide_stories_shelf">Скрыть ряд историй</string>
+    <string name="hide_recaps">Скрыть рекапы</string>
     <string name="auto_claim_rewards">Автоматически получать награды</string>
     <string name="hide_leaderboards">Скрыть таблицы лидеров</string>
     <string name="hide_bits_buttons">Скрыть кнопки Bits</string>
     <string name="hide_channel_points_buttons">Скрыть кнопки баллов канала</string>
     <string name="hide_community_highlights">Скрыть яркие моменты сообщества</string>
     <string name="hide_unique_chat_banner">Скрыть баннер «Уникальный чат»</string>
+    <string name="hide_extensions">Скрыть расширения</string>
     <string name="hide_chat_badges">Скрыть значки в чате</string>
     <string name="hide_welcome_message">Скрыть приветственное сообщение</string>
     <string name="keep_deleted_messages">Сохранять удалённые сообщения</string>
@@ -41,9 +43,18 @@
     <string name="show_timeout_length_summary">Требуется «Сохранять удалённые сообщения».</string>
     <string name="keep_chat_after_a_clear">Сохранять чат после очистки</string>
     <string name="hide_blocked_messages">Скрыть заблокированные сообщения</string>
+    <string name="hide_messages_with_keywords">Скрыть сообщения с ключевыми словами</string>
+    <string name="hidden_keywords">Скрытые ключевые слова</string>
+    <string name="hidden_keywords_summary">Одно слово или фраза в строке. Регистр не важен, совпадение находится и внутри более длинного слова. Применяется после перезапуска Twitch.</string>
     <string name="shrink_giant_emotes">Уменьшать гигантские смайлы</string>
     <string name="third_party_emotes">Сторонние эмоуты</string>
     <string name="third_party_emotes_summary">Сервисы эмоутов видят ваш IP-адрес и каналы, чей чат вы открываете.</string>
+    <string name="emote_kind_channel">Эмоут канала <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_kind_global">Глобальный эмоут <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_section_channel">Эмоуты канала <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_section_global">Глобальные эмоуты <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_alias_of">Псевдоним <xliff:g id="name">%1$s</xliff:g></string>
+    <string name="emote_owner">Автор: <xliff:g id="owner">%1$s</xliff:g></string>
     <string name="hide_sub_and_gift_notices">Скрыть уведомления о подписках и подарках</string>
     <string name="hide_shared_chat_from_other_channels">Скрыть общий чат других каналов</string>
     <string name="hide_watch_streaks">Скрыть серии просмотров</string>
@@ -63,6 +74,8 @@
     <string name="show_vod_chapters">Показывать главы VOD</string>
     <string name="show_vod_chapters_summary">Кнопка появляется на видео с двумя главами и более.</string>
     <string name="vod_chapters">Главы</string>
+    <string name="show_low_latency_toggle">Показать переключатель низкой задержки</string>
+    <string name="show_low_latency_toggle_summary">Отображается как плеер с низкой задержкой в настройках трансляции.</string>
     <string name="hide_clip_button">Скрыть кнопку клипа</string>
     <string name="hide_cast_button">Скрыть кнопку трансляции на устройство</string>
     <string name="hide_share_button">Скрыть кнопку «Поделиться»</string>
@@ -81,7 +94,7 @@
     <string name="page_ads">Реклама</string>
     <string name="page_ads_summary">Видеореклама, встроенная реклама и промоакции</string>
     <string name="page_appearance">Внешний вид</string>
-    <string name="page_appearance_summary">Стартовая страница, навигация и лента Home</string>
+    <string name="page_appearance_summary">Стартовая страница, навигация, лента Home, страницы категорий и каналов</string>
     <string name="page_advanced">Дополнительно</string>
     <string name="page_advanced_summary">Конфиденциальность, обновления и режим отладки</string>
     <string name="section_video_quality">Качество видео</string>
@@ -101,5 +114,6 @@
     <string name="section_updates">Обновления</string>
     <string name="section_navigation">Навигация</string>
     <string name="section_home_feed">Лента Home</string>
+    <string name="section_category_and_channel_pages">Страницы категорий и каналов</string>
     <string name="section_developer">Для разработчиков</string>
 </resources>

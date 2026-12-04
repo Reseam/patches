@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="block_video_ads">Blokir iklan video</string>
     <string name="block_embedded_ads">Blokir iklan tersemat</string>
     <string name="block_embedded_ads_summary">Drops mungkin tidak terhitung saat stream bebas iklan diputar.</string>
@@ -28,12 +28,14 @@
     <string name="startup_tab_profile">Profil</string>
     <string name="hide_create_button">Sembunyikan tombol buat</string>
     <string name="hide_stories_shelf">Sembunyikan deretan cerita</string>
+    <string name="hide_recaps">Sembunyikan rekap</string>
     <string name="auto_claim_rewards">Klaim hadiah otomatis</string>
     <string name="hide_leaderboards">Sembunyikan papan peringkat</string>
     <string name="hide_bits_buttons">Sembunyikan tombol Bits</string>
     <string name="hide_channel_points_buttons">Sembunyikan tombol Poin Kanal</string>
     <string name="hide_community_highlights">Sembunyikan sorotan komunitas</string>
     <string name="hide_unique_chat_banner">Sembunyikan banner Unique Chat</string>
+    <string name="hide_extensions">Sembunyikan ekstensi</string>
     <string name="hide_chat_badges">Sembunyikan lencana chat</string>
     <string name="hide_welcome_message">Sembunyikan pesan sambutan</string>
     <string name="keep_deleted_messages">Simpan pesan yang dihapus</string>
@@ -41,9 +43,18 @@
     <string name="show_timeout_length_summary">Memerlukan Simpan pesan yang dihapus.</string>
     <string name="keep_chat_after_a_clear">Pertahankan chat setelah dibersihkan</string>
     <string name="hide_blocked_messages">Sembunyikan pesan yang diblokir</string>
+    <string name="hide_messages_with_keywords">Sembunyikan pesan dengan kata kunci</string>
+    <string name="hidden_keywords">Kata kunci tersembunyi</string>
+    <string name="hidden_keywords_summary">Satu kata atau frasa per baris. Kata kunci cocok tanpa memedulikan huruf besar atau kecil, juga di dalam kata yang lebih panjang. Berlaku setelah Twitch dimulai ulang.</string>
     <string name="shrink_giant_emotes">Kecilkan emote raksasa</string>
     <string name="third_party_emotes">Emote pihak ketiga</string>
     <string name="third_party_emotes_summary">Layanan emote melihat alamat IP Anda dan channel yang chat-nya Anda buka.</string>
+    <string name="emote_kind_channel">Emote Channel <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_kind_global">Emote Global <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_section_channel">Emote Channel <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_section_global">Emote Global <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_alias_of">Alias dari <xliff:g id="name">%1$s</xliff:g></string>
+    <string name="emote_owner">Oleh <xliff:g id="owner">%1$s</xliff:g></string>
     <string name="hide_sub_and_gift_notices">Sembunyikan pemberitahuan langganan dan hadiah</string>
     <string name="hide_shared_chat_from_other_channels">Sembunyikan chat bersama dari kanal lain</string>
     <string name="hide_watch_streaks">Sembunyikan beruntun menonton</string>
@@ -63,6 +74,8 @@
     <string name="show_vod_chapters">Tampilkan bab VOD</string>
     <string name="show_vod_chapters_summary">Tombol muncul di video dengan dua bab atau lebih.</string>
     <string name="vod_chapters">Bab</string>
+    <string name="show_low_latency_toggle">Tampilkan tombol latensi rendah</string>
+    <string name="show_low_latency_toggle_summary">Muncul sebagai pemutar latensi rendah di setelan siaran langsung.</string>
     <string name="hide_clip_button">Sembunyikan tombol klip</string>
     <string name="hide_cast_button">Sembunyikan tombol transmisi</string>
     <string name="hide_share_button">Sembunyikan tombol bagikan</string>
@@ -81,7 +94,7 @@
     <string name="page_ads">Iklan</string>
     <string name="page_ads_summary">Iklan video, iklan tersemat, dan promosi</string>
     <string name="page_appearance">Tampilan</string>
-    <string name="page_appearance_summary">Halaman awal, navigasi, dan feed Beranda</string>
+    <string name="page_appearance_summary">Halaman awal, navigasi, feed Beranda, halaman kategori dan channel</string>
     <string name="page_advanced">Lanjutan</string>
     <string name="page_advanced_summary">Privasi, pembaruan, dan mode debug</string>
     <string name="section_video_quality">Kualitas video</string>
@@ -101,5 +114,6 @@
     <string name="section_updates">Update</string>
     <string name="section_navigation">Navigasi</string>
     <string name="section_home_feed">Feed Beranda</string>
+    <string name="section_category_and_channel_pages">Halaman kategori dan channel</string>
     <string name="section_developer">Developer</string>
 </resources>

@@ -18,6 +18,10 @@
     <string name="hide_create_button_description">Ẩn nút Tạo trên thanh dưới cùng và thanh bên.</string>
     <string name="hide_stories_shelf">Ẩn hàng tin</string>
     <string name="hide_stories_shelf_description">Ẩn hàng tin ở đầu Trang chủ.</string>
+    <string name="hide_recaps">Ẩn bản tóm tắt</string>
+    <string name="hide_recaps_description">Ẩn các hàng bản tóm tắt trên trang danh mục và trang kênh.</string>
+    <string name="fix_push_notifications">Sửa thông báo đẩy</string>
+    <string name="fix_push_notifications_description">Giúp thông báo đẩy vẫn đến sau khi vá.</string>
     <string name="block_analytics">Chặn phân tích</string>
     <string name="block_analytics_description">Ngừng comScore, Nielsen, Sentry, Crashlytics, Sprig và Branch.</string>
     <string name="disable_update_prompts">Tắt lời nhắc cập nhật</string>
@@ -32,6 +36,8 @@
     <string name="refresh_stream_description">Tải lại luồng bị treo giống như nút Thử lại của Twitch.</string>
     <string name="show_vod_chapters">Hiện chương VOD</string>
     <string name="show_vod_chapters_description">Thêm nút Chương vào trình phát VOD, liệt kê các lần đổi danh mục của buổi phát và chuyển đến mục bạn chọn.</string>
+    <string name="show_low_latency_toggle">Hiện nút độ trễ thấp</string>
+    <string name="show_low_latency_toggle_description">Thêm công tắc trình phát độ trễ thấp bị ẩn của Twitch vào cài đặt luồng trực tiếp, để bạn tắt độ trễ thấp như trên trang web.</string>
     <string name="hide_subscription_upsells">Ẩn lời mời đăng ký</string>
     <string name="hide_subscription_upsells_description">Ẩn nút Đăng ký và Tặng gói đăng ký cùng các ưu đãi Turbo.</string>
     <string name="hide_player_overlay_buttons">Ẩn các nút trên trình phát</string>
@@ -46,6 +52,8 @@
     <string name="hide_community_highlights_description">Ẩn tin nhắn đã ghim, Hype Train, cuộc thăm dò, dự đoán và các điểm nổi bật khác phía trên trò chuyện.</string>
     <string name="hide_unique_chat_banner">Ẩn biểu ngữ chat độc nhất</string>
     <string name="hide_unique_chat_banner_description">Ẩn biểu ngữ chat độc nhất phía trên ô chat.</string>
+    <string name="hide_extensions">Ẩn tiện ích mở rộng</string>
+    <string name="hide_extensions_description">Ẩn nút của các tiện ích mở rộng như Tangia Interactions phía trên khung chat và trên trang kênh.</string>
     <string name="hide_chat_badges">Ẩn huy hiệu trò chuyện</string>
     <string name="hide_chat_badges_description">Ẩn huy hiệu cạnh tên trong trò chuyện.</string>
     <string name="hide_welcome_message">Ẩn tin nhắn chào mừng</string>
@@ -56,10 +64,12 @@
     <string name="keep_chat_after_a_clear_description">Giữ tin nhắn trong trò chuyện khi người kiểm duyệt xóa sạch, không có dòng Trò chuyện đã bị người kiểm duyệt xóa của Twitch.</string>
     <string name="hide_blocked_messages">Ẩn tin nhắn bị chặn</string>
     <string name="hide_blocked_messages_description">Trong các kênh bạn kiểm duyệt, xóa phần giữ chỗ Twitch hiển thị cho tin nhắn của người dùng bị chặn.</string>
+    <string name="hide_messages_with_keywords">Ẩn tin nhắn chứa từ khóa</string>
+    <string name="hide_messages_with_keywords_description">Ẩn tin nhắn và thông báo trong chat có chứa từ hoặc cụm từ trong danh sách của bạn.</string>
     <string name="shrink_giant_emotes">Thu nhỏ emote khổng lồ</string>
     <string name="shrink_giant_emotes_description">Hiện emote được phóng to bằng Bits ở kích thước bình thường.</string>
     <string name="third_party_emotes">Emote bên thứ ba</string>
-    <string name="third_party_emotes_description">Hiển thị emote 7TV, BetterTTV và FrankerFaceZ trong chat, tải từ các dịch vụ đó.</string>
+    <string name="third_party_emotes_description">Hiển thị biểu tượng cảm xúc của 7TV, BetterTTV và FrankerFaceZ trong chat và bộ chọn biểu tượng cảm xúc, và các dịch vụ đó thấy địa chỉ IP của bạn cùng các kênh bạn mở.</string>
     <string name="hide_sub_and_gift_notices">Ẩn thông báo đăng ký và quà tặng</string>
     <string name="hide_sub_and_gift_notices_description">Ẩn các dòng trò chuyện về đăng ký, gia hạn đăng ký và gói đăng ký được tặng.</string>
     <string name="hide_shared_chat_from_other_channels">Ẩn trò chuyện chung từ các kênh khác</string>

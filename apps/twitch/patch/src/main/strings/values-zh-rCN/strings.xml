@@ -18,6 +18,10 @@
     <string name="hide_create_button_description">隐藏底栏和侧边栏中的“创建”按钮。</string>
     <string name="hide_stories_shelf">隐藏快拍栏</string>
     <string name="hide_stories_shelf_description">隐藏“首页”顶部的一排快拍。</string>
+    <string name="hide_recaps">隐藏精彩回顾</string>
+    <string name="hide_recaps_description">隐藏分类页和频道页上的精彩回顾栏。</string>
+    <string name="fix_push_notifications">修复推送通知</string>
+    <string name="fix_push_notifications_description">让打补丁后的应用也能收到推送通知。</string>
     <string name="block_analytics">阻止分析</string>
     <string name="block_analytics_description">阻止 comScore、Nielsen、Sentry、Crashlytics、Sprig 和 Branch。</string>
     <string name="disable_update_prompts">停用更新提示</string>
@@ -32,6 +36,8 @@
     <string name="refresh_stream_description">像 Twitch 的“重试”按钮一样重新加载卡住的直播。</string>
     <string name="show_vod_chapters">显示 VOD 章节</string>
     <string name="show_vod_chapters_description">在 VOD 播放器中添加“章节”按钮，列出直播的分类变化，并跳转到你选择的位置。</string>
+    <string name="show_low_latency_toggle">显示低延迟开关</string>
+    <string name="show_low_latency_toggle_description">在直播设置中加入 Twitch 隐藏的低延迟播放器开关，让你能像在网站上一样关闭低延迟。</string>
     <string name="hide_subscription_upsells">隐藏订阅推广</string>
     <string name="hide_subscription_upsells_description">隐藏“订阅”和“赠送订阅”按钮以及 Turbo 推广。</string>
     <string name="hide_player_overlay_buttons">隐藏播放器上的按钮</string>
@@ -46,6 +52,8 @@
     <string name="hide_community_highlights_description">隐藏聊天上方的置顶消息、炒作列车、投票、预测和其他亮点。</string>
     <string name="hide_unique_chat_banner">隐藏独特聊天横幅</string>
     <string name="hide_unique_chat_banner_description">隐藏聊天输入框上方的独特聊天横幅。</string>
+    <string name="hide_extensions">隐藏扩展</string>
+    <string name="hide_extensions_description">隐藏聊天上方和频道页上 Tangia Interactions 等扩展的按钮。</string>
     <string name="hide_chat_badges">隐藏聊天徽章</string>
     <string name="hide_chat_badges_description">隐藏聊天中名字旁边的徽章。</string>
     <string name="hide_welcome_message">隐藏欢迎消息</string>
@@ -56,10 +64,12 @@
     <string name="keep_chat_after_a_clear_description">管理员清空聊天时保留其中的消息，且不显示 Twitch 的“聊天已被管理员清空”这一行。</string>
     <string name="hide_blocked_messages">隐藏已屏蔽的消息</string>
     <string name="hide_blocked_messages_description">在你管理的频道中，移除 Twitch 为已屏蔽用户的消息显示的占位内容。</string>
+    <string name="hide_messages_with_keywords">隐藏含关键词的消息</string>
+    <string name="hide_messages_with_keywords_description">隐藏包含你列出的词语或短语的聊天消息和通知。</string>
     <string name="shrink_giant_emotes">缩小巨型表情</string>
     <string name="shrink_giant_emotes_description">以正常大小显示用 Bits 放大的表情。</string>
     <string name="third_party_emotes">第三方表情</string>
-    <string name="third_party_emotes_description">在聊天中显示 7TV、BetterTTV 和 FrankerFaceZ 表情，从这些服务加载。</string>
+    <string name="third_party_emotes_description">在聊天和表情选择器中显示 7TV、BetterTTV 和 FrankerFaceZ 表情，这些服务会看到你的 IP 地址和你打开的频道。</string>
     <string name="hide_sub_and_gift_notices">隐藏订阅和赠送通知</string>
     <string name="hide_sub_and_gift_notices_description">隐藏订阅、续订和赠送订阅的聊天行。</string>
     <string name="hide_shared_chat_from_other_channels">隐藏来自其他频道的共享聊天</string>

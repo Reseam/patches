@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="block_video_ads">Videowerbung blockieren</string>
     <string name="block_embedded_ads">Eingebettete Werbung blockieren</string>
     <string name="block_embedded_ads_summary">Drops zählen möglicherweise nicht, während ein werbefreier Stream läuft.</string>
@@ -28,12 +28,14 @@
     <string name="startup_tab_profile">Profil</string>
     <string name="hide_create_button">Erstellen-Schaltfläche ausblenden</string>
     <string name="hide_stories_shelf">Story-Leiste ausblenden</string>
+    <string name="hide_recaps">Recaps ausblenden</string>
     <string name="auto_claim_rewards">Belohnungen automatisch abholen</string>
     <string name="hide_leaderboards">Bestenlisten ausblenden</string>
     <string name="hide_bits_buttons">Bits-Schaltflächen ausblenden</string>
     <string name="hide_channel_points_buttons">Kanalpunkte-Schaltflächen ausblenden</string>
     <string name="hide_community_highlights">Community-Highlights ausblenden</string>
     <string name="hide_unique_chat_banner">Banner „Einzigartiger Chat“ ausblenden</string>
+    <string name="hide_extensions">Erweiterungen ausblenden</string>
     <string name="hide_chat_badges">Chat-Abzeichen ausblenden</string>
     <string name="hide_welcome_message">Willkommensnachricht ausblenden</string>
     <string name="keep_deleted_messages">Gelöschte Nachrichten behalten</string>
@@ -41,9 +43,18 @@
     <string name="show_timeout_length_summary">Erfordert „Gelöschte Nachrichten behalten“.</string>
     <string name="keep_chat_after_a_clear">Chat nach dem Leeren behalten</string>
     <string name="hide_blocked_messages">Blockierte Nachrichten ausblenden</string>
+    <string name="hide_messages_with_keywords">Nachrichten mit Stichwörtern ausblenden</string>
+    <string name="hidden_keywords">Ausgeblendete Stichwörter</string>
+    <string name="hidden_keywords_summary">Ein Wort oder eine Wortgruppe pro Zeile. Groß- und Kleinschreibung spielt keine Rolle, und ein Stichwort trifft auch innerhalb eines längeren Worts. Wirkt nach einem Neustart von Twitch.</string>
     <string name="shrink_giant_emotes">Riesige Emotes verkleinern</string>
     <string name="third_party_emotes">Emotes von Drittanbietern</string>
     <string name="third_party_emotes_summary">Die Emote-Dienste sehen deine IP-Adresse und die Kanäle, deren Chat du öffnest.</string>
+    <string name="emote_kind_channel"><xliff:g id="provider">%1$s</xliff:g>-Kanal-Emote</string>
+    <string name="emote_kind_global">Globales <xliff:g id="provider">%1$s</xliff:g>-Emote</string>
+    <string name="emote_section_channel"><xliff:g id="provider">%1$s</xliff:g>-Kanal-Emotes</string>
+    <string name="emote_section_global">Globale <xliff:g id="provider">%1$s</xliff:g>-Emotes</string>
+    <string name="emote_alias_of">Alias von <xliff:g id="name">%1$s</xliff:g></string>
+    <string name="emote_owner">Von <xliff:g id="owner">%1$s</xliff:g></string>
     <string name="hide_sub_and_gift_notices">Abo- und Geschenkhinweise ausblenden</string>
     <string name="hide_shared_chat_from_other_channels">Geteilten Chat anderer Kanäle ausblenden</string>
     <string name="hide_watch_streaks">Zuschauserien ausblenden</string>
@@ -63,6 +74,8 @@
     <string name="show_vod_chapters">VOD-Kapitel anzeigen</string>
     <string name="show_vod_chapters_summary">Die Schaltfläche erscheint bei Videos mit mindestens zwei Kapiteln.</string>
     <string name="vod_chapters">Kapitel</string>
+    <string name="show_low_latency_toggle">Schalter für geringe Latenz anzeigen</string>
+    <string name="show_low_latency_toggle_summary">Erscheint als Player mit geringer Latenz in den Einstellungen eines Livestreams.</string>
     <string name="hide_clip_button">Clip-Schaltfläche ausblenden</string>
     <string name="hide_cast_button">Streamen-Schaltfläche ausblenden</string>
     <string name="hide_share_button">Teilen-Schaltfläche ausblenden</string>
@@ -81,7 +94,7 @@
     <string name="page_ads">Werbung</string>
     <string name="page_ads_summary">Videowerbung, eingebettete Werbung und Werbeangebote</string>
     <string name="page_appearance">Erscheinungsbild</string>
-    <string name="page_appearance_summary">Startseite, Navigation und Feed auf „Startseite“</string>
+    <string name="page_appearance_summary">Startseite, Navigation, Feed auf „Startseite“, Kategorie- und Kanalseiten</string>
     <string name="page_advanced">Erweitert</string>
     <string name="page_advanced_summary">Datenschutz, Updates und Debug-Modus</string>
     <string name="section_video_quality">Videoqualität</string>
@@ -101,5 +114,6 @@
     <string name="section_updates">Updates</string>
     <string name="section_navigation">Navigation</string>
     <string name="section_home_feed">Feed auf „Startseite“</string>
+    <string name="section_category_and_channel_pages">Kategorie- und Kanalseiten</string>
     <string name="section_developer">Entwickler</string>
 </resources>

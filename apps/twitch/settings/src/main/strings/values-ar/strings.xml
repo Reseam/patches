@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="block_video_ads">حظر إعلانات الفيديو</string>
     <string name="block_embedded_ads">حظر الإعلانات المضمَّنة</string>
     <string name="block_embedded_ads_summary">قد لا تُحتسب المكافآت (Drops) أثناء تشغيل بث خالٍ من الإعلانات.</string>
@@ -28,12 +28,14 @@
     <string name="startup_tab_profile">الملف الشخصي</string>
     <string name="hide_create_button">إخفاء زر الإنشاء</string>
     <string name="hide_stories_shelf">إخفاء صف القصص</string>
+    <string name="hide_recaps">إخفاء الملخّصات</string>
     <string name="auto_claim_rewards">المطالبة بالمكافآت تلقائيًا</string>
     <string name="hide_leaderboards">إخفاء لوحات الصدارة</string>
     <string name="hide_bits_buttons">إخفاء أزرار Bits</string>
     <string name="hide_channel_points_buttons">إخفاء أزرار نقاط القناة</string>
     <string name="hide_community_highlights">إخفاء أبرز لحظات المجتمع</string>
     <string name="hide_unique_chat_banner">إخفاء شعار الدردشة الفريدة</string>
+    <string name="hide_extensions">إخفاء الإضافات</string>
     <string name="hide_chat_badges">إخفاء شارات الدردشة</string>
     <string name="hide_welcome_message">إخفاء رسالة الترحيب</string>
     <string name="keep_deleted_messages">الإبقاء على الرسائل المحذوفة</string>
@@ -41,9 +43,18 @@
     <string name="show_timeout_length_summary">يتطلّب «الإبقاء على الرسائل المحذوفة».</string>
     <string name="keep_chat_after_a_clear">الإبقاء على الدردشة بعد مسحها</string>
     <string name="hide_blocked_messages">إخفاء الرسائل المحظورة</string>
+    <string name="hide_messages_with_keywords">إخفاء الرسائل التي تحتوي على كلمات</string>
+    <string name="hidden_keywords">الكلمات المخفية</string>
+    <string name="hidden_keywords_summary">كلمة أو عبارة في كل سطر. تتطابق الكلمة بأي حالة أحرف، وداخل كلمة أطول أيضًا. يسري التغيير بعد إعادة تشغيل Twitch.</string>
     <string name="shrink_giant_emotes">تصغير الوجوه التعبيرية العملاقة</string>
     <string name="third_party_emotes">رموز تعبيرية من جهات خارجية</string>
     <string name="third_party_emotes_summary">ترى خدمات الرموز التعبيرية عنوان IP الخاص بك والقنوات التي تفتح دردشتها.</string>
+    <string name="emote_kind_channel">وجه تعبيري للقناة من <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_kind_global">وجه تعبيري عام من <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_section_channel">وجوه تعبيرية للقناة من <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_section_global">وجوه تعبيرية عامة من <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_alias_of">اسم بديل لـ <xliff:g id="name">%1$s</xliff:g></string>
+    <string name="emote_owner">بواسطة <xliff:g id="owner">%1$s</xliff:g></string>
     <string name="hide_sub_and_gift_notices">إخفاء إشعارات الاشتراكات والهدايا</string>
     <string name="hide_shared_chat_from_other_channels">إخفاء الدردشة المشتركة من القنوات الأخرى</string>
     <string name="hide_watch_streaks">إخفاء سلاسل المشاهدة</string>
@@ -63,6 +74,8 @@
     <string name="show_vod_chapters">عرض فصول الفيديو المسجّل</string>
     <string name="show_vod_chapters_summary">يظهر الزر في الفيديوهات التي فيها فصلان أو أكثر.</string>
     <string name="vod_chapters">الفصول</string>
+    <string name="show_low_latency_toggle">إظهار مفتاح زمن الانتقال المنخفض</string>
+    <string name="show_low_latency_toggle_summary">يظهر باسم مشغّل زمن الانتقال المنخفض في إعدادات البث المباشر.</string>
     <string name="hide_clip_button">إخفاء زر المقطع</string>
     <string name="hide_cast_button">إخفاء زر البث إلى جهاز</string>
     <string name="hide_share_button">إخفاء زر المشاركة</string>
@@ -81,7 +94,7 @@
     <string name="page_ads">الإعلانات</string>
     <string name="page_ads_summary">إعلانات الفيديو والإعلانات المضمّنة والعروض الترويجية</string>
     <string name="page_appearance">المظهر</string>
-    <string name="page_appearance_summary">صفحة البدء والتنقّل وخلاصة «الرئيسية»</string>
+    <string name="page_appearance_summary">صفحة البدء والتنقّل وخلاصة «الرئيسية» وصفحات الفئات والقنوات</string>
     <string name="page_advanced">متقدّم</string>
     <string name="page_advanced_summary">الخصوصية والتحديثات ووضع تصحيح الأخطاء</string>
     <string name="section_video_quality">جودة الفيديو</string>
@@ -101,5 +114,6 @@
     <string name="section_updates">التحديثات</string>
     <string name="section_navigation">التنقل</string>
     <string name="section_home_feed">خلاصة «الرئيسية»</string>
+    <string name="section_category_and_channel_pages">صفحات الفئات والقنوات</string>
     <string name="section_developer">المطوّر</string>
 </resources>

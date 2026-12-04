@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="block_video_ads">Blokuj reklamy wideo</string>
     <string name="block_embedded_ads">Blokuj osadzone reklamy</string>
     <string name="block_embedded_ads_summary">Dropy mogą się nie liczyć, gdy odtwarzany jest stream bez reklam.</string>
@@ -28,12 +28,14 @@
     <string name="startup_tab_profile">Profil</string>
     <string name="hide_create_button">Ukryj przycisk Utwórz</string>
     <string name="hide_stories_shelf">Ukryj rząd relacji</string>
+    <string name="hide_recaps">Ukryj podsumowania</string>
     <string name="auto_claim_rewards">Automatycznie odbieraj nagrody</string>
     <string name="hide_leaderboards">Ukryj rankingi</string>
     <string name="hide_bits_buttons">Ukryj przyciski Bits</string>
     <string name="hide_channel_points_buttons">Ukryj przyciski Punktów kanału</string>
     <string name="hide_community_highlights">Ukryj wyróżnienia społeczności</string>
     <string name="hide_unique_chat_banner">Ukryj baner unikalnego czatu</string>
+    <string name="hide_extensions">Ukryj rozszerzenia</string>
     <string name="hide_chat_badges">Ukryj odznaki na czacie</string>
     <string name="hide_welcome_message">Ukryj wiadomość powitalną</string>
     <string name="keep_deleted_messages">Zachowuj usunięte wiadomości</string>
@@ -41,9 +43,18 @@
     <string name="show_timeout_length_summary">Wymaga opcji Zachowuj usunięte wiadomości.</string>
     <string name="keep_chat_after_a_clear">Zachowuj czat po wyczyszczeniu</string>
     <string name="hide_blocked_messages">Ukryj zablokowane wiadomości</string>
+    <string name="hide_messages_with_keywords">Ukryj wiadomości ze słowami kluczowymi</string>
+    <string name="hidden_keywords">Ukryte słowa kluczowe</string>
+    <string name="hidden_keywords_summary">Jedno słowo lub fraza w wierszu. Słowo kluczowe pasuje bez względu na wielkość liter, także wewnątrz dłuższego słowa. Działa po ponownym uruchomieniu Twitcha.</string>
     <string name="shrink_giant_emotes">Zmniejszaj gigantyczne emotki</string>
     <string name="third_party_emotes">Emotki innych firm</string>
     <string name="third_party_emotes_summary">Usługi emotek widzą twój adres IP i kanały, których czat otwierasz.</string>
+    <string name="emote_kind_channel">Emotka kanału <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_kind_global">Globalna emotka <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_section_channel">Emotki kanału <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_section_global">Globalne emotki <xliff:g id="provider">%1$s</xliff:g></string>
+    <string name="emote_alias_of">Alias <xliff:g id="name">%1$s</xliff:g></string>
+    <string name="emote_owner">Od <xliff:g id="owner">%1$s</xliff:g></string>
     <string name="hide_sub_and_gift_notices">Ukryj powiadomienia o subach i prezentach</string>
     <string name="hide_shared_chat_from_other_channels">Ukryj wspólny czat innych kanałów</string>
     <string name="hide_watch_streaks">Ukryj serie oglądania</string>
@@ -63,6 +74,8 @@
     <string name="show_vod_chapters">Pokazuj rozdziały VOD</string>
     <string name="show_vod_chapters_summary">Przycisk pojawia się w filmach z co najmniej dwoma rozdziałami.</string>
     <string name="vod_chapters">Rozdziały</string>
+    <string name="show_low_latency_toggle">Pokaż przełącznik niskiego opóźnienia</string>
+    <string name="show_low_latency_toggle_summary">Wyświetla się jako odtwarzacz z niskim opóźnieniem w ustawieniach transmisji na żywo.</string>
     <string name="hide_clip_button">Ukryj przycisk klipu</string>
     <string name="hide_cast_button">Ukryj przycisk przesyłania</string>
     <string name="hide_share_button">Ukryj przycisk udostępniania</string>
@@ -81,7 +94,7 @@
     <string name="page_ads">Reklamy</string>
     <string name="page_ads_summary">Reklamy wideo, reklamy osadzone i promocje</string>
     <string name="page_appearance">Wygląd</string>
-    <string name="page_appearance_summary">Strona startowa, nawigacja i kanał Strony głównej</string>
+    <string name="page_appearance_summary">Strona startowa, nawigacja, kanał Strony głównej, strony kategorii i kanałów</string>
     <string name="page_advanced">Zaawansowane</string>
     <string name="page_advanced_summary">Prywatność, aktualizacje i tryb debugowania</string>
     <string name="section_video_quality">Jakość wideo</string>
@@ -101,5 +114,6 @@
     <string name="section_updates">Aktualizacje</string>
     <string name="section_navigation">Nawigacja</string>
     <string name="section_home_feed">Kanał Strony głównej</string>
+    <string name="section_category_and_channel_pages">Strony kategorii i kanałów</string>
     <string name="section_developer">Deweloper</string>
 </resources>

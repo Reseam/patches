@@ -18,6 +18,10 @@
     <string name="hide_create_button_description">Nasconde il pulsante Create nella barra in basso e nella barra laterale.</string>
     <string name="hide_stories_shelf">Nascondi fila delle storie</string>
     <string name="hide_stories_shelf_description">Nasconde la fila di storie in cima a Home.</string>
+    <string name="hide_recaps">Nascondi i recap</string>
+    <string name="hide_recaps_description">Nasconde le file di recap nelle pagine delle categorie e dei canali.</string>
+    <string name="fix_push_notifications">Ripara le notifiche push</string>
+    <string name="fix_push_notifications_description">Fa arrivare le notifiche push dopo l’applicazione delle patch.</string>
     <string name="block_analytics">Blocca le statistiche d’uso</string>
     <string name="block_analytics_description">Ferma comScore, Nielsen, Sentry, Crashlytics, Sprig e Branch.</string>
     <string name="disable_update_prompts">Disattiva le richieste di aggiornamento</string>
@@ -32,6 +36,8 @@
     <string name="refresh_stream_description">Ricarica uno stream bloccato come fa il pulsante Retry di Twitch.</string>
     <string name="show_vod_chapters">Mostra capitoli dei VOD</string>
     <string name="show_vod_chapters_description">Aggiunge al player dei VOD un pulsante Capitoli che elenca i cambi di categoria dello stream e salta a quello che scegli.</string>
+    <string name="show_low_latency_toggle">Mostra l\'interruttore di bassa latenza</string>
+    <string name="show_low_latency_toggle_description">Aggiunge alle impostazioni delle dirette l\'interruttore nascosto del player a bassa latenza di Twitch, così puoi disattivare la bassa latenza come sul sito.</string>
     <string name="hide_subscription_upsells">Nascondi offerte di abbonamento</string>
     <string name="hide_subscription_upsells_description">Nasconde i pulsanti Subscribe e Gift a Sub e le offerte Turbo.</string>
     <string name="hide_player_overlay_buttons">Nascondi pulsanti sovrapposti del player</string>
@@ -46,6 +52,8 @@
     <string name="hide_community_highlights_description">Nasconde messaggi fissati, hype train, sondaggi, previsioni e gli altri momenti salienti sopra la chat.</string>
     <string name="hide_unique_chat_banner">Nascondi il banner della chat unica</string>
     <string name="hide_unique_chat_banner_description">Nasconde il banner della chat unica sopra il campo della chat.</string>
+    <string name="hide_extensions">Nascondi le estensioni</string>
+    <string name="hide_extensions_description">Nasconde i pulsanti delle estensioni come Tangia Interactions sopra la chat e nelle pagine dei canali.</string>
     <string name="hide_chat_badges">Nascondi badge della chat</string>
     <string name="hide_chat_badges_description">Nasconde i badge accanto ai nomi nella chat.</string>
     <string name="hide_welcome_message">Nascondi messaggio di benvenuto</string>
@@ -56,10 +64,12 @@
     <string name="keep_chat_after_a_clear_description">Mantiene i messaggi nella chat quando un moderatore la svuota, senza la riga Chat was cleared by a moderator di Twitch.</string>
     <string name="hide_blocked_messages">Nascondi messaggi bloccati</string>
     <string name="hide_blocked_messages_description">Nei canali che moderi, rimuove il segnaposto che Twitch mostra per il messaggio di un utente bloccato.</string>
+    <string name="hide_messages_with_keywords">Nascondi i messaggi con parole chiave</string>
+    <string name="hide_messages_with_keywords_description">Nasconde i messaggi e gli avvisi della chat che contengono una parola o una frase del tuo elenco.</string>
     <string name="shrink_giant_emotes">Riduci emote giganti</string>
     <string name="shrink_giant_emotes_description">Mostra a grandezza normale le emote ingrandite con i Bits.</string>
     <string name="third_party_emotes">Emote di terze parti</string>
-    <string name="third_party_emotes_description">Mostra nella chat le emote di 7TV, BetterTTV e FrankerFaceZ, caricate da quei servizi.</string>
+    <string name="third_party_emotes_description">Mostra le emote di 7TV, BetterTTV e FrankerFaceZ nella chat e nel selettore di emote, e quei servizi vedono il tuo indirizzo IP e i canali che apri.</string>
     <string name="hide_sub_and_gift_notices">Nascondi avvisi di abbonamenti e regali</string>
     <string name="hide_sub_and_gift_notices_description">Nasconde le righe della chat per abbonamenti, rinnovi e abbonamenti regalati.</string>
     <string name="hide_shared_chat_from_other_channels">Nascondi chat condivisa di altri canali</string>

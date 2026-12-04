@@ -18,6 +18,10 @@
     <string name="hide_create_button_description">Alt çubuktaki ve yan paneldeki Oluştur düğmesini gizler.</string>
     <string name="hide_stories_shelf">Hikâye rafını gizle</string>
     <string name="hide_stories_shelf_description">Ana Sayfa\'nın üstündeki hikâye sırasını gizler.</string>
+    <string name="hide_recaps">Özetleri gizle</string>
+    <string name="hide_recaps_description">Kategori ve kanal sayfalarındaki özet sıralarını gizler.</string>
+    <string name="fix_push_notifications">Anlık bildirimleri düzelt</string>
+    <string name="fix_push_notifications_description">Yamadan sonra anlık bildirimlerin gelmesini sağlar.</string>
     <string name="block_analytics">Analizleri engelle</string>
     <string name="block_analytics_description">comScore, Nielsen, Sentry, Crashlytics, Sprig ve Branch\'i durdurur.</string>
     <string name="disable_update_prompts">Güncelleme istemlerini kapat</string>
@@ -32,6 +36,8 @@
     <string name="refresh_stream_description">Takılan bir yayını Twitch\'in Tekrar dene düğmesi gibi yeniden yükler.</string>
     <string name="show_vod_chapters">VOD bölümlerini göster</string>
     <string name="show_vod_chapters_description">VOD oynatıcısına, yayının kategori değişikliklerini listeleyen ve seçtiğine atlayan bir Bölümler düğmesi ekler.</string>
+    <string name="show_low_latency_toggle">Düşük gecikme düğmesini göster</string>
+    <string name="show_low_latency_toggle_description">Twitch\'in gizli düşük gecikmeli oynatıcı düğmesini canlı yayın ayarlarına ekler, böylece düşük gecikmeyi web sitesindeki gibi kapatabilirsin.</string>
     <string name="hide_subscription_upsells">Abonelik tekliflerini gizle</string>
     <string name="hide_subscription_upsells_description">Abone Ol ve Abonelik Hediye Et düğmelerini ve Turbo tekliflerini gizler.</string>
     <string name="hide_player_overlay_buttons">Oynatıcı üzerindeki düğmeleri gizle</string>
@@ -46,6 +52,8 @@
     <string name="hide_community_highlights_description">Sohbetin üstündeki sabitlenmiş mesajları, Hype Train\'leri, anketleri, tahminleri ve diğer öne çıkanları gizler.</string>
     <string name="hide_unique_chat_banner">Benzersiz sohbet başlığını gizle</string>
     <string name="hide_unique_chat_banner_description">Sohbet alanının üstündeki benzersiz sohbet başlığını gizler.</string>
+    <string name="hide_extensions">Uzantıları gizle</string>
+    <string name="hide_extensions_description">Sohbetin üstündeki ve kanal sayfalarındaki Tangia Interactions gibi uzantıların düğmelerini gizler.</string>
     <string name="hide_chat_badges">Sohbet rozetlerini gizle</string>
     <string name="hide_chat_badges_description">Sohbette isimlerin yanındaki rozetleri gizler.</string>
     <string name="hide_welcome_message">Hoş geldin mesajını gizle</string>
@@ -56,10 +64,12 @@
     <string name="keep_chat_after_a_clear_description">Bir moderatör sohbeti temizlediğinde mesajları korur, Twitch\'in Sohbet bir moderatör tarafından temizlendi satırı olmadan.</string>
     <string name="hide_blocked_messages">Engellenen mesajları gizle</string>
     <string name="hide_blocked_messages_description">Moderatörü olduğun kanallarda, Twitch\'in engellenen kullanıcının mesajı yerine gösterdiği yer tutucuyu kaldırır.</string>
+    <string name="hide_messages_with_keywords">Anahtar kelime içeren mesajları gizle</string>
+    <string name="hide_messages_with_keywords_description">Listendeki bir kelime veya ifadeyi içeren sohbet mesajlarını ve bildirimleri gizler.</string>
     <string name="shrink_giant_emotes">Dev ifadeleri küçült</string>
     <string name="shrink_giant_emotes_description">Bits ile devleştirilen ifadeleri normal boyutta gösterir.</string>
     <string name="third_party_emotes">Üçüncü taraf emoteları</string>
-    <string name="third_party_emotes_description">7TV, BetterTTV ve FrankerFaceZ emotelarını, bu hizmetlerden yüklenerek sohbette gösterir.</string>
+    <string name="third_party_emotes_description">7TV, BetterTTV ve FrankerFaceZ ifadelerini sohbette ve ifade seçicide gösterir; bu hizmetler IP adresini ve açtığın kanalları görür.</string>
     <string name="hide_sub_and_gift_notices">Abonelik ve hediye bildirimlerini gizle</string>
     <string name="hide_sub_and_gift_notices_description">Abonelik, yeniden abonelik ve hediye abonelik sohbet satırlarını gizler.</string>
     <string name="hide_shared_chat_from_other_channels">Diğer kanallardan paylaşılan sohbeti gizle</string>

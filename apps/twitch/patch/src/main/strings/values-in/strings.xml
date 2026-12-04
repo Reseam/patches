@@ -18,6 +18,10 @@
     <string name="hide_create_button_description">Menyembunyikan tombol Buat di bilah bawah dan panel samping.</string>
     <string name="hide_stories_shelf">Sembunyikan deretan cerita</string>
     <string name="hide_stories_shelf_description">Menyembunyikan deretan cerita di bagian atas Beranda.</string>
+    <string name="hide_recaps">Sembunyikan rekap</string>
+    <string name="hide_recaps_description">Menyembunyikan deretan rekap di halaman kategori dan channel.</string>
+    <string name="fix_push_notifications">Perbaiki notifikasi push</string>
+    <string name="fix_push_notifications_description">Membuat notifikasi push tetap masuk setelah di-patch.</string>
     <string name="block_analytics">Blokir analitik</string>
     <string name="block_analytics_description">Menghentikan comScore, Nielsen, Sentry, Crashlytics, Sprig, dan Branch.</string>
     <string name="disable_update_prompts">Nonaktifkan ajakan update</string>
@@ -32,6 +36,8 @@
     <string name="refresh_stream_description">Memuat ulang siaran yang macet seperti tombol Coba lagi di Twitch.</string>
     <string name="show_vod_chapters">Tampilkan bab VOD</string>
     <string name="show_vod_chapters_description">Menambahkan tombol Bab ke pemutar VOD yang mencantumkan perubahan kategori siaran dan melompat ke yang kamu pilih.</string>
+    <string name="show_low_latency_toggle">Tampilkan tombol latensi rendah</string>
+    <string name="show_low_latency_toggle_description">Menambahkan tombol tersembunyi pemutar latensi rendah Twitch ke setelan siaran langsung, agar latensi rendah bisa dimatikan seperti di situs web.</string>
     <string name="hide_subscription_upsells">Sembunyikan tawaran langganan</string>
     <string name="hide_subscription_upsells_description">Menyembunyikan tombol Berlangganan dan Hadiahkan Langganan serta tawaran Turbo.</string>
     <string name="hide_player_overlay_buttons">Sembunyikan tombol di atas pemutar</string>
@@ -46,6 +52,8 @@
     <string name="hide_community_highlights_description">Menyembunyikan pesan yang disematkan, Hype Train, polling, prediksi, dan sorotan lain di atas chat.</string>
     <string name="hide_unique_chat_banner">Sembunyikan banner Unique Chat</string>
     <string name="hide_unique_chat_banner_description">Menyembunyikan banner Unique Chat di atas kolom chat.</string>
+    <string name="hide_extensions">Sembunyikan ekstensi</string>
+    <string name="hide_extensions_description">Menyembunyikan tombol ekstensi seperti Tangia Interactions di atas chat dan di halaman channel.</string>
     <string name="hide_chat_badges">Sembunyikan lencana chat</string>
     <string name="hide_chat_badges_description">Menyembunyikan lencana di samping nama di chat.</string>
     <string name="hide_welcome_message">Sembunyikan pesan sambutan</string>
@@ -56,10 +64,12 @@
     <string name="keep_chat_after_a_clear_description">Mempertahankan pesan di chat saat moderator membersihkannya, tanpa baris Chat telah dibersihkan oleh moderator dari Twitch.</string>
     <string name="hide_blocked_messages">Sembunyikan pesan yang diblokir</string>
     <string name="hide_blocked_messages_description">Di kanal yang kamu moderasi, menghapus placeholder yang ditampilkan Twitch untuk pesan dari pengguna yang diblokir.</string>
+    <string name="hide_messages_with_keywords">Sembunyikan pesan dengan kata kunci</string>
+    <string name="hide_messages_with_keywords_description">Menyembunyikan pesan dan pemberitahuan chat yang berisi kata atau frasa dari daftar Anda.</string>
     <string name="shrink_giant_emotes">Kecilkan emote raksasa</string>
     <string name="shrink_giant_emotes_description">Menampilkan emote yang diperbesar dengan Bits dalam ukuran normal.</string>
     <string name="third_party_emotes">Emote pihak ketiga</string>
-    <string name="third_party_emotes_description">Menampilkan emote 7TV, BetterTTV, dan FrankerFaceZ di chat, dimuat dari layanan tersebut.</string>
+    <string name="third_party_emotes_description">Menampilkan emote 7TV, BetterTTV, dan FrankerFaceZ di chat dan pemilih emote, dan layanan tersebut melihat alamat IP Anda serta channel yang Anda buka.</string>
     <string name="hide_sub_and_gift_notices">Sembunyikan pemberitahuan langganan dan hadiah</string>
     <string name="hide_sub_and_gift_notices_description">Menyembunyikan baris chat untuk langganan, perpanjangan langganan, dan langganan hadiah.</string>
     <string name="hide_shared_chat_from_other_channels">Sembunyikan chat bersama dari kanal lain</string>

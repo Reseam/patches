@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="block_video_ads">동영상 광고 차단</string>
     <string name="block_embedded_ads">삽입 광고 차단</string>
     <string name="block_embedded_ads_summary">광고 없는 방송이 재생되는 동안에는 드롭스가 집계되지 않을 수 있습니다.</string>
@@ -28,12 +28,14 @@
     <string name="startup_tab_profile">프로필</string>
     <string name="hide_create_button">만들기 버튼 숨기기</string>
     <string name="hide_stories_shelf">스토리 선반 숨기기</string>
+    <string name="hide_recaps">리캡 숨기기</string>
     <string name="auto_claim_rewards">보상 자동 받기</string>
     <string name="hide_leaderboards">리더보드 숨기기</string>
     <string name="hide_bits_buttons">Bits 버튼 숨기기</string>
     <string name="hide_channel_points_buttons">채널 포인트 버튼 숨기기</string>
     <string name="hide_community_highlights">커뮤니티 하이라이트 숨기기</string>
     <string name="hide_unique_chat_banner">고유 채팅 배너 숨기기</string>
+    <string name="hide_extensions">확장 프로그램 숨기기</string>
     <string name="hide_chat_badges">채팅 배지 숨기기</string>
     <string name="hide_welcome_message">환영 메시지 숨기기</string>
     <string name="keep_deleted_messages">삭제된 메시지 유지</string>
@@ -41,9 +43,18 @@
     <string name="show_timeout_length_summary">\'삭제된 메시지 유지\'가 필요합니다.</string>
     <string name="keep_chat_after_a_clear">채팅 지우기 후에도 유지</string>
     <string name="hide_blocked_messages">차단된 메시지 숨기기</string>
+    <string name="hide_messages_with_keywords">키워드가 포함된 메시지 숨기기</string>
+    <string name="hidden_keywords">숨길 키워드</string>
+    <string name="hidden_keywords_summary">한 줄에 단어나 문구 하나. 대소문자를 구분하지 않고, 더 긴 단어 안에 있어도 일치합니다. Twitch를 다시 시작하면 적용됩니다.</string>
     <string name="shrink_giant_emotes">거대한 이모티콘 축소</string>
     <string name="third_party_emotes">서드파티 이모트</string>
     <string name="third_party_emotes_summary">이모트 서비스는 사용자의 IP 주소와 채팅을 연 채널을 알 수 있습니다.</string>
+    <string name="emote_kind_channel"><xliff:g id="provider">%1$s</xliff:g> 채널 이모트</string>
+    <string name="emote_kind_global"><xliff:g id="provider">%1$s</xliff:g> 전체 이모트</string>
+    <string name="emote_section_channel"><xliff:g id="provider">%1$s</xliff:g> 채널 이모트</string>
+    <string name="emote_section_global"><xliff:g id="provider">%1$s</xliff:g> 전체 이모트</string>
+    <string name="emote_alias_of"><xliff:g id="name">%1$s</xliff:g>의 별칭</string>
+    <string name="emote_owner">만든 사람: <xliff:g id="owner">%1$s</xliff:g></string>
     <string name="hide_sub_and_gift_notices">구독 및 선물 알림 숨기기</string>
     <string name="hide_shared_chat_from_other_channels">다른 채널의 공유 채팅 숨기기</string>
     <string name="hide_watch_streaks">시청 연속 기록 숨기기</string>
@@ -63,6 +74,8 @@
     <string name="show_vod_chapters">VOD 챕터 표시</string>
     <string name="show_vod_chapters_summary">챕터가 두 개 이상인 동영상에 버튼이 표시됩니다.</string>
     <string name="vod_chapters">챕터</string>
+    <string name="show_low_latency_toggle">저지연 전환 버튼 표시</string>
+    <string name="show_low_latency_toggle_summary">라이브 방송 설정에 저지연 플레이어로 표시됩니다.</string>
     <string name="hide_clip_button">클립 버튼 숨기기</string>
     <string name="hide_cast_button">전송 버튼 숨기기</string>
     <string name="hide_share_button">공유 버튼 숨기기</string>
@@ -81,7 +94,7 @@
     <string name="page_ads">광고</string>
     <string name="page_ads_summary">동영상 광고, 삽입 광고, 프로모션</string>
     <string name="page_appearance">모양</string>
-    <string name="page_appearance_summary">시작 페이지, 탐색, 홈 피드</string>
+    <string name="page_appearance_summary">시작 페이지, 탐색, 홈 피드, 카테고리 및 채널 페이지</string>
     <string name="page_advanced">고급</string>
     <string name="page_advanced_summary">개인정보 보호, 업데이트, 디버그 모드</string>
     <string name="section_video_quality">동영상 화질</string>
@@ -101,5 +114,6 @@
     <string name="section_updates">업데이트</string>
     <string name="section_navigation">탐색</string>
     <string name="section_home_feed">홈 피드</string>
+    <string name="section_category_and_channel_pages">카테고리 및 채널 페이지</string>
     <string name="section_developer">개발자</string>
 </resources>

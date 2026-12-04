@@ -18,6 +18,10 @@
     <string name="hide_create_button_description">نیچے کی بار اور سائیڈ ریل میں Create بٹن چھپاتا ہے۔</string>
     <string name="hide_stories_shelf">اسٹوریز کی قطار چھپائیں</string>
     <string name="hide_stories_shelf_description">Home کے اوپر اسٹوریز کی قطار چھپاتا ہے۔</string>
+    <string name="hide_recaps">ریکیپس چھپائیں</string>
+    <string name="hide_recaps_description">زمرے اور چینل کے صفحات پر ریکیپس کی قطاریں چھپاتا ہے۔</string>
+    <string name="fix_push_notifications">پش اطلاعات ٹھیک کریں</string>
+    <string name="fix_push_notifications_description">پیچ کرنے کے بعد بھی پش اطلاعات موصول ہونے دیتا ہے۔</string>
     <string name="block_analytics">اینالیٹکس بلاک کریں</string>
     <string name="block_analytics_description">comScore، Nielsen، Sentry، Crashlytics، Sprig اور Branch کو روکتا ہے۔</string>
     <string name="disable_update_prompts">اپ ڈیٹ پرامپٹس غیر فعال کریں</string>
@@ -32,6 +36,8 @@
     <string name="refresh_stream_description">رکی ہوئی اسٹریم کو Twitch کے Retry بٹن کی طرح دوبارہ لوڈ کرتا ہے۔</string>
     <string name="show_vod_chapters">VOD ابواب دکھائیں</string>
     <string name="show_vod_chapters_description">VOD پلیئر میں ابواب کا بٹن شامل کرتا ہے جو اسٹریم کی کیٹیگری کی تبدیلیاں دکھاتا ہے اور آپ کے منتخب حصے پر لے جاتا ہے۔</string>
+    <string name="show_low_latency_toggle">کم تاخیر کا ٹوگل دکھائیں</string>
+    <string name="show_low_latency_toggle_description">Twitch کا چھپا ہوا کم تاخیر والا پلیئر سوئچ لائیو اسٹریم کی ترتیبات میں شامل کرتا ہے، تاکہ آپ ویب سائٹ کی طرح کم تاخیر بند کر سکیں۔</string>
     <string name="hide_subscription_upsells">سبسکرپشن کی پیشکشیں چھپائیں</string>
     <string name="hide_subscription_upsells_description">Subscribe اور Gift a Sub بٹن اور Turbo کی پیشکشیں چھپاتا ہے۔</string>
     <string name="hide_player_overlay_buttons">پلیئر کے اوپر کے بٹن چھپائیں</string>
@@ -46,6 +52,8 @@
     <string name="hide_community_highlights_description">چیٹ کے اوپر پن کیے گئے پیغامات، ہائپ ٹرینز، پولز، پیش گوئیاں اور دیگر جھلکیاں چھپاتا ہے۔</string>
     <string name="hide_unique_chat_banner">یونیک چیٹ بینر چھپائیں</string>
     <string name="hide_unique_chat_banner_description">چیٹ فیلڈ کے اوپر موجود یونیک چیٹ بینر کو چھپاتا ہے۔</string>
+    <string name="hide_extensions">ایکسٹینشنز چھپائیں</string>
+    <string name="hide_extensions_description">چیٹ کے اوپر اور چینل کے صفحات پر Tangia Interactions جیسی ایکسٹینشنز کے بٹن چھپاتا ہے۔</string>
     <string name="hide_chat_badges">چیٹ بیجز چھپائیں</string>
     <string name="hide_chat_badges_description">چیٹ میں ناموں کے ساتھ والے بیجز چھپاتا ہے۔</string>
     <string name="hide_welcome_message">خوش آمدید پیغام چھپائیں</string>
@@ -56,10 +64,12 @@
     <string name="keep_chat_after_a_clear_description">ماڈریٹر کے چیٹ صاف کرنے پر بھی پیغامات رکھتا ہے، Twitch کی Chat was cleared by a moderator لائن کے بغیر۔</string>
     <string name="hide_blocked_messages">بلاک شدہ پیغامات چھپائیں</string>
     <string name="hide_blocked_messages_description">آپ کے ماڈریٹ کردہ چینلز میں، بلاک شدہ صارف کے پیغام کی جگہ Twitch کا دکھایا گیا پلیس ہولڈر ہٹاتا ہے۔</string>
+    <string name="hide_messages_with_keywords">کلیدی الفاظ والے پیغامات چھپائیں</string>
+    <string name="hide_messages_with_keywords_description">وہ چیٹ پیغامات اور اطلاعات چھپاتا ہے جن میں آپ کی فہرست کا کوئی لفظ یا فقرہ ہو۔</string>
     <string name="shrink_giant_emotes">بہت بڑے ایموٹس چھوٹے کریں</string>
     <string name="shrink_giant_emotes_description">Bits سے بڑے کیے گئے ایموٹس عام سائز میں دکھاتا ہے۔</string>
     <string name="third_party_emotes">تھرڈ پارٹی ایموٹس</string>
-    <string name="third_party_emotes_description">چیٹ میں 7TV، BetterTTV اور FrankerFaceZ ایموٹس دکھاتا ہے، جو اُنہی سروسز سے لوڈ ہوتے ہیں۔</string>
+    <string name="third_party_emotes_description">چیٹ اور ایموٹ پکر میں 7TV، BetterTTV اور FrankerFaceZ کے ایموٹس دکھاتا ہے، اور یہ سروسز آپ کا IP پتہ اور آپ کے کھولے گئے چینلز دیکھتی ہیں۔</string>
     <string name="hide_sub_and_gift_notices">سب اور تحفے کی اطلاعات چھپائیں</string>
     <string name="hide_sub_and_gift_notices_description">سب، ری سب اور گفٹ سب کی چیٹ لائنیں چھپاتا ہے۔</string>
     <string name="hide_shared_chat_from_other_channels">دوسرے چینلز کی مشترکہ چیٹ چھپائیں</string>

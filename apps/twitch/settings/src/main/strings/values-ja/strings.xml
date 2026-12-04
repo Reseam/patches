@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="block_video_ads">動画広告をブロック</string>
     <string name="block_embedded_ads">埋め込み広告をブロック</string>
     <string name="block_embedded_ads_summary">広告なし配信の再生中は、Drops がカウントされないことがあります。</string>
@@ -28,12 +28,14 @@
     <string name="startup_tab_profile">プロフィール</string>
     <string name="hide_create_button">作成ボタンを非表示</string>
     <string name="hide_stories_shelf">ストーリーの列を非表示</string>
+    <string name="hide_recaps">リキャップを非表示</string>
     <string name="auto_claim_rewards">報酬を自動で受け取る</string>
     <string name="hide_leaderboards">リーダーボードを非表示</string>
     <string name="hide_bits_buttons">Bits ボタンを非表示</string>
     <string name="hide_channel_points_buttons">チャンネルポイントのボタンを非表示</string>
     <string name="hide_community_highlights">コミュニティハイライトを非表示</string>
     <string name="hide_unique_chat_banner">ユニークチャットのバナーを非表示</string>
+    <string name="hide_extensions">拡張機能を非表示</string>
     <string name="hide_chat_badges">チャットのバッジを非表示</string>
     <string name="hide_welcome_message">ウェルカムメッセージを非表示</string>
     <string name="keep_deleted_messages">削除されたメッセージを残す</string>
@@ -41,9 +43,18 @@
     <string name="show_timeout_length_summary">「削除されたメッセージを残す」が必要です。</string>
     <string name="keep_chat_after_a_clear">クリア後もチャットを残す</string>
     <string name="hide_blocked_messages">ブロックしたメッセージを非表示</string>
+    <string name="hide_messages_with_keywords">キーワードを含むメッセージを非表示</string>
+    <string name="hidden_keywords">非表示にするキーワード</string>
+    <string name="hidden_keywords_summary">1 行に 1 つの単語またはフレーズ。大文字と小文字を区別せず、長い単語の一部にも一致します。Twitch を再起動すると反映されます。</string>
     <string name="shrink_giant_emotes">巨大なエモートを縮小</string>
     <string name="third_party_emotes">サードパーティのエモート</string>
     <string name="third_party_emotes_summary">エモートサービスは、あなたの IP アドレスと、チャットを開いたチャンネルを把握します。</string>
+    <string name="emote_kind_channel"><xliff:g id="provider">%1$s</xliff:g> チャンネルエモート</string>
+    <string name="emote_kind_global"><xliff:g id="provider">%1$s</xliff:g> グローバルエモート</string>
+    <string name="emote_section_channel"><xliff:g id="provider">%1$s</xliff:g> チャンネルエモート</string>
+    <string name="emote_section_global"><xliff:g id="provider">%1$s</xliff:g> グローバルエモート</string>
+    <string name="emote_alias_of"><xliff:g id="name">%1$s</xliff:g> の別名</string>
+    <string name="emote_owner">作成者: <xliff:g id="owner">%1$s</xliff:g></string>
     <string name="hide_sub_and_gift_notices">サブスクとギフトの通知を非表示</string>
     <string name="hide_shared_chat_from_other_channels">ほかのチャンネルの共有チャットを非表示</string>
     <string name="hide_watch_streaks">視聴ストリークを非表示</string>
@@ -63,6 +74,8 @@
     <string name="show_vod_chapters">VOD のチャプターを表示</string>
     <string name="show_vod_chapters_summary">チャプターが 2 つ以上ある動画にボタンが表示されます。</string>
     <string name="vod_chapters">チャプター</string>
+    <string name="show_low_latency_toggle">低遅延の切り替えを表示</string>
+    <string name="show_low_latency_toggle_summary">ライブ配信の設定に低遅延プレーヤーとして表示されます。</string>
     <string name="hide_clip_button">クリップボタンを非表示</string>
     <string name="hide_cast_button">キャストボタンを非表示</string>
     <string name="hide_share_button">共有ボタンを非表示</string>
@@ -81,7 +94,7 @@
     <string name="page_ads">広告</string>
     <string name="page_ads_summary">動画広告、埋め込み広告、プロモーション</string>
     <string name="page_appearance">外観</string>
-    <string name="page_appearance_summary">起動ページ、ナビゲーション、Home のフィード</string>
+    <string name="page_appearance_summary">起動ページ、ナビゲーション、Home のフィード、カテゴリページとチャンネルページ</string>
     <string name="page_advanced">詳細設定</string>
     <string name="page_advanced_summary">プライバシー、アップデート、デバッグモード</string>
     <string name="section_video_quality">画質</string>
@@ -101,5 +114,6 @@
     <string name="section_updates">アップデート</string>
     <string name="section_navigation">ナビゲーション</string>
     <string name="section_home_feed">Home のフィード</string>
+    <string name="section_category_and_channel_pages">カテゴリページとチャンネルページ</string>
     <string name="section_developer">開発者</string>
 </resources>

@@ -18,6 +18,10 @@
     <string name="hide_create_button_description">नीचे की बार और साइड रेल में Create बटन छिपाता है।</string>
     <string name="hide_stories_shelf">स्टोरीज़ की पंक्ति छिपाएँ</string>
     <string name="hide_stories_shelf_description">Home के ऊपर स्टोरीज़ की पंक्ति छिपाता है।</string>
+    <string name="hide_recaps">रीकैप छिपाएं</string>
+    <string name="hide_recaps_description">कैटेगरी और चैनल पेजों पर रीकैप की पंक्तियां छिपाता है।</string>
+    <string name="fix_push_notifications">पुश नोटिफ़िकेशन ठीक करें</string>
+    <string name="fix_push_notifications_description">पैच करने के बाद पुश नोटिफ़िकेशन आने लगते हैं।</string>
     <string name="block_analytics">एनालिटिक्स ब्लॉक करें</string>
     <string name="block_analytics_description">comScore, Nielsen, Sentry, Crashlytics, Sprig और Branch को रोकता है।</string>
     <string name="disable_update_prompts">अपडेट के सुझाव बंद करें</string>
@@ -32,6 +36,8 @@
     <string name="refresh_stream_description">अटकी स्ट्रीम को वैसे ही दोबारा लोड करता है जैसे Twitch का Retry बटन।</string>
     <string name="show_vod_chapters">VOD चैप्टर दिखाएँ</string>
     <string name="show_vod_chapters_description">VOD प्लेयर में चैप्टर बटन जोड़ता है, जो स्ट्रीम के कैटेगरी बदलाव दिखाता है और आपके चुने हिस्से पर ले जाता है।</string>
+    <string name="show_low_latency_toggle">लो लेटेंसी टॉगल दिखाएं</string>
+    <string name="show_low_latency_toggle_description">Twitch का छिपा हुआ लो लेटेंसी प्लेयर स्विच लाइव स्ट्रीम सेटिंग्स में जोड़ता है, ताकि आप वेबसाइट की तरह लो लेटेंसी बंद कर सकें।</string>
     <string name="hide_subscription_upsells">सब्सक्रिप्शन के ऑफ़र छिपाएँ</string>
     <string name="hide_subscription_upsells_description">Subscribe और Gift a Sub बटन और Turbo ऑफ़र छिपाता है।</string>
     <string name="hide_player_overlay_buttons">प्लेयर के ऊपर के बटन छिपाएँ</string>
@@ -46,6 +52,8 @@
     <string name="hide_community_highlights_description">चैट के ऊपर पिन किए मैसेज, हाइप ट्रेन, पोल, प्रेडिक्शन और दूसरे हाइलाइट छिपाता है।</string>
     <string name="hide_unique_chat_banner">यूनीक चैट बैनर छिपाएँ</string>
     <string name="hide_unique_chat_banner_description">चैट फ़ील्ड के ऊपर दिखने वाला यूनीक चैट बैनर छिपाता है।</string>
+    <string name="hide_extensions">एक्सटेंशन छिपाएं</string>
+    <string name="hide_extensions_description">चैट के ऊपर और चैनल पेजों पर Tangia Interactions जैसे एक्सटेंशन के बटन छिपाता है।</string>
     <string name="hide_chat_badges">चैट बैज छिपाएँ</string>
     <string name="hide_chat_badges_description">चैट में नामों के पास के बैज छिपाता है।</string>
     <string name="hide_welcome_message">वेलकम मैसेज छिपाएँ</string>
@@ -56,10 +64,12 @@
     <string name="keep_chat_after_a_clear_description">मॉडरेटर के चैट साफ़ करने पर भी मैसेज रखता है, Twitch की Chat was cleared by a moderator लाइन के बिना।</string>
     <string name="hide_blocked_messages">ब्लॉक किए गए मैसेज छिपाएँ</string>
     <string name="hide_blocked_messages_description">आपके मॉडरेट किए चैनलों में, ब्लॉक किए गए यूज़र के मैसेज की जगह Twitch का दिखाया प्लेसहोल्डर हटाता है।</string>
+    <string name="hide_messages_with_keywords">कीवर्ड वाले मैसेज छिपाएं</string>
+    <string name="hide_messages_with_keywords_description">ऐसे चैट मैसेज और सूचनाएं छिपाता है जिनमें आपकी सूची का कोई शब्द या वाक्यांश हो।</string>
     <string name="shrink_giant_emotes">बहुत बड़े इमोट छोटे करें</string>
     <string name="shrink_giant_emotes_description">Bits से बड़े किए इमोट सामान्य साइज़ में दिखाता है।</string>
     <string name="third_party_emotes">थर्ड-पार्टी इमोट</string>
-    <string name="third_party_emotes_description">चैट में 7TV, BetterTTV और FrankerFaceZ इमोट दिखाता है, जो उन्हीं सेवाओं से लोड होते हैं।</string>
+    <string name="third_party_emotes_description">चैट और इमोट पिकर में 7TV, BetterTTV और FrankerFaceZ इमोट दिखाता है, और वे सेवाएं आपका IP पता और आपके खोले गए चैनल देखती हैं।</string>
     <string name="hide_sub_and_gift_notices">सब और गिफ़्ट की सूचनाएँ छिपाएँ</string>
     <string name="hide_sub_and_gift_notices_description">सब, रीसब और गिफ़्ट सब की चैट लाइनें छिपाता है।</string>
     <string name="hide_shared_chat_from_other_channels">दूसरे चैनलों की शेयर्ड चैट छिपाएँ</string>
