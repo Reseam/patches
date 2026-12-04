@@ -57,3 +57,33 @@ export const providerOf = (emote: Emote) => emote.id.slice(0, emote.id.indexOf("
 /** Names an emote's kind the way Twitch's emote card does, such as `7TV Channel Emote`. */
 export const kindLabel = (provider: Provider, channelEmote: boolean) =>
     `${PROVIDER_NAMES[provider]} ${channelEmote ? "Channel" : "Global"} Emote`;
+
+/**
+ * Builds a list from each channel's emotes once, since they stay the same while the app runs. Until the channel's
+ * emotes are known it returns an empty list and builds nothing.
+ */
+export function perChannel<T>(build: (emotes: ChannelEmotes, channel: string) => readonly T[]) {
+    const built = new Map<string, readonly T[]>();
+    return (channel: string): readonly T[] => {
+        const cached = built.get(channel);
+        if (cached !== undefined) return cached;
+        const emotes = emotesOf(channel);
+        if (emotes === undefined) return [];
+        const list = build(emotes, channel);
+        built.set(channel, list);
+        return list;
+    };
+}
+
+// Twitch memoizes the emote picker's grid and the composer's emote provider by the list it is given.
+const appendedCopies = new WeakMap<object, { added: readonly object[]; list: readonly object[] }>();
+
+/** [list] followed by [added], the same array each time for the same two. */
+export function appended(list: readonly object[], added: readonly object[]): readonly object[] {
+    let copy = appendedCopies.get(list);
+    if (copy?.added !== added) {
+        copy = { added, list: [...list, ...added] };
+        appendedCopies.set(list, copy);
+    }
+    return copy.list;
+}

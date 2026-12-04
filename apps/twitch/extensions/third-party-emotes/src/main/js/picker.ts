@@ -3,7 +3,7 @@
 
 import { cloneElement, createElement, isValidElement } from "react";
 import { CoreText } from "twitch:design/CoreText";
-import { PROVIDERS, type Provider, emotesOf, kindLabel, providerOf } from "./emotes";
+import { PROVIDERS, type Provider, appended, kindLabel, perChannel, providerOf } from "./emotes";
 
 type Section = { id?: string; category?: string };
 type TrayProps = { sections?: readonly Section[] | null; channelID?: string | null };
@@ -29,20 +29,12 @@ const TYPE_LABELS = new Map<string, string>(
     PROVIDERS.flatMap(provider => [true, false].map(channelEmote => [typeOf(provider, channelEmote), kindLabel(provider, channelEmote)] as const)),
 );
 
-// A channel's emotes stay the same while the app runs, so the extension builds each channel's sections once.
-const sectionsByChannel = new Map<string, readonly object[]>();
-
-/** The picker sections of [channel]'s third-party emotes: each provider's channel emotes, then its global ones. */
-function thirdPartySections(channel: string): readonly object[] {
-    const built = sectionsByChannel.get(channel);
-    if (built !== undefined) return built;
-    // Nothing draws the tray again when the providers answer. A picker that opened before they answered shows their
-    // emotes the next time it opens.
-    const emotes = emotesOf(channel)?.list;
-    if (emotes === undefined) return [];
-    const sections = PROVIDERS.flatMap(provider =>
+// Each provider's channel emotes, then its global ones. Nothing draws the tray again when the providers answer, so a
+// picker that opened before they answered shows their emotes the next time it opens.
+const sectionsOf = perChannel((emotes, channel) =>
+    PROVIDERS.flatMap(provider =>
         [true, false].flatMap(channelEmotes => {
-            const shown = emotes.filter(emote => emote.channelEmote === channelEmotes && providerOf(emote) === provider);
+            const shown = emotes.list.filter(emote => emote.channelEmote === channelEmotes && providerOf(emote) === provider);
             if (shown.length === 0) return [];
             const id = `reseam-${provider}-${channelEmotes ? channel : "global"}`;
             const category = categoryOf(provider);
@@ -56,27 +48,16 @@ function thirdPartySections(channel: string): readonly object[] {
                 ownerLogin: null,
             }];
         }),
-    );
-    sectionsByChannel.set(channel, sections);
-    return sections;
-}
-
-// The tray memoizes its grid and tabs by the sections list.
-const sectionCopies = new WeakMap<object, { added: readonly object[]; sections: readonly object[] }>();
+    ),
+);
 
 /** Adds the third-party emote sections after Twitch's sections of the emote picker. */
 export function withThirdPartySections(props: TrayProps | null | undefined) {
     const sections = props?.sections;
     const channel = props?.channelID;
     if (props == null || !Array.isArray(sections) || !channel) return props;
-    const extra = thirdPartySections(channel);
-    if (extra.length === 0) return props;
-    let copy = sectionCopies.get(sections);
-    if (copy?.added !== extra) {
-        copy = { added: extra, sections: [...sections, ...extra] };
-        sectionCopies.set(sections, copy);
-    }
-    return { ...props, sections: copy.sections };
+    const extra = sectionsOf(channel);
+    return extra.length === 0 ? props : { ...props, sections: appended(sections, extra) };
 }
 
 /** Adds a tab for each provider to the emote picker. Each tab jumps to its provider's first section. */
