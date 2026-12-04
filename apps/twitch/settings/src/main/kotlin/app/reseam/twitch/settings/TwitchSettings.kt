@@ -137,6 +137,7 @@ object PlaybackSettings : SettingsGroup(TwitchStrings) {
     val rememberVideoQuality by toggle(default = true, icon = Vector.lucide("bookmark-check"))
     val refreshStream by toggle(default = true, icon = Vector.lucide("refresh-cw"))
     val showVodChapters by toggle(default = true, icon = Vector.lucide("list-video"))
+    val showLowLatencyToggle by toggle(default = true, icon = Vector.lucide("zap"))
 }
 
 object PlayerOverlaySettings : SettingsGroup(TwitchStrings) {

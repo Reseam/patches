@@ -34,6 +34,8 @@
     <string name="refresh_stream_description">Reloads a stuck stream the way Twitch\'s Retry button does.</string>
     <string name="show_vod_chapters">Show VOD chapters</string>
     <string name="show_vod_chapters_description">Adds a Chapters button to the VOD player that lists the stream\'s category changes and jumps to the one you pick.</string>
+    <string name="show_low_latency_toggle">Show low latency toggle</string>
+    <string name="show_low_latency_toggle_description">Adds Twitch\'s hidden Low Latency Player switch to live stream settings, so you can turn low latency off like on the website.</string>
     <string name="hide_subscription_upsells">Hide subscription upsells</string>
     <string name="hide_subscription_upsells_description">Hides the Subscribe and Gift a Sub buttons and the Turbo offers.</string>
     <string name="hide_player_overlay_buttons">Hide player overlay buttons</string>

@@ -84,6 +84,8 @@
     <string name="show_vod_chapters">Show VOD chapters</string>
     <string name="show_vod_chapters_summary">The button shows on videos with two chapters or more.</string>
     <string name="vod_chapters">Chapters</string>
+    <string name="show_low_latency_toggle">Show low latency toggle</string>
+    <string name="show_low_latency_toggle_summary">Shows as Low Latency Player in a live stream\'s settings.</string>
     <string name="hide_clip_button">Hide clip button</string>
     <string name="hide_cast_button">Hide cast button</string>
     <string name="hide_share_button">Hide share button</string>
