@@ -18,6 +18,8 @@
     <string name="hide_create_button_description">Hides the Create button in the bottom bar and the side rail.</string>
     <string name="hide_stories_shelf">Hide stories shelf</string>
     <string name="hide_stories_shelf_description">Hides the row of stories at the top of Home.</string>
+    <string name="hide_recaps">Hide recaps</string>
+    <string name="hide_recaps_description">Hides the Recaps shelf at the top of category pages.</string>
     <string name="block_analytics">Block analytics</string>
     <string name="block_analytics_description">Stops comScore, Nielsen, Sentry, Crashlytics, Sprig and Branch.</string>
     <string name="disable_update_prompts">Disable update prompts</string>

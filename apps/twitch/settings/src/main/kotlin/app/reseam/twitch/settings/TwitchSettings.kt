@@ -81,6 +81,7 @@ object NavigationSettings : SettingsGroup(TwitchStrings) {
 
 object FeedSettings : SettingsGroup(TwitchStrings) {
     val hideStoriesShelf by toggle(default = false, icon = Vector.lucide("gallery-horizontal"))
+    val hideRecaps by toggle(default = false, icon = Vector.lucide("rotate-ccw-clock"))
 }
 
 object ChatSettings : SettingsGroup(TwitchStrings) {
