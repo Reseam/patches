@@ -4,12 +4,14 @@
 package app.reseam.twitch.emotes
 
 import app.reseam.runtime.Export
+import app.reseam.twitch.settings.TwitchStrings
 import com.facebook.react.bridge.NativeModule
 import com.facebook.react.bridge.ReactApplicationContext
 import com.facebook.react.bridge.ReactContextBaseJavaModule
 import com.facebook.react.bridge.ReactMethod
 import com.facebook.react.module.annotations.ReactModule
 import org.json.JSONArray
+import org.json.JSONObject
 
 private const val EMOTES_MODULE_NAME = "ReseamTwitchEmotes"
 
@@ -32,6 +34,26 @@ class EmotesModule(context: ReactApplicationContext) : ReactContextBaseJavaModul
         val emotes = lists.flatMap { (channel, list) -> list.orEmpty().map { it.toJson().put("channelEmote", channel != GLOBAL) } }
         return JSONArray(emotes).toString()
     }
+
+    /** Returns a JSON object of each provider's emote kinds and picker section titles, in the app's language. */
+    @ReactMethod(isBlockingSynchronousMethod = true)
+    fun labels(): String =
+        JSONObject(
+            Provider.entries.associate { provider ->
+                val name = provider.displayName
+                provider.key to JSONObject()
+                    .put("channelEmote", TwitchStrings.emoteKindChannel(name))
+                    .put("globalEmote", TwitchStrings.emoteKindGlobal(name))
+                    .put("channelEmotes", TwitchStrings.emoteSectionChannel(name))
+                    .put("globalEmotes", TwitchStrings.emoteSectionGlobal(name))
+            },
+        ).toString()
+
+    @ReactMethod(isBlockingSynchronousMethod = true)
+    fun aliasOf(name: String): String = TwitchStrings.emoteAliasOf(name)
+
+    @ReactMethod(isBlockingSynchronousMethod = true)
+    fun ownedBy(owner: String): String = TwitchStrings.emoteOwner(owner)
 
     companion object {
         @Export

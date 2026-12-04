@@ -23,9 +23,9 @@ export const PROVIDERS = ["7tv", "bttv", "ffz"] as const;
 
 export type Provider = (typeof PROVIDERS)[number];
 
-const PROVIDER_NAMES: Record<Provider, string> = { "7tv": "7TV", bttv: "BetterTTV", ffz: "FrankerFaceZ" };
-
 type ChannelEmotes = { byCode: ReadonlyMap<string, Emote>; list: readonly Emote[] };
+
+type ProviderLabels = { channelEmote: string; globalEmote: string; channelEmotes: string; globalEmotes: string };
 
 const emotesByChannel = new Map<string, ChannelEmotes>();
 
@@ -54,9 +54,21 @@ export function emotesOf(channelId: string) {
 
 export const providerOf = (emote: Emote) => emote.id.slice(0, emote.id.indexOf(":")) as Provider;
 
+let labels: Record<Provider, ProviderLabels> | undefined;
+
+const labelsOf = (provider: Provider) => (labels ??= JSON.parse(NativeModules.ReseamTwitchEmotes.labels()))[provider];
+
 /** Names an emote's kind the way Twitch's emote card does, such as `7TV Channel Emote`. */
 export const kindLabel = (provider: Provider, channelEmote: boolean) =>
-    `${PROVIDER_NAMES[provider]} ${channelEmote ? "Channel" : "Global"} Emote`;
+    channelEmote ? labelsOf(provider).channelEmote : labelsOf(provider).globalEmote;
+
+/** Names an emote picker section the way Twitch does, such as `7TV Global Emotes`. */
+export const sectionTitle = (provider: Provider, channelEmotes: boolean) =>
+    channelEmotes ? labelsOf(provider).channelEmotes : labelsOf(provider).globalEmotes;
+
+export const aliasLabel = (original: string): string => NativeModules.ReseamTwitchEmotes.aliasOf(original);
+
+export const ownerLabel = (owner: string): string => NativeModules.ReseamTwitchEmotes.ownedBy(owner);
 
 /**
  * Builds a list from each channel's emotes once, since they stay the same while the app runs. Until the channel's

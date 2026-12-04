@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="block_video_ads">Block video ads</string>
     <string name="block_embedded_ads">Block embedded ads</string>
     <string name="block_embedded_ads_summary">Drops may not count while an ad-free stream plays.</string>
@@ -57,6 +57,12 @@
     <string name="shrink_giant_emotes">Shrink giant emotes</string>
     <string name="third_party_emotes">Third-party emotes</string>
     <string name="third_party_emotes_summary">The emote services see your IP address and the channels whose chat you open.</string>
+    <string name="emote_kind_channel"><xliff:g id="provider">%1$s</xliff:g> Channel Emote</string>
+    <string name="emote_kind_global"><xliff:g id="provider">%1$s</xliff:g> Global Emote</string>
+    <string name="emote_section_channel"><xliff:g id="provider">%1$s</xliff:g> Channel Emotes</string>
+    <string name="emote_section_global"><xliff:g id="provider">%1$s</xliff:g> Global Emotes</string>
+    <string name="emote_alias_of">Alias of <xliff:g id="name">%1$s</xliff:g></string>
+    <string name="emote_owner">By <xliff:g id="owner">%1$s</xliff:g></string>
     <string name="seven_tv_emotes" translatable="false">7TV</string>
     <string name="bttv_emotes" translatable="false">BetterTTV</string>
     <string name="ffz_emotes" translatable="false">FrankerFaceZ</string>

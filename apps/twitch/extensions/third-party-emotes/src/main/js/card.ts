@@ -4,16 +4,12 @@
 import { type ReactNode, cloneElement, createElement, isValidElement } from "react";
 import { Image, View } from "react-native";
 import { CoreText } from "twitch:design/CoreText";
-import { type Emote, emotesById, kindLabel, providerOf } from "./emotes";
+import { type Emote, aliasLabel, emotesById, kindLabel, ownerLabel, providerOf } from "./emotes";
 
 // Twitch's emote card draws its emote this tall.
 const IMAGE_SIZE = 56;
 // A wider emote shrinks, so the name keeps room next to it.
 const MAX_RATIO = 3;
-
-// JavaScript hooks cannot read Reseam's string tables, so the card's labels stay English.
-const ALIAS_LABEL = "Alias of";
-const OWNER_LABEL = "By";
 
 const styles = {
     card: { flexDirection: "row", alignItems: "center", gap: 16, padding: 16 },
@@ -38,8 +34,8 @@ function EmoteCard({ emote, name }: { emote: Emote; name: string }) {
             { style: styles.text },
             createElement(CoreText, { bold: true, numberOfLines: 1 }, name),
             caption(kindLabel(providerOf(emote), emote.channelEmote)),
-            emote.original == null ? null : caption(`${ALIAS_LABEL} ${emote.original}`),
-            emote.owner == null ? null : caption(`${OWNER_LABEL} ${emote.owner}`),
+            emote.original == null ? null : caption(aliasLabel(emote.original)),
+            emote.owner == null ? null : caption(ownerLabel(emote.owner)),
         ),
     );
 }

@@ -3,7 +3,7 @@
 
 import { cloneElement, createElement, isValidElement } from "react";
 import { CoreText } from "twitch:design/CoreText";
-import { PROVIDERS, type Provider, appended, kindLabel, perChannel, providerOf } from "./emotes";
+import { PROVIDERS, type Provider, appended, kindLabel, perChannel, providerOf, sectionTitle } from "./emotes";
 
 type Section = { id?: string; category?: string };
 type TrayProps = { sections?: readonly Section[] | null; channelID?: string | null };
@@ -15,19 +15,12 @@ const categoryOf = (provider: Provider) => `reseam_${provider}`;
 
 const typeOf = (provider: Provider, channelEmote: boolean) => `reseam_${provider}_${channelEmote ? "channel" : "global"}`;
 
-/** Names an emote picker section the way Twitch does, such as `7TV Global Emotes`. */
-const sectionTitle = (provider: Provider, channelEmotes: boolean) => `${kindLabel(provider, channelEmotes)}s`;
-
 // An emote picker tab is 36 dp wide, so its label is a short provider name.
 const TAB_LABELS = new Map<string, string>([
     [categoryOf("7tv"), "7TV"],
     [categoryOf("bttv"), "BTTV"],
     [categoryOf("ffz"), "FFZ"],
 ]);
-
-const TYPE_LABELS = new Map<string, string>(
-    PROVIDERS.flatMap(provider => [true, false].map(channelEmote => [typeOf(provider, channelEmote), kindLabel(provider, channelEmote)] as const)),
-);
 
 // Each provider's channel emotes, then its global ones. Nothing draws the tray again when the providers answer, so a
 // picker that opened before they answered shows their emotes the next time it opens.
@@ -103,5 +96,7 @@ export function withProviderLabel(element: unknown, props: TabProps | null | und
 
 /** Names a third-party emote's kind under the emote picker's preview. */
 export function withThirdPartyTypeLabel(label: unknown, type: unknown) {
-    return (typeof type === "string" && TYPE_LABELS.get(type)) || label;
+    if (typeof type !== "string" || !type.startsWith("reseam_")) return label;
+    const [, provider, set] = type.split("_");
+    return kindLabel(provider as Provider, set === "channel");
 }

@@ -41,8 +41,9 @@ internal class Emote(
 }
 
 // The order is the precedence: a later provider wins a code that several define.
-internal enum class Provider(private val setting: ToggleValue) {
-    FFZ(ChatSettings.ffzEmotes) {
+/** [key] starts the ids of the provider's emotes; [displayName] names it in the emote picker and card. */
+internal enum class Provider(val key: String, val displayName: String, private val setting: ToggleValue) {
+    FFZ("ffz", "FrankerFaceZ", ChatSettings.ffzEmotes) {
         override fun url(channelId: String) =
             if (channelId == GLOBAL) "https://api.frankerfacez.com/v1/set/global" else "https://api.frankerfacez.com/v1/room/id/$channelId"
 
@@ -53,7 +54,7 @@ internal enum class Provider(private val setting: ToggleValue) {
             return ids.flatMap { sets.optJSONObject(it)?.getJSONArray("emoticons")?.objects().orEmpty() }.mapNotNull(::ffzEmote)
         }
     },
-    BTTV(ChatSettings.bttvEmotes) {
+    BTTV("bttv", "BetterTTV", ChatSettings.bttvEmotes) {
         override fun url(channelId: String) =
             if (channelId == GLOBAL) "https://api.betterttv.net/3/cached/emotes/global" else "https://api.betterttv.net/3/cached/users/twitch/$channelId"
 
@@ -66,7 +67,7 @@ internal enum class Provider(private val setting: ToggleValue) {
             return emotes.mapNotNull(::bttvEmote)
         }
     },
-    SEVEN_TV(ChatSettings.sevenTvEmotes) {
+    SEVEN_TV("7tv", "7TV", ChatSettings.sevenTvEmotes) {
         override fun url(channelId: String) =
             if (channelId == GLOBAL) "https://7tv.io/v3/emote-sets/global" else "https://7tv.io/v3/users/twitch/$channelId"
 
@@ -96,7 +97,7 @@ private fun sevenTvEmote(json: JSONObject): Emote? {
     val code = json.getString("name")
     return Emote(
         code,
-        "7tv:${data.getString("id")}",
+        "${Provider.SEVEN_TV.key}:${data.getString("id")}",
         "https:${host.getString("url")}/$fileName",
         file.getDouble("width") / file.getDouble("height"),
         data.optJSONObject("owner")?.optText("display_name"),
@@ -113,7 +114,7 @@ private fun bttvEmote(json: JSONObject): Emote? {
     val height = json.optDouble("height")
     return Emote(
         json.getString("code"),
-        "bttv:$id",
+        "${Provider.BTTV.key}:$id",
         "https://cdn.betterttv.net/emote/$id/3x.${if (json.optBoolean("animated")) "gif" else "png"}",
         if (width > 0 && height > 0) width / height else 1.0,
         // Only shared emotes name their owner. A channel's own emotes belong to the channel.
@@ -129,7 +130,7 @@ private fun ffzEmote(json: JSONObject): Emote? {
     val url = listOf("4", "2", "1").firstOrNull { !urls.isNull(it) }?.let(urls::getString) ?: return null
     return Emote(
         json.getString("name"),
-        "ffz:${json.getInt("id")}",
+        "${Provider.FFZ.key}:${json.getInt("id")}",
         url,
         json.getDouble("width") / json.getDouble("height"),
         json.optJSONObject("owner")?.optText("display_name"),
