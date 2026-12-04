@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="spoof_client">Spoof client</string>
+    <string name="spoof_client_description">Reports another app\'s API key to Reddit, since Reddit revoked this app\'s own.</string>
+    <string name="spoof_client_client_id">Client ID</string>
+    <string name="spoof_client_client_id_description">The API key of an installed app registered on Reddit.</string>
+    <string name="spoof_client_redirect_uri">Redirect URI</string>
+    <string name="spoof_client_redirect_uri_description">The redirect URI registered with the client ID.</string>
+    <string name="spoof_client_user_agent">User agent</string>
+    <string name="spoof_client_user_agent_description">The user agent sent with requests to Reddit.</string>
+    <string name="fix_comments_and_galleries">Fix comments and galleries</string>
+    <string name="fix_comments_and_galleries_description">Makes more comments and galleries load again.</string>
+    <string name="hide_shutdown_notice">Hide shutdown notice</string>
+    <string name="hide_shutdown_notice_description">Hides the shutdown notice at startup.</string>
+    <string name="hide_ads">Hide ads</string>
+    <string name="hide_ads_description">Hides ads and the space they take up.</string>
+    <string name="fix_redgifs">Fix Redgifs</string>
+    <string name="fix_redgifs_description">Makes Redgifs videos play again, with sound.</string>
+    <string name="fix_share_links">Fix share links</string>
+    <string name="fix_share_links_description">Opens Reddit share links in the app.</string>
+    <string name="fix_imgur">Fix imgur</string>
+    <string name="fix_imgur_description">Makes imgur albums and their thumbnails load again.</string>
+    <string name="fix_video_downloads">Fix video downloads</string>
+    <string name="fix_video_downloads_description">Saves Reddit videos with sound again.</string>
+    <string name="hide_random_feeds">Hide Random feeds</string>
+    <string name="hide_random_feeds_description">Hides the Random feeds, which Reddit removed.</string>
+    <string name="redreader" translatable="false">RedReader</string>
+</resources>
