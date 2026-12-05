@@ -15,6 +15,7 @@ import app.reseam.patches.youtubecommon.lithoFilter
 import app.reseam.patches.youtubecommon.registerLithoFilter
 import app.reseam.youtube.hidelayout.bindings.CommentsFilter
 import app.reseam.youtube.hidelayout.bindings.DescriptionComponentsFilter
+import app.reseam.youtube.hidelayout.bindings.DurationFilter
 import app.reseam.youtube.hidelayout.bindings.KeywordContentFilter
 import app.reseam.youtube.hidelayout.bindings.LayoutComponentsFilter
 import app.reseam.youtube.settings.ChannelSettings
@@ -150,8 +151,11 @@ val hideLayoutComponents = patch(YouTubePatchStrings.hideLayoutComponents) {
             FilterSettings.hideKeywordContentHome,
             FilterSettings.hideKeywordContentSubscriptions,
             FilterSettings.hideKeywordContentSearch,
+            FilterSettings.hideKeywordContentComments,
+            FilterSettings.hideKeywordContentPosts,
             FilterSettings.hideKeywordContentPhrases,
         ),
+        section(YouTubeSettingsPages.Filters, YouTubeStrings.sectionVideoLength, FilterSettings.hideVideosShorterThan, FilterSettings.hideVideosLongerThan),
         section(YouTubeSettingsPages.Filters, YouTubeStrings.sectionCustomFilter, YouTubeCommonSettings.customFilter, YouTubeCommonSettings.customFilterStrings),
     )
 
@@ -160,6 +164,7 @@ val hideLayoutComponents = patch(YouTubePatchStrings.hideLayoutComponents) {
         registerLithoFilter(DescriptionComponentsFilter)
         registerLithoFilter(CommentsFilter)
         registerLithoFilter(KeywordContentFilter)
+        registerLithoFilter(DurationFilter)
 
         hideShowMoreButton()
         hideSubscribedChannelsBar()

@@ -70,23 +70,7 @@ internal class LayoutFilterGroups(private val filtering: LayoutFiltering) {
                 innerButton.check(it.path).isFiltered &&
                     joinMembershipButton.check(it.buffer).isFiltered
             },
-            FilterRule(
-                FeedSettings.hideCommunityPosts,
-                "post_base_wrapper",
-                "text_post_root.e",
-                "images_post_root.e",
-                "images_post_slim.e",
-                "images_post_root_slim.e",
-                "text_post_root_slim.e",
-                "post_base_wrapper_slim.e",
-                "poll_post_root.e",
-                "videos_post_root.e",
-                "post_shelf_slim.e",
-                "videos_post_responsive_root.e",
-                "text_post_responsive_root.e",
-                "poll_post_responsive_root.e",
-                "shared_post_root.e",
-            ) {
+            FilterRule(FeedSettings.hideCommunityPosts, *communityPosts) {
                 !isChannelBrowsePage() && filtering.allowsFeedPath(it.path)
             },
             feedRule(FeedSettings.hideCrowdfundingBox, "donation_shelf"),
@@ -207,3 +191,20 @@ private val headerActions =
             ChannelSettings.hideJoinButton,
         ),
     )
+
+internal val communityPosts = arrayOf(
+    "post_base_wrapper",
+    "text_post_root.e",
+    "images_post_root.e",
+    "images_post_slim.e",
+    "images_post_root_slim.e",
+    "text_post_root_slim.e",
+    "post_base_wrapper_slim.e",
+    "poll_post_root.e",
+    "videos_post_root.e",
+    "post_shelf_slim.e",
+    "videos_post_responsive_root.e",
+    "text_post_responsive_root.e",
+    "poll_post_responsive_root.e",
+    "shared_post_root.e",
+)

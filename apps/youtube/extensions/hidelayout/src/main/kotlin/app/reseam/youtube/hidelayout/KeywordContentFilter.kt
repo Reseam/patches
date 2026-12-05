@@ -28,6 +28,14 @@ private val nestedCards =
         "video_card.e",
     )
 
+private val commentThreads =
+    FilterRule(FilterSettings.hideKeywordContentComments, "comment_thread.e") { it.isTreeRoot }
+
+// The teaser's tree also holds the card's other pages, so only its own element is searched.
+private val commentTeaser = FilterRule(FilterSettings.hideKeywordContentComments, "comments_entry_point_teaser")
+
+private val posts = FilterRule(FilterSettings.hideKeywordContentPosts, *communityPosts) { it.isTreeRoot }
+
 @Export
 class KeywordContentFilter : Filter() {
     private val exceptions = StringTrieSearch<Unit>()
@@ -40,27 +48,33 @@ class KeywordContentFilter : Filter() {
         arrayOf("metadata.e", "thumbnail.e", "avatar.e", "overflow_button.e").forEach {
             exceptions.addPattern(it)
         }
-        addPathCallbacks(rootCards, nestedCards)
+        addIdentifierCallbacks(commentThreads, posts)
+        addPathCallbacks(rootCards, nestedCards, commentTeaser)
     }
 
     override fun isFiltered(component: LithoComponent, group: StringFilterGroup): Boolean {
         if (!super.isFiltered(component, group)) return false
-        if (!isEnabledForCurrentSurface() || exceptions.matches(component.path)) return false
+        if (isPaused()) return false
+        val ownSetting = group === commentThreads || group === posts || group === commentTeaser
+        if (!ownSetting && (!isEnabledForCurrentSurface() || exceptions.matches(component.path))) return false
         parseIfNeeded()
         val matched = AtomicReference<String>()
-        val filtered = search.matches(component.buffer, matched)
+        val filtered = search.matches(if (group === commentTeaser) component.elementBuffer else component.buffer, matched)
         if (filtered) Logger.debug { "KeywordContentFilter matched keyword ${matched.get()}" }
         updateBackoff(filtered)
         return filtered
     }
 
+    private fun isPaused(): Boolean {
+        if (resumeAt == 0L) return false
+        if (SystemClock.elapsedRealtime() < resumeAt) return true
+        resumeAt = 0
+        filteredPercentage = 0f
+        Logger.debug { "KeywordContentFilter resumed after broad-filter pause" }
+        return false
+    }
+
     private fun isEnabledForCurrentSurface(): Boolean {
-        if (resumeAt != 0L) {
-            if (SystemClock.elapsedRealtime() < resumeAt) return false
-            resumeAt = 0
-            filteredPercentage = 0f
-            Logger.debug { "KeywordContentFilter resumed after broad-filter pause" }
-        }
         if (PlayerType.current.isMaximizedOrFullscreen)
             return FilterSettings.hideKeywordContentHome.value
         if (NavigationBar.isSearchBarActive) return FilterSettings.hideKeywordContentSearch.value
