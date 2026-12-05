@@ -19,15 +19,15 @@ import app.reseam.youtube.settings.PlayerSettings
 import app.reseam.youtube.settings.YouTubeStrings
 
 // The playback sequencer's own enum shares these names and adds START and RETRY.
-private val navigationDirection = klass("navigation direction") {
-    enumConstants("NEXT", "PREVIOUS", "AUTOPLAY", "AUTONAV", "JUMP", "INSERT")
+internal val navigationDirection = klass("navigation direction") {
+    strings("NEXT", "PREVIOUS", "AUTOPLAY", "AUTONAV", "JUMP", "INSERT")
     custom { staticFields.count { it.fieldType == descriptor } == 6 }
 }
 
-private val autoplayDirection = navigationDirection.enumConstant("AUTOPLAY")
+internal val autoplayDirection = navigationDirection.enumConstant("AUTOPLAY")
 
 /** How a playlist or queue answers whether it can move in a direction. */
-private val listNavigationAvailability = method("list navigation availability") {
+internal val listNavigationAvailability = method("list navigation availability") {
     returns(Type.Int)
     paramCount(1)
     accesses { owner(autoplayDirection.owner); name(autoplayDirection.name) }
