@@ -6,7 +6,7 @@
 package app.reseam.youtube.swipe
 
 import android.app.Activity
-import android.media.AudioManager
+import android.media.AudioTrack
 import android.view.KeyEvent
 import android.view.MotionEvent
 import android.view.ViewGroup
@@ -68,12 +68,16 @@ fun key(activity: Activity, event: KeyEvent?): Boolean {
     val key = event.keyCode
     if (key !in volumeKeys) return false
     if (event.action == KeyEvent.ACTION_DOWN) {
-        val volume =
-            state.audio.getStreamVolume(AudioManager.STREAM_MUSIC) +
-                if (key == KeyEvent.KEYCODE_VOLUME_UP) 1 else -1
-        state.setVolume(volume)
+        state.setVolumeLevel(state.volumeLevel + if (key == KeyEvent.KEYCODE_VOLUME_UP) 1 else -1)
     }
     return true
+}
+
+/** Every audio track the app starts, so a volume boost follows the video's audio. */
+@Export
+fun play(track: AudioTrack) {
+    VolumeBoost.attach(track.audioSessionId)
+    track.play()
 }
 
 internal val isSwipeFullscreen: Boolean

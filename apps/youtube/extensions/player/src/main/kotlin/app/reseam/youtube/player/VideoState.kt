@@ -17,6 +17,8 @@ enum class VideoState {
     ENDED;
 
     companion object {
+        val onChange = Event<VideoState>()
+
         /** Null until the first video plays; some app hooks lag playback by one state change. */
         @Volatile
         var current: VideoState? = null
@@ -29,6 +31,7 @@ enum class VideoState {
             if (state == current) return
             current = state
             Logger.debug { "Video state: $state" }
+            onChange.fire(state)
         }
     }
 }

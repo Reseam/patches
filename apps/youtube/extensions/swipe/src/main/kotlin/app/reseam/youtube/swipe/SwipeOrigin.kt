@@ -3,70 +3,82 @@
 
 package app.reseam.youtube.swipe
 
-import android.media.AudioManager
 import android.view.MotionEvent
+import android.view.View
 import app.reseam.bundle.Logger
+import app.reseam.bundle.identifier
 import app.reseam.youtube.controls.PlayerControls
 import app.reseam.youtube.core.debug
 import app.reseam.youtube.player.EngagementPanel
 import app.reseam.youtube.player.PlayerType
 import app.reseam.youtube.settings.PlayerControlsSettings
+import app.reseam.youtube.video.VideoInformation
 
 internal data class SwipeOrigin(
     val x: Float,
     val y: Float,
     val time: Long,
-    val adjustment: SwipeAdjustment,
+    val playerType: PlayerType,
+    val vertical: SwipeAdjustment?,
+    val horizontal: SwipeAdjustment?,
 )
 
-internal sealed interface SwipeAdjustment {
-    data class Volume(val start: Int) : SwipeAdjustment
-
-    data class Brightness(val start: Float) : SwipeAdjustment
+internal fun captureSwipeOrigin(owner: SwipeState, event: MotionEvent, density: Float): SwipeOrigin? {
+    val type = PlayerType.current
+    // Engagement sheets retain ownership even after controls fade and with press-to-engage enabled.
+    val eligible =
+        event.pointerCount == 1 &&
+            EngagementPanel.openPanelId.isEmpty() &&
+            (PlayerControlsSettings.swipePressToEngage.value || !PlayerControls.isVisible)
+    Logger.debug { "Swipe gesture: $type, eligible=$eligible, controls=${PlayerControls.isVisible}" }
+    if (!eligible) return null
+    return when (type) {
+        PlayerType.WATCH_WHILE_FULLSCREEN -> fullscreenOrigin(owner, event, density)
+        PlayerType.WATCH_WHILE_MAXIMIZED -> playerOrigin(owner, event, density)
+        else -> null
+    }
 }
 
-internal fun captureSwipeOrigin(
-    owner: SwipeState,
-    event: MotionEvent,
-    density: Float,
-): SwipeOrigin? {
+private fun fullscreenOrigin(owner: SwipeState, event: MotionEvent, density: Float): SwipeOrigin? {
     val decor = owner.activity.window.decorView
     val width = decor.width.toFloat()
-    val height = decor.height.toFloat()
-    val volumeZone = event.x > width * .625f
-    // Engagement sheets retain ownership even after controls fade and with press-to-engage enabled.
-    val insideHorizontalBounds = event.x > 20 * density && event.x < width - 20 * density
-    val insideVerticalBounds = event.y > 40 * density && event.y < height - 80 * density
-    val insideAdjustmentZone = volumeZone || event.x < width * .375f
-    val eligible =
+    val inside =
+        event.x > 20 * density &&
+            event.x < width - 20 * density &&
+            event.y > 40 * density &&
+            event.y < decor.height - 80 * density
+    if (!inside) return null
+    val vertical =
         when {
-            !isSwipeFullscreen || EngagementPanel.openPanelId.isNotEmpty() -> false
-            event.pointerCount != 1 -> false
-            !insideHorizontalBounds || !insideVerticalBounds || !insideAdjustmentZone -> false
-            !(if (volumeZone) PlayerControlsSettings.swipeVolume
-                else PlayerControlsSettings.swipeBrightness)
-                .value -> false
-            else -> PlayerControlsSettings.swipePressToEngage.value || !PlayerControls.isVisible
+            event.x > width * .625f ->
+                if (PlayerControlsSettings.swipeVolume.value) SwipeAdjustment.Volume(owner.volumeLevel) else null
+            event.x < width * .375f ->
+                if (PlayerControlsSettings.swipeBrightness.value) SwipeAdjustment.Brightness(owner.brightness)
+                else null
+            PlayerControlsSettings.swipeSpeed.value -> SwipeAdjustment.Speed(VideoInformation.playbackSpeed)
+            else -> null
         }
-    Logger.debug {
-        "Swipe gesture: ${PlayerType.current}, eligible=$eligible, controls=${PlayerControls.isVisible}"
-    }
-    val volume = owner.audio.getStreamVolume(AudioManager.STREAM_MUSIC)
-    val screenBrightness = owner.activity.window.attributes.screenBrightness
-    val brightness =
-        if (screenBrightness < 0)
-            android.provider.Settings.System.getInt(
-                owner.activity.contentResolver,
-                android.provider.Settings.System.SCREEN_BRIGHTNESS,
-                128,
-            ) / 255f
-        else screenBrightness
-    return SwipeOrigin(
-            event.x,
-            event.y,
-            event.eventTime,
-            if (volumeZone) SwipeAdjustment.Volume(volume)
-            else SwipeAdjustment.Brightness(brightness),
-        )
-        .takeIf { eligible }
+    val horizontal =
+        when {
+            PlayerControlsSettings.swipeSeek.value -> SwipeAdjustment.Seek(VideoInformation.videoTime)
+            PlayerControlsSettings.swipeNextPrevious.value -> SwipeAdjustment.Skip
+            else -> null
+        }
+    if (vertical == null && horizontal == null) return null
+    return SwipeOrigin(event.x, event.y, event.eventTime, PlayerType.WATCH_WHILE_FULLSCREEN, vertical, horizontal)
+}
+
+// The seekbar runs along the bottom of the player and keeps its own sideways drags.
+private fun playerOrigin(owner: SwipeState, event: MotionEvent, density: Float): SwipeOrigin? {
+    if (!PlayerControlsSettings.swipeNextPrevious.value) return null
+    val activity = owner.activity
+    val player = activity.findViewById<View>(activity.identifier("watch_player", "id")) ?: return null
+    val location = IntArray(2).also(player::getLocationInWindow)
+    val inside =
+        event.x >= location[0] &&
+            event.x < location[0] + player.width &&
+            event.y >= location[1] &&
+            event.y < location[1] + player.height - 48 * density
+    if (!inside) return null
+    return SwipeOrigin(event.x, event.y, event.eventTime, PlayerType.WATCH_WHILE_MAXIMIZED, null, SwipeAdjustment.Skip)
 }

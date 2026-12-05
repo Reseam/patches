@@ -6,4 +6,5 @@ dependencies {
     compileOnly(project(":shared:youtube-common"))
     compileOnly(project(":apps:youtube:extensions:player"))
     compileOnly(project(":apps:youtube:extensions:controls"))
+    compileOnly(project(":apps:youtube:extensions:video"))
 }
