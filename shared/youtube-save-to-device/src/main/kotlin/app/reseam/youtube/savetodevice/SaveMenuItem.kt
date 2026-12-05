@@ -6,19 +6,13 @@ package app.reseam.youtube.savetodevice
 import android.app.Activity
 import android.content.Context
 import android.util.Base64
+import app.reseam.youtube.core.Menus
 import app.reseam.youtube.core.Proto
 import app.reseam.youtubesavetodevice.settings.SaveToDeviceStrings
 import java.util.WeakHashMap
 
-// A menu item's service renderer: text, icon, the command a tap runs, and whether it is greyed out.
-private const val SERVICE_ITEM = 66441155
-private const val ITEM_TEXT = 1
-private const val ITEM_ICON = 2
-private const val ITEM_COMMAND = 3
+// Whether a menu item is greyed out.
 private const val ITEM_DISABLED = 16
-private const val TEXT_RUNS = 1
-private const val RUN_TEXT = 1
-private const val ICON_TYPE = 1
 
 // The download item's command for a video and for a playlist. It names the video or playlist by its ID or, in
 // older releases' Downloads list, by its entity key: a base64 message whose field 2 is the ID.
@@ -58,21 +52,26 @@ fun isPlaylistSaved(context: Context, playlistId: String): Boolean = OfflineStor
 
 private fun saveItemLike(downloadItem: ByteArray, iconType: Long): SaveMenuItem? {
     val target = command(downloadItem)?.let(::target) ?: return null
-    return SaveMenuItem(serviceItem(iconType, checkNotNull(Proto.bytes(downloadItem, SERVICE_ITEM))), target)
+    return SaveMenuItem(serviceItem(iconType, checkNotNull(Proto.bytes(downloadItem, Menus.SERVICE_ITEM))), target)
 }
 
 // Without a command a tap only closes the menu, so a menu the app rebuilds from saved state does nothing.
 // The renderer it is shaped like can be the placeholder shown while a download's state loads, which is greyed out.
 private fun serviceItem(iconType: Long, renderer: ByteArray = ByteArray(0)): ByteArray {
-    val run = Proto.Writer().string(RUN_TEXT, SaveToDeviceStrings.saveToDevice)
-    val text = Proto.Writer().message(TEXT_RUNS, run).toByteArray()
-    val icon = Proto.Writer().number(ICON_TYPE, iconType).toByteArray()
     val item =
-        Proto.replace(renderer, mapOf(ITEM_TEXT to text, ITEM_ICON to icon, ITEM_COMMAND to null, ITEM_DISABLED to null))
-    return Proto.Writer().bytes(SERVICE_ITEM, item).toByteArray()
+        Proto.replace(
+            renderer,
+            mapOf(
+                Menus.ITEM_TEXT to Menus.text(SaveToDeviceStrings.saveToDevice),
+                Menus.ITEM_ICON to Menus.icon(iconType),
+                Menus.ITEM_COMMAND to null,
+                ITEM_DISABLED to null,
+            ),
+        )
+    return Proto.Writer().bytes(Menus.SERVICE_ITEM, item).toByteArray()
 }
 
-private fun command(item: ByteArray): ByteArray? = Proto.bytes(item, SERVICE_ITEM)?.let { Proto.bytes(it, ITEM_COMMAND) }
+private fun command(item: ByteArray): ByteArray? = Proto.bytes(item, Menus.SERVICE_ITEM)?.let { Proto.bytes(it, Menus.ITEM_COMMAND) }
 
 private fun target(command: ByteArray): SaveTarget? =
     Proto.bytes(command, OFFLINE_VIDEO_ENDPOINT)?.let(::endpointId)?.let(SaveTarget::Video)

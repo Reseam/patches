@@ -40,6 +40,7 @@ private val miniplayerRenderer = method("miniplayer renderer extension") {
 
 // The policy is the one method that takes the renderer.
 private val kidsPlaybackPolicy = method("kids background playback policy") {
+    accesses { owner(miniplayerRenderer.type) }
     hasParam(miniplayerRenderer.type)
     param(0, Type.Int)
     returns(Type.Void)

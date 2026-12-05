@@ -83,7 +83,6 @@ private val scrubChapterTitle = method("scrubChapterTitle") {
     flags(AccessFlags.PUBLIC or AccessFlags.FINAL)
     params()
     returns(Type.Void)
-    strings("")
     calls { owner(OPTIONAL); name("isEmpty") }
     calls { owner(OPTIONAL); name("orElse") }
     calls { owner("android.widget.TextView"); name("setText") }

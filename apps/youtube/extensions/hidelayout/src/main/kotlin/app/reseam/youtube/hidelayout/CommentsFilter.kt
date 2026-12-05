@@ -6,6 +6,7 @@ package app.reseam.youtube.hidelayout
 
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.Proto
+import app.reseam.youtube.core.ProtoTree
 import app.reseam.youtube.litho.Filter
 import app.reseam.youtube.litho.FilterGroup.ByteArrayFilterGroup
 import app.reseam.youtube.litho.FilterRule
@@ -83,7 +84,7 @@ private fun withoutHiddenPages(tree: ByteArray): ByteArray {
         if (CommentsSettings.hideCommentsHypeTeaser.value) add(KIND_HYPE)
     }
     if (hidden.isEmpty()) return tree
-    return tree.rewriteAt(CAROUSEL_PAGES) { pages ->
+    return ProtoTree.rewriteAt(tree, CAROUSEL_PAGES) { pages ->
         Proto.rewriteLength(pages) { number, entry ->
             val kind = when (number) {
                 HEADER -> Proto.number(entry, HEADER_KIND, 0)
@@ -94,9 +95,3 @@ private fun withoutHiddenPages(tree: ByteArray): ByteArray {
         }
     }
 }
-
-private fun ByteArray.rewriteAt(path: List<Int>, rewrite: (ByteArray) -> ByteArray): ByteArray =
-    if (path.isEmpty()) rewrite(this)
-    else Proto.rewriteLength(this) { number, value ->
-        if (number == path.first()) value.rewriteAt(path.drop(1), rewrite) else value
-    }

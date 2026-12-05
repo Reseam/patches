@@ -79,11 +79,7 @@ class ChannelSearchFilter : Filter() {
 
     override fun isFiltered(component: LithoComponent, group: StringFilterGroup): Boolean =
         super.isFiltered(component, group) &&
-            component.isCardRoot &&
+            component.isTreeRoot &&
             NavigationBar.isSearchBarActive &&
             ChannelSearch.isOtherChannel(component)
 }
-
-// A card's parts match too but carry only their own data; the root carries the whole card.
-private val LithoComponent.isCardRoot: Boolean
-    get() = '.' !in path.removePrefix(identifier)

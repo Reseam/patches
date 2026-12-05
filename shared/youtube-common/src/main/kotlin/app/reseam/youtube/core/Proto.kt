@@ -44,6 +44,13 @@ object Proto {
     fun number(message: ByteArray, number: Int, fallback: Long): Long =
         fields(message).number(number) ?: fallback
 
+    fun fieldsOrNull(bytes: ByteArray): List<Field>? =
+        try {
+            fields(bytes)
+        } catch (_: MalformedProtoException) {
+            null
+        }
+
     /**
      * Removes every occurrence of the given fields, then appends the non-null replacements in
      * order.

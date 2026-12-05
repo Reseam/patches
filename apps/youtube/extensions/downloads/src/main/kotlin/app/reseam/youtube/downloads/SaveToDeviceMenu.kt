@@ -32,7 +32,7 @@ import app.reseam.youtube.settings.DownloadSettings
 import app.reseam.youtubesavetodevice.settings.SaveToDeviceStrings
 
 // An icon YouTube draws in menus: a phone with a download arrow.
-private const val ICON_OUTLINE_MOBILE_DOWNLOAD = 760L
+internal const val ICON_OUTLINE_MOBILE_DOWNLOAD = 760L
 
 private const val ENDPOINT_ACTION = 2
 private const val ENDPOINT_OFFLINEABILITY = 4

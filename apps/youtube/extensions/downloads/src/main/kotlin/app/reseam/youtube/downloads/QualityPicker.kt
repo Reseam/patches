@@ -8,6 +8,7 @@ package app.reseam.youtube.downloads
 import app.reseam.bundle.identifier
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.Proto
+import app.reseam.youtube.core.ProtoTree
 import app.reseam.youtube.core.YouTubeContext
 
 private const val RESPONSE_COMMAND = 2
@@ -38,7 +39,7 @@ internal fun requestedVideo(command: ByteArray): String? = Proto.bytes(command, 
 internal fun replaceUpsell(response: ByteArray): ByteArray? {
     val command = Proto.bytes(response, RESPONSE_COMMAND)
     val videoId = requestedVideoId
-    if (command == null || videoId == null || !containsUpsell(command)) return null
+    if (command == null || videoId == null || ProtoTree.messageWith(command, UPSELL_DIALOG_MODEL) == null) return null
     return Proto.replace(response, mapOf(RESPONSE_COMMAND to addCommand(videoId)))
 }
 
@@ -66,16 +67,3 @@ internal fun unlockedOfflineability(): ByteArray {
     }
     return Proto.Writer().message(OFFLINEABILITY, offlineability).toByteArray()
 }
-
-private fun containsUpsell(message: ByteArray): Boolean =
-    try {
-        Proto.fields(message).any { field ->
-            when {
-                field.wireType != Proto.WIRE_LENGTH -> false
-                field.number == UPSELL_DIALOG_MODEL -> true
-                else -> containsUpsell(checkNotNull(field.bytes))
-            }
-        }
-    } catch (_: IllegalArgumentException) {
-        false
-    }

@@ -12,6 +12,15 @@ import app.reseam.youtube.core.Proto.WIRE_START_GROUP
 import app.reseam.youtube.core.Proto.WIRE_VARINT
 import java.io.ByteArrayOutputStream
 
+/** Bytes that are not a protobuf message. Walks probe every value they meet, so it carries no stack trace. */
+class MalformedProtoException(message: String) : IllegalArgumentException(message) {
+    override fun fillInStackTrace(): Throwable = this
+}
+
+private inline fun ensure(condition: Boolean, message: () -> String) {
+    if (!condition) throw MalformedProtoException(message())
+}
+
 internal class ProtoReader(private val message: ByteArray) {
     private var position = 0
 
@@ -21,7 +30,7 @@ internal class ProtoReader(private val message: ByteArray) {
     fun field(): Field {
         val start = position
         val (number, wireType) = tag()
-        require(wireType != WIRE_END_GROUP) { "Unbalanced protobuf group" }
+        ensure(wireType != WIRE_END_GROUP) { "Unbalanced protobuf group" }
         var varint = 0L
         val bytes =
             if (wireType == WIRE_VARINT) {
@@ -34,7 +43,7 @@ internal class ProtoReader(private val message: ByteArray) {
     private fun tag(): Pair<Int, Int> {
         val tag = varint()
         val number = tag ushr 3
-        require(number in 1..0x1FFFFFFFL) { "Invalid protobuf tag" }
+        ensure(number in 1..0x1FFFFFFFL) { "Invalid protobuf tag" }
         return number.toInt() to (tag and 7).toInt()
     }
 
@@ -44,7 +53,7 @@ internal class ProtoReader(private val message: ByteArray) {
             WIRE_LENGTH -> lengthDelimited()
             WIRE_START_GROUP -> group(number)
             WIRE_FIXED32 -> take(4L)
-            else -> throw IllegalArgumentException("Unsupported protobuf wire type $wireType")
+            else -> throw MalformedProtoException("Unsupported protobuf wire type $wireType")
         }
 
     private fun group(number: Int): ByteArray {
@@ -53,7 +62,7 @@ internal class ProtoReader(private val message: ByteArray) {
             val end = position
             val (field, wireType) = tag()
             if (wireType == WIRE_END_GROUP) {
-                require(field == number) { "Unbalanced protobuf group" }
+                ensure(field == number) { "Unbalanced protobuf group" }
                 return message.copyOfRange(start, end)
             }
             if (wireType == WIRE_VARINT) varint() else value(field, wireType)
@@ -63,19 +72,19 @@ internal class ProtoReader(private val message: ByteArray) {
     fun varint(): Long {
         var value = 0L
         for (shift in 0 until 64 step 7) {
-            require(hasMore) { "Truncated protobuf varint" }
+            ensure(hasMore) { "Truncated protobuf varint" }
             val byte = message[position++].toInt()
-            require(shift != 63 || (byte and 0xFE) == 0) { "Malformed protobuf varint" }
+            ensure(shift != 63 || (byte and 0xFE) == 0) { "Malformed protobuf varint" }
             value = value or ((byte and 0x7F).toLong() shl shift)
             if (byte >= 0) return value
         }
-        throw IllegalArgumentException("Malformed protobuf varint")
+        throw MalformedProtoException("Malformed protobuf varint")
     }
 
     private fun lengthDelimited(): ByteArray = take(varint())
 
     private fun take(count: Long): ByteArray {
-        require(count in 0..message.size - position) { "Truncated protobuf field" }
+        ensure(count in 0..message.size - position) { "Truncated protobuf field" }
         return message.copyOfRange(position, position + count.toInt()).also { position += it.size }
     }
 }
