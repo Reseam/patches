@@ -31,6 +31,14 @@ val hideVideoActionButtons = patch(YouTubePatchStrings.hideVideoActionButtons) {
             PlayerOverlaySettings.hideSaveButton,
             PlayerOverlaySettings.hideShareButton,
             PlayerOverlaySettings.hideAskButton,
+            PlayerOverlaySettings.hideClipButton,
+            PlayerOverlaySettings.hideThanksButton,
+            PlayerOverlaySettings.hideShopButton,
+            PlayerOverlaySettings.hideHypeButton,
+            PlayerOverlaySettings.hidePromoteButton,
+            PlayerOverlaySettings.hideStopAdsButton,
+            PlayerOverlaySettings.hideReportButton,
+            PlayerOverlaySettings.hideMoreActionsButton,
         ),
     )
 
