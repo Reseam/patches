@@ -29,6 +29,7 @@ object AppearanceSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val altThumbnailDearrowApiUrl by
         text(default = "https://dearrow-thumb.ajay.app/api/v1/getThumbnail")
     val altThumbnailDearrowConnectionToast by toggle(default = true)
+    val dearrowTitles by toggle(default = false)
     val altThumbnailStillsFast by toggle(default = false)
     val altThumbnailStillsTime by
         choice(
@@ -80,6 +81,30 @@ object AppearanceSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
                     Choice("1", YouTubeStrings.changeFormFactor1),
                     Choice("2", YouTubeStrings.changeFormFactor2),
                     Choice("4", YouTubeStrings.changeFormFactor4),
+                ),
+        )
+    val longPressToSelectText by toggle(default = false)
+    val hideStatusBar by toggle(default = false)
+    val appAnimations by
+        choice(
+            default = "",
+            choices =
+                listOf(
+                    Choice("", YouTubeStrings.appAnimationsDefault),
+                    Choice("ON", YouTubeStrings.appAnimationsOn),
+                    Choice("OFF", YouTubeStrings.appAnimationsOff),
+                ),
+        )
+    val refreshRate by
+        choice(
+            default = "",
+            choices =
+                listOf(
+                    Choice("", YouTubeStrings.refreshRateDefault),
+                    Choice("60", YouTubeStrings.refreshRate60),
+                    Choice("90", YouTubeStrings.refreshRate90),
+                    Choice("120", YouTubeStrings.refreshRate120),
+                    Choice("144", YouTubeStrings.refreshRate144),
                 ),
         )
     val bypassImageRegionRestrictions by toggle(default = false)

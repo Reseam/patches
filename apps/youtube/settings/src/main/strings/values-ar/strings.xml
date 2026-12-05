@@ -24,11 +24,19 @@
     <string name="change_start_page_vlll">الفيديوهات التي أعجبتني</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">البحث</string>
     <string name="change_start_page_com_google_android_youtube_action_open_shorts">Shorts</string>
+    <string name="fullscreen_video_size_fit">ملاءمة</string>
+    <string name="fullscreen_video_size_fill">ملء</string>
+    <string name="fullscreen_video_size_stretch">تمديد</string>
+    <string name="fullscreen_video_size_zoom">تكبير</string>
+    <string name="fullscreen_video_position_center">الوسط</string>
+    <string name="fullscreen_video_position_top">الأعلى</string>
+    <string name="fullscreen_video_position_bottom">الأسفل</string>
     <string name="change_form_factor_default">الافتراضي</string>
     <string name="change_form_factor_0">غير معروف</string>
     <string name="change_form_factor_1">هاتف</string>
     <string name="change_form_factor_2">جهاز لوحي</string>
     <string name="change_form_factor_4">ساعة</string>
+    <string name="refresh_rate_default">الافتراضي</string>
     <string name="spoof_app_version_target_20_13_41">20.13.41: يعيد شريط إجراءات الفيديو الكامل</string>
     <string name="spoof_app_version_target_20_05_46">20.05.46: يعيد نصوص الفيديو</string>
     <string name="splash_screen_animation_style_0">إيقاف</string>
@@ -77,9 +85,19 @@
     <string name="ryd_dislike_percentage">إظهار نسبة عدم الإعجاب</string>
     <string name="ryd_compact_layout">عدد مختصر للإعجاب وعدم الإعجاب</string>
     <string name="ryd_estimated_like">تقدير عدد الإعجابات المخفي</string>
+    <string name="ryd_feed_likes">الإعجابات في الخلاصات</string>
+    <string name="ryd_feed_likes_summary">تعرض بطاقات الخلاصات إعجابات الفيديو ونسبتها من جميع التقييمات.</string>
+    <string name="ryd_feed_likes_text"><xliff:g id="likes">%1$s</xliff:g> (<xliff:g id="ratio">%2$s</xliff:g>)</string>
     <string name="ryd_toast_on_connection_error">إظهار أخطاء الاتصال بخدمة عدم الإعجاب</string>
     <string name="swipe_brightness">السحب لضبط السطوع</string>
     <string name="swipe_volume">السحب لضبط مستوى الصوت</string>
+    <string name="swipe_speed">السحب لتغيير سرعة التشغيل</string>
+    <string name="swipe_speed_summary">اسحب لأعلى أو لأسفل في منتصف الشاشة.</string>
+    <string name="swipe_seek">السحب جانبيًا للتقديم</string>
+    <string name="swipe_next_previous">السحب للفيديو التالي أو السابق</string>
+    <string name="swipe_next_previous_summary">اسحب يمينًا أو يسارًا على المشغّل. في ملء الشاشة يعمل هذا عندما يكون السحب للتقديم متوقفًا.</string>
+    <string name="swipe_volume_boost">تعزيز الصوت (%)</string>
+    <string name="swipe_volume_boost_summary">مقدار ارتفاع صوت الفيديوهات عند السحب بعد أقصى مستوى للصوت، أو 0 بلا تعزيز.</string>
     <string name="swipe_press_to_engage">الضغط قبل السحب</string>
     <string name="swipe_haptic_feedback">الاهتزاز عند السحب</string>
     <string name="swipe_save_and_restore_brightness">استعادة السطوع خارج ملء الشاشة</string>
@@ -99,6 +117,8 @@
     <string name="alt_thumbnail_search">الصور المصغّرة في البحث</string>
     <string name="alt_thumbnail_dearrow_api_url_summary">خادم DeArrow، الذي يرى الفيديوهات في خلاصاتك.</string>
     <string name="alt_thumbnail_dearrow_connection_toast">إظهار أخطاء الاتصال بـ DeArrow</string>
+    <string name="dearrow_titles">عناوين DeArrow</string>
+    <string name="dearrow_titles_summary">تعرض بطاقات الخلاصات العنوان الذي صوّت له مجتمع DeArrow، إن كان لديه عنوان موثوق.</string>
     <string name="alt_thumbnail_stills_fast">لقطات فيديو سريعة</string>
     <string name="alt_thumbnail_stills_fast_summary">يحمّل لقطات أقل جودة بدون التحقق منها أولًا. تظهر الصورة المصغّرة الأصلية مكان اللقطة المفقودة بعد إعادة التحميل.</string>
     <string name="alt_thumbnail_stills_time">موضع لقطة الفيديو</string>
@@ -109,6 +129,8 @@
     <string name="pause_on_audio_interrupt">الإيقاف المؤقت عند مقاطعة الصوت</string>
     <string name="pause_on_audio_interrupt_summary">يوقف التشغيل مؤقتًا بدلًا من خفض الصوت عندما يشغّل تطبيق آخر صوتًا.</string>
     <string name="open_links_externally">فتح الروابط في المتصفح</string>
+    <string name="use_android_share_menu">استخدام قائمة المشاركة في Android</string>
+    <string name="use_android_share_menu_summary">يفتح زر المشاركة قائمة المشاركة في هاتفك بدلًا من قائمة YouTube.</string>
     <string name="bypass_url_redirects">تجاوز إعادة توجيه الروابط</string>
     <string name="bypass_url_redirects_summary">يفتح الروابط مباشرةً بدلًا من المرور بإعادة توجيه YouTube التي تسجّل النقرة.</string>
     <string name="remove_viewer_discretion_dialog">تخطي مربع حوار تحذير المحتوى</string>
@@ -121,6 +143,11 @@
     <string name="change_start_page_always_summary">يفتح صفحة البدء كلما تم تحميل الصفحة الرئيسية، وليس عند التشغيل فقط.</string>
     <string name="change_form_factor">نوع الجهاز</string>
     <string name="change_form_factor_summary">نوع الجهاز الذي يعرض YouTube التخطيط الخاص به.</string>
+    <string name="disable_layout_experiments">إيقاف تجارب التصميم</string>
+    <string name="disable_quic">إيقاف QUIC</string>
+    <string name="ungroup_notifications">فك تجميع الإشعارات</string>
+    <string name="ungroup_notifications_summary">يظهر كل إشعار بمفرده بدلًا من مجموعة واحدة لـ YouTube.</string>
+    <string name="disable_quic_summary">يتصل عبر HTTPS بدلًا من ذلك، للشبكات التي تبطئ QUIC أو تحظره.</string>
     <string name="spoof_app_version">انتحال إصدار التطبيق</string>
     <string name="spoof_app_version_summary">يعرّف التطبيق بإصدار أقدم، ما يعيد بعض التخطيطات القديمة.</string>
     <string name="spoof_app_version_target">الإصدار المنتحَل</string>
@@ -178,6 +205,8 @@
     <string name="hide_community_posts">إخفاء منشورات المنتدى</string>
     <string name="remove_feed_scroll_speed_limit">إزالة حد سرعة التمرير في الخلاصة</string>
     <string name="remove_feed_scroll_speed_limit_summary">يتيح تمرير الخلاصات بسرعة القوائم الأخرى على هاتفك.</string>
+    <string name="stop_automatic_feed_refresh">إيقاف التحديث التلقائي للخلاصات</string>
+    <string name="stop_automatic_feed_refresh_summary">تحتفظ الخلاصات بما تعرضه حتى تسحب للتحديث، حتى بعد أن يكون التطبيق في الخلفية.</string>
     <string name="hide_compact_banner">إخفاء اللافتات المضغوطة</string>
     <string name="hide_compact_banner_summary">يُخفي اللافتات الترويجية الصغيرة.</string>
     <string name="hide_get_premium_button">إخفاء زر «الحصول على Premium»</string>
@@ -281,6 +310,14 @@
     <string name="hide_keyword_content_subscriptions_summary">يُخفي فيديوهات الاشتراكات التي تطابق إحدى العبارات أدناه.</string>
     <string name="hide_keyword_content_search">تصفية الكلمات المفتاحية في البحث</string>
     <string name="hide_keyword_content_search_summary">يُخفي نتائج البحث التي تطابق إحدى العبارات أدناه.</string>
+    <string name="hide_keyword_content_comments">تصفية الكلمات المفتاحية في التعليقات</string>
+    <string name="hide_keyword_content_comments_summary">يخفي سلاسل التعليقات التي تطابق عبارة أدناه.</string>
+    <string name="hide_keyword_content_posts">تصفية الكلمات المفتاحية في المنشورات</string>
+    <string name="hide_keyword_content_posts_summary">يخفي المنشورات التي تطابق عبارة أدناه.</string>
+    <string name="hide_videos_shorter_than">إخفاء الفيديوهات الأقصر من (دقائق)</string>
+    <string name="hide_videos_shorter_than_summary">تُخفى فيديوهات الخلاصات والبحث الأقصر من هذه المدة، ولا شيء عند 0.</string>
+    <string name="hide_videos_longer_than">إخفاء الفيديوهات الأطول من (دقائق)</string>
+    <string name="hide_videos_longer_than_summary">تُخفى فيديوهات الخلاصات والبحث الأطول من هذه المدة، ولا شيء عند 0. البث المباشر يظهر دائمًا.</string>
     <string name="hide_keyword_content_phrases">العبارات المفتاحية</string>
     <string name="hide_keyword_content_phrases_summary">عبارة واحدة في كل سطر. ضع العبارة بين علامتي اقتباس لمطابقة الكلمات الكاملة فقط.</string>
     <string name="hide_shorts_ai_button">إخفاء زر الذكاء الاصطناعي في Shorts</string>
@@ -375,6 +412,8 @@
     <string name="caption_language">لغة الترجمة</string>
     <string name="caption_language_summary">يشغّل الترجمة بهذه اللغة في كل فيديو، ويترجمها عندما لا تتوفر في الفيديو بهذه اللغة.</string>
     <string name="caption_language_off">إيقاف</string>
+    <string name="second_caption_language">لغة الترجمة الثانية</string>
+    <string name="second_caption_language_summary">يعرض كل سطر ترجمة مرة أخرى بهذه اللغة، في سطر أسفله.</string>
     <string name="caption_language_app">لغة التطبيق</string>
     <string name="disable_like_subscribe_glow">تعطيل توهّج زرَّي الإعجاب والاشتراك</string>
     <string name="hide_like_dislike_button">إخفاء زر الإعجاب وعدم الإعجاب</string>
@@ -382,6 +421,15 @@
     <string name="hide_remix_button">إخفاء زر إعادة المزج</string>
     <string name="hide_save_button">إخفاء زر الحفظ</string>
     <string name="hide_share_button">إخفاء زر المشاركة</string>
+    <string name="hide_clip_button">إخفاء زر «مقطع»</string>
+    <string name="hide_thanks_button">إخفاء زر «شكرًا»</string>
+    <string name="hide_shop_button">إخفاء زر «المتجر»</string>
+    <string name="hide_hype_button">إخفاء زر «Hype»</string>
+    <string name="hide_promote_button">إخفاء زر «الترويج»</string>
+    <string name="hide_stop_ads_button">إخفاء زر إيقاف الإعلانات</string>
+    <string name="hide_report_button">إخفاء زر «إبلاغ»</string>
+    <string name="hide_more_actions_button">إخفاء زر «مزيد من الإجراءات»</string>
+    <string name="hide_more_actions_button_summary">لن تتمكن بعدها من الوصول إلى «مقطع» و«إبلاغ» والإجراءات الأخرى التي ينقلها YouTube إليه.</string>
     <string name="hide_ask_button">إخفاء زر «اسأل»</string>
     <string name="hide_ask_button_summary">يُخفي زر Gemini أسفل الفيديوهات.</string>
     <string name="hide_info_cards">إخفاء بطاقات المعلومات</string>
@@ -429,6 +477,18 @@
     <string name="miniplayer_width_dip_summary">بحدود ما تتسع له شاشتك.</string>
     <string name="compact_miniplayer">مشغّل مصغّر مضغوط</string>
     <string name="compact_miniplayer_summary">يعرض الفيديو المصغّر كشريط فوق شريط التنقل. انقر عليه أو اسحبه للأعلى لفتحه، واسحبه للأسفل لإغلاقه.</string>
+    <string name="long_press_to_select_text">الضغط مطولًا لتحديد النص</string>
+    <string name="long_press_to_select_text_summary">اضغط مطولًا على عنوان أو تعليق أو وصف أو منشور لتحديد نصه أو نسخه.</string>
+    <string name="select_text_copied">تم نسخ النص</string>
+    <string name="hide_status_bar">إخفاء شريط الحالة</string>
+    <string name="hide_status_bar_summary">اسحب لأسفل من الحافة العلوية لرؤيته لحظة.</string>
+    <string name="app_animations">الرسوم المتحركة في التطبيق</string>
+    <string name="app_animations_summary">يمكن لـ YouTube تقليل بعض الرسوم المتحركة أو إيقافها.</string>
+    <string name="app_animations_default">الافتراضي</string>
+    <string name="app_animations_on">مفعّلة دائمًا</string>
+    <string name="app_animations_off">متوقفة دائمًا</string>
+    <string name="refresh_rate">معدل التحديث</string>
+    <string name="refresh_rate_summary">يستخدم أقرب معدل تدعمه شاشتك.</string>
     <string name="gradient_loading_screen">شاشة تحميل متدرّجة</string>
     <string name="gradient_loading_screen_summary">يعرض تدرّج YouTube اللوني أثناء تحميل التطبيق.</string>
     <string name="splash_screen_animation_style">حركة شاشة البداية</string>
@@ -466,12 +526,28 @@
     <string name="download_shorts">تنزيل Shorts</string>
     <string name="download_shorts_summary">يضيف «تنزيل» إلى قوائم Shorts في المشغّل والخلاصات والبحث والقنوات.</string>
     <string name="download_shorts_checking">جارٍ التحقق من التنزيل…</string>
+    <string name="save_post_images">حفظ صور المنشورات</string>
+    <string name="save_post_images_summary">يضيف «حفظ الصورة» إلى قائمة ⋮ في المنشورات التي تحتوي على صور.</string>
+    <string name="save_post_image">حفظ الصورة</string>
+    <string name="save_post_image_numbered">حفظ الصورة <xliff:g id="number">%1$d</xliff:g> من <xliff:g id="count">%2$d</xliff:g></string>
     <string name="download_format">صيغة التنزيل</string>
     <string name="download_format_summary">يعمل MP4 في تطبيقات أكثر لكنه يتوقف عند 1080p.</string>
     <string name="download_format_automatic">تلقائي</string>
     <string name="external_downloader_package_name">اسم حزمة أداة التنزيل الخارجية</string>
     <string name="external_downloader_package_name_summary">اسم حزمة تطبيق التنزيل.</string>
     <string name="disable_autoplay_in_playlists">تعطيل التشغيل التلقائي في قوائم التشغيل وقائمة الانتظار</string>
+    <string name="fullscreen_video_size">حجم الفيديو في ملء الشاشة</string>
+    <string name="fullscreen_video_size_summary">«ملء» يقص الحواف، و«تمديد» يشوّه الصورة.</string>
+    <string name="fullscreen_video_zoom">التكبير في ملء الشاشة (%)</string>
+    <string name="fullscreen_video_zoom_summary">مقدار تكبير الفيديو بخيار «تكبير»، من 100 إلى 400.</string>
+    <string name="fullscreen_video_position">موضع الفيديو في ملء الشاشة</string>
+    <string name="fullscreen_video_position_summary">مكان الفيديو عندما لا يملأ الشاشة، أو الجزء الظاهر عند قصّه.</string>
+    <string name="exit_fullscreen_at_end">الخروج من ملء الشاشة عند انتهاء الفيديو</string>
+    <string name="disable_pinch_to_zoom">إيقاف التكبير بالقرص</string>
+    <string name="play_playlists_in_reverse">تشغيل قوائم التشغيل بترتيب عكسي</string>
+    <string name="play_playlists_in_reverse_summary">ينتقل التشغيل التلقائي من آخر فيديو في قائمة التشغيل إلى أولها.</string>
+    <string name="disable_inactivity_pause">إيقاف الإيقاف المؤقت عند عدم النشاط</string>
+    <string name="disable_inactivity_pause_summary">يواصل التشغيل بدلًا من الإيقاف المؤقت لسؤالك إن كنت لا تزال تشاهد.</string>
     <string name="loop_video">تكرار الفيديو</string>
     <string name="loop_video_button">زر تكرار الفيديو</string>
     <string name="video_quality_default">الجودة الافتراضية عبر Wi-Fi</string>
@@ -500,6 +576,10 @@
     <string name="remember_playback_speed">تذكُّر سرعة التشغيل</string>
     <string name="remember_playback_speed_summary">يستخدم آخر سرعة اخترتها للفيديوهات اللاحقة.</string>
     <string name="playback_speed_dialog_button">زر سرعة التشغيل</string>
+    <string name="disable_stable_volume">إيقاف الصوت الثابت</string>
+    <string name="disable_stable_volume_summary">يوقف الضغط الذي يجعل الأجزاء الهادئة والصاخبة متقاربة الصوت.</string>
+    <string name="play_loud_videos_at_full_volume">تشغيل الفيديوهات الصاخبة بأعلى صوت</string>
+    <string name="play_loud_videos_at_full_volume_summary">سيعلو صوت بعض الفيديوهات حينها كثيرًا عن غيرها.</string>
     <string name="remove_background_playback_restrictions">التشغيل في الخلفية</string>
     <string name="remove_background_playback_restrictions_summary">يواصل تشغيل الفيديوهات عند مغادرة التطبيق.</string>
     <string name="allow_shorts_background_playback">السماح بتشغيل Shorts في الخلفية</string>
@@ -553,6 +633,7 @@
     <string name="section_codecs">برامج الترميز</string>
     <string name="section_experiments">التجارب</string>
     <string name="section_player">المشغّل</string>
+    <string name="section_fullscreen">ملء الشاشة</string>
     <string name="section_links">الروابط</string>
     <string name="section_privacy">الخصوصية</string>
     <string name="section_device_dimensions">أبعاد الجهاز</string>
@@ -580,6 +661,9 @@
     <string name="section_sponsorblock_colors">ألوان SponsorBlock</string>
     <string name="section_alternative_thumbnails">صور مصغّرة بديلة</string>
     <string name="section_app_version">إصدار التطبيق</string>
+    <string name="section_layout">التصميم</string>
+    <string name="section_network">الشبكة</string>
+    <string name="section_notifications">الإشعارات</string>
     <string name="section_ads">الإعلانات</string>
     <string name="section_settings_menu">قائمة الإعدادات</string>
     <string name="section_shorts">Shorts</string>
@@ -592,6 +676,7 @@
     <string name="live_rings_open_channel">فتح القناة من حلقات البث المباشر</string>
     <string name="live_rings_open_channel_summary">النقر على حلقة البث المباشر يفتح القناة بدلًا من البث المباشر.</string>
     <string name="section_keyword_filter">تصفية الكلمات المفتاحية</string>
+    <string name="section_video_length">مدة الفيديو</string>
     <string name="section_custom_filter">تصفية مخصصة</string>
     <string name="section_player_overlay">الطبقة العلوية للمشغّل</string>
     <string name="section_end_screen">الشاشة النهائية</string>
@@ -694,6 +779,8 @@
     <string name="swipe_overlay_brightness">السطوع</string>
     <string name="swipe_overlay_volume">مستوى الصوت</string>
     <string name="swipe_overlay_auto">تلقائي</string>
+    <string name="swipe_overlay_speed">السرعة</string>
+    <string name="swipe_overlay_speed_value"><xliff:g id="speed">%1$s</xliff:g>x</string>
     <string name="swipe_overlay_percentage"><xliff:g id="percentage">%1$d</xliff:g>%%</string>
     <string name="alternative_thumbnails_invalid_api_url">عنوان URL لواجهة DeArrow API غير صالح. سيتم استخدام العنوان الافتراضي.</string>
     <string name="alternative_thumbnails_http_error">DeArrow: خطأ HTTP <xliff:g id="status">%1$d</xliff:g></string>

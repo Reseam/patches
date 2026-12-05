@@ -24,11 +24,19 @@
     <string name="change_start_page_vlll">高く評価した動画</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">検索</string>
     <string name="change_start_page_com_google_android_youtube_action_open_shorts">ショート</string>
+    <string name="fullscreen_video_size_fit">フィット</string>
+    <string name="fullscreen_video_size_fill">フィル</string>
+    <string name="fullscreen_video_size_stretch">引き伸ばし</string>
+    <string name="fullscreen_video_size_zoom">ズーム</string>
+    <string name="fullscreen_video_position_center">中央</string>
+    <string name="fullscreen_video_position_top">上</string>
+    <string name="fullscreen_video_position_bottom">下</string>
     <string name="change_form_factor_default">デフォルト</string>
     <string name="change_form_factor_0">不明</string>
     <string name="change_form_factor_1">スマートフォン</string>
     <string name="change_form_factor_2">タブレット</string>
     <string name="change_form_factor_4">時計</string>
+    <string name="refresh_rate_default">デフォルト</string>
     <string name="spoof_app_version_target_20_13_41">20.13.41: 動画の操作バーを完全な形に戻します</string>
     <string name="spoof_app_version_target_20_05_46">20.05.46: 文字起こしを復元します</string>
     <string name="splash_screen_animation_style_0">オフ</string>
@@ -77,9 +85,19 @@
     <string name="ryd_dislike_percentage">低評価の割合を表示</string>
     <string name="ryd_compact_layout">高評価と低評価の数をコンパクトに</string>
     <string name="ryd_estimated_like">非表示の高評価数を推定</string>
+    <string name="ryd_feed_likes">フィードの高評価</string>
+    <string name="ryd_feed_likes_summary">フィードのカードに、動画の高評価数と全評価に占める高評価の割合を表示します。</string>
+    <string name="ryd_feed_likes_text"><xliff:g id="likes">%1$s</xliff:g> (<xliff:g id="ratio">%2$s</xliff:g>)</string>
     <string name="ryd_toast_on_connection_error">低評価サービスの接続エラーを表示</string>
     <string name="swipe_brightness">スワイプで明るさを調整</string>
     <string name="swipe_volume">スワイプで音量を調整</string>
+    <string name="swipe_speed">スワイプで再生速度を調整</string>
+    <string name="swipe_speed_summary">画面中央で上下にスワイプします。</string>
+    <string name="swipe_seek">横スワイプでシーク</string>
+    <string name="swipe_next_previous">スワイプで次または前の動画へ</string>
+    <string name="swipe_next_previous_summary">プレーヤーを左右にスワイプします。全画面では、スワイプでのシークがオフのときに使えます。</string>
+    <string name="swipe_volume_boost">音量ブースト（%）</string>
+    <string name="swipe_volume_boost_summary">最大音量を超えてスワイプしたときに動画をどれだけ大きくするか。0 でブーストなし。</string>
     <string name="swipe_press_to_engage">押してからスワイプ</string>
     <string name="swipe_haptic_feedback">スワイプ時の触覚フィードバック</string>
     <string name="swipe_save_and_restore_brightness">全画面以外で明るさを元に戻す</string>
@@ -99,6 +117,8 @@
     <string name="alt_thumbnail_search">検索のサムネイル</string>
     <string name="alt_thumbnail_dearrow_api_url_summary">DeArrow のサーバー。フィードに表示される動画が見えます。</string>
     <string name="alt_thumbnail_dearrow_connection_toast">DeArrow の接続エラーを表示</string>
+    <string name="dearrow_titles">DeArrow のタイトル</string>
+    <string name="dearrow_titles_summary">信頼できるタイトルがある場合、フィードのカードに DeArrow コミュニティが投票したタイトルを表示します。</string>
     <string name="alt_thumbnail_stills_fast">静止フレームを高速に読み込む</string>
     <string name="alt_thumbnail_stills_fast_summary">低画質の静止フレームを、事前の確認なしで読み込みます。フレームがない場合は、再読み込み後に元のサムネイルが表示されます。</string>
     <string name="alt_thumbnail_stills_time">静止フレームの位置</string>
@@ -109,6 +129,8 @@
     <string name="pause_on_audio_interrupt">ほかの音声が流れたら一時停止</string>
     <string name="pause_on_audio_interrupt_summary">ほかのアプリが音を鳴らしたとき、音量を下げる代わりに一時停止します。</string>
     <string name="open_links_externally">リンクをブラウザで開く</string>
+    <string name="use_android_share_menu">Android の共有メニューを使用</string>
+    <string name="use_android_share_menu_summary">共有ボタンで YouTube の共有メニューではなくスマートフォンの共有メニューを開きます。</string>
     <string name="bypass_url_redirects">リンクのリダイレクトを回避</string>
     <string name="bypass_url_redirects_summary">クリックを記録する YouTube のリダイレクトを通さず、リンクを直接開きます。</string>
     <string name="remove_viewer_discretion_dialog">視聴者への注意のダイアログをスキップ</string>
@@ -121,6 +143,11 @@
     <string name="change_start_page_always_summary">起動時だけでなく、ホームが読み込まれるたびに開始ページを開きます。</string>
     <string name="change_form_factor">フォームファクター</string>
     <string name="change_form_factor_summary">YouTube がレイアウトを出し分けるデバイスの種類。</string>
+    <string name="disable_layout_experiments">レイアウトの実験を無効化</string>
+    <string name="disable_quic">QUIC を無効化</string>
+    <string name="ungroup_notifications">通知をグループ化しない</string>
+    <string name="ungroup_notifications_summary">通知を YouTube のグループにまとめず、1件ずつ表示します。</string>
+    <string name="disable_quic_summary">QUIC が遅い、またはブロックされるネットワーク向けに、代わりに HTTPS で接続します。</string>
     <string name="spoof_app_version">アプリのバージョンを偽装</string>
     <string name="spoof_app_version_summary">古いアプリバージョンを申告し、一部の以前のレイアウトを復活させます。</string>
     <string name="spoof_app_version_target">偽装するバージョン</string>
@@ -178,6 +205,8 @@
     <string name="hide_community_posts">コミュニティ投稿を非表示</string>
     <string name="remove_feed_scroll_speed_limit">フィードのスクロール速度制限を解除</string>
     <string name="remove_feed_scroll_speed_limit_summary">フィードを、スマートフォンのほかのリストと同じ速さでスクロールできるようにします。</string>
+    <string name="stop_automatic_feed_refresh">フィードの自動更新を停止</string>
+    <string name="stop_automatic_feed_refresh_summary">アプリがバックグラウンドにあった後でも、引っ張って更新するまでフィードの表示内容を保ちます。</string>
     <string name="hide_compact_banner">コンパクトなバナーを非表示</string>
     <string name="hide_compact_banner_summary">小さな宣伝バナーを非表示にします。</string>
     <string name="hide_get_premium_button">「Premium に登録」ボタンを非表示</string>
@@ -281,6 +310,14 @@
     <string name="hide_keyword_content_subscriptions_summary">下のフレーズに一致する登録チャンネルの動画を非表示にします。</string>
     <string name="hide_keyword_content_search">検索でキーワードをフィルター</string>
     <string name="hide_keyword_content_search_summary">下のフレーズに一致する検索結果を非表示にします。</string>
+    <string name="hide_keyword_content_comments">コメントのキーワードを除外</string>
+    <string name="hide_keyword_content_comments_summary">下のフレーズに一致するコメントスレッドを非表示にします。</string>
+    <string name="hide_keyword_content_posts">投稿のキーワードを除外</string>
+    <string name="hide_keyword_content_posts_summary">下のフレーズに一致する投稿を非表示にします。</string>
+    <string name="hide_videos_shorter_than">これより短い動画を非表示（分）</string>
+    <string name="hide_videos_shorter_than_summary">この長さ未満のフィードと検索の動画を非表示にします。0 なら非表示にしません。</string>
+    <string name="hide_videos_longer_than">これより長い動画を非表示（分）</string>
+    <string name="hide_videos_longer_than_summary">この長さを超えるフィードと検索の動画を非表示にします。0 なら非表示にしません。ライブ配信は常に表示されます。</string>
     <string name="hide_keyword_content_phrases">キーワードのフレーズ</string>
     <string name="hide_keyword_content_phrases_summary">フレーズを 1 行に 1 つ入力します。単語全体だけに一致させるには、フレーズを引用符で囲みます。</string>
     <string name="hide_shorts_ai_button">ショートの AI ボタンを非表示</string>
@@ -375,6 +412,8 @@
     <string name="caption_language">字幕の言語</string>
     <string name="caption_language_summary">すべての動画でこの言語の字幕をオンにし、この言語の字幕がない動画では翻訳します。</string>
     <string name="caption_language_off">オフ</string>
+    <string name="second_caption_language">2つ目の字幕の言語</string>
+    <string name="second_caption_language_summary">各字幕をこの言語でもう一度、下の行に表示します。</string>
     <string name="caption_language_app">アプリの言語</string>
     <string name="disable_like_subscribe_glow">高評価と登録の光る効果を無効にする</string>
     <string name="hide_like_dislike_button">高評価と低評価のボタンを非表示</string>
@@ -382,6 +421,15 @@
     <string name="hide_remix_button">リミックスボタンを非表示</string>
     <string name="hide_save_button">保存ボタンを非表示</string>
     <string name="hide_share_button">共有ボタンを非表示</string>
+    <string name="hide_clip_button">クリップボタンを非表示</string>
+    <string name="hide_thanks_button">Thanks ボタンを非表示</string>
+    <string name="hide_shop_button">ショップボタンを非表示</string>
+    <string name="hide_hype_button">Hype ボタンを非表示</string>
+    <string name="hide_promote_button">宣伝ボタンを非表示</string>
+    <string name="hide_stop_ads_button">広告停止ボタンを非表示</string>
+    <string name="hide_report_button">報告ボタンを非表示</string>
+    <string name="hide_more_actions_button">「その他の操作」ボタンを非表示</string>
+    <string name="hide_more_actions_button_summary">クリップ、報告など、YouTube がそこに移した操作は使えなくなります。</string>
     <string name="hide_ask_button">質問ボタンを非表示</string>
     <string name="hide_ask_button_summary">動画の下の Gemini ボタンを非表示にします。</string>
     <string name="hide_info_cards">情報カードを非表示</string>
@@ -429,6 +477,18 @@
     <string name="miniplayer_width_dip_summary">画面に収まる範囲に制限されます。</string>
     <string name="compact_miniplayer">コンパクトなミニプレーヤー</string>
     <string name="compact_miniplayer_summary">最小化した動画を、ナビゲーションバーの上のバーとして表示します。タップまたは上にスワイプで開き、下にスワイプで閉じます。</string>
+    <string name="long_press_to_select_text">長押しでテキストを選択</string>
+    <string name="long_press_to_select_text_summary">タイトル、コメント、説明、投稿を長押しすると、テキストを選択またはコピーできます。</string>
+    <string name="select_text_copied">テキストをコピーしました</string>
+    <string name="hide_status_bar">ステータスバーを非表示</string>
+    <string name="hide_status_bar_summary">上端から下にスワイプすると一時的に表示されます。</string>
+    <string name="app_animations">アプリのアニメーション</string>
+    <string name="app_animations_summary">YouTube は一部のアニメーションを控えめにしたりオフにしたりできます。</string>
+    <string name="app_animations_default">デフォルト</string>
+    <string name="app_animations_on">常にオン</string>
+    <string name="app_animations_off">常にオフ</string>
+    <string name="refresh_rate">リフレッシュレート</string>
+    <string name="refresh_rate_summary">画面が対応する最も近いレートを使います。</string>
     <string name="gradient_loading_screen">グラデーションの読み込み画面</string>
     <string name="gradient_loading_screen_summary">アプリの読み込み中に YouTube のグラデーションを表示します。</string>
     <string name="splash_screen_animation_style">スプラッシュ画面のアニメーション</string>
@@ -466,12 +526,28 @@
     <string name="download_shorts">ショートをダウンロード</string>
     <string name="download_shorts_summary">プレーヤー、フィード、検索、チャンネルのショートのメニューに「ダウンロード」を追加します。</string>
     <string name="download_shorts_checking">ダウンロードを確認中…</string>
+    <string name="save_post_images">投稿の画像を保存</string>
+    <string name="save_post_images_summary">画像付き投稿の ⋮ メニューに「画像を保存」を追加します。</string>
+    <string name="save_post_image">画像を保存</string>
+    <string name="save_post_image_numbered">画像を保存（<xliff:g id="number">%1$d</xliff:g>/<xliff:g id="count">%2$d</xliff:g>）</string>
     <string name="download_format">ダウンロード形式</string>
     <string name="download_format_summary">MP4 は多くのアプリで再生できますが、1080p までです。</string>
     <string name="download_format_automatic">自動</string>
     <string name="external_downloader_package_name">外部ダウンローダーのパッケージ</string>
     <string name="external_downloader_package_name_summary">ダウンローダーアプリのパッケージ名。</string>
     <string name="disable_autoplay_in_playlists">プレイリストとキューの自動再生を無効にする</string>
+    <string name="fullscreen_video_size">全画面の動画サイズ</string>
+    <string name="fullscreen_video_size_summary">フィルは端を切り取り、引き伸ばしは画像をゆがめます。</string>
+    <string name="fullscreen_video_zoom">全画面のズーム（%）</string>
+    <string name="fullscreen_video_zoom_summary">ズームで動画を拡大する倍率。100〜400。</string>
+    <string name="fullscreen_video_position">全画面の動画の位置</string>
+    <string name="fullscreen_video_position_summary">動画が画面いっぱいにならないときの位置、または切り取られるときに表示される部分。</string>
+    <string name="exit_fullscreen_at_end">動画の終了時に全画面を終了</string>
+    <string name="disable_pinch_to_zoom">ピンチでのズームを無効化</string>
+    <string name="play_playlists_in_reverse">再生リストを逆順に再生</string>
+    <string name="play_playlists_in_reverse_summary">自動再生が再生リストの最後の動画から最初の動画へ進みます。</string>
+    <string name="disable_inactivity_pause">無操作時の一時停止を無効化</string>
+    <string name="disable_inactivity_pause_summary">まだ視聴中か確認するために一時停止せず、再生を続けます。</string>
     <string name="loop_video">動画をループ再生</string>
     <string name="loop_video_button">動画のループボタン</string>
     <string name="video_quality_default">Wi-Fi でのデフォルトの画質</string>
@@ -500,6 +576,10 @@
     <string name="remember_playback_speed">再生速度を記憶</string>
     <string name="remember_playback_speed_summary">最後に選んだ速度を以降の動画にも使います。</string>
     <string name="playback_speed_dialog_button">再生速度ボタン</string>
+    <string name="disable_stable_volume">安定した音量を無効化</string>
+    <string name="disable_stable_volume_summary">静かな部分と大きな部分を同じように聞こえさせる圧縮をオフにします。</string>
+    <string name="play_loud_videos_at_full_volume">大きな音の動画を最大音量で再生</string>
+    <string name="play_loud_videos_at_full_volume_summary">一部の動画がほかよりかなり大きく聞こえるようになります。</string>
     <string name="remove_background_playback_restrictions">バックグラウンド再生</string>
     <string name="remove_background_playback_restrictions_summary">アプリを離れても動画の再生を続けます。</string>
     <string name="allow_shorts_background_playback">ショートのバックグラウンド再生を許可</string>
@@ -553,6 +633,7 @@
     <string name="section_codecs">コーデック</string>
     <string name="section_experiments">実験</string>
     <string name="section_player">プレーヤー</string>
+    <string name="section_fullscreen">全画面</string>
     <string name="section_links">リンク</string>
     <string name="section_privacy">プライバシー</string>
     <string name="section_device_dimensions">デバイスの画面サイズ</string>
@@ -580,6 +661,9 @@
     <string name="section_sponsorblock_colors">SponsorBlock の色</string>
     <string name="section_alternative_thumbnails">代替サムネイル</string>
     <string name="section_app_version">アプリのバージョン</string>
+    <string name="section_layout">レイアウト</string>
+    <string name="section_network">ネットワーク</string>
+    <string name="section_notifications">通知</string>
     <string name="section_ads">広告</string>
     <string name="section_settings_menu">設定メニュー</string>
     <string name="section_shorts">ショート</string>
@@ -592,6 +676,7 @@
     <string name="live_rings_open_channel">ライブリングでチャンネルを開く</string>
     <string name="live_rings_open_channel_summary">ライブリングをタップすると、ライブ配信ではなくチャンネルが開きます。</string>
     <string name="section_keyword_filter">キーワードフィルター</string>
+    <string name="section_video_length">動画の長さ</string>
     <string name="section_custom_filter">カスタムフィルター</string>
     <string name="section_player_overlay">プレーヤーのオーバーレイ</string>
     <string name="section_end_screen">終了画面</string>
@@ -688,6 +773,8 @@
     <string name="swipe_overlay_brightness">明るさ</string>
     <string name="swipe_overlay_volume">音量</string>
     <string name="swipe_overlay_auto">自動</string>
+    <string name="swipe_overlay_speed">速度</string>
+    <string name="swipe_overlay_speed_value"><xliff:g id="speed">%1$s</xliff:g>x</string>
     <string name="swipe_overlay_percentage"><xliff:g id="percentage">%1$d</xliff:g>%%</string>
     <string name="alternative_thumbnails_invalid_api_url">DeArrow API の URL が正しくありません。デフォルトを使用します。</string>
     <string name="alternative_thumbnails_http_error">DeArrow が HTTP <xliff:g id="status">%1$d</xliff:g> を返しました</string>

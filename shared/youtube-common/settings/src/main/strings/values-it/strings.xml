@@ -11,6 +11,8 @@
     <string name="force_original_audio_summary">Riproduce l’audio originale invece di una traccia doppiata.</string>
     <string name="disable_hdr_video">Disattiva i video HDR</string>
     <string name="disable_hdr_video_summary">Dice a YouTube che il tuo schermo non ha l’HDR.</string>
+    <string name="spoof_hdr_screen">Simula uno schermo HDR</string>
+    <string name="spoof_hdr_screen_summary">Dice a YouTube che il tuo schermo supporta l’HDR, così riproduce i video HDR che il telefono può decodificare.</string>
     <string name="force_vp9_codec">Forza il codec VP9</string>
     <string name="force_vp9_codec_summary">Disattiva AV1, che fa scaldare alcuni telefoni e consuma batteria.</string>
     <string name="force_avc_codec">Forza il codec AVC</string>

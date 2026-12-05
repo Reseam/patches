@@ -24,11 +24,19 @@
     <string name="change_start_page_vlll">วิดีโอที่ชอบ</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">ค้นหา</string>
     <string name="change_start_page_com_google_android_youtube_action_open_shorts">Shorts</string>
+    <string name="fullscreen_video_size_fit">พอดี</string>
+    <string name="fullscreen_video_size_fill">เต็ม</string>
+    <string name="fullscreen_video_size_stretch">ยืด</string>
+    <string name="fullscreen_video_size_zoom">ซูม</string>
+    <string name="fullscreen_video_position_center">กึ่งกลาง</string>
+    <string name="fullscreen_video_position_top">ด้านบน</string>
+    <string name="fullscreen_video_position_bottom">ด้านล่าง</string>
     <string name="change_form_factor_default">ค่าเริ่มต้น</string>
     <string name="change_form_factor_0">ไม่ทราบ</string>
     <string name="change_form_factor_1">โทรศัพท์</string>
     <string name="change_form_factor_2">แท็บเล็ต</string>
     <string name="change_form_factor_4">นาฬิกา</string>
+    <string name="refresh_rate_default">ค่าเริ่มต้น</string>
     <string name="spoof_app_version_target_20_13_41">20.13.41: นำแถบการทำงานของวิดีโอแบบเต็มกลับมา</string>
     <string name="spoof_app_version_target_20_05_46">20.05.46: นำข้อความถอดเสียงกลับมา</string>
     <string name="splash_screen_animation_style_0">ปิด</string>
@@ -77,9 +85,19 @@
     <string name="ryd_dislike_percentage">แสดงเปอร์เซ็นต์ไม่ชอบ</string>
     <string name="ryd_compact_layout">จำนวนชอบและไม่ชอบแบบย่อ</string>
     <string name="ryd_estimated_like">ประมาณจำนวนชอบที่ซ่อนไว้</string>
+    <string name="ryd_feed_likes">จำนวนถูกใจในฟีด</string>
+    <string name="ryd_feed_likes_summary">การ์ดในฟีดแสดงจำนวนถูกใจของวิดีโอและสัดส่วนถูกใจจากคะแนนทั้งหมด</string>
+    <string name="ryd_feed_likes_text"><xliff:g id="likes">%1$s</xliff:g> (<xliff:g id="ratio">%2$s</xliff:g>)</string>
     <string name="ryd_toast_on_connection_error">แสดงข้อผิดพลาดการเชื่อมต่อของบริการไม่ชอบ</string>
     <string name="swipe_brightness">ปัดเพื่อปรับความสว่าง</string>
     <string name="swipe_volume">ปัดเพื่อปรับระดับเสียง</string>
+    <string name="swipe_speed">ปัดเพื่อปรับความเร็วในการเล่น</string>
+    <string name="swipe_speed_summary">ปัดขึ้นหรือลงตรงกลางหน้าจอ</string>
+    <string name="swipe_seek">ปัดด้านข้างเพื่อกรอ</string>
+    <string name="swipe_next_previous">ปัดไปวิดีโอถัดไปหรือก่อนหน้า</string>
+    <string name="swipe_next_previous_summary">ปัดซ้ายหรือขวาบนเพลเยอร์ ในโหมดเต็มหน้าจอใช้ได้เมื่อปิดการปัดเพื่อกรอ</string>
+    <string name="swipe_volume_boost">เพิ่มระดับเสียง (%)</string>
+    <string name="swipe_volume_boost_summary">วิดีโอจะดังขึ้นเท่าใดเมื่อปัดเกินระดับเสียงสูงสุด หรือ 0 เพื่อไม่เพิ่ม</string>
     <string name="swipe_press_to_engage">กดก่อนปัด</string>
     <string name="swipe_haptic_feedback">การสั่นตอบสนองเมื่อปัด</string>
     <string name="swipe_save_and_restore_brightness">คืนค่าความสว่างเมื่อออกจากโหมดเต็มหน้าจอ</string>
@@ -99,6 +117,8 @@
     <string name="alt_thumbnail_search">ภาพขนาดย่อในการค้นหา</string>
     <string name="alt_thumbnail_dearrow_api_url_summary">เซิร์ฟเวอร์ DeArrow ซึ่งจะเห็นวิดีโอในฟีดของคุณ</string>
     <string name="alt_thumbnail_dearrow_connection_toast">แสดงข้อผิดพลาดการเชื่อมต่อ DeArrow</string>
+    <string name="dearrow_titles">ชื่อจาก DeArrow</string>
+    <string name="dearrow_titles_summary">การ์ดในฟีดแสดงชื่อที่ชุมชน DeArrow โหวต หากมีชื่อที่เชื่อถือได้</string>
     <string name="alt_thumbnail_stills_fast">ภาพนิ่งจากวิดีโอแบบเร็ว</string>
     <string name="alt_thumbnail_stills_fast_summary">โหลดภาพนิ่งคุณภาพต่ำกว่าโดยไม่ตรวจสอบก่อน หากไม่มีภาพนิ่ง ระบบจะแสดงภาพขนาดย่อต้นฉบับหลังโหลดใหม่</string>
     <string name="alt_thumbnail_stills_time">ตำแหน่งภาพนิ่งจากวิดีโอ</string>
@@ -109,6 +129,8 @@
     <string name="pause_on_audio_interrupt">หยุดชั่วคราวเมื่อเสียงถูกขัดจังหวะ</string>
     <string name="pause_on_audio_interrupt_summary">หยุดชั่วคราวแทนการลดเสียงเมื่อแอปอื่นเล่นเสียง</string>
     <string name="open_links_externally">เปิดลิงก์ในเบราว์เซอร์</string>
+    <string name="use_android_share_menu">ใช้เมนูแชร์ของ Android</string>
+    <string name="use_android_share_menu_summary">ปุ่มแชร์จะเปิดเมนูแชร์ของโทรศัพท์แทนเมนูของ YouTube</string>
     <string name="bypass_url_redirects">ข้ามการเปลี่ยนเส้นทางลิงก์</string>
     <string name="bypass_url_redirects_summary">เปิดลิงก์โดยตรงแทนการผ่านการเปลี่ยนเส้นทางของ YouTube ซึ่งบันทึกการคลิก</string>
     <string name="remove_viewer_discretion_dialog">ข้ามกล่องโต้ตอบให้ผู้ชมใช้วิจารณญาณ</string>
@@ -121,6 +143,11 @@
     <string name="change_start_page_always_summary">เปิดหน้าเริ่มต้นทุกครั้งที่หน้าแรกโหลด ไม่ใช่แค่ตอนเปิดแอป</string>
     <string name="change_form_factor">ประเภทอุปกรณ์</string>
     <string name="change_form_factor_summary">ประเภทอุปกรณ์ที่ YouTube ใช้แสดงเลย์เอาต์</string>
+    <string name="disable_layout_experiments">ปิดการทดลองเลย์เอาต์</string>
+    <string name="disable_quic">ปิด QUIC</string>
+    <string name="ungroup_notifications">เลิกจัดกลุ่มการแจ้งเตือน</string>
+    <string name="ungroup_notifications_summary">การแจ้งเตือนแต่ละรายการแสดงแยกกันแทนที่จะอยู่ในกลุ่มเดียวของ YouTube</string>
+    <string name="disable_quic_summary">เชื่อมต่อผ่าน HTTPS แทน สำหรับเครือข่ายที่ทำให้ QUIC ช้าหรือบล็อก QUIC</string>
     <string name="spoof_app_version">ปลอมเวอร์ชันแอป</string>
     <string name="spoof_app_version_summary">รายงานเวอร์ชันแอปที่เก่ากว่า ซึ่งนำเลย์เอาต์แบบเก่าบางส่วนกลับมา</string>
     <string name="spoof_app_version_target">เวอร์ชันที่ปลอม</string>
@@ -178,6 +205,8 @@
     <string name="hide_community_posts">ซ่อนโพสต์ในชุมชน</string>
     <string name="remove_feed_scroll_speed_limit">นำขีดจำกัดความเร็วการเลื่อนฟีดออก</string>
     <string name="remove_feed_scroll_speed_limit_summary">ให้ฟีดเลื่อนได้เร็วเท่ารายการอื่นๆ ในโทรศัพท์</string>
+    <string name="stop_automatic_feed_refresh">หยุดรีเฟรชฟีดอัตโนมัติ</string>
+    <string name="stop_automatic_feed_refresh_summary">ฟีดคงสิ่งที่แสดงไว้จนกว่าคุณจะดึงเพื่อรีเฟรช แม้แอปจะเคยอยู่เบื้องหลัง</string>
     <string name="hide_compact_banner">ซ่อนแบนเนอร์แบบกะทัดรัด</string>
     <string name="hide_compact_banner_summary">ซ่อนแบนเนอร์โปรโมตขนาดเล็ก</string>
     <string name="hide_get_premium_button">ซ่อนปุ่ม \"รับ Premium\"</string>
@@ -281,6 +310,14 @@
     <string name="hide_keyword_content_subscriptions_summary">ซ่อนวิดีโอในการติดตามที่ตรงกับวลีด้านล่าง</string>
     <string name="hide_keyword_content_search">กรองคีย์เวิร์ดในการค้นหา</string>
     <string name="hide_keyword_content_search_summary">ซ่อนผลการค้นหาที่ตรงกับวลีด้านล่าง</string>
+    <string name="hide_keyword_content_comments">กรองคีย์เวิร์ดในความคิดเห็น</string>
+    <string name="hide_keyword_content_comments_summary">ซ่อนเธรดความคิดเห็นที่ตรงกับวลีด้านล่าง</string>
+    <string name="hide_keyword_content_posts">กรองคีย์เวิร์ดในโพสต์</string>
+    <string name="hide_keyword_content_posts_summary">ซ่อนโพสต์ที่ตรงกับวลีด้านล่าง</string>
+    <string name="hide_videos_shorter_than">ซ่อนวิดีโอที่สั้นกว่า (นาที)</string>
+    <string name="hide_videos_shorter_than_summary">ซ่อนวิดีโอในฟีดและการค้นหาที่สั้นกว่าความยาวนี้ หรือไม่ซ่อนเลยเมื่อเป็น 0</string>
+    <string name="hide_videos_longer_than">ซ่อนวิดีโอที่ยาวกว่า (นาที)</string>
+    <string name="hide_videos_longer_than_summary">ซ่อนวิดีโอในฟีดและการค้นหาที่ยาวกว่าความยาวนี้ หรือไม่ซ่อนเลยเมื่อเป็น 0 ไลฟ์สตรีมจะแสดงเสมอ</string>
     <string name="hide_keyword_content_phrases">วลีคีย์เวิร์ด</string>
     <string name="hide_keyword_content_phrases_summary">บรรทัดละหนึ่งวลี ใส่วลีในเครื่องหมายคำพูดเพื่อให้ตรงกับทั้งคำเท่านั้น</string>
     <string name="hide_shorts_ai_button">ซ่อนปุ่ม AI ของ Shorts</string>
@@ -375,6 +412,8 @@
     <string name="caption_language">ภาษาคำบรรยาย</string>
     <string name="caption_language_summary">เปิดคำบรรยายภาษานี้ในทุกวิดีโอ และแปลให้เมื่อวิดีโอไม่มีคำบรรยายภาษานี้</string>
     <string name="caption_language_off">ปิด</string>
+    <string name="second_caption_language">ภาษาคำบรรยายที่สอง</string>
+    <string name="second_caption_language_summary">แสดงคำบรรยายแต่ละบรรทัดอีกครั้งในภาษานี้ ในบรรทัดด้านล่าง</string>
     <string name="caption_language_app">ภาษาของแอป</string>
     <string name="disable_like_subscribe_glow">ปิดแสงเรืองของปุ่มชอบและติดตาม</string>
     <string name="hide_like_dislike_button">ซ่อนปุ่มชอบและไม่ชอบ</string>
@@ -382,6 +421,15 @@
     <string name="hide_remix_button">ซ่อนปุ่มรีมิกซ์</string>
     <string name="hide_save_button">ซ่อนปุ่มบันทึก</string>
     <string name="hide_share_button">ซ่อนปุ่มแชร์</string>
+    <string name="hide_clip_button">ซ่อนปุ่มคลิป</string>
+    <string name="hide_thanks_button">ซ่อนปุ่ม Thanks</string>
+    <string name="hide_shop_button">ซ่อนปุ่มร้านค้า</string>
+    <string name="hide_hype_button">ซ่อนปุ่ม Hype</string>
+    <string name="hide_promote_button">ซ่อนปุ่มโปรโมต</string>
+    <string name="hide_stop_ads_button">ซ่อนปุ่มหยุดโฆษณา</string>
+    <string name="hide_report_button">ซ่อนปุ่มรายงาน</string>
+    <string name="hide_more_actions_button">ซ่อนปุ่มการดำเนินการเพิ่มเติม</string>
+    <string name="hide_more_actions_button_summary">คลิป รายงาน และการดำเนินการอื่นที่ YouTube ย้ายไปไว้ในนั้นจะใช้งานไม่ได้</string>
     <string name="hide_ask_button">ซ่อนปุ่ม \"ถาม\"</string>
     <string name="hide_ask_button_summary">ซ่อนปุ่ม Gemini ใต้วิดีโอ</string>
     <string name="hide_info_cards">ซ่อนการ์ดข้อมูล</string>
@@ -429,6 +477,18 @@
     <string name="miniplayer_width_dip_summary">จำกัดตามขนาดที่หน้าจอของคุณรองรับ</string>
     <string name="compact_miniplayer">มินิเพลเยอร์แบบกะทัดรัด</string>
     <string name="compact_miniplayer_summary">แสดงวิดีโอที่ย่อเป็นแถบเหนือแถบนำทาง แตะหรือปัดขึ้นเพื่อเปิด ปัดลงเพื่อปิด</string>
+    <string name="long_press_to_select_text">กดค้างเพื่อเลือกข้อความ</string>
+    <string name="long_press_to_select_text_summary">กดค้างที่ชื่อ ความคิดเห็น คำอธิบาย หรือโพสต์เพื่อเลือกหรือคัดลอกข้อความ</string>
+    <string name="select_text_copied">คัดลอกข้อความแล้ว</string>
+    <string name="hide_status_bar">ซ่อนแถบสถานะ</string>
+    <string name="hide_status_bar_summary">ปัดลงจากขอบด้านบนเพื่อดูชั่วครู่</string>
+    <string name="app_animations">ภาพเคลื่อนไหวของแอป</string>
+    <string name="app_animations_summary">YouTube ลดหรือปิดภาพเคลื่อนไหวบางรายการได้</string>
+    <string name="app_animations_default">ค่าเริ่มต้น</string>
+    <string name="app_animations_on">เปิดเสมอ</string>
+    <string name="app_animations_off">ปิดเสมอ</string>
+    <string name="refresh_rate">อัตรารีเฟรช</string>
+    <string name="refresh_rate_summary">ใช้อัตราที่ใกล้ที่สุดที่หน้าจอของคุณรองรับ</string>
     <string name="gradient_loading_screen">หน้าจอโหลดแบบไล่สี</string>
     <string name="gradient_loading_screen_summary">แสดงสีไล่ระดับของ YouTube ขณะที่แอปโหลด</string>
     <string name="splash_screen_animation_style">ภาพเคลื่อนไหวของหน้าจอเริ่มต้น</string>
@@ -466,12 +526,28 @@
     <string name="download_shorts">ดาวน์โหลด Shorts</string>
     <string name="download_shorts_summary">เพิ่ม \"ดาวน์โหลด\" ในเมนูของ Shorts ในโปรแกรมเล่น ฟีด การค้นหา และช่อง</string>
     <string name="download_shorts_checking">กำลังตรวจสอบการดาวน์โหลด…</string>
+    <string name="save_post_images">บันทึกรูปภาพในโพสต์</string>
+    <string name="save_post_images_summary">เพิ่ม “บันทึกรูปภาพ” ในเมนู ⋮ ของโพสต์ที่มีรูปภาพ</string>
+    <string name="save_post_image">บันทึกรูปภาพ</string>
+    <string name="save_post_image_numbered">บันทึกรูปภาพ <xliff:g id="number">%1$d</xliff:g> จาก <xliff:g id="count">%2$d</xliff:g></string>
     <string name="download_format">รูปแบบการดาวน์โหลด</string>
     <string name="download_format_summary">MP4 เล่นได้ในแอปมากกว่า แต่สูงสุดแค่ 1080p</string>
     <string name="download_format_automatic">อัตโนมัติ</string>
     <string name="external_downloader_package_name">แพ็กเกจของตัวดาวน์โหลดภายนอก</string>
     <string name="external_downloader_package_name_summary">ชื่อแพ็กเกจของแอปดาวน์โหลด</string>
     <string name="disable_autoplay_in_playlists">ปิดการเล่นอัตโนมัติในเพลย์ลิสต์และคิว</string>
+    <string name="fullscreen_video_size">ขนาดวิดีโอเต็มหน้าจอ</string>
+    <string name="fullscreen_video_size_summary">เต็มจะตัดขอบออก ยืดจะทำให้ภาพผิดสัดส่วน</string>
+    <string name="fullscreen_video_zoom">ซูมเต็มหน้าจอ (%)</string>
+    <string name="fullscreen_video_zoom_summary">ซูมขยายวิดีโอมากเท่าใด ตั้งแต่ 100 ถึง 400</string>
+    <string name="fullscreen_video_position">ตำแหน่งวิดีโอเต็มหน้าจอ</string>
+    <string name="fullscreen_video_position_summary">ตำแหน่งของวิดีโอเมื่อไม่เต็มหน้าจอ หรือส่วนที่แสดงเมื่อถูกตัด</string>
+    <string name="exit_fullscreen_at_end">ออกจากโหมดเต็มหน้าจอเมื่อวิดีโอจบ</string>
+    <string name="disable_pinch_to_zoom">ปิดการบีบเพื่อซูม</string>
+    <string name="play_playlists_in_reverse">เล่นเพลย์ลิสต์ย้อนลำดับ</string>
+    <string name="play_playlists_in_reverse_summary">เล่นอัตโนมัติจากวิดีโอสุดท้ายของเพลย์ลิสต์ไปยังวิดีโอแรก</string>
+    <string name="disable_inactivity_pause">ปิดการหยุดชั่วคราวเมื่อไม่มีการใช้งาน</string>
+    <string name="disable_inactivity_pause_summary">เล่นต่อแทนที่จะหยุดชั่วคราวเพื่อถามว่าคุณยังดูอยู่หรือไม่</string>
     <string name="loop_video">เล่นวิดีโอวนซ้ำ</string>
     <string name="loop_video_button">ปุ่มเล่นวิดีโอวนซ้ำ</string>
     <string name="video_quality_default">คุณภาพเริ่มต้นเมื่อใช้ Wi-Fi</string>
@@ -500,6 +576,10 @@
     <string name="remember_playback_speed">จดจำความเร็วในการเล่น</string>
     <string name="remember_playback_speed_summary">ใช้ความเร็วที่คุณเลือกล่าสุดกับวิดีโอถัดไป</string>
     <string name="playback_speed_dialog_button">ปุ่มความเร็วในการเล่น</string>
+    <string name="disable_stable_volume">ปิดระดับเสียงคงที่</string>
+    <string name="disable_stable_volume_summary">ปิดการบีบอัดที่ทำให้ช่วงเสียงเบาและเสียงดังฟังใกล้เคียงกัน</string>
+    <string name="play_loud_videos_at_full_volume">เล่นวิดีโอเสียงดังที่ระดับเสียงเต็ม</string>
+    <string name="play_loud_videos_at_full_volume_summary">วิดีโอบางรายการจะดังกว่าวิดีโออื่นมาก</string>
     <string name="remove_background_playback_restrictions">เล่นในเบื้องหลัง</string>
     <string name="remove_background_playback_restrictions_summary">ให้วิดีโอเล่นต่อเมื่อคุณออกจากแอป</string>
     <string name="allow_shorts_background_playback">อนุญาตให้เล่น Shorts ในเบื้องหลัง</string>
@@ -553,6 +633,7 @@
     <string name="section_codecs">ตัวแปลงรหัส</string>
     <string name="section_experiments">การทดลอง</string>
     <string name="section_player">โปรแกรมเล่น</string>
+    <string name="section_fullscreen">เต็มหน้าจอ</string>
     <string name="section_links">ลิงก์</string>
     <string name="section_privacy">ความเป็นส่วนตัว</string>
     <string name="section_device_dimensions">ขนาดอุปกรณ์</string>
@@ -580,6 +661,9 @@
     <string name="section_sponsorblock_colors">สีของ SponsorBlock</string>
     <string name="section_alternative_thumbnails">ภาพขนาดย่อทางเลือก</string>
     <string name="section_app_version">เวอร์ชันแอป</string>
+    <string name="section_layout">เลย์เอาต์</string>
+    <string name="section_network">เครือข่าย</string>
+    <string name="section_notifications">การแจ้งเตือน</string>
     <string name="section_ads">โฆษณา</string>
     <string name="section_settings_menu">เมนูการตั้งค่า</string>
     <string name="section_shorts">Shorts</string>
@@ -592,6 +676,7 @@
     <string name="live_rings_open_channel">วงไลฟ์เปิดช่อง</string>
     <string name="live_rings_open_channel_summary">การแตะวงไลฟ์จะเปิดช่องแทนไลฟ์สตรีม</string>
     <string name="section_keyword_filter">ตัวกรองคีย์เวิร์ด</string>
+    <string name="section_video_length">ความยาววิดีโอ</string>
     <string name="section_custom_filter">ตัวกรองที่กำหนดเอง</string>
     <string name="section_player_overlay">โอเวอร์เลย์ของโปรแกรมเล่น</string>
     <string name="section_end_screen">หน้าจอตอนจบ</string>
@@ -688,6 +773,8 @@
     <string name="swipe_overlay_brightness">ความสว่าง</string>
     <string name="swipe_overlay_volume">ระดับเสียง</string>
     <string name="swipe_overlay_auto">อัตโนมัติ</string>
+    <string name="swipe_overlay_speed">ความเร็ว</string>
+    <string name="swipe_overlay_speed_value"><xliff:g id="speed">%1$s</xliff:g>x</string>
     <string name="swipe_overlay_percentage"><xliff:g id="percentage">%1$d</xliff:g>%%</string>
     <string name="alternative_thumbnails_invalid_api_url">URL ของ DeArrow API ไม่ถูกต้อง กำลังใช้ค่าเริ่มต้น</string>
     <string name="alternative_thumbnails_http_error">DeArrow ตอบกลับ HTTP <xliff:g id="status">%1$d</xliff:g></string>

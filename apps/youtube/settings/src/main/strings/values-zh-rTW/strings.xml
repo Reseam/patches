@@ -24,11 +24,19 @@
     <string name="change_start_page_vlll">喜歡的影片</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">搜尋</string>
     <string name="change_start_page_com_google_android_youtube_action_open_shorts">Shorts</string>
+    <string name="fullscreen_video_size_fit">符合</string>
+    <string name="fullscreen_video_size_fill">填滿</string>
+    <string name="fullscreen_video_size_stretch">延展</string>
+    <string name="fullscreen_video_size_zoom">縮放</string>
+    <string name="fullscreen_video_position_center">置中</string>
+    <string name="fullscreen_video_position_top">頂端</string>
+    <string name="fullscreen_video_position_bottom">底部</string>
     <string name="change_form_factor_default">預設</string>
     <string name="change_form_factor_0">不明</string>
     <string name="change_form_factor_1">手機</string>
     <string name="change_form_factor_2">平板電腦</string>
     <string name="change_form_factor_4">手錶</string>
+    <string name="refresh_rate_default">預設</string>
     <string name="spoof_app_version_target_20_13_41">20.13.41：恢復完整的影片操作列</string>
     <string name="spoof_app_version_target_20_05_46">20.05.46：恢復轉錄稿</string>
     <string name="splash_screen_animation_style_0">關閉</string>
@@ -77,9 +85,19 @@
     <string name="ryd_dislike_percentage">顯示不喜歡的百分比</string>
     <string name="ryd_compact_layout">精簡顯示喜歡和不喜歡數</string>
     <string name="ryd_estimated_like">估算隱藏的喜歡數</string>
+    <string name="ryd_feed_likes">動態中的喜歡人數</string>
+    <string name="ryd_feed_likes_summary">動態卡片會顯示影片的喜歡人數，以及喜歡在所有評價中的比例。</string>
+    <string name="ryd_feed_likes_text"><xliff:g id="likes">%1$s</xliff:g> (<xliff:g id="ratio">%2$s</xliff:g>)</string>
     <string name="ryd_toast_on_connection_error">顯示不喜歡數服務的連線錯誤</string>
     <string name="swipe_brightness">滑動調整亮度</string>
     <string name="swipe_volume">滑動調整音量</string>
+    <string name="swipe_speed">滑動調整播放速度</string>
+    <string name="swipe_speed_summary">在螢幕中間上下滑動。</string>
+    <string name="swipe_seek">左右滑動調整進度</string>
+    <string name="swipe_next_previous">滑動切換下一部或上一部影片</string>
+    <string name="swipe_next_previous_summary">在播放器上左右滑動。全螢幕時，需關閉滑動調整進度才能使用。</string>
+    <string name="swipe_volume_boost">音量增強（%）</string>
+    <string name="swipe_volume_boost_summary">滑過最大音量後影片變大聲的程度，設為 0 則不增強。</string>
     <string name="swipe_press_to_engage">滑動前先按住</string>
     <string name="swipe_haptic_feedback">滑動觸覺回饋</string>
     <string name="swipe_save_and_restore_brightness">離開全螢幕後恢復亮度</string>
@@ -99,6 +117,8 @@
     <string name="alt_thumbnail_search">搜尋縮圖</string>
     <string name="alt_thumbnail_dearrow_api_url_summary">DeArrow 伺服器，它看得到你動態中的影片。</string>
     <string name="alt_thumbnail_dearrow_connection_toast">顯示 DeArrow 連線錯誤</string>
+    <string name="dearrow_titles">DeArrow 標題</string>
+    <string name="dearrow_titles_summary">如有可信的標題，動態卡片會顯示 DeArrow 社群投票選出的標題。</string>
     <string name="alt_thumbnail_stills_fast">快速影片靜止畫面</string>
     <string name="alt_thumbnail_stills_fast_summary">載入畫質較低的靜止畫面，不事先檢查。缺少的靜止畫面會在重新載入後顯示原始縮圖。</string>
     <string name="alt_thumbnail_stills_time">影片靜止畫面位置</string>
@@ -109,6 +129,8 @@
     <string name="pause_on_audio_interrupt">音訊中斷時暫停</string>
     <string name="pause_on_audio_interrupt_summary">其他應用程式播放聲音時暫停，而不是降低音量。</string>
     <string name="open_links_externally">在瀏覽器中開啟連結</string>
+    <string name="use_android_share_menu">使用 Android 分享選單</string>
+    <string name="use_android_share_menu_summary">分享按鈕會開啟手機的分享選單，而不是 YouTube 的選單。</string>
     <string name="bypass_url_redirects">略過連結重新導向</string>
     <string name="bypass_url_redirects_summary">直接開啟連結，而不經過會記錄點擊的 YouTube 重新導向。</string>
     <string name="remove_viewer_discretion_dialog">略過觀眾自行斟酌對話方塊</string>
@@ -121,6 +143,11 @@
     <string name="change_start_page_always_summary">每次載入首頁時都開啟起始頁面，而不只是啟動時。</string>
     <string name="change_form_factor">裝置類型</string>
     <string name="change_form_factor_summary">YouTube 依此提供版面配置的裝置類型。</string>
+    <string name="disable_layout_experiments">停用版面配置實驗</string>
+    <string name="disable_quic">停用 QUIC</string>
+    <string name="ungroup_notifications">取消通知分組</string>
+    <string name="ungroup_notifications_summary">每則通知分別顯示，而不是歸入同一個 YouTube 群組。</string>
+    <string name="disable_quic_summary">改用 HTTPS 連線，適用於會拖慢或封鎖 QUIC 的網路。</string>
     <string name="spoof_app_version">偽裝應用程式版本</string>
     <string name="spoof_app_version_summary">回報較舊的應用程式版本，以恢復一些舊版版面配置。</string>
     <string name="spoof_app_version_target">偽裝的版本</string>
@@ -178,6 +205,8 @@
     <string name="hide_community_posts">隱藏社群貼文</string>
     <string name="remove_feed_scroll_speed_limit">移除動態捲動速度限制</string>
     <string name="remove_feed_scroll_speed_limit_summary">讓動態可以像手機上的其他清單一樣快速捲動。</string>
+    <string name="stop_automatic_feed_refresh">停止動態自動重新整理</string>
+    <string name="stop_automatic_feed_refresh_summary">即使應用程式曾在背景執行，動態也會保留顯示的內容，直到你下拉重新整理。</string>
     <string name="hide_compact_banner">隱藏精簡橫幅</string>
     <string name="hide_compact_banner_summary">隱藏小型宣傳橫幅。</string>
     <string name="hide_get_premium_button">隱藏「取得 Premium」按鈕</string>
@@ -281,6 +310,14 @@
     <string name="hide_keyword_content_subscriptions_summary">隱藏訂閱內容中與下方詞組相符的影片。</string>
     <string name="hide_keyword_content_search">在搜尋中依關鍵字篩選</string>
     <string name="hide_keyword_content_search_summary">隱藏與下方詞組相符的搜尋結果。</string>
+    <string name="hide_keyword_content_comments">篩選留言中的關鍵字</string>
+    <string name="hide_keyword_content_comments_summary">隱藏符合下方詞組的留言串。</string>
+    <string name="hide_keyword_content_posts">篩選貼文中的關鍵字</string>
+    <string name="hide_keyword_content_posts_summary">隱藏符合下方詞組的貼文。</string>
+    <string name="hide_videos_shorter_than">隱藏短於此長度的影片（分鐘）</string>
+    <string name="hide_videos_shorter_than_summary">隱藏動態和搜尋中短於此長度的影片，設為 0 則不隱藏。</string>
+    <string name="hide_videos_longer_than">隱藏長於此長度的影片（分鐘）</string>
+    <string name="hide_videos_longer_than_summary">隱藏動態和搜尋中長於此長度的影片，設為 0 則不隱藏。直播一律顯示。</string>
     <string name="hide_keyword_content_phrases">關鍵字詞組</string>
     <string name="hide_keyword_content_phrases_summary">每行一個詞組。將詞組放在引號中則只比對完整的字詞。</string>
     <string name="hide_shorts_ai_button">隱藏 Shorts AI 按鈕</string>
@@ -375,6 +412,8 @@
     <string name="caption_language">字幕語言</string>
     <string name="caption_language_summary">為每部影片開啟這個語言的字幕，影片沒有這個語言的字幕時自動翻譯。</string>
     <string name="caption_language_off">關閉</string>
+    <string name="second_caption_language">第二字幕語言</string>
+    <string name="second_caption_language_summary">在下方一行以此語言再次顯示每則字幕。</string>
     <string name="caption_language_app">應用程式語言</string>
     <string name="disable_like_subscribe_glow">停用喜歡和訂閱光暈</string>
     <string name="hide_like_dislike_button">隱藏喜歡和不喜歡按鈕</string>
@@ -382,6 +421,15 @@
     <string name="hide_remix_button">隱藏重混按鈕</string>
     <string name="hide_save_button">隱藏儲存按鈕</string>
     <string name="hide_share_button">隱藏分享按鈕</string>
+    <string name="hide_clip_button">隱藏「剪輯片段」按鈕</string>
+    <string name="hide_thanks_button">隱藏「感謝」按鈕</string>
+    <string name="hide_shop_button">隱藏「商店」按鈕</string>
+    <string name="hide_hype_button">隱藏「Hype」按鈕</string>
+    <string name="hide_promote_button">隱藏「宣傳」按鈕</string>
+    <string name="hide_stop_ads_button">隱藏「停止廣告」按鈕</string>
+    <string name="hide_report_button">隱藏「檢舉」按鈕</string>
+    <string name="hide_more_actions_button">隱藏「更多動作」按鈕</string>
+    <string name="hide_more_actions_button_summary">剪輯片段、檢舉，以及 YouTube 移入其中的其他動作將無法使用。</string>
     <string name="hide_ask_button">隱藏「提問」按鈕</string>
     <string name="hide_ask_button_summary">隱藏影片下方的 Gemini 按鈕。</string>
     <string name="hide_info_cards">隱藏資訊卡</string>
@@ -429,6 +477,18 @@
     <string name="miniplayer_width_dip_summary">受限於螢幕能容納的大小。</string>
     <string name="compact_miniplayer">精簡迷你播放器</string>
     <string name="compact_miniplayer_summary">將最小化的影片以橫條顯示在導覽列上方。輕觸或向上滑動可開啟，向下滑動可關閉。</string>
+    <string name="long_press_to_select_text">長按選取文字</string>
+    <string name="long_press_to_select_text_summary">長按標題、留言、說明或貼文即可選取或複製其文字。</string>
+    <string name="select_text_copied">已複製文字</string>
+    <string name="hide_status_bar">隱藏狀態列</string>
+    <string name="hide_status_bar_summary">從頂端邊緣向下滑動即可暫時查看。</string>
+    <string name="app_animations">應用程式動畫</string>
+    <string name="app_animations_summary">YouTube 可以減少或關閉部分動畫。</string>
+    <string name="app_animations_default">預設</string>
+    <string name="app_animations_on">一律開啟</string>
+    <string name="app_animations_off">一律關閉</string>
+    <string name="refresh_rate">螢幕更新率</string>
+    <string name="refresh_rate_summary">使用螢幕支援的最接近更新率。</string>
     <string name="gradient_loading_screen">漸層載入畫面</string>
     <string name="gradient_loading_screen_summary">應用程式載入時顯示 YouTube 的漸層效果。</string>
     <string name="splash_screen_animation_style">啟動畫面動畫</string>
@@ -466,12 +526,28 @@
     <string name="download_shorts">下載 Shorts</string>
     <string name="download_shorts_summary">在播放器、動態、搜尋和頻道中，於 Shorts 的選單新增「下載」。</string>
     <string name="download_shorts_checking">正在檢查下載…</string>
+    <string name="save_post_images">儲存貼文圖片</string>
+    <string name="save_post_images_summary">在含圖片的貼文的 ⋮ 選單中加入「儲存圖片」。</string>
+    <string name="save_post_image">儲存圖片</string>
+    <string name="save_post_image_numbered">儲存圖片（<xliff:g id="number">%1$d</xliff:g>/<xliff:g id="count">%2$d</xliff:g>）</string>
     <string name="download_format">下載格式</string>
     <string name="download_format_summary">MP4 可在更多應用程式中播放，但最高只到 1080p。</string>
     <string name="download_format_automatic">自動</string>
     <string name="external_downloader_package_name">外部下載工具套件</string>
     <string name="external_downloader_package_name_summary">下載工具應用程式的套件名稱。</string>
     <string name="disable_autoplay_in_playlists">停用播放清單和佇列中的自動播放</string>
+    <string name="fullscreen_video_size">全螢幕影片大小</string>
+    <string name="fullscreen_video_size_summary">填滿會裁掉邊緣，延展會讓畫面變形。</string>
+    <string name="fullscreen_video_zoom">全螢幕縮放（%）</string>
+    <string name="fullscreen_video_zoom_summary">「縮放」放大影片的程度，範圍 100 到 400。</string>
+    <string name="fullscreen_video_position">全螢幕影片位置</string>
+    <string name="fullscreen_video_position_summary">影片未填滿螢幕時的位置，或被裁切時顯示的部分。</string>
+    <string name="exit_fullscreen_at_end">影片結束時結束全螢幕</string>
+    <string name="disable_pinch_to_zoom">停用雙指縮放</string>
+    <string name="play_playlists_in_reverse">反向播放播放清單</string>
+    <string name="play_playlists_in_reverse_summary">自動播放會從播放清單的最後一部影片播到第一部。</string>
+    <string name="disable_inactivity_pause">停用閒置暫停</string>
+    <string name="disable_inactivity_pause_summary">繼續播放，而不是暫停並詢問你是否還在觀看。</string>
     <string name="loop_video">重複播放影片</string>
     <string name="loop_video_button">重複播放影片按鈕</string>
     <string name="video_quality_default">Wi-Fi 的預設畫質</string>
@@ -500,6 +576,10 @@
     <string name="remember_playback_speed">記住播放速度</string>
     <string name="remember_playback_speed_summary">之後的影片使用你上次選擇的速度。</string>
     <string name="playback_speed_dialog_button">播放速度按鈕</string>
+    <string name="disable_stable_volume">停用穩定音量</string>
+    <string name="disable_stable_volume_summary">關閉讓小聲和大聲段落聽起來相近的壓縮。</string>
+    <string name="play_loud_videos_at_full_volume">以最大音量播放大聲影片</string>
+    <string name="play_loud_videos_at_full_volume_summary">這樣部分影片會比其他影片大聲許多。</string>
     <string name="remove_background_playback_restrictions">背景播放</string>
     <string name="remove_background_playback_restrictions_summary">離開應用程式時讓影片繼續播放。</string>
     <string name="allow_shorts_background_playback">允許 Shorts 背景播放</string>
@@ -553,6 +633,7 @@
     <string name="section_codecs">轉碼器</string>
     <string name="section_experiments">實驗</string>
     <string name="section_player">播放器</string>
+    <string name="section_fullscreen">全螢幕</string>
     <string name="section_links">連結</string>
     <string name="section_privacy">隱私權</string>
     <string name="section_device_dimensions">裝置尺寸</string>
@@ -580,6 +661,9 @@
     <string name="section_sponsorblock_colors">SponsorBlock 顏色</string>
     <string name="section_alternative_thumbnails">替代縮圖</string>
     <string name="section_app_version">應用程式版本</string>
+    <string name="section_layout">版面配置</string>
+    <string name="section_network">網路</string>
+    <string name="section_notifications">通知</string>
     <string name="section_ads">廣告</string>
     <string name="section_settings_menu">設定選單</string>
     <string name="section_shorts">Shorts</string>
@@ -592,6 +676,7 @@
     <string name="live_rings_open_channel">直播光環開啟頻道</string>
     <string name="live_rings_open_channel_summary">輕觸直播光環時開啟頻道，而不是直播。</string>
     <string name="section_keyword_filter">關鍵字篩選器</string>
+    <string name="section_video_length">影片長度</string>
     <string name="section_custom_filter">自訂篩選器</string>
     <string name="section_player_overlay">播放器疊加層</string>
     <string name="section_end_screen">片尾畫面</string>
@@ -688,6 +773,8 @@
     <string name="swipe_overlay_brightness">亮度</string>
     <string name="swipe_overlay_volume">音量</string>
     <string name="swipe_overlay_auto">自動</string>
+    <string name="swipe_overlay_speed">速度</string>
+    <string name="swipe_overlay_speed_value"><xliff:g id="speed">%1$s</xliff:g>x</string>
     <string name="swipe_overlay_percentage"><xliff:g id="percentage">%1$d</xliff:g>%%</string>
     <string name="alternative_thumbnails_invalid_api_url">DeArrow API 網址無效。正在使用預設網址。</string>
     <string name="alternative_thumbnails_http_error">DeArrow 傳回了 HTTP <xliff:g id="status">%1$d</xliff:g></string>

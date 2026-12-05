@@ -24,11 +24,19 @@
     <string name="change_start_page_vlll">좋아요 표시한 동영상</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">검색</string>
     <string name="change_start_page_com_google_android_youtube_action_open_shorts">Shorts</string>
+    <string name="fullscreen_video_size_fit">맞춤</string>
+    <string name="fullscreen_video_size_fill">채우기</string>
+    <string name="fullscreen_video_size_stretch">늘이기</string>
+    <string name="fullscreen_video_size_zoom">확대</string>
+    <string name="fullscreen_video_position_center">가운데</string>
+    <string name="fullscreen_video_position_top">위</string>
+    <string name="fullscreen_video_position_bottom">아래</string>
     <string name="change_form_factor_default">기본값</string>
     <string name="change_form_factor_0">알 수 없음</string>
     <string name="change_form_factor_1">휴대전화</string>
     <string name="change_form_factor_2">태블릿</string>
     <string name="change_form_factor_4">시계</string>
+    <string name="refresh_rate_default">기본값</string>
     <string name="spoof_app_version_target_20_13_41">20.13.41: 전체 동영상 작업 바를 되돌립니다</string>
     <string name="spoof_app_version_target_20_05_46">20.05.46: 스크립트를 되돌립니다</string>
     <string name="splash_screen_animation_style_0">사용 안 함</string>
@@ -77,9 +85,19 @@
     <string name="ryd_dislike_percentage">싫어요 비율 표시</string>
     <string name="ryd_compact_layout">좋아요 및 싫어요 수 간단히 표시</string>
     <string name="ryd_estimated_like">숨겨진 좋아요 수 추정</string>
+    <string name="ryd_feed_likes">피드의 좋아요</string>
+    <string name="ryd_feed_likes_summary">피드 카드에 동영상의 좋아요 수와 전체 평가 중 좋아요 비율을 표시합니다.</string>
+    <string name="ryd_feed_likes_text"><xliff:g id="likes">%1$s</xliff:g> (<xliff:g id="ratio">%2$s</xliff:g>)</string>
     <string name="ryd_toast_on_connection_error">싫어요 서비스 연결 오류 표시</string>
     <string name="swipe_brightness">스와이프로 밝기 조절</string>
     <string name="swipe_volume">스와이프로 볼륨 조절</string>
+    <string name="swipe_speed">스와이프로 재생 속도 조절</string>
+    <string name="swipe_speed_summary">화면 가운데에서 위아래로 스와이프하세요.</string>
+    <string name="swipe_seek">옆으로 스와이프해 탐색</string>
+    <string name="swipe_next_previous">스와이프로 다음 또는 이전 동영상</string>
+    <string name="swipe_next_previous_summary">플레이어에서 왼쪽이나 오른쪽으로 스와이프하세요. 전체 화면에서는 스와이프 탐색이 꺼져 있을 때 작동합니다.</string>
+    <string name="swipe_volume_boost">볼륨 증폭(%)</string>
+    <string name="swipe_volume_boost_summary">최대 볼륨을 넘어 스와이프할 때 동영상이 얼마나 더 커지는지이며, 0이면 증폭하지 않습니다.</string>
     <string name="swipe_press_to_engage">스와이프 전에 누르기</string>
     <string name="swipe_haptic_feedback">스와이프 햅틱 반응</string>
     <string name="swipe_save_and_restore_brightness">전체 화면 밖에서 밝기 복원</string>
@@ -99,6 +117,8 @@
     <string name="alt_thumbnail_search">검색 썸네일</string>
     <string name="alt_thumbnail_dearrow_api_url_summary">DeArrow 서버로, 내 피드의 동영상을 볼 수 있습니다.</string>
     <string name="alt_thumbnail_dearrow_connection_toast">DeArrow 연결 오류 표시</string>
+    <string name="dearrow_titles">DeArrow 제목</string>
+    <string name="dearrow_titles_summary">신뢰할 수 있는 제목이 있으면 피드 카드에 DeArrow 커뮤니티가 투표한 제목을 표시합니다.</string>
     <string name="alt_thumbnail_stills_fast">빠른 동영상 정지 화면</string>
     <string name="alt_thumbnail_stills_fast_summary">미리 확인하지 않고 낮은 화질의 정지 화면을 불러옵니다. 정지 화면이 없으면 새로고침 후 원래 썸네일이 표시됩니다.</string>
     <string name="alt_thumbnail_stills_time">동영상 정지 화면 위치</string>
@@ -109,6 +129,8 @@
     <string name="pause_on_audio_interrupt">오디오 중단 시 일시중지</string>
     <string name="pause_on_audio_interrupt_summary">다른 앱이 소리를 재생하면 볼륨을 낮추지 않고 일시중지합니다.</string>
     <string name="open_links_externally">브라우저에서 링크 열기</string>
+    <string name="use_android_share_menu">Android 공유 메뉴 사용</string>
+    <string name="use_android_share_menu_summary">공유 버튼이 YouTube 메뉴 대신 휴대전화의 공유 메뉴를 엽니다.</string>
     <string name="bypass_url_redirects">링크 리디렉션 우회</string>
     <string name="bypass_url_redirects_summary">클릭을 기록하는 YouTube 리디렉션을 거치지 않고 링크를 바로 엽니다.</string>
     <string name="remove_viewer_discretion_dialog">시청자 판단 대화상자 건너뛰기</string>
@@ -121,6 +143,11 @@
     <string name="change_start_page_always_summary">시작할 때뿐 아니라 홈이 로드될 때마다 시작 페이지를 엽니다.</string>
     <string name="change_form_factor">기기 유형</string>
     <string name="change_form_factor_summary">YouTube가 레이아웃을 제공할 기기 유형입니다.</string>
+    <string name="disable_layout_experiments">레이아웃 실험 사용 중지</string>
+    <string name="disable_quic">QUIC 사용 중지</string>
+    <string name="ungroup_notifications">알림 그룹 해제</string>
+    <string name="ungroup_notifications_summary">각 알림이 하나의 YouTube 그룹이 아니라 따로 표시됩니다.</string>
+    <string name="disable_quic_summary">QUIC를 느리게 하거나 차단하는 네트워크를 위해 대신 HTTPS로 연결합니다.</string>
     <string name="spoof_app_version">앱 버전 위장</string>
     <string name="spoof_app_version_summary">이전 앱 버전을 보고해 일부 이전 레이아웃을 되돌립니다.</string>
     <string name="spoof_app_version_target">위장할 버전</string>
@@ -178,6 +205,8 @@
     <string name="hide_community_posts">커뮤니티 게시물 숨기기</string>
     <string name="remove_feed_scroll_speed_limit">피드 스크롤 속도 제한 해제</string>
     <string name="remove_feed_scroll_speed_limit_summary">피드를 휴대전화의 다른 목록만큼 빠르게 스크롤할 수 있게 합니다.</string>
+    <string name="stop_automatic_feed_refresh">피드 자동 새로고침 중지</string>
+    <string name="stop_automatic_feed_refresh_summary">앱이 백그라운드에 있었더라도, 당겨서 새로고침할 때까지 피드가 표시 내용을 유지합니다.</string>
     <string name="hide_compact_banner">컴팩트 배너 숨기기</string>
     <string name="hide_compact_banner_summary">작은 홍보 배너를 숨깁니다.</string>
     <string name="hide_get_premium_button">Premium 가입 버튼 숨기기</string>
@@ -281,6 +310,14 @@
     <string name="hide_keyword_content_subscriptions_summary">아래 문구와 일치하는 구독 동영상을 숨깁니다.</string>
     <string name="hide_keyword_content_search">검색에서 키워드 필터링</string>
     <string name="hide_keyword_content_search_summary">아래 문구와 일치하는 검색 결과를 숨깁니다.</string>
+    <string name="hide_keyword_content_comments">댓글의 키워드 필터링</string>
+    <string name="hide_keyword_content_comments_summary">아래 문구와 일치하는 댓글 스레드를 숨깁니다.</string>
+    <string name="hide_keyword_content_posts">게시물의 키워드 필터링</string>
+    <string name="hide_keyword_content_posts_summary">아래 문구와 일치하는 게시물을 숨깁니다.</string>
+    <string name="hide_videos_shorter_than">다음보다 짧은 동영상 숨기기(분)</string>
+    <string name="hide_videos_shorter_than_summary">이 길이보다 짧은 피드 및 검색 동영상을 숨기며, 0이면 숨기지 않습니다.</string>
+    <string name="hide_videos_longer_than">다음보다 긴 동영상 숨기기(분)</string>
+    <string name="hide_videos_longer_than_summary">이 길이보다 긴 피드 및 검색 동영상을 숨기며, 0이면 숨기지 않습니다. 실시간 스트림은 항상 표시됩니다.</string>
     <string name="hide_keyword_content_phrases">키워드 문구</string>
     <string name="hide_keyword_content_phrases_summary">한 줄에 문구 하나씩 입력합니다. 따옴표로 묶으면 단어 전체가 일치할 때만 숨깁니다.</string>
     <string name="hide_shorts_ai_button">Shorts AI 버튼 숨기기</string>
@@ -375,6 +412,8 @@
     <string name="caption_language">자막 언어</string>
     <string name="caption_language_summary">모든 동영상에서 이 언어로 자막을 켜고, 이 언어 자막이 없는 동영상은 번역합니다.</string>
     <string name="caption_language_off">사용 안함</string>
+    <string name="second_caption_language">두 번째 자막 언어</string>
+    <string name="second_caption_language_summary">각 자막을 이 언어로 한 번 더, 아래 줄에 표시합니다.</string>
     <string name="caption_language_app">앱 언어</string>
     <string name="disable_like_subscribe_glow">좋아요 및 구독 빛 효과 사용 중지</string>
     <string name="hide_like_dislike_button">좋아요 및 싫어요 버튼 숨기기</string>
@@ -382,6 +421,15 @@
     <string name="hide_remix_button">리믹스 버튼 숨기기</string>
     <string name="hide_save_button">저장 버튼 숨기기</string>
     <string name="hide_share_button">공유 버튼 숨기기</string>
+    <string name="hide_clip_button">클립 버튼 숨기기</string>
+    <string name="hide_thanks_button">Thanks 버튼 숨기기</string>
+    <string name="hide_shop_button">쇼핑 버튼 숨기기</string>
+    <string name="hide_hype_button">Hype 버튼 숨기기</string>
+    <string name="hide_promote_button">홍보 버튼 숨기기</string>
+    <string name="hide_stop_ads_button">광고 중지 버튼 숨기기</string>
+    <string name="hide_report_button">신고 버튼 숨기기</string>
+    <string name="hide_more_actions_button">추가 작업 버튼 숨기기</string>
+    <string name="hide_more_actions_button_summary">클립, 신고 등 YouTube가 그 안으로 옮긴 작업을 더 이상 사용할 수 없습니다.</string>
     <string name="hide_ask_button">질문하기 버튼 숨기기</string>
     <string name="hide_ask_button_summary">동영상 아래의 Gemini 버튼을 숨깁니다.</string>
     <string name="hide_info_cards">정보 카드 숨기기</string>
@@ -429,6 +477,18 @@
     <string name="miniplayer_width_dip_summary">화면에 맞는 크기로 제한됩니다.</string>
     <string name="compact_miniplayer">컴팩트 미니 플레이어</string>
     <string name="compact_miniplayer_summary">최소화한 동영상을 내비게이션 바 위의 막대로 표시합니다. 탭하거나 위로 스와이프하면 열리고, 아래로 스와이프하면 닫힙니다.</string>
+    <string name="long_press_to_select_text">길게 눌러 텍스트 선택</string>
+    <string name="long_press_to_select_text_summary">제목, 댓글, 설명 또는 게시물을 길게 눌러 텍스트를 선택하거나 복사하세요.</string>
+    <string name="select_text_copied">텍스트를 복사했습니다</string>
+    <string name="hide_status_bar">상태 표시줄 숨기기</string>
+    <string name="hide_status_bar_summary">위쪽 가장자리에서 아래로 스와이프하면 잠시 표시됩니다.</string>
+    <string name="app_animations">앱 애니메이션</string>
+    <string name="app_animations_summary">YouTube는 일부 애니메이션을 줄이거나 끌 수 있습니다.</string>
+    <string name="app_animations_default">기본값</string>
+    <string name="app_animations_on">항상 켜기</string>
+    <string name="app_animations_off">항상 끄기</string>
+    <string name="refresh_rate">화면 재생 빈도</string>
+    <string name="refresh_rate_summary">화면이 지원하는 가장 가까운 빈도를 사용합니다.</string>
     <string name="gradient_loading_screen">그라데이션 로딩 화면</string>
     <string name="gradient_loading_screen_summary">앱이 로드되는 동안 YouTube 그라데이션을 표시합니다.</string>
     <string name="splash_screen_animation_style">시작 화면 애니메이션</string>
@@ -466,12 +526,28 @@
     <string name="download_shorts">Shorts 다운로드</string>
     <string name="download_shorts_summary">플레이어, 피드, 검색, 채널에서 Shorts 메뉴에 \'다운로드\'를 추가합니다.</string>
     <string name="download_shorts_checking">다운로드 확인 중…</string>
+    <string name="save_post_images">게시물 이미지 저장</string>
+    <string name="save_post_images_summary">이미지가 있는 게시물의 ⋮ 메뉴에 이미지 저장을 추가합니다.</string>
+    <string name="save_post_image">이미지 저장</string>
+    <string name="save_post_image_numbered">이미지 저장(<xliff:g id="number">%1$d</xliff:g>/<xliff:g id="count">%2$d</xliff:g>)</string>
     <string name="download_format">다운로드 형식</string>
     <string name="download_format_summary">MP4는 더 많은 앱에서 재생되지만 1080p까지만 지원합니다.</string>
     <string name="download_format_automatic">자동</string>
     <string name="external_downloader_package_name">외부 다운로더 패키지</string>
     <string name="external_downloader_package_name_summary">다운로더 앱의 패키지 이름입니다.</string>
     <string name="disable_autoplay_in_playlists">재생목록 및 현재 재생목록 자동 재생 사용 중지</string>
+    <string name="fullscreen_video_size">전체 화면 동영상 크기</string>
+    <string name="fullscreen_video_size_summary">채우기는 가장자리를 자르고, 늘이기는 화면을 왜곡합니다.</string>
+    <string name="fullscreen_video_zoom">전체 화면 확대(%)</string>
+    <string name="fullscreen_video_zoom_summary">확대로 동영상을 얼마나 키울지이며, 100에서 400까지입니다.</string>
+    <string name="fullscreen_video_position">전체 화면 동영상 위치</string>
+    <string name="fullscreen_video_position_summary">동영상이 화면을 채우지 않을 때의 위치, 또는 잘릴 때 보이는 부분입니다.</string>
+    <string name="exit_fullscreen_at_end">동영상이 끝나면 전체 화면 종료</string>
+    <string name="disable_pinch_to_zoom">손가락으로 확대 사용 중지</string>
+    <string name="play_playlists_in_reverse">재생목록 역순 재생</string>
+    <string name="play_playlists_in_reverse_summary">자동재생이 재생목록의 마지막 동영상에서 첫 동영상으로 진행됩니다.</string>
+    <string name="disable_inactivity_pause">비활성 일시중지 사용 중지</string>
+    <string name="disable_inactivity_pause_summary">계속 시청 중인지 묻기 위해 일시중지하지 않고 재생을 계속합니다.</string>
     <string name="loop_video">동영상 반복</string>
     <string name="loop_video_button">동영상 반복 버튼</string>
     <string name="video_quality_default">Wi-Fi 기본 화질</string>
@@ -500,6 +576,10 @@
     <string name="remember_playback_speed">재생 속도 기억</string>
     <string name="remember_playback_speed_summary">이후 동영상에 마지막으로 선택한 속도를 사용합니다.</string>
     <string name="playback_speed_dialog_button">재생 속도 버튼</string>
+    <string name="disable_stable_volume">안정적인 볼륨 사용 중지</string>
+    <string name="disable_stable_volume_summary">작은 소리와 큰 소리를 비슷하게 들리게 하는 압축을 끕니다.</string>
+    <string name="play_loud_videos_at_full_volume">소리가 큰 동영상을 최대 볼륨으로 재생</string>
+    <string name="play_loud_videos_at_full_volume_summary">그러면 일부 동영상이 다른 동영상보다 훨씬 크게 재생됩니다.</string>
     <string name="remove_background_playback_restrictions">백그라운드 재생</string>
     <string name="remove_background_playback_restrictions_summary">앱을 나가도 동영상이 계속 재생됩니다.</string>
     <string name="allow_shorts_background_playback">Shorts 백그라운드 재생 허용</string>
@@ -553,6 +633,7 @@
     <string name="section_codecs">코덱</string>
     <string name="section_experiments">실험</string>
     <string name="section_player">플레이어</string>
+    <string name="section_fullscreen">전체 화면</string>
     <string name="section_links">링크</string>
     <string name="section_privacy">개인정보 보호</string>
     <string name="section_device_dimensions">기기 크기</string>
@@ -580,6 +661,9 @@
     <string name="section_sponsorblock_colors">SponsorBlock 색상</string>
     <string name="section_alternative_thumbnails">대체 썸네일</string>
     <string name="section_app_version">앱 버전</string>
+    <string name="section_layout">레이아웃</string>
+    <string name="section_network">네트워크</string>
+    <string name="section_notifications">알림</string>
     <string name="section_ads">광고</string>
     <string name="section_settings_menu">설정 메뉴</string>
     <string name="section_shorts">Shorts</string>
@@ -592,6 +676,7 @@
     <string name="live_rings_open_channel">라이브 링으로 채널 열기</string>
     <string name="live_rings_open_channel_summary">라이브 링을 탭하면 라이브 방송 대신 채널을 엽니다.</string>
     <string name="section_keyword_filter">키워드 필터</string>
+    <string name="section_video_length">동영상 길이</string>
     <string name="section_custom_filter">맞춤 필터</string>
     <string name="section_player_overlay">플레이어 오버레이</string>
     <string name="section_end_screen">최종 화면</string>
@@ -688,6 +773,8 @@
     <string name="swipe_overlay_brightness">밝기</string>
     <string name="swipe_overlay_volume">볼륨</string>
     <string name="swipe_overlay_auto">자동</string>
+    <string name="swipe_overlay_speed">속도</string>
+    <string name="swipe_overlay_speed_value"><xliff:g id="speed">%1$s</xliff:g>x</string>
     <string name="swipe_overlay_percentage"><xliff:g id="percentage">%1$d</xliff:g>%%</string>
     <string name="alternative_thumbnails_invalid_api_url">DeArrow API URL이 올바르지 않습니다. 기본값을 사용합니다.</string>
     <string name="alternative_thumbnails_http_error">DeArrow가 HTTP <xliff:g id="status">%1$d</xliff:g>을(를) 반환했습니다</string>

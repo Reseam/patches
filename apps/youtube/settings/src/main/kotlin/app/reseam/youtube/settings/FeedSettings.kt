@@ -49,4 +49,5 @@ object FeedSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val hideYouMayLikeSection by toggle(default = true)
     val liveRingsOpenChannel by toggle(default = false)
     val removeFeedScrollSpeedLimit by toggle(default = true)
+    val stopAutomaticFeedRefresh by toggle(default = false)
 }

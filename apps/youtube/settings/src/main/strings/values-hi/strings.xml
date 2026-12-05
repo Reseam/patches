@@ -24,11 +24,19 @@
     <string name="change_start_page_vlll">पसंद किए गए वीडियो</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">खोज</string>
     <string name="change_start_page_com_google_android_youtube_action_open_shorts">Shorts</string>
+    <string name="fullscreen_video_size_fit">फ़िट</string>
+    <string name="fullscreen_video_size_fill">भरें</string>
+    <string name="fullscreen_video_size_stretch">खींचें</string>
+    <string name="fullscreen_video_size_zoom">ज़ूम</string>
+    <string name="fullscreen_video_position_center">बीच में</string>
+    <string name="fullscreen_video_position_top">ऊपर</string>
+    <string name="fullscreen_video_position_bottom">नीचे</string>
     <string name="change_form_factor_default">डिफ़ॉल्ट</string>
     <string name="change_form_factor_0">अज्ञात</string>
     <string name="change_form_factor_1">फ़ोन</string>
     <string name="change_form_factor_2">टैबलेट</string>
     <string name="change_form_factor_4">घड़ी</string>
+    <string name="refresh_rate_default">डिफ़ॉल्ट</string>
     <string name="spoof_app_version_target_20_13_41">20.13.41: वीडियो का पूरा एक्शन बार वापस लाता है</string>
     <string name="spoof_app_version_target_20_05_46">20.05.46: ट्रांसक्रिप्ट वापस लाता है</string>
     <string name="splash_screen_animation_style_0">बंद</string>
@@ -77,9 +85,19 @@
     <string name="ryd_dislike_percentage">नापसंद का प्रतिशत दिखाएँ</string>
     <string name="ryd_compact_layout">पसंद और नापसंद की छोटी गिनती</string>
     <string name="ryd_estimated_like">छिपी हुई पसंद की गिनती का अनुमान लगाएँ</string>
+    <string name="ryd_feed_likes">फ़ीड में लाइक</string>
+    <string name="ryd_feed_likes_summary">फ़ीड कार्ड पर वीडियो के लाइक और सभी वोट में लाइक का हिस्सा दिखता है।</string>
+    <string name="ryd_feed_likes_text"><xliff:g id="likes">%1$s</xliff:g> (<xliff:g id="ratio">%2$s</xliff:g>)</string>
     <string name="ryd_toast_on_connection_error">नापसंद सेवा के कनेक्शन की गड़बड़ियाँ दिखाएँ</string>
     <string name="swipe_brightness">ब्राइटनेस के लिए स्वाइप करें</string>
     <string name="swipe_volume">आवाज़ के लिए स्वाइप करें</string>
+    <string name="swipe_speed">प्लेबैक स्पीड के लिए स्वाइप</string>
+    <string name="swipe_speed_summary">स्क्रीन के बीच में ऊपर या नीचे स्वाइप करें।</string>
+    <string name="swipe_seek">आगे-पीछे करने के लिए बगल में स्वाइप</string>
+    <string name="swipe_next_previous">अगले या पिछले वीडियो के लिए स्वाइप</string>
+    <string name="swipe_next_previous_summary">प्लेयर पर बाएँ या दाएँ स्वाइप करें। फ़ुल स्क्रीन में यह तब काम करता है जब आगे-पीछे करने वाला स्वाइप बंद हो।</string>
+    <string name="swipe_volume_boost">वॉल्यूम बूस्ट (%)</string>
+    <string name="swipe_volume_boost_summary">पूरे वॉल्यूम से आगे स्वाइप करने पर वीडियो कितना तेज़ होगा, या बूस्ट न करने के लिए 0।</string>
     <string name="swipe_press_to_engage">स्वाइप से पहले दबाएँ</string>
     <string name="swipe_haptic_feedback">स्वाइप पर वाइब्रेशन</string>
     <string name="swipe_save_and_restore_brightness">फ़ुलस्क्रीन के बाहर ब्राइटनेस वापस लाएँ</string>
@@ -99,6 +117,8 @@
     <string name="alt_thumbnail_search">खोज के थंबनेल</string>
     <string name="alt_thumbnail_dearrow_api_url_summary">DeArrow का सर्वर, जिसे आपकी फ़ीड के वीडियो दिखते हैं।</string>
     <string name="alt_thumbnail_dearrow_connection_toast">DeArrow के कनेक्शन की गड़बड़ियाँ दिखाएँ</string>
+    <string name="dearrow_titles">DeArrow टाइटल</string>
+    <string name="dearrow_titles_summary">भरोसेमंद टाइटल होने पर फ़ीड कार्ड पर DeArrow कम्युनिटी का चुना हुआ टाइटल दिखता है।</string>
     <string name="alt_thumbnail_stills_fast">तेज़ स्थिर फ़्रेम</string>
     <string name="alt_thumbnail_stills_fast_summary">कम क्वालिटी के स्थिर फ़्रेम पहले जाँचे बिना लोड करता है। कोई फ़्रेम न मिलने पर दोबारा लोड करने के बाद मूल थंबनेल दिखता है।</string>
     <string name="alt_thumbnail_stills_time">स्थिर फ़्रेम की जगह</string>
@@ -109,6 +129,8 @@
     <string name="pause_on_audio_interrupt">दूसरा ऑडियो चलने पर रोकें</string>
     <string name="pause_on_audio_interrupt_summary">जब कोई दूसरा ऐप आवाज़ चलाता है, तो आवाज़ कम करने के बजाय वीडियो रोक देता है।</string>
     <string name="open_links_externally">लिंक ब्राउज़र में खोलें</string>
+    <string name="use_android_share_menu">Android का शेयर मेन्यू इस्तेमाल करें</string>
+    <string name="use_android_share_menu_summary">शेयर बटन YouTube के मेन्यू की जगह आपके फ़ोन का शेयर मेन्यू खोलता है।</string>
     <string name="bypass_url_redirects">लिंक रीडायरेक्ट से बचें</string>
     <string name="bypass_url_redirects_summary">लिंक YouTube के रीडायरेक्ट से होकर खोलने के बजाय सीधे खोलता है। रीडायरेक्ट आपका क्लिक दर्ज करता है।</string>
     <string name="remove_viewer_discretion_dialog">दर्शक विवेक वाला डायलॉग छोड़ें</string>
@@ -121,6 +143,11 @@
     <string name="change_start_page_always_summary">जब भी Home लोड होता है तब शुरुआती पेज खोलता है, सिर्फ़ ऐप खुलने पर नहीं।</string>
     <string name="change_form_factor">फ़ॉर्म फ़ैक्टर</string>
     <string name="change_form_factor_summary">वह डिवाइस टाइप जिसके हिसाब से YouTube अपना लेआउट देता है।</string>
+    <string name="disable_layout_experiments">लेआउट के प्रयोग बंद करें</string>
+    <string name="disable_quic">QUIC बंद करें</string>
+    <string name="ungroup_notifications">सूचनाओं का ग्रुप हटाएँ</string>
+    <string name="ungroup_notifications_summary">हर सूचना एक YouTube ग्रुप में नहीं, अलग दिखती है।</string>
+    <string name="disable_quic_summary">QUIC को धीमा या ब्लॉक करने वाले नेटवर्क के लिए उसकी जगह HTTPS से जुड़ता है।</string>
     <string name="spoof_app_version">ऐप का वर्शन बदलकर बताएँ</string>
     <string name="spoof_app_version_summary">ऐप का पुराना वर्शन बताता है, जिससे कुछ पुराने लेआउट वापस आ जाते हैं।</string>
     <string name="spoof_app_version_target">बदलकर बताया गया वर्शन</string>
@@ -178,6 +205,8 @@
     <string name="hide_community_posts">कम्युनिटी पोस्ट छिपाएँ</string>
     <string name="remove_feed_scroll_speed_limit">फ़ीड की स्क्रोल स्पीड की सीमा हटाएँ</string>
     <string name="remove_feed_scroll_speed_limit_summary">फ़ीड को आपके फ़ोन की दूसरी सूचियों जितनी तेज़ी से स्क्रोल होने देता है।</string>
+    <string name="stop_automatic_feed_refresh">फ़ीड का अपने-आप रीफ़्रेश होना बंद करें</string>
+    <string name="stop_automatic_feed_refresh_summary">ऐप के बैकग्राउंड में रहने के बाद भी, रीफ़्रेश के लिए खींचने तक फ़ीड वही दिखाता है।</string>
     <string name="hide_compact_banner">छोटे बैनर छिपाएँ</string>
     <string name="hide_compact_banner_summary">छोटे प्रचार वाले बैनर छिपाता है।</string>
     <string name="hide_get_premium_button">Get Premium बटन छिपाएँ</string>
@@ -281,6 +310,14 @@
     <string name="hide_keyword_content_subscriptions_summary">सदस्यताओं के वे वीडियो छिपाता है जो नीचे के किसी वाक्यांश से मेल खाते हैं।</string>
     <string name="hide_keyword_content_search">खोज में कीवर्ड फ़िल्टर करें</string>
     <string name="hide_keyword_content_search_summary">खोज के वे नतीजे छिपाता है जो नीचे के किसी वाक्यांश से मेल खाते हैं।</string>
+    <string name="hide_keyword_content_comments">कमेंट में कीवर्ड फ़िल्टर करें</string>
+    <string name="hide_keyword_content_comments_summary">नीचे दिए किसी वाक्यांश से मेल खाने वाले कमेंट थ्रेड छिपाता है।</string>
+    <string name="hide_keyword_content_posts">पोस्ट में कीवर्ड फ़िल्टर करें</string>
+    <string name="hide_keyword_content_posts_summary">नीचे दिए किसी वाक्यांश से मेल खाने वाली पोस्ट छिपाता है।</string>
+    <string name="hide_videos_shorter_than">इससे छोटे वीडियो छिपाएँ (मिनट)</string>
+    <string name="hide_videos_shorter_than_summary">इस अवधि से छोटे फ़ीड और खोज के वीडियो छिप जाते हैं, 0 पर कोई नहीं।</string>
+    <string name="hide_videos_longer_than">इससे लंबे वीडियो छिपाएँ (मिनट)</string>
+    <string name="hide_videos_longer_than_summary">इस अवधि से लंबे फ़ीड और खोज के वीडियो छिप जाते हैं, 0 पर कोई नहीं। लाइव स्ट्रीम हमेशा दिखती हैं।</string>
     <string name="hide_keyword_content_phrases">कीवर्ड वाक्यांश</string>
     <string name="hide_keyword_content_phrases_summary">हर लाइन में एक वाक्यांश। सिर्फ़ पूरे शब्दों से मिलान के लिए वाक्यांश को कोट में रखें।</string>
     <string name="hide_shorts_ai_button">Shorts का AI बटन छिपाएँ</string>
@@ -375,6 +412,8 @@
     <string name="caption_language">कैप्शन की भाषा</string>
     <string name="caption_language_summary">हर वीडियो में इसी भाषा में कैप्शन चालू करता है, और जिस वीडियो में इस भाषा के कैप्शन नहीं हैं उनमें अनुवाद करता है।</string>
     <string name="caption_language_off">बंद</string>
+    <string name="second_caption_language">कैप्शन की दूसरी भाषा</string>
+    <string name="second_caption_language_summary">हर कैप्शन को इस भाषा में नीचे की एक लाइन में फिर से दिखाता है।</string>
     <string name="caption_language_app">ऐप की भाषा</string>
     <string name="disable_like_subscribe_glow">पसंद और सब्सक्राइब की चमक बंद करें</string>
     <string name="hide_like_dislike_button">पसंद और नापसंद बटन छिपाएँ</string>
@@ -382,6 +421,15 @@
     <string name="hide_remix_button">रीमिक्स बटन छिपाएँ</string>
     <string name="hide_save_button">सेव बटन छिपाएँ</string>
     <string name="hide_share_button">शेयर बटन छिपाएँ</string>
+    <string name="hide_clip_button">क्लिप बटन छिपाएँ</string>
+    <string name="hide_thanks_button">Thanks बटन छिपाएँ</string>
+    <string name="hide_shop_button">शॉप बटन छिपाएँ</string>
+    <string name="hide_hype_button">Hype बटन छिपाएँ</string>
+    <string name="hide_promote_button">प्रमोट बटन छिपाएँ</string>
+    <string name="hide_stop_ads_button">विज्ञापन रोकने का बटन छिपाएँ</string>
+    <string name="hide_report_button">रिपोर्ट बटन छिपाएँ</string>
+    <string name="hide_more_actions_button">और कार्रवाइयाँ बटन छिपाएँ</string>
+    <string name="hide_more_actions_button_summary">फिर क्लिप, रिपोर्ट और YouTube की वहाँ रखी दूसरी कार्रवाइयाँ इस्तेमाल नहीं हो पाएँगी।</string>
     <string name="hide_ask_button">Ask बटन छिपाएँ</string>
     <string name="hide_ask_button_summary">वीडियो के नीचे का Gemini बटन छिपाता है।</string>
     <string name="hide_info_cards">जानकारी वाले कार्ड छिपाएँ</string>
@@ -429,6 +477,18 @@
     <string name="miniplayer_width_dip_summary">उतनी ही जितनी आपकी स्क्रीन पर आ सके।</string>
     <string name="compact_miniplayer">छोटा मिनीप्लेयर</string>
     <string name="compact_miniplayer_summary">छोटा किए गए वीडियो को नेविगेशन बार के ऊपर एक बार के रूप में दिखाता है। खोलने के लिए टैप करें या ऊपर स्वाइप करें, बंद करने के लिए नीचे स्वाइप करें।</string>
+    <string name="long_press_to_select_text">टेक्स्ट चुनने के लिए देर तक दबाएँ</string>
+    <string name="long_press_to_select_text_summary">टेक्स्ट चुनने या कॉपी करने के लिए टाइटल, कमेंट, जानकारी या पोस्ट को देर तक दबाएँ।</string>
+    <string name="select_text_copied">टेक्स्ट कॉपी हो गया</string>
+    <string name="hide_status_bar">स्टेटस बार छिपाएँ</string>
+    <string name="hide_status_bar_summary">इसे कुछ पल देखने के लिए ऊपर के किनारे से नीचे स्वाइप करें।</string>
+    <string name="app_animations">ऐप के ऐनिमेशन</string>
+    <string name="app_animations_summary">YouTube कुछ ऐनिमेशन कम या बंद कर सकता है।</string>
+    <string name="app_animations_default">डिफ़ॉल्ट</string>
+    <string name="app_animations_on">हमेशा चालू</string>
+    <string name="app_animations_off">हमेशा बंद</string>
+    <string name="refresh_rate">रीफ़्रेश रेट</string>
+    <string name="refresh_rate_summary">आपकी स्क्रीन पर काम करने वाली सबसे करीबी रेट इस्तेमाल करता है।</string>
     <string name="gradient_loading_screen">ग्रेडिएंट लोडिंग स्क्रीन</string>
     <string name="gradient_loading_screen_summary">ऐप लोड होते समय YouTube का ग्रेडिएंट दिखाता है।</string>
     <string name="splash_screen_animation_style">स्प्लैश स्क्रीन का ऐनिमेशन</string>
@@ -466,12 +526,28 @@
     <string name="download_shorts">Shorts डाउनलोड करें</string>
     <string name="download_shorts_summary">प्लेयर, फ़ीड, खोज और चैनल में Shorts के मेन्यू में डाउनलोड जोड़ता है।</string>
     <string name="download_shorts_checking">डाउनलोड की जाँच हो रही है…</string>
+    <string name="save_post_images">पोस्ट की इमेज सेव करें</string>
+    <string name="save_post_images_summary">इमेज वाली पोस्ट के ⋮ मेन्यू में इमेज सेव करें जोड़ता है।</string>
+    <string name="save_post_image">इमेज सेव करें</string>
+    <string name="save_post_image_numbered">इमेज <xliff:g id="number">%1$d</xliff:g>/<xliff:g id="count">%2$d</xliff:g> सेव करें</string>
     <string name="download_format">डाउनलोड फ़ॉर्मैट</string>
     <string name="download_format_summary">MP4 ज़्यादा ऐप में चलता है, लेकिन 1080p तक ही।</string>
     <string name="download_format_automatic">अपने-आप</string>
     <string name="external_downloader_package_name">बाहरी डाउनलोडर का पैकेज</string>
     <string name="external_downloader_package_name_summary">डाउनलोडर ऐप का पैकेज नाम।</string>
     <string name="disable_autoplay_in_playlists">प्लेलिस्ट और सूची में अपने-आप चलना बंद करें</string>
+    <string name="fullscreen_video_size">फ़ुल स्क्रीन वीडियो का साइज़</string>
+    <string name="fullscreen_video_size_summary">भरें किनारे काट देता है, खींचें तस्वीर बिगाड़ देता है।</string>
+    <string name="fullscreen_video_zoom">फ़ुल स्क्रीन ज़ूम (%)</string>
+    <string name="fullscreen_video_zoom_summary">ज़ूम वीडियो को कितना बड़ा करे, 100 से 400 तक।</string>
+    <string name="fullscreen_video_position">फ़ुल स्क्रीन वीडियो की जगह</string>
+    <string name="fullscreen_video_position_summary">वीडियो स्क्रीन न भरे तो कहाँ रहे, या कटने पर कौन-सा हिस्सा दिखे।</string>
+    <string name="exit_fullscreen_at_end">वीडियो खत्म होने पर फ़ुल स्क्रीन से निकलें</string>
+    <string name="disable_pinch_to_zoom">पिंच करके ज़ूम करना बंद करें</string>
+    <string name="play_playlists_in_reverse">प्लेलिस्ट उल्टे क्रम में चलाएँ</string>
+    <string name="play_playlists_in_reverse_summary">ऑटोप्ले प्लेलिस्ट के आखिरी वीडियो से पहले वीडियो की ओर जाता है।</string>
+    <string name="disable_inactivity_pause">निष्क्रिय होने पर रोकना बंद करें</string>
+    <string name="disable_inactivity_pause_summary">यह पूछने के लिए रुकने की जगह कि क्या आप अभी भी देख रहे हैं, चलता रहता है।</string>
     <string name="loop_video">वीडियो लूप करें</string>
     <string name="loop_video_button">वीडियो लूप करने का बटन</string>
     <string name="video_quality_default">वाई-फ़ाई पर डिफ़ॉल्ट क्वालिटी</string>
@@ -500,6 +576,10 @@
     <string name="remember_playback_speed">स्पीड याद रखें</string>
     <string name="remember_playback_speed_summary">आगे के वीडियो के लिए आपकी पिछली चुनी स्पीड इस्तेमाल करता है।</string>
     <string name="playback_speed_dialog_button">स्पीड बटन</string>
+    <string name="disable_stable_volume">स्टेबल वॉल्यूम बंद करें</string>
+    <string name="disable_stable_volume_summary">वह कंप्रेशन बंद करता है जिससे धीमे और तेज़ हिस्से एक जैसे सुनाई देते हैं।</string>
+    <string name="play_loud_videos_at_full_volume">तेज़ आवाज़ वाले वीडियो पूरे वॉल्यूम पर चलाएँ</string>
+    <string name="play_loud_videos_at_full_volume_summary">तब कुछ वीडियो दूसरों से काफ़ी ज़्यादा तेज़ बजेंगे।</string>
     <string name="remove_background_playback_restrictions">बैकग्राउंड में चलाएँ</string>
     <string name="remove_background_playback_restrictions_summary">ऐप से बाहर जाने पर भी वीडियो चलते रहते हैं।</string>
     <string name="allow_shorts_background_playback">Shorts को बैकग्राउंड में चलने दें</string>
@@ -553,6 +633,7 @@
     <string name="section_codecs">कोडेक</string>
     <string name="section_experiments">एक्सपेरिमेंट</string>
     <string name="section_player">प्लेयर</string>
+    <string name="section_fullscreen">फ़ुल स्क्रीन</string>
     <string name="section_links">लिंक</string>
     <string name="section_privacy">निजता</string>
     <string name="section_device_dimensions">डिवाइस का साइज़</string>
@@ -580,6 +661,9 @@
     <string name="section_sponsorblock_colors">SponsorBlock के रंग</string>
     <string name="section_alternative_thumbnails">वैकल्पिक थंबनेल</string>
     <string name="section_app_version">ऐप का वर्शन</string>
+    <string name="section_layout">लेआउट</string>
+    <string name="section_network">नेटवर्क</string>
+    <string name="section_notifications">सूचनाएँ</string>
     <string name="section_ads">विज्ञापन</string>
     <string name="section_settings_menu">सेटिंग मेन्यू</string>
     <string name="section_shorts">Shorts</string>
@@ -592,6 +676,7 @@
     <string name="live_rings_open_channel">लाइव रिंग से चैनल खोलें</string>
     <string name="live_rings_open_channel_summary">लाइव रिंग पर टैप करने से लाइव स्ट्रीम की जगह चैनल खुलता है।</string>
     <string name="section_keyword_filter">कीवर्ड फ़िल्टर</string>
+    <string name="section_video_length">वीडियो की अवधि</string>
     <string name="section_custom_filter">कस्टम फ़िल्टर</string>
     <string name="section_player_overlay">प्लेयर का ओवरले</string>
     <string name="section_end_screen">एंड स्क्रीन</string>
@@ -691,6 +776,8 @@
     <string name="swipe_overlay_brightness">ब्राइटनेस</string>
     <string name="swipe_overlay_volume">आवाज़</string>
     <string name="swipe_overlay_auto">अपने-आप</string>
+    <string name="swipe_overlay_speed">स्पीड</string>
+    <string name="swipe_overlay_speed_value"><xliff:g id="speed">%1$s</xliff:g>x</string>
     <string name="swipe_overlay_percentage"><xliff:g id="percentage">%1$d</xliff:g>%%</string>
     <string name="alternative_thumbnails_invalid_api_url">DeArrow API का URL सही नहीं है। डिफ़ॉल्ट इस्तेमाल हो रहा है।</string>
     <string name="alternative_thumbnails_http_error">DeArrow ने HTTP <xliff:g id="status">%1$d</xliff:g> लौटाया</string>

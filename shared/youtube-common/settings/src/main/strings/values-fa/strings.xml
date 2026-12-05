@@ -11,6 +11,8 @@
     <string name="force_original_audio_summary">به‌جای صدای دوبله‌شده، صدای اصلی را پخش می‌کند.</string>
     <string name="disable_hdr_video">غیرفعال کردن ویدیوی HDR</string>
     <string name="disable_hdr_video_summary">به YouTube می‌گوید صفحه‌نمایش شما HDR ندارد.</string>
+    <string name="spoof_hdr_screen">جعل صفحهٔ HDR</string>
+    <string name="spoof_hdr_screen_summary">به YouTube می‌گوید صفحهٔ شما HDR دارد تا ویدیوهای HDR را که تلفن شما می‌تواند رمزگشایی کند پخش کند.</string>
     <string name="force_vp9_codec">اجبار کدک VP9</string>
     <string name="force_vp9_codec_summary">AV1 را خاموش می‌کند که بعضی گوشی‌ها را داغ می‌کند و باتری را خالی می‌کند.</string>
     <string name="force_avc_codec">اجبار کدک AVC</string>

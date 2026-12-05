@@ -24,11 +24,19 @@
     <string name="change_start_page_vlll">Video yang disukai</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">Pencarian</string>
     <string name="change_start_page_com_google_android_youtube_action_open_shorts">Shorts</string>
+    <string name="fullscreen_video_size_fit">Pas</string>
+    <string name="fullscreen_video_size_fill">Isi</string>
+    <string name="fullscreen_video_size_stretch">Regangkan</string>
+    <string name="fullscreen_video_size_zoom">Zoom</string>
+    <string name="fullscreen_video_position_center">Tengah</string>
+    <string name="fullscreen_video_position_top">Atas</string>
+    <string name="fullscreen_video_position_bottom">Bawah</string>
     <string name="change_form_factor_default">Default</string>
     <string name="change_form_factor_0">Tidak diketahui</string>
     <string name="change_form_factor_1">Ponsel</string>
     <string name="change_form_factor_2">Tablet</string>
     <string name="change_form_factor_4">Jam tangan</string>
+    <string name="refresh_rate_default">Default</string>
     <string name="spoof_app_version_target_20_13_41">20.13.41: mengembalikan bilah tindakan video lengkap</string>
     <string name="spoof_app_version_target_20_05_46">20.05.46: mengembalikan transkrip</string>
     <string name="splash_screen_animation_style_0">Nonaktif</string>
@@ -77,9 +85,19 @@
     <string name="ryd_dislike_percentage">Tampilkan persentase tidak suka</string>
     <string name="ryd_compact_layout">Jumlah suka dan tidak suka ringkas</string>
     <string name="ryd_estimated_like">Perkirakan jumlah suka yang disembunyikan</string>
+    <string name="ryd_feed_likes">Suka di feed</string>
+    <string name="ryd_feed_likes_summary">Kartu di feed menampilkan jumlah suka video dan persentase suka dari semua suara.</string>
+    <string name="ryd_feed_likes_text"><xliff:g id="likes">%1$s</xliff:g> (<xliff:g id="ratio">%2$s</xliff:g>)</string>
     <string name="ryd_toast_on_connection_error">Tampilkan error koneksi layanan tidak suka</string>
     <string name="swipe_brightness">Geser untuk kecerahan</string>
     <string name="swipe_volume">Geser untuk volume</string>
+    <string name="swipe_speed">Geser untuk kecepatan putar</string>
+    <string name="swipe_speed_summary">Geser ke atas atau ke bawah di tengah layar.</string>
+    <string name="swipe_seek">Geser ke samping untuk maju-mundur</string>
+    <string name="swipe_next_previous">Geser untuk video berikutnya atau sebelumnya</string>
+    <string name="swipe_next_previous_summary">Geser ke kiri atau kanan di pemutar. Di layar penuh, ini berfungsi saat geser untuk maju-mundur nonaktif.</string>
+    <string name="swipe_volume_boost">Penguat volume (%)</string>
+    <string name="swipe_volume_boost_summary">Seberapa keras video menjadi saat Anda menggeser melewati volume penuh, atau 0 tanpa penguat.</string>
     <string name="swipe_press_to_engage">Tekan sebelum menggeser</string>
     <string name="swipe_haptic_feedback">Respons haptik saat menggeser</string>
     <string name="swipe_save_and_restore_brightness">Pulihkan kecerahan di luar layar penuh</string>
@@ -99,6 +117,8 @@
     <string name="alt_thumbnail_search">Thumbnail pencarian</string>
     <string name="alt_thumbnail_dearrow_api_url_summary">Server DeArrow, yang dapat melihat video di feed Anda.</string>
     <string name="alt_thumbnail_dearrow_connection_toast">Tampilkan error koneksi DeArrow</string>
+    <string name="dearrow_titles">Judul DeArrow</string>
+    <string name="dearrow_titles_summary">Kartu di feed menampilkan judul yang dipilih komunitas DeArrow, jika ada yang tepercaya.</string>
     <string name="alt_thumbnail_stills_fast">Frame video cepat</string>
     <string name="alt_thumbnail_stills_fast_summary">Memuat frame berkualitas lebih rendah tanpa memeriksanya terlebih dahulu. Frame yang hilang menampilkan thumbnail asli setelah dimuat ulang.</string>
     <string name="alt_thumbnail_stills_time">Posisi frame video</string>
@@ -109,6 +129,8 @@
     <string name="pause_on_audio_interrupt">Jeda saat audio terganggu</string>
     <string name="pause_on_audio_interrupt_summary">Menjeda alih-alih mengecilkan volume saat aplikasi lain memutar suara.</string>
     <string name="open_links_externally">Buka link di browser</string>
+    <string name="use_android_share_menu">Gunakan menu berbagi Android</string>
+    <string name="use_android_share_menu_summary">Tombol Bagikan membuka menu berbagi ponsel, bukan menu YouTube.</string>
     <string name="bypass_url_redirects">Lewati pengalihan link</string>
     <string name="bypass_url_redirects_summary">Membuka link secara langsung, bukan melalui pengalihan YouTube yang mencatat klik.</string>
     <string name="remove_viewer_discretion_dialog">Lewati dialog kebijaksanaan penonton</string>
@@ -121,6 +143,11 @@
     <string name="change_start_page_always_summary">Membuka halaman awal setiap kali Beranda dimuat, tidak hanya saat aplikasi dibuka.</string>
     <string name="change_form_factor">Faktor bentuk</string>
     <string name="change_form_factor_summary">Jenis perangkat yang tata letaknya disajikan YouTube.</string>
+    <string name="disable_layout_experiments">Nonaktifkan eksperimen tata letak</string>
+    <string name="disable_quic">Nonaktifkan QUIC</string>
+    <string name="ungroup_notifications">Pisahkan notifikasi</string>
+    <string name="ungroup_notifications_summary">Setiap notifikasi tampil sendiri, bukan dalam satu grup YouTube.</string>
+    <string name="disable_quic_summary">Terhubung lewat HTTPS, untuk jaringan yang memperlambat atau memblokir QUIC.</string>
     <string name="spoof_app_version">Palsukan versi aplikasi</string>
     <string name="spoof_app_version_summary">Melaporkan versi aplikasi lama, yang mengembalikan beberapa tata letak lama.</string>
     <string name="spoof_app_version_target">Versi yang dipalsukan</string>
@@ -178,6 +205,8 @@
     <string name="hide_community_posts">Sembunyikan postingan komunitas</string>
     <string name="remove_feed_scroll_speed_limit">Hapus batas kecepatan gulir feed</string>
     <string name="remove_feed_scroll_speed_limit_summary">Membuat feed bisa digulir secepat daftar lain di ponsel Anda.</string>
+    <string name="stop_automatic_feed_refresh">Hentikan pemuatan ulang feed otomatis</string>
+    <string name="stop_automatic_feed_refresh_summary">Feed tetap menampilkan isinya sampai Anda menarik untuk memuat ulang, bahkan setelah aplikasi berada di latar belakang.</string>
     <string name="hide_compact_banner">Sembunyikan banner ringkas</string>
     <string name="hide_compact_banner_summary">Menyembunyikan banner promosi kecil.</string>
     <string name="hide_get_premium_button">Sembunyikan tombol Dapatkan Premium</string>
@@ -281,6 +310,14 @@
     <string name="hide_keyword_content_subscriptions_summary">Menyembunyikan video Langganan yang cocok dengan frasa di bawah.</string>
     <string name="hide_keyword_content_search">Filter kata kunci di Penelusuran</string>
     <string name="hide_keyword_content_search_summary">Menyembunyikan hasil penelusuran yang cocok dengan frasa di bawah.</string>
+    <string name="hide_keyword_content_comments">Filter kata kunci di komentar</string>
+    <string name="hide_keyword_content_comments_summary">Menyembunyikan utas komentar yang cocok dengan frasa di bawah.</string>
+    <string name="hide_keyword_content_posts">Filter kata kunci di postingan</string>
+    <string name="hide_keyword_content_posts_summary">Menyembunyikan postingan yang cocok dengan frasa di bawah.</string>
+    <string name="hide_videos_shorter_than">Sembunyikan video lebih pendek dari (menit)</string>
+    <string name="hide_videos_shorter_than_summary">Video feed dan pencarian di bawah durasi ini disembunyikan, atau tidak ada jika 0.</string>
+    <string name="hide_videos_longer_than">Sembunyikan video lebih panjang dari (menit)</string>
+    <string name="hide_videos_longer_than_summary">Video feed dan pencarian di atas durasi ini disembunyikan, atau tidak ada jika 0. Live streaming selalu tampil.</string>
     <string name="hide_keyword_content_phrases">Frasa kata kunci</string>
     <string name="hide_keyword_content_phrases_summary">Satu frasa per baris. Beri tanda kutip pada frasa agar hanya cocok dengan kata utuh.</string>
     <string name="hide_shorts_ai_button">Sembunyikan tombol AI Shorts</string>
@@ -375,6 +412,8 @@
     <string name="caption_language">Bahasa teks</string>
     <string name="caption_language_summary">Mengaktifkan teks dalam bahasa ini untuk setiap video, dan menerjemahkannya jika video tidak memilikinya dalam bahasa ini.</string>
     <string name="caption_language_off">Nonaktif</string>
+    <string name="second_caption_language">Bahasa teks kedua</string>
+    <string name="second_caption_language_summary">Menampilkan setiap teks sekali lagi dalam bahasa ini, di baris bawahnya.</string>
     <string name="caption_language_app">Bahasa aplikasi</string>
     <string name="disable_like_subscribe_glow">Nonaktifkan efek cahaya suka dan subscribe</string>
     <string name="hide_like_dislike_button">Sembunyikan tombol suka dan tidak suka</string>
@@ -382,6 +421,15 @@
     <string name="hide_remix_button">Sembunyikan tombol remix</string>
     <string name="hide_save_button">Sembunyikan tombol simpan</string>
     <string name="hide_share_button">Sembunyikan tombol bagikan</string>
+    <string name="hide_clip_button">Sembunyikan tombol Klip</string>
+    <string name="hide_thanks_button">Sembunyikan tombol Terima kasih</string>
+    <string name="hide_shop_button">Sembunyikan tombol Toko</string>
+    <string name="hide_hype_button">Sembunyikan tombol Hype</string>
+    <string name="hide_promote_button">Sembunyikan tombol Promosikan</string>
+    <string name="hide_stop_ads_button">Sembunyikan tombol hentikan iklan</string>
+    <string name="hide_report_button">Sembunyikan tombol Laporkan</string>
+    <string name="hide_more_actions_button">Sembunyikan tombol Tindakan lainnya</string>
+    <string name="hide_more_actions_button_summary">Klip, Laporkan, dan tindakan lain yang dipindahkan YouTube ke sana tidak bisa dijangkau lagi.</string>
     <string name="hide_ask_button">Sembunyikan tombol Tanya</string>
     <string name="hide_ask_button_summary">Menyembunyikan tombol Gemini di bawah video.</string>
     <string name="hide_info_cards">Sembunyikan kartu info</string>
@@ -429,6 +477,18 @@
     <string name="miniplayer_width_dip_summary">Dibatasi sesuai ukuran layar Anda.</string>
     <string name="compact_miniplayer">Miniplayer ringkas</string>
     <string name="compact_miniplayer_summary">Menampilkan video yang diperkecil sebagai bilah di atas bilah navigasi. Ketuk atau geser ke atas untuk membukanya, geser ke bawah untuk menutupnya.</string>
+    <string name="long_press_to_select_text">Tekan lama untuk memilih teks</string>
+    <string name="long_press_to_select_text_summary">Tekan lama judul, komentar, deskripsi, atau postingan untuk memilih atau menyalin teksnya.</string>
+    <string name="select_text_copied">Teks disalin</string>
+    <string name="hide_status_bar">Sembunyikan status bar</string>
+    <string name="hide_status_bar_summary">Geser ke bawah dari tepi atas untuk melihatnya sebentar.</string>
+    <string name="app_animations">Animasi aplikasi</string>
+    <string name="app_animations_summary">YouTube dapat mengurangi atau mematikan beberapa animasi.</string>
+    <string name="app_animations_default">Default</string>
+    <string name="app_animations_on">Selalu aktif</string>
+    <string name="app_animations_off">Selalu nonaktif</string>
+    <string name="refresh_rate">Kecepatan refresh</string>
+    <string name="refresh_rate_summary">Menggunakan kecepatan terdekat yang didukung layar Anda.</string>
     <string name="gradient_loading_screen">Layar memuat gradien</string>
     <string name="gradient_loading_screen_summary">Menampilkan gradien YouTube saat aplikasi dimuat.</string>
     <string name="splash_screen_animation_style">Animasi layar pembuka</string>
@@ -466,12 +526,28 @@
     <string name="download_shorts">Download Shorts</string>
     <string name="download_shorts_summary">Menambahkan Download ke menu Shorts di pemutar, feed, penelusuran, dan channel.</string>
     <string name="download_shorts_checking">Memeriksa download…</string>
+    <string name="save_post_images">Simpan gambar postingan</string>
+    <string name="save_post_images_summary">Menambahkan Simpan gambar ke menu ⋮ postingan yang bergambar.</string>
+    <string name="save_post_image">Simpan gambar</string>
+    <string name="save_post_image_numbered">Simpan gambar <xliff:g id="number">%1$d</xliff:g> dari <xliff:g id="count">%2$d</xliff:g></string>
     <string name="download_format">Format unduhan</string>
     <string name="download_format_summary">MP4 bisa diputar di lebih banyak aplikasi, tetapi hanya sampai 1080p.</string>
     <string name="download_format_automatic">Otomatis</string>
     <string name="external_downloader_package_name">Paket downloader eksternal</string>
     <string name="external_downloader_package_name_summary">Nama paket aplikasi downloader.</string>
     <string name="disable_autoplay_in_playlists">Nonaktifkan putar otomatis di playlist dan antrean</string>
+    <string name="fullscreen_video_size">Ukuran video layar penuh</string>
+    <string name="fullscreen_video_size_summary">Isi memotong tepi, Regangkan membuat gambar terdistorsi.</string>
+    <string name="fullscreen_video_zoom">Zoom layar penuh (%)</string>
+    <string name="fullscreen_video_zoom_summary">Seberapa besar Zoom memperbesar video, dari 100 sampai 400.</string>
+    <string name="fullscreen_video_position">Posisi video layar penuh</string>
+    <string name="fullscreen_video_position_summary">Letak video saat tidak mengisi layar, atau bagian yang tampil saat dipotong.</string>
+    <string name="exit_fullscreen_at_end">Keluar dari layar penuh saat video selesai</string>
+    <string name="disable_pinch_to_zoom">Nonaktifkan cubit untuk zoom</string>
+    <string name="play_playlists_in_reverse">Putar playlist secara terbalik</string>
+    <string name="play_playlists_in_reverse_summary">Putar otomatis berjalan dari video terakhir playlist ke yang pertama.</string>
+    <string name="disable_inactivity_pause">Nonaktifkan jeda saat tidak aktif</string>
+    <string name="disable_inactivity_pause_summary">Tetap memutar, bukan menjeda untuk menanyakan apakah Anda masih menonton.</string>
     <string name="loop_video">Ulangi video</string>
     <string name="loop_video_button">Tombol ulangi video</string>
     <string name="video_quality_default">Kualitas default di Wi-Fi</string>
@@ -500,6 +576,10 @@
     <string name="remember_playback_speed">Ingat kecepatan putar</string>
     <string name="remember_playback_speed_summary">Menggunakan kecepatan terakhir yang Anda pilih untuk video berikutnya.</string>
     <string name="playback_speed_dialog_button">Tombol kecepatan putar</string>
+    <string name="disable_stable_volume">Nonaktifkan volume stabil</string>
+    <string name="disable_stable_volume_summary">Mematikan kompresi yang membuat bagian pelan dan keras terdengar mirip.</string>
+    <string name="play_loud_videos_at_full_volume">Putar video keras dengan volume penuh</string>
+    <string name="play_loud_videos_at_full_volume_summary">Beberapa video akan terdengar jauh lebih keras daripada yang lain.</string>
     <string name="remove_background_playback_restrictions">Pemutaran di latar belakang</string>
     <string name="remove_background_playback_restrictions_summary">Membuat video tetap diputar saat Anda keluar dari aplikasi.</string>
     <string name="allow_shorts_background_playback">Izinkan pemutaran Shorts di latar belakang</string>
@@ -553,6 +633,7 @@
     <string name="section_codecs">Codec</string>
     <string name="section_experiments">Eksperimen</string>
     <string name="section_player">Pemutar</string>
+    <string name="section_fullscreen">Layar penuh</string>
     <string name="section_links">Link</string>
     <string name="section_privacy">Privasi</string>
     <string name="section_device_dimensions">Dimensi perangkat</string>
@@ -580,6 +661,9 @@
     <string name="section_sponsorblock_colors">Warna SponsorBlock</string>
     <string name="section_alternative_thumbnails">Thumbnail alternatif</string>
     <string name="section_app_version">Versi aplikasi</string>
+    <string name="section_layout">Tata letak</string>
+    <string name="section_network">Jaringan</string>
+    <string name="section_notifications">Notifikasi</string>
     <string name="section_ads">Iklan</string>
     <string name="section_settings_menu">Menu setelan</string>
     <string name="section_shorts">Shorts</string>
@@ -592,6 +676,7 @@
     <string name="live_rings_open_channel">Lingkaran live membuka channel</string>
     <string name="live_rings_open_channel_summary">Mengetuk lingkaran live membuka channel, bukan siaran live-nya.</string>
     <string name="section_keyword_filter">Filter kata kunci</string>
+    <string name="section_video_length">Durasi video</string>
     <string name="section_custom_filter">Filter kustom</string>
     <string name="section_player_overlay">Overlay pemutar</string>
     <string name="section_end_screen">Layar akhir</string>
@@ -688,6 +773,8 @@
     <string name="swipe_overlay_brightness">Kecerahan</string>
     <string name="swipe_overlay_volume">Volume</string>
     <string name="swipe_overlay_auto">Otomatis</string>
+    <string name="swipe_overlay_speed">Kecepatan</string>
+    <string name="swipe_overlay_speed_value"><xliff:g id="speed">%1$s</xliff:g>x</string>
     <string name="swipe_overlay_percentage"><xliff:g id="percentage">%1$d</xliff:g>%%</string>
     <string name="alternative_thumbnails_invalid_api_url">URL API DeArrow tidak valid. Menggunakan default.</string>
     <string name="alternative_thumbnails_http_error">DeArrow mengembalikan HTTP <xliff:g id="status">%1$d</xliff:g></string>

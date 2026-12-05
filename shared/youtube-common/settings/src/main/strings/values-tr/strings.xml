@@ -11,6 +11,8 @@
     <string name="force_original_audio_summary">Dublajlı ses yerine orijinal sesi çalar.</string>
     <string name="disable_hdr_video">HDR videoyu kapat</string>
     <string name="disable_hdr_video_summary">YouTube\'a ekranınızın HDR desteklemediğini söyler.</string>
+    <string name="spoof_hdr_screen">HDR ekranı taklit et</string>
+    <string name="spoof_hdr_screen_summary">YouTube\'a ekranınızın HDR desteklediğini söyler, böylece telefonunuzun çözebildiği HDR videoları oynatır.</string>
     <string name="force_vp9_codec">VP9 kodekini zorla</string>
     <string name="force_vp9_codec_summary">Bazı telefonları ısıtan ve pili tüketen AV1\'i kapatır.</string>
     <string name="force_avc_codec">AVC kodekini zorla</string>

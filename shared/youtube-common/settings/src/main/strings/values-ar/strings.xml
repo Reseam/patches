@@ -11,6 +11,8 @@
     <string name="force_original_audio_summary">يشغّل الصوت الأصلي بدلًا من المسار المدبلج.</string>
     <string name="disable_hdr_video">تعطيل فيديو HDR</string>
     <string name="disable_hdr_video_summary">يُخبر YouTube أن شاشتك لا تدعم HDR.</string>
+    <string name="spoof_hdr_screen">انتحال شاشة HDR</string>
+    <string name="spoof_hdr_screen_summary">يخبر YouTube بأن شاشتك تدعم HDR، فيشغّل فيديوهات HDR التي يستطيع هاتفك فك ترميزها.</string>
     <string name="force_vp9_codec">فرض برنامج الترميز VP9</string>
     <string name="force_vp9_codec_summary">يُوقف AV1 الذي يجعل بعض الهواتف تسخن ويستنزف البطارية.</string>
     <string name="force_avc_codec">فرض برنامج الترميز AVC</string>

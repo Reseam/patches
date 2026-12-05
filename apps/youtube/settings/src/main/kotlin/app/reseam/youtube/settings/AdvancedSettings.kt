@@ -13,8 +13,12 @@ object AdvancedSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val featureFlagOverrides by text(default = "")
     val spoofDeviceDimensions by toggle(default = false)
     val openLinksExternally by toggle(default = true)
+    val useAndroidShareMenu by toggle(default = false)
     val bypassUrlRedirects by toggle(default = true)
     val checkWatchHistoryDns by toggle(default = true)
+    val disableLayoutExperiments by toggle(default = false)
+    val disableQuic by toggle(default = false)
+    val ungroupNotifications by toggle(default = false)
     val spoofAppVersion by toggle(default = false)
     val spoofAppVersionTarget by
         choice(

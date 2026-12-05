@@ -24,11 +24,19 @@
     <string name="change_start_page_vlll">Beğenilen videolar</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">Arama</string>
     <string name="change_start_page_com_google_android_youtube_action_open_shorts">Shorts</string>
+    <string name="fullscreen_video_size_fit">Sığdır</string>
+    <string name="fullscreen_video_size_fill">Doldur</string>
+    <string name="fullscreen_video_size_stretch">Uzat</string>
+    <string name="fullscreen_video_size_zoom">Yakınlaştır</string>
+    <string name="fullscreen_video_position_center">Orta</string>
+    <string name="fullscreen_video_position_top">Üst</string>
+    <string name="fullscreen_video_position_bottom">Alt</string>
     <string name="change_form_factor_default">Varsayılan</string>
     <string name="change_form_factor_0">Bilinmiyor</string>
     <string name="change_form_factor_1">Telefon</string>
     <string name="change_form_factor_2">Tablet</string>
     <string name="change_form_factor_4">Saat</string>
+    <string name="refresh_rate_default">Varsayılan</string>
     <string name="spoof_app_version_target_20_13_41">20.13.41: tam video işlem çubuğunu geri getirir</string>
     <string name="spoof_app_version_target_20_05_46">20.05.46: transkriptleri geri getirir</string>
     <string name="splash_screen_animation_style_0">Kapalı</string>
@@ -77,9 +85,19 @@
     <string name="ryd_dislike_percentage">Beğenmeme yüzdesini göster</string>
     <string name="ryd_compact_layout">Kompakt beğeni ve beğenmeme sayıları</string>
     <string name="ryd_estimated_like">Gizli beğeni sayılarını tahmin et</string>
+    <string name="ryd_feed_likes">Akışlarda beğeniler</string>
+    <string name="ryd_feed_likes_summary">Akış kartları videonun beğenilerini ve tüm oylar içindeki beğeni payını gösterir.</string>
+    <string name="ryd_feed_likes_text"><xliff:g id="likes">%1$s</xliff:g> (<xliff:g id="ratio">%2$s</xliff:g>)</string>
     <string name="ryd_toast_on_connection_error">Beğenmeme hizmeti bağlantı hatalarını göster</string>
     <string name="swipe_brightness">Parlaklık için kaydır</string>
     <string name="swipe_volume">Ses için kaydır</string>
+    <string name="swipe_speed">Oynatma hızı için kaydır</string>
+    <string name="swipe_speed_summary">Ekranın ortasında yukarı veya aşağı kaydırın.</string>
+    <string name="swipe_seek">Sarmak için yana kaydır</string>
+    <string name="swipe_next_previous">Sonraki veya önceki video için kaydır</string>
+    <string name="swipe_next_previous_summary">Oynatıcıda sola veya sağa kaydırın. Tam ekranda, sarmak için kaydırma kapalıyken çalışır.</string>
+    <string name="swipe_volume_boost">Ses yükseltme (%)</string>
+    <string name="swipe_volume_boost_summary">Tam sesin ötesine kaydırınca videoların ne kadar yükseleceği; yükseltme olmaması için 0.</string>
     <string name="swipe_press_to_engage">Kaydırmadan önce bas</string>
     <string name="swipe_haptic_feedback">Kaydırma dokunsal geri bildirimi</string>
     <string name="swipe_save_and_restore_brightness">Tam ekran dışında parlaklığı geri yükle</string>
@@ -99,6 +117,8 @@
     <string name="alt_thumbnail_search">Arama küçük resimleri</string>
     <string name="alt_thumbnail_dearrow_api_url_summary">Akışlarınızdaki videoları gören DeArrow sunucusu.</string>
     <string name="alt_thumbnail_dearrow_connection_toast">DeArrow bağlantı hatalarını göster</string>
+    <string name="dearrow_titles">DeArrow başlıkları</string>
+    <string name="dearrow_titles_summary">Akış kartları, güvenilir bir başlık varsa DeArrow topluluğunun oyladığı başlığı gösterir.</string>
     <string name="alt_thumbnail_stills_fast">Hızlı video kareleri</string>
     <string name="alt_thumbnail_stills_fast_summary">Daha düşük kaliteli kareleri önceden denetlemeden yükler. Eksik bir kare, yeniden yüklemeden sonra orijinal küçük resmi gösterir.</string>
     <string name="alt_thumbnail_stills_time">Video karesi konumu</string>
@@ -109,6 +129,8 @@
     <string name="pause_on_audio_interrupt">Ses kesintisinde duraklat</string>
     <string name="pause_on_audio_interrupt_summary">Başka bir uygulama ses çaldığında sesi kısmak yerine duraklatır.</string>
     <string name="open_links_externally">Bağlantıları tarayıcıda aç</string>
+    <string name="use_android_share_menu">Android paylaşım menüsünü kullan</string>
+    <string name="use_android_share_menu_summary">Paylaş düğmesi YouTube\'un menüsü yerine telefonunuzun paylaşım menüsünü açar.</string>
     <string name="bypass_url_redirects">Bağlantı yönlendirmelerini atla</string>
     <string name="bypass_url_redirects_summary">Bağlantıları, tıklamayı kaydeden YouTube yönlendirmesi yerine doğrudan açar.</string>
     <string name="remove_viewer_discretion_dialog">İzleyici takdiri iletişim kutusunu atla</string>
@@ -121,6 +143,11 @@
     <string name="change_start_page_always_summary">Başlangıç sayfasını yalnızca açılışta değil, Ana Sayfa her yüklendiğinde açar.</string>
     <string name="change_form_factor">Cihaz türü</string>
     <string name="change_form_factor_summary">YouTube\'un düzenini sunduğu cihaz türü.</string>
+    <string name="disable_layout_experiments">Düzen deneylerini devre dışı bırak</string>
+    <string name="disable_quic">QUIC\'i devre dışı bırak</string>
+    <string name="ungroup_notifications">Bildirimleri gruplama</string>
+    <string name="ungroup_notifications_summary">Her bildirim tek bir YouTube grubunda değil, ayrı görünür.</string>
+    <string name="disable_quic_summary">QUIC\'i yavaşlatan veya engelleyen ağlar için bunun yerine HTTPS ile bağlanır.</string>
     <string name="spoof_app_version">Uygulama sürümünü taklit et</string>
     <string name="spoof_app_version_summary">Daha eski bir uygulama sürümü bildirir; bu bazı eski düzenleri geri getirir.</string>
     <string name="spoof_app_version_target">Taklit edilen sürüm</string>
@@ -178,6 +205,8 @@
     <string name="hide_community_posts">Topluluk gönderilerini gizle</string>
     <string name="remove_feed_scroll_speed_limit">Akış kaydırma hızı sınırını kaldır</string>
     <string name="remove_feed_scroll_speed_limit_summary">Akışların telefonunuzdaki diğer listeler kadar hızlı kaymasını sağlar.</string>
+    <string name="stop_automatic_feed_refresh">Akışların otomatik yenilenmesini durdur</string>
+    <string name="stop_automatic_feed_refresh_summary">Uygulama arka planda kalmış olsa bile akışlar, yenilemek için çekene kadar gösterdiklerini korur.</string>
     <string name="hide_compact_banner">Kompakt bannerları gizle</string>
     <string name="hide_compact_banner_summary">Küçük tanıtım bannerlarını gizler.</string>
     <string name="hide_get_premium_button">Premium\'u edinin düğmesini gizle</string>
@@ -281,6 +310,14 @@
     <string name="hide_keyword_content_subscriptions_summary">Abonelikler\'de aşağıdaki bir ifadeyle eşleşen videoları gizler.</string>
     <string name="hide_keyword_content_search">Aramada anahtar kelimeleri filtrele</string>
     <string name="hide_keyword_content_search_summary">Aşağıdaki bir ifadeyle eşleşen arama sonuçlarını gizler.</string>
+    <string name="hide_keyword_content_comments">Yorumlarda anahtar kelimeleri filtrele</string>
+    <string name="hide_keyword_content_comments_summary">Aşağıdaki bir ifadeyle eşleşen yorum dizilerini gizler.</string>
+    <string name="hide_keyword_content_posts">Gönderilerde anahtar kelimeleri filtrele</string>
+    <string name="hide_keyword_content_posts_summary">Aşağıdaki bir ifadeyle eşleşen gönderileri gizler.</string>
+    <string name="hide_videos_shorter_than">Şundan kısa videoları gizle (dakika)</string>
+    <string name="hide_videos_shorter_than_summary">Akış ve arama videolarından bu süreden kısa olanlar gizlenir; 0\'da hiçbiri.</string>
+    <string name="hide_videos_longer_than">Şundan uzun videoları gizle (dakika)</string>
+    <string name="hide_videos_longer_than_summary">Akış ve arama videolarından bu süreden uzun olanlar gizlenir; 0\'da hiçbiri. Canlı yayınlar her zaman görünür.</string>
     <string name="hide_keyword_content_phrases">Anahtar ifadeler</string>
     <string name="hide_keyword_content_phrases_summary">Her satıra bir ifade. Yalnızca tam kelimelerle eşleşmesi için ifadeyi tırnak içine alın.</string>
     <string name="hide_shorts_ai_button">Shorts yapay zeka düğmesini gizle</string>
@@ -375,6 +412,8 @@
     <string name="caption_language">Altyazı dili</string>
     <string name="caption_language_summary">Her videoda altyazıyı bu dilde açar ve videoda bu dilde altyazı yoksa çevirir.</string>
     <string name="caption_language_off">Kapalı</string>
+    <string name="second_caption_language">İkinci altyazı dili</string>
+    <string name="second_caption_language_summary">Her altyazıyı bu dilde, altındaki bir satırda yeniden gösterir.</string>
     <string name="caption_language_app">Uygulama dili</string>
     <string name="disable_like_subscribe_glow">Beğen ve abone ol parıltısını kapat</string>
     <string name="hide_like_dislike_button">Beğen ve beğenme düğmesini gizle</string>
@@ -382,6 +421,15 @@
     <string name="hide_remix_button">Remiks düğmesini gizle</string>
     <string name="hide_save_button">Kaydet düğmesini gizle</string>
     <string name="hide_share_button">Paylaş düğmesini gizle</string>
+    <string name="hide_clip_button">Klip düğmesini gizle</string>
+    <string name="hide_thanks_button">Teşekkürler düğmesini gizle</string>
+    <string name="hide_shop_button">Mağaza düğmesini gizle</string>
+    <string name="hide_hype_button">Hype düğmesini gizle</string>
+    <string name="hide_promote_button">Tanıt düğmesini gizle</string>
+    <string name="hide_stop_ads_button">Reklamları durdur düğmesini gizle</string>
+    <string name="hide_report_button">Bildir düğmesini gizle</string>
+    <string name="hide_more_actions_button">Diğer işlemler düğmesini gizle</string>
+    <string name="hide_more_actions_button_summary">Klip, Bildir ve YouTube\'un oraya taşıdığı diğer işlemlere artık erişilemez.</string>
     <string name="hide_ask_button">Sor düğmesini gizle</string>
     <string name="hide_ask_button_summary">Videoların altındaki Gemini düğmesini gizler.</string>
     <string name="hide_info_cards">Bilgi kartlarını gizle</string>
@@ -429,6 +477,18 @@
     <string name="miniplayer_width_dip_summary">Ekranınıza sığacak kadarla sınırlıdır.</string>
     <string name="compact_miniplayer">Kompakt mini oynatıcı</string>
     <string name="compact_miniplayer_summary">Küçültülen videoyu gezinme çubuğunun üstünde bir şerit olarak gösterir. Açmak için dokunun veya yukarı kaydırın, kapatmak için aşağı kaydırın.</string>
+    <string name="long_press_to_select_text">Metni seçmek için uzun basın</string>
+    <string name="long_press_to_select_text_summary">Metnini seçmek veya kopyalamak için bir başlığa, yoruma, açıklamaya ya da gönderiye uzun basın.</string>
+    <string name="select_text_copied">Metin kopyalandı</string>
+    <string name="hide_status_bar">Durum çubuğunu gizle</string>
+    <string name="hide_status_bar_summary">Kısa bir süre görmek için üst kenardan aşağı kaydırın.</string>
+    <string name="app_animations">Uygulama animasyonları</string>
+    <string name="app_animations_summary">YouTube bazı animasyonları azaltabilir veya kapatabilir.</string>
+    <string name="app_animations_default">Varsayılan</string>
+    <string name="app_animations_on">Her zaman açık</string>
+    <string name="app_animations_off">Her zaman kapalı</string>
+    <string name="refresh_rate">Yenileme hızı</string>
+    <string name="refresh_rate_summary">Ekranınızın desteklediği en yakın hızı kullanır.</string>
     <string name="gradient_loading_screen">Renk geçişli yükleme ekranı</string>
     <string name="gradient_loading_screen_summary">Uygulama yüklenirken YouTube\'un renk geçişini gösterir.</string>
     <string name="splash_screen_animation_style">Açılış ekranı animasyonu</string>
@@ -466,12 +526,28 @@
     <string name="download_shorts">Shorts\'u indir</string>
     <string name="download_shorts_summary">Oynatıcıda, akışlarda, aramada ve kanallarda Shorts menülerine İndir seçeneğini ekler.</string>
     <string name="download_shorts_checking">İndirme denetleniyor…</string>
+    <string name="save_post_images">Gönderi resimlerini kaydet</string>
+    <string name="save_post_images_summary">Resimli gönderilerin ⋮ menüsüne Resmi kaydet ekler.</string>
+    <string name="save_post_image">Resmi kaydet</string>
+    <string name="save_post_image_numbered">Resmi kaydet (<xliff:g id="number">%1$d</xliff:g>/<xliff:g id="count">%2$d</xliff:g>)</string>
     <string name="download_format">İndirme biçimi</string>
     <string name="download_format_summary">MP4 daha çok uygulamada oynar ama 1080p\'de durur.</string>
     <string name="download_format_automatic">Otomatik</string>
     <string name="external_downloader_package_name">Harici indirici paketi</string>
     <string name="external_downloader_package_name_summary">İndirici uygulamanın paket adı.</string>
     <string name="disable_autoplay_in_playlists">Oynatma listelerinde ve sırada otomatik oynatmayı kapat</string>
+    <string name="fullscreen_video_size">Tam ekran video boyutu</string>
+    <string name="fullscreen_video_size_summary">Doldur kenarları kırpar, Uzat görüntüyü bozar.</string>
+    <string name="fullscreen_video_zoom">Tam ekran yakınlaştırma (%)</string>
+    <string name="fullscreen_video_zoom_summary">Yakınlaştır seçeneğinin videoyu ne kadar büyüteceği, 100 ile 400 arası.</string>
+    <string name="fullscreen_video_position">Tam ekran video konumu</string>
+    <string name="fullscreen_video_position_summary">Video ekranı doldurmadığında nerede durduğu veya kırpıldığında hangi kısmın göründüğü.</string>
+    <string name="exit_fullscreen_at_end">Video bitince tam ekrandan çık</string>
+    <string name="disable_pinch_to_zoom">Sıkıştırarak yakınlaştırmayı devre dışı bırak</string>
+    <string name="play_playlists_in_reverse">Oynatma listelerini tersten oynat</string>
+    <string name="play_playlists_in_reverse_summary">Otomatik oynatma, oynatma listesinin son videosundan ilkine gider.</string>
+    <string name="disable_inactivity_pause">Hareketsizlik duraklatmasını devre dışı bırak</string>
+    <string name="disable_inactivity_pause_summary">Hâlâ izleyip izlemediğinizi sormak için duraklatmak yerine oynatmaya devam eder.</string>
     <string name="loop_video">Videoyu döngüye al</string>
     <string name="loop_video_button">Videoyu döngüye al düğmesi</string>
     <string name="video_quality_default">Kablosuz ağda varsayılan kalite</string>
@@ -500,6 +576,10 @@
     <string name="remember_playback_speed">Oynatma hızını hatırla</string>
     <string name="remember_playback_speed_summary">Sonraki videolar için seçtiğiniz son hızı kullanır.</string>
     <string name="playback_speed_dialog_button">Oynatma hızı düğmesi</string>
+    <string name="disable_stable_volume">Kararlı sesi devre dışı bırak</string>
+    <string name="disable_stable_volume_summary">Sessiz ve yüksek bölümlerin benzer duyulmasını sağlayan sıkıştırmayı kapatır.</string>
+    <string name="play_loud_videos_at_full_volume">Yüksek sesli videoları tam seste oynat</string>
+    <string name="play_loud_videos_at_full_volume_summary">Bazı videolar o zaman diğerlerinden çok daha yüksek çalar.</string>
     <string name="remove_background_playback_restrictions">Arka planda oynatma</string>
     <string name="remove_background_playback_restrictions_summary">Uygulamadan çıktığınızda videoların oynamaya devam etmesini sağlar.</string>
     <string name="allow_shorts_background_playback">Shorts\'un arka planda oynatılmasına izin ver</string>
@@ -553,6 +633,7 @@
     <string name="section_codecs">Kodekler</string>
     <string name="section_experiments">Deneyler</string>
     <string name="section_player">Oynatıcı</string>
+    <string name="section_fullscreen">Tam ekran</string>
     <string name="section_links">Bağlantılar</string>
     <string name="section_privacy">Gizlilik</string>
     <string name="section_device_dimensions">Cihaz boyutları</string>
@@ -580,6 +661,9 @@
     <string name="section_sponsorblock_colors">SponsorBlock renkleri</string>
     <string name="section_alternative_thumbnails">Alternatif küçük resimler</string>
     <string name="section_app_version">Uygulama sürümü</string>
+    <string name="section_layout">Düzen</string>
+    <string name="section_network">Ağ</string>
+    <string name="section_notifications">Bildirimler</string>
     <string name="section_ads">Reklamlar</string>
     <string name="section_settings_menu">Ayarlar menüsü</string>
     <string name="section_shorts">Shorts</string>
@@ -592,6 +676,7 @@
     <string name="live_rings_open_channel">Canlı halkaları kanalı açar</string>
     <string name="live_rings_open_channel_summary">Canlı halkasına dokunmak canlı yayın yerine kanalı açar.</string>
     <string name="section_keyword_filter">Anahtar kelime filtresi</string>
+    <string name="section_video_length">Video uzunluğu</string>
     <string name="section_custom_filter">Özel filtre</string>
     <string name="section_player_overlay">Oynatıcı kaplaması</string>
     <string name="section_end_screen">Bitiş ekranı</string>
@@ -691,6 +776,8 @@
     <string name="swipe_overlay_brightness">Parlaklık</string>
     <string name="swipe_overlay_volume">Ses</string>
     <string name="swipe_overlay_auto">Otomatik</string>
+    <string name="swipe_overlay_speed">Hız</string>
+    <string name="swipe_overlay_speed_value"><xliff:g id="speed">%1$s</xliff:g>x</string>
     <string name="swipe_overlay_percentage">%%<xliff:g id="percentage">%1$d</xliff:g></string>
     <string name="alternative_thumbnails_invalid_api_url">Geçersiz DeArrow API URL\'si. Varsayılan kullanılıyor.</string>
     <string name="alternative_thumbnails_http_error">DeArrow HTTP <xliff:g id="status">%1$d</xliff:g> döndürdü</string>

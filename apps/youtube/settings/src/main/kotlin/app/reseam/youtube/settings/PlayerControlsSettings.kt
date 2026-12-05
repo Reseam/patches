@@ -25,6 +25,10 @@ private val doubleTapSeekChoices =
 object PlayerControlsSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val swipeBrightness by toggle(default = true)
     val swipeVolume by toggle(default = true)
+    val swipeSpeed by toggle(default = false)
+    val swipeSeek by toggle(default = false)
+    val swipeNextPrevious by toggle(default = false)
+    val swipeVolumeBoost by text(default = "0")
     val swipePressToEngage by toggle(default = false)
     val swipeHapticFeedback by toggle(default = true)
     val swipeSaveAndRestoreBrightness by toggle(default = true)

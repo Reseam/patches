@@ -3,7 +3,9 @@
 
 package app.reseam.youtube.settings
 
+import app.reseam.patch.settings.Choice
 import app.reseam.patch.settings.SettingsGroup
+import app.reseam.patch.settings.choice
 import app.reseam.patch.settings.text
 import app.reseam.patch.settings.toggle
 
@@ -11,6 +13,8 @@ object PlayerSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val disableSignInToTvPopup by toggle(default = false)
     val disableAmbientMode by toggle(default = false)
     val disableAutoplayInPlaylists by toggle(default = false)
+    val disableInactivityPause by toggle(default = false)
+    val playPlaylistsInReverse by toggle(default = false)
     val disableFullscreenAmbientMode by toggle(default = true)
     val hideChannelBar by toggle(default = false)
     val hideChannelWatermark by toggle(default = true)
@@ -24,6 +28,30 @@ object PlayerSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val hideUploadTime by toggle(default = false)
     val hideVideoTitle by toggle(default = false)
     val openVideosFullscreen by toggle(default = false)
+    val fullscreenVideoSize by
+        choice(
+            default = "FIT",
+            choices =
+                listOf(
+                    Choice("FIT", YouTubeStrings.fullscreenVideoSizeFit),
+                    Choice("FILL", YouTubeStrings.fullscreenVideoSizeFill),
+                    Choice("STRETCH", YouTubeStrings.fullscreenVideoSizeStretch),
+                    Choice("ZOOM", YouTubeStrings.fullscreenVideoSizeZoom),
+                ),
+        )
+    val fullscreenVideoZoom by text(default = "125")
+    val fullscreenVideoPosition by
+        choice(
+            default = "CENTER",
+            choices =
+                listOf(
+                    Choice("CENTER", YouTubeStrings.fullscreenVideoPositionCenter),
+                    Choice("TOP", YouTubeStrings.fullscreenVideoPositionTop),
+                    Choice("BOTTOM", YouTubeStrings.fullscreenVideoPositionBottom),
+                ),
+        )
+    val exitFullscreenAtEnd by toggle(default = false)
+    val disablePinchToZoom by toggle(default = false)
     val hideMiniplayerOverlayButtons by toggle(default = false)
     val hideMiniplayerSubtext by toggle(default = false)
     val miniplayerWidthDip by text(default = "192")

@@ -11,6 +11,8 @@
     <string name="force_original_audio_summary">ڈب شدہ ٹریک کے بجائے اصل آڈیو چلاتا ہے۔</string>
     <string name="disable_hdr_video">HDR ویڈیو غیر فعال کریں</string>
     <string name="disable_hdr_video_summary">YouTube کو بتاتا ہے کہ آپ کی اسکرین HDR نہیں رکھتی۔</string>
+    <string name="spoof_hdr_screen">HDR اسکرین ظاہر کریں</string>
+    <string name="spoof_hdr_screen_summary">YouTube کو بتاتا ہے کہ آپ کی اسکرین میں HDR ہے، تاکہ وہ وہ HDR ویڈیوز چلائے جنہیں آپ کا فون ڈی کوڈ کر سکتا ہے۔</string>
     <string name="force_vp9_codec">VP9 کوڈیک لازمی کریں</string>
     <string name="force_vp9_codec_summary">AV1 بند کرتا ہے، جس سے کچھ فون گرم ہوتے ہیں اور بیٹری جلد ختم ہوتی ہے۔</string>
     <string name="force_avc_codec">AVC کوڈیک لازمی کریں</string>

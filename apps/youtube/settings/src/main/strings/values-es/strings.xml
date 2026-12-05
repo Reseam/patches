@@ -24,11 +24,19 @@
     <string name="change_start_page_vlll">Videos que me gustan</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">Búsqueda</string>
     <string name="change_start_page_com_google_android_youtube_action_open_shorts">Shorts</string>
+    <string name="fullscreen_video_size_fit">Ajustar</string>
+    <string name="fullscreen_video_size_fill">Rellenar</string>
+    <string name="fullscreen_video_size_stretch">Estirar</string>
+    <string name="fullscreen_video_size_zoom">Zoom</string>
+    <string name="fullscreen_video_position_center">Centro</string>
+    <string name="fullscreen_video_position_top">Arriba</string>
+    <string name="fullscreen_video_position_bottom">Abajo</string>
     <string name="change_form_factor_default">Predeterminado</string>
     <string name="change_form_factor_0">Desconocido</string>
     <string name="change_form_factor_1">Teléfono</string>
     <string name="change_form_factor_2">Tablet</string>
     <string name="change_form_factor_4">Reloj</string>
+    <string name="refresh_rate_default">Predeterminada</string>
     <string name="spoof_app_version_target_20_13_41">20.13.41: recupera la barra de acciones completa del video</string>
     <string name="spoof_app_version_target_20_05_46">20.05.46: recupera las transcripciones</string>
     <string name="splash_screen_animation_style_0">Desactivado</string>
@@ -77,9 +85,19 @@
     <string name="ryd_dislike_percentage">Mostrar porcentaje de No me gusta</string>
     <string name="ryd_compact_layout">Contadores compactos de Me gusta y No me gusta</string>
     <string name="ryd_estimated_like">Estimar los Me gusta ocultos</string>
+    <string name="ryd_feed_likes">Me gusta en los feeds</string>
+    <string name="ryd_feed_likes_summary">Las tarjetas de los feeds muestran los Me gusta del vídeo y su proporción entre todos los votos.</string>
+    <string name="ryd_feed_likes_text"><xliff:g id="likes">%1$s</xliff:g> (<xliff:g id="ratio">%2$s</xliff:g>)</string>
     <string name="ryd_toast_on_connection_error">Mostrar errores de conexión del servicio de No me gusta</string>
     <string name="swipe_brightness">Deslizar para el brillo</string>
     <string name="swipe_volume">Deslizar para el volumen</string>
+    <string name="swipe_speed">Deslizar para la velocidad de reproducción</string>
+    <string name="swipe_speed_summary">Desliza hacia arriba o hacia abajo en el centro de la pantalla.</string>
+    <string name="swipe_seek">Deslizar de lado para avanzar</string>
+    <string name="swipe_next_previous">Deslizar para el vídeo siguiente o anterior</string>
+    <string name="swipe_next_previous_summary">Desliza a la izquierda o a la derecha sobre el reproductor. En pantalla completa funciona si deslizar para avanzar está desactivado.</string>
+    <string name="swipe_volume_boost">Aumento de volumen (%)</string>
+    <string name="swipe_volume_boost_summary">Cuánto más alto suenan los vídeos al deslizar más allá del volumen máximo, o 0 para no aumentarlo.</string>
     <string name="swipe_press_to_engage">Pulsar antes de deslizar</string>
     <string name="swipe_haptic_feedback">Vibración al deslizar</string>
     <string name="swipe_save_and_restore_brightness">Restaurar brillo fuera de pantalla completa</string>
@@ -99,6 +117,8 @@
     <string name="alt_thumbnail_search">Miniaturas de la búsqueda</string>
     <string name="alt_thumbnail_dearrow_api_url_summary">El servidor de DeArrow, que ve los videos de tus feeds.</string>
     <string name="alt_thumbnail_dearrow_connection_toast">Mostrar errores de conexión de DeArrow</string>
+    <string name="dearrow_titles">Títulos de DeArrow</string>
+    <string name="dearrow_titles_summary">Las tarjetas de los feeds muestran el título votado por la comunidad de DeArrow, si tiene uno de confianza.</string>
     <string name="alt_thumbnail_stills_fast">Fotogramas rápidos</string>
     <string name="alt_thumbnail_stills_fast_summary">Carga fotogramas de menor calidad sin comprobarlos antes. Si falta un fotograma, se muestra la miniatura original tras recargar.</string>
     <string name="alt_thumbnail_stills_time">Posición del fotograma</string>
@@ -109,6 +129,8 @@
     <string name="pause_on_audio_interrupt">Pausar cuando otra app suena</string>
     <string name="pause_on_audio_interrupt_summary">Pausa en lugar de bajar el volumen cuando otra app reproduce sonido.</string>
     <string name="open_links_externally">Abrir enlaces en el navegador</string>
+    <string name="use_android_share_menu">Usar el menú de compartir de Android</string>
+    <string name="use_android_share_menu_summary">El botón de compartir abre el menú de compartir de tu teléfono en lugar del de YouTube.</string>
     <string name="bypass_url_redirects">Evitar redirecciones de enlaces</string>
     <string name="bypass_url_redirects_summary">Abre los enlaces directamente en lugar de pasar por la redirección de YouTube, que registra el clic.</string>
     <string name="remove_viewer_discretion_dialog">Omitir aviso de contenido delicado</string>
@@ -121,6 +143,11 @@
     <string name="change_start_page_always_summary">Abre la página de inicio cada vez que se carga Inicio, no solo al arrancar.</string>
     <string name="change_form_factor">Formato de dispositivo</string>
     <string name="change_form_factor_summary">El tipo de dispositivo para el que YouTube sirve su diseño.</string>
+    <string name="disable_layout_experiments">Desactivar experimentos de diseño</string>
+    <string name="disable_quic">Desactivar QUIC</string>
+    <string name="ungroup_notifications">Desagrupar notificaciones</string>
+    <string name="ungroup_notifications_summary">Cada notificación aparece por separado en lugar de en un grupo de YouTube.</string>
+    <string name="disable_quic_summary">Se conecta por HTTPS, para redes que ralentizan o bloquean QUIC.</string>
     <string name="spoof_app_version">Falsear versión de la app</string>
     <string name="spoof_app_version_summary">Indica una versión anterior de la app, lo que recupera algunos diseños antiguos.</string>
     <string name="spoof_app_version_target">Versión falseada</string>
@@ -178,6 +205,8 @@
     <string name="hide_community_posts">Ocultar publicaciones de la comunidad</string>
     <string name="remove_feed_scroll_speed_limit">Quitar límite de velocidad de desplazamiento del feed</string>
     <string name="remove_feed_scroll_speed_limit_summary">Deja que los feeds se desplacen tan rápido como otras listas de tu teléfono.</string>
+    <string name="stop_automatic_feed_refresh">Detener la actualización automática de los feeds</string>
+    <string name="stop_automatic_feed_refresh_summary">Los feeds mantienen lo que muestran hasta que tires para actualizar, aunque la app haya estado en segundo plano.</string>
     <string name="hide_compact_banner">Ocultar banners compactos</string>
     <string name="hide_compact_banner_summary">Oculta los banners promocionales pequeños.</string>
     <string name="hide_get_premium_button">Ocultar botón Obtener Premium</string>
@@ -281,6 +310,14 @@
     <string name="hide_keyword_content_subscriptions_summary">Oculta los videos de Suscripciones que coinciden con una frase de abajo.</string>
     <string name="hide_keyword_content_search">Filtrar palabras clave en la búsqueda</string>
     <string name="hide_keyword_content_search_summary">Oculta los resultados de búsqueda que coinciden con una frase de abajo.</string>
+    <string name="hide_keyword_content_comments">Filtrar palabras clave en los comentarios</string>
+    <string name="hide_keyword_content_comments_summary">Oculta los hilos de comentarios que coincidan con una frase de abajo.</string>
+    <string name="hide_keyword_content_posts">Filtrar palabras clave en las publicaciones</string>
+    <string name="hide_keyword_content_posts_summary">Oculta las publicaciones que coincidan con una frase de abajo.</string>
+    <string name="hide_videos_shorter_than">Ocultar vídeos de menos de (minutos)</string>
+    <string name="hide_videos_shorter_than_summary">Se ocultan los vídeos de feeds y búsquedas más cortos que esto; con 0, ninguno.</string>
+    <string name="hide_videos_longer_than">Ocultar vídeos de más de (minutos)</string>
+    <string name="hide_videos_longer_than_summary">Se ocultan los vídeos de feeds y búsquedas más largos que esto; con 0, ninguno. Los directos siempre se muestran.</string>
     <string name="hide_keyword_content_phrases">Frases de palabras clave</string>
     <string name="hide_keyword_content_phrases_summary">Una frase por línea. Pon una frase entre comillas para que solo coincida con palabras completas.</string>
     <string name="hide_shorts_ai_button">Ocultar botón de IA de Shorts</string>
@@ -375,6 +412,8 @@
     <string name="caption_language">Idioma de los subtítulos</string>
     <string name="caption_language_summary">Activa los subtítulos en este idioma en todos los videos y los traduce cuando un video no los tiene en él.</string>
     <string name="caption_language_off">Desactivado</string>
+    <string name="second_caption_language">Segundo idioma de subtítulos</string>
+    <string name="second_caption_language_summary">Muestra cada subtítulo otra vez en este idioma, en una línea debajo.</string>
     <string name="caption_language_app">Idioma de la app</string>
     <string name="disable_like_subscribe_glow">Desactivar brillo de Me gusta y Suscribirse</string>
     <string name="hide_like_dislike_button">Ocultar botón Me gusta y No me gusta</string>
@@ -382,6 +421,15 @@
     <string name="hide_remix_button">Ocultar botón de remix</string>
     <string name="hide_save_button">Ocultar botón de guardar</string>
     <string name="hide_share_button">Ocultar botón de compartir</string>
+    <string name="hide_clip_button">Ocultar el botón Clip</string>
+    <string name="hide_thanks_button">Ocultar el botón Gracias</string>
+    <string name="hide_shop_button">Ocultar el botón Tienda</string>
+    <string name="hide_hype_button">Ocultar el botón Hype</string>
+    <string name="hide_promote_button">Ocultar el botón Promocionar</string>
+    <string name="hide_stop_ads_button">Ocultar el botón para quitar anuncios</string>
+    <string name="hide_report_button">Ocultar el botón Denunciar</string>
+    <string name="hide_more_actions_button">Ocultar el botón Más acciones</string>
+    <string name="hide_more_actions_button_summary">Clip, Denunciar y las demás acciones que YouTube mueve ahí dejan de estar a tu alcance.</string>
     <string name="hide_ask_button">Ocultar botón Preguntar</string>
     <string name="hide_ask_button_summary">Oculta el botón de Gemini debajo de los videos.</string>
     <string name="hide_info_cards">Ocultar tarjetas de información</string>
@@ -429,6 +477,18 @@
     <string name="miniplayer_width_dip_summary">Limitado a lo que cabe en tu pantalla.</string>
     <string name="compact_miniplayer">Minirreproductor compacto</string>
     <string name="compact_miniplayer_summary">Muestra el video minimizado como una barra encima de la barra de navegación. Toca o desliza hacia arriba para abrirlo y desliza hacia abajo para cerrarlo.</string>
+    <string name="long_press_to_select_text">Mantener pulsado para seleccionar texto</string>
+    <string name="long_press_to_select_text_summary">Mantén pulsado un título, comentario, descripción o publicación para seleccionar o copiar su texto.</string>
+    <string name="select_text_copied">Texto copiado</string>
+    <string name="hide_status_bar">Ocultar la barra de estado</string>
+    <string name="hide_status_bar_summary">Desliza hacia abajo desde el borde superior para verla un momento.</string>
+    <string name="app_animations">Animaciones de la app</string>
+    <string name="app_animations_summary">YouTube puede reducir o quitar algunas animaciones.</string>
+    <string name="app_animations_default">Predeterminadas</string>
+    <string name="app_animations_on">Siempre activadas</string>
+    <string name="app_animations_off">Siempre desactivadas</string>
+    <string name="refresh_rate">Frecuencia de actualización</string>
+    <string name="refresh_rate_summary">Usa la frecuencia más cercana que admita tu pantalla.</string>
     <string name="gradient_loading_screen">Pantalla de carga con degradado</string>
     <string name="gradient_loading_screen_summary">Muestra el degradado de YouTube mientras carga la app.</string>
     <string name="splash_screen_animation_style">Animación de la pantalla de inicio</string>
@@ -466,12 +526,28 @@
     <string name="download_shorts">Descargar Shorts</string>
     <string name="download_shorts_summary">Añade Descargar a los menús de los Shorts en el reproductor, los feeds, la búsqueda y los canales.</string>
     <string name="download_shorts_checking">Comprobando la descarga…</string>
+    <string name="save_post_images">Guardar imágenes de publicaciones</string>
+    <string name="save_post_images_summary">Añade Guardar imagen al menú ⋮ de las publicaciones con imágenes.</string>
+    <string name="save_post_image">Guardar imagen</string>
+    <string name="save_post_image_numbered">Guardar imagen <xliff:g id="number">%1$d</xliff:g> de <xliff:g id="count">%2$d</xliff:g></string>
     <string name="download_format">Formato de descarga</string>
     <string name="download_format_summary">MP4 se reproduce en más apps, pero llega solo hasta 1080p.</string>
     <string name="download_format_automatic">Automática</string>
     <string name="external_downloader_package_name">Paquete del descargador externo</string>
     <string name="external_downloader_package_name_summary">El nombre de paquete de la app de descargas.</string>
     <string name="disable_autoplay_in_playlists">Desactivar reproducción automática en playlists y en la cola</string>
+    <string name="fullscreen_video_size">Tamaño del vídeo en pantalla completa</string>
+    <string name="fullscreen_video_size_summary">Rellenar recorta los bordes y Estirar deforma la imagen.</string>
+    <string name="fullscreen_video_zoom">Zoom en pantalla completa (%)</string>
+    <string name="fullscreen_video_zoom_summary">Cuánto amplía Zoom el vídeo, de 100 a 400.</string>
+    <string name="fullscreen_video_position">Posición del vídeo en pantalla completa</string>
+    <string name="fullscreen_video_position_summary">Dónde queda el vídeo cuando no llena la pantalla, o qué parte se ve cuando se recorta.</string>
+    <string name="exit_fullscreen_at_end">Salir de pantalla completa cuando termina un vídeo</string>
+    <string name="disable_pinch_to_zoom">Desactivar el pellizco para hacer zoom</string>
+    <string name="play_playlists_in_reverse">Reproducir playlists al revés</string>
+    <string name="play_playlists_in_reverse_summary">La reproducción automática va del último vídeo de una playlist al primero.</string>
+    <string name="disable_inactivity_pause">Desactivar la pausa por inactividad</string>
+    <string name="disable_inactivity_pause_summary">Sigue reproduciendo en lugar de pausar para preguntar si sigues viendo.</string>
     <string name="loop_video">Repetir video</string>
     <string name="loop_video_button">Botón de repetir video</string>
     <string name="video_quality_default">Calidad predeterminada con Wi-Fi</string>
@@ -500,6 +576,10 @@
     <string name="remember_playback_speed">Recordar velocidad de reproducción</string>
     <string name="remember_playback_speed_summary">Usa la última velocidad que elegiste para los siguientes videos.</string>
     <string name="playback_speed_dialog_button">Botón de velocidad de reproducción</string>
+    <string name="disable_stable_volume">Desactivar el volumen estable</string>
+    <string name="disable_stable_volume_summary">Desactiva la compresión que hace que las partes bajas y altas suenen parecido.</string>
+    <string name="play_loud_videos_at_full_volume">Reproducir vídeos fuertes a todo volumen</string>
+    <string name="play_loud_videos_at_full_volume_summary">Algunos vídeos sonarán entonces mucho más alto que otros.</string>
     <string name="remove_background_playback_restrictions">Reproducción en segundo plano</string>
     <string name="remove_background_playback_restrictions_summary">Sigue reproduciendo los videos cuando sales de la app.</string>
     <string name="allow_shorts_background_playback">Permitir Shorts en segundo plano</string>
@@ -553,6 +633,7 @@
     <string name="section_codecs">Códecs</string>
     <string name="section_experiments">Experimentos</string>
     <string name="section_player">Reproductor</string>
+    <string name="section_fullscreen">Pantalla completa</string>
     <string name="section_links">Enlaces</string>
     <string name="section_privacy">Privacidad</string>
     <string name="section_device_dimensions">Dimensiones del dispositivo</string>
@@ -580,6 +661,9 @@
     <string name="section_sponsorblock_colors">Colores de SponsorBlock</string>
     <string name="section_alternative_thumbnails">Miniaturas alternativas</string>
     <string name="section_app_version">Versión de la app</string>
+    <string name="section_layout">Diseño</string>
+    <string name="section_network">Red</string>
+    <string name="section_notifications">Notificaciones</string>
     <string name="section_ads">Anuncios</string>
     <string name="section_settings_menu">Menú de ajustes</string>
     <string name="section_shorts">Shorts</string>
@@ -592,6 +676,7 @@
     <string name="live_rings_open_channel">Los círculos de En vivo abren el canal</string>
     <string name="live_rings_open_channel_summary">Tocar un círculo de En vivo abre el canal en lugar de la transmisión en vivo.</string>
     <string name="section_keyword_filter">Filtro de palabras clave</string>
+    <string name="section_video_length">Duración del vídeo</string>
     <string name="section_custom_filter">Filtro personalizado</string>
     <string name="section_player_overlay">Capa del reproductor</string>
     <string name="section_end_screen">Pantalla final</string>
@@ -691,6 +776,8 @@
     <string name="swipe_overlay_brightness">Brillo</string>
     <string name="swipe_overlay_volume">Volumen</string>
     <string name="swipe_overlay_auto">Automática</string>
+    <string name="swipe_overlay_speed">Velocidad</string>
+    <string name="swipe_overlay_speed_value"><xliff:g id="speed">%1$s</xliff:g>x</string>
     <string name="swipe_overlay_percentage"><xliff:g id="percentage">%1$d</xliff:g>%%</string>
     <string name="alternative_thumbnails_invalid_api_url">La URL de la API de DeArrow no es válida. Se usa la predeterminada.</string>
     <string name="alternative_thumbnails_http_error">DeArrow devolvió HTTP <xliff:g id="status">%1$d</xliff:g></string>

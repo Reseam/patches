@@ -24,11 +24,19 @@
     <string name="change_start_page_vlll">پسند کردہ ویڈیوز</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">تلاش</string>
     <string name="change_start_page_com_google_android_youtube_action_open_shorts">Shorts</string>
+    <string name="fullscreen_video_size_fit">فٹ</string>
+    <string name="fullscreen_video_size_fill">بھریں</string>
+    <string name="fullscreen_video_size_stretch">کھینچیں</string>
+    <string name="fullscreen_video_size_zoom">زوم</string>
+    <string name="fullscreen_video_position_center">درمیان</string>
+    <string name="fullscreen_video_position_top">اوپر</string>
+    <string name="fullscreen_video_position_bottom">نیچے</string>
     <string name="change_form_factor_default">ڈیفالٹ</string>
     <string name="change_form_factor_0">نامعلوم</string>
     <string name="change_form_factor_1">فون</string>
     <string name="change_form_factor_2">ٹیبلیٹ</string>
     <string name="change_form_factor_4">واچ</string>
+    <string name="refresh_rate_default">ڈیفالٹ</string>
     <string name="spoof_app_version_target_20_13_41">20.13.41: مکمل ویڈیو ایکشن بار بحال کرتا ہے</string>
     <string name="spoof_app_version_target_20_05_46">20.05.46: ٹرانسکرپٹس بحال کرتا ہے</string>
     <string name="splash_screen_animation_style_0">آف</string>
@@ -77,9 +85,19 @@
     <string name="ryd_dislike_percentage">ناپسند کا فیصد دکھائیں</string>
     <string name="ryd_compact_layout">پسند اور ناپسند کی کمپیکٹ تعداد</string>
     <string name="ryd_estimated_like">چھپی ہوئی پسند کی تعداد کا اندازہ لگائیں</string>
+    <string name="ryd_feed_likes">فیڈز میں لائکس</string>
+    <string name="ryd_feed_likes_summary">فیڈ کارڈز ویڈیو کے لائکس اور تمام ووٹوں میں لائکس کا حصہ دکھاتے ہیں۔</string>
+    <string name="ryd_feed_likes_text"><xliff:g id="likes">%1$s</xliff:g> (<xliff:g id="ratio">%2$s</xliff:g>)</string>
     <string name="ryd_toast_on_connection_error">ناپسند سروس سے کنکشن کی خرابیاں دکھائیں</string>
     <string name="swipe_brightness">چمک کے لیے سوائپ کریں</string>
     <string name="swipe_volume">والیوم کے لیے سوائپ کریں</string>
+    <string name="swipe_speed">پلے بیک کی رفتار کے لیے سوائپ</string>
+    <string name="swipe_speed_summary">اسکرین کے درمیان میں اوپر یا نیچے سوائپ کریں۔</string>
+    <string name="swipe_seek">آگے پیچھے کرنے کے لیے سائیڈ پر سوائپ</string>
+    <string name="swipe_next_previous">اگلی یا پچھلی ویڈیو کے لیے سوائپ</string>
+    <string name="swipe_next_previous_summary">پلیئر پر بائیں یا دائیں سوائپ کریں۔ فل اسکرین میں یہ تب کام کرتا ہے جب آگے پیچھے کرنے والا سوائپ بند ہو۔</string>
+    <string name="swipe_volume_boost">آواز کا بوسٹ (%)</string>
+    <string name="swipe_volume_boost_summary">پوری آواز سے آگے سوائپ کرنے پر ویڈیوز کتنی تیز ہوں، یا بوسٹ نہ کرنے کے لیے 0۔</string>
     <string name="swipe_press_to_engage">سوائپ سے پہلے دبائیں</string>
     <string name="swipe_haptic_feedback">سوائپ پر ہیپٹک فیڈبیک</string>
     <string name="swipe_save_and_restore_brightness">فل اسکرین سے باہر چمک بحال کریں</string>
@@ -99,6 +117,8 @@
     <string name="alt_thumbnail_search">تلاش کے تھمب نیلز</string>
     <string name="alt_thumbnail_dearrow_api_url_summary">DeArrow سرور، جو آپ کی فیڈز میں موجود ویڈیوز دیکھتا ہے۔</string>
     <string name="alt_thumbnail_dearrow_connection_toast">DeArrow کنکشن کی خرابیاں دکھائیں</string>
+    <string name="dearrow_titles">DeArrow عنوانات</string>
+    <string name="dearrow_titles_summary">قابلِ بھروسا عنوان ہو تو فیڈ کارڈز DeArrow کمیونٹی کا منتخب کردہ عنوان دکھاتے ہیں۔</string>
     <string name="alt_thumbnail_stills_fast">تیز ساکن فریمز</string>
     <string name="alt_thumbnail_stills_fast_summary">کم کوالٹی کے ساکن فریمز پہلے چیک کیے بغیر لوڈ کرتا ہے۔ غائب فریم کی جگہ دوبارہ لوڈ کرنے پر اصل تھمب نیل دکھائی دیتا ہے۔</string>
     <string name="alt_thumbnail_stills_time">ساکن فریم کا مقام</string>
@@ -109,6 +129,8 @@
     <string name="pause_on_audio_interrupt">آڈیو میں رکاوٹ پر روکیں</string>
     <string name="pause_on_audio_interrupt_summary">جب کوئی دوسری ایپ آواز چلائے تو والیوم کم کرنے کے بجائے پلے بیک روک دیتا ہے۔</string>
     <string name="open_links_externally">لنکس براؤزر میں کھولیں</string>
+    <string name="use_android_share_menu">Android کا شیئر مینیو استعمال کریں</string>
+    <string name="use_android_share_menu_summary">شیئر بٹن YouTube کے مینیو کی بجائے آپ کے فون کا شیئر مینیو کھولتا ہے۔</string>
     <string name="bypass_url_redirects">لنک ری ڈائریکٹس بائی پاس کریں</string>
     <string name="bypass_url_redirects_summary">لنکس کو YouTube کے ری ڈائریکٹ کے بجائے براہ راست کھولتا ہے، جو کلک کو لاگ کرتا ہے۔</string>
     <string name="remove_viewer_discretion_dialog">ناظرین کے لیے انتباہ کا ڈائیلاگ چھوڑیں</string>
@@ -121,6 +143,11 @@
     <string name="change_start_page_always_summary">صرف ایپ کھلنے پر نہیں، جب بھی ہوم لوڈ ہو ابتدائی صفحہ کھولتا ہے۔</string>
     <string name="change_form_factor">فارم فیکٹر</string>
     <string name="change_form_factor_summary">آلے کی وہ قسم جس کے لیے YouTube اپنا لے آؤٹ دکھاتا ہے۔</string>
+    <string name="disable_layout_experiments">لے آؤٹ کے تجربات بند کریں</string>
+    <string name="disable_quic">QUIC بند کریں</string>
+    <string name="ungroup_notifications">اطلاعات کا گروپ ختم کریں</string>
+    <string name="ungroup_notifications_summary">ہر اطلاع ایک YouTube گروپ میں نہیں، الگ دکھتی ہے۔</string>
+    <string name="disable_quic_summary">QUIC کو سست یا بلاک کرنے والے نیٹ ورکس کے لیے اس کی بجائے HTTPS سے جڑتا ہے۔</string>
     <string name="spoof_app_version">ایپ ورژن جعلی ظاہر کریں</string>
     <string name="spoof_app_version_summary">ایپ کا پرانا ورژن ظاہر کرتا ہے، جس سے کچھ پرانے لے آؤٹ واپس آ جاتے ہیں۔</string>
     <string name="spoof_app_version_target">جعلی ظاہر کردہ ورژن</string>
@@ -178,6 +205,8 @@
     <string name="hide_community_posts">کمیونٹی پوسٹس چھپائیں</string>
     <string name="remove_feed_scroll_speed_limit">فیڈ کی اسکرول رفتار کی حد ہٹائیں</string>
     <string name="remove_feed_scroll_speed_limit_summary">فیڈز کو آپ کے فون کی دوسری فہرستوں جتنی تیزی سے اسکرول ہونے دیتا ہے۔</string>
+    <string name="stop_automatic_feed_refresh">فیڈز کا خودکار ریفریش روکیں</string>
+    <string name="stop_automatic_feed_refresh_summary">ایپ کے بیک گراؤنڈ میں رہنے کے بعد بھی، ریفریش کے لیے کھینچنے تک فیڈز وہی دکھاتی ہیں۔</string>
     <string name="hide_compact_banner">کمپیکٹ بینرز چھپائیں</string>
     <string name="hide_compact_banner_summary">چھوٹے تشہیری بینرز چھپاتا ہے۔</string>
     <string name="hide_get_premium_button">“Premium حاصل کریں” بٹن چھپائیں</string>
@@ -281,6 +310,14 @@
     <string name="hide_keyword_content_subscriptions_summary">سبسکرپشنز کی وہ ویڈیوز چھپاتا ہے جو نیچے دیے گئے کسی جملے سے ملتی ہوں۔</string>
     <string name="hide_keyword_content_search">تلاش میں کلیدی الفاظ فلٹر کریں</string>
     <string name="hide_keyword_content_search_summary">تلاش کے وہ نتائج چھپاتا ہے جو نیچے دیے گئے کسی جملے سے ملتے ہوں۔</string>
+    <string name="hide_keyword_content_comments">تبصروں میں کلیدی الفاظ فلٹر کریں</string>
+    <string name="hide_keyword_content_comments_summary">نیچے دیے کسی فقرے سے ملنے والے تبصروں کے تھریڈز چھپاتا ہے۔</string>
+    <string name="hide_keyword_content_posts">پوسٹس میں کلیدی الفاظ فلٹر کریں</string>
+    <string name="hide_keyword_content_posts_summary">نیچے دیے کسی فقرے سے ملنے والی پوسٹس چھپاتا ہے۔</string>
+    <string name="hide_videos_shorter_than">اس سے چھوٹی ویڈیوز چھپائیں (منٹ)</string>
+    <string name="hide_videos_shorter_than_summary">اس دورانیے سے چھوٹی فیڈ اور تلاش کی ویڈیوز چھپ جاتی ہیں، 0 پر کوئی نہیں۔</string>
+    <string name="hide_videos_longer_than">اس سے لمبی ویڈیوز چھپائیں (منٹ)</string>
+    <string name="hide_videos_longer_than_summary">اس دورانیے سے لمبی فیڈ اور تلاش کی ویڈیوز چھپ جاتی ہیں، 0 پر کوئی نہیں۔ لائیو اسٹریمز ہمیشہ دکھتی ہیں۔</string>
     <string name="hide_keyword_content_phrases">کلیدی جملے</string>
     <string name="hide_keyword_content_phrases_summary">ہر لائن میں ایک جملہ۔ صرف پورے الفاظ سے ملانے کے لیے جملے کو کوٹیشن مارکس میں لکھیں۔</string>
     <string name="hide_shorts_ai_button">Shorts میں AI بٹن چھپائیں</string>
@@ -375,6 +412,8 @@
     <string name="caption_language">کیپشنز کی زبان</string>
     <string name="caption_language_summary">ہر ویڈیو کے لیے اس زبان میں کیپشنز آن کرتا ہے، اور اگر ویڈیو میں اس زبان کے کیپشنز نہ ہوں تو ان کا ترجمہ کرتا ہے۔</string>
     <string name="caption_language_off">آف</string>
+    <string name="second_caption_language">کیپشنز کی دوسری زبان</string>
+    <string name="second_caption_language_summary">ہر کیپشن کو اس زبان میں نیچے کی ایک لائن میں دوبارہ دکھاتا ہے۔</string>
     <string name="caption_language_app">ایپ کی زبان</string>
     <string name="disable_like_subscribe_glow">پسند اور سبسکرائب کی چمک غیر فعال کریں</string>
     <string name="hide_like_dislike_button">پسند اور ناپسند کا بٹن چھپائیں</string>
@@ -382,6 +421,15 @@
     <string name="hide_remix_button">ریمکس بٹن چھپائیں</string>
     <string name="hide_save_button">محفوظ کریں بٹن چھپائیں</string>
     <string name="hide_share_button">شیئر بٹن چھپائیں</string>
+    <string name="hide_clip_button">کلپ بٹن چھپائیں</string>
+    <string name="hide_thanks_button">Thanks بٹن چھپائیں</string>
+    <string name="hide_shop_button">شاپ بٹن چھپائیں</string>
+    <string name="hide_hype_button">Hype بٹن چھپائیں</string>
+    <string name="hide_promote_button">پروموٹ بٹن چھپائیں</string>
+    <string name="hide_stop_ads_button">اشتہارات روکنے کا بٹن چھپائیں</string>
+    <string name="hide_report_button">رپورٹ بٹن چھپائیں</string>
+    <string name="hide_more_actions_button">مزید کارروائیاں بٹن چھپائیں</string>
+    <string name="hide_more_actions_button_summary">پھر کلپ، رپورٹ اور YouTube کی وہاں رکھی دوسری کارروائیاں دستیاب نہیں رہیں گی۔</string>
     <string name="hide_ask_button">Ask بٹن چھپائیں</string>
     <string name="hide_ask_button_summary">ویڈیوز کے نیچے Gemini بٹن چھپاتا ہے۔</string>
     <string name="hide_info_cards">معلوماتی کارڈز چھپائیں</string>
@@ -429,6 +477,18 @@
     <string name="miniplayer_width_dip_summary">آپ کی اسکرین میں جتنی جگہ ہو اتنی تک محدود۔</string>
     <string name="compact_miniplayer">کمپیکٹ منی پلیئر</string>
     <string name="compact_miniplayer_summary">چھوٹی کی گئی ویڈیو کو نیویگیشن بار کے اوپر ایک پٹی کی طرح دکھاتا ہے۔ کھولنے کے لیے تھپتھپائیں یا اوپر سوائپ کریں، بند کرنے کے لیے نیچے سوائپ کریں۔</string>
+    <string name="long_press_to_select_text">متن منتخب کرنے کے لیے دیر تک دبائیں</string>
+    <string name="long_press_to_select_text_summary">متن منتخب یا کاپی کرنے کے لیے عنوان، تبصرے، تفصیل یا پوسٹ کو دیر تک دبائیں۔</string>
+    <string name="select_text_copied">متن کاپی ہو گیا</string>
+    <string name="hide_status_bar">اسٹیٹس بار چھپائیں</string>
+    <string name="hide_status_bar_summary">اسے کچھ دیر دیکھنے کے لیے اوپری کنارے سے نیچے سوائپ کریں۔</string>
+    <string name="app_animations">ایپ کی اینیمیشنز</string>
+    <string name="app_animations_summary">YouTube کچھ اینیمیشنز کم یا بند کر سکتا ہے۔</string>
+    <string name="app_animations_default">ڈیفالٹ</string>
+    <string name="app_animations_on">ہمیشہ آن</string>
+    <string name="app_animations_off">ہمیشہ آف</string>
+    <string name="refresh_rate">ریفریش ریٹ</string>
+    <string name="refresh_rate_summary">آپ کی اسکرین کا سپورٹ کیا ہوا قریب ترین ریٹ استعمال کرتا ہے۔</string>
     <string name="gradient_loading_screen">گریڈیئنٹ لوڈنگ اسکرین</string>
     <string name="gradient_loading_screen_summary">ایپ لوڈ ہوتے وقت YouTube کا گریڈیئنٹ دکھاتا ہے۔</string>
     <string name="splash_screen_animation_style">اسپلیش اسکرین اینیمیشن</string>
@@ -466,12 +526,28 @@
     <string name="download_shorts">Shorts ڈاؤن لوڈ کریں</string>
     <string name="download_shorts_summary">پلیئر، فیڈز، تلاش اور چینلز میں Shorts کے مینو میں ڈاؤن لوڈ شامل کرتا ہے۔</string>
     <string name="download_shorts_checking">ڈاؤن لوڈ چیک ہو رہا ہے…</string>
+    <string name="save_post_images">پوسٹس کی تصاویر محفوظ کریں</string>
+    <string name="save_post_images_summary">تصاویر والی پوسٹس کے ⋮ مینیو میں تصویر محفوظ کریں شامل کرتا ہے۔</string>
+    <string name="save_post_image">تصویر محفوظ کریں</string>
+    <string name="save_post_image_numbered">تصویر <xliff:g id="number">%1$d</xliff:g>/<xliff:g id="count">%2$d</xliff:g> محفوظ کریں</string>
     <string name="download_format">ڈاؤن لوڈ فارمیٹ</string>
     <string name="download_format_summary">MP4 زیادہ ایپس میں چلتا ہے لیکن صرف 1080p تک۔</string>
     <string name="download_format_automatic">خودکار</string>
     <string name="external_downloader_package_name">بیرونی ڈاؤن لوڈر کا پیکیج</string>
     <string name="external_downloader_package_name_summary">ڈاؤن لوڈر ایپ کا پیکیج نام۔</string>
     <string name="disable_autoplay_in_playlists">پلے لسٹس اور قطار میں آٹو پلے غیر فعال کریں</string>
+    <string name="fullscreen_video_size">فل اسکرین ویڈیو کا سائز</string>
+    <string name="fullscreen_video_size_summary">بھریں کنارے کاٹ دیتا ہے، کھینچیں تصویر بگاڑ دیتا ہے۔</string>
+    <string name="fullscreen_video_zoom">فل اسکرین زوم (%)</string>
+    <string name="fullscreen_video_zoom_summary">زوم ویڈیو کو کتنا بڑا کرے، 100 سے 400 تک۔</string>
+    <string name="fullscreen_video_position">فل اسکرین ویڈیو کی جگہ</string>
+    <string name="fullscreen_video_position_summary">ویڈیو اسکرین نہ بھرے تو کہاں رہے، یا کٹنے پر کون سا حصہ دکھے۔</string>
+    <string name="exit_fullscreen_at_end">ویڈیو ختم ہونے پر فل اسکرین سے نکلیں</string>
+    <string name="disable_pinch_to_zoom">چٹکی سے زوم بند کریں</string>
+    <string name="play_playlists_in_reverse">پلے لسٹس الٹی ترتیب میں چلائیں</string>
+    <string name="play_playlists_in_reverse_summary">آٹو پلے پلے لسٹ کی آخری ویڈیو سے پہلی کی طرف جاتا ہے۔</string>
+    <string name="disable_inactivity_pause">غیر فعالی پر روکنا بند کریں</string>
+    <string name="disable_inactivity_pause_summary">یہ پوچھنے کے لیے رکنے کی بجائے کہ کیا آپ ابھی بھی دیکھ رہے ہیں، چلتا رہتا ہے۔</string>
     <string name="loop_video">ویڈیو لوپ کریں</string>
     <string name="loop_video_button">ویڈیو لوپ بٹن</string>
     <string name="video_quality_default">Wi-Fi پر ڈیفالٹ کوالٹی</string>
@@ -500,6 +576,10 @@
     <string name="remember_playback_speed">پلے بیک کی رفتار یاد رکھیں</string>
     <string name="remember_playback_speed_summary">آپ کی آخری منتخب کردہ رفتار اگلی ویڈیوز کے لیے استعمال کرتا ہے۔</string>
     <string name="playback_speed_dialog_button">پلے بیک کی رفتار کا بٹن</string>
+    <string name="disable_stable_volume">مستحکم آواز بند کریں</string>
+    <string name="disable_stable_volume_summary">وہ کمپریشن بند کرتا ہے جس سے دھیمے اور تیز حصے ایک جیسے سنائی دیتے ہیں۔</string>
+    <string name="play_loud_videos_at_full_volume">تیز ویڈیوز پوری آواز میں چلائیں</string>
+    <string name="play_loud_videos_at_full_volume_summary">تب کچھ ویڈیوز دوسروں سے کافی زیادہ تیز بجیں گی۔</string>
     <string name="remove_background_playback_restrictions">پس منظر میں پلے بیک</string>
     <string name="remove_background_playback_restrictions_summary">ایپ سے باہر جانے پر بھی ویڈیوز چلاتا رہتا ہے۔</string>
     <string name="allow_shorts_background_playback">Shorts کو پس منظر میں چلنے دیں</string>
@@ -553,6 +633,7 @@
     <string name="section_codecs">کوڈیکس</string>
     <string name="section_experiments">تجربات</string>
     <string name="section_player">پلیئر</string>
+    <string name="section_fullscreen">فل اسکرین</string>
     <string name="section_links">لنکس</string>
     <string name="section_privacy">رازداری</string>
     <string name="section_device_dimensions">آلے کی پیمائش</string>
@@ -580,6 +661,9 @@
     <string name="section_sponsorblock_colors">SponsorBlock کے رنگ</string>
     <string name="section_alternative_thumbnails">متبادل تھمب نیلز</string>
     <string name="section_app_version">ایپ کا ورژن</string>
+    <string name="section_layout">لے آؤٹ</string>
+    <string name="section_network">نیٹ ورک</string>
+    <string name="section_notifications">اطلاعات</string>
     <string name="section_ads">اشتہارات</string>
     <string name="section_settings_menu">ترتیبات کا مینو</string>
     <string name="section_shorts">Shorts</string>
@@ -592,6 +676,7 @@
     <string name="live_rings_open_channel">لائیو دائروں سے چینل کھولیں</string>
     <string name="live_rings_open_channel_summary">لائیو دائرے پر تھپتھپانے سے لائیو اسٹریم کے بجائے چینل کھلتا ہے۔</string>
     <string name="section_keyword_filter">کلیدی لفظ فلٹر</string>
+    <string name="section_video_length">ویڈیو کا دورانیہ</string>
     <string name="section_custom_filter">حسب ضرورت فلٹر</string>
     <string name="section_player_overlay">پلیئر اوورلے</string>
     <string name="section_end_screen">اینڈ اسکرین</string>
@@ -691,6 +776,8 @@
     <string name="swipe_overlay_brightness">چمک</string>
     <string name="swipe_overlay_volume">والیوم</string>
     <string name="swipe_overlay_auto">خودکار</string>
+    <string name="swipe_overlay_speed">رفتار</string>
+    <string name="swipe_overlay_speed_value"><xliff:g id="speed">%1$s</xliff:g>x</string>
     <string name="swipe_overlay_percentage"><xliff:g id="percentage">%1$d</xliff:g>%%</string>
     <string name="alternative_thumbnails_invalid_api_url">DeArrow API URL غلط ہے۔ ڈیفالٹ استعمال ہو رہا ہے۔</string>
     <string name="alternative_thumbnails_http_error">DeArrow نے HTTP <xliff:g id="status">%1$d</xliff:g> لوٹایا</string>

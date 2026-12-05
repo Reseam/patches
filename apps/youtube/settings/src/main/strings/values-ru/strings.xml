@@ -24,11 +24,19 @@
     <string name="change_start_page_vlll">Понравившиеся</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">Поиск</string>
     <string name="change_start_page_com_google_android_youtube_action_open_shorts">Shorts</string>
+    <string name="fullscreen_video_size_fit">Вписать</string>
+    <string name="fullscreen_video_size_fill">Заполнить</string>
+    <string name="fullscreen_video_size_stretch">Растянуть</string>
+    <string name="fullscreen_video_size_zoom">Увеличить</string>
+    <string name="fullscreen_video_position_center">По центру</string>
+    <string name="fullscreen_video_position_top">Сверху</string>
+    <string name="fullscreen_video_position_bottom">Снизу</string>
     <string name="change_form_factor_default">По умолчанию</string>
     <string name="change_form_factor_0">Неизвестно</string>
     <string name="change_form_factor_1">Телефон</string>
     <string name="change_form_factor_2">Планшет</string>
     <string name="change_form_factor_4">Часы</string>
+    <string name="refresh_rate_default">По умолчанию</string>
     <string name="spoof_app_version_target_20_13_41">20.13.41: возвращает полную панель действий под видео</string>
     <string name="spoof_app_version_target_20_05_46">20.05.46: возвращает расшифровки</string>
     <string name="splash_screen_animation_style_0">Выкл.</string>
@@ -77,9 +85,19 @@
     <string name="ryd_dislike_percentage">Показывать процент «Не нравится»</string>
     <string name="ryd_compact_layout">Компактные счётчики «Нравится» и «Не нравится»</string>
     <string name="ryd_estimated_like">Оценивать скрытое число «Нравится»</string>
+    <string name="ryd_feed_likes">Лайки в лентах</string>
+    <string name="ryd_feed_likes_summary">Карточки в лентах показывают лайки видео и их долю среди всех оценок.</string>
+    <string name="ryd_feed_likes_text"><xliff:g id="likes">%1$s</xliff:g> (<xliff:g id="ratio">%2$s</xliff:g>)</string>
     <string name="ryd_toast_on_connection_error">Показывать ошибки подключения к сервису дизлайков</string>
     <string name="swipe_brightness">Свайп для яркости</string>
     <string name="swipe_volume">Свайп для громкости</string>
+    <string name="swipe_speed">Свайп для скорости воспроизведения</string>
+    <string name="swipe_speed_summary">Проведите вверх или вниз посередине экрана.</string>
+    <string name="swipe_seek">Свайп в сторону для перемотки</string>
+    <string name="swipe_next_previous">Свайп для следующего или предыдущего видео</string>
+    <string name="swipe_next_previous_summary">Проведите влево или вправо по плееру. В полноэкранном режиме работает, когда перемотка свайпом выключена.</string>
+    <string name="swipe_volume_boost">Усиление громкости (%)</string>
+    <string name="swipe_volume_boost_summary">Насколько громче становятся видео при свайпе выше максимальной громкости; 0 — без усиления.</string>
     <string name="swipe_press_to_engage">Нажать перед свайпом</string>
     <string name="swipe_haptic_feedback">Вибрация при свайпе</string>
     <string name="swipe_save_and_restore_brightness">Возвращать яркость вне полноэкранного режима</string>
@@ -99,6 +117,8 @@
     <string name="alt_thumbnail_search">Значки видео в поиске</string>
     <string name="alt_thumbnail_dearrow_api_url_summary">Сервер DeArrow, который видит видео в ваших лентах.</string>
     <string name="alt_thumbnail_dearrow_connection_toast">Показывать ошибки подключения к DeArrow</string>
+    <string name="dearrow_titles">Названия DeArrow</string>
+    <string name="dearrow_titles_summary">Карточки в лентах показывают название, за которое проголосовало сообщество DeArrow, если есть надёжное.</string>
     <string name="alt_thumbnail_stills_fast">Быстрые кадры</string>
     <string name="alt_thumbnail_stills_fast_summary">Загружает кадры в более низком качестве без предварительной проверки. Если кадра нет, после перезагрузки показывается исходный значок.</string>
     <string name="alt_thumbnail_stills_time">Положение кадра</string>
@@ -109,6 +129,8 @@
     <string name="pause_on_audio_interrupt">Пауза при другом звуке</string>
     <string name="pause_on_audio_interrupt_summary">Ставит на паузу, а не приглушает звук, когда звук воспроизводит другое приложение.</string>
     <string name="open_links_externally">Открывать ссылки в браузере</string>
+    <string name="use_android_share_menu">Меню «Поделиться» Android</string>
+    <string name="use_android_share_menu_summary">Кнопка «Поделиться» открывает меню «Поделиться» телефона вместо меню YouTube.</string>
     <string name="bypass_url_redirects">Обходить перенаправления ссылок</string>
     <string name="bypass_url_redirects_summary">Открывает ссылки напрямую, а не через перенаправление YouTube, которое записывает переход.</string>
     <string name="remove_viewer_discretion_dialog">Пропускать предупреждение о содержании</string>
@@ -121,6 +143,11 @@
     <string name="change_start_page_always_summary">Открывает начальную страницу при каждой загрузке главной, а не только при запуске.</string>
     <string name="change_form_factor">Тип устройства</string>
     <string name="change_form_factor_summary">Тип устройства, под который YouTube выдаёт интерфейс.</string>
+    <string name="disable_layout_experiments">Отключить эксперименты с интерфейсом</string>
+    <string name="disable_quic">Отключить QUIC</string>
+    <string name="ungroup_notifications">Разгруппировать уведомления</string>
+    <string name="ungroup_notifications_summary">Каждое уведомление показывается отдельно, а не в одной группе YouTube.</string>
+    <string name="disable_quic_summary">Подключается по HTTPS — для сетей, которые замедляют или блокируют QUIC.</string>
     <string name="spoof_app_version">Подменить версию приложения</string>
     <string name="spoof_app_version_summary">Сообщает более старую версию приложения, что возвращает некоторые прежние варианты интерфейса.</string>
     <string name="spoof_app_version_target">Подменённая версия</string>
@@ -178,6 +205,8 @@
     <string name="hide_community_posts">Скрыть записи сообщества</string>
     <string name="remove_feed_scroll_speed_limit">Убрать ограничение скорости прокрутки лент</string>
     <string name="remove_feed_scroll_speed_limit_summary">Ленты прокручиваются так же быстро, как другие списки на телефоне.</string>
+    <string name="stop_automatic_feed_refresh">Отключить автообновление лент</string>
+    <string name="stop_automatic_feed_refresh_summary">Ленты сохраняют содержимое, пока вы не потянете вниз для обновления, даже после работы приложения в фоне.</string>
     <string name="hide_compact_banner">Скрыть компактные баннеры</string>
     <string name="hide_compact_banner_summary">Скрывает небольшие рекламные баннеры.</string>
     <string name="hide_get_premium_button">Скрыть кнопку «Оформить Premium»</string>
@@ -281,6 +310,14 @@
     <string name="hide_keyword_content_subscriptions_summary">Скрывает видео в подписках, которые совпадают с фразой ниже.</string>
     <string name="hide_keyword_content_search">Фильтр ключевых слов в поиске</string>
     <string name="hide_keyword_content_search_summary">Скрывает результаты поиска, которые совпадают с фразой ниже.</string>
+    <string name="hide_keyword_content_comments">Фильтр ключевых слов в комментариях</string>
+    <string name="hide_keyword_content_comments_summary">Скрывает ветки комментариев, совпадающие с фразой ниже.</string>
+    <string name="hide_keyword_content_posts">Фильтр ключевых слов в записях</string>
+    <string name="hide_keyword_content_posts_summary">Скрывает записи, совпадающие с фразой ниже.</string>
+    <string name="hide_videos_shorter_than">Скрывать видео короче (минуты)</string>
+    <string name="hide_videos_shorter_than_summary">Видео в лентах и поиске короче этого значения скрываются; при 0 — никакие.</string>
+    <string name="hide_videos_longer_than">Скрывать видео длиннее (минуты)</string>
+    <string name="hide_videos_longer_than_summary">Видео в лентах и поиске длиннее этого значения скрываются; при 0 — никакие. Трансляции видны всегда.</string>
     <string name="hide_keyword_content_phrases">Ключевые фразы</string>
     <string name="hide_keyword_content_phrases_summary">По одной фразе в строке. Возьмите фразу в кавычки, чтобы совпадали только целые слова.</string>
     <string name="hide_shorts_ai_button">Скрыть кнопку ИИ в Shorts</string>
@@ -375,6 +412,8 @@
     <string name="caption_language">Язык субтитров</string>
     <string name="caption_language_summary">Включает субтитры на этом языке для каждого видео и переводит их, если в видео их нет на этом языке.</string>
     <string name="caption_language_off">Выкл.</string>
+    <string name="second_caption_language">Второй язык субтитров</string>
+    <string name="second_caption_language_summary">Показывает каждую строку субтитров ещё раз на этом языке, строкой ниже.</string>
     <string name="caption_language_app">Язык приложения</string>
     <string name="disable_like_subscribe_glow">Отключить свечение «Нравится» и «Подписаться»</string>
     <string name="hide_like_dislike_button">Скрыть кнопку «Нравится» и «Не нравится»</string>
@@ -382,6 +421,15 @@
     <string name="hide_remix_button">Скрыть кнопку ремикса</string>
     <string name="hide_save_button">Скрыть кнопку сохранения</string>
     <string name="hide_share_button">Скрыть кнопку «Поделиться»</string>
+    <string name="hide_clip_button">Скрыть кнопку «Клип»</string>
+    <string name="hide_thanks_button">Скрыть кнопку «Спасибо»</string>
+    <string name="hide_shop_button">Скрыть кнопку «Магазин»</string>
+    <string name="hide_hype_button">Скрыть кнопку «Хайп»</string>
+    <string name="hide_promote_button">Скрыть кнопку «Продвигать»</string>
+    <string name="hide_stop_ads_button">Скрыть кнопку отключения рекламы</string>
+    <string name="hide_report_button">Скрыть кнопку «Пожаловаться»</string>
+    <string name="hide_more_actions_button">Скрыть кнопку «Другие действия»</string>
+    <string name="hide_more_actions_button_summary">«Клип», «Пожаловаться» и другие действия, которые YouTube туда переносит, станут недоступны.</string>
     <string name="hide_ask_button">Скрыть кнопку «Спросить»</string>
     <string name="hide_ask_button_summary">Скрывает кнопку Gemini под видео.</string>
     <string name="hide_info_cards">Скрыть подсказки</string>
@@ -429,6 +477,18 @@
     <string name="miniplayer_width_dip_summary">Не больше, чем помещается на вашем экране.</string>
     <string name="compact_miniplayer">Компактный мини-плеер</string>
     <string name="compact_miniplayer_summary">Показывает свёрнутое видео в виде полосы над панелью навигации. Нажмите или проведите вверх, чтобы открыть, и проведите вниз, чтобы закрыть.</string>
+    <string name="long_press_to_select_text">Долгое нажатие для выделения текста</string>
+    <string name="long_press_to_select_text_summary">Нажмите и удерживайте название, комментарий, описание или запись, чтобы выделить или скопировать текст.</string>
+    <string name="select_text_copied">Текст скопирован</string>
+    <string name="hide_status_bar">Скрыть строку состояния</string>
+    <string name="hide_status_bar_summary">Проведите вниз от верхнего края, чтобы ненадолго её увидеть.</string>
+    <string name="app_animations">Анимации приложения</string>
+    <string name="app_animations_summary">YouTube может уменьшать или отключать некоторые анимации.</string>
+    <string name="app_animations_default">По умолчанию</string>
+    <string name="app_animations_on">Всегда включены</string>
+    <string name="app_animations_off">Всегда выключены</string>
+    <string name="refresh_rate">Частота обновления</string>
+    <string name="refresh_rate_summary">Использует ближайшую частоту, которую поддерживает ваш экран.</string>
     <string name="gradient_loading_screen">Градиентный экран загрузки</string>
     <string name="gradient_loading_screen_summary">Показывает градиент YouTube, пока приложение загружается.</string>
     <string name="splash_screen_animation_style">Анимация экрана запуска</string>
@@ -466,12 +526,28 @@
     <string name="download_shorts">Скачивать Shorts</string>
     <string name="download_shorts_summary">Добавляет «Скачать» в меню Shorts в плеере, лентах, поиске и на каналах.</string>
     <string name="download_shorts_checking">Проверка скачивания…</string>
+    <string name="save_post_images">Сохранение изображений из записей</string>
+    <string name="save_post_images_summary">Добавляет «Сохранить изображение» в меню ⋮ записей с изображениями.</string>
+    <string name="save_post_image">Сохранить изображение</string>
+    <string name="save_post_image_numbered">Сохранить изображение <xliff:g id="number">%1$d</xliff:g> из <xliff:g id="count">%2$d</xliff:g></string>
     <string name="download_format">Формат загрузки</string>
     <string name="download_format_summary">MP4 открывается в большем числе приложений, но только до 1080p.</string>
     <string name="download_format_automatic">Автоматически</string>
     <string name="external_downloader_package_name">Пакет внешнего загрузчика</string>
     <string name="external_downloader_package_name_summary">Имя пакета приложения-загрузчика.</string>
     <string name="disable_autoplay_in_playlists">Отключить автовоспроизведение в плейлистах и очереди</string>
+    <string name="fullscreen_video_size">Размер видео на весь экран</string>
+    <string name="fullscreen_video_size_summary">«Заполнить» обрезает края, «Растянуть» искажает картинку.</string>
+    <string name="fullscreen_video_zoom">Увеличение на весь экран (%)</string>
+    <string name="fullscreen_video_zoom_summary">Во сколько «Увеличить» увеличивает видео, от 100 до 400.</string>
+    <string name="fullscreen_video_position">Положение видео на весь экран</string>
+    <string name="fullscreen_video_position_summary">Где находится видео, когда не заполняет экран, или какая часть видна при обрезке.</string>
+    <string name="exit_fullscreen_at_end">Выходить из полноэкранного режима в конце видео</string>
+    <string name="disable_pinch_to_zoom">Отключить масштабирование щипком</string>
+    <string name="play_playlists_in_reverse">Воспроизводить плейлисты в обратном порядке</string>
+    <string name="play_playlists_in_reverse_summary">Автовоспроизведение идёт от последнего видео плейлиста к первому.</string>
+    <string name="disable_inactivity_pause">Отключить паузу при бездействии</string>
+    <string name="disable_inactivity_pause_summary">Продолжает воспроизведение вместо паузы с вопросом, смотрите ли вы ещё.</string>
     <string name="loop_video">Повтор видео</string>
     <string name="loop_video_button">Кнопка повтора видео</string>
     <string name="video_quality_default">Качество по умолчанию в Wi-Fi</string>
@@ -500,6 +576,10 @@
     <string name="remember_playback_speed">Запоминать скорость воспроизведения</string>
     <string name="remember_playback_speed_summary">Использует последнюю выбранную вами скорость для следующих видео.</string>
     <string name="playback_speed_dialog_button">Кнопка скорости воспроизведения</string>
+    <string name="disable_stable_volume">Отключить стабильную громкость</string>
+    <string name="disable_stable_volume_summary">Отключает сжатие, из-за которого тихие и громкие места звучат одинаково.</string>
+    <string name="play_loud_videos_at_full_volume">Громкие видео на полной громкости</string>
+    <string name="play_loud_videos_at_full_volume_summary">Некоторые видео тогда звучат намного громче других.</string>
     <string name="remove_background_playback_restrictions">Фоновое воспроизведение</string>
     <string name="remove_background_playback_restrictions_summary">Видео продолжают играть, когда вы выходите из приложения.</string>
     <string name="allow_shorts_background_playback">Разрешить Shorts в фоне</string>
@@ -553,6 +633,7 @@
     <string name="section_codecs">Кодеки</string>
     <string name="section_experiments">Эксперименты</string>
     <string name="section_player">Плеер</string>
+    <string name="section_fullscreen">Полноэкранный режим</string>
     <string name="section_links">Ссылки</string>
     <string name="section_privacy">Конфиденциальность</string>
     <string name="section_device_dimensions">Размеры устройства</string>
@@ -580,6 +661,9 @@
     <string name="section_sponsorblock_colors">Цвета SponsorBlock</string>
     <string name="section_alternative_thumbnails">Альтернативные значки видео</string>
     <string name="section_app_version">Версия приложения</string>
+    <string name="section_layout">Интерфейс</string>
+    <string name="section_network">Сеть</string>
+    <string name="section_notifications">Уведомления</string>
     <string name="section_ads">Реклама</string>
     <string name="section_settings_menu">Меню настроек</string>
     <string name="section_shorts">Shorts</string>
@@ -592,6 +676,7 @@
     <string name="live_rings_open_channel">Кольца эфира открывают канал</string>
     <string name="live_rings_open_channel_summary">Нажатие на кольцо эфира открывает канал, а не прямую трансляцию.</string>
     <string name="section_keyword_filter">Фильтр по ключевым словам</string>
+    <string name="section_video_length">Длительность видео</string>
     <string name="section_custom_filter">Свой фильтр</string>
     <string name="section_player_overlay">Элементы поверх плеера</string>
     <string name="section_end_screen">Конечная заставка</string>
@@ -697,6 +782,8 @@
     <string name="swipe_overlay_brightness">Яркость</string>
     <string name="swipe_overlay_volume">Громкость</string>
     <string name="swipe_overlay_auto">Авто</string>
+    <string name="swipe_overlay_speed">Скорость</string>
+    <string name="swipe_overlay_speed_value"><xliff:g id="speed">%1$s</xliff:g>x</string>
     <string name="swipe_overlay_percentage"><xliff:g id="percentage">%1$d</xliff:g>%%</string>
     <string name="alternative_thumbnails_invalid_api_url">Недопустимый URL API DeArrow. Используется адрес по умолчанию.</string>
     <string name="alternative_thumbnails_http_error">DeArrow вернул HTTP <xliff:g id="status">%1$d</xliff:g></string>

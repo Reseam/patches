@@ -11,5 +11,9 @@ object FilterSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val hideKeywordContentHome by toggle(default = false)
     val hideKeywordContentSubscriptions by toggle(default = false)
     val hideKeywordContentSearch by toggle(default = false)
+    val hideKeywordContentComments by toggle(default = false)
+    val hideKeywordContentPosts by toggle(default = false)
     val hideKeywordContentPhrases by text(default = "", multiline = true)
+    val hideVideosShorterThan by text(default = "0")
+    val hideVideosLongerThan by text(default = "0")
 }

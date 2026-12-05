@@ -11,6 +11,8 @@
     <string name="force_original_audio_summary">播放原始音频，而不是配音音轨。</string>
     <string name="disable_hdr_video">停用 HDR 视频</string>
     <string name="disable_hdr_video_summary">告诉 YouTube 你的屏幕不支持 HDR。</string>
+    <string name="spoof_hdr_screen">伪装 HDR 屏幕</string>
+    <string name="spoof_hdr_screen_summary">告诉 YouTube 你的屏幕支持 HDR，让它播放手机能够解码的 HDR 视频。</string>
     <string name="force_vp9_codec">强制使用 VP9 编解码器</string>
     <string name="force_vp9_codec_summary">关闭 AV1，它会让部分手机发热、耗电。</string>
     <string name="force_avc_codec">强制使用 AVC 编解码器</string>

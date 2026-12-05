@@ -14,6 +14,7 @@ object DownloadSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val externalDownloaderActionButton by toggle(default = false)
     val unlockDownloads by toggle(default = true)
     val downloadShorts by toggle(default = true)
+    val savePostImages by toggle(default = false)
     val downloadFormat by
         choice(
             default = "automatic",

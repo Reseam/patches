@@ -24,11 +24,19 @@
     <string name="change_start_page_vlll">Video đã thích</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">Tìm kiếm</string>
     <string name="change_start_page_com_google_android_youtube_action_open_shorts">Shorts</string>
+    <string name="fullscreen_video_size_fit">Vừa khít</string>
+    <string name="fullscreen_video_size_fill">Lấp đầy</string>
+    <string name="fullscreen_video_size_stretch">Kéo giãn</string>
+    <string name="fullscreen_video_size_zoom">Thu phóng</string>
+    <string name="fullscreen_video_position_center">Giữa</string>
+    <string name="fullscreen_video_position_top">Trên</string>
+    <string name="fullscreen_video_position_bottom">Dưới</string>
     <string name="change_form_factor_default">Mặc định</string>
     <string name="change_form_factor_0">Không xác định</string>
     <string name="change_form_factor_1">Điện thoại</string>
     <string name="change_form_factor_2">Máy tính bảng</string>
     <string name="change_form_factor_4">Đồng hồ</string>
+    <string name="refresh_rate_default">Mặc định</string>
     <string name="spoof_app_version_target_20_13_41">20.13.41: khôi phục thanh thao tác video đầy đủ</string>
     <string name="spoof_app_version_target_20_05_46">20.05.46: khôi phục bản chép lời</string>
     <string name="splash_screen_animation_style_0">Tắt</string>
@@ -77,9 +85,19 @@
     <string name="ryd_dislike_percentage">Hiện tỷ lệ phần trăm không thích</string>
     <string name="ryd_compact_layout">Số lượt thích và không thích dạng gọn</string>
     <string name="ryd_estimated_like">Ước tính số lượt thích bị ẩn</string>
+    <string name="ryd_feed_likes">Lượt thích trong bảng feed</string>
+    <string name="ryd_feed_likes_summary">Thẻ trong bảng feed hiển thị lượt thích của video và tỷ lệ lượt thích trên tổng số lượt đánh giá.</string>
+    <string name="ryd_feed_likes_text"><xliff:g id="likes">%1$s</xliff:g> (<xliff:g id="ratio">%2$s</xliff:g>)</string>
     <string name="ryd_toast_on_connection_error">Hiện lỗi kết nối của dịch vụ không thích</string>
     <string name="swipe_brightness">Vuốt để chỉnh độ sáng</string>
     <string name="swipe_volume">Vuốt để chỉnh âm lượng</string>
+    <string name="swipe_speed">Vuốt để chỉnh tốc độ phát</string>
+    <string name="swipe_speed_summary">Vuốt lên hoặc xuống ở giữa màn hình.</string>
+    <string name="swipe_seek">Vuốt ngang để tua</string>
+    <string name="swipe_next_previous">Vuốt để chuyển video tiếp theo hoặc trước đó</string>
+    <string name="swipe_next_previous_summary">Vuốt sang trái hoặc phải trên trình phát. Ở chế độ toàn màn hình, tính năng này hoạt động khi vuốt để tua đang tắt.</string>
+    <string name="swipe_volume_boost">Tăng âm lượng (%)</string>
+    <string name="swipe_volume_boost_summary">Video to hơn bao nhiêu khi bạn vuốt vượt quá âm lượng tối đa, hoặc 0 để không tăng.</string>
     <string name="swipe_press_to_engage">Nhấn trước khi vuốt</string>
     <string name="swipe_haptic_feedback">Phản hồi xúc giác khi vuốt</string>
     <string name="swipe_save_and_restore_brightness">Khôi phục độ sáng khi thoát toàn màn hình</string>
@@ -99,6 +117,8 @@
     <string name="alt_thumbnail_search">Hình thu nhỏ tìm kiếm</string>
     <string name="alt_thumbnail_dearrow_api_url_summary">Máy chủ DeArrow, máy chủ này thấy các video trong bảng feed của bạn.</string>
     <string name="alt_thumbnail_dearrow_connection_toast">Hiện lỗi kết nối DeArrow</string>
+    <string name="dearrow_titles">Tiêu đề DeArrow</string>
+    <string name="dearrow_titles_summary">Thẻ trong bảng feed hiển thị tiêu đề do cộng đồng DeArrow bình chọn, nếu có tiêu đề đáng tin cậy.</string>
     <string name="alt_thumbnail_stills_fast">Khung hình video nhanh</string>
     <string name="alt_thumbnail_stills_fast_summary">Tải khung hình chất lượng thấp hơn mà không kiểm tra trước. Khung hình bị thiếu sẽ hiện hình thu nhỏ gốc sau khi tải lại.</string>
     <string name="alt_thumbnail_stills_time">Vị trí khung hình video</string>
@@ -109,6 +129,8 @@
     <string name="pause_on_audio_interrupt">Tạm dừng khi âm thanh bị gián đoạn</string>
     <string name="pause_on_audio_interrupt_summary">Tạm dừng thay vì giảm âm lượng khi ứng dụng khác phát âm thanh.</string>
     <string name="open_links_externally">Mở đường liên kết trong trình duyệt</string>
+    <string name="use_android_share_menu">Dùng trình đơn chia sẻ của Android</string>
+    <string name="use_android_share_menu_summary">Nút Chia sẻ mở trình đơn chia sẻ của điện thoại thay vì của YouTube.</string>
     <string name="bypass_url_redirects">Bỏ qua chuyển hướng đường liên kết</string>
     <string name="bypass_url_redirects_summary">Mở thẳng đường liên kết thay vì qua trang chuyển hướng của YouTube vốn ghi lại lượt nhấp.</string>
     <string name="remove_viewer_discretion_dialog">Bỏ qua hộp thoại cân nhắc của người xem</string>
@@ -121,6 +143,11 @@
     <string name="change_start_page_always_summary">Mở trang bắt đầu mỗi khi Trang chủ tải, không chỉ khi khởi động.</string>
     <string name="change_form_factor">Kiểu thiết bị</string>
     <string name="change_form_factor_summary">Loại thiết bị mà YouTube cung cấp bố cục.</string>
+    <string name="disable_layout_experiments">Tắt thử nghiệm bố cục</string>
+    <string name="disable_quic">Tắt QUIC</string>
+    <string name="ungroup_notifications">Không nhóm thông báo</string>
+    <string name="ungroup_notifications_summary">Mỗi thông báo hiển thị riêng thay vì nằm trong một nhóm YouTube.</string>
+    <string name="disable_quic_summary">Kết nối qua HTTPS, cho các mạng làm chậm hoặc chặn QUIC.</string>
     <string name="spoof_app_version">Giả mạo phiên bản ứng dụng</string>
     <string name="spoof_app_version_summary">Báo cáo phiên bản ứng dụng cũ hơn, giúp khôi phục một số bố cục cũ.</string>
     <string name="spoof_app_version_target">Phiên bản giả mạo</string>
@@ -178,6 +205,8 @@
     <string name="hide_community_posts">Ẩn bài đăng cộng đồng</string>
     <string name="remove_feed_scroll_speed_limit">Bỏ giới hạn tốc độ cuộn bảng feed</string>
     <string name="remove_feed_scroll_speed_limit_summary">Cho phép bảng feed cuộn nhanh như các danh sách khác trên điện thoại.</string>
+    <string name="stop_automatic_feed_refresh">Dừng tự động làm mới bảng feed</string>
+    <string name="stop_automatic_feed_refresh_summary">Bảng feed giữ nguyên nội dung cho đến khi bạn kéo để làm mới, kể cả sau khi ứng dụng chạy ở chế độ nền.</string>
     <string name="hide_compact_banner">Ẩn biểu ngữ gọn</string>
     <string name="hide_compact_banner_summary">Ẩn biểu ngữ quảng bá nhỏ.</string>
     <string name="hide_get_premium_button">Ẩn nút Mua Premium</string>
@@ -281,6 +310,14 @@
     <string name="hide_keyword_content_subscriptions_summary">Ẩn video trong Kênh đăng ký khớp với một cụm từ bên dưới.</string>
     <string name="hide_keyword_content_search">Lọc từ khóa trong Tìm kiếm</string>
     <string name="hide_keyword_content_search_summary">Ẩn kết quả tìm kiếm khớp với một cụm từ bên dưới.</string>
+    <string name="hide_keyword_content_comments">Lọc từ khóa trong bình luận</string>
+    <string name="hide_keyword_content_comments_summary">Ẩn các chuỗi bình luận khớp với một cụm từ bên dưới.</string>
+    <string name="hide_keyword_content_posts">Lọc từ khóa trong bài đăng</string>
+    <string name="hide_keyword_content_posts_summary">Ẩn các bài đăng khớp với một cụm từ bên dưới.</string>
+    <string name="hide_videos_shorter_than">Ẩn video ngắn hơn (phút)</string>
+    <string name="hide_videos_shorter_than_summary">Video trong bảng feed và kết quả tìm kiếm ngắn hơn mức này sẽ bị ẩn, hoặc không ẩn video nào nếu là 0.</string>
+    <string name="hide_videos_longer_than">Ẩn video dài hơn (phút)</string>
+    <string name="hide_videos_longer_than_summary">Video trong bảng feed và kết quả tìm kiếm dài hơn mức này sẽ bị ẩn, hoặc không ẩn video nào nếu là 0. Sự kiện trực tiếp luôn hiển thị.</string>
     <string name="hide_keyword_content_phrases">Cụm từ khóa</string>
     <string name="hide_keyword_content_phrases_summary">Mỗi dòng một cụm từ. Đặt cụm từ trong dấu ngoặc kép để chỉ khớp nguyên từ.</string>
     <string name="hide_shorts_ai_button">Ẩn nút AI của Shorts</string>
@@ -375,6 +412,8 @@
     <string name="caption_language">Ngôn ngữ phụ đề</string>
     <string name="caption_language_summary">Bật phụ đề bằng ngôn ngữ này cho mọi video và dịch khi video không có phụ đề bằng ngôn ngữ đó.</string>
     <string name="caption_language_off">Tắt</string>
+    <string name="second_caption_language">Ngôn ngữ phụ đề thứ hai</string>
+    <string name="second_caption_language_summary">Hiển thị lại mỗi phụ đề bằng ngôn ngữ này, trên một dòng bên dưới.</string>
     <string name="caption_language_app">Ngôn ngữ ứng dụng</string>
     <string name="disable_like_subscribe_glow">Tắt hiệu ứng phát sáng của nút thích và đăng ký</string>
     <string name="hide_like_dislike_button">Ẩn nút thích và không thích</string>
@@ -382,6 +421,15 @@
     <string name="hide_remix_button">Ẩn nút phối lại</string>
     <string name="hide_save_button">Ẩn nút lưu</string>
     <string name="hide_share_button">Ẩn nút chia sẻ</string>
+    <string name="hide_clip_button">Ẩn nút Đoạn video</string>
+    <string name="hide_thanks_button">Ẩn nút Cảm ơn</string>
+    <string name="hide_shop_button">Ẩn nút Cửa hàng</string>
+    <string name="hide_hype_button">Ẩn nút Hype</string>
+    <string name="hide_promote_button">Ẩn nút Quảng bá</string>
+    <string name="hide_stop_ads_button">Ẩn nút tắt quảng cáo</string>
+    <string name="hide_report_button">Ẩn nút Báo cáo</string>
+    <string name="hide_more_actions_button">Ẩn nút Thao tác khác</string>
+    <string name="hide_more_actions_button_summary">Đoạn video, Báo cáo và các thao tác khác mà YouTube chuyển vào đó sẽ không dùng được nữa.</string>
     <string name="hide_ask_button">Ẩn nút Hỏi</string>
     <string name="hide_ask_button_summary">Ẩn nút Gemini bên dưới video.</string>
     <string name="hide_info_cards">Ẩn thẻ thông tin</string>
@@ -429,6 +477,18 @@
     <string name="miniplayer_width_dip_summary">Giới hạn theo kích thước vừa với màn hình của bạn.</string>
     <string name="compact_miniplayer">Trình phát thu nhỏ gọn</string>
     <string name="compact_miniplayer_summary">Hiện video thu nhỏ dưới dạng thanh phía trên thanh điều hướng. Nhấn hoặc vuốt lên để mở, vuốt xuống để đóng.</string>
+    <string name="long_press_to_select_text">Nhấn giữ để chọn văn bản</string>
+    <string name="long_press_to_select_text_summary">Nhấn giữ tiêu đề, bình luận, mô tả hoặc bài đăng để chọn hoặc sao chép văn bản.</string>
+    <string name="select_text_copied">Đã sao chép văn bản</string>
+    <string name="hide_status_bar">Ẩn thanh trạng thái</string>
+    <string name="hide_status_bar_summary">Vuốt xuống từ mép trên để xem thanh này trong chốc lát.</string>
+    <string name="app_animations">Hiệu ứng động của ứng dụng</string>
+    <string name="app_animations_summary">YouTube có thể giảm hoặc tắt một số hiệu ứng động.</string>
+    <string name="app_animations_default">Mặc định</string>
+    <string name="app_animations_on">Luôn bật</string>
+    <string name="app_animations_off">Luôn tắt</string>
+    <string name="refresh_rate">Tốc độ làm mới</string>
+    <string name="refresh_rate_summary">Dùng tốc độ gần nhất mà màn hình của bạn hỗ trợ.</string>
     <string name="gradient_loading_screen">Màn hình tải chuyển màu</string>
     <string name="gradient_loading_screen_summary">Hiện hiệu ứng chuyển màu của YouTube trong khi ứng dụng tải.</string>
     <string name="splash_screen_animation_style">Hiệu ứng màn hình chờ</string>
@@ -466,12 +526,28 @@
     <string name="download_shorts">Tải xuống Shorts</string>
     <string name="download_shorts_summary">Thêm Tải xuống vào trình đơn của Shorts trên trình phát, bảng feed, tìm kiếm và kênh.</string>
     <string name="download_shorts_checking">Đang kiểm tra tải xuống…</string>
+    <string name="save_post_images">Lưu hình ảnh trong bài đăng</string>
+    <string name="save_post_images_summary">Thêm Lưu hình ảnh vào trình đơn ⋮ của bài đăng có hình ảnh.</string>
+    <string name="save_post_image">Lưu hình ảnh</string>
+    <string name="save_post_image_numbered">Lưu hình ảnh <xliff:g id="number">%1$d</xliff:g>/<xliff:g id="count">%2$d</xliff:g></string>
     <string name="download_format">Định dạng tải xuống</string>
     <string name="download_format_summary">MP4 phát được trên nhiều ứng dụng hơn nhưng chỉ đến 1080p.</string>
     <string name="download_format_automatic">Tự động</string>
     <string name="external_downloader_package_name">Gói trình tải xuống bên ngoài</string>
     <string name="external_downloader_package_name_summary">Tên gói của ứng dụng tải xuống.</string>
     <string name="disable_autoplay_in_playlists">Tắt tự động phát trong danh sách phát và hàng đợi</string>
+    <string name="fullscreen_video_size">Kích thước video toàn màn hình</string>
+    <string name="fullscreen_video_size_summary">Lấp đầy cắt bớt các cạnh, Kéo giãn làm méo hình.</string>
+    <string name="fullscreen_video_zoom">Thu phóng toàn màn hình (%)</string>
+    <string name="fullscreen_video_zoom_summary">Mức Thu phóng phóng to video, từ 100 đến 400.</string>
+    <string name="fullscreen_video_position">Vị trí video toàn màn hình</string>
+    <string name="fullscreen_video_position_summary">Vị trí của video khi không lấp đầy màn hình, hoặc phần nào hiển thị khi bị cắt.</string>
+    <string name="exit_fullscreen_at_end">Thoát toàn màn hình khi video kết thúc</string>
+    <string name="disable_pinch_to_zoom">Tắt chụm để thu phóng</string>
+    <string name="play_playlists_in_reverse">Phát danh sách phát theo thứ tự ngược</string>
+    <string name="play_playlists_in_reverse_summary">Tự động phát đi từ video cuối của danh sách phát đến video đầu tiên.</string>
+    <string name="disable_inactivity_pause">Tắt tạm dừng khi không hoạt động</string>
+    <string name="disable_inactivity_pause_summary">Tiếp tục phát thay vì tạm dừng để hỏi bạn có còn xem không.</string>
     <string name="loop_video">Lặp lại video</string>
     <string name="loop_video_button">Nút lặp lại video</string>
     <string name="video_quality_default">Chất lượng mặc định khi dùng Wi-Fi</string>
@@ -500,6 +576,10 @@
     <string name="remember_playback_speed">Ghi nhớ tốc độ phát</string>
     <string name="remember_playback_speed_summary">Dùng tốc độ bạn chọn gần nhất cho các video tiếp theo.</string>
     <string name="playback_speed_dialog_button">Nút tốc độ phát</string>
+    <string name="disable_stable_volume">Tắt âm lượng ổn định</string>
+    <string name="disable_stable_volume_summary">Tắt tính năng nén khiến phần nhỏ và phần lớn nghe giống nhau.</string>
+    <string name="play_loud_videos_at_full_volume">Phát video có tiếng lớn ở âm lượng tối đa</string>
+    <string name="play_loud_videos_at_full_volume_summary">Khi đó một số video sẽ to hơn hẳn các video khác.</string>
     <string name="remove_background_playback_restrictions">Phát trong nền</string>
     <string name="remove_background_playback_restrictions_summary">Giữ video tiếp tục phát khi bạn rời ứng dụng.</string>
     <string name="allow_shorts_background_playback">Cho phép phát Shorts trong nền</string>
@@ -553,6 +633,7 @@
     <string name="section_codecs">Bộ mã hóa</string>
     <string name="section_experiments">Thử nghiệm</string>
     <string name="section_player">Trình phát</string>
+    <string name="section_fullscreen">Toàn màn hình</string>
     <string name="section_links">Đường liên kết</string>
     <string name="section_privacy">Quyền riêng tư</string>
     <string name="section_device_dimensions">Kích thước thiết bị</string>
@@ -580,6 +661,9 @@
     <string name="section_sponsorblock_colors">Màu SponsorBlock</string>
     <string name="section_alternative_thumbnails">Hình thu nhỏ thay thế</string>
     <string name="section_app_version">Phiên bản ứng dụng</string>
+    <string name="section_layout">Bố cục</string>
+    <string name="section_network">Mạng</string>
+    <string name="section_notifications">Thông báo</string>
     <string name="section_ads">Quảng cáo</string>
     <string name="section_settings_menu">Trình đơn cài đặt</string>
     <string name="section_shorts">Shorts</string>
@@ -592,6 +676,7 @@
     <string name="live_rings_open_channel">Vòng trực tiếp mở kênh</string>
     <string name="live_rings_open_channel_summary">Nhấn vào vòng trực tiếp sẽ mở kênh thay vì buổi phát trực tiếp.</string>
     <string name="section_keyword_filter">Bộ lọc từ khóa</string>
+    <string name="section_video_length">Thời lượng video</string>
     <string name="section_custom_filter">Bộ lọc tùy chỉnh</string>
     <string name="section_player_overlay">Lớp phủ trình phát</string>
     <string name="section_end_screen">Màn hình kết thúc</string>
@@ -688,6 +773,8 @@
     <string name="swipe_overlay_brightness">Độ sáng</string>
     <string name="swipe_overlay_volume">Âm lượng</string>
     <string name="swipe_overlay_auto">Tự động</string>
+    <string name="swipe_overlay_speed">Tốc độ</string>
+    <string name="swipe_overlay_speed_value"><xliff:g id="speed">%1$s</xliff:g>x</string>
     <string name="swipe_overlay_percentage"><xliff:g id="percentage">%1$d</xliff:g>%%</string>
     <string name="alternative_thumbnails_invalid_api_url">URL API DeArrow không hợp lệ. Đang dùng mặc định.</string>
     <string name="alternative_thumbnails_http_error">DeArrow trả về HTTP <xliff:g id="status">%1$d</xliff:g></string>

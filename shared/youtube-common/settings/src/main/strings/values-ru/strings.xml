@@ -11,6 +11,8 @@
     <string name="force_original_audio_summary">Воспроизводит оригинальный звук вместо дублированной дорожки.</string>
     <string name="disable_hdr_video">Отключить HDR-видео</string>
     <string name="disable_hdr_video_summary">Сообщает YouTube, что ваш экран не поддерживает HDR.</string>
+    <string name="spoof_hdr_screen">Имитировать HDR-экран</string>
+    <string name="spoof_hdr_screen_summary">Сообщает YouTube, что экран поддерживает HDR, чтобы он воспроизводил HDR-видео, которые телефон может декодировать.</string>
     <string name="force_vp9_codec">Всегда кодек VP9</string>
     <string name="force_vp9_codec_summary">Отключает AV1, из-за которого некоторые телефоны греются и быстрее разряжаются.</string>
     <string name="force_avc_codec">Всегда кодек AVC</string>
