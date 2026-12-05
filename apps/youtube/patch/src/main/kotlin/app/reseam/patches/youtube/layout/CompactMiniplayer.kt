@@ -8,9 +8,11 @@ import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.before
 import app.reseam.patch.dex.AccessFlags
+import app.reseam.patch.dex.Opcode
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
+import app.reseam.patch.point
 import app.reseam.patch.settings.section
 import app.reseam.patches.youtube.YouTubePatchStrings
 import app.reseam.patches.youtube.core.YOUTUBE
@@ -29,6 +31,12 @@ val compactMiniplayer = patch(YouTubePatchStrings.compactMiniplayer) {
 
     execute {
         floatingRect().before { param(0).assign(CompactMiniplayer.floatingRect(param(0))) }
+        val sizing = miniplayerSizing()
+        val inset = resources.id("dimen", "miniplayer_inset_offset")?.toLong() ?: error("dimen/miniplayer_inset_offset is missing")
+        sizing.point("miniplayer inset") { literal(inset) }
+            .next { opcode(Opcode.IPUT); field { owner(sizing.owner); type(Type.Int) } }
+            .captureAs("inset", Type.Int)
+            .after { CompactMiniplayer.setInset(capture("inset")) }
         watchLayout("onLayout").after { CompactMiniplayer.layout(thisObject) }
         watchLayout("onInterceptTouchEvent").before {
             whenTrue(CompactMiniplayer.ownsTouch(thisObject, param(0))) {
