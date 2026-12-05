@@ -25,6 +25,7 @@ val disableVideoCodecs = patch(YouTubePatchStrings.disableVideoCodecs) {
             YouTubeSettingsPages.Video,
             YouTubeStrings.sectionCodecs,
             YouTubeCommonSettings.disableHdrVideo,
+            YouTubeCommonSettings.spoofHdrScreen,
             YouTubeCommonSettings.forceVp9Codec,
             YouTubeCommonSettings.forceAvcCodec,
         ),

@@ -25,9 +25,21 @@ enum class VideoCodec(val mimeType: String) {
 fun codecSupported(mimeType: String?, supported: Boolean): Boolean =
     supported && VideoCodec.entries.firstOrNull { it.mimeType == mimeType }?.enabled != false
 
+private val forcedHdrTypes =
+    intArrayOf(
+        Display.HdrCapabilities.HDR_TYPE_HDR10,
+        Display.HdrCapabilities.HDR_TYPE_HLG,
+        Display.HdrCapabilities.HDR_TYPE_HDR10_PLUS,
+    )
+
 @Export
 fun supportedHdrTypes(capabilities: Display.HdrCapabilities): IntArray =
-    if (YouTubeCommonSettings.disableHdrVideo.value) intArrayOf() else capabilities.supportedHdrTypes
+    when {
+        YouTubeCommonSettings.disableHdrVideo.value -> intArrayOf()
+        YouTubeCommonSettings.spoofHdrScreen.value ->
+            (capabilities.supportedHdrTypes + forcedHdrTypes).distinct().toIntArray()
+        else -> capabilities.supportedHdrTypes
+    }
 
 fun defaultDisplayHdrTypes(): IntArray =
     YouTubeContext.applicationContext
