@@ -18,6 +18,7 @@ import app.reseam.youtube.dislike.bindings.ReturnYouTubeDislikeFilter
 import app.reseam.youtube.dislike.bindings.DislikeRollingNumbers
 import app.reseam.youtube.dislike.bindings.DislikeTextHooks
 import app.reseam.youtube.dislike.bindings.DislikeVideoHooks
+import app.reseam.youtube.dislike.bindings.FeedLikesFilter
 import app.reseam.youtube.settings.VideoSettings
 import app.reseam.youtube.settings.YouTubeStrings
 
@@ -27,7 +28,8 @@ val returnYouTubeDislike = patch(YouTubePatchStrings.returnYouTubeDislike) {
     dependsOn(lithoFilter, lithoTextHook, videoInformationHook, playerTypeHook)
     settings(youTubeSettings, section(YouTubeSettingsPages.Video, YouTubeStrings.sectionReturnYoutubeDislike,
         VideoSettings.rydEnabled, VideoSettings.rydShorts, VideoSettings.rydDislikePercentage,
-        VideoSettings.rydCompactLayout, VideoSettings.rydEstimatedLike, VideoSettings.rydToastOnConnectionError))
+        VideoSettings.rydCompactLayout, VideoSettings.rydEstimatedLike, VideoSettings.rydFeedLikes,
+        VideoSettings.rydToastOnConnectionError))
 
     execute {
         componentCreate.after {
@@ -65,6 +67,7 @@ val returnYouTubeDislike = patch(YouTubePatchStrings.returnYouTubeDislike) {
         hookPlayerResponseVideoId(DislikeVideoHooks.preloadVideoId)
         hookPlayerResponseVideoId(ReturnYouTubeDislikeFilter.newPlayerResponseVideoId)
         registerLithoFilter(ReturnYouTubeDislikeFilter)
+        registerLithoFilter(FeedLikesFilter)
         listOf("like/like" to 1, "like/dislike" to -1, "like/removelike" to 0).forEach { (endpoint, vote) ->
             method("vote $endpoint") { strings(endpoint); returns(Type.Void) }
                 .before { DislikeVideoHooks.sendVote(int(vote)) }

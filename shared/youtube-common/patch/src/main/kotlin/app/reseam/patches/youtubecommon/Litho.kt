@@ -150,3 +150,44 @@ val lithoLayoutExecutor = method("lithoLayoutExecutor") {
     returns(Type.Void)
     flags(AccessFlags.PUBLIC or AccessFlags.CONSTRUCTOR)
 }
+
+// Setting a root with a new identity makes a tree render it again.
+val componentTree = klass("com.facebook.litho.ComponentTree")
+
+val componentTreeLayout = method("componentTreeLayout") {
+    inClass(componentTree)
+    strings("ComponentTree context is different from root builder context, ComponentTree context=")
+}
+
+val componentTreeSetRoot = method("componentTreeSetRoot") {
+    inClass(componentTree)
+    strings("Root component can't be null")
+    paramCount(4)
+}
+
+val component = classTarget("component") {
+    bytecode.findClass(componentTreeSetRoot.parameterTypes.first()) ?: error("The litho component class is missing")
+}
+
+val componentTreeRoot = method("componentTreeRoot") {
+    inClass(componentTree)
+    params()
+    returns(component.descriptor)
+}
+
+val componentWithNewId = method("componentWithNewId") {
+    inClass(component)
+    params()
+    returns(component.descriptor)
+    flags(AccessFlags.FINAL)
+    calls { owner("java.util.concurrent.atomic.AtomicInteger") }
+}
+
+// An element renders its component once and keeps it in its state until its builder changes.
+val elementRender = method("elementRender") {
+    paramCount(1)
+    flags(AccessFlags.PROTECTED or AccessFlags.FINAL)
+    calls { owner("java.lang.ref.WeakReference"); name("<init>") }
+    calls { owner("java.util.concurrent.atomic.AtomicReference"); name("set") }
+    calls { owner("java.util.concurrent.atomic.AtomicReference"); name("get") }
+}

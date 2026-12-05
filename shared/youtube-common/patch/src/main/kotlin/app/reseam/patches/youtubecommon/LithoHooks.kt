@@ -12,6 +12,7 @@ import app.reseam.patch.method
 import app.reseam.patch.point
 import app.reseam.patch.reserveLocal
 import app.reseam.youtube.litho.bindings.LithoFilter
+import app.reseam.youtube.litho.bindings.LithoRenders
 
 internal fun PatchRuntime.installLithoHooks() {
     // Hook both providers and keep their model representation: some components (notably
@@ -35,10 +36,28 @@ internal fun PatchRuntime.installLithoHooks() {
         returnNull()
     }
 
+    // An element keeps its rendered component until its builder changes, so a tree that renders again once its
+    // data arrives drops that cache first.
+    val outerLayout = componentTreeLayout.reserveLocal("outerLayout", Type.Object)
+    componentTreeLayout.before { local(outerLayout).assign(LithoRenders.enterLayout(thisObject)) }
+    componentTreeLayout.after { LithoRenders.exitLayout(local(outerLayout)) }
+    val outerElement = elementRender.reserveLocal("outerElement", Type.Object)
+    elementRender.point("elementRenderCache") { checkCast(component.descriptor) }
+        .previous { invokeVirtual { owner("java.util.concurrent.atomic.AtomicReference"); name("get") } }
+        .captureArgumentAs("cache", 0).before { local(outerElement).assign(LithoRenders.enterElement(capture("cache"))) }
+    elementRender.after { LithoRenders.exitElement(local(outerElement)) }
+    LithoRenders.renderAgain.implement {
+        val tree = param(0).cast(componentTree.descriptor)
+        val root = tree.call(componentTreeRoot)
+        whenNotNull(root) { tree.call(componentTreeSetRoot, root.call(componentWithNewId), int(-1), int(-1), nullObject) }
+        returnVoid()
+    }
+
     lithoLayoutExecutor.before {
         param(0).assign(LithoFilter.layoutThreadCount(param(0)))
         param(1).assign(LithoFilter.layoutThreadCount(param(1)))
     }
+    lithoLayoutExecutor.after { LithoRenders.layoutPoolCreated(thisObject) }
 
     // Keep the optional accessibility properties in method locals: recursive component
     // creation must not overwrite a parent's values through shared extension state.

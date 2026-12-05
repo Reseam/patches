@@ -12,22 +12,27 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.youtube.YouTubePatchStrings
 import app.reseam.patches.youtube.core.*
 import app.reseam.patches.youtube.internal.*
+import app.reseam.patches.youtubecommon.lithoFilter
+import app.reseam.patches.youtubecommon.registerLithoFilter
 import app.reseam.youtube.settings.AppearanceSettings
 import app.reseam.youtube.settings.YouTubeStrings
 import app.reseam.youtube.thumbnails.bindings.AlternativeThumbnailsPatch
+import app.reseam.youtube.thumbnails.bindings.DeArrowTitlesFilter
 
 val alternativeThumbnails = patch(YouTubePatchStrings.alternativeThumbnails) {
     description(YouTubePatchStrings.alternativeThumbnailsDescription)
     compatibleWith(YOUTUBE)
-    dependsOn(navigationBarHook, playerTypeHook)
+    dependsOn(navigationBarHook, playerTypeHook, lithoFilter)
     settings(youTubeSettings, section(YouTubeSettingsPages.Appearance, YouTubeStrings.sectionAlternativeThumbnails,
         AppearanceSettings.altThumbnailHome, AppearanceSettings.altThumbnailSubscriptions,
         AppearanceSettings.altThumbnailLibrary, AppearanceSettings.altThumbnailPlayer,
         AppearanceSettings.altThumbnailSearch, AppearanceSettings.altThumbnailDearrowApiUrl,
-        AppearanceSettings.altThumbnailDearrowConnectionToast, AppearanceSettings.altThumbnailStillsFast,
+        AppearanceSettings.altThumbnailDearrowConnectionToast, AppearanceSettings.dearrowTitles,
+        AppearanceSettings.altThumbnailStillsFast,
         AppearanceSettings.altThumbnailStillsTime))
 
     execute {
+        registerLithoFilter(DeArrowTitlesFilter)
         imageRequestConstructor.before {
             param(0).assign(AlternativeThumbnailsPatch.overrideImageURL(param(0)))
         }

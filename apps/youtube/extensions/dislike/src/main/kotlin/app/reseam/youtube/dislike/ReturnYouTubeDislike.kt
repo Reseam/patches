@@ -10,6 +10,7 @@ import app.reseam.youtube.dislike.requests.RYDVoteData
 import app.reseam.youtube.dislike.requests.fetchVotes
 import app.reseam.youtube.player.Event
 import app.reseam.youtube.settings.VideoSettings
+import java.util.concurrent.CompletableFuture
 
 internal val dislikeChanges = Event<String>()
 
@@ -24,9 +25,15 @@ class ReturnYouTubeDislike internal constructor(val videoId: String) {
     private var userVote: Vote? = null
     private val spanCache = DislikeSpanCache()
 
+    internal val votes = CompletableFuture<RYDVoteData?>()
+
     init {
         dislikeFetchExecutor.execute {
-            fetchedVotes = fetchVotes(videoId)
+            try {
+                fetchedVotes = fetchVotes(videoId)
+            } finally {
+                votes.complete(fetchedVotes)
+            }
             dislikeChanges.fire(videoId)
         }
     }
