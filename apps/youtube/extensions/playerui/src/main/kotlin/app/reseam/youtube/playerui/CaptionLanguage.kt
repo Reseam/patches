@@ -36,13 +36,15 @@ interface CaptionTracks {
     @Export fun patch_getTracks(): List<*>?
 }
 
+internal fun captionLanguage(setting: String): String? =
+    when (setting) {
+        CAPTION_LANGUAGE_OFF -> null
+        CAPTION_LANGUAGE_APP -> appLanguage()
+        else -> setting
+    }
+
 private val language: String?
-    get() =
-        when (val value = PlayerOverlaySettings.captionLanguage.value) {
-            CAPTION_LANGUAGE_OFF -> null
-            CAPTION_LANGUAGE_APP -> appLanguage()
-            else -> value
-        }
+    get() = captionLanguage(PlayerOverlaySettings.captionLanguage.value)
 
 // YouTube names some languages by their older codes, and Chinese and Portuguese by script or region.
 private fun appLanguage(): String {
