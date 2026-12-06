@@ -11,14 +11,21 @@ import java.util.concurrent.atomic.AtomicReference
 
 object EngagementPanel {
     private val panelId = AtomicReference("")
+    @Volatile private var openedInFullscreen = false
 
     val openPanelId: String
         get() = panelId.get()
+
+    /** A panel open before the player went fullscreen stays open behind it and shows again after. */
+    val isShowing: Boolean
+        get() = panelId.get().isNotEmpty() &&
+            (openedInFullscreen || PlayerType.current != PlayerType.WATCH_WHILE_FULLSCREEN)
 
     @Export
     @JvmStatic
     fun open(panelId: String?) {
         if (panelId.isNullOrEmpty()) return
+        openedInFullscreen = PlayerType.current == PlayerType.WATCH_WHILE_FULLSCREEN
         this.panelId.set(panelId)
         Logger.debug { "Engagement panel opened: $panelId" }
     }

@@ -28,7 +28,7 @@ internal fun captureSwipeOrigin(owner: SwipeState, event: MotionEvent, density: 
     // Engagement sheets retain ownership even after controls fade and with press-to-engage enabled.
     val eligible =
         event.pointerCount == 1 &&
-            EngagementPanel.openPanelId.isEmpty() &&
+            !EngagementPanel.isShowing &&
             (PlayerControlsSettings.swipePressToEngage.value || !PlayerControls.isVisible)
     Logger.debug { "Swipe gesture: $type, eligible=$eligible, controls=${PlayerControls.isVisible}" }
     if (!eligible) return null

@@ -38,7 +38,7 @@ internal class SwipeGesture(private val owner: SwipeState) {
         get() = phase == Phase.PENDING || phase == Phase.CAPTURED || phase == Phase.ADJUSTING
 
     private val samePlayer
-        get() = PlayerType.current == origin.playerType && EngagementPanel.openPanelId.isEmpty()
+        get() = PlayerType.current == origin.playerType && !EngagementPanel.isShowing
 
     private val engagePress = Runnable {
         if (eligible && samePlayer) {
