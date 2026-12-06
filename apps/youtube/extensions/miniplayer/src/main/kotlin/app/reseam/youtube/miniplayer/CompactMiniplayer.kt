@@ -15,6 +15,7 @@ import app.reseam.bundle.isMainThread
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.YouTubeContext
 import app.reseam.youtube.settings.PlayerSettings
+import java.lang.ref.WeakReference
 import java.util.Collections
 import java.util.WeakHashMap
 
@@ -28,6 +29,8 @@ internal var author: String? = null
 internal var playing = false
     private set
 private var inset = 0
+private var lastSizing = WeakReference<Any>(null)
+private val requestedRect = Rect()
 
 @Export
 fun setMetadata(videoTitle: String?, channel: String?) {
@@ -51,8 +54,10 @@ fun setVideoState(state: Enum<*>?) {
 
 /** Moves the floating miniplayer into the bar, so that YouTube animates the player to and from it. */
 @Export
-fun floatingRect(rect: Rect): Rect {
+fun floatingRect(sizing: Any, rect: Rect): Rect {
     if (!PlayerSettings.compactMiniplayer.value) return rect
+    lastSizing = WeakReference(sizing)
+    requestedRect.set(rect)
     val activity = YouTubeContext.mainActivity ?: return rect
     val height = activity.dimension("floaty_bar_height")
     // Until the watch page is laid out for the new orientation, its views report the previous one.
@@ -60,6 +65,13 @@ fun floatingRect(rect: Rect): Rect {
         ?.takeIf { it.isLandscape == (activity.resources.configuration.orientation == Configuration.ORIENTATION_LANDSCAPE) }
     val bottom = watchLayout?.navigationTop() ?: (rect.bottom + inset)
     return Rect(0, bottom - height, videoWidth(height), bottom)
+}
+
+@Export external fun applyFloatingRect(sizing: Any, rect: Rect)
+
+// YouTube sizes the miniplayer while a full-screen page still holds the navigation bar's old place, and not again once it settles.
+internal fun placeAgain() {
+    lastSizing.get()?.let { applyFloatingRect(it, Rect(requestedRect)) }
 }
 
 @Export
@@ -83,11 +95,12 @@ private fun bindAll() {
 
 private fun existingBar(watchLayout: View): CompactBar? = bars.firstOrNull { it.layout === watchLayout }
 
-// YouTube inflates the bar's views on the first minimize. A layout that then lacks one of them keeps no bar.
+// YouTube inflates the bar's views on the first minimize, and the player's overlays once a video loads.
+// A layout that then lacks one of the views keeps no bar.
 private fun bar(watchLayout: View): CompactBar? {
     existingBar(watchLayout)?.let { return it }
     if (watchLayout in failedLayouts) return null
-    if (watchLayout.findByName("floaty_bar_controls_view") == null) return null
+    if (watchLayout.findByName("floaty_bar_controls_view") == null || watchLayout.findByName("player_overlays") == null) return null
     return runCatching { CompactBar(watchLayout as ViewGroup) }
         .onSuccess { bars += it }
         .onFailure {

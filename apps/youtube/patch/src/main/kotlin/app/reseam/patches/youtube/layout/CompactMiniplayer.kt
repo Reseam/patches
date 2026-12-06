@@ -30,7 +30,12 @@ val compactMiniplayer = patch(YouTubePatchStrings.compactMiniplayer) {
     settings(youTubeSettings, section(YouTubeSettingsPages.Player, YouTubeStrings.sectionMiniplayer, PlayerSettings.compactMiniplayer))
 
     execute {
-        floatingRect().before { param(0).assign(CompactMiniplayer.floatingRect(param(0))) }
+        val floatingRect = floatingRect()
+        floatingRect.before { param(0).assign(CompactMiniplayer.floatingRect(thisObject, param(0))) }
+        CompactMiniplayer.applyFloatingRect.implement {
+            param(0).cast(floatingRect.owner).call(floatingRect, param(1))
+            returnVoid()
+        }
         val sizing = miniplayerSizing()
         val inset = resources.id("dimen", "miniplayer_inset_offset")?.toLong() ?: error("dimen/miniplayer_inset_offset is missing")
         sizing.point("miniplayer inset") { literal(inset) }

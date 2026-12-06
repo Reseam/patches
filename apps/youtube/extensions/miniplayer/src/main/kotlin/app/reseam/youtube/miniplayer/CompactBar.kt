@@ -42,6 +42,9 @@ internal class CompactBar(val layout: ViewGroup) {
     init {
         playPause.setOnClickListener { clickMiniplayer("modern_miniplayer_overlay_action_button") }
         close.setOnClickListener { clickMiniplayer("modern_miniplayer_close") }
+        layout.rootView.findByName("bottom_bar_container")?.addOnLayoutChangeListener { _, _, top, _, _, _, oldTop, _, _ ->
+            if (active && top != oldTop) layout.post(::placeAgain)
+        }
     }
 
     fun post(action: () -> Unit) = layout.post(action)
