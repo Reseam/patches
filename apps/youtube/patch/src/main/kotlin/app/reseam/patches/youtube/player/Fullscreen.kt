@@ -43,7 +43,7 @@ val fullscreen = patch(YouTubePatchStrings.fullscreen) {
 }
 
 // The view that holds the video surface, sized to the video's aspect ratio inside the player.
-private val videoViewLayout = method("video view layout") {
+internal val videoViewLayout = method("video view layout") {
     inClass(klass("video view") { strings("Requested view is not supported.") })
     name("onLayout")
     params(Type.Boolean, Type.Int, Type.Int, Type.Int, Type.Int)
