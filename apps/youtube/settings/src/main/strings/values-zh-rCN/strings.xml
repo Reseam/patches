@@ -110,6 +110,10 @@
     <string name="swipe_overlay_timeout">滑动叠加层显示时长 (毫秒)</string>
     <string name="swipe_threshold">滑动阈值 (dp)</string>
     <string name="swipe_volume_sensitivity">音量灵敏度</string>
+    <string name="swipe_volume_step">音量步长 (%)</string>
+    <string name="swipe_volume_step_summary">每次滑动一步时音量的变化量，设为 0 则使用手机自身的音量级别。</string>
+    <string name="swipe_brightness_step">亮度步长 (%)</string>
+    <string name="swipe_brightness_step_summary">每次滑动一步时亮度的变化量。</string>
     <string name="alt_thumbnail_home">首页缩略图</string>
     <string name="alt_thumbnail_subscriptions">订阅内容缩略图</string>
     <string name="alt_thumbnail_library">媒体库缩略图</string>

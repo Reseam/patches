@@ -110,6 +110,10 @@
     <string name="swipe_overlay_timeout">Kaydırma kaplaması zaman aşımı (ms)</string>
     <string name="swipe_threshold">Kaydırma eşiği (dp)</string>
     <string name="swipe_volume_sensitivity">Ses hassasiyeti</string>
+    <string name="swipe_volume_step">Ses adımı (%)</string>
+    <string name="swipe_volume_step_summary">Kaydırmanın her adımında sesin ne kadar değişeceği; telefonun kendi ses adımları için 0.</string>
+    <string name="swipe_brightness_step">Parlaklık adımı (%)</string>
+    <string name="swipe_brightness_step_summary">Kaydırmanın her adımında parlaklığın ne kadar değişeceği.</string>
     <string name="alt_thumbnail_home">Ana Sayfa küçük resimleri</string>
     <string name="alt_thumbnail_subscriptions">Abonelik küçük resimleri</string>
     <string name="alt_thumbnail_library">Kitaplık küçük resimleri</string>

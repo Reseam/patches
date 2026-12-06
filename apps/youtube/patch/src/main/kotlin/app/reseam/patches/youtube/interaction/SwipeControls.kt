@@ -31,11 +31,13 @@ val swipeControls = patch(YouTubePatchStrings.swipeControls) {
         PlayerControlsSettings.swipeOverlayStyle, PlayerControlsSettings.swipeOverlayBackgroundOpacity,
         PlayerControlsSettings.swipeOverlayProgressBrightnessColor, PlayerControlsSettings.swipeOverlayProgressVolumeColor,
         PlayerControlsSettings.swipeTextOverlaySize, PlayerControlsSettings.swipeOverlayTimeout,
-        PlayerControlsSettings.swipeThreshold, PlayerControlsSettings.swipeVolumeSensitivity))
+        PlayerControlsSettings.swipeThreshold, PlayerControlsSettings.swipeVolumeSensitivity,
+        PlayerControlsSettings.swipeVolumeStep, PlayerControlsSettings.swipeBrightnessStep))
 
     execute {
         mainActivityOnCreate.after { SwipeControls.initialize(thisObject) }
         bytecode.redirectCalls("android.media.AudioTrack", "play", SwipeControls.play)
+        bytecode.redirectCalls("android.media.AudioTrack", "setVolume", SwipeControls.setVolume)
         hookMainActivityTouch(SwipeControls.touch)
         hookMainActivityKey(SwipeControls.key)
     }

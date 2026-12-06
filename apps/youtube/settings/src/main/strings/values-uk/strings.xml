@@ -110,6 +110,10 @@
     <string name="swipe_overlay_timeout">Час показу накладки свайпу (мс)</string>
     <string name="swipe_threshold">Поріг свайпу (dp)</string>
     <string name="swipe_volume_sensitivity">Чутливість гучності</string>
+    <string name="swipe_volume_step">Крок гучності (%)</string>
+    <string name="swipe_volume_step_summary">Наскільки змінюється гучність за кожен крок свайпу, або 0 для кроків гучності телефона.</string>
+    <string name="swipe_brightness_step">Крок яскравості (%)</string>
+    <string name="swipe_brightness_step_summary">Наскільки змінюється яскравість за кожен крок свайпу.</string>
     <string name="alt_thumbnail_home">Мініатюри на головній</string>
     <string name="alt_thumbnail_subscriptions">Мініатюри в підписках</string>
     <string name="alt_thumbnail_library">Мініатюри в бібліотеці</string>

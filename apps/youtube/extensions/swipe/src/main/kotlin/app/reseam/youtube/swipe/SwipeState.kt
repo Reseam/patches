@@ -39,8 +39,23 @@ internal class SwipeState(val activity: Activity) {
     val maxVolume
         get() = audio.getStreamMaxVolume(AudioManager.STREAM_MUSIC)
 
+    // The level last set, in stream indices; between indices only the app's audio knows it.
+    private var setVolume: Pair<Int, Float>? = null
+
+    /** The volume in stream indices, past the maximum with boost. A volume changed elsewhere resets the fine part. */
     val volumeLevel: Float
-        get() = audio.getStreamVolume(AudioManager.STREAM_MUSIC) + VolumeBoost.gain * maxVolume
+        get() {
+            val index = audio.getStreamVolume(AudioManager.STREAM_MUSIC)
+            setVolume?.takeIf { it.first == index }?.let { return it.second }
+            setVolume = null
+            FineVolume.reset()
+            return index + VolumeBoost.gain * maxVolume
+        }
+
+    /** One step of a volume swipe in stream indices: the stream's own, or the chosen percentage. */
+    val volumeStep: Float
+        get() = swipeNumber(PlayerControlsSettings.swipeVolumeStep, 0f, 0f, 100f).takeIf { it > 0 }
+            ?.let { it / 100 * maxVolume } ?: 1f
 
     val brightness: Float
         get() {
@@ -72,9 +87,12 @@ internal class SwipeState(val activity: Activity) {
                 audio.getStreamMinVolume(AudioManager.STREAM_MUSIC)
             else 0
         val boostLimit = swipeNumber(PlayerControlsSettings.swipeVolumeBoost, 0f, 0f, 300f) / 100
-        val adjusted = level.coerceIn(min.toFloat(), max * (1 + boostLimit))
-        audio.setStreamVolume(AudioManager.STREAM_MUSIC, adjusted.roundToInt().coerceAtMost(max), 0)
+        val adjusted = level.snapTo(volumeStep).coerceIn(min.toFloat(), max * (1 + boostLimit))
+        val (index, gain) = FineVolume.split(audio, adjusted.coerceAtMost(max.toFloat()), min)
+        audio.setStreamVolume(AudioManager.STREAM_MUSIC, index, 0)
+        FineVolume.set(index, gain)
         VolumeBoost.gain = if (max == 0) 0f else ((adjusted - max) / max).coerceAtLeast(0f)
+        setVolume = index to adjusted
         val volume = if (max == 0) 0f else adjusted / max
         show(
             SwipeFeedback(
@@ -89,7 +107,8 @@ internal class SwipeState(val activity: Activity) {
     fun setBrightnessLevel(level: Float) {
         val previous = brightnessOverride ?: BrightnessOverride(activity.window.attributes.screenBrightness)
         brightnessOverride = previous
-        val value = level.coerceIn(0f, 1f)
+        val step = swipeNumber(PlayerControlsSettings.swipeBrightnessStep, 1f, .1f, 100f) / 100
+        val value = level.snapTo(step).coerceIn(0f, 1f)
         val brightness =
             if (value == 0f && PlayerControlsSettings.swipeLowestValueEnableAutoBrightness.value) -1f
             else value
@@ -137,3 +156,5 @@ internal class SwipeState(val activity: Activity) {
         )
     }
 }
+
+private fun Float.snapTo(step: Float): Float = (this / step).roundToInt() * step

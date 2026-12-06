@@ -110,6 +110,10 @@
     <string name="swipe_overlay_timeout">Tiempo de espera del indicador de deslizamiento (ms)</string>
     <string name="swipe_threshold">Umbral de deslizamiento (dp)</string>
     <string name="swipe_volume_sensitivity">Sensibilidad del volumen</string>
+    <string name="swipe_volume_step">Paso de volumen (%)</string>
+    <string name="swipe_volume_step_summary">Cuánto cambia el volumen en cada paso al deslizar, o 0 para usar los pasos de volumen del teléfono.</string>
+    <string name="swipe_brightness_step">Paso de brillo (%)</string>
+    <string name="swipe_brightness_step_summary">Cuánto cambia el brillo en cada paso al deslizar.</string>
     <string name="alt_thumbnail_home">Miniaturas de Inicio</string>
     <string name="alt_thumbnail_subscriptions">Miniaturas de Suscripciones</string>
     <string name="alt_thumbnail_library">Miniaturas de la Biblioteca</string>

@@ -116,6 +116,10 @@
     <string name="swipe_overlay_timeout">Swipe overlay timeout (ms)</string>
     <string name="swipe_threshold">Swipe threshold (dp)</string>
     <string name="swipe_volume_sensitivity">Volume sensitivity</string>
+    <string name="swipe_volume_step">Volume step (%)</string>
+    <string name="swipe_volume_step_summary">How much each step of a volume swipe changes the volume, or 0 for the phone\'s own volume steps.</string>
+    <string name="swipe_brightness_step">Brightness step (%)</string>
+    <string name="swipe_brightness_step_summary">How much each step of a brightness swipe changes the brightness.</string>
     <string name="alt_thumbnail_home">Home thumbnails</string>
     <string name="alt_thumbnail_subscriptions">Subscription thumbnails</string>
     <string name="alt_thumbnail_library">Library thumbnails</string>

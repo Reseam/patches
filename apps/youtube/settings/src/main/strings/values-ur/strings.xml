@@ -110,6 +110,10 @@
     <string name="swipe_overlay_timeout">سوائپ اوورلے کا ٹائم آؤٹ (ms)</string>
     <string name="swipe_threshold">سوائپ کی حد (dp)</string>
     <string name="swipe_volume_sensitivity">والیوم کی حساسیت</string>
+    <string name="swipe_volume_step">والیوم کا قدم (%)</string>
+    <string name="swipe_volume_step_summary">سوائپ کے ہر قدم پر والیوم کتنا بدلے، یا فون کے اپنے والیوم قدموں کے لیے 0۔</string>
+    <string name="swipe_brightness_step">چمک کا قدم (%)</string>
+    <string name="swipe_brightness_step_summary">سوائپ کے ہر قدم پر چمک کتنی بدلے۔</string>
     <string name="alt_thumbnail_home">ہوم کے تھمب نیلز</string>
     <string name="alt_thumbnail_subscriptions">سبسکرپشنز کے تھمب نیلز</string>
     <string name="alt_thumbnail_library">لائبریری کے تھمب نیلز</string>

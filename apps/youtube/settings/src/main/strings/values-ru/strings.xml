@@ -110,6 +110,10 @@
     <string name="swipe_overlay_timeout">Время показа индикатора свайпа (мс)</string>
     <string name="swipe_threshold">Порог свайпа (dp)</string>
     <string name="swipe_volume_sensitivity">Чувствительность громкости</string>
+    <string name="swipe_volume_step">Шаг громкости (%)</string>
+    <string name="swipe_volume_step_summary">Насколько меняется громкость за каждый шаг свайпа, или 0 для шагов громкости телефона.</string>
+    <string name="swipe_brightness_step">Шаг яркости (%)</string>
+    <string name="swipe_brightness_step_summary">Насколько меняется яркость за каждый шаг свайпа.</string>
     <string name="alt_thumbnail_home">Значки видео на главной</string>
     <string name="alt_thumbnail_subscriptions">Значки видео в подписках</string>
     <string name="alt_thumbnail_library">Значки видео в библиотеке</string>

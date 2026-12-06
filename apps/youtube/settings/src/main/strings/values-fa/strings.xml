@@ -110,6 +110,10 @@
     <string name="swipe_overlay_timeout">مهلت روکش تند کشیدن (میلی‌ثانیه)</string>
     <string name="swipe_threshold">آستانهٔ تند کشیدن (dp)</string>
     <string name="swipe_volume_sensitivity">حساسیت صدا</string>
+    <string name="swipe_volume_step">گام صدا (٪)</string>
+    <string name="swipe_volume_step_summary">میزان تغییر صدا در هر گام کشیدن، یا ۰ برای گام‌های صدای خود گوشی.</string>
+    <string name="swipe_brightness_step">گام روشنایی (٪)</string>
+    <string name="swipe_brightness_step_summary">میزان تغییر روشنایی در هر گام کشیدن.</string>
     <string name="alt_thumbnail_home">تصاویر کوچک «صفحهٔ اصلی»</string>
     <string name="alt_thumbnail_subscriptions">تصاویر کوچک اشتراک‌ها</string>
     <string name="alt_thumbnail_library">تصاویر کوچک کتابخانه</string>

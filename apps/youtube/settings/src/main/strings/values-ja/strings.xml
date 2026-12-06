@@ -110,6 +110,10 @@
     <string name="swipe_overlay_timeout">スワイプのオーバーレイの表示時間 (ms)</string>
     <string name="swipe_threshold">スワイプのしきい値 (dp)</string>
     <string name="swipe_volume_sensitivity">音量の感度</string>
+    <string name="swipe_volume_step">音量のステップ（%）</string>
+    <string name="swipe_volume_step_summary">スワイプ 1 ステップごとの音量の変化量。0 にするとスマートフォン本来の音量ステップになります。</string>
+    <string name="swipe_brightness_step">明るさのステップ（%）</string>
+    <string name="swipe_brightness_step_summary">スワイプ 1 ステップごとの明るさの変化量。</string>
     <string name="alt_thumbnail_home">ホームのサムネイル</string>
     <string name="alt_thumbnail_subscriptions">登録チャンネルのサムネイル</string>
     <string name="alt_thumbnail_library">ライブラリのサムネイル</string>

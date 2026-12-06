@@ -110,6 +110,10 @@
     <string name="swipe_overlay_timeout">ระยะเวลาแสดงโอเวอร์เลย์การปัด (ms)</string>
     <string name="swipe_threshold">เกณฑ์การปัด (dp)</string>
     <string name="swipe_volume_sensitivity">ความไวของระดับเสียง</string>
+    <string name="swipe_volume_step">ระดับเสียงต่อขั้น (%)</string>
+    <string name="swipe_volume_step_summary">ระดับเสียงเปลี่ยนเท่าใดในแต่ละขั้นของการปัด หรือ 0 เพื่อใช้ขั้นระดับเสียงของโทรศัพท์</string>
+    <string name="swipe_brightness_step">ความสว่างต่อขั้น (%)</string>
+    <string name="swipe_brightness_step_summary">ความสว่างเปลี่ยนเท่าใดในแต่ละขั้นของการปัด</string>
     <string name="alt_thumbnail_home">ภาพขนาดย่อในหน้าแรก</string>
     <string name="alt_thumbnail_subscriptions">ภาพขนาดย่อในการติดตาม</string>
     <string name="alt_thumbnail_library">ภาพขนาดย่อในคลัง</string>

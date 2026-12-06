@@ -51,6 +51,8 @@ object PlayerControlsSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val swipeOverlayTimeout by text(default = "1000")
     val swipeThreshold by text(default = "30")
     val swipeVolumeSensitivity by text(default = "1")
+    val swipeVolumeStep by text(default = "0")
+    val swipeBrightnessStep by text(default = "1")
     val disableChapterSkipDoubleTap by toggle(default = false)
     val doubleTapSeekForward by choice(default = DOUBLE_TAP_SEEK_YOUTUBE, choices = doubleTapSeekChoices)
     val doubleTapSeekBack by choice(default = DOUBLE_TAP_SEEK_YOUTUBE, choices = doubleTapSeekChoices)

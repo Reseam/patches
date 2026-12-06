@@ -110,6 +110,10 @@
     <string name="swipe_overlay_timeout">스와이프 오버레이 표시 시간 (ms)</string>
     <string name="swipe_threshold">스와이프 임계값 (dp)</string>
     <string name="swipe_volume_sensitivity">볼륨 감도</string>
+    <string name="swipe_volume_step">볼륨 단계(%)</string>
+    <string name="swipe_volume_step_summary">스와이프 한 단계마다 볼륨이 바뀌는 정도입니다. 0이면 휴대전화의 볼륨 단계를 사용합니다.</string>
+    <string name="swipe_brightness_step">밝기 단계(%)</string>
+    <string name="swipe_brightness_step_summary">스와이프 한 단계마다 밝기가 바뀌는 정도입니다.</string>
     <string name="alt_thumbnail_home">홈 썸네일</string>
     <string name="alt_thumbnail_subscriptions">구독 썸네일</string>
     <string name="alt_thumbnail_library">보관함 썸네일</string>

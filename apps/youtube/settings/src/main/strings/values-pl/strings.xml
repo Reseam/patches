@@ -110,6 +110,10 @@
     <string name="swipe_overlay_timeout">Czas wyświetlania nakładki przesuwania (ms)</string>
     <string name="swipe_threshold">Próg przesuwania (dp)</string>
     <string name="swipe_volume_sensitivity">Czułość głośności</string>
+    <string name="swipe_volume_step">Krok głośności (%)</string>
+    <string name="swipe_volume_step_summary">O ile zmienia się głośność przy każdym kroku przesunięcia; 0 oznacza kroki głośności telefonu.</string>
+    <string name="swipe_brightness_step">Krok jasności (%)</string>
+    <string name="swipe_brightness_step_summary">O ile zmienia się jasność przy każdym kroku przesunięcia.</string>
     <string name="alt_thumbnail_home">Miniatury na stronie głównej</string>
     <string name="alt_thumbnail_subscriptions">Miniatury w subskrypcjach</string>
     <string name="alt_thumbnail_library">Miniatury w bibliotece</string>

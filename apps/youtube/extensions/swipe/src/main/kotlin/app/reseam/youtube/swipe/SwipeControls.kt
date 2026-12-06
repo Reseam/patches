@@ -29,6 +29,7 @@ internal val swipeMain =
 fun initialize(activity: Activity) {
     val previous = current.get()
     if (previous != null && previous.activity === activity) return
+    FineVolume.register(activity.applicationContext)
     val state = SwipeState(activity)
     // The view tree keeps the state alive for exactly the activity's lifetime.
     state.overlay.tag = state
@@ -68,17 +69,20 @@ fun key(activity: Activity, event: KeyEvent?): Boolean {
     val key = event.keyCode
     if (key !in volumeKeys) return false
     if (event.action == KeyEvent.ACTION_DOWN) {
-        state.setVolumeLevel(state.volumeLevel + if (key == KeyEvent.KEYCODE_VOLUME_UP) 1 else -1)
+        state.setVolumeLevel(state.volumeLevel + if (key == KeyEvent.KEYCODE_VOLUME_UP) state.volumeStep else -state.volumeStep)
     }
     return true
 }
 
-/** Every audio track the app starts, so a volume boost follows the video's audio. */
+/** Every audio track the app starts, so a volume boost and finer volume steps follow the video's audio. */
 @Export
 fun play(track: AudioTrack) {
     VolumeBoost.attach(track.audioSessionId)
+    FineVolume.attach(track)
     track.play()
 }
+
+@Export fun setVolume(track: AudioTrack, volume: Float): Int = FineVolume.setVolume(track, volume)
 
 internal val isSwipeFullscreen: Boolean
     get() = PlayerType.current == PlayerType.WATCH_WHILE_FULLSCREEN

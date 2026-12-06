@@ -110,6 +110,10 @@
     <string name="swipe_overlay_timeout">स्वाइप ओवरले का टाइमआउट (ms)</string>
     <string name="swipe_threshold">स्वाइप की सीमा (dp)</string>
     <string name="swipe_volume_sensitivity">आवाज़ की संवेदनशीलता</string>
+    <string name="swipe_volume_step">वॉल्यूम स्टेप (%)</string>
+    <string name="swipe_volume_step_summary">स्वाइप के हर स्टेप में वॉल्यूम कितना बदले, या फ़ोन के अपने वॉल्यूम स्टेप के लिए 0।</string>
+    <string name="swipe_brightness_step">ब्राइटनेस स्टेप (%)</string>
+    <string name="swipe_brightness_step_summary">स्वाइप के हर स्टेप में ब्राइटनेस कितनी बदले।</string>
     <string name="alt_thumbnail_home">Home के थंबनेल</string>
     <string name="alt_thumbnail_subscriptions">सदस्यताओं के थंबनेल</string>
     <string name="alt_thumbnail_library">लाइब्रेरी के थंबनेल</string>

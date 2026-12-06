@@ -110,6 +110,10 @@
     <string name="swipe_overlay_timeout">Thời gian hiện lớp phủ khi vuốt (ms)</string>
     <string name="swipe_threshold">Ngưỡng vuốt (dp)</string>
     <string name="swipe_volume_sensitivity">Độ nhạy âm lượng</string>
+    <string name="swipe_volume_step">Bước âm lượng (%)</string>
+    <string name="swipe_volume_step_summary">Mức thay đổi âm lượng mỗi bước khi vuốt, hoặc 0 để dùng các bước âm lượng của điện thoại.</string>
+    <string name="swipe_brightness_step">Bước độ sáng (%)</string>
+    <string name="swipe_brightness_step_summary">Mức thay đổi độ sáng mỗi bước khi vuốt.</string>
     <string name="alt_thumbnail_home">Hình thu nhỏ Trang chủ</string>
     <string name="alt_thumbnail_subscriptions">Hình thu nhỏ kênh đăng ký</string>
     <string name="alt_thumbnail_library">Hình thu nhỏ thư viện</string>

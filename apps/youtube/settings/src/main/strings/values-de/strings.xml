@@ -110,6 +110,10 @@
     <string name="swipe_overlay_timeout">Anzeigedauer des Wisch-Overlays (ms)</string>
     <string name="swipe_threshold">Wisch-Schwelle (dp)</string>
     <string name="swipe_volume_sensitivity">Lautstärke-Empfindlichkeit</string>
+    <string name="swipe_volume_step">Lautstärkeschritt (%)</string>
+    <string name="swipe_volume_step_summary">Wie stark sich die Lautstärke pro Schritt beim Wischen ändert, oder 0 für die Lautstärkestufen des Telefons.</string>
+    <string name="swipe_brightness_step">Helligkeitsschritt (%)</string>
+    <string name="swipe_brightness_step_summary">Wie stark sich die Helligkeit pro Schritt beim Wischen ändert.</string>
     <string name="alt_thumbnail_home">Thumbnails auf der Startseite</string>
     <string name="alt_thumbnail_subscriptions">Thumbnails in den Abos</string>
     <string name="alt_thumbnail_library">Thumbnails in der Mediathek</string>

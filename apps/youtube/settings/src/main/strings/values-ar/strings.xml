@@ -110,6 +110,10 @@
     <string name="swipe_overlay_timeout">مهلة طبقة السحب (ملّي ثانية)</string>
     <string name="swipe_threshold">حدّ السحب (dp)</string>
     <string name="swipe_volume_sensitivity">حساسية مستوى الصوت</string>
+    <string name="swipe_volume_step">خطوة الصوت (%)</string>
+    <string name="swipe_volume_step_summary">مقدار تغيّر الصوت مع كل خطوة من التمرير، أو 0 لاستخدام خطوات صوت الهاتف.</string>
+    <string name="swipe_brightness_step">خطوة السطوع (%)</string>
+    <string name="swipe_brightness_step_summary">مقدار تغيّر السطوع مع كل خطوة من التمرير.</string>
     <string name="alt_thumbnail_home">الصور المصغّرة في الصفحة الرئيسية</string>
     <string name="alt_thumbnail_subscriptions">الصور المصغّرة في الاشتراكات</string>
     <string name="alt_thumbnail_library">الصور المصغّرة في المكتبة</string>

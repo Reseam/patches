@@ -110,6 +110,10 @@
     <string name="swipe_overlay_timeout">Délai de l’indicateur de balayage (ms)</string>
     <string name="swipe_threshold">Seuil de balayage (dp)</string>
     <string name="swipe_volume_sensitivity">Sensibilité du volume</string>
+    <string name="swipe_volume_step">Pas du volume (%)</string>
+    <string name="swipe_volume_step_summary">De combien chaque pas d’un balayage change le volume, ou 0 pour les pas de volume du téléphone.</string>
+    <string name="swipe_brightness_step">Pas de la luminosité (%)</string>
+    <string name="swipe_brightness_step_summary">De combien chaque pas d’un balayage change la luminosité.</string>
     <string name="alt_thumbnail_home">Miniatures de l’Accueil</string>
     <string name="alt_thumbnail_subscriptions">Miniatures des Abonnements</string>
     <string name="alt_thumbnail_library">Miniatures de la Bibliothèque</string>

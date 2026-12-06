@@ -110,6 +110,10 @@
     <string name="swipe_overlay_timeout">Batas waktu overlay geser (md)</string>
     <string name="swipe_threshold">Ambang geser (dp)</string>
     <string name="swipe_volume_sensitivity">Sensitivitas volume</string>
+    <string name="swipe_volume_step">Langkah volume (%)</string>
+    <string name="swipe_volume_step_summary">Seberapa besar volume berubah tiap langkah geser, atau 0 untuk langkah volume ponsel.</string>
+    <string name="swipe_brightness_step">Langkah kecerahan (%)</string>
+    <string name="swipe_brightness_step_summary">Seberapa besar kecerahan berubah tiap langkah geser.</string>
     <string name="alt_thumbnail_home">Thumbnail Beranda</string>
     <string name="alt_thumbnail_subscriptions">Thumbnail langganan</string>
     <string name="alt_thumbnail_library">Thumbnail koleksi</string>

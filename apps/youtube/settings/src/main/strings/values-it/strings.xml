@@ -110,6 +110,10 @@
     <string name="swipe_overlay_timeout">Durata dell’indicatore di scorrimento (ms)</string>
     <string name="swipe_threshold">Soglia di scorrimento (dp)</string>
     <string name="swipe_volume_sensitivity">Sensibilità del volume</string>
+    <string name="swipe_volume_step">Passo del volume (%)</string>
+    <string name="swipe_volume_step_summary">Di quanto cambia il volume a ogni passo dello scorrimento, oppure 0 per i passi di volume del telefono.</string>
+    <string name="swipe_brightness_step">Passo della luminosità (%)</string>
+    <string name="swipe_brightness_step_summary">Di quanto cambia la luminosità a ogni passo dello scorrimento.</string>
     <string name="alt_thumbnail_home">Miniature della Home</string>
     <string name="alt_thumbnail_subscriptions">Miniature delle Iscrizioni</string>
     <string name="alt_thumbnail_library">Miniature della Raccolta</string>
