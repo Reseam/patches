@@ -6,9 +6,12 @@
 package app.reseam.youtube.playerui
 
 import app.reseam.bundle.Logger
+import app.reseam.bundle.mainThreadHandler
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.debug
 import app.reseam.youtube.settings.PlayerOverlaySettings
+
+private val main = mainThreadHandler()
 
 @Volatile private var autoplayEnabled = false
 
@@ -19,8 +22,11 @@ fun setAutoplayStatus(enabled: Boolean) {
 }
 
 @Export
-fun shouldHide(): Boolean {
-    val hide = PlayerOverlaySettings.hideEndScreenSuggestedVideo.value && !autoplayEnabled
-    Logger.debug { "HideEndScreenSuggestedVideo: $hide autoplay=$autoplayEnabled" }
-    return hide
+fun suggestionSet(overlay: Any, suggestion: Any?) {
+    if (suggestion == null || autoplayEnabled || !PlayerOverlaySettings.hideEndScreenSuggestedVideo.value) return
+    Logger.debug { "HideEndScreenSuggestedVideo: closing" }
+    // The player shows its replay controls only once the overlay closes the way its Close button does, after it shows.
+    main.post { close(overlay) }
 }
+
+@Export external fun close(overlay: Any)

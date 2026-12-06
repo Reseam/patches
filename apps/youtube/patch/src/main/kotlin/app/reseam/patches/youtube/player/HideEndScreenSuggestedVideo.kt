@@ -5,7 +5,6 @@ package app.reseam.patches.youtube.player
 
 import app.reseam.patch.Type
 import app.reseam.patch.after
-import app.reseam.patch.before
 import app.reseam.patch.dex.AccessFlags
 import app.reseam.patch.dex.Opcode
 import app.reseam.patch.dex.opcode
@@ -57,13 +56,26 @@ val hideEndScreenSuggestedVideo = patch(YouTubePatchStrings.hideEndScreenSuggest
             bytecode.findClass(endScreenName.owner)
                 ?: error("The autonav end-screen overlay is missing")
         }
-        method("autonav end-screen overlay visible") {
+        method("autonav end-screen suggestion set") {
             inClass(endScreenClass)
             flags(AccessFlags.PUBLIC or AccessFlags.FINAL)
+            paramCount(2)
+            param(1, Type.Boolean)
+            returns(Type.Void)
+        }.after {
+            HideEndScreenSuggestedVideo.suggestionSet(thisObject, param(0))
+        }
+        // Close tells every listener the overlay was dismissed; Play now passes them a flag instead.
+        val close = method("autonav end-screen close") {
+            inClass(endScreenClass)
             params()
-            returns(Type.Boolean)
-        }.before {
-            whenTrue(HideEndScreenSuggestedVideo.shouldHide()) { returnFalse() }
+            returns(Type.Void)
+            accesses { type("Ljava/util/Set;") }
+            calls { params(); returns(Type.Void) }
+        }
+        HideEndScreenSuggestedVideo.close.implement {
+            param(0).cast(endScreenClass.descriptor).call(close)
+            returnVoid()
         }
     }
 }
