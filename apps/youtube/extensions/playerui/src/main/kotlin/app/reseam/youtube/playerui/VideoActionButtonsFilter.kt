@@ -76,13 +76,15 @@ class VideoActionButtonsFilter : Filter() {
             FilterRule(PlayerOverlaySettings.hideMoreActionsButton, "video_action_button_with_vm_input.e") {
                 isActionBar(it.path) && moreActionsButton.check(it.elementBuffer).isFiltered
             },
+            FilterRule(PlayerOverlaySettings.hideMoreActionsButton, "|overflow_menu_button.e") { isActionBar(it.path) },
         )
     }
 }
 
 private fun isActionBar(path: String): Boolean = actionBarPrefixes.any(path::startsWith)
 
-private val actionBarPrefixes = listOf("video_action_bar.e", "compactify_video_action_bar.e")
+// The fullscreen player repeats some of the buttons in its quick actions.
+private val actionBarPrefixes = listOf("video_action_bar.e", "compactify_video_action_bar.e", "quick_actions.e")
 
 // A button's icon comes in the legacy or the experimental style, depending on the server.
 private fun iconButton(setting: ToggleValue, vararg icons: String) =
