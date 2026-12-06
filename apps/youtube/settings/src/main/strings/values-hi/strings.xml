@@ -14,12 +14,10 @@
     <string name="change_start_page_default">Home</string>
     <string name="change_start_page_fesubscriptions">सदस्यताएँ</string>
     <string name="change_start_page_fechannels">सभी सदस्यताएँ</string>
-    <string name="change_start_page_feexplore">Explore</string>
     <string name="change_start_page_fehistory">इतिहास</string>
     <string name="change_start_page_felibrary">लाइब्रेरी</string>
     <string name="change_start_page_feplaylist_aggregation">प्लेलिस्ट</string>
     <string name="change_start_page_feactivity">नोटिफ़िकेशन</string>
-    <string name="change_start_page_fetrending">ट्रेंडिंग</string>
     <string name="change_start_page_vlwl">बाद में देखें</string>
     <string name="change_start_page_vlll">पसंद किए गए वीडियो</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">खोज</string>

@@ -14,12 +14,10 @@
     <string name="change_start_page_default">หน้าแรก</string>
     <string name="change_start_page_fesubscriptions">การติดตาม</string>
     <string name="change_start_page_fechannels">การติดตามทั้งหมด</string>
-    <string name="change_start_page_feexplore">สำรวจ</string>
     <string name="change_start_page_fehistory">ประวัติ</string>
     <string name="change_start_page_felibrary">คลัง</string>
     <string name="change_start_page_feplaylist_aggregation">เพลย์ลิสต์</string>
     <string name="change_start_page_feactivity">การแจ้งเตือน</string>
-    <string name="change_start_page_fetrending">มาแรง</string>
     <string name="change_start_page_vlwl">ดูภายหลัง</string>
     <string name="change_start_page_vlll">วิดีโอที่ชอบ</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">ค้นหา</string>

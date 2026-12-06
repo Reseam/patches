@@ -14,12 +14,10 @@
     <string name="change_start_page_default">홈</string>
     <string name="change_start_page_fesubscriptions">구독</string>
     <string name="change_start_page_fechannels">모든 구독</string>
-    <string name="change_start_page_feexplore">탐색하기</string>
     <string name="change_start_page_fehistory">기록</string>
     <string name="change_start_page_felibrary">보관함</string>
     <string name="change_start_page_feplaylist_aggregation">재생목록</string>
     <string name="change_start_page_feactivity">알림</string>
-    <string name="change_start_page_fetrending">인기 급상승</string>
     <string name="change_start_page_vlwl">나중에 볼 동영상</string>
     <string name="change_start_page_vlll">좋아요 표시한 동영상</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">검색</string>

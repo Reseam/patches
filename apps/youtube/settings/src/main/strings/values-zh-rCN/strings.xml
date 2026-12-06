@@ -14,12 +14,10 @@
     <string name="change_start_page_default">首页</string>
     <string name="change_start_page_fesubscriptions">订阅内容</string>
     <string name="change_start_page_fechannels">所有订阅</string>
-    <string name="change_start_page_feexplore">探索</string>
     <string name="change_start_page_fehistory">历史记录</string>
     <string name="change_start_page_felibrary">媒体库</string>
     <string name="change_start_page_feplaylist_aggregation">播放列表</string>
     <string name="change_start_page_feactivity">通知</string>
-    <string name="change_start_page_fetrending">时下流行</string>
     <string name="change_start_page_vlwl">稍后观看</string>
     <string name="change_start_page_vlll">赞过的视频</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">搜索</string>

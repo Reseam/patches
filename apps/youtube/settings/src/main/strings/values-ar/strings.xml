@@ -14,12 +14,10 @@
     <string name="change_start_page_default">الرئيسية</string>
     <string name="change_start_page_fesubscriptions">الاشتراكات</string>
     <string name="change_start_page_fechannels">كل الاشتراكات</string>
-    <string name="change_start_page_feexplore">استكشاف</string>
     <string name="change_start_page_fehistory">السجلّ</string>
     <string name="change_start_page_felibrary">المكتبة</string>
     <string name="change_start_page_feplaylist_aggregation">قوائم التشغيل</string>
     <string name="change_start_page_feactivity">الإشعارات</string>
-    <string name="change_start_page_fetrending">المحتوى الرائج</string>
     <string name="change_start_page_vlwl">المشاهدة لاحقًا</string>
     <string name="change_start_page_vlll">الفيديوهات التي أعجبتني</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">البحث</string>

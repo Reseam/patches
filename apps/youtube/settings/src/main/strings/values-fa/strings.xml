@@ -14,12 +14,10 @@
     <string name="change_start_page_default">خانه</string>
     <string name="change_start_page_fesubscriptions">اشتراک‌ها</string>
     <string name="change_start_page_fechannels">همهٔ اشتراک‌ها</string>
-    <string name="change_start_page_feexplore">کاوش</string>
     <string name="change_start_page_fehistory">سابقه</string>
     <string name="change_start_page_felibrary">کتابخانه</string>
     <string name="change_start_page_feplaylist_aggregation">فهرست‌های پخش</string>
     <string name="change_start_page_feactivity">اعلان‌ها</string>
-    <string name="change_start_page_fetrending">پرطرفدار</string>
     <string name="change_start_page_vlwl">تماشا در فرصتی دیگر</string>
     <string name="change_start_page_vlll">ویدیوهای پسندیده‌شده</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">جستجو</string>

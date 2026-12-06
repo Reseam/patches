@@ -14,12 +14,10 @@
     <string name="change_start_page_default">Beranda</string>
     <string name="change_start_page_fesubscriptions">Langganan</string>
     <string name="change_start_page_fechannels">Semua langganan</string>
-    <string name="change_start_page_feexplore">Jelajahi</string>
     <string name="change_start_page_fehistory">Histori</string>
     <string name="change_start_page_felibrary">Koleksi</string>
     <string name="change_start_page_feplaylist_aggregation">Playlist</string>
     <string name="change_start_page_feactivity">Notifikasi</string>
-    <string name="change_start_page_fetrending">Trending</string>
     <string name="change_start_page_vlwl">Tonton nanti</string>
     <string name="change_start_page_vlll">Video yang disukai</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">Pencarian</string>

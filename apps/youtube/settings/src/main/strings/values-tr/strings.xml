@@ -14,12 +14,10 @@
     <string name="change_start_page_default">Ana Sayfa</string>
     <string name="change_start_page_fesubscriptions">Abonelikler</string>
     <string name="change_start_page_fechannels">Tüm abonelikler</string>
-    <string name="change_start_page_feexplore">Keşfet</string>
     <string name="change_start_page_fehistory">Geçmiş</string>
     <string name="change_start_page_felibrary">Kitaplık</string>
     <string name="change_start_page_feplaylist_aggregation">Oynatma listeleri</string>
     <string name="change_start_page_feactivity">Bildirimler</string>
-    <string name="change_start_page_fetrending">Trendler</string>
     <string name="change_start_page_vlwl">Daha sonra izle</string>
     <string name="change_start_page_vlll">Beğenilen videolar</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">Arama</string>

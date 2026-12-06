@@ -14,12 +14,10 @@
     <string name="change_start_page_default">Trang chủ</string>
     <string name="change_start_page_fesubscriptions">Kênh đăng ký</string>
     <string name="change_start_page_fechannels">Tất cả kênh đăng ký</string>
-    <string name="change_start_page_feexplore">Khám phá</string>
     <string name="change_start_page_fehistory">Nhật ký</string>
     <string name="change_start_page_felibrary">Thư viện</string>
     <string name="change_start_page_feplaylist_aggregation">Danh sách phát</string>
     <string name="change_start_page_feactivity">Thông báo</string>
-    <string name="change_start_page_fetrending">Thịnh hành</string>
     <string name="change_start_page_vlwl">Xem sau</string>
     <string name="change_start_page_vlll">Video đã thích</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">Tìm kiếm</string>

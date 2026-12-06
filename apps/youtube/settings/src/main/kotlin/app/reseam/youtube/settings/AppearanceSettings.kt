@@ -49,7 +49,6 @@ object AppearanceSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
                     Choice("", YouTubeStrings.changeStartPageDefault),
                     Choice("FEsubscriptions", YouTubeStrings.changeStartPageFesubscriptions),
                     Choice("FEchannels", YouTubeStrings.changeStartPageFechannels),
-                    Choice("FEexplore", YouTubeStrings.changeStartPageFeexplore),
                     Choice("FEhistory", YouTubeStrings.changeStartPageFehistory),
                     Choice("FElibrary", YouTubeStrings.changeStartPageFelibrary),
                     Choice(
@@ -57,7 +56,6 @@ object AppearanceSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
                         YouTubeStrings.changeStartPageFeplaylistAggregation,
                     ),
                     Choice("FEactivity", YouTubeStrings.changeStartPageFeactivity),
-                    Choice("FEtrending", YouTubeStrings.changeStartPageFetrending),
                     Choice("VLWL", YouTubeStrings.changeStartPageVlwl),
                     Choice("VLLL", YouTubeStrings.changeStartPageVlll),
                     Choice(

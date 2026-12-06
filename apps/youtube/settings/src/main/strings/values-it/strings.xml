@@ -14,12 +14,10 @@
     <string name="change_start_page_default">Home</string>
     <string name="change_start_page_fesubscriptions">Iscrizioni</string>
     <string name="change_start_page_fechannels">Tutte le iscrizioni</string>
-    <string name="change_start_page_feexplore">Esplora</string>
     <string name="change_start_page_fehistory">Cronologia</string>
     <string name="change_start_page_felibrary">Raccolta</string>
     <string name="change_start_page_feplaylist_aggregation">Playlist</string>
     <string name="change_start_page_feactivity">Notifiche</string>
-    <string name="change_start_page_fetrending">Tendenze</string>
     <string name="change_start_page_vlwl">Guarda più tardi</string>
     <string name="change_start_page_vlll">Video piaciuti</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">Ricerca</string>

@@ -14,12 +14,10 @@
     <string name="change_start_page_default">Strona główna</string>
     <string name="change_start_page_fesubscriptions">Subskrypcje</string>
     <string name="change_start_page_fechannels">Wszystkie subskrypcje</string>
-    <string name="change_start_page_feexplore">Odkrywaj</string>
     <string name="change_start_page_fehistory">Historia</string>
     <string name="change_start_page_felibrary">Biblioteka</string>
     <string name="change_start_page_feplaylist_aggregation">Playlisty</string>
     <string name="change_start_page_feactivity">Powiadomienia</string>
-    <string name="change_start_page_fetrending">Na czasie</string>
     <string name="change_start_page_vlwl">Do obejrzenia</string>
     <string name="change_start_page_vlll">Polubione filmy</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">Wyszukiwanie</string>

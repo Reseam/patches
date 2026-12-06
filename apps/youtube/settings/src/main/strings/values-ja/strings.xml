@@ -14,12 +14,10 @@
     <string name="change_start_page_default">ホーム</string>
     <string name="change_start_page_fesubscriptions">登録チャンネル</string>
     <string name="change_start_page_fechannels">すべての登録チャンネル</string>
-    <string name="change_start_page_feexplore">話題を検索</string>
     <string name="change_start_page_fehistory">履歴</string>
     <string name="change_start_page_felibrary">ライブラリ</string>
     <string name="change_start_page_feplaylist_aggregation">プレイリスト</string>
     <string name="change_start_page_feactivity">通知</string>
-    <string name="change_start_page_fetrending">急上昇</string>
     <string name="change_start_page_vlwl">後で見る</string>
     <string name="change_start_page_vlll">高く評価した動画</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">検索</string>

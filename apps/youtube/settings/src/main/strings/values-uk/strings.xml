@@ -14,12 +14,10 @@
     <string name="change_start_page_default">Головна</string>
     <string name="change_start_page_fesubscriptions">Підписки</string>
     <string name="change_start_page_fechannels">Усі підписки</string>
-    <string name="change_start_page_feexplore">Огляд</string>
     <string name="change_start_page_fehistory">Історія</string>
     <string name="change_start_page_felibrary">Бібліотека</string>
     <string name="change_start_page_feplaylist_aggregation">Плейлисти</string>
     <string name="change_start_page_feactivity">Сповіщення</string>
-    <string name="change_start_page_fetrending">У тренді</string>
     <string name="change_start_page_vlwl">Переглянути пізніше</string>
     <string name="change_start_page_vlll">Сподобалися</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">Пошук</string>

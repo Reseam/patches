@@ -14,12 +14,10 @@
     <string name="change_start_page_default">ہوم</string>
     <string name="change_start_page_fesubscriptions">سبسکرپشنز</string>
     <string name="change_start_page_fechannels">تمام سبسکرپشنز</string>
-    <string name="change_start_page_feexplore">ایکسپلور</string>
     <string name="change_start_page_fehistory">سرگزشت</string>
     <string name="change_start_page_felibrary">لائبریری</string>
     <string name="change_start_page_feplaylist_aggregation">پلے لسٹس</string>
     <string name="change_start_page_feactivity">اطلاعات</string>
-    <string name="change_start_page_fetrending">ٹرینڈنگ</string>
     <string name="change_start_page_vlwl">بعد میں دیکھیں</string>
     <string name="change_start_page_vlll">پسند کردہ ویڈیوز</string>
     <string name="change_start_page_com_google_android_youtube_action_open_search">تلاش</string>
