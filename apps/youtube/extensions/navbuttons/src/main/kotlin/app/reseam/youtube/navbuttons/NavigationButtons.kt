@@ -25,6 +25,11 @@ fun navigationTabCreated(button: NavigationButton?, view: View?) {
     if (hidden) view?.visibility = View.GONE
 }
 
+// The notifications tab the server sends in place of Create has no selected icon of its own; the older type's is the same bell, filled.
+@Export
+fun selectedTabIconType(type: Enum<*>, selected: Boolean): Enum<*> =
+    if (selected && type.name == "TAB_ACTIVITY_CAIRO") java.lang.Enum.valueOf(type.declaringJavaClass, "TAB_ACTIVITY") else type
+
 @Export
 fun hideNavigationButtonLabels(view: TextView?) {
     val hidden = AppearanceSettings.hideNavigationButtonLabels.value

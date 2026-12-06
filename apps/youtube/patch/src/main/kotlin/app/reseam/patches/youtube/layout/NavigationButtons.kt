@@ -6,6 +6,7 @@ package app.reseam.patches.youtube.layout
 
 import app.reseam.patch.Type
 import app.reseam.patch.after
+import app.reseam.patch.before
 import app.reseam.patch.dex.AccessFlags
 import app.reseam.patch.dex.Opcode
 import app.reseam.patch.dex.parameterTypes
@@ -47,6 +48,15 @@ private const val SCROLL_HIDES_HEADER = 45649805L
 private const val SCROLL_HIDES_PIVOT_BAR = 45677535L
 private const val RECYCLER_VIEW = "android.support.v7.widget.RecyclerView"
 
+private val iconType = klass("icon type") { enumConstants("TAB_ACTIVITY", "TAB_ACTIVITY_CAIRO") }
+
+// The icon of a navigation tab, its filled one when selected. Older releases pick between two lookups.
+private val tabIcons = methods("navigation tab icon") {
+    params(iconType.descriptor, Type.Boolean)
+    returns(Type.Int)
+    calls { name("containsKey") }
+}
+
 val navigationButtons = patch(YouTubePatchStrings.navigationButtons) {
     description(YouTubePatchStrings.navigationButtonsDescription)
     compatibleWith(YOUTUBE)
@@ -83,6 +93,10 @@ val navigationButtons = patch(YouTubePatchStrings.navigationButtons) {
             AppearanceSettings.switchCreateWithNotificationsButton,
             "Android Automotive",
         )
+
+        tabIcons.all.forEach {
+            it.before { param(0).assign(NavigationButtons.selectedTabIconType(param(0), param(1)).cast(iconType.descriptor)) }
+        }
 
         val pivotBarClass = klass(PIVOT_BAR)
         hookNavigationTabCreated(NavigationButtons.navigationTabCreated)
