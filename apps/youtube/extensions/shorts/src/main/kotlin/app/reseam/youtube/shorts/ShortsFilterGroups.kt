@@ -15,6 +15,7 @@ import app.reseam.youtube.player.EngagementPanel
 import app.reseam.youtube.player.PlayerType
 import app.reseam.youtube.settings.AdsSettings
 import app.reseam.youtube.settings.ShortsSettings
+import java.util.WeakHashMap
 
 private val LithoComponent.isPlayerOverlay: Boolean
     get() = playerOverlayPrefixes.any(path::startsWith)
@@ -26,6 +27,10 @@ private val LithoComponent.isCarouselPill: Boolean
 // A tree's parts share its identifier; only the root's element holds the whole tree.
 private val LithoComponent.isTreeRoot: Boolean
     get() = path.indexOf(".e", identifier.length) < 0
+
+private val SHORTS_CARDS = listOf("compact_video", "video_lockup_with_attachment", "video_card")
+
+private val cardDecisions = WeakHashMap<ByteArray, Boolean>()
 
 private val playerOverlayPrefixes =
     listOf("reel_channel_bar.e", "reel_metapanel.e", "reel_player_overlay.e")
@@ -151,6 +156,15 @@ internal class ShortsFilterGroups {
         }
     }
 
+    // Every component of a card is hidden with it, since a hidden card alone comes back when the feed is laid out
+    // again. A card that is its own tree shares that tree with its components, so it is read once.
+    private fun cardOpensShortsPlayer(component: LithoComponent): Boolean {
+        if (SHORTS_CARDS.none { component.identifier.startsWith("$it.e") }) return opensShortsPlayer(component.elementBuffer)
+        val tree = component.buffer
+        return synchronized(cardDecisions) { cardDecisions[tree] }
+            ?: opensShortsPlayer(tree).also { synchronized(cardDecisions) { cardDecisions[tree] = it } }
+    }
+
     val identifierGroups =
         arrayOf(
             FilterRule(null, "shorts_shelf", "inline_shorts", "shorts_grid", "shorts_video_cell") {
@@ -165,13 +179,8 @@ internal class ShortsFilterGroups {
 
     val pathGroups =
         arrayOf(
-            FilterRule(
-                null,
-                "compact_video.e",
-                "video_lockup_with_attachment.e",
-                "video_card.e",
-            ) {
-                shouldHideShortsFeedItems() && opensShortsPlayer(it.elementBuffer)
+            FilterRule(null, *SHORTS_CARDS.map { "$it.e" }.toTypedArray()) {
+                shouldHideShortsFeedItems() && cardOpensShortsPlayer(it)
             },
             FilterRule(ShortsSettings.hideShortsJoinButton, "sponsor_button") {
                 it.isPlayerOverlay
