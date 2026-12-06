@@ -7,8 +7,11 @@ import app.reseam.patch.PatchRuntime
 import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.dex.AccessFlags
+import app.reseam.patch.dex.Opcode
+import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.methods
+import app.reseam.patch.point
 import app.reseam.patch.points
 import app.reseam.patch.settings.gate
 import app.reseam.youtube.hidelayout.bindings.LayoutViews
@@ -63,15 +66,19 @@ internal fun PatchRuntime.hideFeedFilterBars() {
         flags(AccessFlags.PUBLIC or AccessFlags.CONSTRUCTOR)
         literals(relatedChipMargin)
     }
+    // The constructor inflates one of two layouts into the same field.
+    val relatedFilterBar = relatedChipCloud.point("relatedFilterBar") {
+        invokeVirtual { name("inflate"); returns(Type.View) }
+        argument(1) { literal(relatedChipMargin) }
+    }.next { opcode(Opcode.IPUT_OBJECT) }.field("relatedFilterBarView")
+    // Binding shows the bar again whenever it has chips.
+    val relatedFilterBarBound = method("relatedFilterBarBound") {
+        inClass(klass(relatedChipCloud.owner))
+        strings("watchNextChipsVisibilityPredicate")
+    }
     gate(FeedSettings.hideFilterBarFeedInRelatedVideos) {
-        relatedChipCloud.points("relatedFilterBar") {
-            invokeVirtual { name("inflate"); returns(Type.View) }
-            argument(1) { literal(relatedChipMargin) }
-        }.single()
-            .next { resultOf(Type.View) }
-            .captureAs("view", Type.View)
-            .after {
-                LayoutViews.hideInRelatedVideos(capture("view"))
-            }
+        relatedFilterBarBound.after {
+            LayoutViews.hideInRelatedVideos(thisObject.field(relatedFilterBar).cast(Type.View))
+        }
     }
 }

@@ -34,8 +34,7 @@ fun hideSubscribedChannelsBar(view: View?) = collapse(view, FeedSettings.hideSub
 fun hideLatestVideosButton(view: View?) = gone(view, FeedSettings.hideLatestVideosButton.value)
 
 @Export
-fun hideInRelatedVideos(view: View?) =
-    gone(view, FeedSettings.hideFilterBarFeedInRelatedVideos.value)
+fun hideInRelatedVideos(view: View?) = collapse(view, FeedSettings.hideFilterBarFeedInRelatedVideos)
 
 @Export
 fun hideShowMoreButton(root: View?, buttonContainer: View?, textView: TextView?) {
