@@ -20,6 +20,8 @@ internal data class PlayerResponse(
 internal const val PLAYER_STATUS_OK = 0
 private const val PLAYABILITY_STATUS = 2
 private const val STREAMING_DATA = 4
+private const val DASH_MANIFEST_URL = 4
+private const val HLS_MANIFEST_URL = 5
 private const val PLAYER_CONFIG = 15
 private const val MEDIA_COMMON_CONFIG = 215771584
 private const val URL = 2
@@ -77,6 +79,20 @@ internal fun streamUrl(format: ByteArray): PlayerResponse.StreamUrl? {
 
 internal val Proto.Field.isFormat: Boolean
     get() = number in 2..3 && wireType == Proto.WIRE_LENGTH
+
+/** What the app's own response adds to the streams of a SABR client, which answers without it. */
+internal fun withNativeDetails(response: ByteArray, nativeStreamingData: ByteArray): ByteArray {
+    val streamingData = Proto.bytes(response, STREAMING_DATA) ?: return response
+    val native = Proto.fields(nativeStreamingData)
+    return withStreamingData(streamingData + liveManifests(native))
+}
+
+// The player builds a live stream's timeline, and seeks back in it, from these manifests.
+private fun liveManifests(native: List<Proto.Field>): ByteArray {
+    val writer = Proto.Writer()
+    native.filter { it.number == DASH_MANIFEST_URL || it.number == HLS_MANIFEST_URL }.forEach { writer.bytes(it.number, checkNotNull(it.bytes)) }
+    return writer.toByteArray()
+}
 
 internal fun withStreamingData(streamingData: ByteArray): ByteArray =
     Proto.Writer().bytes(STREAMING_DATA, streamingData).toByteArray()

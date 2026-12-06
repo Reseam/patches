@@ -85,7 +85,12 @@ fun getStreamingData(videoId: String?): StreamingData? {
     return response
 }
 
-@Export fun getStreamingDataBytes(data: StreamingData): ByteArray = data.response
+@Export
+fun getStreamingDataBytes(data: StreamingData, nativeStreamingData: Any?): ByteArray =
+    if (data.sabr == null || nativeStreamingData == null) data.response
+    else withNativeDetails(data.response, nativeStreamingDataBytes(nativeStreamingData))
+
+@Export external fun nativeStreamingDataBytes(streamingData: Any): ByteArray
 
 @Export
 fun onStreamingDataInstalled(videoId: String, data: StreamingData) {

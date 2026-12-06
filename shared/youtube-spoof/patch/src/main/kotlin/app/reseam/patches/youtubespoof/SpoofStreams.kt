@@ -17,6 +17,7 @@ import app.reseam.patch.klass
 import app.reseam.patch.methods
 import app.reseam.patch.method
 import app.reseam.patch.point
+import app.reseam.patches.youtubecommon.protobufBytes
 import app.reseam.patches.youtubecommon.videoIdGetter
 import app.reseam.youtube.spoof.bindings.AndroidPoToken
 import app.reseam.youtube.spoof.bindings.SabrPlayback
@@ -70,7 +71,7 @@ fun PatchRuntime.spoofStreams(activityOnCreate: MethodTarget) {
             SpoofVideoStreams.onNativeStreamingDataInstalled(videoId)
             returnVoid()
         }
-        val bytes = SpoofVideoStreams.getStreamingDataBytes(streams)
+        val bytes = SpoofVideoStreams.getStreamingDataBytes(streams, thisObject.field(streamResponseField))
 
         val playerResponse = parsePlayerResponse(bytes)
         val replacement = playerResponse.field(streamInputField)
@@ -82,6 +83,8 @@ fun PatchRuntime.spoofStreams(activityOnCreate: MethodTarget) {
         SabrPlayback.installed(replacement, streams)
         SpoofVideoStreams.onStreamingDataInstalled(videoId, streams)
     }
+
+    SpoofVideoStreams.nativeStreamingDataBytes.implement { returnValue(protobufBytes(param(0).cast("com.google.protobuf.MessageLite"))) }
 
     val mediaUriStore = buildMediaDataSource.point("media request URI store") {
         opcode(Opcode.IPUT_OBJECT)
