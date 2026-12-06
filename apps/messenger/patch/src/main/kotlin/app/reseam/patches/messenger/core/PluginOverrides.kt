@@ -13,21 +13,27 @@ import app.reseam.patch.proto
 import app.reseam.patch.settings.ToggleSetting
 import app.reseam.patch.settings.whenEnabled
 
-private class DisabledPlugin(val implementation: String, val setting: ToggleSetting)
+private class PluginOverride(val implementation: String, val setting: ToggleSetting, val enabled: Boolean)
 
-private val disabledPlugins = RunList<DisabledPlugin>()
+private val overrides = RunList<PluginOverride>()
 
 /** Turns off the plugin [implementation] (its class name, kept by Redex) while [setting] is on. Requires [pluginOverrides]. */
-fun PatchRuntime.disablePlugin(implementation: String, setting: ToggleSetting) = disabledPlugins.add(DisabledPlugin(implementation, setting))
+fun PatchRuntime.disablePlugin(implementation: String, setting: ToggleSetting) = overrides.add(PluginOverride(implementation, setting, false))
+
+/**
+ * Turns on the plugin [implementation] while [setting] is on. Requires [pluginOverrides]. Forcing the plugin's check
+ * instead skips the check's own construction of the plugin, which its users then read as null.
+ */
+fun PatchRuntime.enablePlugin(implementation: String, setting: ToggleSetting) = overrides.add(PluginOverride(implementation, setting, true))
 
 val pluginOverrides = patch {
     compatibleWith(MESSENGER)
 
     afterDependents {
         pluginOverride.before {
-            disabledPlugins.values.forEach { plugin ->
+            overrides.values.forEach { plugin ->
                 whenTrue(string(plugin.implementation).callVirtual(Type.String, "equals", proto(Type.Boolean, Type.Object), param(0))) {
-                    whenEnabled(plugin.setting) { returnValue(callStatic("java.lang.Boolean", "valueOf", proto("java.lang.Boolean", Type.Boolean), bool(false))) }
+                    whenEnabled(plugin.setting) { returnValue(callStatic("java.lang.Boolean", "valueOf", proto("java.lang.Boolean", Type.Boolean), bool(plugin.enabled))) }
                 }
             }
         }

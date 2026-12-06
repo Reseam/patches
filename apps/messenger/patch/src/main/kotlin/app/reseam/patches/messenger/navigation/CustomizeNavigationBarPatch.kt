@@ -12,14 +12,15 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.messenger.MessengerPatchStrings
 import app.reseam.patches.messenger.core.MESSENGER
 import app.reseam.patches.messenger.core.MessengerSettingsPages
+import app.reseam.patches.messenger.core.enablePlugin
 import app.reseam.patches.messenger.core.messengerSettings
-import app.reseam.patches.messenger.core.pluginGates
+import app.reseam.patches.messenger.core.pluginOverrides
 import app.reseam.patches.messenger.core.signatureCheck
 
 val customizeNavigationBar = patch(MessengerPatchStrings.customizeNavigationBar) {
     description(MessengerPatchStrings.customizeNavigationBarDescription)
     compatibleWith(MESSENGER)
-    dependsOn(signatureCheck, bottomTabs)
+    dependsOn(signatureCheck, bottomTabs, pluginOverrides)
     settings(
         messengerSettings,
         section(
@@ -45,12 +46,12 @@ val customizeNavigationBar = patch(MessengerPatchStrings.customizeNavigationBar)
         showTab("ME_SETTING", null, NavigationSettings.showSettingsTab)
         // A tab the account doesn't get also needs its content plugin.
         mapOf(
-            NavigationSettings.showPeopleTab to "com.facebook.messaging.peopletab.plugins.tab.PeopletabTabKillSwitch",
+            NavigationSettings.showPeopleTab to "com.facebook.messaging.peopletab.plugins.tab.tabcontent.PeopleTabContentImplementation",
             NavigationSettings.showMenuTab to "com.facebook.messaging.moretab.plugins.core.tabcontent.MoreTabContentImplementation",
             NavigationSettings.showSettingsTab to "com.facebook.messaging.settings.mesettings.plugins.core.tabcontent.MeSettingTabContentImplementation",
             NavigationSettings.showInstantsTab to
                 "com.facebook.messaging.socialmessenger.creation.plugins.tab.tabcontent.SocialMessengerCreationTabContentImplementation",
-        ).forEach { (setting, content) -> gate(setting) { pluginGates(content).forEach { alwaysReturn(true) } } }
+        ).forEach { (setting, content) -> enablePlugin(content, setting) }
         // Accounts without the Menu tab get a side menu instead; the check decides between the two everywhere.
         gate(NavigationSettings.showMenuTab) { menuTabCheck.alwaysReturn(true) }
     }
