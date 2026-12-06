@@ -170,6 +170,8 @@ object AppearanceSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
                     Choice("default", YouTubeStrings.changeHeaderLogoDefault),
                     Choice("premium", YouTubeStrings.changeHeaderLogoPremium),
                     Choice("reseam", YouTubeStrings.changeHeaderLogoReseam),
+                    Choice("reseam_logo", YouTubeStrings.changeHeaderLogoReseamLogo),
+                    Choice("reseam_wordmark", YouTubeStrings.changeHeaderLogoReseamWordmark),
                 ),
         )
     val hideSettingsAccountSwitcher by toggle(default = false)

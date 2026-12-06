@@ -55,6 +55,8 @@
     <string name="change_header_logo_default">Default</string>
     <string name="change_header_logo_premium">Premium</string>
     <string name="change_header_logo_reseam" translatable="false">Reseam</string>
+    <string name="change_header_logo_reseam_logo">Reseam icon</string>
+    <string name="change_header_logo_reseam_wordmark">Reseam name</string>
     <string name="video_quality_default_2">Auto</string>
     <string name="video_quality_default_144">144p</string>
     <string name="video_quality_default_240">240p</string>

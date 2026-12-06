@@ -20,13 +20,13 @@ import app.reseam.youtube.settings.YouTubeStrings
 import app.reseam.youtube.theme.bindings.ChangeHeader
 
 private object ChangeHeaderResources
-private const val HEADER_ATTRIBUTE = "reseam_header"
+private val variants = listOf("lockup", "logo", "wordmark")
 
 private val targetStyles = listOf(
-    "Base.Theme.YouTube.Light" to "reseam_header_light",
-    "Base.Theme.YouTube.Dark" to "reseam_header_dark",
-    "CairoLightThemeRingo2Updates" to "reseam_header_ringo2_light",
-    "CairoDarkThemeRingo2Updates" to "reseam_header_ringo2_dark",
+    "Base.Theme.YouTube.Light" to "light",
+    "Base.Theme.YouTube.Dark" to "dark",
+    "CairoLightThemeRingo2Updates" to "light",
+    "CairoDarkThemeRingo2Updates" to "dark",
 )
 
 private fun asset(path: String): ByteArray =
@@ -40,17 +40,18 @@ val changeHeader = patch(YouTubePatchStrings.changeHeader) {
     settings(youTubeSettings, section(YouTubeSettingsPages.Appearance, YouTubeStrings.sectionGeneral, AppearanceSettings.changeHeaderLogo))
 
     execute {
-        // No typed attr helper exists; this reference-format entry backs the style item.
-        resources.addRaw("attr", HEADER_ATTRIBUTE, 1u.toUByte(), 0u)
-
-        targetStyles.map { it.second }.distinct().forEach { name ->
-            val path = "res/drawable/$name.xml"
-            resources.addFile("drawable", name, path, asset("drawable/$name.xml"))
+        variants.forEach { variant ->
+            // No typed attr helper exists; this reference-format entry backs the style item.
+            resources.addRaw("attr", "reseam_header_$variant", 1u.toUByte(), 0u)
+            listOf("light", "dark").forEach { theme ->
+                val name = "reseam_header_${variant}_$theme"
+                resources.addFile("drawable", name, "res/drawable/$name.xml", asset("drawable/$name.xml"))
+            }
         }
 
-        targetStyles.forEach { (style, drawable) ->
+        targetStyles.forEach { (style, theme) ->
             resources.style(style) {
-                this[HEADER_ATTRIBUTE] = "@drawable/$drawable"
+                variants.forEach { variant -> this["reseam_header_$variant"] = "@drawable/reseam_header_${variant}_$theme" }
             }
         }
 

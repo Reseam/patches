@@ -49,6 +49,8 @@
     <string name="custom_branding_icon_original">Asli</string>
     <string name="change_header_logo_default">Default</string>
     <string name="change_header_logo_premium">Premium</string>
+    <string name="change_header_logo_reseam_logo">Ikon Reseam</string>
+    <string name="change_header_logo_reseam_wordmark">Nama Reseam</string>
     <string name="video_quality_default_2">Otomatis</string>
     <string name="video_quality_default_144">144p</string>
     <string name="video_quality_default_240">240p</string>

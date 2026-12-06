@@ -49,6 +49,8 @@
     <string name="custom_branding_icon_original">Gốc</string>
     <string name="change_header_logo_default">Mặc định</string>
     <string name="change_header_logo_premium">Premium</string>
+    <string name="change_header_logo_reseam_logo">Biểu tượng Reseam</string>
+    <string name="change_header_logo_reseam_wordmark">Tên Reseam</string>
     <string name="video_quality_default_2">Tự động</string>
     <string name="video_quality_default_144">144p</string>
     <string name="video_quality_default_240">240p</string>

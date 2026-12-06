@@ -49,6 +49,8 @@
     <string name="custom_branding_icon_original">ต้นฉบับ</string>
     <string name="change_header_logo_default">ค่าเริ่มต้น</string>
     <string name="change_header_logo_premium">Premium</string>
+    <string name="change_header_logo_reseam_logo">ไอคอน Reseam</string>
+    <string name="change_header_logo_reseam_wordmark">ชื่อ Reseam</string>
     <string name="video_quality_default_2">อัตโนมัติ</string>
     <string name="video_quality_default_144">144p</string>
     <string name="video_quality_default_240">240p</string>

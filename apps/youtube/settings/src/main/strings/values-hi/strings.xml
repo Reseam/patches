@@ -49,6 +49,8 @@
     <string name="custom_branding_icon_original">मूल</string>
     <string name="change_header_logo_default">डिफ़ॉल्ट</string>
     <string name="change_header_logo_premium">Premium</string>
+    <string name="change_header_logo_reseam_logo">Reseam आइकॉन</string>
+    <string name="change_header_logo_reseam_wordmark">Reseam नाम</string>
     <string name="video_quality_default_2">अपने-आप</string>
     <string name="video_quality_default_144">144p</string>
     <string name="video_quality_default_240">240p</string>

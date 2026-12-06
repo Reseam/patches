@@ -49,6 +49,8 @@
     <string name="custom_branding_icon_original">Orijinal</string>
     <string name="change_header_logo_default">Varsayılan</string>
     <string name="change_header_logo_premium">Premium</string>
+    <string name="change_header_logo_reseam_logo">Reseam simgesi</string>
+    <string name="change_header_logo_reseam_wordmark">Reseam adı</string>
     <string name="video_quality_default_2">Otomatik</string>
     <string name="video_quality_default_144">144p</string>
     <string name="video_quality_default_240">240p</string>

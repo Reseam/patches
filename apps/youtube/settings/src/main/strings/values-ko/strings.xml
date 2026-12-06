@@ -49,6 +49,8 @@
     <string name="custom_branding_icon_original">원본</string>
     <string name="change_header_logo_default">기본값</string>
     <string name="change_header_logo_premium">Premium</string>
+    <string name="change_header_logo_reseam_logo">Reseam 아이콘</string>
+    <string name="change_header_logo_reseam_wordmark">Reseam 이름</string>
     <string name="video_quality_default_2">자동</string>
     <string name="video_quality_default_144">144p</string>
     <string name="video_quality_default_240">240p</string>

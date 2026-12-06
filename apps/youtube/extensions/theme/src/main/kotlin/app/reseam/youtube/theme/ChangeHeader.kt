@@ -18,7 +18,9 @@ fun headerAttribute(original: Int): Int {
     val name =
         when (selected) {
             "premium" -> "ytPremiumWordmarkHeader"
-            "reseam" -> "reseam_header"
+            "reseam" -> "reseam_header_lockup"
+            "reseam_logo" -> "reseam_header_logo"
+            "reseam_wordmark" -> "reseam_header_wordmark"
             else -> return original
         }
     val context = YouTubeContext.applicationContext

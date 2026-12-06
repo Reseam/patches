@@ -49,6 +49,8 @@
     <string name="custom_branding_icon_original">Originale</string>
     <string name="change_header_logo_default">Predefinita</string>
     <string name="change_header_logo_premium">Premium</string>
+    <string name="change_header_logo_reseam_logo">Icona di Reseam</string>
+    <string name="change_header_logo_reseam_wordmark">Nome di Reseam</string>
     <string name="video_quality_default_2">Automatica</string>
     <string name="video_quality_default_144">144p</string>
     <string name="video_quality_default_240">240p</string>

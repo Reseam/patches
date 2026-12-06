@@ -49,6 +49,8 @@
     <string name="custom_branding_icon_original">الأصلي</string>
     <string name="change_header_logo_default">الافتراضي</string>
     <string name="change_header_logo_premium">Premium</string>
+    <string name="change_header_logo_reseam_logo">أيقونة Reseam</string>
+    <string name="change_header_logo_reseam_wordmark">اسم Reseam</string>
     <string name="video_quality_default_2">تلقائي</string>
     <string name="video_quality_default_144">144p</string>
     <string name="video_quality_default_240">240p</string>
