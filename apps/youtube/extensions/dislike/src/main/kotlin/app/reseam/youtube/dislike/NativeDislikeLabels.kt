@@ -7,9 +7,6 @@ import app.reseam.bundle.ReseamPatches
 import app.reseam.bundle.mainThreadHandler
 import app.reseam.youtube.settings.VideoSettings
 import app.reseam.youtube.video.VideoInformation
-import java.text.NumberFormat
-import java.text.ParsePosition
-import java.util.Locale
 import java.util.WeakHashMap
 
 internal val nativeDislikeLabels = NativeDislikeLabels()
@@ -62,13 +59,16 @@ internal fun observeNativeLikes(path: String, accessibility: String) {
         getFetchForVideoId(id).setNativeLikeCount(parseNativeLikeCount(description))
 }
 
+// YouTube writes the exact count with its own digits and grouping, which need not match the app locale's: Latin
+// digits in Arabic, lakh groups in Hindi.
 internal fun parseNativeLikeCount(description: String): Long {
-    val index = description.indexOfFirst { it.isDigit() }
-    if (index < 0) return -1
-    if (index > 0 && description[index - 1] in "-\u2212") return -1
-    val position = ParsePosition(index)
-    val value = NumberFormat.getNumberInstance(Locale.getDefault()).parse(description, position)
-    if (value !is Long || value < 0) return -1
-    if ((position.index until description.length).any { description[it].isDigit() }) return -1
-    return value
+    val number = groupedNumber.find(description) ?: return -1
+    if (number.range.first > 0 && description[number.range.first - 1] in "-\u2212") return -1
+    if ((number.range.last + 1 until description.length).any { description[it].isDigit() }) return -1
+    return number.value.filter(Char::isDigit).fold(0L) { total, digit -> total * 10 + Character.digit(digit, 10) }
 }
+
+private const val GROUP_SEPARATOR = "[\\s.,'\u2019\u066c\u00a0\u202f]"
+
+private val groupedNumber =
+    Regex("\\p{Nd}+(?:$GROUP_SEPARATOR\\p{Nd}{2})*(?:$GROUP_SEPARATOR\\p{Nd}{3})+|\\p{Nd}+")
