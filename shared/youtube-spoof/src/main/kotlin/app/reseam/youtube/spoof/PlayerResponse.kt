@@ -22,6 +22,9 @@ private const val PLAYABILITY_STATUS = 2
 private const val STREAMING_DATA = 4
 private const val DASH_MANIFEST_URL = 4
 private const val HLS_MANIFEST_URL = 5
+private const val FORMAT_ITAG = 1
+private const val FORMAT_LAST_MODIFIED = 11
+private const val FORMAT_START_MARK = 58
 private const val PLAYER_CONFIG = 15
 private const val MEDIA_COMMON_CONFIG = 215771584
 private const val URL = 2
@@ -84,7 +87,7 @@ internal val Proto.Field.isFormat: Boolean
 internal fun withNativeDetails(response: ByteArray, nativeStreamingData: ByteArray): ByteArray {
     val streamingData = Proto.bytes(response, STREAMING_DATA) ?: return response
     val native = Proto.fields(nativeStreamingData)
-    return withStreamingData(streamingData + liveManifests(native))
+    return withStreamingData(withStartMarks(streamingData, native) + liveManifests(native))
 }
 
 // The player builds a live stream's timeline, and seeks back in it, from these manifests.
@@ -93,6 +96,19 @@ private fun liveManifests(native: List<Proto.Field>): ByteArray {
     native.filter { it.number == DASH_MANIFEST_URL || it.number == HLS_MANIFEST_URL }.forEach { writer.bytes(it.number, checkNotNull(it.bytes)) }
     return writer.toByteArray()
 }
+
+// Without the formats the app marks, the first media of a combined player and media request is rejected
+// ("no_allowed_formats") and playback starts over.
+private fun withStartMarks(streamingData: ByteArray, native: List<Proto.Field>): ByteArray {
+    val marked = native.filter { it.isFormat }.map { checkNotNull(it.bytes) }.filter { Proto.number(it, FORMAT_START_MARK, 0) != 0L }.map(::formatKey).toSet()
+    return Proto.rewriteLength(streamingData) { number, format ->
+        if (number in 2..3 && formatKey(format) in marked && Proto.number(format, FORMAT_START_MARK, 0) == 0L)
+            format + Proto.Writer().number(FORMAT_START_MARK, 1).toByteArray()
+        else format
+    }
+}
+
+private fun formatKey(format: ByteArray): Pair<Long, Long> = Proto.number(format, FORMAT_ITAG, 0) to Proto.number(format, FORMAT_LAST_MODIFIED, 0)
 
 internal fun withStreamingData(streamingData: ByteArray): ByteArray =
     Proto.Writer().bytes(STREAMING_DATA, streamingData).toByteArray()
