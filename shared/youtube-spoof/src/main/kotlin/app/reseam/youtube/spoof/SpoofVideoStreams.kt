@@ -67,6 +67,13 @@ fun fetchStreams(url: String?, requestHeaders: Map<String?, String?>?, requestBo
     }
 }
 
+// YouTube can fetch a player response together with the first media, a request the URL hook never sees as a player
+// request; the app then waits for the streams while it switches players, and a slow answer loses the switch.
+@Export
+fun prefetchStreams(videoId: String, isShortAndOpeningOrPlaying: Boolean) {
+    if (isSpoofingEnabled()) StreamingDataRequest.prefetch(videoId)
+}
+
 @Export
 fun getStreamingData(videoId: String?): StreamingData? {
     if (!isSpoofingEnabled() || videoId == null) return null

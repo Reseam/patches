@@ -6,6 +6,8 @@ package app.reseam.patches.youtube.misc
 import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.dex.AccessFlags
+import app.reseam.patch.before
+import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.settings.section
@@ -19,8 +21,12 @@ import app.reseam.patches.youtube.internal.clientContextHook
 import app.reseam.patches.youtube.internal.hookBackgroundPlayVideoId
 import app.reseam.patches.youtube.internal.hookClientContextOsName
 import app.reseam.patches.youtube.internal.hookVideoId
+import app.reseam.patches.youtube.internal.playerResponseHook
+import app.reseam.patches.youtube.internal.playerTypeHook
+import app.reseam.patches.youtube.internal.registerPlayerResponseVideoIdHook
 import app.reseam.patches.youtube.internal.videoIdHook
 import app.reseam.patches.youtubespoof.spoofStreams
+import app.reseam.youtube.player.bindings.InlinePlayback
 import app.reseam.youtube.settings.YouTubeStrings
 import app.reseam.youtube.spoof.bindings.SpoofVideoStreams
 import app.reseam.youtubespoof.settings.SpoofSettings
@@ -28,7 +34,7 @@ import app.reseam.youtubespoof.settings.SpoofSettings
 val spoofVideoStreams = patch(YouTubePatchStrings.spoofVideoStreams) {
     description(YouTubePatchStrings.spoofVideoStreamsDescription)
     compatibleWith(YOUTUBE)
-    dependsOn(videoIdHook, clientContextHook)
+    dependsOn(videoIdHook, clientContextHook, playerResponseHook, playerTypeHook)
     settings(
         youTubeSettings,
         section(
@@ -42,6 +48,9 @@ val spoofVideoStreams = patch(YouTubePatchStrings.spoofVideoStreams) {
 
     execute {
         spoofStreams(mainActivityOnCreate)
+        registerPlayerResponseVideoIdHook(SpoofVideoStreams.prefetchStreams)
+        // Spoofed streams start later, long enough for Home's inline preview to reclaim the player of an opened video.
+        inlinePlaybackTransition.before { whenFalse(InlinePlayback.mayStart(param(0))) { returnVoid() } }
 
         // The active video selects the client shown in stats for nerds.
         hookVideoId(SpoofVideoStreams.onVideoChanged)
@@ -61,4 +70,13 @@ private val nerdsStatsVideoFormatBuilder = method("stats for nerds video format 
     paramCount(1)
     returns(Type.String)
     strings("codecs=\"", " otf")
+}
+
+// Moves a feed's inline preview to a state, PLAYING among them.
+private val inlinePlaybackTransition = method("inline playback transition") {
+    inClass(klass("com.google.android.apps.youtube.app.common.ui.inline.InlinePlaybackLifecycleController"))
+    flags(AccessFlags.PUBLIC or AccessFlags.FINAL)
+    paramCount(2)
+    param(0, Type.Int)
+    returns(Type.Void)
 }

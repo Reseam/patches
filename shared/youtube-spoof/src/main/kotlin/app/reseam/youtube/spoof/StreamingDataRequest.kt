@@ -140,6 +140,13 @@ internal object StreamingDataRequest {
         return request
     }
 
+    /** Starts the streams of a video the app is about to request, unless they are already on their way. */
+    @Synchronized
+    fun prefetch(videoId: String) {
+        if (requests[videoId]?.isExpired == false) return
+        startRequest(videoId, requestHeaders, null)
+    }
+
     @Synchronized
     fun requestFor(videoId: String): StreamRequest {
         val cached = requests[videoId]
