@@ -18,6 +18,9 @@ object Menus {
     private const val RUN_TEXT = 1
     private const val ICON_TYPE = 1
 
+    /** Save to device follows every Download item, which therefore keeps the placeholder it shows while loading. */
+    @Volatile var saveFollowsDownload = false
+
     /** An item's text, as one run. */
     fun text(value: String): ByteArray =
         Proto.Writer().message(TEXT_RUNS, Proto.Writer().string(RUN_TEXT, value)).toByteArray()

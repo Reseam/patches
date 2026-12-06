@@ -9,6 +9,7 @@ import android.util.SparseArray
 import android.view.Menu
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.Endpoints
+import app.reseam.youtube.core.Menus
 import app.reseam.youtube.core.Proto
 import app.reseam.youtube.core.YouTubeContext
 import app.reseam.youtube.core.bytes
@@ -54,6 +55,11 @@ private var pagePlaylistId: String? = null
 @Export external fun removeVideo(controller: Any, videoId: String)
 
 @Export external fun removePlaylist(controller: Any, playlistId: String)
+
+@Export
+fun followDownloadItems() {
+    Menus.saveFollowsDownload = true
+}
 
 @Export
 fun setVideoController(controller: Any) {

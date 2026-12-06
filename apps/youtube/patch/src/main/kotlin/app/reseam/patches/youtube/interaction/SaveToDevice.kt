@@ -112,7 +112,10 @@ val saveToDevice = patch(YouTubePatchStrings.saveToDevice) {
             returnVoid()
         }
         intentResolverConstructor.after { SaveToDeviceMenu.onCommandsReady() }
-        mainActivityOnCreate.after { SaveToDevice.resumeSaves() }
+        mainActivityOnCreate.after {
+            SaveToDevice.resumeSaves()
+            SaveToDeviceMenu.followDownloadItems()
+        }
 
         // Menus close before a tapped item's command runs; Save to device runs after, in the menu's activity.
         val rowItem = menuSheetTap.point { opcode(Opcode.IGET_OBJECT); field { type(menuItem.descriptor) } }.field("menu row item")

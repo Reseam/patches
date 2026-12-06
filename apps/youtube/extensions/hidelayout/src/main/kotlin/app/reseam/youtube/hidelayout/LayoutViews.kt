@@ -8,9 +8,12 @@ package app.reseam.youtube.hidelayout
 
 import android.view.View
 import android.widget.TextView
+import app.reseam.bundle.identifier
 import app.reseam.runtime.Export
 import app.reseam.runtime.TextValue
 import app.reseam.runtime.ToggleValue
+import app.reseam.youtube.core.Menus
+import app.reseam.youtube.core.YouTubeContext
 import app.reseam.youtube.core.hide
 import app.reseam.youtube.settings.ChannelSettings
 import app.reseam.youtube.settings.FeedSettings
@@ -81,7 +84,20 @@ fun filterSearchSuggestions(suggestions: Collection<*>): Collection<Any?> =
 private fun isHiddenFlyoutItem(title: CharSequence?): Boolean =
     title != null &&
         FeedSettings.hideFeedFlyoutMenu.value &&
-        title in FeedSettings.hideFeedFlyoutMenuFilterStrings
+        (title in FeedSettings.hideFeedFlyoutMenuFilterStrings ||
+            !Menus.saveFollowsDownload && title.contentEquals(offlinePlaceholder) &&
+            downloadLabels.any { it in FeedSettings.hideFeedFlyoutMenuFilterStrings })
+
+// Until its download state loads, the Download item shows under a placeholder label. Without the placeholder
+// the loaded item never arrives.
+private val offlinePlaceholder by lazy { appString("menu_offline_placeholder") }
+
+private val downloadLabels by lazy { listOfNotNull(appString("menu_add_to_offline"), appString("add_video_to_offline")) }
+
+private fun appString(name: String): String? {
+    val context = YouTubeContext.applicationContext
+    return context.identifier(name, "string").takeIf { it != 0 }?.let(context::getString)
+}
 
 private operator fun TextValue.contains(text: CharSequence?): Boolean =
     text != null &&
