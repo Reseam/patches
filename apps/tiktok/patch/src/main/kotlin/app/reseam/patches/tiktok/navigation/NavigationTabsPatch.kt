@@ -58,7 +58,11 @@ val navigationTabs =
                     "Navigation: ${topTabByKey.descriptor} returns null for the Shop top tab while it is hidden."
                 )
             }
-            BOTTOM_TABS.forEach { (toggle, tabs) ->
+            BOTTOM_TABS.forEach { (toggle, knownTabs) ->
+                // Releases drop tab classes, such as the Friends tab's V3 protocol; checking a
+                // missing class would fail at runtime.
+                val tabs = knownTabs.filter { bytecode.findClass("$AWEME_PACKAGE.$it") != null }
+                check(tabs.isNotEmpty()) { "No tab class for ${toggle.key}" }
                 gate(toggle) {
                     bottomTabViews.forEach { bottomTabView ->
                         bottomTabView.after {

@@ -58,6 +58,10 @@ val privacy =
                 saveHistory.alwaysReturn()
                 log.info("Privacy: ${saveHistory.descriptor} saves no search history.")
 
+                if (bytecode.findClass(MANUAL_SEARCH_STORE) == null) {
+                    log.info("Privacy: this release keeps no manual search store.")
+                    return@gate
+                }
                 recordSearch.alwaysReturn()
                 log.info("Privacy: ${recordSearch.descriptor} records no searches.")
             }

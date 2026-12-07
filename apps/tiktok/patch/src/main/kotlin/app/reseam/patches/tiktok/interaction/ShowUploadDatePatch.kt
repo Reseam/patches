@@ -35,9 +35,15 @@ val showUploadDate =
             // postTimeText is the state's last String; argument 0 is the receiver.
             val postTime = authorInfoStateConstructor.parameterTypes.lastIndexOf(Type.String) + 1
             gate(InterfaceSettings.showUploadDate) {
-                // TikTok's own time, where it shows one, would repeat the date.
-                authorInfoTime.alwaysReturn("")
-                log.info("Upload date: ${authorInfoTime.descriptor} blanks TikTok's post time.")
+                // TikTok's own time would repeat the date. Seeing no creation time, the update
+                // formats none; a play count, which TikTok shows instead of the time, stays.
+                check(authorInfoCreateTimes.all.isNotEmpty()) { "No creation time read for the post time" }
+                authorInfoCreateTimes.forEach {
+                    captureAs("createTime").after { capture("createTime").assign(long(0)) }
+                }
+                log.info(
+                    "Upload date: ${authorInfoUpdate.descriptor} formats no post time of its own from ${authorInfoCreateTimes.all.size} creation time reads."
+                )
                 check(authorInfoStateBuilds.all.isNotEmpty()) { "No author info states built" }
                 authorInfoStateBuilds.forEach {
                     captureArgumentAs("postTime", postTime).before {

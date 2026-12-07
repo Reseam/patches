@@ -7,6 +7,7 @@ import app.reseam.patch.Type
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.points
+import app.reseam.patches.tiktok.core.AWEME
 import app.reseam.patches.tiktok.core.VIDEO_ITEM_PARAMS
 
 private val videoAuthorInfoVM =
@@ -22,11 +23,15 @@ internal val authorInfoUpdate = videoAuthorInfoVM.method("paramSync2StateAccept"
 internal val authorInfoStateConstructor =
     authorInfoState.method("<init>") { calledBy(authorInfoUpdate) }
 
-// TikTok's own post time: the view model's only String helper, called only by the update.
-internal val authorInfoTime =
-    method("authorInfoTime") {
-        inClass(videoAuthorInfoVM)
-        params(Type.String)
+private val awemeCreateTime = klass(AWEME).method("getCreateTime")
+
+// TikTok formats its own post time only for a video with a creation time. The update reads it
+// once to check it and once to format it, whether a helper or inline code builds the text, so
+// these reads are changed rather than the formatting.
+internal val authorInfoCreateTimes =
+    authorInfoUpdate.points("authorInfoCreateTimes") {
+        calls(awemeCreateTime)
+        then { resultOf(Type.Long) }
     }
 
 // Only the update has the video at hand; the constructor itself also serves a state copy that
