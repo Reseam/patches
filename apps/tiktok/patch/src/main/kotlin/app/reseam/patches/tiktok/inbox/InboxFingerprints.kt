@@ -1,0 +1,11 @@
+// SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
+package app.reseam.patches.tiktok.inbox
+
+import app.reseam.patch.klass
+import app.reseam.patch.method
+
+private const val AWEME = "com.ss.android.ugc.aweme"
+
+internal fun sectionEnabled(injector: String) = klass("$AWEME.$injector").method("enable")

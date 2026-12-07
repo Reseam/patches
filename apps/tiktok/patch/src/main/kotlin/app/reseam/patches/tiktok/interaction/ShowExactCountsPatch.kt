@@ -1,14 +1,12 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+@file:Suppress("unused")
+
 package app.reseam.patches.tiktok.interaction
 
 import app.reseam.patch.Type
-import app.reseam.patch.dex.AccessFlags
 import app.reseam.patch.enumConstant
-import app.reseam.patch.klass
-import app.reseam.patch.method
-import app.reseam.patch.methods
 import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
@@ -34,33 +32,31 @@ val showExactCounts =
         )
 
         execute {
-            val formatters = compactCounts("1.0M").all + compactCounts("1M").all
+            val formatters = compactCountFormatters.flatMap { it.all }
             check(formatters.size == 4) {
                 "Expected four count formatters, found ${formatters.size}"
             }
             gate(InterfaceSettings.showExactCounts) {
-                formatters.forEach { it.before { returnValue(call(Counts.exact, param(0))) } }
-                formatOptions.before {
-                    whenEqual(param(1), staticField(notation.enumConstant("COMPACT"))) {
-                        param(1).assign(staticField(notation.enumConstant("STANDARD")))
+                formatters.forEach { formatter ->
+                    formatter.before {
+                        returnValue(call(Counts.exact, paramOfType(Type.Long)))
+                    }
+                    log.info(
+                        "Exact counts: ${formatter.descriptor} returns the exact count instead of a compact one."
+                    )
+                }
+                numberFormatOptions.before {
+                    whenEqual(
+                        paramOfType(numberNotation.descriptor),
+                        staticField(numberNotation.enumConstant("COMPACT")),
+                    ) {
+                        paramOfType(numberNotation.descriptor)
+                            .assign(staticField(numberNotation.enumConstant("STANDARD")))
                     }
                 }
+                log.info(
+                    "Exact counts: ${numberFormatOptions.descriptor} replaces compact notation with standard notation."
+                )
             }
         }
-    }
-
-// Newer screens, the feed buttons included, format through TikTok's number formatter instead.
-private val notation =
-    klass("numberNotation") { enumConstants("STANDARD", "SCIENTIFIC", "COMPACT", "DYNAMIC") }
-
-private val formatOptions =
-    klass("numberFormatOptions") { hasInstanceField(notation.descriptor) }
-        .method("<init>") { paramCount(4) }
-
-private fun compactCounts(million: String) =
-    methods("compactCounts") {
-        strings(million, "K", "M", "B")
-        flags(AccessFlags.STATIC)
-        params(Type.Long)
-        returns(Type.String)
     }

@@ -1,11 +1,10 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+@file:Suppress("unused")
+
 package app.reseam.patches.tiktok.playback
 
-import app.reseam.patch.Type
-import app.reseam.patch.klass
-import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
@@ -31,10 +30,6 @@ val disableHdr =
 
         execute {
             gate(PlaybackSettings.disableHdr) { forceHdrOff.alwaysReturn(true) }
+            log.info("Disable HDR: ${forceHdrOff.descriptor} forces HDR off while enabled.")
         }
-    }
-
-private val forceHdrOff =
-    klass("com.ss.android.ugc.aweme.video.simplayer.PlayerConfigImpl").method("isForceHdrOff") {
-        returns(Type.Boolean)
     }

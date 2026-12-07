@@ -1,11 +1,10 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+@file:Suppress("unused")
+
 package app.reseam.patches.tiktok.inbox
 
-import app.reseam.patch.Type
-import app.reseam.patch.klass
-import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.settings.ToggleSetting
 import app.reseam.patch.settings.gate
@@ -16,8 +15,6 @@ import app.reseam.patches.tiktok.core.TikTokSettingsPages
 import app.reseam.patches.tiktok.core.tiktokSettings
 import app.reseam.tiktok.settings.InboxSettings
 import app.reseam.tiktok.settings.TikTokStrings
-
-private const val AWEME = "com.ss.android.ugc.aweme"
 
 // Inbox and New followers add each section through an injector whose enable() decides whether it
 // appears.
@@ -60,10 +57,15 @@ val inbox =
 
         execute {
             SECTIONS.forEach { (toggle, injectors) ->
-                gate(toggle) { injectors.forEach { sectionEnabled(it).alwaysReturn(false) } }
+                gate(toggle) {
+                    injectors.forEach { injector ->
+                        val enabled = sectionEnabled(injector)
+                        enabled.alwaysReturn(false)
+                        log.info(
+                            "Inbox: ${enabled.descriptor} returns false while ${toggle.key} is on."
+                        )
+                    }
+                }
             }
         }
     }
-
-private fun sectionEnabled(injector: String) =
-    klass("$AWEME.$injector").method("enable") { returns(Type.Boolean) }

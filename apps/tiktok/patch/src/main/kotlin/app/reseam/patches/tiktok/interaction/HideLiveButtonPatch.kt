@@ -1,11 +1,10 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+@file:Suppress("unused")
+
 package app.reseam.patches.tiktok.interaction
 
-import app.reseam.patch.Type
-import app.reseam.patch.klass
-import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
@@ -30,13 +29,11 @@ val hideLiveButton =
         )
 
         execute {
-            gate(InterfaceSettings.hideLiveButton) { liveButtonEnabled.alwaysReturn(false) }
+            gate(InterfaceSettings.hideLiveButton) {
+                liveButtonEnabled.alwaysReturn(false)
+                log.info(
+                    "Live button: ${liveButtonEnabled.descriptor} returns false: no LIVE button."
+                )
+            }
         }
-    }
-
-private val liveButtonEnabled =
-    klass("com.bytedance.tiktok.homepage.mainfragment.toolbar.LiveIconGenerator").method(
-        "enabled"
-    ) {
-        returns(Type.Boolean)
     }

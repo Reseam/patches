@@ -14,3 +14,7 @@ fun clean(link: String?): String? {
     if (link.isNullOrEmpty()) return link
     return Uri.parse(link).buildUpon().clearQuery().fragment(null).build().toString()
 }
+
+/** The link as the share link builder returns it when it skips tracking: cleaned, and empty for none. */
+@Export
+fun plainLink(link: String?): String = clean(link).orEmpty()
