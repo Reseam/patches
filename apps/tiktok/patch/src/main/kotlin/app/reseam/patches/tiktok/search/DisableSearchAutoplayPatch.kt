@@ -1,12 +1,10 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+@file:Suppress("unused")
+
 package app.reseam.patches.tiktok.search
 
-import app.reseam.patch.Type
-import app.reseam.patch.classTarget
-import app.reseam.patch.klass
-import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
@@ -33,19 +31,9 @@ val disableSearchAutoplay =
         execute {
             // Search plays previews only while every enable status agrees; all of them share this
             // check.
-            gate(InterfaceSettings.disableSearchAutoplay) {
-                autoplayStatus.method("isEnable") { returns(Type.Boolean) }.alwaysReturn(false)
-            }
+            gate(InterfaceSettings.disableSearchAutoplay) { autoplayEnabled.alwaysReturn(false) }
+            log.info(
+                "Disable search autoplay: ${autoplayEnabled.descriptor} reports autoplay as disabled."
+            )
         }
-    }
-
-private val autoplayStatus =
-    classTarget("autoplayStatus") {
-        val status =
-            klass(
-                    "com.ss.android.ugc.aweme.search.pages.result.autoplay.core.model.enablestatus.FragmentLifecycleStatus"
-                )
-                .classDef
-        status.superclass?.let(bytecode::findClass)
-            ?: error("No enable status base above FragmentLifecycleStatus")
     }
