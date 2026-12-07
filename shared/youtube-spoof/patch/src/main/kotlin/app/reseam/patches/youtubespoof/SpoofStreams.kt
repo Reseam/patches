@@ -17,6 +17,7 @@ import app.reseam.patch.klass
 import app.reseam.patch.methods
 import app.reseam.patch.method
 import app.reseam.patch.point
+import app.reseam.patches.youtubecommon.parseProtobuf
 import app.reseam.patches.youtubecommon.protobufBytes
 import app.reseam.patches.youtubecommon.videoIdGetter
 import app.reseam.youtube.spoof.bindings.AndroidPoToken
@@ -182,19 +183,7 @@ private val buildMediaDataSource = method("video playback media data source") {
     hasParam("[B")
 }
 
-// The generated message base class keeps its static parsers' names.
-internal fun CodeScope.parsePlayerResponse(bytes: ValueRef) = call(
-    protobufParseByteBuffer,
-    staticField(playerResponseDefaultInstance),
-    callStatic(BYTE_BUFFER, "wrap", "([B)Ljava/nio/ByteBuffer;", bytes),
-).cast(playerResponseClass.descriptor)
-
-private val protobufParseByteBuffer = method("protobuf byte-buffer parser") {
-    inClass(playerResponseClass, inherited = true)
-    name("parseFrom")
-    paramCount(2)
-    param(1, BYTE_BUFFER)
-}
+internal fun CodeScope.parsePlayerResponse(bytes: ValueRef) = parseProtobuf(playerResponseClass, "player response", bytes)
 
 private val cronetUrl = buildRequest.point("Cronet request URL") {
     invokeVirtual { owner(CRONET_ENGINE); name("newUrlRequestBuilder") }
@@ -237,14 +226,3 @@ private val videoIdField = videoDetailsRead.next {
     opcode(Opcode.IGET_OBJECT)
     field { owner(videoDetailsField.type); type(Type.String) }
 }.field("video ID field")
-
-private val playerResponseDefaultInstance = playerResponseClass
-    .method("<clinit>", inherited = false) {
-        params()
-        flags(AccessFlags.STATIC)
-    }
-    .point("player response default instance") {
-        opcode(Opcode.SPUT_OBJECT)
-        field { type(playerResponseClass.descriptor) }
-    }
-    .field("player response default instance field")
