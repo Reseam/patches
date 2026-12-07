@@ -5,7 +5,6 @@
 
 package app.reseam.patches.tiktok.playback
 
-import app.reseam.patch.after
 import app.reseam.patch.before
 import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
@@ -40,12 +39,17 @@ val disableQuic =
                     "Disable QUIC: ${applyLoaderConfig.descriptor} turns off the media loader's QUIC loaders."
                 )
 
-                transportMode.after {
-                    whenEqual(result, staticField(quicTransport)) {
-                        returnValue(staticField(tlsTransport))
+                // The native client is created inside the constructor, so the builder changes
+                // before it runs.
+                frontierClientConstructor.before {
+                    val builder = paramOfType(builderTransport.owner)
+                    whenEqual(builder.field(builderTransport), staticField(quicTransport)) {
+                        builder.set(builderTransport, staticField(tlsTransport))
                     }
                 }
-                log.info("Disable QUIC: ${transportMode.descriptor} reports TLS instead of QUIC.")
+                log.info(
+                    "Disable QUIC: ${frontierClientConstructor.descriptor} connects with TLS instead of QUIC."
+                )
 
                 uploaderQuic.alwaysReturn(false)
                 log.info("Disable QUIC: ${uploaderQuic.descriptor} reports QUIC as unavailable.")

@@ -10,7 +10,7 @@ const val TIKTOK_PACKAGE = "com.zhiliaoapp.musically"
 
 // Pinned: TikTok renames its obfuscated members every release, so only versions whose targets were
 // read are listed.
-val TIKTOK: CompatiblePackage = TIKTOK_PACKAGE("47.1.4")
+val TIKTOK: CompatiblePackage = TIKTOK_PACKAGE("48.0.4")
 
 const val AWEME = "com.ss.android.ugc.aweme.feed.model.Aweme"
 const val FEED_ITEM_LIST = "com.ss.android.ugc.aweme.feed.model.FeedItemList"

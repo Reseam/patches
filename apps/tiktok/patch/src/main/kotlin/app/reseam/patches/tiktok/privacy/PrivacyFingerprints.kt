@@ -41,10 +41,13 @@ internal val sendTyping =
 
 internal val saveHistory = method("saveHistory") { strings("block search history, source:") }
 
+// Older releases also keep a per-user store of manual search times beside the history; TikTok
+// dropped it, and nothing replaced its call, by 47.9.3.
+internal const val MANUAL_SEARCH_STORE =
+    "com.ss.android.ugc.aweme.search.pages.middlepage.history.ManualSearchPvStore"
+
 internal val recordSearch =
     method("recordSearch") {
-        inClass(
-            klass("com.ss.android.ugc.aweme.search.pages.middlepage.history.ManualSearchPvStore")
-        )
+        inClass(klass(MANUAL_SEARCH_STORE))
         params(Type.String, Type.String)
     }

@@ -3,7 +3,6 @@
 
 package app.reseam.patches.tiktok.playback
 
-import app.reseam.patch.classTarget
 import app.reseam.patch.enumConstant
 import app.reseam.patch.field
 import app.reseam.patch.klass
@@ -20,14 +19,23 @@ internal val quicLoaderByNetwork = loaderConfig.field("mEnableTTQuicHeLoaderChec
 internal val applyLoaderConfig =
     klass("$MEDIA_LOADER.AVMDLDataLoader").method("setConfigureInternal")
 
-internal val transportMode =
-    klass("org.chromium.wschannel.CronetFrontierConnection").method("covertTransportMode")
+// The Frontier long connection's client takes its transport from its builder and hands it to the
+// native client within the constructor, wherever the app chose it.
+internal val frontierClientConstructor =
+    klass("com.ttnet.org.chromium.net.impl.CronetFrontierClient").method("<init>")
 
-private val transportModes =
-    classTarget("transportModes") { klass(transportMode.returnType).classDef }
+private val transportModes = klass("transportModes") { enumConstants("QUIC", "TLS") }
 
 internal val quicTransport = transportModes.enumConstant("QUIC")
 
 internal val tlsTransport = transportModes.enumConstant("TLS")
+
+// The builder is the constructor's only parameter; the client also has a transport field of its
+// own, so the owner tells the two apart.
+internal val builderTransport =
+    frontierClientConstructor.field("builderTransport") {
+        owner(frontierClientConstructor.parameterTypes.single())
+        type(transportModes.descriptor)
+    }
 
 internal val uploaderQuic = klass("com.ss.bduploader.BDUploadUtil").method("xquicAvalilable")
