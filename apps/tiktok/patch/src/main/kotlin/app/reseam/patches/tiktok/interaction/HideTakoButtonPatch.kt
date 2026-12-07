@@ -1,11 +1,11 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+@file:Suppress("unused")
+
 package app.reseam.patches.tiktok.interaction
 
 import app.reseam.patch.Type
-import app.reseam.patch.klass
-import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
@@ -32,15 +32,10 @@ val hideTakoButton =
         execute {
             // Also frees the button's slot in the column of buttons on the right.
             gate(InterfaceSettings.hideTakoButton) {
-                takoVisibility.before { param(0).assign(bool(false)) }
+                takoButtonVisibility.before { paramOfType(Type.Boolean).assign(bool(false)) }
+                log.info(
+                    "Tako button: ${takoButtonVisibility.descriptor} always sets the button hidden."
+                )
             }
         }
-    }
-
-private val takoVisibility =
-    method("takoVisibility") {
-        inClass(klass("com.ss.android.ugc.aweme.feed.assem.tikbot.TakoAssem"))
-        strings("right_container_chat_gpt")
-        params(Type.Boolean)
-        returns(Type.Void)
     }

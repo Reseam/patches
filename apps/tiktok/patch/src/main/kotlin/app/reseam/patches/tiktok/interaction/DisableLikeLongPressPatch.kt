@@ -1,13 +1,11 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+@file:Suppress("unused")
+
 package app.reseam.patches.tiktok.interaction
 
-import app.reseam.patch.Type
-import app.reseam.patch.klass
-import app.reseam.patch.method
 import app.reseam.patch.patch
-import app.reseam.patch.point
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.tiktok.TikTokPatchStrings
@@ -33,24 +31,9 @@ val disableLikeLongPress =
         execute {
             gate(InterfaceSettings.disableLikeLongPress) {
                 likeLongPressEnabled.alwaysReturn(false)
+                log.info(
+                    "Like long press: ${likeLongPressEnabled.descriptor} returns false: holding Like opens no reactions."
+                )
             }
         }
     }
-
-private val likeLongPress =
-    method("likeLongPress") {
-        inClass(klass("com.ss.android.ugc.aweme.feed.assem.digg.VideoDiggAssem"))
-        strings("filter disable long press")
-        params(Type.View)
-        returns(Type.Boolean)
-    }
-
-private val likeLongPressEnabled =
-    likeLongPress
-        .point {
-            invokeStatic {
-                paramCount(0)
-                returns(Type.Boolean)
-            }
-        }
-        .callee("likeLongPressEnabled")

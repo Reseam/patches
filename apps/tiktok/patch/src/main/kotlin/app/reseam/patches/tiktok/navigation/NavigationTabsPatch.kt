@@ -1,13 +1,12 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+@file:Suppress("unused")
+
 package app.reseam.patches.tiktok.navigation
 
 import app.reseam.patch.CodeScope
-import app.reseam.patch.Type
 import app.reseam.patch.ValueRef
-import app.reseam.patch.klass
-import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.settings.ToggleSetting
 import app.reseam.patch.settings.gate
@@ -19,8 +18,6 @@ import app.reseam.patches.tiktok.core.tiktokSettings
 import app.reseam.tiktok.settings.InterfaceSettings
 import app.reseam.tiktok.settings.TikTokStrings
 
-private const val AWEME = "com.ss.android.ugc.aweme"
-private const val MAIN_FRAGMENT = "com.bytedance.tiktok.homepage.mainfragment"
 private const val GONE = 8
 
 // Removing a bottom tab makes TikTok rebuild both bars from other layouts, so those only lose their
@@ -52,46 +49,32 @@ val navigationTabs =
             // as in regions without Shop.
             gate(InterfaceSettings.hideShopTab) {
                 shopTopTabEnabled.alwaysReturn(false)
+                log.info(
+                    "Navigation: ${shopTopTabEnabled.descriptor} returns false while the Shop tab is hidden."
+                )
+
                 topTabByKey.after { whenInstanceOf(result, SHOP_TOP_TAB) { returnNull() } }
+                log.info(
+                    "Navigation: ${topTabByKey.descriptor} returns null for the Shop top tab while it is hidden."
+                )
             }
             BOTTOM_TABS.forEach { (toggle, tabs) ->
                 gate(toggle) {
-                    BOTTOM_TAB_NODES.forEach { node ->
-                        bottomTabView(node).after {
-                            val tab = thisObject.fieldOfType("$MAIN_FRAGMENT.BottomTabProtocol")
+                    bottomTabViews.forEach { bottomTabView ->
+                        bottomTabView.after {
+                            val tab = thisObject.fieldOfType(BOTTOM_TAB_PROTOCOL)
                             tabs.forEach {
-                                whenInstanceOf(tab, "$AWEME.$it") { hide(result) }
+                                whenInstanceOf(tab, "$AWEME_PACKAGE.$it") { hide(result) }
                             }
                         }
+                        log.info(
+                            "Navigation: ${bottomTabView.descriptor} hides its tab button while ${toggle.key} is on."
+                        )
                     }
                 }
             }
         }
     }
 
-private const val SHOP_TOP_TAB = "$AWEME.ecommerce.mall.ShopTopTabProtocol"
-
-private val shopTopTabEnabled = klass(SHOP_TOP_TAB).method("enable") { returns(Type.Boolean) }
-
-private val tabRegistry =
-    klass("tabRegistry") { hasInstanceField("Lcom/ss/android/ugc/aweme/spi/HomeTabWrapperService;") }
-
-private val topTabByKey =
-    method("topTabByKey") {
-        inClass(tabRegistry)
-        params(Type.String)
-        returns("$MAIN_FRAGMENT.TopTabProtocol")
-    }
-
 private fun CodeScope.hide(view: ValueRef) =
     view.callVirtual("android.view.View", "setVisibility", "(I)V", int(GONE))
-
-// A tab with top tabs of its own, such as Home, is a group.
-private val BOTTOM_TAB_NODES = listOf("BottomTabNode", "BottomTabNodeGroup")
-
-private fun bottomTabView(node: String) =
-    method("bottomTabView$node") {
-        inClass(klass("$AWEME.hometab.base.$node"))
-        paramCount(1)
-        returns("android.view.View")
-    }

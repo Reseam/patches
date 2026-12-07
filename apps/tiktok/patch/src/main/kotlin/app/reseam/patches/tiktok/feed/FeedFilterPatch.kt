@@ -1,20 +1,16 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+@file:Suppress("unused")
+
 package app.reseam.patches.tiktok.feed
 
 import app.reseam.patch.PatchRuntime
-import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.appEntry
-import app.reseam.patch.dex.AccessFlags
-import app.reseam.patch.klass
-import app.reseam.patch.method
-import app.reseam.patch.methods
 import app.reseam.patch.patch
 import app.reseam.patch.settings.TextSetting
 import app.reseam.patch.settings.ToggleSetting
-import app.reseam.patches.tiktok.core.FEED_ITEM_LIST
 import app.reseam.patches.tiktok.core.TIKTOK
 import app.reseam.tiktok.feed.bindings.FeedFilter
 
@@ -28,11 +24,22 @@ val feedFilter = patch {
     execute {
         feedApi.all
             .also { check(it.isNotEmpty()) { "No For You feed loaders" } }
-            .forEach { it.after { FeedFilter.filter(result) } }
+            .forEach { loader ->
+                loader.after { FeedFilter.filter(result) }
+                log.info("Feed filter: ${loader.descriptor} filters the For You feed it loads.")
+            }
+
         fetchFeedList.after { FeedFilter.filter(result) }
+        log.info("Feed filter: ${fetchFeedList.descriptor} filters the feed it fetches.")
+
         followingItems.after { returnValue(FeedFilter.filterFollowing(result)) }
+        log.info("Feed filter: ${followingItems.descriptor} returns the filtered Following feed.")
+
         friendsPage.after { FeedFilter.filterFriends(result) }
+        log.info("Feed filter: ${friendsPage.descriptor} filters the Friends feed page.")
+
         searchPage.after { FeedFilter.filterSearch(thisObject) }
+        log.info("Feed filter: ${searchPage.descriptor} filters the search results page.")
     }
 }
 
@@ -45,32 +52,3 @@ fun PatchRuntime.hidePosts(toggle: ToggleSetting, rule: String) {
 fun PatchRuntime.limitPosts(setting: TextSetting, limit: String) {
     appEntry { FeedFilter.limit(string(limit), string(setting.key), string(setting.default)) }
 }
-
-private val feedApi =
-    klass("com.ss.android.ugc.aweme.feed.api.FeedApi").methods("feedApi") {
-        returns(FEED_ITEM_LIST)
-    }
-
-private val fetchFeedList =
-    klass("com.ss.android.ugc.aweme.feed.FeedApiService").method("fetchFeedList") {
-        returns(FEED_ITEM_LIST)
-    }
-
-private const val FRIENDS_FEED_RESPONSE =
-    "com.ss.android.ugc.aweme.friendstab.api.FriendsFeedResponse"
-
-private val friendsPage =
-    method("friendsPage") {
-        flags(AccessFlags.STATIC)
-        calls { name("getFriendsFeedListEnhance") }
-        returns(FRIENDS_FEED_RESPONSE)
-    }
-
-private val searchPage =
-    klass("com.ss.android.ugc.aweme.search.pages.result.topsearch.core.model.SearchMixFeedList")
-        .method("setRequestId")
-
-private val followingItems =
-    klass("com.ss.android.ugc.aweme.follow.presenter.FollowFeedList").method("getItems") {
-        returns(Type.List)
-    }
