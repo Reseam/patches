@@ -2,6 +2,8 @@
 <resources>
     <string name="fix_login">Fix login</string>
     <string name="fix_login_description">Makes signing in with Google and Facebook work.</string>
+    <string name="disable_forced_login">Disable forced login</string>
+    <string name="disable_forced_login_description">Lets you watch without an account where TikTok requires signing in.</string>
     <string name="hide_ads">Hide ads</string>
     <string name="hide_ads_description">Hides ads and promoted posts, and the full-screen ad at startup.</string>
     <string name="flag_overrides">Feature flag overrides</string>
