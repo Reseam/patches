@@ -83,7 +83,10 @@ internal fun PatchRuntime.hookSabrPlayback() {
             whenNotEqual(bytes, replacement) { param(0).assign(param(0).call(withBody, replacement)) }
         }
     }
-    responseChunk.before { SabrPlayback.response(thisObject, param(0)) }
+    responseChunk.before {
+        val chunk = SabrPlayback.response(thisObject, param(0))
+        whenNotNull(chunk) { param(0).assign(chunk) }
+    }
     responseComplete.before { SabrPlayback.completed(thisObject) }
     nativeEntries("refreshToken", TOKEN_MANAGER, Type.Void, TOKEN_CALLBACK).forEach {
         it.before { whenTrue(SabrPlayback.refresh(thisObject, param(0))) { returnVoid() } }

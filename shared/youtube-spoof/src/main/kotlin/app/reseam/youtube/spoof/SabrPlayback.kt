@@ -110,14 +110,15 @@ fun request(transport: Any?, callback: Any?, original: ByteArray?): ByteArray? {
 }
 
 @Export
-fun response(callback: Any?, buffer: ByteBuffer?) {
+fun response(callback: Any?, buffer: ByteBuffer?): ByteBuffer? {
     val response = responses[callback]
-    if (response == null || buffer == null) return
-    try {
+    if (response == null || buffer == null) return null
+    return try {
         response.read(buffer)
     } catch (exception: Exception) {
         responses.remove(callback)
         Logger.error(exception) { "Invalid SABR control response" }
+        null
     }
 }
 
