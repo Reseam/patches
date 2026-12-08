@@ -24,6 +24,7 @@ object SpoofSettings : SettingsGroup(SpoofStrings, "you_tube_settings") {
                     Choice("tv", SpoofStrings.spoofVideoStreamsClientTv),
                     Choice("visionos", SpoofStrings.spoofVideoStreamsClientVisionos),
                     Choice("ios_producer", SpoofStrings.spoofVideoStreamsClientIosProducer),
+                    Choice("web_live_apps", SpoofStrings.spoofVideoStreamsClientWebLiveApps),
                     Choice("web_kids", SpoofStrings.spoofVideoStreamsClientWebKids),
                     Choice("web", SpoofStrings.spoofVideoStreamsClientWeb),
                     Choice("android", SpoofStrings.spoofVideoStreamsClientAndroid),

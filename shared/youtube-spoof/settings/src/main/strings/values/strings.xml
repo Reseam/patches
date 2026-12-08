@@ -5,6 +5,7 @@
     <string name="spoof_video_streams_client_web">Web (SABR)</string>
     <string name="spoof_video_streams_client_visionos" translatable="false">visionOS</string>
     <string name="spoof_video_streams_client_ios_producer" translatable="false">iOS Producer</string>
+    <string name="spoof_video_streams_client_web_live_apps">Web Live Apps</string>
     <string name="spoof_video_streams_client_web_kids">Web Kids</string>
     <string name="spoof_video_streams_client_tv_simply">TV Simply</string>
     <string name="spoof_video_streams_stats_for_nerds">Show spoofed client in stats</string>
@@ -21,6 +22,7 @@
     <string name="spoof_client_web">Web (SABR)</string>
     <string name="spoof_client_visionos" translatable="false">visionOS</string>
     <string name="spoof_client_ios_producer" translatable="false">iOS Producer</string>
+    <string name="spoof_client_web_live_apps">Web Live Apps</string>
     <string name="spoof_client_web_kids">Web Kids</string>
     <string name="spoof_client_tv_simply">TV Simply</string>
     <string name="spoof_client_native">Native</string>
