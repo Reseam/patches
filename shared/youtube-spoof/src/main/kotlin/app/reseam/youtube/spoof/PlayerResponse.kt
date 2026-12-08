@@ -22,8 +22,11 @@ private const val PLAYABILITY_STATUS = 2
 private const val STREAMING_DATA = 4
 private const val DASH_MANIFEST_URL = 4
 private const val HLS_MANIFEST_URL = 5
+private const val ADAPTIVE_FORMAT = 3
 private const val FORMAT_ITAG = 1
+private const val FORMAT_MIME_TYPE = 5
 private const val FORMAT_LAST_MODIFIED = 11
+private const val FORMAT_XTAGS = 23
 private const val FORMAT_START_MARK = 58
 private const val PLAYER_CONFIG = 15
 private const val MEDIA_COMMON_CONFIG = 215771584
@@ -58,11 +61,12 @@ internal fun withResolvedUrls(
         if (number !in 2..3) format
         else
             streamUrl(format)?.let(resolve)?.let { resolved ->
-                Proto.rewriteLength(format) { field, value ->
-                    value.takeUnless { field == URL || field == SIGNATURE_CIPHER }
-                } + Proto.Writer().string(URL, resolved).toByteArray()
+                withoutUrl(format) + Proto.Writer().string(URL, resolved).toByteArray()
             }
     }
+
+private fun withoutUrl(format: ByteArray): ByteArray =
+    Proto.rewriteLength(format) { field, value -> value.takeUnless { field == URL || field == SIGNATURE_CIPHER } }
 
 internal fun streamUrl(format: ByteArray): PlayerResponse.StreamUrl? {
     val locations =
@@ -87,8 +91,26 @@ internal val Proto.Field.isFormat: Boolean
 internal fun withNativeDetails(response: ByteArray, nativeStreamingData: ByteArray): ByteArray {
     val streamingData = Proto.bytes(response, STREAMING_DATA) ?: return response
     val native = Proto.fields(nativeStreamingData)
-    return withStreamingData(withStartMarks(streamingData, native) + liveManifests(native))
+    return withStreamingData(withStartMarks(streamingData, native) + missingFormats(streamingData, native) + liveManifests(native))
 }
+
+// The server picks the audio format itself, also one a SABR client's response leaves out (139 for TV), and the
+// player cannot parse media of a format it does not list. Video is left as listed: it makes up the quality menu,
+// and the app's own encodes can differ from the SABR client's (spherical against flat for 360° videos). The
+// added formats come over SABR like the rest, so the app's own stream URLs are left out.
+private fun missingFormats(streamingData: ByteArray, native: List<Proto.Field>): ByteArray {
+    val listed = Proto.fields(streamingData).filter { it.isFormat }.map { trackKey(checkNotNull(it.bytes)) }.toSet()
+    val writer = Proto.Writer()
+    native
+        .filter { it.number == ADAPTIVE_FORMAT && it.isFormat }
+        .map { checkNotNull(it.bytes) }
+        .filter { isAudio(it) && trackKey(it) !in listed }
+        .forEach { writer.bytes(ADAPTIVE_FORMAT, withoutUrl(it)) }
+    return writer.toByteArray()
+}
+
+private fun isAudio(format: ByteArray): Boolean =
+    Proto.bytes(format, FORMAT_MIME_TYPE)?.toString(Charsets.UTF_8)?.startsWith("audio/") == true
 
 // The player builds a live stream's timeline, and seeks back in it, from these manifests.
 private fun liveManifests(native: List<Proto.Field>): ByteArray {
@@ -108,7 +130,14 @@ private fun withStartMarks(streamingData: ByteArray, native: List<Proto.Field>):
     }
 }
 
-private fun formatKey(format: ByteArray): Pair<Long, Long> = Proto.number(format, FORMAT_ITAG, 0) to Proto.number(format, FORMAT_LAST_MODIFIED, 0)
+// A live stream's tracks all have last-modified 0 and differ by their xtags.
+private data class FormatKey(val itag: Long, val lastModified: Long, val xtags: String?)
+
+private fun formatKey(format: ByteArray): FormatKey =
+    FormatKey(Proto.number(format, FORMAT_ITAG, 0), Proto.number(format, FORMAT_LAST_MODIFIED, 0), Proto.bytes(format, FORMAT_XTAGS)?.toString(Charsets.UTF_8))
+
+// Encodes of one track differ only in last-modified.
+private fun trackKey(format: ByteArray): FormatKey = formatKey(format).copy(lastModified = 0)
 
 internal fun withStreamingData(streamingData: ByteArray): ByteArray =
     Proto.Writer().bytes(STREAMING_DATA, streamingData).toByteArray()
