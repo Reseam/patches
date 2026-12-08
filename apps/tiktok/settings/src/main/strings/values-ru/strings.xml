@@ -5,6 +5,7 @@
     <string name="section_feed_filters">Фильтры ленты</string>
     <string name="section_downloads">Скачивание</string>
     <string name="section_privacy">Конфиденциальность</string>
+    <string name="section_permission_requests">Запросы разрешений</string>
     <string name="section_overlay">Поверх видео</string>
     <string name="section_comments">Комментарии</string>
     <string name="section_app">Приложение</string>
@@ -76,6 +77,16 @@
     <string name="hide_typing_indicator_summary">Другие не видят, что вы печатаете.</string>
     <string name="disable_search_history">Отключить историю поиска</string>
     <string name="disable_search_history_summary">Перестаёт сохранять запросы на этом телефоне. Серверы TikTok по-прежнему их видят.</string>
+    <string name="stop_notification_requests">Не запрашивать уведомления</string>
+    <string name="stop_contacts_requests">Не запрашивать контакты</string>
+    <string name="stop_location_requests">Не запрашивать местоположение</string>
+    <string name="stop_media_requests">Не запрашивать фото и видео</string>
+    <string name="stop_media_requests_summary">А также музыку и другие файлы. Нужно для загрузки из галереи.</string>
+    <string name="stop_nearby_devices_requests">Не запрашивать устройства поблизости</string>
+    <string name="stop_camera_requests">Не запрашивать камеру</string>
+    <string name="stop_camera_requests_summary">Нужна для записи видео.</string>
+    <string name="stop_microphone_requests">Не запрашивать микрофон</string>
+    <string name="stop_microphone_requests_summary">Нужен для записи видео и LIVE.</string>
     <string name="spoof_sim">Подменить страну SIM</string>
     <string name="spoof_sim_summary">Сообщает оператора из другой страны, если в вашей TikTok заблокирован. Нужен VPN в этой стране.</string>
     <string name="spoof_sim_country">Страна</string>

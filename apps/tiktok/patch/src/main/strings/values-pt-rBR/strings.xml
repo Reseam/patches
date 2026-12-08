@@ -4,6 +4,8 @@
     <string name="fix_login_description">Faz o login com Google e Facebook funcionar.</string>
     <string name="disable_forced_login">Desativar login obrigatório</string>
     <string name="disable_forced_login_description">Permite assistir sem conta onde o TikTok exige login.</string>
+    <string name="disable_permission_nags">Desativar pedidos de permissão</string>
+    <string name="disable_permission_nags_description">Impede o TikTok de pedir as permissões que você escolher, como contatos, localização ou notificações.</string>
     <string name="hide_ads">Ocultar anúncios</string>
     <string name="hide_ads_description">Oculta anúncios e posts promovidos, além do anúncio em tela cheia na abertura.</string>
     <string name="flag_overrides">Substituições de flags de recursos</string>

@@ -5,6 +5,7 @@
     <string name="section_feed_filters">피드 필터</string>
     <string name="section_downloads">다운로드</string>
     <string name="section_privacy">개인정보 보호</string>
+    <string name="section_permission_requests">권한 요청</string>
     <string name="section_overlay">오버레이</string>
     <string name="section_comments">댓글</string>
     <string name="section_app">앱</string>
@@ -76,6 +77,16 @@
     <string name="hide_typing_indicator_summary">다른 사람이 내가 입력 중인 것을 볼 수 없습니다.</string>
     <string name="disable_search_history">검색 기록 사용 중지</string>
     <string name="disable_search_history_summary">이 휴대전화에 검색 기록을 저장하지 않습니다. TikTok 서버는 여전히 검색 내용을 봅니다.</string>
+    <string name="stop_notification_requests">알림 권한 묻지 않기</string>
+    <string name="stop_contacts_requests">연락처 권한 묻지 않기</string>
+    <string name="stop_location_requests">위치 권한 묻지 않기</string>
+    <string name="stop_media_requests">사진 및 동영상 권한 묻지 않기</string>
+    <string name="stop_media_requests_summary">음악과 기타 파일도 포함됩니다. 갤러리에서 업로드하려면 필요합니다.</string>
+    <string name="stop_nearby_devices_requests">주변 기기 권한 묻지 않기</string>
+    <string name="stop_camera_requests">카메라 권한 묻지 않기</string>
+    <string name="stop_camera_requests_summary">동영상 촬영에 필요합니다.</string>
+    <string name="stop_microphone_requests">마이크 권한 묻지 않기</string>
+    <string name="stop_microphone_requests_summary">동영상 촬영과 LIVE에 필요합니다.</string>
     <string name="spoof_sim">SIM 국가 위장</string>
     <string name="spoof_sim_summary">내 국가에서 TikTok이 차단된 경우 다른 국가의 통신사를 보고합니다. 해당 국가의 VPN이 필요합니다.</string>
     <string name="spoof_sim_country">국가</string>

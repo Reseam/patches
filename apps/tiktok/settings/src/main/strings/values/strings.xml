@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+<resources>
     <string name="section_ads">Ads</string>
     <string name="section_feed">Feed</string>
     <string name="section_feed_filters">Feed filters</string>
     <string name="section_downloads">Downloads</string>
     <string name="section_privacy">Privacy</string>
+    <string name="section_permission_requests">Permission requests</string>
     <string name="section_overlay">Overlay</string>
     <string name="section_comments">Comments</string>
     <string name="section_app">App</string>
@@ -81,6 +82,16 @@
     <string name="hide_typing_indicator_summary">Others don\'t see that you\'re typing.</string>
     <string name="disable_search_history">Disable search history</string>
     <string name="disable_search_history_summary">Stops saving searches on this phone. TikTok\'s servers still see them.</string>
+    <string name="stop_notification_requests">Stop asking for notifications</string>
+    <string name="stop_contacts_requests">Stop asking for contacts</string>
+    <string name="stop_location_requests">Stop asking for location</string>
+    <string name="stop_media_requests">Stop asking for photos and videos</string>
+    <string name="stop_media_requests_summary">Also music and other files. Uploading from the gallery needs it.</string>
+    <string name="stop_nearby_devices_requests">Stop asking for nearby devices</string>
+    <string name="stop_camera_requests">Stop asking for the camera</string>
+    <string name="stop_camera_requests_summary">Recording videos needs it.</string>
+    <string name="stop_microphone_requests">Stop asking for the microphone</string>
+    <string name="stop_microphone_requests_summary">Recording videos and LIVE need it.</string>
     <string name="spoof_sim">Spoof SIM country</string>
     <string name="spoof_sim_summary">Reports a carrier from another country, where TikTok is blocked in yours. Needs a VPN in that country.</string>
     <string name="spoof_sim_country">Country</string>

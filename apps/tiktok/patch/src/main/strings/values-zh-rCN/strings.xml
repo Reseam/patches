@@ -4,6 +4,8 @@
     <string name="fix_login_description">让使用 Google 和 Facebook 登录可以正常工作。</string>
     <string name="disable_forced_login">关闭强制登录</string>
     <string name="disable_forced_login_description">在 TikTok 要求登录的地区无需账号即可观看。</string>
+    <string name="disable_permission_nags">关闭权限骚扰</string>
+    <string name="disable_permission_nags_description">阻止 TikTok 请求你选择的权限，例如通讯录、位置或通知。</string>
     <string name="hide_ads">隐藏广告</string>
     <string name="hide_ads_description">隐藏广告和推广帖子，以及启动时的全屏广告。</string>
     <string name="flag_overrides">功能开关覆盖</string>
