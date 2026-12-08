@@ -10,10 +10,10 @@
     <string name="block_ads_description">오디오 광고와 디스플레이 광고를 차단합니다.</string>
     <string name="hide_premium_upsells">Premium 권유 숨기기</string>
     <string name="hide_premium_upsells_description">Premium 제안, 무료 체험 안내, 구독 섹션을 숨깁니다.</string>
-    <string name="save_to_device">다운로드를 기기에 저장</string>
-    <string name="save_to_device_description">다운로드한 트랙을 제목, 아티스트, 앨범, 커버 아트와 함께 선택한 폴더에 저장합니다.</string>
-    <string name="stop_play_reporting">재생 기록 전송 중지</string>
-    <string name="stop_play_reporting_description">Deezer가 재생한 트랙을 기록하지 못하게 합니다. 이렇게 하면 Deezer가 스트리밍을 제한하는 지역에서 발생하는 강제 로그아웃도 막을 수 있습니다.</string>
+    <string name="save_to_device">기기에 저장</string>
+    <string name="save_to_device_description">다운로드한 트랙을 선택한 폴더에 오디오 파일로 저장합니다.</string>
+    <string name="block_play_reports">재생 보고 차단</string>
+    <string name="block_play_reports_description">Deezer가 내가 재생한 트랙을 기록하지 못하게 합니다. 이렇게 하면 Deezer가 스트리밍을 제한하는 지역에서 발생하는 강제 로그아웃도 막을 수 있습니다.</string>
     <string name="route_through_proxy">Deezer 미지원 지역에서 재생</string>
     <string name="route_through_proxy_description">Deezer가 서비스를 제공하지 않는 국가에서도 카탈로그 요청을 미국에 있는 Reseam 서버를 통해 보내 트랙을 재생할 수 있게 합니다. Deezer가 현재 위치에서 이용할 수 없다고 알릴 때만 사용됩니다. 음악과 아트워크는 항상 내 연결로 다운로드됩니다.</string>
 </resources>

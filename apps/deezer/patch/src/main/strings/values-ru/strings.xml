@@ -10,10 +10,10 @@
     <string name="block_ads_description">Блокирует аудио- и баннерную рекламу.</string>
     <string name="hide_premium_upsells">Скрыть предложения Premium</string>
     <string name="hide_premium_upsells_description">Скрывает предложения Premium, приглашения к пробному периоду и раздел подписки.</string>
-    <string name="save_to_device">Сохранять скачанное на устройство</string>
-    <string name="save_to_device_description">Сохраняет скачанные треки в выбранную папку с названием, исполнителем, альбомом и обложкой.</string>
-    <string name="stop_play_reporting">Отключить отчёты о прослушивании</string>
-    <string name="stop_play_reporting_description">Не даёт Deezer записывать прослушанные треки. Это также предотвращает принудительный выход из аккаунта, который Deezer вызывает в регионах, где ограничивает стриминг.</string>
+    <string name="save_to_device">Сохранять на устройство</string>
+    <string name="save_to_device_description">Сохраняет скачанные треки как аудиофайлы в выбранную вами папку.</string>
+    <string name="block_play_reports">Блокировать отчёты о прослушивании</string>
+    <string name="block_play_reports_description">Не даёт Deezer записывать прослушанные треки. Это также предотвращает принудительный выход из аккаунта, который Deezer вызывает в регионах, где ограничивает стриминг.</string>
     <string name="route_through_proxy">Слушать там, где Deezer недоступен</string>
     <string name="route_through_proxy_description">Позволяет слушать треки в странах, где Deezer не работает, отправляя запросы к каталогу через сервер Reseam в США. Используется, только когда Deezer сообщает, что недоступен в вашем регионе. Музыка и обложки всегда загружаются через ваше собственное подключение.</string>
 </resources>

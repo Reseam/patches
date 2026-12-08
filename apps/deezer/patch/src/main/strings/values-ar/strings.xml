@@ -10,10 +10,10 @@
     <string name="block_ads_description">يحظر الإعلانات الصوتية والمرئية.</string>
     <string name="hide_premium_upsells">إخفاء عروض الترقية إلى Premium</string>
     <string name="hide_premium_upsells_description">يُخفي عروض Premium ودعوات الفترة التجريبية وقسم الاشتراك.</string>
-    <string name="save_to_device">حفظ التنزيلات على الجهاز</string>
-    <string name="save_to_device_description">يحفظ المقاطع التي تم تنزيلها في مجلد تختاره، مع العنوان والفنان والألبوم وصورة الغلاف.</string>
-    <string name="stop_play_reporting">إيقاف الإبلاغ عن التشغيل</string>
-    <string name="stop_play_reporting_description">يمنع Deezer من تسجيل المقاطع التي تشغّلها، ما يمنع أيضًا تسجيل الخروج الإجباري الذي يفرضه Deezer في المناطق التي يقيّد فيها البث.</string>
+    <string name="save_to_device">الحفظ على الجهاز</string>
+    <string name="save_to_device_description">يحفظ المقاطع التي تم تنزيلها كملفات صوتية في مجلد تختاره.</string>
+    <string name="block_play_reports">حظر تقارير التشغيل</string>
+    <string name="block_play_reports_description">يمنع Deezer من تسجيل المقاطع التي تشغّلها، ما يمنع أيضًا تسجيل الخروج الإجباري الذي يفرضه Deezer في المناطق التي يقيّد فيها البث.</string>
     <string name="route_through_proxy">التشغيل حيث لا يتوفر Deezer</string>
     <string name="route_through_proxy_description">يتيح تشغيل المقاطع في البلدان التي لا يقدّم فيها Deezer خدمته، بإرسال طلبات الفهرس عبر خادم Reseam في الولايات المتحدة. لا يُستخدم إلا عندما يُبلغ Deezer بأنه غير متاح في موقعك. تُنزَّل الموسيقى وصور الأغلفة دائمًا عبر اتصالك الخاص.</string>
 </resources>

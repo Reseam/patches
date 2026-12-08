@@ -10,10 +10,10 @@
     <string name="block_ads_description">تبلیغات صوتی و نمایشی را مسدود می‌کند.</string>
     <string name="hide_premium_upsells">پنهان کردن پیشنهادهای Premium</string>
     <string name="hide_premium_upsells_description">پیشنهادهای Premium، دعوت به دورهٔ آزمایشی و بخش اشتراک را پنهان می‌کند.</string>
-    <string name="save_to_device">ذخیرهٔ بارگیری‌ها در دستگاه</string>
-    <string name="save_to_device_description">قطعه‌های بارگیری‌شده را با عنوان، هنرمند، آلبوم و تصویر جلد در پوشه‌ای که انتخاب می‌کنید ذخیره می‌کند.</string>
-    <string name="stop_play_reporting">توقف گزارش پخش</string>
-    <string name="stop_play_reporting_description">از ثبت قطعه‌هایی که پخش می‌کنید توسط Deezer جلوگیری می‌کند و جلوی خروج اجباری از حساب را هم می‌گیرد که Deezer در مناطقی که پخش را محدود می‌کند انجام می‌دهد.</string>
+    <string name="save_to_device">ذخیره در دستگاه</string>
+    <string name="save_to_device_description">قطعه‌های بارگیری‌شده را به‌صورت فایل صوتی در پوشه‌ای که انتخاب می‌کنید ذخیره می‌کند.</string>
+    <string name="block_play_reports">مسدود کردن گزارش پخش</string>
+    <string name="block_play_reports_description">نمی‌گذارد Deezer قطعه‌هایی را که پخش می‌کنید ثبت کند و جلوی خروج اجباری از حساب را هم می‌گیرد که Deezer در مناطقی که پخش را محدود می‌کند انجام می‌دهد.</string>
     <string name="route_through_proxy">پخش در جایی که Deezer در دسترس نیست</string>
     <string name="route_through_proxy_description">با ارسال درخواست‌های کاتالوگ از طریق سرور Reseam در آمریکا، پخش قطعه‌ها را در کشورهایی که Deezer در آن‌ها خدمات نمی‌دهد ممکن می‌کند. فقط وقتی به کار می‌رود که Deezer اعلام کند در محل شما در دسترس نیست. موسیقی و تصویر جلد همیشه با اتصال خود شما بارگیری می‌شود.</string>
 </resources>

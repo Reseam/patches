@@ -10,10 +10,10 @@
     <string name="block_ads_description">Sesli ve görsel reklamları engeller.</string>
     <string name="hide_premium_upsells">Premium satış tekliflerini gizle</string>
     <string name="hide_premium_upsells_description">Premium tekliflerini, deneme davetlerini ve abonelik bölümünü gizler.</string>
-    <string name="save_to_device">İndirmeleri cihaza kaydet</string>
-    <string name="save_to_device_description">İndirilen parçaları seçtiğiniz klasöre başlık, sanatçı, albüm ve kapak görseliyle kaydeder.</string>
-    <string name="stop_play_reporting">Dinleme bildirimini durdur</string>
-    <string name="stop_play_reporting_description">Deezer\'ın dinlediğiniz parçaları kaydetmesini durdurur. Bu, Deezer\'ın yayını kısıtladığı bölgelerde tetiklediği zorunlu oturum kapatmayı da önler.</string>
+    <string name="save_to_device">Cihaza kaydet</string>
+    <string name="save_to_device_description">İndirilen parçaları seçtiğiniz bir klasöre ses dosyası olarak kaydeder.</string>
+    <string name="block_play_reports">Dinleme raporlarını engelle</string>
+    <string name="block_play_reports_description">Deezer\'ın dinlediğiniz parçaları kaydetmesini engeller. Bu, Deezer\'ın yayını kısıtladığı bölgelerde tetiklediği zorunlu oturum kapatmayı da önler.</string>
     <string name="route_through_proxy">Deezer\'ın olmadığı yerde dinle</string>
     <string name="route_through_proxy_description">Deezer\'ın hizmet vermediği ülkelerde, katalog isteklerini Reseam\'in ABD\'deki sunucusu üzerinden göndererek parçaları çalmanızı sağlar. Yalnızca Deezer bulunduğunuz yerde kullanılamadığını bildirdiğinde kullanılır. Müzik ve kapak görselleri her zaman kendi bağlantınız üzerinden indirilir.</string>
 </resources>

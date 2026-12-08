@@ -10,10 +10,10 @@
     <string name="block_ads_description">Blocca gli annunci audio e grafici.</string>
     <string name="hide_premium_upsells">Nascondi le offerte di Premium</string>
     <string name="hide_premium_upsells_description">Nasconde le offerte Premium, gli inviti alla prova e la sezione dell’abbonamento.</string>
-    <string name="save_to_device">Salva i download sul dispositivo</string>
-    <string name="save_to_device_description">Salva i brani scaricati nella cartella che scegli, con titolo, artista, album e copertina.</string>
-    <string name="stop_play_reporting">Interrompi la segnalazione degli ascolti</string>
-    <string name="stop_play_reporting_description">Impedisce a Deezer di registrare i brani che ascolti ed evita anche la disconnessione forzata che Deezer attiva nelle regioni in cui limita lo streaming.</string>
+    <string name="save_to_device">Salva sul dispositivo</string>
+    <string name="save_to_device_description">Salva i brani scaricati come file audio in una cartella a tua scelta.</string>
+    <string name="block_play_reports">Blocca i report di ascolto</string>
+    <string name="block_play_reports_description">Impedisce a Deezer di registrare i brani che ascolti ed evita anche la disconnessione forzata che Deezer attiva nelle regioni in cui limita lo streaming.</string>
     <string name="route_through_proxy">Ascolta dove Deezer non è disponibile</string>
     <string name="route_through_proxy_description">Permette di ascoltare brani nei paesi in cui Deezer non offre il servizio, inviando le richieste del catalogo tramite il server di Reseam negli Stati Uniti. Si usa solo quando Deezer segnala che non è disponibile dove ti trovi. Musica e copertine si scaricano sempre con la tua connessione.</string>
 </resources>

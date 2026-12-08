@@ -10,10 +10,10 @@
     <string name="block_ads_description">屏蔽音频广告和展示广告。</string>
     <string name="hide_premium_upsells">隐藏 Premium 推销</string>
     <string name="hide_premium_upsells_description">隐藏 Premium 优惠、试用提示和订阅版块。</string>
-    <string name="save_to_device">将下载内容保存到设备</string>
-    <string name="save_to_device_description">将已下载的歌曲保存到你选择的文件夹，并附带歌名、艺人、专辑和封面。</string>
-    <string name="stop_play_reporting">停止上报播放记录</string>
-    <string name="stop_play_reporting_description">阻止 Deezer 记录你播放的歌曲，同时也能避免 Deezer 在限制串流的地区强制退出登录。</string>
+    <string name="save_to_device">保存到设备</string>
+    <string name="save_to_device_description">将已下载的歌曲作为音频文件保存到你选择的文件夹。</string>
+    <string name="block_play_reports">阻止播放上报</string>
+    <string name="block_play_reports_description">阻止 Deezer 记录你播放的歌曲，同时也能避免 Deezer 在限制串流的地区强制退出登录。</string>
     <string name="route_through_proxy">在 Deezer 未提供服务的地区播放</string>
     <string name="route_through_proxy_description">在 Deezer 未提供服务的国家/地区，通过 Reseam 位于美国的服务器发送曲库请求，让歌曲可以播放。仅在 Deezer 表示你所在地区不可用时使用。音乐和封面始终通过你自己的网络下载。</string>
 </resources>

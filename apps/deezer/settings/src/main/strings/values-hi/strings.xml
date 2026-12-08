@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="on_demand_playback">ऑन-डिमांड प्लेबैक चालू करें</string>
-    <string name="on_demand_playback_summary">कोई भी ट्रैक चुनें, आज़ादी से स्किप और सीक करें, और कतार में बदलाव करें।</string>
+    <string name="on_demand_playback_summary">कोई भी ट्रैक चुनें, आज़ादी से स्किप और सीक करें, और सूची में बदलाव करें।</string>
     <string name="allow_downloads">डाउनलोड की अनुमति दें</string>
     <string name="block_ads">विज्ञापन ब्लॉक करें</string>
     <string name="hide_premium_upsells">Premium के अपसेल छिपाएँ</string>

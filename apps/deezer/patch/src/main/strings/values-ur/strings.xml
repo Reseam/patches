@@ -10,10 +10,10 @@
     <string name="block_ads_description">آڈیو اور ڈسپلے اشتہارات بلاک کرتا ہے۔</string>
     <string name="hide_premium_upsells">Premium کی پیشکشیں چھپائیں</string>
     <string name="hide_premium_upsells_description">Premium آفرز، ٹرائل کی دعوتیں اور سبسکرپشن والا حصہ چھپاتا ہے۔</string>
-    <string name="save_to_device">ڈاؤن لوڈز آلے میں محفوظ کریں</string>
-    <string name="save_to_device_description">ڈاؤن لوڈ کیے گئے ٹریکس کو ان کے عنوان، آرٹسٹ، البم اور کور آرٹ کے ساتھ آپ کے منتخب فولڈر میں محفوظ کرتا ہے۔</string>
-    <string name="stop_play_reporting">پلے رپورٹنگ روکیں</string>
-    <string name="stop_play_reporting_description">Deezer کو آپ کے چلائے گئے ٹریکس ریکارڈ کرنے سے روکتا ہے، جس سے اس زبردستی سائن آؤٹ سے بھی بچاؤ ہوتا ہے جو Deezer ان علاقوں میں کرتا ہے جہاں وہ اسٹریمنگ محدود کرتا ہے۔</string>
+    <string name="save_to_device">آلے میں محفوظ کریں</string>
+    <string name="save_to_device_description">ڈاؤن لوڈ کیے گئے ٹریکس کو آپ کے چنے ہوئے فولڈر میں آڈیو فائلوں کے طور پر محفوظ کرتا ہے۔</string>
+    <string name="block_play_reports">پلے رپورٹس بلاک کریں</string>
+    <string name="block_play_reports_description">Deezer کو آپ کے چلائے گئے ٹریکس ریکارڈ کرنے سے روکتا ہے، جس سے اس زبردستی سائن آؤٹ سے بھی بچاؤ ہوتا ہے جو Deezer ان علاقوں میں کرتا ہے جہاں وہ اسٹریمنگ محدود کرتا ہے۔</string>
     <string name="route_through_proxy">جہاں Deezer دستیاب نہیں وہاں چلائیں</string>
     <string name="route_through_proxy_description">ان ممالک میں ٹریکس چلانے دیتا ہے جہاں Deezer اپنی سروس نہیں دیتا، اس کی کیٹلاگ درخواستیں امریکہ میں Reseam کے سرور کے ذریعے بھیج کر۔ صرف تب استعمال ہوتا ہے جب Deezer بتائے کہ وہ آپ کی جگہ پر دستیاب نہیں ہے۔ موسیقی اور کور آرٹ ہمیشہ آپ کے اپنے کنکشن سے ڈاؤن لوڈ ہوتے ہیں۔</string>
 </resources>

@@ -10,10 +10,10 @@
     <string name="block_ads_description">Chặn quảng cáo âm thanh và quảng cáo hình ảnh.</string>
     <string name="hide_premium_upsells">Ẩn lời mời nâng cấp Premium</string>
     <string name="hide_premium_upsells_description">Ẩn các ưu đãi Premium, lời mời dùng thử và mục gói đăng ký.</string>
-    <string name="save_to_device">Lưu nội dung tải xuống vào thiết bị</string>
-    <string name="save_to_device_description">Lưu các bài đã tải xuống vào thư mục bạn chọn, kèm tên bài, nghệ sĩ, album và ảnh bìa.</string>
-    <string name="stop_play_reporting">Dừng báo cáo lượt phát</string>
-    <string name="stop_play_reporting_description">Ngăn Deezer ghi lại các bài bạn nghe, đồng thời tránh việc Deezer buộc đăng xuất ở những khu vực mà ứng dụng hạn chế phát trực tuyến.</string>
+    <string name="save_to_device">Lưu vào thiết bị</string>
+    <string name="save_to_device_description">Lưu các bài đã tải xuống dưới dạng tệp âm thanh trong thư mục bạn chọn.</string>
+    <string name="block_play_reports">Chặn báo cáo lượt phát</string>
+    <string name="block_play_reports_description">Ngăn Deezer ghi lại các bài bạn phát, đồng thời tránh việc Deezer buộc đăng xuất ở những khu vực mà ứng dụng hạn chế phát trực tuyến.</string>
     <string name="route_through_proxy">Phát ở nơi không có Deezer</string>
     <string name="route_through_proxy_description">Cho phép phát nhạc ở những quốc gia Deezer không cung cấp dịch vụ bằng cách gửi các yêu cầu danh mục qua máy chủ của Reseam tại Mỹ. Chỉ dùng khi Deezer báo rằng dịch vụ không khả dụng ở nơi bạn ở. Nhạc và ảnh bìa luôn được tải qua kết nối của chính bạn.</string>
 </resources>

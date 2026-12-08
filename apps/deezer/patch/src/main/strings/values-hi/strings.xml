@@ -3,17 +3,17 @@
     <string name="settings_entry">Reseam सेटिंग का विकल्प</string>
     <string name="settings_entry_description">Deezer की सेटिंग में Reseam सेटिंग जोड़ता है।</string>
     <string name="on_demand_playback">ऑन-डिमांड प्लेबैक चालू करें</string>
-    <string name="on_demand_playback_description">कोई भी ट्रैक कभी भी चलाएं, बिना सीमा के स्किप और सीक करें, और कतार में बदलाव करें।</string>
+    <string name="on_demand_playback_description">कोई भी ट्रैक कभी भी चलाएं, बिना सीमा के स्किप और सीक करें, और सूची में बदलाव करें।</string>
     <string name="allow_downloads">डाउनलोड की अनुमति दें</string>
     <string name="allow_downloads_description">Deezer के अपने डाउनलोड चालू करता है, ताकि कनेक्शन के बिना भी आपका संगीत चलता रहे।</string>
     <string name="block_ads">विज्ञापन ब्लॉक करें</string>
     <string name="block_ads_description">ऑडियो और डिस्प्ले विज्ञापन ब्लॉक करता है।</string>
     <string name="hide_premium_upsells">Premium के अपसेल छिपाएँ</string>
     <string name="hide_premium_upsells_description">Premium ऑफ़र, ट्रायल के संकेत और सदस्यता वाला सेक्शन छिपाता है।</string>
-    <string name="save_to_device">डाउनलोड डिवाइस में सेव करें</string>
-    <string name="save_to_device_description">डाउनलोड किए गए ट्रैक आपके चुने फ़ोल्डर में उनके टाइटल, कलाकार, एल्बम और कवर आर्ट के साथ सेव करता है।</string>
-    <string name="stop_play_reporting">प्ले रिपोर्टिंग बंद करें</string>
-    <string name="stop_play_reporting_description">Deezer को आपके चलाए गए ट्रैक दर्ज करने से रोकता है, जिससे उन क्षेत्रों में ज़बरदस्ती साइन-आउट भी नहीं होता जहां Deezer स्ट्रीमिंग सीमित करता है।</string>
+    <string name="save_to_device">डिवाइस में सेव करें</string>
+    <string name="save_to_device_description">डाउनलोड किए गए ट्रैक आपके चुने फ़ोल्डर में ऑडियो फ़ाइल के रूप में सेव करता है।</string>
+    <string name="block_play_reports">प्ले रिपोर्ट ब्लॉक करें</string>
+    <string name="block_play_reports_description">Deezer को आपके चलाए गए ट्रैक दर्ज करने से रोकता है, जिससे उन क्षेत्रों में ज़बरदस्ती साइन-आउट भी नहीं होता जहां Deezer स्ट्रीमिंग सीमित करता है।</string>
     <string name="route_through_proxy">जहां Deezer उपलब्ध नहीं, वहां चलाएं</string>
     <string name="route_through_proxy_description">उन देशों में ट्रैक चलाने देता है जहां Deezer अपनी सेवा नहीं देता, इसके कैटलॉग अनुरोध अमेरिका में Reseam के सर्वर से भेजकर। सिर्फ़ तब इस्तेमाल होता है जब Deezer बताए कि वह आपकी जगह पर उपलब्ध नहीं है। संगीत और कवर हमेशा आपके अपने कनेक्शन से डाउनलोड होते हैं।</string>
 </resources>

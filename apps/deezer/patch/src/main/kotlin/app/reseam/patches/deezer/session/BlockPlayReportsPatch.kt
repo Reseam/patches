@@ -9,8 +9,8 @@ import app.reseam.patch.patch
 import app.reseam.patches.deezer.DeezerPatchStrings
 import app.reseam.patches.deezer.core.DEEZER
 
-val stopPlayReporting = patch(DeezerPatchStrings.stopPlayReporting) {
-    description(DeezerPatchStrings.stopPlayReportingDescription)
+val blockPlayReports = patch(DeezerPatchStrings.blockPlayReports) {
+    description(DeezerPatchStrings.blockPlayReportsDescription)
     compatibleWith(DEEZER)
 
     execute {
