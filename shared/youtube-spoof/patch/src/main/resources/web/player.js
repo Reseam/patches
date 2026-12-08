@@ -64,16 +64,13 @@ const player = (() => {
         worker.onmessageerror = () => fail(new Error("Player solver returned an unreadable message"));
     };
 
-    const fetchText = async url => {
-        return network.read(url);
-    };
-
     /** Loads the player the web client currently serves; returns its signature timestamp. */
     const load = async () => {
-        const id = (await fetchText(`${ORIGIN}/iframe_api`)).match(/player\\?\/([0-9a-fA-F]{8})\\?\//)?.[1];
+        const id = (await network.read(`${ORIGIN}/iframe_api`)).match(/player\\?\/([0-9a-fA-F]{8})\\?\//)?.[1];
         if (!id) throw new Error("No player ID in iframe_api");
         if (current?.id === id) return current.signatureTimestamp;
-        const code = await fetchText(`${ORIGIN}/s/player/${id}/player_ias.vflset/en_US/base.js`);
+        // Each player version has its own URL, served cacheable for a year.
+        const code = await network.read(`${ORIGIN}/s/player/${id}/player_ias.vflset/en_US/base.js`, { cache: "default" });
         const signatureTimestamp = Number(code.match(/(?:signatureTimestamp|sts)\s*:\s*(\d{5})/)?.[1]);
         if (!signatureTimestamp) throw new Error(`No signature timestamp in player ${id}`);
         const output = await solve({ type: "player", player: code, requests: [], output_preprocessed: true });

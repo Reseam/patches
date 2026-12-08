@@ -4,7 +4,7 @@ const network = {
         const controller = new AbortController();
         const timer = setTimeout(() => controller.abort(), 10_000);
         try {
-            const response = await fetch(url, { ...options, signal: controller.signal, cache: "no-store" });
+            const response = await fetch(url, { cache: "no-store", ...options, signal: controller.signal });
             if (!response.ok) throw new Error(`Web request returned HTTP ${response.status}`);
             return await response[as]();
         } finally {
