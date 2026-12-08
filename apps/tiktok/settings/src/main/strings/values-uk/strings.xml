@@ -120,6 +120,8 @@
     <string name="hide_comment_animations_summary">Зупиняє ефекти, які запускають деякі слова в коментарях.</string>
     <string name="hide_comment_suggestions">Приховати підказки в коментарях</string>
     <string name="hide_comment_suggestions_summary">Приховує підказки наліпок і емодзі, коли ви пишете коментар.</string>
+    <string name="always_translate_comments">Завжди перекладати коментарі</string>
+    <string name="always_translate_comments_summary">І відповіді теж. Утримуйте коментар і торкніться «Показати оригінал».</string>
     <string name="hide_search_suggestions">Приховати підказки пошуку</string>
     <string name="hide_search_suggestions_summary">Приховує «Вам може сподобатися» на сторінці пошуку.</string>
     <string name="disable_search_autoplay">Вимкнути автовідтворення в пошуку</string>

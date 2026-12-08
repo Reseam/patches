@@ -120,6 +120,8 @@
     <string name="hide_comment_animations_summary">阻止评论中某些词语触发的特效。</string>
     <string name="hide_comment_suggestions">隐藏评论建议</string>
     <string name="hide_comment_suggestions_summary">输入评论时隐藏贴纸和表情建议。</string>
+    <string name="always_translate_comments">始终翻译评论</string>
+    <string name="always_translate_comments_summary">回复也会翻译。长按评论并点按「查看原文」即可阅读原文。</string>
     <string name="hide_search_suggestions">隐藏搜索建议</string>
     <string name="hide_search_suggestions_summary">隐藏搜索页面上的“猜你喜欢”。</string>
     <string name="disable_search_autoplay">停用搜索自动播放</string>

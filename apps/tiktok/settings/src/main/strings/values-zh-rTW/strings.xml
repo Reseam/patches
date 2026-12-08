@@ -120,6 +120,8 @@
     <string name="hide_comment_animations_summary">阻止留言中某些字詞觸發的特效。</string>
     <string name="hide_comment_suggestions">隱藏留言建議</string>
     <string name="hide_comment_suggestions_summary">輸入留言時隱藏貼圖和表情符號建議。</string>
+    <string name="always_translate_comments">一律翻譯留言</string>
+    <string name="always_translate_comments_summary">回覆也會翻譯。長按留言並點按「查看原文」即可閱讀原文。</string>
     <string name="hide_search_suggestions">隱藏搜尋建議</string>
     <string name="hide_search_suggestions_summary">隱藏搜尋頁面上的「你可能會喜歡」。</string>
     <string name="disable_search_autoplay">停用搜尋自動播放</string>

@@ -6,6 +6,8 @@
     <string name="disable_forced_login_description">Memungkinkan menonton tanpa akun di wilayah tempat TikTok mewajibkan masuk.</string>
     <string name="disable_permission_nags">Nonaktifkan permintaan izin berulang</string>
     <string name="disable_permission_nags_description">Mencegah TikTok meminta izin yang kamu pilih, seperti kontak, lokasi, atau notifikasi.</string>
+    <string name="always_translate_comments">Selalu terjemahkan komentar</string>
+    <string name="always_translate_comments_description">Menerjemahkan komentar dan balasan dalam bahasa lain secara otomatis.</string>
     <string name="hide_ads">Sembunyikan iklan</string>
     <string name="hide_ads_description">Menyembunyikan iklan, postingan yang dipromosikan, dan iklan layar penuh saat aplikasi dibuka.</string>
     <string name="flag_overrides">Penggantian feature flag</string>

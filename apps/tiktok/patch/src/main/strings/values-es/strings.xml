@@ -6,6 +6,8 @@
     <string name="disable_forced_login_description">Te permite ver sin cuenta donde TikTok exige iniciar sesión.</string>
     <string name="disable_permission_nags">Desactivar solicitudes de permisos</string>
     <string name="disable_permission_nags_description">Evita que TikTok pida los permisos que elijas, como contactos, ubicación o notificaciones.</string>
+    <string name="always_translate_comments">Traducir siempre los comentarios</string>
+    <string name="always_translate_comments_description">Traduce automáticamente los comentarios y respuestas en otros idiomas.</string>
     <string name="hide_ads">Ocultar anuncios</string>
     <string name="hide_ads_description">Oculta los anuncios, las publicaciones promocionadas y el anuncio a pantalla completa al abrir la app.</string>
     <string name="flag_overrides">Cambiar indicadores de funciones</string>

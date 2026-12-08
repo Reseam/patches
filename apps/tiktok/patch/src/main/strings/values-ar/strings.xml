@@ -6,6 +6,8 @@
     <string name="disable_forced_login_description">يتيح لك المشاهدة بدون حساب حيث يفرض TikTok تسجيل الدخول.</string>
     <string name="disable_permission_nags">تعطيل إزعاج الأذونات</string>
     <string name="disable_permission_nags_description">يمنع TikTok من طلب الأذونات التي تختارها، مثل جهات الاتصال أو الموقع أو الإشعارات.</string>
+    <string name="always_translate_comments">ترجمة التعليقات دائمًا</string>
+    <string name="always_translate_comments_description">يترجم التعليقات والردود المكتوبة بلغات أخرى تلقائيًا.</string>
     <string name="hide_ads">إخفاء الإعلانات</string>
     <string name="hide_ads_description">يُخفي الإعلانات والمنشورات المروَّجة والإعلان بملء الشاشة عند بدء التشغيل.</string>
     <string name="flag_overrides">تجاوزات علامات الميزات</string>
