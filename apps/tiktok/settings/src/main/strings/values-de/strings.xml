@@ -5,6 +5,7 @@
     <string name="section_feed_filters">Feed-Filter</string>
     <string name="section_downloads">Downloads</string>
     <string name="section_privacy">Datenschutz</string>
+    <string name="section_permission_requests">Berechtigungsanfragen</string>
     <string name="section_overlay">Overlay</string>
     <string name="section_comments">Kommentare</string>
     <string name="section_app">App</string>
@@ -76,6 +77,16 @@
     <string name="hide_typing_indicator_summary">Andere sehen nicht, dass du tippst.</string>
     <string name="disable_search_history">Suchverlauf deaktivieren</string>
     <string name="disable_search_history_summary">Speichert Suchen nicht mehr auf diesem Handy. TikToks Server sehen sie weiterhin.</string>
+    <string name="stop_notification_requests">Nicht mehr nach Benachrichtigungen fragen</string>
+    <string name="stop_contacts_requests">Nicht mehr nach Kontakten fragen</string>
+    <string name="stop_location_requests">Nicht mehr nach dem Standort fragen</string>
+    <string name="stop_media_requests">Nicht mehr nach Fotos und Videos fragen</string>
+    <string name="stop_media_requests_summary">Auch Musik und andere Dateien. Hochladen aus der Galerie braucht sie.</string>
+    <string name="stop_nearby_devices_requests">Nicht mehr nach Geräten in der Nähe fragen</string>
+    <string name="stop_camera_requests">Nicht mehr nach der Kamera fragen</string>
+    <string name="stop_camera_requests_summary">Videoaufnahmen brauchen sie.</string>
+    <string name="stop_microphone_requests">Nicht mehr nach dem Mikrofon fragen</string>
+    <string name="stop_microphone_requests_summary">Videoaufnahmen und LIVE brauchen es.</string>
     <string name="spoof_sim">SIM-Land vortäuschen</string>
     <string name="spoof_sim_summary">Meldet einen Mobilfunkanbieter aus einem anderen Land, wenn TikTok in deinem gesperrt ist. Braucht ein VPN in diesem Land.</string>
     <string name="spoof_sim_country">Land</string>

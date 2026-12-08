@@ -5,6 +5,7 @@
     <string name="section_feed_filters">Bộ lọc bảng feed</string>
     <string name="section_downloads">Tải xuống</string>
     <string name="section_privacy">Quyền riêng tư</string>
+    <string name="section_permission_requests">Yêu cầu quyền</string>
     <string name="section_overlay">Lớp phủ</string>
     <string name="section_comments">Bình luận</string>
     <string name="section_app">Ứng dụng</string>
@@ -76,6 +77,16 @@
     <string name="hide_typing_indicator_summary">Người khác không thấy bạn đang nhập.</string>
     <string name="disable_search_history">Tắt lịch sử tìm kiếm</string>
     <string name="disable_search_history_summary">Ngừng lưu tìm kiếm trên điện thoại này. Máy chủ của TikTok vẫn thấy chúng.</string>
+    <string name="stop_notification_requests">Ngừng xin quyền thông báo</string>
+    <string name="stop_contacts_requests">Ngừng xin quyền danh bạ</string>
+    <string name="stop_location_requests">Ngừng xin quyền vị trí</string>
+    <string name="stop_media_requests">Ngừng xin quyền ảnh và video</string>
+    <string name="stop_media_requests_summary">Cả nhạc và tệp khác. Tải lên từ thư viện cần quyền này.</string>
+    <string name="stop_nearby_devices_requests">Ngừng xin quyền thiết bị ở gần</string>
+    <string name="stop_camera_requests">Ngừng xin quyền máy ảnh</string>
+    <string name="stop_camera_requests_summary">Quay video cần quyền này.</string>
+    <string name="stop_microphone_requests">Ngừng xin quyền micrô</string>
+    <string name="stop_microphone_requests_summary">Quay video và LIVE cần quyền này.</string>
     <string name="spoof_sim">Giả mạo quốc gia của SIM</string>
     <string name="spoof_sim_summary">Báo cáo nhà mạng của quốc gia khác khi TikTok bị chặn ở nơi bạn sống. Cần VPN ở quốc gia đó.</string>
     <string name="spoof_sim_country">Quốc gia</string>

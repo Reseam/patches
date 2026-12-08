@@ -4,6 +4,8 @@
     <string name="fix_login_description">Вхід через Google і Facebook працює.</string>
     <string name="disable_forced_login">Вимкнути обов\'язковий вхід</string>
     <string name="disable_forced_login_description">Дає змогу дивитися без облікового запису там, де TikTok вимагає входу.</string>
+    <string name="disable_permission_nags">Вимкнути настирливі запити дозволів</string>
+    <string name="disable_permission_nags_description">TikTok перестає запитувати вибрані дозволи, наприклад контакти, місцезнаходження чи сповіщення.</string>
     <string name="hide_ads">Приховати рекламу</string>
     <string name="hide_ads_description">Приховує рекламу, рекламні дописи й повноекранну рекламу під час запуску.</string>
     <string name="flag_overrides">Перевизначення прапорців функцій</string>
