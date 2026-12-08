@@ -5,6 +5,7 @@
     <string name="section_feed_filters">فیڈ فلٹرز</string>
     <string name="section_downloads">ڈاؤن لوڈز</string>
     <string name="section_privacy">رازداری</string>
+    <string name="section_permission_requests">اجازت کی درخواستیں</string>
     <string name="section_overlay">اوورلے</string>
     <string name="section_comments">تبصرے</string>
     <string name="section_app">ایپ</string>
@@ -76,6 +77,16 @@
     <string name="hide_typing_indicator_summary">دوسروں کو نظر نہیں آتا کہ آپ ٹائپ کر رہے ہیں۔</string>
     <string name="disable_search_history">تلاش کی ہسٹری غیر فعال کریں</string>
     <string name="disable_search_history_summary">اس فون پر تلاشیں محفوظ کرنا بند کرتا ہے۔ TikTok کے سرورز انہیں پھر بھی دیکھتے ہیں۔</string>
+    <string name="stop_notification_requests">اطلاعات کی اجازت مانگنا بند کریں</string>
+    <string name="stop_contacts_requests">رابطوں کی اجازت مانگنا بند کریں</string>
+    <string name="stop_location_requests">مقام کی اجازت مانگنا بند کریں</string>
+    <string name="stop_media_requests">تصاویر اور ویڈیوز کی اجازت مانگنا بند کریں</string>
+    <string name="stop_media_requests_summary">موسیقی اور دوسری فائلیں بھی۔ گیلری سے اپ لوڈ کرنے کے لیے یہ ضروری ہے۔</string>
+    <string name="stop_nearby_devices_requests">قریبی آلات کی اجازت مانگنا بند کریں</string>
+    <string name="stop_camera_requests">کیمرے کی اجازت مانگنا بند کریں</string>
+    <string name="stop_camera_requests_summary">ویڈیو ریکارڈ کرنے کے لیے یہ ضروری ہے۔</string>
+    <string name="stop_microphone_requests">مائیکروفون کی اجازت مانگنا بند کریں</string>
+    <string name="stop_microphone_requests_summary">ویڈیو ریکارڈ کرنے اور LIVE کے لیے یہ ضروری ہے۔</string>
     <string name="spoof_sim">SIM کا ملک جعلی ظاہر کریں</string>
     <string name="spoof_sim_summary">جب آپ کے ملک میں TikTok بلاک ہو تو کسی دوسرے ملک کا کیریئر ظاہر کرتا ہے۔ اس ملک کا VPN درکار ہے۔</string>
     <string name="spoof_sim_country">ملک</string>

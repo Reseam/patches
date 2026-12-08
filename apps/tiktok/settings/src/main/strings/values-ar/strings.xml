@@ -5,6 +5,7 @@
     <string name="section_feed_filters">عوامل تصفية الخلاصة</string>
     <string name="section_downloads">التنزيلات</string>
     <string name="section_privacy">الخصوصية</string>
+    <string name="section_permission_requests">طلبات الأذونات</string>
     <string name="section_overlay">الطبقة العلوية</string>
     <string name="section_comments">التعليقات</string>
     <string name="section_app">التطبيق</string>
@@ -76,6 +77,16 @@
     <string name="hide_typing_indicator_summary">لا يرى الآخرون أنك تكتب.</string>
     <string name="disable_search_history">تعطيل سجل البحث</string>
     <string name="disable_search_history_summary">يوقف حفظ عمليات البحث على هذا الهاتف. تظل خوادم TikTok تراها.</string>
+    <string name="stop_notification_requests">التوقف عن طلب الإشعارات</string>
+    <string name="stop_contacts_requests">التوقف عن طلب جهات الاتصال</string>
+    <string name="stop_location_requests">التوقف عن طلب الموقع</string>
+    <string name="stop_media_requests">التوقف عن طلب الصور والفيديوهات</string>
+    <string name="stop_media_requests_summary">والموسيقى والملفات الأخرى أيضًا. الرفع من المعرض يحتاجه.</string>
+    <string name="stop_nearby_devices_requests">التوقف عن طلب الأجهزة القريبة</string>
+    <string name="stop_camera_requests">التوقف عن طلب الكاميرا</string>
+    <string name="stop_camera_requests_summary">تسجيل الفيديوهات يحتاجه.</string>
+    <string name="stop_microphone_requests">التوقف عن طلب الميكروفون</string>
+    <string name="stop_microphone_requests_summary">تسجيل الفيديوهات وLIVE يحتاجانه.</string>
     <string name="spoof_sim">انتحال بلد شريحة SIM</string>
     <string name="spoof_sim_summary">يُبلغ عن مشغّل شبكة من بلد آخر عندما يكون TikTok محظورًا في بلدك. يتطلب VPN في ذلك البلد.</string>
     <string name="spoof_sim_country">البلد</string>

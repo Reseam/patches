@@ -5,6 +5,7 @@
     <string name="section_feed_filters">フィードのフィルター</string>
     <string name="section_downloads">ダウンロード</string>
     <string name="section_privacy">プライバシー</string>
+    <string name="section_permission_requests">権限リクエスト</string>
     <string name="section_overlay">オーバーレイ</string>
     <string name="section_comments">コメント</string>
     <string name="section_app">アプリ</string>
@@ -76,6 +77,16 @@
     <string name="hide_typing_indicator_summary">入力中であることが他の人に見えません。</string>
     <string name="disable_search_history">検索履歴を無効にする</string>
     <string name="disable_search_history_summary">このスマートフォンへの検索の保存を止めます。TikTok のサーバーには引き続き送られます。</string>
+    <string name="stop_notification_requests">通知の許可を求めない</string>
+    <string name="stop_contacts_requests">連絡先の許可を求めない</string>
+    <string name="stop_location_requests">位置情報の許可を求めない</string>
+    <string name="stop_media_requests">写真と動画の許可を求めない</string>
+    <string name="stop_media_requests_summary">音楽やその他のファイルも含みます。ギャラリーからのアップロードに必要です。</string>
+    <string name="stop_nearby_devices_requests">付近のデバイスの許可を求めない</string>
+    <string name="stop_camera_requests">カメラの許可を求めない</string>
+    <string name="stop_camera_requests_summary">動画の撮影に必要です。</string>
+    <string name="stop_microphone_requests">マイクの許可を求めない</string>
+    <string name="stop_microphone_requests_summary">動画の撮影とLIVEに必要です。</string>
     <string name="spoof_sim">SIM の国を偽装</string>
     <string name="spoof_sim_summary">あなたの国で TikTok がブロックされている場合に、別の国の通信事業者を申告します。その国の VPN が必要です。</string>
     <string name="spoof_sim_country">国</string>

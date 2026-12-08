@@ -5,6 +5,7 @@
     <string name="section_feed_filters">ตัวกรองฟีด</string>
     <string name="section_downloads">ดาวน์โหลด</string>
     <string name="section_privacy">ความเป็นส่วนตัว</string>
+    <string name="section_permission_requests">คำขอสิทธิ์</string>
     <string name="section_overlay">โอเวอร์เลย์</string>
     <string name="section_comments">ความคิดเห็น</string>
     <string name="section_app">แอป</string>
@@ -76,6 +77,16 @@
     <string name="hide_typing_indicator_summary">ผู้อื่นจะไม่เห็นว่าคุณกำลังพิมพ์</string>
     <string name="disable_search_history">ปิดประวัติการค้นหา</string>
     <string name="disable_search_history_summary">หยุดบันทึกการค้นหาบนโทรศัพท์เครื่องนี้ เซิร์ฟเวอร์ของ TikTok ยังคงเห็นการค้นหา</string>
+    <string name="stop_notification_requests">เลิกขอสิทธิ์การแจ้งเตือน</string>
+    <string name="stop_contacts_requests">เลิกขอสิทธิ์รายชื่อติดต่อ</string>
+    <string name="stop_location_requests">เลิกขอสิทธิ์ตำแหน่ง</string>
+    <string name="stop_media_requests">เลิกขอสิทธิ์รูปภาพและวิดีโอ</string>
+    <string name="stop_media_requests_summary">รวมถึงเพลงและไฟล์อื่นๆ การอัปโหลดจากแกลเลอรีต้องใช้สิทธิ์นี้</string>
+    <string name="stop_nearby_devices_requests">เลิกขอสิทธิ์อุปกรณ์ใกล้เคียง</string>
+    <string name="stop_camera_requests">เลิกขอสิทธิ์กล้อง</string>
+    <string name="stop_camera_requests_summary">การอัดวิดีโอต้องใช้สิทธิ์นี้</string>
+    <string name="stop_microphone_requests">เลิกขอสิทธิ์ไมโครโฟน</string>
+    <string name="stop_microphone_requests_summary">การอัดวิดีโอและ LIVE ต้องใช้สิทธิ์นี้</string>
     <string name="spoof_sim">ปลอมประเทศของซิม</string>
     <string name="spoof_sim_summary">รายงานผู้ให้บริการจากประเทศอื่นเมื่อ TikTok ถูกบล็อกในประเทศของคุณ ต้องใช้ VPN ในประเทศนั้น</string>
     <string name="spoof_sim_country">ประเทศ</string>

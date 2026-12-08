@@ -5,6 +5,7 @@
     <string name="section_feed_filters">推荐流过滤</string>
     <string name="section_downloads">下载</string>
     <string name="section_privacy">隐私</string>
+    <string name="section_permission_requests">权限请求</string>
     <string name="section_overlay">叠加层</string>
     <string name="section_comments">评论</string>
     <string name="section_app">应用</string>
@@ -76,6 +77,16 @@
     <string name="hide_typing_indicator_summary">他人看不到你正在输入。</string>
     <string name="disable_search_history">停用搜索记录</string>
     <string name="disable_search_history_summary">不再在这部手机上保存搜索记录。TikTok 的服务器仍能看到你的搜索。</string>
+    <string name="stop_notification_requests">不再请求通知权限</string>
+    <string name="stop_contacts_requests">不再请求通讯录权限</string>
+    <string name="stop_location_requests">不再请求位置权限</string>
+    <string name="stop_media_requests">不再请求照片和视频权限</string>
+    <string name="stop_media_requests_summary">也包括音乐和其他文件。从相册上传需要此权限。</string>
+    <string name="stop_nearby_devices_requests">不再请求附近设备权限</string>
+    <string name="stop_camera_requests">不再请求相机权限</string>
+    <string name="stop_camera_requests_summary">录制视频需要此权限。</string>
+    <string name="stop_microphone_requests">不再请求麦克风权限</string>
+    <string name="stop_microphone_requests_summary">录制视频和直播需要此权限。</string>
     <string name="spoof_sim">伪装 SIM 卡国家/地区</string>
     <string name="spoof_sim_summary">报告一个其他国家/地区的运营商，适用于 TikTok 在你所在地区被封锁的情况。需要使用该国家/地区的 VPN。</string>
     <string name="spoof_sim_country">国家/地区</string>

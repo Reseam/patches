@@ -5,6 +5,7 @@
     <string name="section_feed_filters">فیلترهای فید</string>
     <string name="section_downloads">بارگیری‌ها</string>
     <string name="section_privacy">حریم خصوصی</string>
+    <string name="section_permission_requests">درخواست‌های مجوز</string>
     <string name="section_overlay">روکش</string>
     <string name="section_comments">نظرها</string>
     <string name="section_app">برنامه</string>
@@ -76,6 +77,16 @@
     <string name="hide_typing_indicator_summary">دیگران نمی‌بینند که در حال تایپ هستید.</string>
     <string name="disable_search_history">غیرفعال کردن سابقهٔ جستجو</string>
     <string name="disable_search_history_summary">جستجوها را روی این تلفن ذخیره نمی‌کند. سرورهای TikTok همچنان آن‌ها را می‌بینند.</string>
+    <string name="stop_notification_requests">توقف درخواست اعلان‌ها</string>
+    <string name="stop_contacts_requests">توقف درخواست مخاطبین</string>
+    <string name="stop_location_requests">توقف درخواست مکان</string>
+    <string name="stop_media_requests">توقف درخواست عکس‌ها و ویدیوها</string>
+    <string name="stop_media_requests_summary">همچنین موسیقی و فایل‌های دیگر. بارگذاری از گالری به آن نیاز دارد.</string>
+    <string name="stop_nearby_devices_requests">توقف درخواست دستگاه‌های نزدیک</string>
+    <string name="stop_camera_requests">توقف درخواست دوربین</string>
+    <string name="stop_camera_requests_summary">ضبط ویدیو به آن نیاز دارد.</string>
+    <string name="stop_microphone_requests">توقف درخواست میکروفون</string>
+    <string name="stop_microphone_requests_summary">ضبط ویدیو و LIVE به آن نیاز دارند.</string>
     <string name="spoof_sim">جعل کشور سیم‌کارت</string>
     <string name="spoof_sim_summary">وقتی TikTok در کشور شما مسدود است، اپراتوری از کشور دیگر را اعلام می‌کند. به VPN در همان کشور نیاز دارد.</string>
     <string name="spoof_sim_country">کشور</string>

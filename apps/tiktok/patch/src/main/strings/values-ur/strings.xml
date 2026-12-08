@@ -4,6 +4,8 @@
     <string name="fix_login_description">Google اور Facebook کے ساتھ سائن ان کو کام کرنے کے قابل بناتا ہے۔</string>
     <string name="disable_forced_login">لازمی لاگ ان بند کریں</string>
     <string name="disable_forced_login_description">جہاں TikTok سائن ان لازمی کرتا ہے وہاں اکاؤنٹ کے بغیر دیکھنے دیتا ہے۔</string>
+    <string name="disable_permission_nags">اجازت کی بار بار درخواستیں بند کریں</string>
+    <string name="disable_permission_nags_description">TikTok کو آپ کی چنی ہوئی اجازتیں مانگنے سے روکتا ہے، جیسے رابطے، مقام یا اطلاعات۔</string>
     <string name="hide_ads">اشتہارات چھپائیں</string>
     <string name="hide_ads_description">اشتہارات، پروموٹڈ پوسٹس اور شروع میں آنے والا فل اسکرین اشتہار چھپاتا ہے۔</string>
     <string name="flag_overrides">فیچر فلیگ اوور رائیڈز</string>

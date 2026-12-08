@@ -5,6 +5,7 @@
     <string name="section_feed_filters">Filtres du fil</string>
     <string name="section_downloads">Téléchargements</string>
     <string name="section_privacy">Confidentialité</string>
+    <string name="section_permission_requests">Demandes d\'autorisations</string>
     <string name="section_overlay">Superposition</string>
     <string name="section_comments">Commentaires</string>
     <string name="section_app">Application</string>
@@ -76,6 +77,16 @@
     <string name="hide_typing_indicator_summary">Les autres ne voient pas que vous écrivez.</string>
     <string name="disable_search_history">Désactiver l’historique de recherche</string>
     <string name="disable_search_history_summary">N’enregistre plus les recherches sur ce téléphone. Les serveurs de TikTok les voient toujours.</string>
+    <string name="stop_notification_requests">Ne plus demander les notifications</string>
+    <string name="stop_contacts_requests">Ne plus demander les contacts</string>
+    <string name="stop_location_requests">Ne plus demander la position</string>
+    <string name="stop_media_requests">Ne plus demander les photos et vidéos</string>
+    <string name="stop_media_requests_summary">Aussi la musique et les autres fichiers. L\'importation depuis la galerie en a besoin.</string>
+    <string name="stop_nearby_devices_requests">Ne plus demander les appareils à proximité</string>
+    <string name="stop_camera_requests">Ne plus demander la caméra</string>
+    <string name="stop_camera_requests_summary">L\'enregistrement de vidéos en a besoin.</string>
+    <string name="stop_microphone_requests">Ne plus demander le micro</string>
+    <string name="stop_microphone_requests_summary">L\'enregistrement de vidéos et les LIVE en ont besoin.</string>
     <string name="spoof_sim">Simuler le pays de la SIM</string>
     <string name="spoof_sim_summary">Déclare un opérateur d’un autre pays quand TikTok est bloqué dans le vôtre. Nécessite un VPN dans ce pays.</string>
     <string name="spoof_sim_country">Pays</string>

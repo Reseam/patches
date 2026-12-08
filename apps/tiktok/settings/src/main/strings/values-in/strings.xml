@@ -5,6 +5,7 @@
     <string name="section_feed_filters">Filter feed</string>
     <string name="section_downloads">Download</string>
     <string name="section_privacy">Privasi</string>
+    <string name="section_permission_requests">Permintaan izin</string>
     <string name="section_overlay">Overlay</string>
     <string name="section_comments">Komentar</string>
     <string name="section_app">Aplikasi</string>
@@ -76,6 +77,16 @@
     <string name="hide_typing_indicator_summary">Orang lain tidak melihat bahwa Anda sedang mengetik.</string>
     <string name="disable_search_history">Nonaktifkan riwayat pencarian</string>
     <string name="disable_search_history_summary">Berhenti menyimpan pencarian di ponsel ini. Server TikTok tetap melihatnya.</string>
+    <string name="stop_notification_requests">Berhenti meminta notifikasi</string>
+    <string name="stop_contacts_requests">Berhenti meminta kontak</string>
+    <string name="stop_location_requests">Berhenti meminta lokasi</string>
+    <string name="stop_media_requests">Berhenti meminta foto dan video</string>
+    <string name="stop_media_requests_summary">Juga musik dan file lain. Mengunggah dari galeri memerlukannya.</string>
+    <string name="stop_nearby_devices_requests">Berhenti meminta perangkat di sekitar</string>
+    <string name="stop_camera_requests">Berhenti meminta kamera</string>
+    <string name="stop_camera_requests_summary">Merekam video memerlukannya.</string>
+    <string name="stop_microphone_requests">Berhenti meminta mikrofon</string>
+    <string name="stop_microphone_requests_summary">Merekam video dan LIVE memerlukannya.</string>
     <string name="spoof_sim">Palsukan negara SIM</string>
     <string name="spoof_sim_summary">Melaporkan operator dari negara lain jika TikTok diblokir di negara Anda. Memerlukan VPN di negara tersebut.</string>
     <string name="spoof_sim_country">Negara</string>

@@ -42,6 +42,16 @@ object DownloadSettings : SettingsGroup(TikTokStrings) {
     val downloadAnyPost by toggle(default = true, icon = Vector.lucide("download"))
 }
 
+object PermissionSettings : SettingsGroup(TikTokStrings) {
+    val stopNotificationRequests by toggle(default = true, icon = Vector.lucide("bell-off"))
+    val stopContactsRequests by toggle(default = true, icon = Vector.lucide("contact"))
+    val stopLocationRequests by toggle(default = true, icon = Vector.lucide("map-pin-off"))
+    val stopMediaRequests by toggle(default = true, icon = Vector.lucide("image-off"))
+    val stopNearbyDevicesRequests by toggle(default = true, icon = Vector.lucide("bluetooth-off"))
+    val stopCameraRequests by toggle(default = false, icon = Vector.lucide("camera-off"))
+    val stopMicrophoneRequests by toggle(default = false, icon = Vector.lucide("mic-off"))
+}
+
 object PrivacySettings : SettingsGroup(TikTokStrings) {
     val disableTelemetry by toggle(default = false, icon = Vector.lucide("eye-off"))
     val disableWatchHistory by toggle(default = false, icon = Vector.lucide("rotate-ccw-clock"))

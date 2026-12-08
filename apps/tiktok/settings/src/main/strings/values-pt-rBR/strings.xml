@@ -5,6 +5,7 @@
     <string name="section_feed_filters">Filtros do feed</string>
     <string name="section_downloads">Downloads</string>
     <string name="section_privacy">Privacidade</string>
+    <string name="section_permission_requests">Pedidos de permissão</string>
     <string name="section_overlay">Sobreposição</string>
     <string name="section_comments">Comentários</string>
     <string name="section_app">App</string>
@@ -81,6 +82,16 @@
     <string name="hide_typing_indicator_summary">Os outros não veem que você está digitando.</string>
     <string name="disable_search_history">Desativar histórico de buscas</string>
     <string name="disable_search_history_summary">Para de salvar as buscas neste celular. Os servidores do TikTok ainda as veem.</string>
+    <string name="stop_notification_requests">Parar de pedir notificações</string>
+    <string name="stop_contacts_requests">Parar de pedir contatos</string>
+    <string name="stop_location_requests">Parar de pedir localização</string>
+    <string name="stop_media_requests">Parar de pedir fotos e vídeos</string>
+    <string name="stop_media_requests_summary">Também músicas e outros arquivos. Enviar da galeria precisa disso.</string>
+    <string name="stop_nearby_devices_requests">Parar de pedir dispositivos próximos</string>
+    <string name="stop_camera_requests">Parar de pedir a câmera</string>
+    <string name="stop_camera_requests_summary">Gravar vídeos precisa dela.</string>
+    <string name="stop_microphone_requests">Parar de pedir o microfone</string>
+    <string name="stop_microphone_requests_summary">Gravar vídeos e LIVE precisam dele.</string>
     <string name="spoof_sim">Falsificar país do SIM</string>
     <string name="spoof_sim_summary">Informa uma operadora de outro país, para quando o TikTok é bloqueado no seu. Exige uma VPN nesse país.</string>
     <string name="spoof_sim_country">País</string>
