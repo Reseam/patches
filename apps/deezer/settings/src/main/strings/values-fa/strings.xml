@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="on_demand_playback">فعال کردن پخش درخواستی</string>
+    <string name="on_demand_playback_summary">انتخاب هر قطعه، رد کردن و جابه‌جایی آزادانه و ویرایش صف پخش را ممکن می‌کند.</string>
+    <string name="allow_downloads">اجازهٔ بارگیری</string>
+    <string name="block_ads">مسدود کردن تبلیغات</string>
+    <string name="hide_premium_upsells">پنهان کردن پیشنهادهای Premium</string>
+    <string name="route_through_proxy">پخش در جایی که Deezer در دسترس نیست</string>
+    <string name="route_through_proxy_summary">جایی که Deezer خدمات ندارد، درخواست‌های کاتالوگ از طریق سرور Reseam در آمریکا فرستاده می‌شود. در جاهای دیگر چیزی تغییر نمی‌کند. موسیقی و تصویر جلد همیشه با اتصال خود شما بارگیری می‌شود.</string>
+    <string name="proxy_credential">اطلاعات ورود پراکسی</string>
+    <string name="section_playback">پخش</string>
+    <string name="section_downloads">بارگیری‌ها</string>
+    <string name="section_ads">تبلیغات</string>
+    <string name="section_premium">Premium</string>
+    <string name="section_region">منطقه</string>
+</resources>

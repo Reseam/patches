@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Reseam 設定の項目</string>
+    <string name="settings_entry_description">Deezer の設定に Reseam 設定を追加します。</string>
+    <string name="on_demand_playback">オンデマンド再生を有効にする</string>
+    <string name="on_demand_playback_description">好きな曲を好きなときに再生し、スキップやシークを無制限に行い、再生キューを編集できます。</string>
+    <string name="allow_downloads">ダウンロードを許可</string>
+    <string name="allow_downloads_description">Deezer のダウンロード機能を有効にし、接続がなくても音楽を再生できるようにします。</string>
+    <string name="block_ads">広告をブロック</string>
+    <string name="block_ads_description">音声広告とディスプレイ広告をブロックします。</string>
+    <string name="hide_premium_upsells">Premium の購入案内を非表示</string>
+    <string name="hide_premium_upsells_description">Premium の案内、無料トライアルの誘導、サブスクリプションのセクションを非表示にします。</string>
+    <string name="save_to_device">ダウンロードをデバイスに保存</string>
+    <string name="save_to_device_description">ダウンロードした曲を、タイトル、アーティスト、アルバム、カバーアート付きで、選んだフォルダに保存します。</string>
+    <string name="stop_play_reporting">再生履歴の送信を停止</string>
+    <string name="stop_play_reporting_description">再生した曲を Deezer が記録しないようにします。これにより、Deezer がストリーミングを制限している地域で起きる強制ログアウトも防げます。</string>
+    <string name="route_through_proxy">Deezer の提供地域外で再生</string>
+    <string name="route_through_proxy_description">Deezer がサービスを提供していない国でも、カタログへのリクエストを米国にある Reseam のサーバー経由で送ることで曲を再生できるようにします。現在地で利用できないと Deezer が示した場合にのみ使われます。音楽とアートワークは常にご自身の接続でダウンロードされます。</string>
+</resources>

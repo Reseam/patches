@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Eintrag für Reseam-Einstellungen</string>
+    <string name="settings_entry_description">Fügt den Einstellungen von Deezer die Reseam-Einstellungen hinzu.</string>
+    <string name="on_demand_playback">Wiedergabe auf Abruf aktivieren</string>
+    <string name="on_demand_playback_description">Jeden Titel direkt abspielen, ohne Limit überspringen und spulen und die Warteschlange bearbeiten.</string>
+    <string name="allow_downloads">Downloads erlauben</string>
+    <string name="allow_downloads_description">Aktiviert die Downloads von Deezer, damit deine Musik auch ohne Verbindung weiterläuft.</string>
+    <string name="block_ads">Werbung blockieren</string>
+    <string name="block_ads_description">Blockiert Audio- und Bildwerbung.</string>
+    <string name="hide_premium_upsells">Premium-Kaufangebote ausblenden</string>
+    <string name="hide_premium_upsells_description">Blendet Premium-Angebote, Testaufforderungen und den Abo-Bereich aus.</string>
+    <string name="save_to_device">Downloads auf dem Gerät speichern</string>
+    <string name="save_to_device_description">Speichert heruntergeladene Titel in einem Ordner deiner Wahl, mit Titel, Interpret, Album und Cover.</string>
+    <string name="stop_play_reporting">Wiedergabemeldungen stoppen</string>
+    <string name="stop_play_reporting_description">Verhindert, dass Deezer die gespielten Titel protokolliert. So bleibt auch die erzwungene Abmeldung aus, die Deezer in Regionen mit eingeschränktem Streaming auslöst.</string>
+    <string name="route_through_proxy">Abspielen, wo Deezer nicht verfügbar ist</string>
+    <string name="route_through_proxy_description">Spielt Titel auch in Ländern ab, in denen Deezer seinen Dienst nicht anbietet, indem die Katalog-Anfragen über den Server von Reseam in den USA laufen. Nur aktiv, wenn Deezer meldet, dass es bei dir nicht verfügbar ist. Musik und Cover werden immer über deine eigene Verbindung geladen.</string>
+</resources>

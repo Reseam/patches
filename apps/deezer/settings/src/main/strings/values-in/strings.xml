@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="on_demand_playback">Aktifkan pemutaran sesuai permintaan</string>
+    <string name="on_demand_playback_summary">Pilih lagu apa pun, lewati dan geser dengan bebas, serta edit antrean.</string>
+    <string name="allow_downloads">Izinkan download</string>
+    <string name="block_ads">Blokir iklan</string>
+    <string name="hide_premium_upsells">Sembunyikan penawaran Premium</string>
+    <string name="route_through_proxy">Putar di wilayah tanpa Deezer</string>
+    <string name="route_through_proxy_summary">Di wilayah tanpa layanan Deezer, permintaan katalognya dikirim melalui server Reseam di AS. Di tempat lain tidak ada yang berubah. Musik dan sampul selalu didownload melalui koneksi Anda sendiri.</string>
+    <string name="proxy_credential">Kredensial proxy</string>
+    <string name="section_playback">Pemutaran</string>
+    <string name="section_downloads">Download</string>
+    <string name="section_ads">Iklan</string>
+    <string name="section_premium">Premium</string>
+    <string name="section_region">Wilayah</string>
+</resources>

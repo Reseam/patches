@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="on_demand_playback">Activer la lecture à la demande</string>
+    <string name="on_demand_playback_summary">Choisissez n’importe quel titre, passez et avancez librement, et modifiez la file d’attente.</string>
+    <string name="allow_downloads">Autoriser les téléchargements</string>
+    <string name="block_ads">Bloquer les publicités</string>
+    <string name="hide_premium_upsells">Masquer les offres Premium</string>
+    <string name="route_through_proxy">Écouter là où Deezer n’est pas disponible</string>
+    <string name="route_through_proxy_summary">Là où Deezer n’a pas de service, ses requêtes de catalogue passent par le serveur de Reseam aux États-Unis. Ailleurs, rien ne change. La musique et les pochettes se téléchargent toujours avec votre propre connexion.</string>
+    <string name="proxy_credential">Identifiant du proxy</string>
+    <string name="section_playback">Lecture</string>
+    <string name="section_downloads">Téléchargements</string>
+    <string name="section_ads">Publicités</string>
+    <string name="section_premium">Premium</string>
+    <string name="section_region">Région</string>
+</resources>

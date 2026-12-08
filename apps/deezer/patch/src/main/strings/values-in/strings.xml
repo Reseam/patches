@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Entri setelan Reseam</string>
+    <string name="settings_entry_description">Menambahkan Setelan Reseam ke setelan Deezer.</string>
+    <string name="on_demand_playback">Aktifkan pemutaran sesuai permintaan</string>
+    <string name="on_demand_playback_description">Putar lagu apa pun kapan saja, lewati dan geser tanpa batas, serta edit antrean.</string>
+    <string name="allow_downloads">Izinkan download</string>
+    <string name="allow_downloads_description">Mengaktifkan download bawaan Deezer agar musik tetap diputar tanpa koneksi.</string>
+    <string name="block_ads">Blokir iklan</string>
+    <string name="block_ads_description">Memblokir iklan audio dan iklan gambar.</string>
+    <string name="hide_premium_upsells">Sembunyikan penawaran Premium</string>
+    <string name="hide_premium_upsells_description">Menyembunyikan penawaran Premium, ajakan uji coba, dan bagian langganan.</string>
+    <string name="save_to_device">Simpan download ke perangkat</string>
+    <string name="save_to_device_description">Menyimpan lagu yang didownload ke folder pilihan Anda, lengkap dengan judul, artis, album, dan sampul.</string>
+    <string name="stop_play_reporting">Hentikan laporan pemutaran</string>
+    <string name="stop_play_reporting_description">Menghentikan Deezer mencatat lagu yang Anda putar, yang juga mencegah logout paksa yang dipicu Deezer di wilayah tempatnya membatasi streaming.</string>
+    <string name="route_through_proxy">Putar di wilayah tanpa Deezer</string>
+    <string name="route_through_proxy_description">Memungkinkan lagu diputar di negara yang tidak dilayani Deezer, dengan mengirim permintaan katalognya melalui server Reseam di AS. Hanya digunakan saat Deezer melaporkan bahwa layanannya tidak tersedia di lokasi Anda. Musik dan sampul selalu didownload melalui koneksi Anda sendiri.</string>
+</resources>

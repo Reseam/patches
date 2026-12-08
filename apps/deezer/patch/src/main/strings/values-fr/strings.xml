@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Entrée Paramètres Reseam</string>
+    <string name="settings_entry_description">Ajoute Paramètres Reseam aux paramètres de Deezer.</string>
+    <string name="on_demand_playback">Activer la lecture à la demande</string>
+    <string name="on_demand_playback_description">Écoutez n’importe quel titre à la demande, passez et avancez sans limite, et modifiez la file d’attente.</string>
+    <string name="allow_downloads">Autoriser les téléchargements</string>
+    <string name="allow_downloads_description">Active les téléchargements de Deezer pour que votre musique continue sans connexion.</string>
+    <string name="block_ads">Bloquer les publicités</string>
+    <string name="block_ads_description">Bloque les publicités audio et visuelles.</string>
+    <string name="hide_premium_upsells">Masquer les offres Premium</string>
+    <string name="hide_premium_upsells_description">Masque les offres Premium, les invitations à l’essai et la section d’abonnement.</string>
+    <string name="save_to_device">Enregistrer les téléchargements sur l’appareil</string>
+    <string name="save_to_device_description">Enregistre les titres téléchargés dans le dossier de votre choix, avec titre, artiste, album et pochette.</string>
+    <string name="stop_play_reporting">Arrêter le suivi des écoutes</string>
+    <string name="stop_play_reporting_description">Empêche Deezer d’enregistrer les titres que vous écoutez, ce qui évite aussi la déconnexion forcée que Deezer déclenche dans les régions où il limite le streaming.</string>
+    <string name="route_through_proxy">Écouter là où Deezer n’est pas disponible</string>
+    <string name="route_through_proxy_description">Permet d’écouter des titres dans les pays où Deezer ne propose pas son service, en faisant passer ses requêtes de catalogue par le serveur de Reseam aux États-Unis. Utilisé uniquement quand Deezer indique qu’il n’est pas disponible chez vous. La musique et les pochettes se téléchargent toujours avec votre propre connexion.</string>
+</resources>

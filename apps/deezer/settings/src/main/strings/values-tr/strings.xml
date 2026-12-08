@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="on_demand_playback">İsteğe bağlı çalmayı etkinleştir</string>
+    <string name="on_demand_playback_summary">İstediğiniz parçayı seçin, serbestçe atlayın ve sarın, sırayı düzenleyin.</string>
+    <string name="allow_downloads">İndirmelere izin ver</string>
+    <string name="block_ads">Reklamları engelle</string>
+    <string name="hide_premium_upsells">Premium satış tekliflerini gizle</string>
+    <string name="route_through_proxy">Deezer\'ın olmadığı yerde dinle</string>
+    <string name="route_through_proxy_summary">Deezer\'ın hizmet vermediği yerlerde katalog isteklerini Reseam\'in ABD\'deki sunucusu üzerinden gönderir. Başka yerlerde hiçbir şey değişmez. Müzik ve kapak görselleri her zaman kendi bağlantınız üzerinden indirilir.</string>
+    <string name="proxy_credential">Proxy kimlik bilgisi</string>
+    <string name="section_playback">Oynatma</string>
+    <string name="section_downloads">İndirilenler</string>
+    <string name="section_ads">Reklamlar</string>
+    <string name="section_premium">Premium</string>
+    <string name="section_region">Bölge</string>
+</resources>

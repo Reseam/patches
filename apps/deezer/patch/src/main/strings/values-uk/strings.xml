@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Пункт налаштувань Reseam</string>
+    <string name="settings_entry_description">Додає «Налаштування Reseam» до налаштувань Deezer.</string>
+    <string name="on_demand_playback">Увімкнути відтворення на вимогу</string>
+    <string name="on_demand_playback_description">Вмикайте будь-який трек, пропускайте й перемотуйте без обмежень і редагуйте чергу.</string>
+    <string name="allow_downloads">Дозволити завантаження</string>
+    <string name="allow_downloads_description">Вмикає завантаження в Deezer, щоб музика грала й без підключення.</string>
+    <string name="block_ads">Блокувати рекламу</string>
+    <string name="block_ads_description">Блокує аудіо- та банерну рекламу.</string>
+    <string name="hide_premium_upsells">Приховати пропозиції Premium</string>
+    <string name="hide_premium_upsells_description">Приховує пропозиції Premium, запрошення до пробного періоду й розділ підписки.</string>
+    <string name="save_to_device">Зберігати завантажене на пристрій</string>
+    <string name="save_to_device_description">Зберігає завантажені треки у вибрану папку з назвою, виконавцем, альбомом і обкладинкою.</string>
+    <string name="stop_play_reporting">Вимкнути звіти про прослуховування</string>
+    <string name="stop_play_reporting_description">Не дає Deezer записувати прослухані треки. Це також запобігає примусовому виходу з акаунта, який Deezer спричиняє в регіонах, де обмежує стримінг.</string>
+    <string name="route_through_proxy">Слухати там, де Deezer недоступний</string>
+    <string name="route_through_proxy_description">Дає змогу слухати треки в країнах, де Deezer не працює, надсилаючи запити до каталогу через сервер Reseam у США. Використовується, лише коли Deezer повідомляє, що недоступний у вашому регіоні. Музика й обкладинки завжди завантажуються через ваше власне підключення.</string>
+</resources>

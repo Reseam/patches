@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Mục cài đặt Reseam</string>
+    <string name="settings_entry_description">Thêm Cài đặt Reseam vào phần cài đặt của Deezer.</string>
+    <string name="on_demand_playback">Bật phát theo yêu cầu</string>
+    <string name="on_demand_playback_description">Phát bài bất kỳ khi muốn, bỏ qua và tua không giới hạn, đồng thời chỉnh sửa danh sách chờ.</string>
+    <string name="allow_downloads">Cho phép tải xuống</string>
+    <string name="allow_downloads_description">Bật tính năng tải xuống của Deezer để nhạc vẫn phát khi không có kết nối.</string>
+    <string name="block_ads">Chặn quảng cáo</string>
+    <string name="block_ads_description">Chặn quảng cáo âm thanh và quảng cáo hình ảnh.</string>
+    <string name="hide_premium_upsells">Ẩn lời mời nâng cấp Premium</string>
+    <string name="hide_premium_upsells_description">Ẩn các ưu đãi Premium, lời mời dùng thử và mục gói đăng ký.</string>
+    <string name="save_to_device">Lưu nội dung tải xuống vào thiết bị</string>
+    <string name="save_to_device_description">Lưu các bài đã tải xuống vào thư mục bạn chọn, kèm tên bài, nghệ sĩ, album và ảnh bìa.</string>
+    <string name="stop_play_reporting">Dừng báo cáo lượt phát</string>
+    <string name="stop_play_reporting_description">Ngăn Deezer ghi lại các bài bạn nghe, đồng thời tránh việc Deezer buộc đăng xuất ở những khu vực mà ứng dụng hạn chế phát trực tuyến.</string>
+    <string name="route_through_proxy">Phát ở nơi không có Deezer</string>
+    <string name="route_through_proxy_description">Cho phép phát nhạc ở những quốc gia Deezer không cung cấp dịch vụ bằng cách gửi các yêu cầu danh mục qua máy chủ của Reseam tại Mỹ. Chỉ dùng khi Deezer báo rằng dịch vụ không khả dụng ở nơi bạn ở. Nhạc và ảnh bìa luôn được tải qua kết nối của chính bạn.</string>
+</resources>

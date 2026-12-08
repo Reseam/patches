@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Voce Impostazioni di Reseam</string>
+    <string name="settings_entry_description">Aggiunge Impostazioni di Reseam alle impostazioni di Deezer.</string>
+    <string name="on_demand_playback">Attiva la riproduzione on demand</string>
+    <string name="on_demand_playback_description">Riproduci qualsiasi brano quando vuoi, salta e scorri senza limiti e modifica la coda.</string>
+    <string name="allow_downloads">Consenti i download</string>
+    <string name="allow_downloads_description">Attiva i download di Deezer, così la tua musica continua anche senza connessione.</string>
+    <string name="block_ads">Blocca gli annunci</string>
+    <string name="block_ads_description">Blocca gli annunci audio e grafici.</string>
+    <string name="hide_premium_upsells">Nascondi le offerte di Premium</string>
+    <string name="hide_premium_upsells_description">Nasconde le offerte Premium, gli inviti alla prova e la sezione dell’abbonamento.</string>
+    <string name="save_to_device">Salva i download sul dispositivo</string>
+    <string name="save_to_device_description">Salva i brani scaricati nella cartella che scegli, con titolo, artista, album e copertina.</string>
+    <string name="stop_play_reporting">Interrompi la segnalazione degli ascolti</string>
+    <string name="stop_play_reporting_description">Impedisce a Deezer di registrare i brani che ascolti ed evita anche la disconnessione forzata che Deezer attiva nelle regioni in cui limita lo streaming.</string>
+    <string name="route_through_proxy">Ascolta dove Deezer non è disponibile</string>
+    <string name="route_through_proxy_description">Permette di ascoltare brani nei paesi in cui Deezer non offre il servizio, inviando le richieste del catalogo tramite il server di Reseam negli Stati Uniti. Si usa solo quando Deezer segnala che non è disponibile dove ti trovi. Musica e copertine si scaricano sempre con la tua connessione.</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Reseam ترتیبات کا اندراج</string>
+    <string name="settings_entry_description">Deezer کی ترتیبات میں Reseam ترتیبات شامل کرتا ہے۔</string>
+    <string name="on_demand_playback">آن ڈیمانڈ پلے بیک فعال کریں</string>
+    <string name="on_demand_playback_description">کسی بھی وقت کوئی بھی ٹریک چلانے، بغیر کسی حد کے اسکپ اور سیک کرنے اور قطار میں ترمیم کرنے دیتا ہے۔</string>
+    <string name="allow_downloads">ڈاؤن لوڈز کی اجازت دیں</string>
+    <string name="allow_downloads_description">Deezer کے اپنے ڈاؤن لوڈز آن کرتا ہے تاکہ آپ کی موسیقی کنکشن کے بغیر بھی چلتی رہے۔</string>
+    <string name="block_ads">اشتہارات بلاک کریں</string>
+    <string name="block_ads_description">آڈیو اور ڈسپلے اشتہارات بلاک کرتا ہے۔</string>
+    <string name="hide_premium_upsells">Premium کی پیشکشیں چھپائیں</string>
+    <string name="hide_premium_upsells_description">Premium آفرز، ٹرائل کی دعوتیں اور سبسکرپشن والا حصہ چھپاتا ہے۔</string>
+    <string name="save_to_device">ڈاؤن لوڈز آلے میں محفوظ کریں</string>
+    <string name="save_to_device_description">ڈاؤن لوڈ کیے گئے ٹریکس کو ان کے عنوان، آرٹسٹ، البم اور کور آرٹ کے ساتھ آپ کے منتخب فولڈر میں محفوظ کرتا ہے۔</string>
+    <string name="stop_play_reporting">پلے رپورٹنگ روکیں</string>
+    <string name="stop_play_reporting_description">Deezer کو آپ کے چلائے گئے ٹریکس ریکارڈ کرنے سے روکتا ہے، جس سے اس زبردستی سائن آؤٹ سے بھی بچاؤ ہوتا ہے جو Deezer ان علاقوں میں کرتا ہے جہاں وہ اسٹریمنگ محدود کرتا ہے۔</string>
+    <string name="route_through_proxy">جہاں Deezer دستیاب نہیں وہاں چلائیں</string>
+    <string name="route_through_proxy_description">ان ممالک میں ٹریکس چلانے دیتا ہے جہاں Deezer اپنی سروس نہیں دیتا، اس کی کیٹلاگ درخواستیں امریکہ میں Reseam کے سرور کے ذریعے بھیج کر۔ صرف تب استعمال ہوتا ہے جب Deezer بتائے کہ وہ آپ کی جگہ پر دستیاب نہیں ہے۔ موسیقی اور کور آرٹ ہمیشہ آپ کے اپنے کنکشن سے ڈاؤن لوڈ ہوتے ہیں۔</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Reseam 设置入口</string>
+    <string name="settings_entry_description">在 Deezer 的设置中添加 Reseam 设置。</string>
+    <string name="on_demand_playback">启用按需播放</string>
+    <string name="on_demand_playback_description">随时播放任意歌曲，不受限制地跳过和拖动进度，并可编辑播放队列。</string>
+    <string name="allow_downloads">允许下载</string>
+    <string name="allow_downloads_description">开启 Deezer 自带的下载功能，没有网络也能继续听歌。</string>
+    <string name="block_ads">阻止广告</string>
+    <string name="block_ads_description">屏蔽音频广告和展示广告。</string>
+    <string name="hide_premium_upsells">隐藏 Premium 推销</string>
+    <string name="hide_premium_upsells_description">隐藏 Premium 优惠、试用提示和订阅版块。</string>
+    <string name="save_to_device">将下载内容保存到设备</string>
+    <string name="save_to_device_description">将已下载的歌曲保存到你选择的文件夹，并附带歌名、艺人、专辑和封面。</string>
+    <string name="stop_play_reporting">停止上报播放记录</string>
+    <string name="stop_play_reporting_description">阻止 Deezer 记录你播放的歌曲，同时也能避免 Deezer 在限制串流的地区强制退出登录。</string>
+    <string name="route_through_proxy">在 Deezer 未提供服务的地区播放</string>
+    <string name="route_through_proxy_description">在 Deezer 未提供服务的国家/地区，通过 Reseam 位于美国的服务器发送曲库请求，让歌曲可以播放。仅在 Deezer 表示你所在地区不可用时使用。音乐和封面始终通过你自己的网络下载。</string>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Acceso a los ajustes de Reseam</string>
+    <string name="settings_entry_description">Añade Ajustes de Reseam a los ajustes de Deezer.</string>
+    <string name="on_demand_playback">Activar reproducción a la carta</string>
+    <string name="on_demand_playback_description">Reproduce cualquier canción cuando quieras, salta y avanza sin límites y edita la cola.</string>
+    <string name="allow_downloads">Permitir descargas</string>
+    <string name="allow_downloads_description">Activa las descargas de Deezer para que tu música siga sonando sin conexión.</string>
+    <string name="block_ads">Bloquear anuncios</string>
+    <string name="block_ads_description">Bloquea los anuncios de audio y los anuncios visuales.</string>
+    <string name="hide_premium_upsells">Ocultar ofertas de Premium</string>
+    <string name="hide_premium_upsells_description">Oculta las ofertas de Premium, los avisos de prueba y la sección de suscripción.</string>
+    <string name="save_to_device">Guardar descargas en el dispositivo</string>
+    <string name="save_to_device_description">Guarda las canciones descargadas en la carpeta que elijas, con título, artista, álbum y portada.</string>
+    <string name="stop_play_reporting">Detener el registro de reproducciones</string>
+    <string name="stop_play_reporting_description">Impide que Deezer registre las canciones que escuchas, lo que también evita el cierre de sesión forzado que Deezer provoca en las regiones donde limita el streaming.</string>
+    <string name="route_through_proxy">Reproducir donde Deezer no está disponible</string>
+    <string name="route_through_proxy_description">Permite reproducir canciones en países donde Deezer no ofrece su servicio, enviando las solicitudes del catálogo a través del servidor de Reseam en EE. UU. Solo se usa cuando Deezer indica que no está disponible donde estás. La música y las portadas siempre se descargan con tu propia conexión.</string>
+</resources>

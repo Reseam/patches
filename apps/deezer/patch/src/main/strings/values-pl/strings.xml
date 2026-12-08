@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Wpis ustawień Reseam</string>
+    <string name="settings_entry_description">Dodaje Ustawienia Reseam do ustawień Deezera.</string>
+    <string name="on_demand_playback">Włącz odtwarzanie na żądanie</string>
+    <string name="on_demand_playback_description">Odtwarzaj dowolny utwór, przewijaj i pomijaj bez ograniczeń oraz edytuj kolejkę.</string>
+    <string name="allow_downloads">Zezwól na pobieranie</string>
+    <string name="allow_downloads_description">Włącza pobieranie w Deezerze, aby muzyka grała także bez połączenia.</string>
+    <string name="block_ads">Blokuj reklamy</string>
+    <string name="block_ads_description">Blokuje reklamy dźwiękowe i graficzne.</string>
+    <string name="hide_premium_upsells">Ukryj oferty Premium</string>
+    <string name="hide_premium_upsells_description">Ukrywa oferty Premium, zachęty do okresu próbnego i sekcję subskrypcji.</string>
+    <string name="save_to_device">Zapisuj pobrane na urządzeniu</string>
+    <string name="save_to_device_description">Zapisuje pobrane utwory w wybranym folderze, z tytułem, wykonawcą, albumem i okładką.</string>
+    <string name="stop_play_reporting">Wyłącz raportowanie odtworzeń</string>
+    <string name="stop_play_reporting_description">Zatrzymuje rejestrowanie przez Deezera odtwarzanych utworów, co zapobiega też wymuszonemu wylogowaniu, które Deezer wywołuje w regionach z ograniczonym streamingiem.</string>
+    <string name="route_through_proxy">Słuchaj tam, gdzie Deezer jest niedostępny</string>
+    <string name="route_through_proxy_description">Pozwala odtwarzać utwory w krajach, w których Deezer nie działa, wysyłając zapytania o katalog przez serwer Reseam w USA. Używane tylko wtedy, gdy Deezer zgłasza, że jest niedostępny w Twojej lokalizacji. Muzyka i okładki zawsze pobierają się przez Twoje własne połączenie.</string>
+</resources>
