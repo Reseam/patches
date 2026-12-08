@@ -50,7 +50,7 @@ internal class StreamRequest(
         for ((index, client) in config.clients.withIndex()) {
             when {
                 offline && client.sabr -> continue
-                client == ClientType.TV_SIMPLY && visitor.isNullOrEmpty() -> continue
+                client.usesWebPlayer && !client.sabr && visitor.isNullOrEmpty() -> continue
                 client == ClientType.TV && StreamingDataRequest.authorization == null -> {
                     Logger.info { "Skipping TV without a signed-in account" }
                     continue
