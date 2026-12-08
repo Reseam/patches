@@ -47,7 +47,7 @@ internal class StreamRequestHttp(
                     headers.forEach { (name, value) -> setRequestProperty(name, value) }
                     setRequestProperty("Content-Type", "application/json")
                     setRequestProperty("User-Agent", client.userAgent)
-                    if (client == ClientType.TV)
+                    if (client.requiresAccount)
                         setRequestProperty(
                             "Authorization",
                             checkNotNull(StreamingDataRequest.authorization) {

@@ -25,6 +25,7 @@ internal fun innertubeBody(
                 .put("clientVersion", client.clientVersion)
                 .put("osName", client.osName)
                 .put("osVersion", client.osVersion)
+                .put("androidSdkVersion", client.androidSdkVersion)
                 .put("userAgent", client.userAgent)
                 .put("visitorData", visitor)
                 .put("hl", locale.language)

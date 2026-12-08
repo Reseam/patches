@@ -21,11 +21,14 @@ internal enum class ClientType(
     val deviceModel: String? = null,
     val osName: String? = null,
     val osVersion: String? = null,
+    val androidSdkVersion: Int? = null,
     // Keeps the app's own streams and supplies the integrity token the native client cannot mint,
     // rather than requesting streams from an alternate client.
     val native: Boolean = false,
     // Returns every audio track whatever the request language; otherwise only the track matching it.
     val multiAudioTracks: Boolean = false,
+    // Sends the signed-in account's token, so the client is skipped while signed out.
+    val requiresAccount: Boolean = false,
 ) {
     TV(
         "tv",
@@ -37,6 +40,7 @@ internal enum class ClientType(
         true,
         { SpoofStrings.spoofClientTv },
         multiAudioTracks = true,
+        requiresAccount = true,
     ),
     VISIONOS(
         "visionos",
@@ -113,6 +117,35 @@ internal enum class ClientType(
         { SpoofStrings.spoofClientAndroid },
         native = true,
         multiAudioTracks = true,
+    ),
+    ANDROID_CREATOR(
+        "android_creator",
+        "ANDROID_CREATOR",
+        14,
+        "com.google.android.apps.youtube.creator/26.49.100 (Linux; U; Android 17; en_US; Pixel 10 Pro Build/DP11.261109.008) gzip",
+        "Android Creator",
+        false,
+        false,
+        { SpoofStrings.spoofClientAndroidCreator },
+        clientVersion = "26.49.100",
+        deviceMake = "Google",
+        deviceModel = "Pixel 10 Pro",
+        osName = "Android",
+        osVersion = "17",
+        androidSdkVersion = 37,
+        requiresAccount = true,
+    ),
+    TV_UNPLUGGED(
+        "tv_unplugged",
+        "TVHTML5_UNPLUGGED",
+        65,
+        "Mozilla/5.0 (ChromiumStylePlatform) Cobalt/25.lts.30.1034943-gold (unlike Gecko), Unknown_TV_Unknown_0/Unknown (Unknown, Unknown)",
+        "TV Unplugged",
+        true,
+        false,
+        { SpoofStrings.spoofClientTvUnplugged },
+        clientVersion = "6.36",
+        requiresAccount = true,
     ),
     TV_SIMPLY(
         "tv_simply",
