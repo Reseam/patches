@@ -65,6 +65,15 @@ val downloads =
 
                 preventDownload.alwaysReturn(false)
                 log.info("Downloads: ${preventDownload.descriptor} returns false.")
+
+                listOf(downloadAddress, noWatermarkAddress).forEach { address ->
+                    address.after {
+                        returnValue(DownloadPermission.downloadAddress(thisObject, result))
+                    }
+                    log.info(
+                        "Downloads: ${address.descriptor} falls back to the playback address when the author turned downloads off."
+                    )
+                }
             }
         }
     }

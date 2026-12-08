@@ -28,3 +28,10 @@ internal val downloadPermission =
     klass("com.ss.android.ugc.aweme.feed.model.AwemeACLShare").method("getDownloadGeneral")
 
 internal val preventDownload = klass(AWEME).method("isPreventDownload")
+
+private val video = klass("com.ss.android.ugc.aweme.feed.model.Video")
+
+// Both are missing when the author turned downloads off.
+internal val downloadAddress = video.method("getDownloadAddr")
+
+internal val noWatermarkAddress = video.method("getDownloadNoWatermarkAddr")
