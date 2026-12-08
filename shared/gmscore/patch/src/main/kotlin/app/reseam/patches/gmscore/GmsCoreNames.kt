@@ -38,6 +38,9 @@ private val PERMISSION_ATTRIBUTES = listOf("android:permission", "android:readPe
 
 internal class GmsCoreNames(private val vendor: String, private val newPackage: String, private val originalPackage: String) {
     private val renamed = mutableSetOf<String>()
+
+    // Android refuses to install an app that declares a permission another installed app already declares.
+    private val declaredPermissions = mutableSetOf<String>()
     val constants: Set<String> get() = renamed + GMS_PACKAGES + GMS_AUTHORITIES
 
     fun rename(value: String): String? = when {
@@ -45,10 +48,12 @@ internal class GmsCoreNames(private val vendor: String, private val newPackage: 
             vendor + value.removePrefix("com.google")
         value == originalPackage || value.startsWith("$originalPackage.") ->
             newPackage + value.removePrefix(originalPackage)
+        value in declaredPermissions -> "$newPackage.$value"
         else -> null
     }
 
     fun rewrite(root: XmlElement) {
+        root.descendants().filter { it.tag == "permission" }.mapNotNullTo(declaredPermissions) { it["android:name"] }
         root.descendants().forEach { element ->
             if (element.tag in PERMISSION_DECLARATIONS) rewriteAttribute(element, "android:name")
             PERMISSION_ATTRIBUTES.forEach { rewriteAttribute(element, it) }
