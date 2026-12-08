@@ -120,6 +120,8 @@
     <string name="hide_comment_animations_summary">Detiene los efectos que inician algunas palabras en los comentarios.</string>
     <string name="hide_comment_suggestions">Ocultar sugerencias de comentarios</string>
     <string name="hide_comment_suggestions_summary">Oculta las sugerencias de stickers y emojis mientras escribes un comentario.</string>
+    <string name="always_translate_comments">Traducir siempre los comentarios</string>
+    <string name="always_translate_comments_summary">También las respuestas. Mantén pulsado un comentario y toca Ver original.</string>
     <string name="hide_search_suggestions">Ocultar sugerencias de búsqueda</string>
     <string name="hide_search_suggestions_summary">Oculta \"Puede que te guste\" en la página de búsqueda.</string>
     <string name="disable_search_autoplay">Desactivar reproducción automática en la búsqueda</string>

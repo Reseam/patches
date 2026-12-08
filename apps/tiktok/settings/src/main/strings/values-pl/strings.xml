@@ -120,6 +120,8 @@
     <string name="hide_comment_animations_summary">Zatrzymuje efekty wywoływane przez niektóre słowa w komentarzach.</string>
     <string name="hide_comment_suggestions">Ukryj sugestie komentarzy</string>
     <string name="hide_comment_suggestions_summary">Ukrywa sugestie naklejek i emoji podczas pisania komentarza.</string>
+    <string name="always_translate_comments">Zawsze tłumacz komentarze</string>
+    <string name="always_translate_comments_summary">Także odpowiedzi. Przytrzymaj komentarz i dotknij Zobacz oryginał.</string>
     <string name="hide_search_suggestions">Ukryj sugestie wyszukiwania</string>
     <string name="hide_search_suggestions_summary">Ukrywa „Może ci się spodobać” na stronie wyszukiwania.</string>
     <string name="disable_search_autoplay">Wyłącz autoodtwarzanie w wyszukiwaniu</string>

@@ -120,6 +120,8 @@
     <string name="hide_comment_animations_summary">Yorumlardaki bazı kelimelerin başlattığı efektleri durdurur.</string>
     <string name="hide_comment_suggestions">Yorum önerilerini gizle</string>
     <string name="hide_comment_suggestions_summary">Yorum yazarken çıkartma ve emoji önerilerini gizler.</string>
+    <string name="always_translate_comments">Yorumları her zaman çevir</string>
+    <string name="always_translate_comments_summary">Yanıtlar da dahil. Orijinali okumak için yoruma basılı tutup Orijinali gör\'e dokun.</string>
     <string name="hide_search_suggestions">Arama önerilerini gizle</string>
     <string name="hide_search_suggestions_summary">Arama sayfasındaki \"Hoşunuza gidebilir\" bölümünü gizler.</string>
     <string name="disable_search_autoplay">Aramada otomatik oynatmayı kapat</string>

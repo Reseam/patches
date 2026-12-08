@@ -120,6 +120,8 @@
     <string name="hide_comment_animations_summary">หยุดเอฟเฟกต์ที่บางคำในความคิดเห็นเรียกขึ้นมา</string>
     <string name="hide_comment_suggestions">ซ่อนคำแนะนำในความคิดเห็น</string>
     <string name="hide_comment_suggestions_summary">ซ่อนคำแนะนำสติกเกอร์และอีโมจิขณะที่คุณพิมพ์ความคิดเห็น</string>
+    <string name="always_translate_comments">แปลความคิดเห็นเสมอ</string>
+    <string name="always_translate_comments_summary">รวมถึงการตอบกลับ แตะค้างที่ความคิดเห็นแล้วแตะดูต้นฉบับเพื่ออ่านข้อความเดิม</string>
     <string name="hide_search_suggestions">ซ่อนคำแนะนำในการค้นหา</string>
     <string name="hide_search_suggestions_summary">ซ่อน \"คุณอาจชอบ\" ในหน้าค้นหา</string>
     <string name="disable_search_autoplay">ปิดการเล่นอัตโนมัติในการค้นหา</string>

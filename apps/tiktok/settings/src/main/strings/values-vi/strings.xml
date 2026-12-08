@@ -120,6 +120,8 @@
     <string name="hide_comment_animations_summary">Ngăn hiệu ứng do một số từ trong bình luận kích hoạt.</string>
     <string name="hide_comment_suggestions">Ẩn gợi ý bình luận</string>
     <string name="hide_comment_suggestions_summary">Ẩn gợi ý nhãn dán và biểu tượng cảm xúc khi bạn nhập bình luận.</string>
+    <string name="always_translate_comments">Luôn dịch bình luận</string>
+    <string name="always_translate_comments_summary">Cả phản hồi. Nhấn giữ bình luận rồi chạm Xem bản gốc để đọc bản gốc.</string>
     <string name="hide_search_suggestions">Ẩn gợi ý tìm kiếm</string>
     <string name="hide_search_suggestions_summary">Ẩn \"Có thể bạn thích\" trên trang tìm kiếm.</string>
     <string name="disable_search_autoplay">Tắt tự động phát trong tìm kiếm</string>

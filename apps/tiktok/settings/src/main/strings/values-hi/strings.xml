@@ -120,6 +120,8 @@
     <string name="hide_comment_animations_summary">कमेंट के कुछ शब्दों से शुरू होने वाले इफ़ेक्ट रोकता है।</string>
     <string name="hide_comment_suggestions">कमेंट के सुझाव छिपाएँ</string>
     <string name="hide_comment_suggestions_summary">कमेंट लिखते समय स्टिकर और इमोजी के सुझाव छिपाता है।</string>
+    <string name="always_translate_comments">कमेंट हमेशा अनुवाद करें</string>
+    <string name="always_translate_comments_summary">जवाब भी। मूल पढ़ने के लिए कमेंट को दबाकर रखें और मूल देखें पर टैप करें।</string>
     <string name="hide_search_suggestions">खोज के सुझाव छिपाएँ</string>
     <string name="hide_search_suggestions_summary">खोज पेज पर \"You may like\" छिपाता है।</string>
     <string name="disable_search_autoplay">खोज में अपने-आप चलना बंद करें</string>

@@ -6,6 +6,8 @@
     <string name="disable_forced_login_description">ให้ดูได้โดยไม่ต้องมีบัญชีในที่ที่ TikTok บังคับให้ลงชื่อเข้าใช้</string>
     <string name="disable_permission_nags">ปิดการขอสิทธิ์ซ้ำๆ</string>
     <string name="disable_permission_nags_description">ไม่ให้ TikTok ขอสิทธิ์ที่คุณเลือก เช่น รายชื่อติดต่อ ตำแหน่ง หรือการแจ้งเตือน</string>
+    <string name="always_translate_comments">แปลความคิดเห็นเสมอ</string>
+    <string name="always_translate_comments_description">แปลความคิดเห็นและการตอบกลับที่เป็นภาษาอื่นโดยอัตโนมัติ</string>
     <string name="hide_ads">ซ่อนโฆษณา</string>
     <string name="hide_ads_description">ซ่อนโฆษณา โพสต์ที่โปรโมต และโฆษณาเต็มหน้าจอตอนเปิดแอป</string>
     <string name="flag_overrides">การแทนที่แฟล็กฟีเจอร์</string>

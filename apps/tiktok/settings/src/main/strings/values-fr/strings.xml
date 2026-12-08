@@ -120,6 +120,8 @@
     <string name="hide_comment_animations_summary">Arrête les effets déclenchés par certains mots dans les commentaires.</string>
     <string name="hide_comment_suggestions">Masquer les suggestions de commentaires</string>
     <string name="hide_comment_suggestions_summary">Masque les suggestions d’autocollants et d’émojis pendant que vous écrivez un commentaire.</string>
+    <string name="always_translate_comments">Toujours traduire les commentaires</string>
+    <string name="always_translate_comments_summary">Les réponses aussi. Maintenez un commentaire et touchez Voir l\'original.</string>
     <string name="hide_search_suggestions">Masquer les suggestions de recherche</string>
     <string name="hide_search_suggestions_summary">Masque « Vous aimerez peut-être » sur la page de recherche.</string>
     <string name="disable_search_autoplay">Désactiver la lecture automatique dans la recherche</string>

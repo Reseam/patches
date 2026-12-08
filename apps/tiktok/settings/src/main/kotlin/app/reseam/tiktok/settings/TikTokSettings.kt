@@ -117,6 +117,7 @@ object InterfaceSettings : SettingsGroup(TikTokStrings) {
     val showUploadDate by toggle(default = true, icon = Vector.lucide("clock"))
     val hideCommentAnimations by toggle(default = false, icon = Vector.lucide("party-popper"))
     val hideCommentSuggestions by toggle(default = false, icon = Vector.lucide("sticker"))
+    val alwaysTranslateComments by toggle(default = true, icon = Vector.lucide("languages"))
     val hideSearchSuggestions by toggle(default = false, icon = Vector.lucide("search-x"))
     val disableSearchAutoplay by toggle(default = false, icon = Vector.lucide("circle-pause"))
     val removeAppShortcuts by toggle(default = false, icon = Vector.lucide("list-x"))

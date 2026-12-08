@@ -126,6 +126,8 @@
     <string name="hide_comment_animations_summary">Stops the effects some words in comments start.</string>
     <string name="hide_comment_suggestions">Hide comment suggestions</string>
     <string name="hide_comment_suggestions_summary">Hides sticker and emoji suggestions while you type a comment.</string>
+    <string name="always_translate_comments">Always translate comments</string>
+    <string name="always_translate_comments_summary">Also replies. Hold a comment and tap See original to read the original.</string>
     <string name="hide_search_suggestions">Hide search suggestions</string>
     <string name="hide_search_suggestions_summary">Hides \"You may like\" on the search page.</string>
     <string name="disable_search_autoplay">Disable search autoplay</string>

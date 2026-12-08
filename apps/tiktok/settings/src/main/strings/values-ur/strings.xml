@@ -120,6 +120,8 @@
     <string name="hide_comment_animations_summary">تبصروں میں بعض الفاظ سے شروع ہونے والے ایفیکٹس روکتا ہے۔</string>
     <string name="hide_comment_suggestions">تبصرے کی تجاویز چھپائیں</string>
     <string name="hide_comment_suggestions_summary">تبصرہ ٹائپ کرتے وقت اسٹیکر اور ایموجی کی تجاویز چھپاتا ہے۔</string>
+    <string name="always_translate_comments">تبصرے ہمیشہ ترجمہ کریں</string>
+    <string name="always_translate_comments_summary">جوابات بھی۔ اصل پڑھنے کے لیے تبصرے کو دبا کر رکھیں اور اصل دیکھیں پر ٹیپ کریں۔</string>
     <string name="hide_search_suggestions">تلاش کی تجاویز چھپائیں</string>
     <string name="hide_search_suggestions_summary">تلاش کے صفحے پر “آپ کو پسند آ سکتا ہے” چھپاتا ہے۔</string>
     <string name="disable_search_autoplay">تلاش میں آٹو پلے غیر فعال کریں</string>

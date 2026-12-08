@@ -120,6 +120,8 @@
     <string name="hide_comment_animations_summary">댓글의 일부 단어가 실행하는 효과를 중지합니다.</string>
     <string name="hide_comment_suggestions">댓글 추천 숨기기</string>
     <string name="hide_comment_suggestions_summary">댓글을 입력할 때 스티커와 이모지 추천을 숨깁니다.</string>
+    <string name="always_translate_comments">댓글 항상 번역</string>
+    <string name="always_translate_comments_summary">답글도 포함됩니다. 원문을 보려면 댓글을 길게 누르고 원문 보기를 누르세요.</string>
     <string name="hide_search_suggestions">검색 추천 숨기기</string>
     <string name="hide_search_suggestions_summary">검색 페이지의 \'좋아할 만한 콘텐츠\'를 숨깁니다.</string>
     <string name="disable_search_autoplay">검색 자동 재생 사용 중지</string>

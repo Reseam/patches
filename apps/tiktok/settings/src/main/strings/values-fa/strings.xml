@@ -120,6 +120,8 @@
     <string name="hide_comment_animations_summary">جلوه‌هایی را که برخی کلمات در نظرها اجرا می‌کنند متوقف می‌کند.</string>
     <string name="hide_comment_suggestions">پنهان کردن پیشنهادهای نظر</string>
     <string name="hide_comment_suggestions_summary">پیشنهاد استیکر و ایموجی را هنگام نوشتن نظر پنهان می‌کند.</string>
+    <string name="always_translate_comments">ترجمه همیشگی نظرها</string>
+    <string name="always_translate_comments_summary">پاسخ‌ها هم ترجمه می‌شوند. برای دیدن متن اصلی، نظر را نگه دارید و دیدن اصل را بزنید.</string>
     <string name="hide_search_suggestions">پنهان کردن پیشنهادهای جستجو</string>
     <string name="hide_search_suggestions_summary">«شاید بپسندید» را در صفحهٔ جستجو پنهان می‌کند.</string>
     <string name="disable_search_autoplay">غیرفعال کردن پخش خودکار در جستجو</string>

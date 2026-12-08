@@ -6,6 +6,8 @@
     <string name="disable_forced_login_description">TikTok\'un giriş yapmayı zorunlu kıldığı yerlerde hesapsız izlemeni sağlar.</string>
     <string name="disable_permission_nags">Israrcı izin isteklerini kapat</string>
     <string name="disable_permission_nags_description">TikTok\'un kişiler, konum veya bildirimler gibi seçtiğin izinleri istemesini engeller.</string>
+    <string name="always_translate_comments">Yorumları her zaman çevir</string>
+    <string name="always_translate_comments_description">Başka dillerdeki yorumları ve yanıtları otomatik çevirir.</string>
     <string name="hide_ads">Reklamları gizle</string>
     <string name="hide_ads_description">Reklamları, tanıtılan gönderileri ve açılıştaki tam ekran reklamı gizler.</string>
     <string name="flag_overrides">Özellik bayrağı geçersiz kılmaları</string>

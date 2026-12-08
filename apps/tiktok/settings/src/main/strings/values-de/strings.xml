@@ -120,6 +120,8 @@
     <string name="hide_comment_animations_summary">Stoppt die Effekte, die manche Wörter in Kommentaren auslösen.</string>
     <string name="hide_comment_suggestions">Kommentarvorschläge ausblenden</string>
     <string name="hide_comment_suggestions_summary">Blendet Sticker- und Emoji-Vorschläge aus, während du einen Kommentar tippst.</string>
+    <string name="always_translate_comments">Kommentare immer übersetzen</string>
+    <string name="always_translate_comments_summary">Auch Antworten. Halte einen Kommentar gedrückt und tippe auf Original anzeigen.</string>
     <string name="hide_search_suggestions">Suchvorschläge ausblenden</string>
     <string name="hide_search_suggestions_summary">Blendet „Das könnte dir gefallen“ auf der Suchseite aus.</string>
     <string name="disable_search_autoplay">Automatische Wiedergabe in der Suche deaktivieren</string>

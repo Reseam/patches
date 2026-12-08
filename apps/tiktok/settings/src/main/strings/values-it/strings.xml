@@ -120,6 +120,8 @@
     <string name="hide_comment_animations_summary">Ferma gli effetti avviati da alcune parole nei commenti.</string>
     <string name="hide_comment_suggestions">Nascondi i suggerimenti per i commenti</string>
     <string name="hide_comment_suggestions_summary">Nasconde i suggerimenti di sticker ed emoji mentre scrivi un commento.</string>
+    <string name="always_translate_comments">Traduci sempre i commenti</string>
+    <string name="always_translate_comments_summary">Anche le risposte. Tieni premuto un commento e tocca Vedi originale.</string>
     <string name="hide_search_suggestions">Nascondi i suggerimenti di ricerca</string>
     <string name="hide_search_suggestions_summary">Nasconde «Potrebbe piacerti» nella pagina di ricerca.</string>
     <string name="disable_search_autoplay">Disattiva la riproduzione automatica nella ricerca</string>

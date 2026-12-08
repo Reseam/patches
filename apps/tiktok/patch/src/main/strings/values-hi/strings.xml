@@ -6,6 +6,8 @@
     <string name="disable_forced_login_description">जहाँ TikTok साइन इन ज़रूरी करता है, वहाँ बिना अकाउंट के देखने देता है।</string>
     <string name="disable_permission_nags">अनुमति के बार-बार अनुरोध बंद करें</string>
     <string name="disable_permission_nags_description">TikTok को आपकी चुनी हुई अनुमतियाँ माँगने से रोकता है, जैसे संपर्क, लोकेशन या सूचनाएँ।</string>
+    <string name="always_translate_comments">कमेंट हमेशा अनुवाद करें</string>
+    <string name="always_translate_comments_description">दूसरी भाषाओं के कमेंट और जवाब अपने-आप अनुवाद करता है।</string>
     <string name="hide_ads">विज्ञापन छिपाएँ</string>
     <string name="hide_ads_description">विज्ञापन, प्रचारित पोस्ट और ऐप खुलते समय का फ़ुल-स्क्रीन विज्ञापन छिपाता है।</string>
     <string name="flag_overrides">फ़ीचर फ़्लैग बदलें</string>

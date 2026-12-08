@@ -120,6 +120,8 @@
     <string name="hide_comment_animations_summary">Убирает эффекты, которые запускают некоторые слова в комментариях.</string>
     <string name="hide_comment_suggestions">Скрыть подсказки для комментариев</string>
     <string name="hide_comment_suggestions_summary">Скрывает подсказки стикеров и эмодзи, пока вы пишете комментарий.</string>
+    <string name="always_translate_comments">Всегда переводить комментарии</string>
+    <string name="always_translate_comments_summary">И ответы тоже. Удерживайте комментарий и нажмите «Показать оригинал».</string>
     <string name="hide_search_suggestions">Скрыть поисковые подсказки</string>
     <string name="hide_search_suggestions_summary">Скрывает «Вам может понравиться» на странице поиска.</string>
     <string name="disable_search_autoplay">Отключить автовоспроизведение в поиске</string>

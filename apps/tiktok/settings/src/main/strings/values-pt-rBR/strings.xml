@@ -126,6 +126,8 @@
     <string name="hide_comment_animations_summary">Impede os efeitos que algumas palavras nos comentários iniciam.</string>
     <string name="hide_comment_suggestions">Ocultar sugestões nos comentários</string>
     <string name="hide_comment_suggestions_summary">Oculta as sugestões de figurinhas e emojis enquanto você digita um comentário.</string>
+    <string name="always_translate_comments">Sempre traduzir comentários</string>
+    <string name="always_translate_comments_summary">As respostas também. Toque e segure um comentário e toque em Ver original.</string>
     <string name="hide_search_suggestions">Ocultar sugestões de busca</string>
     <string name="hide_search_suggestions_summary">Oculta \"Você pode gostar\" na página de busca.</string>
     <string name="disable_search_autoplay">Desativar reprodução automática na busca</string>
