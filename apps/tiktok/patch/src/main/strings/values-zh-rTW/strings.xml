@@ -6,6 +6,8 @@
     <string name="disable_forced_login_description">在 TikTok 要求登入的地區無需帳號即可觀看。</string>
     <string name="disable_permission_nags">關閉權限騷擾</string>
     <string name="disable_permission_nags_description">阻止 TikTok 要求你選擇的權限，例如聯絡人、位置或通知。</string>
+    <string name="always_translate_comments">一律翻譯留言</string>
+    <string name="always_translate_comments_description">自動翻譯其他語言的留言和回覆。</string>
     <string name="hide_ads">隱藏廣告</string>
     <string name="hide_ads_description">隱藏廣告、推廣貼文和啟動時的全螢幕廣告。</string>
     <string name="flag_overrides">功能旗標覆寫</string>

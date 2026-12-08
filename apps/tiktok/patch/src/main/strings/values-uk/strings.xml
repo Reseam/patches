@@ -6,6 +6,8 @@
     <string name="disable_forced_login_description">Дає змогу дивитися без облікового запису там, де TikTok вимагає входу.</string>
     <string name="disable_permission_nags">Вимкнути настирливі запити дозволів</string>
     <string name="disable_permission_nags_description">TikTok перестає запитувати вибрані дозволи, наприклад контакти, місцезнаходження чи сповіщення.</string>
+    <string name="always_translate_comments">Завжди перекладати коментарі</string>
+    <string name="always_translate_comments_description">Автоматично перекладає коментарі й відповіді іншими мовами.</string>
     <string name="hide_ads">Приховати рекламу</string>
     <string name="hide_ads_description">Приховує рекламу, рекламні дописи й повноекранну рекламу під час запуску.</string>
     <string name="flag_overrides">Перевизначення прапорців функцій</string>

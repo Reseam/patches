@@ -120,6 +120,8 @@
     <string name="hide_comment_animations_summary">コメント内の一部の単語で始まるエフェクトを止めます。</string>
     <string name="hide_comment_suggestions">コメントの候補を非表示</string>
     <string name="hide_comment_suggestions_summary">コメント入力中のスタンプと絵文字の候補を非表示にします。</string>
+    <string name="always_translate_comments">コメントを常に翻訳</string>
+    <string name="always_translate_comments_summary">返信も対象です。原文を見るにはコメントを長押しして「原文を表示」をタップします。</string>
     <string name="hide_search_suggestions">検索の候補を非表示</string>
     <string name="hide_search_suggestions_summary">検索ページの「おすすめ」を非表示にします。</string>
     <string name="disable_search_autoplay">検索の自動再生を無効にする</string>

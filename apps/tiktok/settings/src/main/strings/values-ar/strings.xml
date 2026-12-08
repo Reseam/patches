@@ -120,6 +120,8 @@
     <string name="hide_comment_animations_summary">يوقف المؤثرات التي تُطلقها بعض الكلمات في التعليقات.</string>
     <string name="hide_comment_suggestions">إخفاء اقتراحات التعليق</string>
     <string name="hide_comment_suggestions_summary">يُخفي اقتراحات الملصقات والرموز التعبيرية أثناء كتابة تعليق.</string>
+    <string name="always_translate_comments">ترجمة التعليقات دائمًا</string>
+    <string name="always_translate_comments_summary">والردود أيضًا. اضغط مطولًا على تعليق واختر عرض الأصل لقراءة النص الأصلي.</string>
     <string name="hide_search_suggestions">إخفاء اقتراحات البحث</string>
     <string name="hide_search_suggestions_summary">يُخفي «قد يعجبك» في صفحة البحث.</string>
     <string name="disable_search_autoplay">تعطيل التشغيل التلقائي في البحث</string>

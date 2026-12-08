@@ -6,6 +6,8 @@
     <string name="disable_forced_login_description">TikTokがサインインを必須にしている地域でも、アカウントなしで視聴できるようにします。</string>
     <string name="disable_permission_nags">権限リクエストを止める</string>
     <string name="disable_permission_nags_description">連絡先、位置情報、通知など、選んだ権限をTikTokが求めないようにします。</string>
+    <string name="always_translate_comments">コメントを常に翻訳</string>
+    <string name="always_translate_comments_description">他の言語のコメントと返信を自動で翻訳します。</string>
     <string name="hide_ads">広告を非表示</string>
     <string name="hide_ads_description">広告、プロモーション投稿、起動時の全画面広告を非表示にします。</string>
     <string name="flag_overrides">機能フラグの上書き</string>
