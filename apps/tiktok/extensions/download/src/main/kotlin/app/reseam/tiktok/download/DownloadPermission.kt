@@ -6,7 +6,9 @@
 package app.reseam.tiktok.download
 
 import app.reseam.runtime.Export
+import com.ss.android.ugc.aweme.base.model.UrlModel
 import com.ss.android.ugc.aweme.feed.model.ACLCommonShare
+import com.ss.android.ugc.aweme.feed.model.Video
 
 // showType 0 hides Save and 1 hides the download action; 2 shows both.
 private const val SHOWN = 2
@@ -22,6 +24,14 @@ fun allow(permission: ACLCommonShare?): ACLCommonShare? {
     }
     return permission
 }
+
+/**
+ * Posts whose author turned downloads off come without a download address; the address the post
+ * plays from takes its place.
+ */
+@Export
+fun downloadAddress(video: Video?, address: UrlModel?): UrlModel? =
+    address ?: video?.playAddrH264 ?: video?.playAddr
 
 /** Asks for the original, unwatermarked file: photo downloads then pick the clean image. */
 @Export
