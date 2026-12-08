@@ -23,14 +23,14 @@ object SpoofSettings : SettingsGroup(SpoofStrings, "you_tube_settings") {
                 listOf(
                     Choice("tv", SpoofStrings.spoofVideoStreamsClientTv),
                     Choice("visionos", SpoofStrings.spoofVideoStreamsClientVisionos),
+                    Choice("web", SpoofStrings.spoofVideoStreamsClientWeb),
+                    Choice("android", SpoofStrings.spoofVideoStreamsClientAndroid),
+                    Choice("tv_simply", SpoofStrings.spoofVideoStreamsClientTvSimply),
                     Choice("ios_producer", SpoofStrings.spoofVideoStreamsClientIosProducer),
                     Choice("web_live_apps", SpoofStrings.spoofVideoStreamsClientWebLiveApps),
                     Choice("web_kids", SpoofStrings.spoofVideoStreamsClientWebKids),
-                    Choice("web", SpoofStrings.spoofVideoStreamsClientWeb),
-                    Choice("android", SpoofStrings.spoofVideoStreamsClientAndroid),
                     Choice("android_creator", SpoofStrings.spoofVideoStreamsClientAndroidCreator),
                     Choice("tv_unplugged", SpoofStrings.spoofVideoStreamsClientTvUnplugged),
-                    Choice("tv_simply", SpoofStrings.spoofVideoStreamsClientTvSimply),
                 ),
         )
     val userAgentClientSpoof by toggle(default = true)
