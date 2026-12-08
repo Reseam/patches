@@ -2,6 +2,8 @@
 <resources>
     <string name="fix_login">Anmeldung reparieren</string>
     <string name="fix_login_description">Sorgt dafür, dass die Anmeldung mit Google und Facebook funktioniert.</string>
+    <string name="disable_forced_login">Anmeldezwang deaktivieren</string>
+    <string name="disable_forced_login_description">Ermöglicht das Ansehen ohne Konto, wo TikTok eine Anmeldung verlangt.</string>
     <string name="hide_ads">Werbung ausblenden</string>
     <string name="hide_ads_description">Blendet Werbung, beworbene Beiträge und die Vollbildwerbung beim Start aus.</string>
     <string name="flag_overrides">Feature-Flags überschreiben</string>

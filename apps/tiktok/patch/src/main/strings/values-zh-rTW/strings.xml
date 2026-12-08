@@ -2,6 +2,8 @@
 <resources>
     <string name="fix_login">修正登入</string>
     <string name="fix_login_description">讓使用 Google 和 Facebook 登入正常運作。</string>
+    <string name="disable_forced_login">關閉強制登入</string>
+    <string name="disable_forced_login_description">在 TikTok 要求登入的地區無需帳號即可觀看。</string>
     <string name="hide_ads">隱藏廣告</string>
     <string name="hide_ads_description">隱藏廣告、推廣貼文和啟動時的全螢幕廣告。</string>
     <string name="flag_overrides">功能旗標覆寫</string>

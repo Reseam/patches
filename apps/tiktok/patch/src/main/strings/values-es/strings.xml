@@ -2,6 +2,8 @@
 <resources>
     <string name="fix_login">Arreglar inicio de sesión</string>
     <string name="fix_login_description">Hace que funcione el inicio de sesión con Google y Facebook.</string>
+    <string name="disable_forced_login">Desactivar inicio de sesión obligatorio</string>
+    <string name="disable_forced_login_description">Te permite ver sin cuenta donde TikTok exige iniciar sesión.</string>
     <string name="hide_ads">Ocultar anuncios</string>
     <string name="hide_ads_description">Oculta los anuncios, las publicaciones promocionadas y el anuncio a pantalla completa al abrir la app.</string>
     <string name="flag_overrides">Cambiar indicadores de funciones</string>

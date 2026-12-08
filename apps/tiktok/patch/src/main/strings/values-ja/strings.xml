@@ -2,6 +2,8 @@
 <resources>
     <string name="fix_login">ログインを修正</string>
     <string name="fix_login_description">Google と Facebook でのログインが動作するようにします。</string>
+    <string name="disable_forced_login">ログインの強制を無効化</string>
+    <string name="disable_forced_login_description">TikTokがサインインを必須にしている地域でも、アカウントなしで視聴できるようにします。</string>
     <string name="hide_ads">広告を非表示</string>
     <string name="hide_ads_description">広告、プロモーション投稿、起動時の全画面広告を非表示にします。</string>
     <string name="flag_overrides">機能フラグの上書き</string>

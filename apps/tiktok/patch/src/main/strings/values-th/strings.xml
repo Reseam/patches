@@ -2,6 +2,8 @@
 <resources>
     <string name="fix_login">แก้ไขการเข้าสู่ระบบ</string>
     <string name="fix_login_description">ทำให้เข้าสู่ระบบด้วย Google และ Facebook ได้</string>
+    <string name="disable_forced_login">ปิดการบังคับเข้าสู่ระบบ</string>
+    <string name="disable_forced_login_description">ให้ดูได้โดยไม่ต้องมีบัญชีในที่ที่ TikTok บังคับให้ลงชื่อเข้าใช้</string>
     <string name="hide_ads">ซ่อนโฆษณา</string>
     <string name="hide_ads_description">ซ่อนโฆษณา โพสต์ที่โปรโมต และโฆษณาเต็มหน้าจอตอนเปิดแอป</string>
     <string name="flag_overrides">การแทนที่แฟล็กฟีเจอร์</string>

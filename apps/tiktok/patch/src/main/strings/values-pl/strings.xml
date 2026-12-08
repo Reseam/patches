@@ -2,6 +2,8 @@
 <resources>
     <string name="fix_login">Napraw logowanie</string>
     <string name="fix_login_description">Sprawia, że logowanie przez Google i Facebooka działa.</string>
+    <string name="disable_forced_login">Wyłącz wymuszone logowanie</string>
+    <string name="disable_forced_login_description">Pozwala oglądać bez konta tam, gdzie TikTok wymaga zalogowania.</string>
     <string name="hide_ads">Ukryj reklamy</string>
     <string name="hide_ads_description">Ukrywa reklamy, promowane posty i pełnoekranową reklamę przy uruchomieniu.</string>
     <string name="flag_overrides">Nadpisywanie flag funkcji</string>

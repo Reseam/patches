@@ -2,6 +2,8 @@
 <resources>
     <string name="fix_login">Sửa lỗi đăng nhập</string>
     <string name="fix_login_description">Giúp đăng nhập bằng Google và Facebook hoạt động.</string>
+    <string name="disable_forced_login">Tắt bắt buộc đăng nhập</string>
+    <string name="disable_forced_login_description">Cho phép xem mà không cần tài khoản ở nơi TikTok bắt buộc đăng nhập.</string>
     <string name="hide_ads">Ẩn quảng cáo</string>
     <string name="hide_ads_description">Ẩn quảng cáo, bài viết được quảng bá và quảng cáo toàn màn hình khi khởi động.</string>
     <string name="flag_overrides">Ghi đè cờ tính năng</string>

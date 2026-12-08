@@ -2,6 +2,8 @@
 <resources>
     <string name="fix_login">رفع مشکل ورود</string>
     <string name="fix_login_description">ورود با Google و Facebook را درست می‌کند.</string>
+    <string name="disable_forced_login">غیرفعال کردن ورود اجباری</string>
+    <string name="disable_forced_login_description">امکان تماشا بدون حساب را در جاهایی که TikTok ورود را الزامی می‌کند فراهم می‌کند.</string>
     <string name="hide_ads">پنهان کردن تبلیغات</string>
     <string name="hide_ads_description">تبلیغات، پست‌های تبلیغاتی و تبلیغ تمام‌صفحهٔ هنگام شروع را پنهان می‌کند.</string>
     <string name="flag_overrides">بازنویسی پرچم‌های ویژگی</string>

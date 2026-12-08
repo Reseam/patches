@@ -2,6 +2,8 @@
 <resources>
     <string name="fix_login">로그인 수정</string>
     <string name="fix_login_description">Google과 Facebook으로 로그인할 수 있게 합니다.</string>
+    <string name="disable_forced_login">강제 로그인 끄기</string>
+    <string name="disable_forced_login_description">TikTok이 로그인을 요구하는 곳에서도 계정 없이 볼 수 있게 합니다.</string>
     <string name="hide_ads">광고 숨기기</string>
     <string name="hide_ads_description">광고, 프로모션 게시물, 시작 시 전체 화면 광고를 숨깁니다.</string>
     <string name="flag_overrides">기능 플래그 재정의</string>
