@@ -2,6 +2,8 @@
 <resources>
     <string name="fix_login">Girişi düzelt</string>
     <string name="fix_login_description">Google ve Facebook ile oturum açmayı çalışır hale getirir.</string>
+    <string name="disable_forced_login">Zorunlu girişi devre dışı bırak</string>
+    <string name="disable_forced_login_description">TikTok\'un giriş yapmayı zorunlu kıldığı yerlerde hesapsız izlemeni sağlar.</string>
     <string name="hide_ads">Reklamları gizle</string>
     <string name="hide_ads_description">Reklamları, tanıtılan gönderileri ve açılıştaki tam ekran reklamı gizler.</string>
     <string name="flag_overrides">Özellik bayrağı geçersiz kılmaları</string>

@@ -2,6 +2,8 @@
 <resources>
     <string name="fix_login">लॉगिन ठीक करें</string>
     <string name="fix_login_description">Google और Facebook से साइन इन चालू करता है।</string>
+    <string name="disable_forced_login">ज़बरदस्ती लॉगिन बंद करें</string>
+    <string name="disable_forced_login_description">जहाँ TikTok साइन इन ज़रूरी करता है, वहाँ बिना अकाउंट के देखने देता है।</string>
     <string name="hide_ads">विज्ञापन छिपाएँ</string>
     <string name="hide_ads_description">विज्ञापन, प्रचारित पोस्ट और ऐप खुलते समय का फ़ुल-स्क्रीन विज्ञापन छिपाता है।</string>
     <string name="flag_overrides">फ़ीचर फ़्लैग बदलें</string>
