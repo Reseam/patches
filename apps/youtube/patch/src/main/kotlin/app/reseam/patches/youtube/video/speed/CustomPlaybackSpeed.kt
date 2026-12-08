@@ -29,6 +29,7 @@ import app.reseam.patches.youtube.internal.disableBooleanFeature
 import app.reseam.patches.youtube.internal.hookLithoText
 import app.reseam.patches.youtube.internal.lithoRecyclerViewBinder
 import app.reseam.patches.youtube.internal.lithoTextHook
+import app.reseam.patches.youtube.internal.playbackRateSetter
 import app.reseam.patches.youtube.internal.videoInformationHook
 import app.reseam.patches.youtubecommon.lithoFilter
 import app.reseam.patches.youtubecommon.registerLithoFilter
@@ -47,15 +48,6 @@ internal val oldPlaybackSpeedMenu = method("old playback speed menu") {
 
 private val oldPlaybackSpeedMenuClass = classTarget("old playback speed menu class") {
     bytecode.findClass(oldPlaybackSpeedMenu.owner) ?: error("The old playback speed menu class is missing")
-}
-
-// Older releases clamp the rate without logging the setter's name or taking server limits.
-private val playbackRateBounds = method("playback rate bounds") {
-    flags(AccessFlags.PUBLIC or AccessFlags.FINAL)
-    returns(Type.Void)
-    param(0, Type.Float)
-    literals(0.25f.toRawBits().toLong(), 4.0f.toRawBits().toLong())
-    calls { owner("java.lang.Float"); name("isNaN"); params(Type.Float); returns(Type.Boolean) }
 }
 
 // Older releases predate server-provided playback speed limits.
@@ -121,13 +113,13 @@ val customPlaybackSpeed = patch(YouTubePatchStrings.customPlaybackSpeed) {
     )
 
     execute {
-        playbackRateBounds.point("minimum playback speed") {
+        playbackRateSetter.point("minimum playback speed") {
             opcode(Opcode.CONST_HIGH16)
             literal((0.25f.toRawBits()).toLong())
         }.captureAs("minimum", Type.Float).after {
             capture("minimum").assign(staticField(CustomPlaybackSpeed.minimumSpeed))
         }
-        playbackRateBounds.point("maximum playback speed") {
+        playbackRateSetter.point("maximum playback speed") {
             opcode(Opcode.CONST_HIGH16)
             literal((4.0f.toRawBits()).toLong())
         }.captureAs("maximum", Type.Float).after {

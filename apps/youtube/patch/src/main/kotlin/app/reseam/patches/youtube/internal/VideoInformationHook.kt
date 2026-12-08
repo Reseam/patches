@@ -85,6 +85,7 @@ val videoInformationHook = patch {
         }
         playerTimeMethod.before { VideoInformation.setVideoWindow(param(2), param(3)) }
         setPlaybackSpeedMethod.before { VideoInformation.videoSpeedChanged(param(0)) }
+        appliedPlaybackRate.before { VideoInformation.videoSpeedChanged(capture("playbackRate")) }
         legacySpeedSelection.after {
             VideoInformation.userSelectedPlaybackSpeed(capture("selectedSpeed"))
         }
@@ -109,6 +110,9 @@ val videoInformationHook = patch {
         if (videoSpeedChangedHooks.values.isNotEmpty()) {
             setPlaybackSpeedMethod.before {
                 videoSpeedChangedHooks.values.forEach { call(it, param(0)) }
+            }
+            appliedPlaybackRate.before {
+                videoSpeedChangedHooks.values.forEach { call(it, capture("playbackRate")) }
             }
         }
 

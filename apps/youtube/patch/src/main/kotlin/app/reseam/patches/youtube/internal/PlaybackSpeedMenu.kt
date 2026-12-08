@@ -73,3 +73,20 @@ private val speedChangedMethod = method("speedChangedMethod") {
 internal val speedChangedValue = speedChangedMethod.point {
     calls(setPlaybackSpeedMethod)
 }.captureArgumentAs("playbackSpeed", 1, Type.Float)
+
+/**
+ * The player's rate setter: it clamps the requested rate and hands it to the player, or posts itself to run later.
+ * Older releases clamp the rate without logging the setter's name or taking server limits.
+ */
+internal val playbackRateSetter = method("playback rate setter") {
+    flags(AccessFlags.PUBLIC or AccessFlags.FINAL)
+    returns(Type.Void)
+    param(0, Type.Float)
+    literals(0.25f.toRawBits().toLong(), 4.0f.toRawBits().toLong())
+    calls { owner("java.lang.Float"); name("isNaN"); params(Type.Float); returns(Type.Boolean) }
+}
+
+/** The rate the player gets, which YouTube also sets by itself (a new video keeps the session's rate). */
+internal val appliedPlaybackRate = playbackRateSetter.point {
+    invokeInterface { params(Type.Float); returns(Type.Void) }
+}.captureArgumentAs("playbackRate", 1, Type.Float)

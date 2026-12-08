@@ -51,7 +51,6 @@ object VideoInformation {
         playerController = WeakReference(controller)
         videoTime = -1
         videoLength = 0
-        playbackSpeed = 1f
         VideoQuality.reset()
     }
 
