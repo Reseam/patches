@@ -2,6 +2,9 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="spoof_video_streams_client_tv">TV (SABR)</string>
     <string name="spoof_video_streams_client_web">Web (SABR)</string>
+    <string name="spoof_video_streams_client_web_live_apps">Web Live Apps</string>
+    <string name="spoof_video_streams_client_web_kids">Web Kids</string>
+    <string name="spoof_video_streams_client_tv_unplugged">TV Unplugged</string>
     <string name="spoof_video_streams_client_tv_simply">TV Simply</string>
     <string name="spoof_video_streams_stats_for_nerds">통계에 위장한 클라이언트 표시</string>
     <string name="spoof_video_streams_stats_for_nerds_summary">전문가용 통계에 스트림 클라이언트를 표시합니다.</string>
@@ -14,6 +17,9 @@
     <string name="user_agent_client_spoof_summary">요청에서 원래 앱으로 보고해 YouTube가 받아들이게 합니다.</string>
     <string name="spoof_client_tv">TV (SABR)</string>
     <string name="spoof_client_web">Web (SABR)</string>
+    <string name="spoof_client_web_live_apps">Web Live Apps</string>
+    <string name="spoof_client_web_kids">Web Kids</string>
+    <string name="spoof_client_tv_unplugged">TV Unplugged</string>
     <string name="spoof_client_tv_simply">TV Simply</string>
     <string name="spoof_client_native">네이티브</string>
 </resources>
