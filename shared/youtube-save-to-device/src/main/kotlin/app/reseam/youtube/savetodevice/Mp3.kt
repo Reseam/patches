@@ -8,6 +8,9 @@ import android.media.MediaCodec
 import android.media.MediaDataSource
 import android.media.MediaExtractor
 import android.media.MediaFormat
+import app.reseam.savetodevice.Tags
+import app.reseam.savetodevice.UnsupportedFormatException
+import app.reseam.savetodevice.id3Tag
 import java.io.OutputStream
 
 private const val OUTPUT_TIMEOUT_US = 10_000L
@@ -20,7 +23,7 @@ internal fun writeMp3(stream: CachedStream, output: OutputStream, tags: Tags, on
         extractor.setDataSource(CachedStreamSource(stream))
         val formats = List(extractor.trackCount, extractor::getTrackFormat)
         val track = formats.indexOfFirst { it.mime.startsWith("audio/") }
-        if (track < 0) throw UnsupportedFormatException(formats.map { it.mime })
+        if (track < 0) throw UnsupportedFormatException("No container for ${formats.map { it.mime }}")
         extractor.selectTrack(track)
         val format = formats[track]
         val decoder = MediaCodec.createDecoderByType(format.mime)
@@ -82,7 +85,7 @@ private fun mp3Encoder(pcm: MediaFormat): Mp3Encoder {
         if (pcm.containsKey(MediaFormat.KEY_PCM_ENCODING)) pcm.getInteger(MediaFormat.KEY_PCM_ENCODING)
         else AudioFormat.ENCODING_PCM_16BIT
     if (channels !in 1..2 || encoding != AudioFormat.ENCODING_PCM_16BIT)
-        throw UnsupportedFormatException(listOf("audio/raw; channels=$channels; encoding=$encoding"))
+        throw UnsupportedFormatException("No container for audio/raw; channels=$channels; encoding=$encoding")
     return Mp3Encoder(pcm.getInteger(MediaFormat.KEY_SAMPLE_RATE), channels)
 }
 

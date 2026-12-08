@@ -25,10 +25,11 @@ import app.reseam.patches.youtubemusic.core.youTubeMusicSettings
 import app.reseam.patches.youtubemusic.layout.bindMenuRow
 import app.reseam.patches.youtubesavetodevice.saveNewDownloads
 import app.reseam.patches.youtubesavetodevice.useOneTransferExecutor
+import app.reseam.savetodevice.settings.SaveToDeviceSettings
 import app.reseam.youtube.savetodevice.bindings.SaveToDevice
 import app.reseam.youtubemusic.downloads.bindings.SaveToDeviceMenu
-import app.reseam.youtubesavetodevice.settings.SaveToDeviceSettings
 import app.reseam.youtubemusic.settings.YouTubeMusicStrings
+import app.reseam.youtubesavetodevice.settings.SaveFormatSettings
 
 val saveToDevice = patch(YouTubeMusicPatchStrings.saveToDevice) {
     description(YouTubeMusicPatchStrings.saveToDeviceDescription)
@@ -40,7 +41,7 @@ val saveToDevice = patch(YouTubeMusicPatchStrings.saveToDevice) {
             YouTubeMusicSettingsPages.Playback,
             YouTubeMusicStrings.sectionDownloads,
             SaveToDeviceSettings.saveFolder,
-            SaveToDeviceSettings.saveAs,
+            SaveFormatSettings.saveAs,
             SaveToDeviceSettings.saveNewDownloads,
         ),
     )

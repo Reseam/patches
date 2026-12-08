@@ -1,7 +1,7 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-package app.reseam.youtube.savetodevice
+package app.reseam.savetodevice
 
 import java.io.ByteArrayOutputStream
 import java.nio.ByteBuffer
@@ -11,7 +11,7 @@ private const val UTF_16: Byte = 1
 private const val FRONT_COVER: Byte = 3
 
 /** An ID3v2.3 tag, the version car stereos and older players read. */
-internal fun id3Tag(tags: Tags): ByteArray {
+fun id3Tag(tags: Tags): ByteArray {
     val frames = ByteArrayOutputStream()
     // A frame: its ID, the body's size as a plain 32-bit number, two flag bytes.
     fun frame(id: String, body: ByteArray) {

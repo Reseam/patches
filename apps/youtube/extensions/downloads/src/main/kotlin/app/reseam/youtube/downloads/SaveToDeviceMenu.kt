@@ -30,7 +30,7 @@ import app.reseam.youtube.savetodevice.removeVideosWith
 import app.reseam.youtube.savetodevice.saveMenuItem
 import app.reseam.youtube.savetodevice.savePlaylist
 import app.reseam.youtube.settings.DownloadSettings
-import app.reseam.youtubesavetodevice.settings.SaveToDeviceStrings
+import app.reseam.youtubesavetodevice.settings.YouTubeSaveToDeviceStrings
 
 // An icon YouTube draws in menus: a phone with a download arrow.
 internal const val ICON_OUTLINE_MOBILE_DOWNLOAD = 760L
@@ -128,7 +128,7 @@ fun onPageMenuItem(command: ByteArray) {
 fun addToPageMenu(menu: Menu, items: SparseArray<*>) {
     val playlistId = pagePlaylistId ?: return
     if (!DownloadSettings.unlockDownloads.value && !isPlaylistSaved(YouTubeContext.applicationContext, playlistId)) return
-    menu.add(Menu.NONE, Menu.NONE, items.size(), SaveToDeviceStrings.saveToDevice).setOnMenuItemClickListener {
+    menu.add(Menu.NONE, Menu.NONE, items.size(), YouTubeSaveToDeviceStrings.saveToDevice).setOnMenuItemClickListener {
         YouTubeContext.mainActivity?.let { activity ->
             savePlaylist(activity, playlistId) { Commands.route(downloadPlaylist(playlistId)) }
         }

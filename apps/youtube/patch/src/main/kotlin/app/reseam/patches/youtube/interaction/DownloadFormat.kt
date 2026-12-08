@@ -10,8 +10,8 @@ import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.patches.youtube.core.YouTubeSettingsPages
 import app.reseam.patches.youtube.core.youTubeSettings
 import app.reseam.patches.youtubespoof.chooseDownloadFormat
+import app.reseam.savetodevice.settings.SaveToDeviceStrings
 import app.reseam.youtube.settings.DownloadSettings
-import app.reseam.youtubesavetodevice.settings.SaveToDeviceStrings
 
 val downloadFormat = patch(YouTubePatchStrings.downloadFormat) {
     description(YouTubePatchStrings.downloadFormatDescription)

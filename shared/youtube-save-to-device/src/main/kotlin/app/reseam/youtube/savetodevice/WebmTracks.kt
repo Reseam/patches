@@ -3,6 +3,7 @@
 
 package app.reseam.youtube.savetodevice
 
+import app.reseam.savetodevice.UnsupportedFormatException
 import java.io.IOException
 import java.nio.ByteBuffer
 import java.nio.ByteOrder
@@ -63,7 +64,7 @@ internal fun webmTrack(stream: CachedStream): Track {
                 vp09(video, stream.read(first.position, first.size), frameRate)
             }
             OPUS -> opus(source.codecPrivate ?: throw IOException("No Opus header"))
-            else -> throw UnsupportedFormatException(listOf(source.codec))
+            else -> throw UnsupportedFormatException("No container for ${source.codec}")
         }
     val track = Track(stream, trak(audio, timescale, entry, source.videoSettings), movieHeader())
     var index = 0

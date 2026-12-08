@@ -3,9 +3,7 @@
 
 package app.reseam.youtube.savetodevice
 
-import java.io.IOException
-
-internal class UnsupportedFormatException(formats: List<String>) : IOException("No container for $formats")
+import app.reseam.savetodevice.UnsupportedFormatException
 
 internal enum class Container(val subtype: String, private val audioExtension: String, private val holdsVideo: Boolean = true) {
     MP4("mp4", "m4a"),
@@ -23,7 +21,7 @@ internal enum class Container(val subtype: String, private val audioExtension: S
             return when {
                 subtypes == setOf(WEBM.subtype) -> WEBM
                 subtypes.all { it == MP4.subtype || it == WEBM.subtype } -> MP4
-                else -> throw UnsupportedFormatException(streams.map(SavedStream::mimeType))
+                else -> throw UnsupportedFormatException("No container for ${streams.map(SavedStream::mimeType)}")
             }
         }
     }

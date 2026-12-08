@@ -10,10 +10,12 @@ import android.content.Context
 import android.net.Uri
 import app.reseam.bundle.postToMainThread
 import app.reseam.runtime.Export
+import app.reseam.savetodevice.saveFolder
+import app.reseam.savetodevice.settings.SaveToDeviceSettings
+import app.reseam.savetodevice.settings.SaveToDeviceStrings
 import app.reseam.youtube.core.YouTubeContext
 import app.reseam.youtube.core.showToast
-import app.reseam.youtubesavetodevice.settings.SaveToDeviceSettings
-import app.reseam.youtubesavetodevice.settings.SaveToDeviceStrings
+import app.reseam.youtubesavetodevice.settings.YouTubeSaveToDeviceStrings
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.atomic.AtomicBoolean
 
@@ -91,7 +93,7 @@ fun onDownloadStatus(videoId: String?, status: String?) {
             pending.removeRequested(video)
             if (video in pending.waiting) {
                 pending.remove(video)
-                showToast(SaveToDeviceStrings.saveFailedDownload)
+                showToast(YouTubeSaveToDeviceStrings.saveFailedDownload)
             }
         }
         else -> return
@@ -161,15 +163,15 @@ internal fun request(activity: Activity, target: SaveTarget, download: (() -> Un
     val pending = PendingSaves(context)
     val store = OfflineStore(context)
     when {
-        target in pending && target in store -> showToast(SaveToDeviceStrings.alreadySaving)
+        target in pending && target in store -> showToast(YouTubeSaveToDeviceStrings.alreadySaving)
         store.isSaved(target) -> {
-            showToast(SaveToDeviceStrings.savingToDevice)
+            showToast(YouTubeSaveToDeviceStrings.savingToDevice)
             enqueue(context, tree, target) { showToast(it.message) }
         }
-        download == null || target in store -> showToast(SaveToDeviceStrings.saveFailedIncomplete)
+        download == null || target in store -> showToast(YouTubeSaveToDeviceStrings.saveFailedIncomplete)
         else -> {
             pending.add(target)
-            showToast(SaveToDeviceStrings.savingAfterDownload)
+            showToast(YouTubeSaveToDeviceStrings.savingAfterDownload)
             starting = target
             download()
             starting = null
@@ -181,12 +183,4 @@ private fun withSaveFolder(activity: Activity, save: (Context, Uri) -> Unit) {
     val context = activity.applicationContext
     saveFolder(context)?.let { return save(context, it) }
     SaveToDeviceSettings.saveFolder.pick(activity) { saveFolder(context)?.let { save(context, it) } }
-}
-
-// The chosen folder while the app still holds write access to it.
-private fun saveFolder(context: Context): Uri? {
-    val folder = SaveToDeviceSettings.saveFolder.value.takeIf { it.startsWith("content://") }?.let(Uri::parse)
-    return folder?.takeIf { uri ->
-        context.contentResolver.persistedUriPermissions.any { it.uri == uri && it.isWritePermission }
-    }
 }

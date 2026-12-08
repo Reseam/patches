@@ -8,7 +8,7 @@ import android.content.Context
 import android.util.Base64
 import app.reseam.youtube.core.Menus
 import app.reseam.youtube.core.Proto
-import app.reseam.youtubesavetodevice.settings.SaveToDeviceStrings
+import app.reseam.youtubesavetodevice.settings.YouTubeSaveToDeviceStrings
 import java.util.WeakHashMap
 
 // Whether a menu item is greyed out.
@@ -62,7 +62,7 @@ private fun serviceItem(iconType: Long, renderer: ByteArray = ByteArray(0)): Byt
         Proto.replace(
             renderer,
             mapOf(
-                Menus.ITEM_TEXT to Menus.text(SaveToDeviceStrings.saveToDevice),
+                Menus.ITEM_TEXT to Menus.text(YouTubeSaveToDeviceStrings.saveToDevice),
                 Menus.ITEM_ICON to Menus.icon(iconType),
                 Menus.ITEM_COMMAND to null,
                 ITEM_DISABLED to null,

@@ -3,17 +3,8 @@
 
 package app.reseam.youtube.savetodevice
 
+import app.reseam.savetodevice.Tags
 import java.nio.ByteBuffer
-
-internal class Tags(
-    val title: String,
-    val artist: String?,
-    val album: String?,
-    val track: Pair<Int, Int>?,
-    val cover: Cover?,
-)
-
-internal class Cover(val bytes: ByteArray, val png: Boolean)
 
 // iTunes metadata well-known data types.
 private const val DATA_IMPLICIT = 0

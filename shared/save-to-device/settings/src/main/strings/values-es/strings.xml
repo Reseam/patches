@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="section_save_to_device">Guardar en el dispositivo</string>
+    <string name="save_folder">Carpeta de guardado</string>
+    <string name="save_folder_summary">Adónde van los archivos guardados. La eliges la primera vez que guardas.</string>
+    <string name="save_new_downloads">Guardar descargas nuevas en el dispositivo</string>
+    <string name="save_new_downloads_summary">También guarda cada descarga cuando termina.</string>
+    <string name="notification_channel">Descargas guardadas</string>
+    <string name="saving">Guardando <xliff:g id="title">%1$s</xliff:g></string>
+    <string name="saved"><xliff:g id="title">%1$s</xliff:g> guardado</string>
+    <string name="save_failed">No se pudo guardar <xliff:g id="title">%1$s</xliff:g></string>
+    <string name="save_failed_unsupported">El formato de la descarga no se puede guardar como archivo.</string>
+    <string name="save_failed_folder">La carpeta de guardado ya no está disponible. Elígela de nuevo en Ajustes de Reseam.</string>
+    <string name="save_failed_space">No hay espacio suficiente en la carpeta de guardado.</string>
+    <string name="open">Abrir</string>
+</resources>

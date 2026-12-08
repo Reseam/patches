@@ -23,6 +23,7 @@ import app.reseam.patch.point
 import app.reseam.patch.points
 import app.reseam.patch.reserveLocal
 import app.reseam.patch.settings.section
+import app.reseam.patches.bundle.addNativeLibrary
 import app.reseam.patches.youtube.YouTubePatchStrings
 import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.patches.youtube.core.YouTubeSettingsPages
@@ -34,15 +35,15 @@ import app.reseam.patches.youtube.internal.mainActivityHook
 import app.reseam.patches.youtube.internal.menuSheetTap
 import app.reseam.patches.youtube.internal.navigationEndpoint
 import app.reseam.patches.youtube.internal.routeEndpoint
-import app.reseam.patches.bundle.addNativeLibrary
 import app.reseam.patches.youtubecommon.parseProtobuf
 import app.reseam.patches.youtubecommon.protobufBytes
 import app.reseam.patches.youtubesavetodevice.saveNewDownloads
 import app.reseam.patches.youtubesavetodevice.useOneTransferExecutor
+import app.reseam.savetodevice.settings.SaveToDeviceSettings
+import app.reseam.savetodevice.settings.SaveToDeviceStrings
 import app.reseam.youtube.downloads.bindings.SaveToDeviceMenu
 import app.reseam.youtube.savetodevice.bindings.SaveToDevice
-import app.reseam.youtubesavetodevice.settings.SaveToDeviceSettings
-import app.reseam.youtubesavetodevice.settings.SaveToDeviceStrings
+import app.reseam.youtubesavetodevice.settings.SaveFormatSettings
 
 private const val LIST_POPUP_WINDOW = "android.widget.ListPopupWindow"
 
@@ -61,7 +62,7 @@ val saveToDevice = patch(YouTubePatchStrings.saveToDevice) {
             YouTubeSettingsPages.Downloads,
             SaveToDeviceStrings.sectionSaveToDevice,
             SaveToDeviceSettings.saveFolder,
-            SaveToDeviceSettings.saveAs,
+            SaveFormatSettings.saveAs,
             SaveToDeviceSettings.saveNewDownloads,
         ),
     )
