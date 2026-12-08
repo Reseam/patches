@@ -69,6 +69,17 @@ internal enum class ClientType(
         osName = "iPhone",
         osVersion = "18.3.2.22D82",
     ),
+    WEB_KIDS(
+        "web_kids",
+        "WEB_KIDS",
+        76,
+        WebPlayer.USER_AGENT,
+        "Web Kids",
+        true,
+        false,
+        { SpoofStrings.spoofClientWebKids },
+        clientVersion = "2.20261204.11.00",
+    ),
     WEB(
         "web",
         "WEB",
