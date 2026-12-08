@@ -154,12 +154,14 @@ internal object StreamingDataRequest {
             ?: startRequest(videoId, requestHeaders, cached?.reloadToken)
     }
 
+    // A download keeps its client's whole player response, captions included, so downloads follow the fixed
+    // client order whatever the preferred client.
     @Synchronized
     fun offlineRequest(videoId: String): StreamRequest =
         StreamRequest(
             videoId,
             offlineHeaders.ifEmpty { requestHeaders },
-            configuration,
+            configuration.copy(clients = ClientType.entries),
             generation,
             null,
             true,
