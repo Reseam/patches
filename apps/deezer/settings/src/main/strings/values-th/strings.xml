@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="on_demand_playback">เปิดการเล่นตามต้องการ</string>
-    <string name="on_demand_playback_summary">เลือกเพลงใดก็ได้ ข้ามและเลื่อนได้อย่างอิสระ และแก้ไขคิวได้</string>
     <string name="allow_downloads">อนุญาตการดาวน์โหลด</string>
     <string name="block_ads">บล็อกโฆษณา</string>
     <string name="hide_premium_upsells">ซ่อนการชวนอัปเกรด Premium</string>
     <string name="route_through_proxy">เล่นในที่ที่ไม่มี Deezer</string>
-    <string name="route_through_proxy_summary">ในที่ที่ Deezer ไม่ให้บริการ คำขอแคตตาล็อกจะส่งผ่านเซิร์ฟเวอร์ของ Reseam ในสหรัฐอเมริกา ในที่อื่นจะไม่มีอะไรเปลี่ยนแปลง เพลงและภาพปกจะดาวน์โหลดผ่านการเชื่อมต่อของคุณเองเสมอ</string>
+    <string name="route_through_proxy_summary">เซิร์ฟเวอร์ของ Reseam ในสหรัฐอเมริกาเห็นสิ่งที่คุณเรียกดูและเล่น</string>
     <string name="proxy_credential">ข้อมูลรับรองพร็อกซี</string>
     <string name="section_playback">การเล่น</string>
     <string name="section_downloads">ดาวน์โหลด</string>

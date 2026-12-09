@@ -13,7 +13,7 @@
     <string name="save_to_device">Cihaza kaydet</string>
     <string name="save_to_device_description">İndirilen parçaları seçtiğiniz bir klasöre ses dosyası olarak kaydeder.</string>
     <string name="block_play_reports">Dinleme raporlarını engelle</string>
-    <string name="block_play_reports_description">Deezer\'ın dinlediğiniz parçaları kaydetmesini engeller. Bu, Deezer\'ın yayını kısıtladığı bölgelerde tetiklediği zorunlu oturum kapatmayı da önler.</string>
+    <string name="block_play_reports_description">Deezer\'ın dinlediğiniz parçaları kaydetmesini engeller. Bu, Deezer\'ın kullanılamadığı yerlerde oturumun kapanmasını da önler.</string>
     <string name="route_through_proxy">Deezer\'ın olmadığı yerde dinle</string>
-    <string name="route_through_proxy_description">Deezer\'ın hizmet vermediği ülkelerde, katalog isteklerini Reseam\'in ABD\'deki sunucusu üzerinden göndererek parçaları çalmanızı sağlar. Yalnızca Deezer bulunduğunuz yerde kullanılamadığını bildirdiğinde kullanılır. Müzik ve kapak görselleri her zaman kendi bağlantınız üzerinden indirilir.</string>
+    <string name="route_through_proxy_description">Deezer\'ın isteklerini Reseam\'in ABD\'deki sunucusu üzerinden göndererek Deezer\'ın kullanılamadığı yerlerde parça çalmanızı sağlar. Bu sunucu neye göz attığınızı ve ne dinlediğinizi görür.</string>
 </resources>

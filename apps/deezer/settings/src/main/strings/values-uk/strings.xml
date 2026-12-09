@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="on_demand_playback">Увімкнути відтворення на вимогу</string>
-    <string name="on_demand_playback_summary">Вибирайте будь-який трек, вільно пропускайте й перемотуйте та редагуйте чергу.</string>
     <string name="allow_downloads">Дозволити завантаження</string>
     <string name="block_ads">Блокувати рекламу</string>
     <string name="hide_premium_upsells">Приховати пропозиції Premium</string>
     <string name="route_through_proxy">Слухати там, де Deezer недоступний</string>
-    <string name="route_through_proxy_summary">Там, де Deezer не працює, запити до каталогу йдуть через сервер Reseam у США. В інших місцях нічого не змінюється. Музика й обкладинки завжди завантажуються через ваше власне підключення.</string>
+    <string name="route_through_proxy_summary">Сервер Reseam у США бачить, що ви переглядаєте й слухаєте.</string>
     <string name="proxy_credential">Облікові дані проксі</string>
     <string name="section_playback">Відтворення</string>
     <string name="section_downloads">Завантаження</string>

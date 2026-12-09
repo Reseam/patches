@@ -13,7 +13,7 @@
     <string name="save_to_device">ذخیره در دستگاه</string>
     <string name="save_to_device_description">قطعه‌های بارگیری‌شده را به‌صورت فایل صوتی در پوشه‌ای که انتخاب می‌کنید ذخیره می‌کند.</string>
     <string name="block_play_reports">مسدود کردن گزارش پخش</string>
-    <string name="block_play_reports_description">نمی‌گذارد Deezer قطعه‌هایی را که پخش می‌کنید ثبت کند و جلوی خروج اجباری از حساب را هم می‌گیرد که Deezer در مناطقی که پخش را محدود می‌کند انجام می‌دهد.</string>
+    <string name="block_play_reports_description">نمی‌گذارد Deezer قطعه‌هایی را که پخش می‌کنید ثبت کند و جلوی خروج از حساب را هم در جاهایی که Deezer در دسترس نیست می‌گیرد.</string>
     <string name="route_through_proxy">پخش در جایی که Deezer در دسترس نیست</string>
-    <string name="route_through_proxy_description">با ارسال درخواست‌های کاتالوگ از طریق سرور Reseam در آمریکا، پخش قطعه‌ها را در کشورهایی که Deezer در آن‌ها خدمات نمی‌دهد ممکن می‌کند. فقط وقتی به کار می‌رود که Deezer اعلام کند در محل شما در دسترس نیست. موسیقی و تصویر جلد همیشه با اتصال خود شما بارگیری می‌شود.</string>
+    <string name="route_through_proxy_description">با ارسال درخواست‌های Deezer از طریق سرور Reseam در آمریکا، پخش قطعه‌ها را در جاهایی که Deezer در دسترس نیست ممکن می‌کند. این سرور می‌بیند چه چیزی مرور و پخش می‌کنید.</string>
 </resources>

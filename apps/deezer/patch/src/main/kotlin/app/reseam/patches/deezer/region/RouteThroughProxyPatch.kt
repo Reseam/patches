@@ -5,6 +5,7 @@ package app.reseam.patches.deezer.region
 
 import app.reseam.deezer.proxy.bindings.DeezerProxy
 import app.reseam.deezer.proxy.bindings.ProxyRoute
+import app.reseam.deezer.proxy.bindings.SimCarrier
 import app.reseam.deezer.settings.DeezerStrings
 import app.reseam.deezer.settings.RegionSettings
 import app.reseam.patch.Type
@@ -23,6 +24,7 @@ import app.reseam.patches.deezer.core.deezerSettings
 private const val OBJECT = "java.lang.Object"
 private const val ITERABLE = "Ljava/lang/Iterable;"
 private const val ARRAY_LIST = "Ljava/util/ArrayList;"
+private const val TELEPHONY_MANAGER = "android.telephony.TelephonyManager"
 
 val routeThroughProxy = patch(DeezerPatchStrings.routeThroughProxy) {
     description(DeezerPatchStrings.routeThroughProxyDescription)
@@ -56,6 +58,18 @@ val routeThroughProxy = patch(DeezerPatchStrings.routeThroughProxy) {
             builder.call(requestBuilderHeader, param(2), param(3))
             returnValue(builder.callVirtual(requestBuilder.descriptor, "build", "()${request.descriptor}"))
         }
+
+        val simReads = listOf(
+            SimCarrier.getSimCountryIso,
+            SimCarrier.getNetworkCountryIso,
+            SimCarrier.getSimOperator,
+            SimCarrier.getNetworkOperator,
+            SimCarrier.getSimOperatorName,
+            SimCarrier.getNetworkOperatorName,
+        )
+        val redirected = simReads.sumOf { bytecode.redirectCalls(TELEPHONY_MANAGER, it.name, it) }
+        check(redirected > 0) { "No TelephonyManager SIM reads to redirect" }
+        log.info("Redirected $redirected SIM reads")
     }
 }
 

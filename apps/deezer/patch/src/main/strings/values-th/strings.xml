@@ -13,7 +13,7 @@
     <string name="save_to_device">บันทึกลงในอุปกรณ์</string>
     <string name="save_to_device_description">บันทึกเพลงที่ดาวน์โหลดไว้เป็นไฟล์เสียงในโฟลเดอร์ที่คุณเลือก</string>
     <string name="block_play_reports">บล็อกรายงานการเล่น</string>
-    <string name="block_play_reports_description">ป้องกันไม่ให้ Deezer บันทึกเพลงที่คุณเล่น ซึ่งช่วยป้องกันการบังคับออกจากระบบที่ Deezer ทำในภูมิภาคที่จำกัดการสตรีมด้วย</string>
+    <string name="block_play_reports_description">ป้องกันไม่ให้ Deezer บันทึกเพลงที่คุณเล่น ซึ่งช่วยป้องกันการออกจากระบบในที่ที่ไม่มี Deezer ให้บริการด้วย</string>
     <string name="route_through_proxy">เล่นในที่ที่ไม่มี Deezer</string>
-    <string name="route_through_proxy_description">ช่วยให้เล่นเพลงได้ในประเทศที่ Deezer ไม่ให้บริการ โดยส่งคำขอแคตตาล็อกผ่านเซิร์ฟเวอร์ของ Reseam ในสหรัฐอเมริกา ใช้เฉพาะเมื่อ Deezer แจ้งว่าไม่พร้อมให้บริการในที่ที่คุณอยู่ เพลงและภาพปกจะดาวน์โหลดผ่านการเชื่อมต่อของคุณเองเสมอ</string>
+    <string name="route_through_proxy_description">ช่วยให้เล่นเพลงได้ในที่ที่ไม่มี Deezer ให้บริการ โดยส่งคำขอของ Deezer ผ่านเซิร์ฟเวอร์ของ Reseam ในสหรัฐอเมริกา ซึ่งเห็นสิ่งที่คุณเรียกดูและเล่น</string>
 </resources>

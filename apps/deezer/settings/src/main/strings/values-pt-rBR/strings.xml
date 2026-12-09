@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="on_demand_playback">Ativar reprodução sob demanda</string>
-    <string name="on_demand_playback_summary">Escolha qualquer faixa, pule e avance livremente e edite a fila.</string>
     <string name="allow_downloads">Permitir downloads</string>
     <string name="block_ads">Bloquear anúncios</string>
     <string name="hide_premium_upsells">Ocultar ofertas do Premium</string>
     <string name="route_through_proxy">Tocar onde o Deezer não está disponível</string>
-    <string name="route_through_proxy_summary">Onde o Deezer não tem serviço, envia as solicitações do catálogo pelo servidor do Reseam nos EUA. Em outros lugares, nada muda. Música e capas sempre são baixadas pela sua própria conexão.</string>
+    <string name="route_through_proxy_summary">O servidor do Reseam nos EUA vê o que você navega e ouve.</string>
     <string name="proxy_credential">Credencial do proxy</string>
     <string name="section_playback">Reprodução</string>
     <string name="section_downloads">Downloads</string>

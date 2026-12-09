@@ -13,7 +13,7 @@
     <string name="save_to_device">Simpan ke perangkat</string>
     <string name="save_to_device_description">Menyimpan lagu yang didownload sebagai file audio di folder pilihan Anda.</string>
     <string name="block_play_reports">Blokir laporan pemutaran</string>
-    <string name="block_play_reports_description">Mencegah Deezer mencatat lagu yang Anda putar, yang juga mencegah logout paksa yang dipicu Deezer di wilayah tempatnya membatasi streaming.</string>
+    <string name="block_play_reports_description">Mencegah Deezer mencatat lagu yang Anda putar, yang juga mencegah logout di tempat Deezer tidak tersedia.</string>
     <string name="route_through_proxy">Putar di wilayah tanpa Deezer</string>
-    <string name="route_through_proxy_description">Memungkinkan lagu diputar di negara yang tidak dilayani Deezer, dengan mengirim permintaan katalognya melalui server Reseam di AS. Hanya digunakan saat Deezer melaporkan bahwa layanannya tidak tersedia di lokasi Anda. Musik dan sampul selalu didownload melalui koneksi Anda sendiri.</string>
+    <string name="route_through_proxy_description">Memungkinkan lagu diputar di tempat Deezer tidak tersedia dengan mengirim permintaannya melalui server Reseam di AS, yang melihat apa yang Anda jelajahi dan putar.</string>
 </resources>

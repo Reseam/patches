@@ -13,7 +13,7 @@
     <string name="save_to_device">الحفظ على الجهاز</string>
     <string name="save_to_device_description">يحفظ المقاطع التي تم تنزيلها كملفات صوتية في مجلد تختاره.</string>
     <string name="block_play_reports">حظر تقارير التشغيل</string>
-    <string name="block_play_reports_description">يمنع Deezer من تسجيل المقاطع التي تشغّلها، ما يمنع أيضًا تسجيل الخروج الإجباري الذي يفرضه Deezer في المناطق التي يقيّد فيها البث.</string>
+    <string name="block_play_reports_description">يمنع Deezer من تسجيل المقاطع التي تشغّلها، ما يمنع أيضًا تسجيل الخروج حيث لا يتوفر Deezer.</string>
     <string name="route_through_proxy">التشغيل حيث لا يتوفر Deezer</string>
-    <string name="route_through_proxy_description">يتيح تشغيل المقاطع في البلدان التي لا يقدّم فيها Deezer خدمته، بإرسال طلبات الفهرس عبر خادم Reseam في الولايات المتحدة. لا يُستخدم إلا عندما يُبلغ Deezer بأنه غير متاح في موقعك. تُنزَّل الموسيقى وصور الأغلفة دائمًا عبر اتصالك الخاص.</string>
+    <string name="route_through_proxy_description">يتيح تشغيل المقاطع حيث لا يتوفر Deezer بإرسال طلباته عبر خادم Reseam في الولايات المتحدة، والذي يرى ما تتصفحه وتشغّله.</string>
 </resources>

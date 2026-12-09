@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="on_demand_playback">Bật phát theo yêu cầu</string>
-    <string name="on_demand_playback_summary">Chọn bài bất kỳ, bỏ qua và tua thoải mái, đồng thời chỉnh sửa danh sách chờ.</string>
     <string name="allow_downloads">Cho phép tải xuống</string>
     <string name="block_ads">Chặn quảng cáo</string>
     <string name="hide_premium_upsells">Ẩn lời mời nâng cấp Premium</string>
     <string name="route_through_proxy">Phát ở nơi không có Deezer</string>
-    <string name="route_through_proxy_summary">Ở nơi Deezer không có dịch vụ, các yêu cầu danh mục được gửi qua máy chủ của Reseam tại Mỹ. Ở nơi khác, không có gì thay đổi. Nhạc và ảnh bìa luôn được tải qua kết nối của chính bạn.</string>
+    <string name="route_through_proxy_summary">Máy chủ của Reseam tại Mỹ thấy những gì bạn duyệt và phát.</string>
     <string name="proxy_credential">Thông tin xác thực proxy</string>
     <string name="section_playback">Phát lại</string>
     <string name="section_downloads">Tải xuống</string>

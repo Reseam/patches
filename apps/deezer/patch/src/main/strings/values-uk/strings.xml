@@ -13,7 +13,7 @@
     <string name="save_to_device">Зберегти на пристрій</string>
     <string name="save_to_device_description">Зберігає завантажені треки як аудіофайли у вибраній вами папці.</string>
     <string name="block_play_reports">Блокувати звіти про прослуховування</string>
-    <string name="block_play_reports_description">Не дає Deezer записувати прослухані треки. Це також запобігає примусовому виходу з акаунта, який Deezer спричиняє в регіонах, де обмежує стримінг.</string>
+    <string name="block_play_reports_description">Не дає Deezer записувати прослухані треки. Це також запобігає виходу з акаунта там, де Deezer недоступний.</string>
     <string name="route_through_proxy">Слухати там, де Deezer недоступний</string>
-    <string name="route_through_proxy_description">Дає змогу слухати треки в країнах, де Deezer не працює, надсилаючи запити до каталогу через сервер Reseam у США. Використовується, лише коли Deezer повідомляє, що недоступний у вашому регіоні. Музика й обкладинки завжди завантажуються через ваше власне підключення.</string>
+    <string name="route_through_proxy_description">Дає змогу слухати треки там, де Deezer недоступний, надсилаючи його запити через сервер Reseam у США, який бачить, що ви переглядаєте й слухаєте.</string>
 </resources>

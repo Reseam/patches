@@ -13,7 +13,7 @@
     <string name="save_to_device">Guardar en el dispositivo</string>
     <string name="save_to_device_description">Guarda las canciones descargadas como archivos de audio en la carpeta que elijas.</string>
     <string name="block_play_reports">Bloquear informes de reproducción</string>
-    <string name="block_play_reports_description">Evita que Deezer registre las canciones que escuchas, lo que también impide el cierre de sesión forzado que Deezer provoca en las regiones donde limita el streaming.</string>
+    <string name="block_play_reports_description">Evita que Deezer registre las canciones que escuchas, lo que también impide los cierres de sesión donde Deezer no está disponible.</string>
     <string name="route_through_proxy">Reproducir donde Deezer no está disponible</string>
-    <string name="route_through_proxy_description">Permite reproducir canciones en países donde Deezer no ofrece su servicio, enviando las solicitudes del catálogo a través del servidor de Reseam en EE. UU. Solo se usa cuando Deezer indica que no está disponible donde estás. La música y las portadas siempre se descargan con tu propia conexión.</string>
+    <string name="route_through_proxy_description">Permite reproducir canciones donde Deezer no está disponible enviando sus solicitudes a través del servidor de Reseam en EE. UU., que ve lo que exploras y escuchas.</string>
 </resources>

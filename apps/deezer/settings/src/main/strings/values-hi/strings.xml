@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="on_demand_playback">ऑन-डिमांड प्लेबैक चालू करें</string>
-    <string name="on_demand_playback_summary">कोई भी ट्रैक चुनें, आज़ादी से स्किप और सीक करें, और सूची में बदलाव करें।</string>
     <string name="allow_downloads">डाउनलोड की अनुमति दें</string>
     <string name="block_ads">विज्ञापन ब्लॉक करें</string>
     <string name="hide_premium_upsells">Premium के अपसेल छिपाएँ</string>
     <string name="route_through_proxy">जहां Deezer उपलब्ध नहीं, वहां चलाएं</string>
-    <string name="route_through_proxy_summary">जहां Deezer की सेवा नहीं है, वहां इसके कैटलॉग अनुरोध अमेरिका में Reseam के सर्वर से भेजता है। बाकी जगहों पर कुछ नहीं बदलता। संगीत और कवर हमेशा आपके अपने कनेक्शन से डाउनलोड होते हैं।</string>
+    <string name="route_through_proxy_summary">अमेरिका में Reseam का सर्वर देखता है कि आप क्या ब्राउज़ करते और चलाते हैं।</string>
     <string name="proxy_credential">प्रॉक्सी क्रेडेंशियल</string>
     <string name="section_playback">प्लेबैक</string>
     <string name="section_downloads">डाउनलोड</string>

@@ -13,7 +13,7 @@
     <string name="save_to_device">保存到设备</string>
     <string name="save_to_device_description">将已下载的歌曲作为音频文件保存到你选择的文件夹。</string>
     <string name="block_play_reports">阻止播放上报</string>
-    <string name="block_play_reports_description">阻止 Deezer 记录你播放的歌曲，同时也能避免 Deezer 在限制串流的地区强制退出登录。</string>
+    <string name="block_play_reports_description">阻止 Deezer 记录你播放的歌曲，同时也能避免在 Deezer 不可用的地区被退出登录。</string>
     <string name="route_through_proxy">在 Deezer 未提供服务的地区播放</string>
-    <string name="route_through_proxy_description">在 Deezer 未提供服务的国家/地区，通过 Reseam 位于美国的服务器发送曲库请求，让歌曲可以播放。仅在 Deezer 表示你所在地区不可用时使用。音乐和封面始终通过你自己的网络下载。</string>
+    <string name="route_through_proxy_description">通过 Reseam 位于美国的服务器发送 Deezer 的请求，让歌曲在 Deezer 不可用的地区也能播放。该服务器能看到你浏览和播放的内容。</string>
 </resources>

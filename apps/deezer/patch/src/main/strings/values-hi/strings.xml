@@ -13,7 +13,7 @@
     <string name="save_to_device">डिवाइस में सेव करें</string>
     <string name="save_to_device_description">डाउनलोड किए गए ट्रैक आपके चुने फ़ोल्डर में ऑडियो फ़ाइल के रूप में सेव करता है।</string>
     <string name="block_play_reports">प्ले रिपोर्ट ब्लॉक करें</string>
-    <string name="block_play_reports_description">Deezer को आपके चलाए गए ट्रैक दर्ज करने से रोकता है, जिससे उन क्षेत्रों में ज़बरदस्ती साइन-आउट भी नहीं होता जहां Deezer स्ट्रीमिंग सीमित करता है।</string>
+    <string name="block_play_reports_description">Deezer को आपके चलाए गए ट्रैक दर्ज करने से रोकता है, जिससे उन जगहों पर साइन-आउट भी नहीं होता जहां Deezer उपलब्ध नहीं है।</string>
     <string name="route_through_proxy">जहां Deezer उपलब्ध नहीं, वहां चलाएं</string>
-    <string name="route_through_proxy_description">उन देशों में ट्रैक चलाने देता है जहां Deezer अपनी सेवा नहीं देता, इसके कैटलॉग अनुरोध अमेरिका में Reseam के सर्वर से भेजकर। सिर्फ़ तब इस्तेमाल होता है जब Deezer बताए कि वह आपकी जगह पर उपलब्ध नहीं है। संगीत और कवर हमेशा आपके अपने कनेक्शन से डाउनलोड होते हैं।</string>
+    <string name="route_through_proxy_description">Deezer के अनुरोध अमेरिका में Reseam के सर्वर से भेजकर उन जगहों पर ट्रैक चलाने देता है जहां Deezer उपलब्ध नहीं है। यह सर्वर देखता है कि आप क्या ब्राउज़ करते और चलाते हैं।</string>
 </resources>

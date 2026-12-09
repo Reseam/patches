@@ -13,7 +13,7 @@
     <string name="save_to_device">Lưu vào thiết bị</string>
     <string name="save_to_device_description">Lưu các bài đã tải xuống dưới dạng tệp âm thanh trong thư mục bạn chọn.</string>
     <string name="block_play_reports">Chặn báo cáo lượt phát</string>
-    <string name="block_play_reports_description">Ngăn Deezer ghi lại các bài bạn phát, đồng thời tránh việc Deezer buộc đăng xuất ở những khu vực mà ứng dụng hạn chế phát trực tuyến.</string>
+    <string name="block_play_reports_description">Ngăn Deezer ghi lại các bài bạn phát, đồng thời tránh bị đăng xuất ở những nơi Deezer không khả dụng.</string>
     <string name="route_through_proxy">Phát ở nơi không có Deezer</string>
-    <string name="route_through_proxy_description">Cho phép phát nhạc ở những quốc gia Deezer không cung cấp dịch vụ bằng cách gửi các yêu cầu danh mục qua máy chủ của Reseam tại Mỹ. Chỉ dùng khi Deezer báo rằng dịch vụ không khả dụng ở nơi bạn ở. Nhạc và ảnh bìa luôn được tải qua kết nối của chính bạn.</string>
+    <string name="route_through_proxy_description">Cho phép phát nhạc ở những nơi Deezer không khả dụng bằng cách gửi các yêu cầu của Deezer qua máy chủ của Reseam tại Mỹ, máy chủ này thấy những gì bạn duyệt và phát.</string>
 </resources>

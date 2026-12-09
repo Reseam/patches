@@ -13,7 +13,7 @@
     <string name="save_to_device">Auf dem Gerät speichern</string>
     <string name="save_to_device_description">Speichert heruntergeladene Titel als Audiodateien in einem Ordner deiner Wahl.</string>
     <string name="block_play_reports">Wiedergabemeldungen blockieren</string>
-    <string name="block_play_reports_description">Verhindert, dass Deezer protokolliert, welche Titel du abspielst. So bleibt auch die erzwungene Abmeldung aus, die Deezer in Regionen mit eingeschränktem Streaming auslöst.</string>
+    <string name="block_play_reports_description">Verhindert, dass Deezer protokolliert, welche Titel du abspielst. So bleiben auch die Abmeldungen aus, wo Deezer nicht verfügbar ist.</string>
     <string name="route_through_proxy">Abspielen, wo Deezer nicht verfügbar ist</string>
-    <string name="route_through_proxy_description">Spielt Titel auch in Ländern ab, in denen Deezer seinen Dienst nicht anbietet, indem die Katalog-Anfragen über den Server von Reseam in den USA laufen. Nur aktiv, wenn Deezer meldet, dass es bei dir nicht verfügbar ist. Musik und Cover werden immer über deine eigene Verbindung geladen.</string>
+    <string name="route_through_proxy_description">Spielt Titel auch dort ab, wo Deezer nicht verfügbar ist, indem seine Anfragen über den Server von Reseam in den USA laufen, der sieht, was du durchsuchst und abspielst.</string>
 </resources>

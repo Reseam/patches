@@ -13,7 +13,7 @@
     <string name="save_to_device">Zapisz na urządzeniu</string>
     <string name="save_to_device_description">Zapisuje pobrane utwory jako pliki audio w wybranym folderze.</string>
     <string name="block_play_reports">Blokuj raporty odtwarzania</string>
-    <string name="block_play_reports_description">Uniemożliwia Deezerowi zapisywanie odtwarzanych utworów, co zapobiega też wymuszonemu wylogowaniu, które Deezer wywołuje w regionach z ograniczonym streamingiem.</string>
+    <string name="block_play_reports_description">Uniemożliwia Deezerowi zapisywanie odtwarzanych utworów, co zapobiega też wylogowaniom tam, gdzie Deezer jest niedostępny.</string>
     <string name="route_through_proxy">Słuchaj tam, gdzie Deezer jest niedostępny</string>
-    <string name="route_through_proxy_description">Pozwala odtwarzać utwory w krajach, w których Deezer nie działa, wysyłając zapytania o katalog przez serwer Reseam w USA. Używane tylko wtedy, gdy Deezer zgłasza, że jest niedostępny w Twojej lokalizacji. Muzyka i okładki zawsze pobierają się przez Twoje własne połączenie.</string>
+    <string name="route_through_proxy_description">Pozwala odtwarzać utwory tam, gdzie Deezer jest niedostępny, wysyłając jego zapytania przez serwer Reseam w USA, który widzi, co przeglądasz i odtwarzasz.</string>
 </resources>

@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="on_demand_playback">オンデマンド再生を有効にする</string>
-    <string name="on_demand_playback_summary">好きな曲を選び、自由にスキップやシークをして、再生キューを編集できます。</string>
     <string name="allow_downloads">ダウンロードを許可</string>
     <string name="block_ads">広告をブロック</string>
     <string name="hide_premium_upsells">Premium の購入案内を非表示</string>
     <string name="route_through_proxy">Deezer の提供地域外で再生</string>
-    <string name="route_through_proxy_summary">Deezer のサービスがない地域では、カタログへのリクエストを米国にある Reseam のサーバー経由で送ります。それ以外の地域では何も変わりません。音楽とアートワークは常にご自身の接続でダウンロードされます。</string>
+    <string name="route_through_proxy_summary">米国にある Reseam のサーバーには、閲覧や再生の内容が見えます。</string>
     <string name="proxy_credential">プロキシの認証情報</string>
     <string name="section_playback">再生</string>
     <string name="section_downloads">ダウンロード</string>

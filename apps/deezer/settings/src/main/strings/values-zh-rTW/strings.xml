@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="on_demand_playback">啟用隨選播放</string>
-    <string name="on_demand_playback_summary">選擇任何歌曲，自由略過和拖曳進度，並可編輯播放佇列。</string>
     <string name="allow_downloads">允許下載</string>
     <string name="block_ads">封鎖廣告</string>
     <string name="hide_premium_upsells">隱藏 Premium 推銷</string>
     <string name="route_through_proxy">在 Deezer 未提供服務的地區播放</string>
-    <string name="route_through_proxy_summary">在 Deezer 未提供服務的地區，透過 Reseam 位於美國的伺服器傳送曲庫要求。其他地區不受影響。音樂和封面一律透過你自己的網路下載。</string>
+    <string name="route_through_proxy_summary">Reseam 位於美國的伺服器會看到你瀏覽和播放的內容。</string>
     <string name="proxy_credential">Proxy 憑證</string>
     <string name="section_playback">播放</string>
     <string name="section_downloads">下載</string>

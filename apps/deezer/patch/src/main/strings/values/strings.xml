@@ -13,7 +13,7 @@
     <string name="save_to_device">Save to device</string>
     <string name="save_to_device_description">Saves downloaded tracks as audio files in a folder you choose.</string>
     <string name="block_play_reports">Block play reports</string>
-    <string name="block_play_reports_description">Stops Deezer from logging the tracks you play, which also prevents the forced sign-out Deezer triggers in regions where it restricts streaming.</string>
+    <string name="block_play_reports_description">Stops Deezer from logging the tracks you play, which also stops the sign-outs where Deezer is unavailable.</string>
     <string name="route_through_proxy">Play where Deezer is unavailable</string>
-    <string name="route_through_proxy_description">Lets tracks play in countries where Deezer doesn\'t offer its service, by sending its catalogue requests through Reseam\'s server in the US. Only used when Deezer reports it is unavailable where you are. Music and artwork always download over your own connection.</string>
+    <string name="route_through_proxy_description">Lets tracks play where Deezer is unavailable by sending its requests through Reseam\'s server in the US, which sees what you browse and play.</string>
 </resources>

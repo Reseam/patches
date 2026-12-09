@@ -13,7 +13,7 @@
     <string name="save_to_device">Salva sul dispositivo</string>
     <string name="save_to_device_description">Salva i brani scaricati come file audio in una cartella a tua scelta.</string>
     <string name="block_play_reports">Blocca i report di ascolto</string>
-    <string name="block_play_reports_description">Impedisce a Deezer di registrare i brani che ascolti ed evita anche la disconnessione forzata che Deezer attiva nelle regioni in cui limita lo streaming.</string>
+    <string name="block_play_reports_description">Impedisce a Deezer di registrare i brani che ascolti ed evita anche le disconnessioni dove Deezer non è disponibile.</string>
     <string name="route_through_proxy">Ascolta dove Deezer non è disponibile</string>
-    <string name="route_through_proxy_description">Permette di ascoltare brani nei paesi in cui Deezer non offre il servizio, inviando le richieste del catalogo tramite il server di Reseam negli Stati Uniti. Si usa solo quando Deezer segnala che non è disponibile dove ti trovi. Musica e copertine si scaricano sempre con la tua connessione.</string>
+    <string name="route_through_proxy_description">Permette di ascoltare brani dove Deezer non è disponibile inviando le sue richieste tramite il server di Reseam negli Stati Uniti, che vede cosa sfogli e ascolti.</string>
 </resources>

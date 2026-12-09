@@ -11,7 +11,10 @@ private const val RETRY_MS = 60_000L
 
 /** Whether Deezer serves the user's own connection, asked again every half hour so a new network or VPN is picked up. */
 internal object DeezerRegion {
-    private var closed = false
+    /** The last answer, read without waiting for a check. */
+    @Volatile
+    var closed = false
+        private set
     private var checkAfter = 0L
 
     @Synchronized

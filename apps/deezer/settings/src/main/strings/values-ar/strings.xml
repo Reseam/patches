@@ -1,12 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="on_demand_playback">تفعيل التشغيل عند الطلب</string>
-    <string name="on_demand_playback_summary">يتيح اختيار أي مقطع، والتخطي والتنقل داخل المقطع بحرية، وتعديل قائمة الانتظار.</string>
     <string name="allow_downloads">السماح بالتنزيلات</string>
     <string name="block_ads">حظر الإعلانات</string>
     <string name="hide_premium_upsells">إخفاء عروض الترقية إلى Premium</string>
     <string name="route_through_proxy">التشغيل حيث لا يتوفر Deezer</string>
-    <string name="route_through_proxy_summary">حيث لا تتوفر خدمة Deezer، تُرسَل طلبات الفهرس عبر خادم Reseam في الولايات المتحدة. ولا يتغير شيء في الأماكن الأخرى. تُنزَّل الموسيقى وصور الأغلفة دائمًا عبر اتصالك الخاص.</string>
+    <string name="route_through_proxy_summary">يرى خادم Reseam في الولايات المتحدة ما تتصفحه وتشغّله.</string>
     <string name="proxy_credential">بيانات اعتماد الخادم الوكيل</string>
     <string name="section_playback">التشغيل</string>
     <string name="section_downloads">التنزيلات</string>
