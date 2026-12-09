@@ -155,6 +155,8 @@
     <string name="disable_hdr">Disable HDR</string>
     <string name="disable_hdr_summary">Plays HDR videos as regular ones.</string>
     <string name="disable_looping">Disable looping</string>
+    <string name="keep_video_paused">Keep videos paused</string>
+    <string name="keep_video_paused_summary">After a photo, profile or other screen, or leaving the app.</string>
     <string name="keep_refresh_rate">Keep the refresh rate</string>
     <string name="keep_refresh_rate_summary">Stops TikTok from lowering your screen\'s refresh rate during videos.</string>
     <string name="maximum_quality">Maximum quality</string>
