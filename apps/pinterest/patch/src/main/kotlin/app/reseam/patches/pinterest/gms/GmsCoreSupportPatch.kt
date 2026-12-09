@@ -5,13 +5,11 @@ package app.reseam.patches.pinterest.gms
 
 import app.reseam.patch.Type
 import app.reseam.patch.after
-import app.reseam.patch.alwaysReturn
 import app.reseam.patch.dex.methodRef
-import app.reseam.patch.klass
-import app.reseam.patch.method
 import app.reseam.patch.methods
 import app.reseam.patch.points
 import app.reseam.patches.gmscore.gmsCoreSupportFor
+import app.reseam.patches.gmscore.signInThroughGmsCore
 import app.reseam.patches.pinterest.core.PINTEREST
 import app.reseam.patches.pinterest.core.PINTEREST_PACKAGE
 import app.reseam.patches.pinterest.core.PINTEREST_SIGNATURE
@@ -25,8 +23,7 @@ val gmsCoreSupport = gmsCoreSupportFor(
     defaultPackageName = "app.reseam.android.pinterest",
     mainActivityOnCreate,
 ) {
-    // On Android 14+ the system Credential Manager only reaches Google Play services, never GmsCore.
-    platformCredentialProvider.method("isAvailableOnDevice").alwaysReturn(false)
+    signInThroughGmsCore()
     // Pinterest's reCAPTCHA key allows only the original package name. The SDK's own PackageManager
     // lookups keep the installed one.
     val reported = recaptchaPackageReads.points { invokeVirtual { name("getPackageName") } }.all.filter { read ->
@@ -46,9 +43,4 @@ private const val RECAPTCHA = "Lcom/google/android/recaptcha/"
 private val recaptchaPackageReads = methods("recaptchaPackageReads") {
     calls { name("getPackageName") }
     custom { instructions.any { it.methodRef?.definingClass?.startsWith(RECAPTCHA) == true } }
-}
-
-private val platformCredentialProvider = klass("platformCredentialProvider") {
-    strings("androidx.credentials.BUNDLE_KEY_PREFER_IMMEDIATELY_AVAILABLE_CREDENTIALS")
-    hasInstanceField("android.credentials.CredentialManager")
 }
