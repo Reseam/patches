@@ -141,6 +141,7 @@ object MessageSettings : SettingsGroup(TikTokStrings) {
 object PlaybackSettings : SettingsGroup(TikTokStrings) {
     val disableHdr by toggle(default = false, icon = Vector.lucide("zap-off"))
     val disableLooping by toggle(default = false, icon = Vector.lucide("repeat-2"))
+    val keepVideoPaused by toggle(default = true, icon = Vector.lucide("circle-pause"))
     val keepRefreshRate by toggle(default = false, icon = Vector.lucide("monitor-up"))
     // Each value is the shorter side of TikTok's own quality tier; its 540p videos are 576 pixels
     // wide.

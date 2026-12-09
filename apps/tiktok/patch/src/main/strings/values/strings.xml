@@ -8,6 +8,8 @@
     <string name="disable_permission_nags_description">Stops TikTok from asking for the permissions you choose, such as contacts, location or notifications.</string>
     <string name="always_translate_comments">Always translate comments</string>
     <string name="always_translate_comments_description">Translates comments and replies in other languages automatically.</string>
+    <string name="keep_video_paused">Keep videos paused</string>
+    <string name="keep_video_paused_description">Keeps a video you paused paused when you come back to it from another screen.</string>
     <string name="hide_ads">Hide ads</string>
     <string name="hide_ads_description">Hides ads and promoted posts, and the full-screen ad at startup.</string>
     <string name="flag_overrides">Feature flag overrides</string>
