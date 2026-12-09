@@ -188,6 +188,13 @@ path = [
 SPDX-FileCopyrightText = ["2026 Reseam contributors <https://reseam.app>", "2026 ReVanced contributors"]
 SPDX-License-Identifier = "GPL-3.0-or-later"
 
+# ── Ported from Hushfacebook (stays GPL-3.0-only, no section 7 terms) ──────
+
+[[annotations]]
+path = "apps/facebook/extensions/ads/src/main/kotlin/app/reseam/facebook/ads/GameAds.kt"
+SPDX-FileCopyrightText = ["2026 Reseam contributors <https://reseam.app>", "2026 Hushfacebook contributors <https://github.com/SysAdminDoc/Hushfacebook>"]
+SPDX-License-Identifier = "GPL-3.0-only"
+
 # ── yt-dlp's ejs challenge solver 0.8.0, unmodified release files ──────────
 
 [[annotations]]

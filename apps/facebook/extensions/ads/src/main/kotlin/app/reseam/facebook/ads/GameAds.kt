@@ -1,5 +1,6 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
-// SPDX-License-Identifier: AGPL-3.0-or-later
+// SPDX-FileCopyrightText: 2026 Hushfacebook contributors <https://github.com/SysAdminDoc/Hushfacebook>
+// SPDX-License-Identifier: GPL-3.0-only
 
 @file:JvmName("GameAds")
 
