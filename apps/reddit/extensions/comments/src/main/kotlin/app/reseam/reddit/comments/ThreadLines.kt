@@ -5,15 +5,13 @@
 
 package app.reseam.reddit.comments
 
-import android.graphics.Color
+import app.reseam.bundle.parseColor
 import app.reseam.reddit.settings.RedditSettings
 import app.reseam.runtime.Export
 
-private val colors = RedditSettings.threadLineColors.let { setting ->
-    runCatching { parse(setting.value) }.getOrElse { parse(setting.default) }
-}
+private val colors = RedditSettings.threadLineColors.let { setting -> parse(setting.value) ?: checkNotNull(parse(setting.default)) }
 
-private fun parse(list: String) = list.split(',').map { Color.parseColor(it.trim()) }
+private fun parse(list: String): List<Int>? = list.split(',').map { parseColor(it) ?: return null }
 
 /** Compose packs an sRGB color as its ARGB in the high 32 bits. */
 @Export fun color(depth: Int): Long = colors[(depth - 1) % colors.size].toLong() shl 32
