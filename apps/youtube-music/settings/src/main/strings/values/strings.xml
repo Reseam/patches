@@ -23,6 +23,8 @@
     <string name="audio_only_playback_summary">Unlocks Don\'t play music videos in Data saving.</string>
     <string name="remember_shuffle_and_repeat">Remember shuffle and repeat</string>
     <string name="remember_shuffle_and_repeat_summary">Keeps them when you start another song, album or playlist.</string>
+    <string name="keep_full_volume">Keep full volume</string>
+    <string name="keep_full_volume_summary">Notification sounds and navigation prompts play over the music.</string>
     <string name="remove_viewer_discretion_dialog">Skip viewer discretion dialog</string>
     <string name="remove_viewer_discretion_dialog_summary">Age-restricted songs and videos stay restricted.</string>
     <string name="hide_video_ads">Block video ads</string>

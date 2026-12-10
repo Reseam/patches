@@ -54,6 +54,8 @@
     <string name="playback_speed_description">Plays every song at the speed you choose.</string>
     <string name="remember_shuffle_and_repeat">Remember shuffle and repeat</string>
     <string name="remember_shuffle_and_repeat_description">Keeps shuffle and repeat on when you start another song, album or playlist.</string>
+    <string name="keep_full_volume">Keep full volume</string>
+    <string name="keep_full_volume_description">Stops notification sounds and navigation prompts from turning the music down.</string>
     <string name="remove_viewer_discretion_dialog">Skip viewer discretion dialog</string>
     <string name="remove_viewer_discretion_dialog_description">Accepts the age-restriction warning for you. Age-restricted songs and videos stay restricted.</string>
     <string name="sponsor_block">SponsorBlock</string>

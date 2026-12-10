@@ -18,6 +18,8 @@ object YouTubeMusicSettings : SettingsGroup(YouTubeMusicStrings) {
 
     val rememberShuffleAndRepeat by toggle(default = false)
 
+    val keepFullVolume by toggle(default = false)
+
     val removeViewerDiscretionDialog by toggle(default = false)
 
     val unlockDownloads by toggle(default = true)
