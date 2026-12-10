@@ -60,6 +60,8 @@
     <string name="pause_on_mute_description">Pauses when you mute the media volume and resumes when you raise it.</string>
     <string name="remove_viewer_discretion_dialog">Skip viewer discretion dialog</string>
     <string name="remove_viewer_discretion_dialog_description">Accepts the age-restriction warning for you. Age-restricted songs and videos stay restricted.</string>
+    <string name="allow_other_media_apps">Allow other media apps</string>
+    <string name="allow_other_media_apps_description">Lets car and media apps other than Android Auto browse your Home and Library.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Skips the parts of music videos that are not music, as marked by the SponsorBlock community.</string>
 </resources>

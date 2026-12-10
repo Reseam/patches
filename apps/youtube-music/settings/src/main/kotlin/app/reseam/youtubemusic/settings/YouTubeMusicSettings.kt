@@ -35,6 +35,8 @@ object YouTubeMusicSettings : SettingsGroup(YouTubeMusicStrings) {
                 ),
         )
 
+    val allowOtherMediaApps by toggle(default = false)
+
     val hideVideoAds by toggle(default = true)
 
     val hideHomeTab by toggle(default = false)
