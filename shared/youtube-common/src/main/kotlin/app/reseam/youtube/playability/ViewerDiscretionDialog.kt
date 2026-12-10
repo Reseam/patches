@@ -4,7 +4,7 @@
 
 @file:JvmName("ViewerDiscretionDialog")
 
-package app.reseam.youtube.misc
+package app.reseam.youtube.playability
 
 import android.app.AlertDialog
 import android.view.WindowManager
