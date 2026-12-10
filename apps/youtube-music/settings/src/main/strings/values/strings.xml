@@ -21,6 +21,8 @@
     <string name="background_playback_summary">Keeps playing in the background and with the screen off.</string>
     <string name="audio_only_playback">Audio-only playback</string>
     <string name="audio_only_playback_summary">Unlocks Don\'t play music videos in Data saving.</string>
+    <string name="remove_viewer_discretion_dialog">Skip viewer discretion dialog</string>
+    <string name="remove_viewer_discretion_dialog_summary">Age-restricted songs and videos stay restricted.</string>
     <string name="hide_video_ads">Block video ads</string>
     <string name="hide_home_tab">Hide Home tab</string>
     <string name="hide_samples_tab">Hide Samples tab</string>
@@ -120,5 +122,6 @@
     <string name="section_background">Background</string>
     <string name="section_downloads">Downloads</string>
     <string name="section_speed">Speed</string>
+    <string name="section_age_restriction">Age restriction</string>
     <string name="section_branding">Branding</string>
 </resources>

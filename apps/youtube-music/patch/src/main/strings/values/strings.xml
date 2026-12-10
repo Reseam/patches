@@ -52,6 +52,8 @@
     <string name="force_original_audio_description">Plays the original audio instead of a dubbed track.</string>
     <string name="playback_speed">Playback speed</string>
     <string name="playback_speed_description">Plays every song at the speed you choose.</string>
+    <string name="remove_viewer_discretion_dialog">Skip viewer discretion dialog</string>
+    <string name="remove_viewer_discretion_dialog_description">Accepts the age-restriction warning for you. Age-restricted songs and videos stay restricted.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Skips the parts of music videos that are not music, as marked by the SponsorBlock community.</string>
 </resources>
