@@ -19,7 +19,17 @@
     <string name="background_playback">پس منظر میں پلے بیک</string>
     <string name="background_playback_summary">پس منظر میں اور اسکرین بند ہونے پر بھی چلتا رہتا ہے۔</string>
     <string name="audio_only_playback">صرف آڈیو پلے بیک</string>
-    <string name="audio_only_playback_summary">ڈیٹا کی بچت میں “میوزک ویڈیوز نہ چلائیں” ان لاک کرتا ہے۔</string>
+    <string name="audio_only_playback_summary">البمز گانوں کے طور پر چلتے ہیں، اور ڈیٹا کی بچت میں “میوزک ویڈیوز نہ چلائیں” آ جاتا ہے۔</string>
+    <string name="remember_shuffle_and_repeat">شفل اور ریپیٹ یاد رکھیں</string>
+    <string name="remember_shuffle_and_repeat_summary">کوئی دوسرا گانا، البم یا پلے لسٹ شروع کرنے پر انہیں برقرار رکھتا ہے۔</string>
+    <string name="keep_full_volume">پوری آواز برقرار رکھیں</string>
+    <string name="keep_full_volume_summary">اطلاع کی آوازیں اور نیویگیشن ہدایات موسیقی کے اوپر چلتی ہیں۔</string>
+    <string name="pause_on_mute">میوٹ کرنے پر روکیں</string>
+    <string name="pause_on_mute_summary">میڈیا کی آواز دوبارہ بڑھانے پر چلنا شروع ہو جاتا ہے۔</string>
+    <string name="remove_viewer_discretion_dialog">ناظرین کے لیے انتباہ کا ڈائیلاگ چھوڑیں</string>
+    <string name="remove_viewer_discretion_dialog_summary">عمر کی پابندی والے گانوں اور ویڈیوز پر پابندی برقرار رہتی ہے۔</string>
+    <string name="allow_other_media_apps">دوسری میڈیا ایپس کی اجازت دیں</string>
+    <string name="allow_other_media_apps_summary">پھر آپ کے فون کی کوئی بھی ایپ آپ کا ہوم اور لائبریری پڑھ سکتی ہے۔</string>
     <string name="hide_video_ads">ویڈیو اشتہارات بلاک کریں</string>
     <string name="hide_home_tab">ہوم ٹیب چھپائیں</string>
     <string name="hide_samples_tab">نمونے ٹیب چھپائیں</string>
@@ -117,5 +127,7 @@
     <string name="section_background">پس منظر</string>
     <string name="section_downloads">ڈاؤن لوڈز</string>
     <string name="section_speed">رفتار</string>
+    <string name="section_queue">قطار</string>
+    <string name="section_age_restriction">عمر کی پابندی</string>
     <string name="section_branding">برانڈنگ</string>
 </resources>

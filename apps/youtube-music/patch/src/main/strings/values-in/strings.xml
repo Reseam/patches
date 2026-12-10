@@ -45,13 +45,23 @@
     <string name="user_agent_client_spoof">Palsukan user agent</string>
     <string name="user_agent_client_spoof_description">Melaporkan aplikasi asli dalam permintaan, sehingga YouTube Music menerimanya.</string>
     <string name="audio_only_playback">Pemutaran khusus audio</string>
-    <string name="audio_only_playback_description">Membuka Jangan putar video musik, yang memutar lagu tanpa videonya.</string>
+    <string name="audio_only_playback_description">Memutar album sebagai lagu, bukan video musik, dan membuka Jangan putar video musik.</string>
     <string name="background_playback">Pemutaran di latar belakang</string>
     <string name="background_playback_description">Tetap memutar di latar belakang dan saat layar mati.</string>
     <string name="force_original_audio">Paksa audio asli</string>
     <string name="force_original_audio_description">Memutar audio asli, bukan trek sulih suara.</string>
     <string name="playback_speed">Kecepatan putar</string>
     <string name="playback_speed_description">Memutar setiap lagu dengan kecepatan pilihan Anda.</string>
+    <string name="remember_shuffle_and_repeat">Ingat acak dan ulangi</string>
+    <string name="remember_shuffle_and_repeat_description">Membiarkan acak dan ulangi tetap aktif saat Anda memulai lagu, album, atau playlist lain.</string>
+    <string name="keep_full_volume">Pertahankan volume penuh</string>
+    <string name="keep_full_volume_description">Mencegah suara notifikasi dan petunjuk navigasi mengecilkan musik.</string>
+    <string name="pause_on_mute">Jeda saat dibisukan</string>
+    <string name="pause_on_mute_description">Menjeda saat Anda membisukan volume media dan melanjutkan saat Anda menaikkannya.</string>
+    <string name="remove_viewer_discretion_dialog">Lewati dialog kebijaksanaan penonton</string>
+    <string name="remove_viewer_discretion_dialog_description">Menerima peringatan batasan usia untuk Anda. Lagu dan video yang dibatasi usia tetap dibatasi.</string>
+    <string name="allow_other_media_apps">Izinkan aplikasi media lain</string>
+    <string name="allow_other_media_apps_description">Mengizinkan aplikasi mobil dan media selain Android Auto menjelajahi Beranda dan Koleksi Anda.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Melewati bagian video musik yang bukan musik, sesuai tanda dari komunitas SponsorBlock.</string>
 </resources>

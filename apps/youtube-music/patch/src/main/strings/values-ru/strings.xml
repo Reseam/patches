@@ -45,13 +45,23 @@
     <string name="user_agent_client_spoof">Подменить user agent</string>
     <string name="user_agent_client_spoof_description">Сообщает в запросах исходное приложение, чтобы YouTube Music их принимал.</string>
     <string name="audio_only_playback">Воспроизведение только аудио</string>
-    <string name="audio_only_playback_description">Открывает «Не воспроизводить видеоклипы», с которым треки играют без видео.</string>
+    <string name="audio_only_playback_description">Воспроизводит альбомы как треки, а не видеоклипы, и открывает «Не воспроизводить видеоклипы».</string>
     <string name="background_playback">Фоновое воспроизведение</string>
     <string name="background_playback_description">Продолжает играть в фоне и при выключенном экране.</string>
     <string name="force_original_audio">Всегда оригинальная звуковая дорожка</string>
     <string name="force_original_audio_description">Воспроизводит оригинальный звук вместо дублированной дорожки.</string>
     <string name="playback_speed">Скорость воспроизведения</string>
     <string name="playback_speed_description">Воспроизводит каждый трек с выбранной вами скоростью.</string>
+    <string name="remember_shuffle_and_repeat">Запоминать перемешивание и повтор</string>
+    <string name="remember_shuffle_and_repeat_description">Оставляет перемешивание и повтор включёнными, когда вы запускаете другой трек, альбом или плейлист.</string>
+    <string name="keep_full_volume">Не снижать громкость</string>
+    <string name="keep_full_volume_description">Не даёт звукам уведомлений и подсказкам навигации приглушать музыку.</string>
+    <string name="pause_on_mute">Пауза при отключении звука</string>
+    <string name="pause_on_mute_description">Ставит на паузу, когда вы отключаете звук мультимедиа, и продолжает, когда вы его прибавляете.</string>
+    <string name="remove_viewer_discretion_dialog">Пропускать предупреждение о содержании</string>
+    <string name="remove_viewer_discretion_dialog_description">Принимает предупреждение о возрастных ограничениях за вас. Треки и видео с возрастными ограничениями остаются ограниченными.</string>
+    <string name="allow_other_media_apps">Разрешить другие медиаприложения</string>
+    <string name="allow_other_media_apps_description">Позволяет автомобильным и медиаприложениям, кроме Android Auto, просматривать вашу Главную и Библиотеку.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Пропускает части клипов без музыки, отмеченные сообществом SponsorBlock.</string>
 </resources>

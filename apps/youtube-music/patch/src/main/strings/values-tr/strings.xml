@@ -45,13 +45,23 @@
     <string name="user_agent_client_spoof">Kullanıcı aracısını taklit et</string>
     <string name="user_agent_client_spoof_description">İsteklerde orijinal uygulamayı bildirir, böylece YouTube Music bunları kabul eder.</string>
     <string name="audio_only_playback">Yalnızca ses oynatma</string>
-    <string name="audio_only_playback_description">Şarkıları videosuz çalan Müzik videolarını oynatma seçeneğinin kilidini açar.</string>
+    <string name="audio_only_playback_description">Albümleri müzik videosu yerine şarkı olarak çalar ve Müzik videolarını oynatma seçeneğinin kilidini açar.</string>
     <string name="background_playback">Arka planda oynatma</string>
     <string name="background_playback_description">Arka planda ve ekran kapalıyken çalmaya devam eder.</string>
     <string name="force_original_audio">Orijinal sesi zorla</string>
     <string name="force_original_audio_description">Dublajlı ses yerine orijinal sesi çalar.</string>
     <string name="playback_speed">Oynatma hızı</string>
     <string name="playback_speed_description">Her şarkıyı seçtiğiniz hızda çalar.</string>
+    <string name="remember_shuffle_and_repeat">Karıştırma ve tekrarı hatırla</string>
+    <string name="remember_shuffle_and_repeat_description">Başka bir şarkı, albüm veya oynatma listesi başlattığınızda karıştırma ve tekrarı açık tutar.</string>
+    <string name="keep_full_volume">Ses seviyesini koru</string>
+    <string name="keep_full_volume_description">Bildirim seslerinin ve navigasyon yönlendirmelerinin müziğin sesini kısmasını engeller.</string>
+    <string name="pause_on_mute">Ses kapatılınca duraklat</string>
+    <string name="pause_on_mute_description">Medya sesini kapattığınızda duraklatır, açtığınızda devam eder.</string>
+    <string name="remove_viewer_discretion_dialog">İzleyici takdiri iletişim kutusunu atla</string>
+    <string name="remove_viewer_discretion_dialog_description">Yaş kısıtlaması uyarısını sizin yerinize kabul eder. Yaş kısıtlamalı şarkılar ve videolar kısıtlı kalır.</string>
+    <string name="allow_other_media_apps">Diğer medya uygulamalarına izin ver</string>
+    <string name="allow_other_media_apps_description">Android Auto dışındaki araç ve medya uygulamalarının Ana Sayfa ve Kitaplık\'ınıza göz atmasına izin verir.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Müzik videolarının SponsorBlock topluluğunun işaretlediği müzik olmayan kısımlarını atlar.</string>
 </resources>

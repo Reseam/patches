@@ -19,7 +19,17 @@
     <string name="background_playback">백그라운드 재생</string>
     <string name="background_playback_summary">백그라운드와 화면이 꺼진 상태에서도 계속 재생합니다.</string>
     <string name="audio_only_playback">오디오만 재생</string>
-    <string name="audio_only_playback_summary">데이터 절약에서 \'뮤직비디오 재생 안함\'을 잠금 해제합니다.</string>
+    <string name="audio_only_playback_summary">앨범이 노래로 재생되고 데이터 절약에 \'뮤직비디오 재생 안함\'이 추가됩니다.</string>
+    <string name="remember_shuffle_and_repeat">셔플 및 반복 기억</string>
+    <string name="remember_shuffle_and_repeat_summary">다른 노래, 앨범, 재생목록을 시작해도 유지합니다.</string>
+    <string name="keep_full_volume">볼륨 그대로 유지</string>
+    <string name="keep_full_volume_summary">알림음과 내비게이션 안내가 음악 위에 재생됩니다.</string>
+    <string name="pause_on_mute">음소거 시 일시중지</string>
+    <string name="pause_on_mute_summary">미디어 볼륨을 다시 올리면 재생을 이어갑니다.</string>
+    <string name="remove_viewer_discretion_dialog">시청자 판단 대화상자 건너뛰기</string>
+    <string name="remove_viewer_discretion_dialog_summary">연령 제한 노래와 동영상은 계속 제한됩니다.</string>
+    <string name="allow_other_media_apps">다른 미디어 앱 허용</string>
+    <string name="allow_other_media_apps_summary">휴대전화의 모든 앱이 홈과 보관함을 읽을 수 있게 됩니다.</string>
     <string name="hide_video_ads">동영상 광고 차단</string>
     <string name="hide_home_tab">홈 탭 숨기기</string>
     <string name="hide_samples_tab">샘플 탭 숨기기</string>
@@ -117,5 +127,7 @@
     <string name="section_background">백그라운드</string>
     <string name="section_downloads">다운로드</string>
     <string name="section_speed">속도</string>
+    <string name="section_queue">현재 재생목록</string>
+    <string name="section_age_restriction">연령 제한</string>
     <string name="section_branding">브랜드</string>
 </resources>

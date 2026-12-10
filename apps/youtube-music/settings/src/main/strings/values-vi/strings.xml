@@ -19,7 +19,17 @@
     <string name="background_playback">Phát trong nền</string>
     <string name="background_playback_summary">Tiếp tục phát trong nền và khi tắt màn hình.</string>
     <string name="audio_only_playback">Chỉ phát âm thanh</string>
-    <string name="audio_only_playback_summary">Mở khóa Không phát video nhạc trong Tiết kiệm dữ liệu.</string>
+    <string name="audio_only_playback_summary">Album phát dưới dạng bài hát, và Tiết kiệm dữ liệu có thêm Không phát video nhạc.</string>
+    <string name="remember_shuffle_and_repeat">Nhớ phát ngẫu nhiên và lặp lại</string>
+    <string name="remember_shuffle_and_repeat_summary">Giữ nguyên khi bạn bắt đầu bài hát, album hoặc danh sách phát khác.</string>
+    <string name="keep_full_volume">Giữ âm lượng đầy đủ</string>
+    <string name="keep_full_volume_summary">Âm thanh thông báo và lời chỉ đường phát chồng lên nhạc.</string>
+    <string name="pause_on_mute">Tạm dừng khi tắt tiếng</string>
+    <string name="pause_on_mute_summary">Tiếp tục phát khi bạn tăng lại âm lượng nội dung nghe nhìn.</string>
+    <string name="remove_viewer_discretion_dialog">Bỏ qua hộp thoại cân nhắc của người xem</string>
+    <string name="remove_viewer_discretion_dialog_summary">Bài hát và video bị giới hạn độ tuổi vẫn bị giới hạn.</string>
+    <string name="allow_other_media_apps">Cho phép ứng dụng nghe nhìn khác</string>
+    <string name="allow_other_media_apps_summary">Khi đó, mọi ứng dụng trên điện thoại đều có thể đọc Trang chủ và Thư viện của bạn.</string>
     <string name="hide_video_ads">Chặn quảng cáo video</string>
     <string name="hide_home_tab">Ẩn tab Trang chủ</string>
     <string name="hide_samples_tab">Ẩn tab Đoạn nhạc mẫu</string>
@@ -117,5 +127,7 @@
     <string name="section_background">Nền</string>
     <string name="section_downloads">Tải xuống</string>
     <string name="section_speed">Tốc độ</string>
+    <string name="section_queue">Hàng đợi</string>
+    <string name="section_age_restriction">Giới hạn độ tuổi</string>
     <string name="section_branding">Thương hiệu</string>
 </resources>

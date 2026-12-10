@@ -19,7 +19,17 @@
     <string name="background_playback">التشغيل في الخلفية</string>
     <string name="background_playback_summary">يواصل التشغيل في الخلفية ومع إطفاء الشاشة.</string>
     <string name="audio_only_playback">تشغيل الصوت فقط</string>
-    <string name="audio_only_playback_summary">يفتح خيار «عدم تشغيل الفيديوهات الموسيقية» في «توفير البيانات».</string>
+    <string name="audio_only_playback_summary">تُشغَّل الألبومات كأغانٍ، ويصبح خيار «عدم تشغيل الفيديوهات الموسيقية» متاحًا في «توفير البيانات».</string>
+    <string name="remember_shuffle_and_repeat">تذكّر الترتيب العشوائي والتكرار</string>
+    <string name="remember_shuffle_and_repeat_summary">يُبقيهما مفعّلين عند بدء أغنية أو ألبوم أو قائمة تشغيل أخرى.</string>
+    <string name="keep_full_volume">الإبقاء على مستوى الصوت كاملًا</string>
+    <string name="keep_full_volume_summary">تُسمع أصوات الإشعارات وإرشادات التنقل فوق الموسيقى.</string>
+    <string name="pause_on_mute">الإيقاف المؤقت عند كتم الصوت</string>
+    <string name="pause_on_mute_summary">يستأنف التشغيل عند رفع صوت الوسائط من جديد.</string>
+    <string name="remove_viewer_discretion_dialog">تخطي مربع حوار تحذير المحتوى</string>
+    <string name="remove_viewer_discretion_dialog_summary">تظل الأغاني والفيديوهات المقيّدة بالعمر مقيّدة.</string>
+    <string name="allow_other_media_apps">السماح لتطبيقات الوسائط الأخرى</string>
+    <string name="allow_other_media_apps_summary">سيتمكن أي تطبيق على هاتفك من قراءة «الصفحة الرئيسية» و«المكتبة».</string>
     <string name="hide_video_ads">حظر إعلانات الفيديو</string>
     <string name="hide_home_tab">إخفاء علامة التبويب «الرئيسية»</string>
     <string name="hide_samples_tab">إخفاء علامة التبويب «عيّنات»</string>
@@ -117,5 +127,7 @@
     <string name="section_background">الخلفية</string>
     <string name="section_downloads">التنزيلات</string>
     <string name="section_speed">السرعة</string>
+    <string name="section_queue">قائمة الانتظار</string>
+    <string name="section_age_restriction">القيود العمرية</string>
     <string name="section_branding">الهوية</string>
 </resources>

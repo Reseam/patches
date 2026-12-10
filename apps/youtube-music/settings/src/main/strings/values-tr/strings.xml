@@ -19,7 +19,17 @@
     <string name="background_playback">Arka planda oynatma</string>
     <string name="background_playback_summary">Arka planda ve ekran kapalıyken çalmaya devam eder.</string>
     <string name="audio_only_playback">Yalnızca ses oynatma</string>
-    <string name="audio_only_playback_summary">Veri tasarrufu\'nda Müzik videolarını oynatma seçeneğinin kilidini açar.</string>
+    <string name="audio_only_playback_summary">Albümler şarkı olarak çalar ve Veri tasarrufu\'na Müzik videolarını oynatma seçeneği gelir.</string>
+    <string name="remember_shuffle_and_repeat">Karıştırma ve tekrarı hatırla</string>
+    <string name="remember_shuffle_and_repeat_summary">Başka bir şarkı, albüm veya oynatma listesi başlattığınızda bunları korur.</string>
+    <string name="keep_full_volume">Ses seviyesini koru</string>
+    <string name="keep_full_volume_summary">Bildirim sesleri ve navigasyon yönlendirmeleri müziğin üzerinde çalar.</string>
+    <string name="pause_on_mute">Ses kapatılınca duraklat</string>
+    <string name="pause_on_mute_summary">Medya sesini yeniden açtığınızda devam eder.</string>
+    <string name="remove_viewer_discretion_dialog">İzleyici takdiri iletişim kutusunu atla</string>
+    <string name="remove_viewer_discretion_dialog_summary">Yaş kısıtlamalı şarkılar ve videolar kısıtlı kalır.</string>
+    <string name="allow_other_media_apps">Diğer medya uygulamalarına izin ver</string>
+    <string name="allow_other_media_apps_summary">Bu durumda telefonunuzdaki her uygulama Ana Sayfa ve Kitaplık\'ınızı okuyabilir.</string>
     <string name="hide_video_ads">Video reklamlarını engelle</string>
     <string name="hide_home_tab">Ana Sayfa sekmesini gizle</string>
     <string name="hide_samples_tab">Örnekler sekmesini gizle</string>
@@ -117,5 +127,7 @@
     <string name="section_background">Arka plan</string>
     <string name="section_downloads">İndirilenler</string>
     <string name="section_speed">Hız</string>
+    <string name="section_queue">Sıra</string>
+    <string name="section_age_restriction">Yaş kısıtlaması</string>
     <string name="section_branding">Marka</string>
 </resources>

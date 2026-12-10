@@ -45,13 +45,23 @@
     <string name="user_agent_client_spoof">Підробити user agent</string>
     <string name="user_agent_client_spoof_description">Повідомляє в запитах оригінальний застосунок, щоб YouTube Music їх приймав.</string>
     <string name="audio_only_playback">Відтворення лише аудіо</string>
-    <string name="audio_only_playback_description">Відкриває «Не відтворювати музичні відео», що відтворює пісні без відео.</string>
+    <string name="audio_only_playback_description">Відтворює альбоми як пісні замість музичних відео й відкриває «Не відтворювати музичні відео».</string>
     <string name="background_playback">Фонове відтворення</string>
     <string name="background_playback_description">Продовжує відтворення у фоні й з вимкненим екраном.</string>
     <string name="force_original_audio">Примусово оригінальне аудіо</string>
     <string name="force_original_audio_description">Відтворює оригінальне аудіо замість дубляжу.</string>
     <string name="playback_speed">Швидкість відтворення</string>
     <string name="playback_speed_description">Відтворює кожну пісню з вибраною швидкістю.</string>
+    <string name="remember_shuffle_and_repeat">Запам\'ятовувати перемішування й повтор</string>
+    <string name="remember_shuffle_and_repeat_description">Залишає перемішування й повтор увімкненими, коли ви запускаєте іншу пісню, альбом або плейлист.</string>
+    <string name="keep_full_volume">Не знижувати гучність</string>
+    <string name="keep_full_volume_description">Не дає звукам сповіщень і підказкам навігації приглушувати музику.</string>
+    <string name="pause_on_mute">Пауза під час вимкнення звуку</string>
+    <string name="pause_on_mute_description">Ставить на паузу, коли ви вимикаєте звук медіа, і продовжує, коли ви його збільшуєте.</string>
+    <string name="remove_viewer_discretion_dialog">Пропускати діалог «На розсуд глядача»</string>
+    <string name="remove_viewer_discretion_dialog_description">Приймає попередження про вікове обмеження за вас. Пісні й відео з віковим обмеженням залишаються обмеженими.</string>
+    <string name="allow_other_media_apps">Дозволити інші медіадодатки</string>
+    <string name="allow_other_media_apps_description">Дозволяє автомобільним і медіадодаткам, окрім Android Auto, переглядати вашу Головну й Бібліотеку.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Пропускає немузичні частини музичних відео, позначені спільнотою SponsorBlock.</string>
 </resources>

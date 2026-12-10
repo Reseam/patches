@@ -19,7 +19,17 @@
     <string name="background_playback">Reprodução em segundo plano</string>
     <string name="background_playback_summary">Continua tocando em segundo plano e com a tela desligada.</string>
     <string name="audio_only_playback">Reprodução somente de áudio</string>
-    <string name="audio_only_playback_summary">Desbloqueia Não reproduzir videoclipes em Economia de dados.</string>
+    <string name="audio_only_playback_summary">Os álbuns tocam como músicas, e Economia de dados ganha Não reproduzir videoclipes.</string>
+    <string name="remember_shuffle_and_repeat">Lembrar aleatório e repetir</string>
+    <string name="remember_shuffle_and_repeat_summary">Mantém os dois quando você inicia outra música, álbum ou playlist.</string>
+    <string name="keep_full_volume">Manter o volume máximo</string>
+    <string name="keep_full_volume_summary">Sons de notificação e instruções de navegação tocam por cima da música.</string>
+    <string name="pause_on_mute">Pausar ao silenciar</string>
+    <string name="pause_on_mute_summary">Retoma quando você aumenta o volume de mídia de novo.</string>
+    <string name="remove_viewer_discretion_dialog">Pular aviso de conteúdo sensível</string>
+    <string name="remove_viewer_discretion_dialog_summary">As músicas e os vídeos com restrição de idade continuam restritos.</string>
+    <string name="allow_other_media_apps">Permitir outros apps de mídia</string>
+    <string name="allow_other_media_apps_summary">Qualquer app do seu smartphone poderá ler seu Início e sua Biblioteca.</string>
     <string name="hide_video_ads">Bloquear anúncios em vídeo</string>
     <string name="hide_home_tab">Ocultar aba Início</string>
     <string name="hide_samples_tab">Ocultar aba Samples</string>
@@ -117,5 +127,7 @@
     <string name="section_background">Segundo plano</string>
     <string name="section_downloads">Downloads</string>
     <string name="section_speed">Velocidade</string>
+    <string name="section_queue">Fila</string>
+    <string name="section_age_restriction">Restrição de idade</string>
     <string name="section_branding">Identidade visual</string>
 </resources>

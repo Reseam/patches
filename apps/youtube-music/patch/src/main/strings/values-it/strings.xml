@@ -45,13 +45,23 @@
     <string name="user_agent_client_spoof">Simula lo user agent</string>
     <string name="user_agent_client_spoof_description">Dichiara l’app originale nelle richieste, così YouTube Music le accetta.</string>
     <string name="audio_only_playback">Riproduzione solo audio</string>
-    <string name="audio_only_playback_description">Sblocca «Non riprodurre i video musicali», che riproduce i brani senza il video.</string>
+    <string name="audio_only_playback_description">Riproduce gli album come brani invece che come video musicali e sblocca «Non riprodurre i video musicali».</string>
     <string name="background_playback">Riproduzione in background</string>
     <string name="background_playback_description">Continua a riprodurre in background e a schermo spento.</string>
     <string name="force_original_audio">Forza l’audio originale</string>
     <string name="force_original_audio_description">Riproduce l’audio originale invece di una traccia doppiata.</string>
     <string name="playback_speed">Velocità di riproduzione</string>
     <string name="playback_speed_description">Riproduce ogni brano alla velocità che scegli.</string>
+    <string name="remember_shuffle_and_repeat">Ricorda casuale e ripetizione</string>
+    <string name="remember_shuffle_and_repeat_description">Mantiene attivi riproduzione casuale e ripetizione quando avvii un altro brano, album o playlist.</string>
+    <string name="keep_full_volume">Mantieni il volume pieno</string>
+    <string name="keep_full_volume_description">Impedisce ai suoni delle notifiche e alle indicazioni di navigazione di abbassare la musica.</string>
+    <string name="pause_on_mute">Metti in pausa con l’audio disattivato</string>
+    <string name="pause_on_mute_description">Mette in pausa quando disattivi il volume dei contenuti multimediali e riprende quando lo alzi.</string>
+    <string name="remove_viewer_discretion_dialog">Salta l’avviso sui contenuti sensibili</string>
+    <string name="remove_viewer_discretion_dialog_description">Accetta per te l’avviso sui limiti di età. I brani e i video con limiti di età restano limitati.</string>
+    <string name="allow_other_media_apps">Consenti altre app multimediali</string>
+    <string name="allow_other_media_apps_description">Consente alle app per auto e multimediali diverse da Android Auto di sfogliare la tua Home e la tua Raccolta.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Salta le parti dei video musicali che non sono musica, segnalate dalla community di SponsorBlock.</string>
 </resources>

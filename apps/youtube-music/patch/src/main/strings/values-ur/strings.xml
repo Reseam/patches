@@ -45,13 +45,23 @@
     <string name="user_agent_client_spoof">یوزر ایجنٹ جعلی ظاہر کریں</string>
     <string name="user_agent_client_spoof_description">درخواستوں میں اصل ایپ ظاہر کرتا ہے، تاکہ YouTube Music انہیں قبول کرے۔</string>
     <string name="audio_only_playback">صرف آڈیو پلے بیک</string>
-    <string name="audio_only_playback_description">“میوزک ویڈیوز نہ چلائیں” ان لاک کرتا ہے، جو گانوں کو ان کی ویڈیو کے بغیر چلاتا ہے۔</string>
+    <string name="audio_only_playback_description">البمز کو میوزک ویڈیوز کے بجائے گانوں کے طور پر چلاتا ہے، اور “میوزک ویڈیوز نہ چلائیں” ان لاک کرتا ہے۔</string>
     <string name="background_playback">پس منظر میں پلے بیک</string>
     <string name="background_playback_description">پس منظر میں اور اسکرین بند ہونے پر بھی چلتا رہتا ہے۔</string>
     <string name="force_original_audio">ہمیشہ اصل آڈیو</string>
     <string name="force_original_audio_description">ڈب شدہ ٹریک کے بجائے اصل آڈیو چلاتا ہے۔</string>
     <string name="playback_speed">پلے بیک کی رفتار</string>
     <string name="playback_speed_description">ہر گانا آپ کی چنی ہوئی رفتار پر چلاتا ہے۔</string>
+    <string name="remember_shuffle_and_repeat">شفل اور ریپیٹ یاد رکھیں</string>
+    <string name="remember_shuffle_and_repeat_description">کوئی دوسرا گانا، البم یا پلے لسٹ شروع کرنے پر شفل اور ریپیٹ کو آن رکھتا ہے۔</string>
+    <string name="keep_full_volume">پوری آواز برقرار رکھیں</string>
+    <string name="keep_full_volume_description">اطلاع کی آوازوں اور نیویگیشن ہدایات کو موسیقی کی آواز کم کرنے سے روکتا ہے۔</string>
+    <string name="pause_on_mute">میوٹ کرنے پر روکیں</string>
+    <string name="pause_on_mute_description">میڈیا کی آواز میوٹ کرنے پر روکتا ہے اور آواز بڑھانے پر دوبارہ چلاتا ہے۔</string>
+    <string name="remove_viewer_discretion_dialog">ناظرین کے لیے انتباہ کا ڈائیلاگ چھوڑیں</string>
+    <string name="remove_viewer_discretion_dialog_description">عمر کی پابندی کی وارننگ آپ کی طرف سے قبول کرتا ہے۔ عمر کی پابندی والے گانوں اور ویڈیوز پر پابندی برقرار رہتی ہے۔</string>
+    <string name="allow_other_media_apps">دوسری میڈیا ایپس کی اجازت دیں</string>
+    <string name="allow_other_media_apps_description">Android Auto کے علاوہ کار اور میڈیا ایپس کو آپ کا ہوم اور لائبریری براؤز کرنے دیتا ہے۔</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">میوزک ویڈیوز کے وہ حصے چھوڑ دیتا ہے جن میں موسیقی نہیں ہوتی، جیسا کہ SponsorBlock کمیونٹی نے نشان زد کیا ہو۔</string>
 </resources>

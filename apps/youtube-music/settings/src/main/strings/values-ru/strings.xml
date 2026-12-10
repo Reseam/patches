@@ -19,7 +19,17 @@
     <string name="background_playback">Фоновое воспроизведение</string>
     <string name="background_playback_summary">Продолжает играть в фоне и при выключенном экране.</string>
     <string name="audio_only_playback">Воспроизведение только аудио</string>
-    <string name="audio_only_playback_summary">Открывает «Не воспроизводить видеоклипы» в разделе экономии трафика.</string>
+    <string name="audio_only_playback_summary">Альбомы воспроизводятся как треки, а в экономии трафика появляется «Не воспроизводить видеоклипы».</string>
+    <string name="remember_shuffle_and_repeat">Запоминать перемешивание и повтор</string>
+    <string name="remember_shuffle_and_repeat_summary">Сохраняет их, когда вы запускаете другой трек, альбом или плейлист.</string>
+    <string name="keep_full_volume">Не снижать громкость</string>
+    <string name="keep_full_volume_summary">Звуки уведомлений и подсказки навигации звучат поверх музыки.</string>
+    <string name="pause_on_mute">Пауза при отключении звука</string>
+    <string name="pause_on_mute_summary">Продолжает воспроизведение, когда вы снова прибавляете звук мультимедиа.</string>
+    <string name="remove_viewer_discretion_dialog">Пропускать предупреждение о содержании</string>
+    <string name="remove_viewer_discretion_dialog_summary">Треки и видео с возрастными ограничениями остаются ограниченными.</string>
+    <string name="allow_other_media_apps">Разрешить другие медиаприложения</string>
+    <string name="allow_other_media_apps_summary">Тогда любое приложение на телефоне сможет читать вашу Главную и Библиотеку.</string>
     <string name="hide_video_ads">Блокировать видеорекламу</string>
     <string name="hide_home_tab">Скрыть вкладку «Главная»</string>
     <string name="hide_samples_tab">Скрыть вкладку Samples</string>
@@ -117,5 +127,7 @@
     <string name="section_background">Фон</string>
     <string name="section_downloads">Скачивание</string>
     <string name="section_speed">Скорость</string>
+    <string name="section_queue">Очередь</string>
+    <string name="section_age_restriction">Возрастные ограничения</string>
     <string name="section_branding">Оформление</string>
 </resources>

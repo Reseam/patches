@@ -45,13 +45,23 @@
     <string name="user_agent_client_spoof">偽裝使用者代理程式</string>
     <string name="user_agent_client_spoof_description">在請求中回報為原版應用程式，讓 YouTube Music 接受這些請求。</string>
     <string name="audio_only_playback">只播放音訊</string>
-    <string name="audio_only_playback_description">解鎖「不要播放音樂影片」，播放歌曲時不含影片。</string>
+    <string name="audio_only_playback_description">以歌曲而非音樂影片的形式播放專輯，並解鎖「不要播放音樂影片」。</string>
     <string name="background_playback">背景播放</string>
     <string name="background_playback_description">在背景和螢幕關閉時繼續播放。</string>
     <string name="force_original_audio">強制使用原始音訊</string>
     <string name="force_original_audio_description">播放原始音訊，而不是配音音軌。</string>
     <string name="playback_speed">播放速度</string>
     <string name="playback_speed_description">以你選擇的速度播放每首歌曲。</string>
+    <string name="remember_shuffle_and_repeat">記住隨機播放和重複播放</string>
+    <string name="remember_shuffle_and_repeat_description">開始播放其他歌曲、專輯或播放清單時，讓隨機播放和重複播放保持開啟。</string>
+    <string name="keep_full_volume">維持完整音量</string>
+    <string name="keep_full_volume_description">避免通知音效和導航語音調低音樂音量。</string>
+    <string name="pause_on_mute">靜音時暫停</string>
+    <string name="pause_on_mute_description">將媒體音量靜音時暫停，調高音量後繼續播放。</string>
+    <string name="remove_viewer_discretion_dialog">略過觀眾自行斟酌對話方塊</string>
+    <string name="remove_viewer_discretion_dialog_description">自動為你接受年齡限制警告。設有年齡限制的歌曲和影片仍受限制。</string>
+    <string name="allow_other_media_apps">允許其他媒體應用程式</string>
+    <string name="allow_other_media_apps_description">允許 Android Auto 以外的車用和媒體應用程式瀏覽你的首頁和媒體庫。</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">略過音樂影片中由 SponsorBlock 社群標示為非音樂的部分。</string>
 </resources>

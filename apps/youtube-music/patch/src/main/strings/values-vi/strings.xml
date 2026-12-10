@@ -45,13 +45,23 @@
     <string name="user_agent_client_spoof">Giả mạo tác nhân người dùng</string>
     <string name="user_agent_client_spoof_description">Báo cáo là ứng dụng gốc trong các yêu cầu, để YouTube Music chấp nhận.</string>
     <string name="audio_only_playback">Chỉ phát âm thanh</string>
-    <string name="audio_only_playback_description">Mở khóa Không phát video nhạc, phát bài hát mà không có video.</string>
+    <string name="audio_only_playback_description">Phát album dưới dạng bài hát thay vì video nhạc, và mở khóa Không phát video nhạc.</string>
     <string name="background_playback">Phát trong nền</string>
     <string name="background_playback_description">Tiếp tục phát trong nền và khi tắt màn hình.</string>
     <string name="force_original_audio">Buộc dùng âm thanh gốc</string>
     <string name="force_original_audio_description">Phát âm thanh gốc thay vì bản lồng tiếng.</string>
     <string name="playback_speed">Tốc độ phát</string>
     <string name="playback_speed_description">Phát mọi bài hát ở tốc độ bạn chọn.</string>
+    <string name="remember_shuffle_and_repeat">Nhớ phát ngẫu nhiên và lặp lại</string>
+    <string name="remember_shuffle_and_repeat_description">Giữ phát ngẫu nhiên và lặp lại khi bạn bắt đầu bài hát, album hoặc danh sách phát khác.</string>
+    <string name="keep_full_volume">Giữ âm lượng đầy đủ</string>
+    <string name="keep_full_volume_description">Ngăn âm thanh thông báo và lời chỉ đường làm nhỏ tiếng nhạc.</string>
+    <string name="pause_on_mute">Tạm dừng khi tắt tiếng</string>
+    <string name="pause_on_mute_description">Tạm dừng khi bạn tắt tiếng âm lượng nội dung nghe nhìn và tiếp tục khi bạn tăng lên.</string>
+    <string name="remove_viewer_discretion_dialog">Bỏ qua hộp thoại cân nhắc của người xem</string>
+    <string name="remove_viewer_discretion_dialog_description">Tự động chấp nhận cảnh báo giới hạn độ tuổi cho bạn. Bài hát và video bị giới hạn độ tuổi vẫn bị giới hạn.</string>
+    <string name="allow_other_media_apps">Cho phép ứng dụng nghe nhìn khác</string>
+    <string name="allow_other_media_apps_description">Cho phép ứng dụng trên ô tô và ứng dụng nghe nhìn ngoài Android Auto duyệt Trang chủ và Thư viện của bạn.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Bỏ qua các phần không phải nhạc trong video nhạc, do cộng đồng SponsorBlock đánh dấu.</string>
 </resources>

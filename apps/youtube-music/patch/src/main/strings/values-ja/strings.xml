@@ -45,13 +45,23 @@
     <string name="user_agent_client_spoof">ユーザーエージェントを偽装</string>
     <string name="user_agent_client_spoof_description">リクエストで元のアプリを申告し、YouTube Music に受け入れさせます。</string>
     <string name="audio_only_playback">音声のみで再生</string>
-    <string name="audio_only_playback_description">「ミュージックビデオを再生しない」をロック解除し、曲を動画なしで再生します。</string>
+    <string name="audio_only_playback_description">アルバムをミュージックビデオではなく曲として再生し、「ミュージックビデオを再生しない」をロック解除します。</string>
     <string name="background_playback">バックグラウンド再生</string>
     <string name="background_playback_description">バックグラウンドや画面オフの状態でも再生を続けます。</string>
     <string name="force_original_audio">元の音声を強制</string>
     <string name="force_original_audio_description">吹き替えトラックではなく元の音声を再生します。</string>
     <string name="playback_speed">再生速度</string>
     <string name="playback_speed_description">すべての曲を選んだ速度で再生します。</string>
+    <string name="remember_shuffle_and_repeat">シャッフルとリピートを記憶</string>
+    <string name="remember_shuffle_and_repeat_description">別の曲、アルバム、プレイリストを再生しても、シャッフルとリピートをオンのままにします。</string>
+    <string name="keep_full_volume">音量を下げない</string>
+    <string name="keep_full_volume_description">通知音やナビの音声案内で音楽の音量が下がらないようにします。</string>
+    <string name="pause_on_mute">ミュートで一時停止</string>
+    <string name="pause_on_mute_description">メディアの音量をミュートすると一時停止し、音量を上げると再開します。</string>
+    <string name="remove_viewer_discretion_dialog">視聴者への注意のダイアログをスキップ</string>
+    <string name="remove_viewer_discretion_dialog_description">年齢制限の警告を自動で承諾します。年齢制限のある曲や動画は制限されたままです。</string>
+    <string name="allow_other_media_apps">他のメディアアプリを許可</string>
+    <string name="allow_other_media_apps_description">Android Auto 以外の車載アプリやメディアアプリが、ホームとライブラリを閲覧できるようにします。</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">ミュージックビデオの音楽以外の部分を、SponsorBlock コミュニティの指定に従ってスキップします。</string>
 </resources>

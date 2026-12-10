@@ -19,7 +19,17 @@
     <string name="background_playback">پخش در پس‌زمینه</string>
     <string name="background_playback_summary">پخش را در پس‌زمینه و با صفحهٔ خاموش ادامه می‌دهد.</string>
     <string name="audio_only_playback">پخش فقط صدا</string>
-    <string name="audio_only_playback_summary">قفل «پخش نکردن ویدیوهای موسیقی» را در «صرفه‌جویی داده» باز می‌کند.</string>
+    <string name="audio_only_playback_summary">آلبوم‌ها به‌صورت آهنگ پخش می‌شوند و «صرفه‌جویی داده» گزینهٔ «پخش نکردن ویدیوهای موسیقی» را می‌گیرد.</string>
+    <string name="remember_shuffle_and_repeat">به خاطر سپردن پخش تصادفی و تکرار</string>
+    <string name="remember_shuffle_and_repeat_summary">وقتی آهنگ، آلبوم یا فهرست پخش دیگری را شروع می‌کنید، آن‌ها را نگه می‌دارد.</string>
+    <string name="keep_full_volume">حفظ صدای کامل</string>
+    <string name="keep_full_volume_summary">صدای اعلان‌ها و راهنمای مسیریابی روی موسیقی پخش می‌شوند.</string>
+    <string name="pause_on_mute">توقف هنگام بی‌صدا شدن</string>
+    <string name="pause_on_mute_summary">وقتی دوباره صدای رسانه را بالا می‌برید، پخش ادامه پیدا می‌کند.</string>
+    <string name="remove_viewer_discretion_dialog">رد کردن پیام هشدار محتوا</string>
+    <string name="remove_viewer_discretion_dialog_summary">آهنگ‌ها و ویدیوهای دارای محدودیت سنی همچنان محدود می‌مانند.</string>
+    <string name="allow_other_media_apps">اجازه به برنامه‌های رسانه‌ای دیگر</string>
+    <string name="allow_other_media_apps_summary">در این صورت هر برنامه‌ای در تلفن شما می‌تواند «صفحهٔ اصلی» و «کتابخانه» شما را بخواند.</string>
     <string name="hide_video_ads">مسدود کردن تبلیغات ویدیویی</string>
     <string name="hide_home_tab">پنهان کردن برگهٔ «صفحهٔ اصلی»</string>
     <string name="hide_samples_tab">پنهان کردن برگهٔ «نمونه‌ها»</string>
@@ -117,5 +127,7 @@
     <string name="section_background">پس‌زمینه</string>
     <string name="section_downloads">بارگیری‌ها</string>
     <string name="section_speed">سرعت</string>
+    <string name="section_queue">صف</string>
+    <string name="section_age_restriction">محدودیت سنی</string>
     <string name="section_branding">نشان تجاری</string>
 </resources>

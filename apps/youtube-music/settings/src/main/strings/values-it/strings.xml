@@ -19,7 +19,17 @@
     <string name="background_playback">Riproduzione in background</string>
     <string name="background_playback_summary">Continua a riprodurre in background e a schermo spento.</string>
     <string name="audio_only_playback">Riproduzione solo audio</string>
-    <string name="audio_only_playback_summary">Sblocca «Non riprodurre i video musicali» in Risparmio dati.</string>
+    <string name="audio_only_playback_summary">Gli album vengono riprodotti come brani e Risparmio dati ottiene «Non riprodurre i video musicali».</string>
+    <string name="remember_shuffle_and_repeat">Ricorda casuale e ripetizione</string>
+    <string name="remember_shuffle_and_repeat_summary">Li mantiene quando avvii un altro brano, album o playlist.</string>
+    <string name="keep_full_volume">Mantieni il volume pieno</string>
+    <string name="keep_full_volume_summary">I suoni delle notifiche e le indicazioni di navigazione si sentono sopra la musica.</string>
+    <string name="pause_on_mute">Metti in pausa con l’audio disattivato</string>
+    <string name="pause_on_mute_summary">Riprende quando alzi di nuovo il volume dei contenuti multimediali.</string>
+    <string name="remove_viewer_discretion_dialog">Salta l’avviso sui contenuti sensibili</string>
+    <string name="remove_viewer_discretion_dialog_summary">I brani e i video con limiti di età restano limitati.</string>
+    <string name="allow_other_media_apps">Consenti altre app multimediali</string>
+    <string name="allow_other_media_apps_summary">Qualsiasi app sul telefono potrà leggere la tua Home e la tua Raccolta.</string>
     <string name="hide_video_ads">Blocca gli annunci video</string>
     <string name="hide_home_tab">Nascondi la scheda Home</string>
     <string name="hide_samples_tab">Nascondi la scheda Samples</string>
@@ -117,5 +127,7 @@
     <string name="section_background">Background</string>
     <string name="section_downloads">Download</string>
     <string name="section_speed">Velocità</string>
+    <string name="section_queue">Coda</string>
+    <string name="section_age_restriction">Limiti di età</string>
     <string name="section_branding">Marchio</string>
 </resources>

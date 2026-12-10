@@ -19,7 +19,17 @@
     <string name="background_playback">Odtwarzanie w tle</string>
     <string name="background_playback_summary">Odtwarza dalej w tle i przy wyłączonym ekranie.</string>
     <string name="audio_only_playback">Odtwarzanie tylko dźwięku</string>
-    <string name="audio_only_playback_summary">Odblokowuje Nie odtwarzaj teledysków w trybie Oszczędzanie danych.</string>
+    <string name="audio_only_playback_summary">Albumy są odtwarzane jako utwory, a Oszczędzanie danych dostaje Nie odtwarzaj teledysków.</string>
+    <string name="remember_shuffle_and_repeat">Zapamiętuj losowo i powtarzanie</string>
+    <string name="remember_shuffle_and_repeat_summary">Zachowuje je, gdy zaczynasz inny utwór, album lub playlistę.</string>
+    <string name="keep_full_volume">Utrzymuj pełną głośność</string>
+    <string name="keep_full_volume_summary">Dźwięki powiadomień i wskazówki nawigacji grają na tle muzyki.</string>
+    <string name="pause_on_mute">Wstrzymuj po wyciszeniu</string>
+    <string name="pause_on_mute_summary">Wznawia, gdy znów zwiększysz głośność multimediów.</string>
+    <string name="remove_viewer_discretion_dialog">Pomijaj okno o treściach dla dorosłych</string>
+    <string name="remove_viewer_discretion_dialog_summary">Utwory i filmy z ograniczeniem wiekowym pozostają ograniczone.</string>
+    <string name="allow_other_media_apps">Zezwalaj innym aplikacjom multimedialnym</string>
+    <string name="allow_other_media_apps_summary">Każda aplikacja na telefonie będzie wtedy mogła czytać twoją Główną i Bibliotekę.</string>
     <string name="hide_video_ads">Blokuj reklamy wideo</string>
     <string name="hide_home_tab">Ukryj kartę Strona główna</string>
     <string name="hide_samples_tab">Ukryj kartę Próbki</string>
@@ -117,5 +127,7 @@
     <string name="section_background">Tło</string>
     <string name="section_downloads">Pobrane</string>
     <string name="section_speed">Szybkość</string>
+    <string name="section_queue">Kolejka</string>
+    <string name="section_age_restriction">Ograniczenie wiekowe</string>
     <string name="section_branding">Marka</string>
 </resources>

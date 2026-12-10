@@ -19,7 +19,17 @@
     <string name="background_playback">背景播放</string>
     <string name="background_playback_summary">在背景和螢幕關閉時繼續播放。</string>
     <string name="audio_only_playback">只播放音訊</string>
-    <string name="audio_only_playback_summary">在「節省數據用量」中解鎖「不要播放音樂影片」。</string>
+    <string name="audio_only_playback_summary">專輯會以歌曲形式播放，「節省數據用量」中會出現「不要播放音樂影片」。</string>
+    <string name="remember_shuffle_and_repeat">記住隨機播放和重複播放</string>
+    <string name="remember_shuffle_and_repeat_summary">開始播放其他歌曲、專輯或播放清單時保留這些設定。</string>
+    <string name="keep_full_volume">維持完整音量</string>
+    <string name="keep_full_volume_summary">通知音效和導航語音會在音樂之上播放。</string>
+    <string name="pause_on_mute">靜音時暫停</string>
+    <string name="pause_on_mute_summary">再次調高媒體音量時繼續播放。</string>
+    <string name="remove_viewer_discretion_dialog">略過觀眾自行斟酌對話方塊</string>
+    <string name="remove_viewer_discretion_dialog_summary">設有年齡限制的歌曲和影片仍受限制。</string>
+    <string name="allow_other_media_apps">允許其他媒體應用程式</string>
+    <string name="allow_other_media_apps_summary">開啟後，手機上的任何應用程式都能讀取你的首頁和媒體庫。</string>
     <string name="hide_video_ads">封鎖影片廣告</string>
     <string name="hide_home_tab">隱藏首頁分頁</string>
     <string name="hide_samples_tab">隱藏「試聽片段」分頁</string>
@@ -117,5 +127,7 @@
     <string name="section_background">背景</string>
     <string name="section_downloads">下載</string>
     <string name="section_speed">速度</string>
+    <string name="section_queue">佇列</string>
+    <string name="section_age_restriction">年齡限制</string>
     <string name="section_branding">品牌</string>
 </resources>

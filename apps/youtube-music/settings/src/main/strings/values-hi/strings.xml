@@ -19,7 +19,17 @@
     <string name="background_playback">बैकग्राउंड में चलाएँ</string>
     <string name="background_playback_summary">बैकग्राउंड में और स्क्रीन बंद होने पर भी चलता रहता है।</string>
     <string name="audio_only_playback">सिर्फ़ ऑडियो चलाएँ</string>
-    <string name="audio_only_playback_summary">डेटा बचत में \"म्यूज़िक वीडियो न चलाएँ\" अनलॉक करता है।</string>
+    <string name="audio_only_playback_summary">एल्बम गानों के रूप में चलते हैं, और डेटा बचत में \"म्यूज़िक वीडियो न चलाएँ\" मिलता है।</string>
+    <string name="remember_shuffle_and_repeat">शफ़ल और रिपीट याद रखें</string>
+    <string name="remember_shuffle_and_repeat_summary">कोई दूसरा गाना, एल्बम या प्लेलिस्ट शुरू करने पर इन्हें चालू रखता है।</string>
+    <string name="keep_full_volume">पूरी आवाज़ बनाए रखें</string>
+    <string name="keep_full_volume_summary">सूचना की आवाज़ें और नेविगेशन निर्देश म्यूज़िक के ऊपर सुनाई देते हैं।</string>
+    <string name="pause_on_mute">म्यूट करने पर रोकें</string>
+    <string name="pause_on_mute_summary">मीडिया की आवाज़ फिर से बढ़ाने पर चलना शुरू हो जाता है।</string>
+    <string name="remove_viewer_discretion_dialog">दर्शक विवेक वाला डायलॉग छोड़ें</string>
+    <string name="remove_viewer_discretion_dialog_summary">उम्र की पाबंदी वाले गानों और वीडियो पर पाबंदी बनी रहती है।</string>
+    <string name="allow_other_media_apps">दूसरे मीडिया ऐप को अनुमति दें</string>
+    <string name="allow_other_media_apps_summary">इसके बाद आपके फ़ोन का कोई भी ऐप आपका होम और लाइब्रेरी पढ़ सकता है।</string>
     <string name="hide_video_ads">वीडियो विज्ञापन ब्लॉक करें</string>
     <string name="hide_home_tab">होम टैब छिपाएँ</string>
     <string name="hide_samples_tab">Samples टैब छिपाएँ</string>
@@ -117,5 +127,7 @@
     <string name="section_background">बैकग्राउंड</string>
     <string name="section_downloads">डाउनलोड</string>
     <string name="section_speed">स्पीड</string>
+    <string name="section_queue">सूची</string>
+    <string name="section_age_restriction">उम्र की पाबंदी</string>
     <string name="section_branding">ब्रांडिंग</string>
 </resources>

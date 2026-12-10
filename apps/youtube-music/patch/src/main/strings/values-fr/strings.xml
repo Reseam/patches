@@ -45,13 +45,23 @@
     <string name="user_agent_client_spoof">Simuler le user agent</string>
     <string name="user_agent_client_spoof_description">Déclare l’application d’origine dans les requêtes, pour que YouTube Music les accepte.</string>
     <string name="audio_only_playback">Lecture audio uniquement</string>
-    <string name="audio_only_playback_description">Débloque « Ne pas lire les clips musicaux », qui lit les titres sans leur vidéo.</string>
+    <string name="audio_only_playback_description">Lit les albums sous forme de titres plutôt que de clips musicaux, et débloque « Ne pas lire les clips musicaux ».</string>
     <string name="background_playback">Lecture en arrière-plan</string>
     <string name="background_playback_description">Continue la lecture en arrière-plan et écran éteint.</string>
     <string name="force_original_audio">Forcer l’audio d’origine</string>
     <string name="force_original_audio_description">Lit l’audio d’origine au lieu d’une piste doublée.</string>
     <string name="playback_speed">Vitesse de lecture</string>
     <string name="playback_speed_description">Lit chaque titre à la vitesse de votre choix.</string>
+    <string name="remember_shuffle_and_repeat">Mémoriser lecture aléatoire et répétition</string>
+    <string name="remember_shuffle_and_repeat_description">Garde la lecture aléatoire et la répétition activées quand vous lancez un autre titre, album ou playlist.</string>
+    <string name="keep_full_volume">Garder le volume au maximum</string>
+    <string name="keep_full_volume_description">Empêche les sons de notification et les instructions de navigation de baisser la musique.</string>
+    <string name="pause_on_mute">Mettre en pause en mode muet</string>
+    <string name="pause_on_mute_description">Met en pause quand vous coupez le volume multimédia et reprend quand vous le remontez.</string>
+    <string name="remove_viewer_discretion_dialog">Ignorer l’avertissement de contenu sensible</string>
+    <string name="remove_viewer_discretion_dialog_description">Accepte pour vous l’avertissement de limite d’âge. Les titres et vidéos soumis à une limite d’âge restent restreints.</string>
+    <string name="allow_other_media_apps">Autoriser d’autres applis multimédias</string>
+    <string name="allow_other_media_apps_description">Permet aux applis auto et multimédias autres qu’Android Auto de parcourir votre Accueil et votre Bibliothèque.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Passe les parties des clips qui ne sont pas de la musique, signalées par la communauté SponsorBlock.</string>
 </resources>

@@ -45,13 +45,23 @@
     <string name="user_agent_client_spoof">User-Agent vortäuschen</string>
     <string name="user_agent_client_spoof_description">Meldet in Anfragen die Original-App, damit YouTube Music sie akzeptiert.</string>
     <string name="audio_only_playback">Nur-Audio-Wiedergabe</string>
-    <string name="audio_only_playback_description">Schaltet „Keine Musikvideos abspielen“ frei, das Songs ohne ihr Video abspielt.</string>
+    <string name="audio_only_playback_description">Spielt Alben als Songs statt als Musikvideos ab und schaltet „Keine Musikvideos abspielen“ frei.</string>
     <string name="background_playback">Hintergrundwiedergabe</string>
     <string name="background_playback_description">Spielt im Hintergrund und bei ausgeschaltetem Bildschirm weiter.</string>
     <string name="force_original_audio">Originalton erzwingen</string>
     <string name="force_original_audio_description">Spielt den Originalton statt einer synchronisierten Tonspur.</string>
     <string name="playback_speed">Wiedergabegeschwindigkeit</string>
     <string name="playback_speed_description">Spielt jeden Song in der Geschwindigkeit ab, die du wählst.</string>
+    <string name="remember_shuffle_and_repeat">Zufallsmix und Wiederholen merken</string>
+    <string name="remember_shuffle_and_repeat_description">Lässt Zufallsmix und Wiederholen an, wenn du einen anderen Song, ein Album oder eine Playlist startest.</string>
+    <string name="keep_full_volume">Volle Lautstärke behalten</string>
+    <string name="keep_full_volume_description">Verhindert, dass Benachrichtigungstöne und Navigationsansagen die Musik leiser machen.</string>
+    <string name="pause_on_mute">Bei Stummschaltung pausieren</string>
+    <string name="pause_on_mute_description">Pausiert, wenn du die Medienlautstärke stummschaltest, und spielt weiter, wenn du sie erhöhst.</string>
+    <string name="remove_viewer_discretion_dialog">Hinweis zu sensiblen Inhalten überspringen</string>
+    <string name="remove_viewer_discretion_dialog_description">Bestätigt die Altersbeschränkungswarnung für dich. Songs und Videos mit Altersbeschränkung bleiben beschränkt.</string>
+    <string name="allow_other_media_apps">Andere Medien-Apps zulassen</string>
+    <string name="allow_other_media_apps_description">Lässt Auto- und Medien-Apps außer Android Auto deine Startseite und Bibliothek durchsuchen.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Überspringt die Teile von Musikvideos, die keine Musik sind, wie von der SponsorBlock-Community markiert.</string>
 </resources>

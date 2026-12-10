@@ -45,13 +45,23 @@
     <string name="user_agent_client_spoof">ปลอม User Agent</string>
     <string name="user_agent_client_spoof_description">รายงานว่าเป็นแอปต้นฉบับในคำขอ เพื่อให้ YouTube Music ยอมรับ</string>
     <string name="audio_only_playback">เล่นเฉพาะเสียง</string>
-    <string name="audio_only_playback_description">ปลดล็อก \"ไม่เล่นมิวสิกวิดีโอ\" ซึ่งเล่นเพลงโดยไม่มีวิดีโอ</string>
+    <string name="audio_only_playback_description">เล่นอัลบั้มเป็นเพลงแทนมิวสิกวิดีโอ และปลดล็อก \"ไม่เล่นมิวสิกวิดีโอ\"</string>
     <string name="background_playback">เล่นในเบื้องหลัง</string>
     <string name="background_playback_description">เล่นต่อในเบื้องหลังและเมื่อปิดหน้าจอ</string>
     <string name="force_original_audio">บังคับเสียงต้นฉบับ</string>
     <string name="force_original_audio_description">เล่นเสียงต้นฉบับแทนแทร็กพากย์</string>
     <string name="playback_speed">ความเร็วในการเล่น</string>
     <string name="playback_speed_description">เล่นทุกเพลงด้วยความเร็วที่คุณเลือก</string>
+    <string name="remember_shuffle_and_repeat">จำการสุ่มเพลงและการเล่นซ้ำ</string>
+    <string name="remember_shuffle_and_repeat_description">เปิดการสุ่มเพลงและการเล่นซ้ำไว้เมื่อคุณเริ่มเพลง อัลบั้ม หรือเพลย์ลิสต์อื่น</string>
+    <string name="keep_full_volume">คงระดับเสียงเต็ม</string>
+    <string name="keep_full_volume_description">ไม่ให้เสียงแจ้งเตือนและเสียงนำทางลดเสียงเพลงลง</string>
+    <string name="pause_on_mute">หยุดชั่วคราวเมื่อปิดเสียง</string>
+    <string name="pause_on_mute_description">หยุดชั่วคราวเมื่อคุณปิดเสียงสื่อ และเล่นต่อเมื่อคุณเพิ่มเสียง</string>
+    <string name="remove_viewer_discretion_dialog">ข้ามกล่องโต้ตอบให้ผู้ชมใช้วิจารณญาณ</string>
+    <string name="remove_viewer_discretion_dialog_description">ยอมรับคำเตือนการจำกัดอายุให้คุณ เพลงและวิดีโอที่จำกัดอายุยังคงถูกจำกัด</string>
+    <string name="allow_other_media_apps">อนุญาตแอปสื่ออื่นๆ</string>
+    <string name="allow_other_media_apps_description">ให้แอปในรถและแอปสื่ออื่นๆ นอกจาก Android Auto เรียกดูหน้าแรกและคลังเพลงของคุณได้</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">ข้ามส่วนที่ไม่ใช่เพลงในมิวสิกวิดีโอตามที่ชุมชน SponsorBlock ทำเครื่องหมายไว้</string>
 </resources>

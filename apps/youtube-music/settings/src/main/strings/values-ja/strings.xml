@@ -19,7 +19,17 @@
     <string name="background_playback">バックグラウンド再生</string>
     <string name="background_playback_summary">バックグラウンドや画面オフの状態でも再生を続けます。</string>
     <string name="audio_only_playback">音声のみで再生</string>
-    <string name="audio_only_playback_summary">データセーバーで「ミュージックビデオを再生しない」をロック解除します。</string>
+    <string name="audio_only_playback_summary">アルバムが曲として再生され、データセーバーで「ミュージックビデオを再生しない」を使えます。</string>
+    <string name="remember_shuffle_and_repeat">シャッフルとリピートを記憶</string>
+    <string name="remember_shuffle_and_repeat_summary">別の曲、アルバム、プレイリストを再生しても維持します。</string>
+    <string name="keep_full_volume">音量を下げない</string>
+    <string name="keep_full_volume_summary">通知音やナビの音声案内は音楽に重ねて再生されます。</string>
+    <string name="pause_on_mute">ミュートで一時停止</string>
+    <string name="pause_on_mute_summary">メディアの音量をもう一度上げると再開します。</string>
+    <string name="remove_viewer_discretion_dialog">視聴者への注意のダイアログをスキップ</string>
+    <string name="remove_viewer_discretion_dialog_summary">年齢制限のある曲や動画は制限されたままです。</string>
+    <string name="allow_other_media_apps">他のメディアアプリを許可</string>
+    <string name="allow_other_media_apps_summary">スマートフォンのどのアプリからも、ホームとライブラリを読み取れるようになります。</string>
     <string name="hide_video_ads">動画広告をブロック</string>
     <string name="hide_home_tab">ホームタブを非表示</string>
     <string name="hide_samples_tab">サンプルタブを非表示</string>
@@ -117,5 +127,7 @@
     <string name="section_background">背景</string>
     <string name="section_downloads">ダウンロード</string>
     <string name="section_speed">速度</string>
+    <string name="section_queue">キュー</string>
+    <string name="section_age_restriction">年齢制限</string>
     <string name="section_branding">ブランド</string>
 </resources>

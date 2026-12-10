@@ -19,7 +19,17 @@
     <string name="background_playback">Reproducción en segundo plano</string>
     <string name="background_playback_summary">Sigue reproduciendo en segundo plano y con la pantalla apagada.</string>
     <string name="audio_only_playback">Reproducción solo de audio</string>
-    <string name="audio_only_playback_summary">Desbloquea \"No reproducir videos musicales\" en Ahorro de datos.</string>
+    <string name="audio_only_playback_summary">Los álbumes se reproducen como canciones, y Ahorro de datos incluye \"No reproducir videos musicales\".</string>
+    <string name="remember_shuffle_and_repeat">Recordar aleatorio y repetir</string>
+    <string name="remember_shuffle_and_repeat_summary">Los mantiene al empezar otra canción, álbum o playlist.</string>
+    <string name="keep_full_volume">Mantener el volumen completo</string>
+    <string name="keep_full_volume_summary">Los sonidos de notificación y las indicaciones de navegación suenan sobre la música.</string>
+    <string name="pause_on_mute">Pausar al silenciar</string>
+    <string name="pause_on_mute_summary">Reanuda al volver a subir el volumen multimedia.</string>
+    <string name="remove_viewer_discretion_dialog">Omitir aviso de contenido delicado</string>
+    <string name="remove_viewer_discretion_dialog_summary">Las canciones y los videos con restricción de edad siguen restringidos.</string>
+    <string name="allow_other_media_apps">Permitir otras apps multimedia</string>
+    <string name="allow_other_media_apps_summary">Cualquier app de tu teléfono podrá leer tu Principal y tu Biblioteca.</string>
     <string name="hide_video_ads">Bloquear anuncios de video</string>
     <string name="hide_home_tab">Ocultar pestaña Inicio</string>
     <string name="hide_samples_tab">Ocultar pestaña Samples</string>
@@ -117,5 +127,7 @@
     <string name="section_background">Segundo plano</string>
     <string name="section_downloads">Descargas</string>
     <string name="section_speed">Velocidad</string>
+    <string name="section_queue">Cola</string>
+    <string name="section_age_restriction">Restricción de edad</string>
     <string name="section_branding">Marca</string>
 </resources>

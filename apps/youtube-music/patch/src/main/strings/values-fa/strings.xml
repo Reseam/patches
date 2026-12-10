@@ -45,13 +45,23 @@
     <string name="user_agent_client_spoof">جعل عامل کاربر</string>
     <string name="user_agent_client_spoof_description">در درخواست‌ها برنامهٔ اصلی را اعلام می‌کند تا YouTube Music آن‌ها را بپذیرد.</string>
     <string name="audio_only_playback">پخش فقط صدا</string>
-    <string name="audio_only_playback_description">قفل «پخش نکردن ویدیوهای موسیقی» را باز می‌کند که آهنگ‌ها را بدون ویدیو پخش می‌کند.</string>
+    <string name="audio_only_playback_description">آلبوم‌ها را به‌جای ویدیوهای موسیقی به‌صورت آهنگ پخش می‌کند و قفل «پخش نکردن ویدیوهای موسیقی» را باز می‌کند.</string>
     <string name="background_playback">پخش در پس‌زمینه</string>
     <string name="background_playback_description">پخش را در پس‌زمینه و با صفحهٔ خاموش ادامه می‌دهد.</string>
     <string name="force_original_audio">استفادهٔ اجباری از صدای اصلی</string>
     <string name="force_original_audio_description">به‌جای صدای دوبله‌شده، صدای اصلی را پخش می‌کند.</string>
     <string name="playback_speed">سرعت پخش</string>
     <string name="playback_speed_description">همهٔ آهنگ‌ها را با سرعت دلخواه شما پخش می‌کند.</string>
+    <string name="remember_shuffle_and_repeat">به خاطر سپردن پخش تصادفی و تکرار</string>
+    <string name="remember_shuffle_and_repeat_description">وقتی آهنگ، آلبوم یا فهرست پخش دیگری را شروع می‌کنید، پخش تصادفی و تکرار را روشن نگه می‌دارد.</string>
+    <string name="keep_full_volume">حفظ صدای کامل</string>
+    <string name="keep_full_volume_description">نمی‌گذارد صدای اعلان‌ها و راهنمای مسیریابی صدای موسیقی را کم کنند.</string>
+    <string name="pause_on_mute">توقف هنگام بی‌صدا شدن</string>
+    <string name="pause_on_mute_description">وقتی صدای رسانه را بی‌صدا می‌کنید متوقف می‌شود و وقتی آن را بالا می‌برید ادامه می‌دهد.</string>
+    <string name="remove_viewer_discretion_dialog">رد کردن پیام هشدار محتوا</string>
+    <string name="remove_viewer_discretion_dialog_description">هشدار محدودیت سنی را به‌جای شما می‌پذیرد. آهنگ‌ها و ویدیوهای دارای محدودیت سنی همچنان محدود می‌مانند.</string>
+    <string name="allow_other_media_apps">اجازه به برنامه‌های رسانه‌ای دیگر</string>
+    <string name="allow_other_media_apps_description">به برنامه‌های خودرو و رسانه‌ای غیر از Android Auto اجازه می‌دهد «صفحهٔ اصلی» و «کتابخانه» شما را مرور کنند.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">بخش‌هایی از ویدیوهای موسیقی را که موسیقی نیستند و انجمن SponsorBlock علامت زده است رد می‌کند.</string>
 </resources>

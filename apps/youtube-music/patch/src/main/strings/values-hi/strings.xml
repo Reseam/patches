@@ -45,13 +45,23 @@
     <string name="user_agent_client_spoof">यूज़र एजेंट बदलकर बताएँ</string>
     <string name="user_agent_client_spoof_description">अनुरोधों में मूल ऐप बताता है, ताकि YouTube Music उन्हें मान ले।</string>
     <string name="audio_only_playback">सिर्फ़ ऑडियो चलाएँ</string>
-    <string name="audio_only_playback_description">\"म्यूज़िक वीडियो न चलाएँ\" अनलॉक करता है, जो गानों को उनके वीडियो के बिना चलाता है।</string>
+    <string name="audio_only_playback_description">एल्बम को म्यूज़िक वीडियो की जगह गानों के रूप में चलाता है, और \"म्यूज़िक वीडियो न चलाएँ\" अनलॉक करता है।</string>
     <string name="background_playback">बैकग्राउंड में चलाएँ</string>
     <string name="background_playback_description">बैकग्राउंड में और स्क्रीन बंद होने पर भी चलता रहता है।</string>
     <string name="force_original_audio">हमेशा मूल ऑडियो चलाएँ</string>
     <string name="force_original_audio_description">डब किए गए ट्रैक की जगह मूल ऑडियो चलाता है।</string>
     <string name="playback_speed">चलाने की स्पीड</string>
     <string name="playback_speed_description">हर गाना आपकी चुनी स्पीड पर चलाता है।</string>
+    <string name="remember_shuffle_and_repeat">शफ़ल और रिपीट याद रखें</string>
+    <string name="remember_shuffle_and_repeat_description">कोई दूसरा गाना, एल्बम या प्लेलिस्ट शुरू करने पर शफ़ल और रिपीट को चालू रखता है।</string>
+    <string name="keep_full_volume">पूरी आवाज़ बनाए रखें</string>
+    <string name="keep_full_volume_description">सूचना की आवाज़ों और नेविगेशन निर्देशों को म्यूज़िक धीमा करने से रोकता है।</string>
+    <string name="pause_on_mute">म्यूट करने पर रोकें</string>
+    <string name="pause_on_mute_description">मीडिया की आवाज़ म्यूट करने पर रोकता है और आवाज़ बढ़ाने पर फिर से चलाता है।</string>
+    <string name="remove_viewer_discretion_dialog">दर्शक विवेक वाला डायलॉग छोड़ें</string>
+    <string name="remove_viewer_discretion_dialog_description">उम्र की पाबंदी वाली चेतावनी आपकी ओर से मान लेता है। उम्र की पाबंदी वाले गानों और वीडियो पर पाबंदी बनी रहती है।</string>
+    <string name="allow_other_media_apps">दूसरे मीडिया ऐप को अनुमति दें</string>
+    <string name="allow_other_media_apps_description">Android Auto के अलावा दूसरे कार और मीडिया ऐप को आपका होम और लाइब्रेरी ब्राउज़ करने देता है।</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">म्यूज़िक वीडियो के वे हिस्से छोड़ देता है जो संगीत नहीं हैं, जैसा SponsorBlock कम्युनिटी ने मार्क किया है।</string>
 </resources>

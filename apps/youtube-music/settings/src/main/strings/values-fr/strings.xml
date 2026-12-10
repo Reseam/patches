@@ -19,7 +19,17 @@
     <string name="background_playback">Lecture en arrière-plan</string>
     <string name="background_playback_summary">Continue la lecture en arrière-plan et écran éteint.</string>
     <string name="audio_only_playback">Lecture audio uniquement</string>
-    <string name="audio_only_playback_summary">Débloque « Ne pas lire les clips musicaux » dans Économie de données.</string>
+    <string name="audio_only_playback_summary">Les albums sont lus sous forme de titres, et Économie de données propose « Ne pas lire les clips musicaux ».</string>
+    <string name="remember_shuffle_and_repeat">Mémoriser lecture aléatoire et répétition</string>
+    <string name="remember_shuffle_and_repeat_summary">Les conserve quand vous lancez un autre titre, album ou playlist.</string>
+    <string name="keep_full_volume">Garder le volume au maximum</string>
+    <string name="keep_full_volume_summary">Les sons de notification et les instructions de navigation se superposent à la musique.</string>
+    <string name="pause_on_mute">Mettre en pause en mode muet</string>
+    <string name="pause_on_mute_summary">Reprend quand vous remontez le volume multimédia.</string>
+    <string name="remove_viewer_discretion_dialog">Ignorer l’avertissement de contenu sensible</string>
+    <string name="remove_viewer_discretion_dialog_summary">Les titres et vidéos soumis à une limite d’âge restent restreints.</string>
+    <string name="allow_other_media_apps">Autoriser d’autres applis multimédias</string>
+    <string name="allow_other_media_apps_summary">Toute appli de votre téléphone pourra alors lire votre Accueil et votre Bibliothèque.</string>
     <string name="hide_video_ads">Bloquer les publicités vidéo</string>
     <string name="hide_home_tab">Masquer l’onglet Accueil</string>
     <string name="hide_samples_tab">Masquer l’onglet Samples</string>
@@ -117,5 +127,7 @@
     <string name="section_background">Arrière-plan</string>
     <string name="section_downloads">Téléchargements</string>
     <string name="section_speed">Vitesse</string>
+    <string name="section_queue">File d’attente</string>
+    <string name="section_age_restriction">Limite d’âge</string>
     <string name="section_branding">Image de marque</string>
 </resources>

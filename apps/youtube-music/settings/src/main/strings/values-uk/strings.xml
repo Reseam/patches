@@ -19,7 +19,17 @@
     <string name="background_playback">Фонове відтворення</string>
     <string name="background_playback_summary">Продовжує відтворення у фоні й з вимкненим екраном.</string>
     <string name="audio_only_playback">Відтворення лише аудіо</string>
-    <string name="audio_only_playback_summary">Відкриває «Не відтворювати музичні відео» в режимі економії трафіку.</string>
+    <string name="audio_only_playback_summary">Альбоми відтворюються як пісні, а в економії трафіку з\'являється «Не відтворювати музичні відео».</string>
+    <string name="remember_shuffle_and_repeat">Запам\'ятовувати перемішування й повтор</string>
+    <string name="remember_shuffle_and_repeat_summary">Зберігає їх, коли ви запускаєте іншу пісню, альбом або плейлист.</string>
+    <string name="keep_full_volume">Не знижувати гучність</string>
+    <string name="keep_full_volume_summary">Звуки сповіщень і підказки навігації звучать поверх музики.</string>
+    <string name="pause_on_mute">Пауза під час вимкнення звуку</string>
+    <string name="pause_on_mute_summary">Продовжує відтворення, коли ви знову збільшуєте звук медіа.</string>
+    <string name="remove_viewer_discretion_dialog">Пропускати діалог «На розсуд глядача»</string>
+    <string name="remove_viewer_discretion_dialog_summary">Пісні й відео з віковим обмеженням залишаються обмеженими.</string>
+    <string name="allow_other_media_apps">Дозволити інші медіадодатки</string>
+    <string name="allow_other_media_apps_summary">Тоді будь-який додаток на телефоні зможе читати вашу Головну й Бібліотеку.</string>
     <string name="hide_video_ads">Блокувати відеорекламу</string>
     <string name="hide_home_tab">Приховати вкладку «Головна»</string>
     <string name="hide_samples_tab">Приховати вкладку «Фрагменти»</string>
@@ -117,5 +127,7 @@
     <string name="section_background">Фон</string>
     <string name="section_downloads">Завантаження</string>
     <string name="section_speed">Швидкість</string>
+    <string name="section_queue">Черга</string>
+    <string name="section_age_restriction">Вікове обмеження</string>
     <string name="section_branding">Бренд</string>
 </resources>

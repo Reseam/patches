@@ -45,13 +45,23 @@
     <string name="user_agent_client_spoof">Falsear user agent</string>
     <string name="user_agent_client_spoof_description">Indica la app original en las solicitudes, para que YouTube Music las acepte.</string>
     <string name="audio_only_playback">Reproducción solo de audio</string>
-    <string name="audio_only_playback_description">Desbloquea \"No reproducir videos musicales\", que reproduce las canciones sin su video.</string>
+    <string name="audio_only_playback_description">Reproduce los álbumes como canciones en lugar de videos musicales y desbloquea \"No reproducir videos musicales\".</string>
     <string name="background_playback">Reproducción en segundo plano</string>
     <string name="background_playback_description">Sigue reproduciendo en segundo plano y con la pantalla apagada.</string>
     <string name="force_original_audio">Forzar audio original</string>
     <string name="force_original_audio_description">Reproduce el audio original en lugar de una pista doblada.</string>
     <string name="playback_speed">Velocidad de reproducción</string>
     <string name="playback_speed_description">Reproduce todas las canciones a la velocidad que elijas.</string>
+    <string name="remember_shuffle_and_repeat">Recordar aleatorio y repetir</string>
+    <string name="remember_shuffle_and_repeat_description">Mantiene activados el modo aleatorio y la repetición al empezar otra canción, álbum o playlist.</string>
+    <string name="keep_full_volume">Mantener el volumen completo</string>
+    <string name="keep_full_volume_description">Evita que los sonidos de notificación y las indicaciones de navegación bajen la música.</string>
+    <string name="pause_on_mute">Pausar al silenciar</string>
+    <string name="pause_on_mute_description">Pausa al silenciar el volumen multimedia y reanuda al subirlo.</string>
+    <string name="remove_viewer_discretion_dialog">Omitir aviso de contenido delicado</string>
+    <string name="remove_viewer_discretion_dialog_description">Acepta por ti el aviso de restricción de edad. Las canciones y los videos con restricción de edad siguen restringidos.</string>
+    <string name="allow_other_media_apps">Permitir otras apps multimedia</string>
+    <string name="allow_other_media_apps_description">Permite que apps para auto y multimedia distintas de Android Auto exploren tu Principal y tu Biblioteca.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Omite las partes de los videos musicales que no son música, marcadas por la comunidad de SponsorBlock.</string>
 </resources>

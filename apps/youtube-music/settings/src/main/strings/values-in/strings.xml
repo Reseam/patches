@@ -19,7 +19,17 @@
     <string name="background_playback">Pemutaran di latar belakang</string>
     <string name="background_playback_summary">Tetap memutar di latar belakang dan saat layar mati.</string>
     <string name="audio_only_playback">Pemutaran khusus audio</string>
-    <string name="audio_only_playback_summary">Membuka Jangan putar video musik di Penghemat data.</string>
+    <string name="audio_only_playback_summary">Album diputar sebagai lagu, dan Penghemat data mendapatkan Jangan putar video musik.</string>
+    <string name="remember_shuffle_and_repeat">Ingat acak dan ulangi</string>
+    <string name="remember_shuffle_and_repeat_summary">Mempertahankannya saat Anda memulai lagu, album, atau playlist lain.</string>
+    <string name="keep_full_volume">Pertahankan volume penuh</string>
+    <string name="keep_full_volume_summary">Suara notifikasi dan petunjuk navigasi diputar di atas musik.</string>
+    <string name="pause_on_mute">Jeda saat dibisukan</string>
+    <string name="pause_on_mute_summary">Melanjutkan saat Anda menaikkan volume media lagi.</string>
+    <string name="remove_viewer_discretion_dialog">Lewati dialog kebijaksanaan penonton</string>
+    <string name="remove_viewer_discretion_dialog_summary">Lagu dan video yang dibatasi usia tetap dibatasi.</string>
+    <string name="allow_other_media_apps">Izinkan aplikasi media lain</string>
+    <string name="allow_other_media_apps_summary">Aplikasi apa pun di ponsel Anda lalu dapat membaca Beranda dan Koleksi Anda.</string>
     <string name="hide_video_ads">Blokir iklan video</string>
     <string name="hide_home_tab">Sembunyikan tab Beranda</string>
     <string name="hide_samples_tab">Sembunyikan tab Cuplikan</string>
@@ -117,5 +127,7 @@
     <string name="section_background">Latar belakang</string>
     <string name="section_downloads">Download</string>
     <string name="section_speed">Kecepatan</string>
+    <string name="section_queue">Antrean</string>
+    <string name="section_age_restriction">Batasan usia</string>
     <string name="section_branding">Branding</string>
 </resources>

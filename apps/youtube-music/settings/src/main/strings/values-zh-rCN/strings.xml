@@ -19,7 +19,17 @@
     <string name="background_playback">后台播放</string>
     <string name="background_playback_summary">在后台和关闭屏幕时继续播放。</string>
     <string name="audio_only_playback">仅音频播放</string>
-    <string name="audio_only_playback_summary">在“节省流量”中解锁“不播放音乐视频”。</string>
+    <string name="audio_only_playback_summary">专辑以歌曲形式播放，“节省流量”中会出现“不播放音乐视频”。</string>
+    <string name="remember_shuffle_and_repeat">记住随机播放和循环播放</string>
+    <string name="remember_shuffle_and_repeat_summary">开始播放其他歌曲、专辑或播放列表时保留这些设置。</string>
+    <string name="keep_full_volume">保持完整音量</string>
+    <string name="keep_full_volume_summary">通知音和导航语音会在音乐之上播放。</string>
+    <string name="pause_on_mute">静音时暂停</string>
+    <string name="pause_on_mute_summary">再次调高媒体音量时继续播放。</string>
+    <string name="remove_viewer_discretion_dialog">跳过观众自行判断对话框</string>
+    <string name="remove_viewer_discretion_dialog_summary">有年龄限制的歌曲和视频仍受限制。</string>
+    <string name="allow_other_media_apps">允许其他媒体应用</string>
+    <string name="allow_other_media_apps_summary">开启后，手机上的任何应用都能读取你的首页和媒体库。</string>
     <string name="hide_video_ads">阻止视频广告</string>
     <string name="hide_home_tab">隐藏首页标签页</string>
     <string name="hide_samples_tab">隐藏“试听片段”标签页</string>
@@ -117,5 +127,7 @@
     <string name="section_background">后台</string>
     <string name="section_downloads">下载</string>
     <string name="section_speed">速度</string>
+    <string name="section_queue">队列</string>
+    <string name="section_age_restriction">年龄限制</string>
     <string name="section_branding">品牌</string>
 </resources>

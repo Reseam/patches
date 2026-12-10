@@ -19,7 +19,17 @@
     <string name="background_playback">Hintergrundwiedergabe</string>
     <string name="background_playback_summary">Spielt im Hintergrund und bei ausgeschaltetem Bildschirm weiter.</string>
     <string name="audio_only_playback">Nur-Audio-Wiedergabe</string>
-    <string name="audio_only_playback_summary">Schaltet „Keine Musikvideos abspielen“ im Datensparmodus frei.</string>
+    <string name="audio_only_playback_summary">Alben werden als Songs abgespielt, und der Datensparmodus bekommt „Keine Musikvideos abspielen“.</string>
+    <string name="remember_shuffle_and_repeat">Zufallsmix und Wiederholen merken</string>
+    <string name="remember_shuffle_and_repeat_summary">Behält sie bei, wenn du einen anderen Song, ein Album oder eine Playlist startest.</string>
+    <string name="keep_full_volume">Volle Lautstärke behalten</string>
+    <string name="keep_full_volume_summary">Benachrichtigungstöne und Navigationsansagen laufen über der Musik.</string>
+    <string name="pause_on_mute">Bei Stummschaltung pausieren</string>
+    <string name="pause_on_mute_summary">Spielt weiter, wenn du die Medienlautstärke wieder erhöhst.</string>
+    <string name="remove_viewer_discretion_dialog">Hinweis zu sensiblen Inhalten überspringen</string>
+    <string name="remove_viewer_discretion_dialog_summary">Songs und Videos mit Altersbeschränkung bleiben beschränkt.</string>
+    <string name="allow_other_media_apps">Andere Medien-Apps zulassen</string>
+    <string name="allow_other_media_apps_summary">Jede App auf deinem Smartphone kann dann deine Startseite und Bibliothek lesen.</string>
     <string name="hide_video_ads">Videowerbung blockieren</string>
     <string name="hide_home_tab">Tab Startseite ausblenden</string>
     <string name="hide_samples_tab">Tab Samples ausblenden</string>
@@ -117,5 +127,7 @@
     <string name="section_background">Hintergrund</string>
     <string name="section_downloads">Downloads</string>
     <string name="section_speed">Geschwindigkeit</string>
+    <string name="section_queue">Wiedergabeliste</string>
+    <string name="section_age_restriction">Altersbeschränkung</string>
     <string name="section_branding">Branding</string>
 </resources>

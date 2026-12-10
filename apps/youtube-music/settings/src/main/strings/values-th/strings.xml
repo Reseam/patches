@@ -19,7 +19,17 @@
     <string name="background_playback">เล่นในเบื้องหลัง</string>
     <string name="background_playback_summary">เล่นต่อในเบื้องหลังและเมื่อปิดหน้าจอ</string>
     <string name="audio_only_playback">เล่นเฉพาะเสียง</string>
-    <string name="audio_only_playback_summary">ปลดล็อก \"ไม่เล่นมิวสิกวิดีโอ\" ในการประหยัดอินเทอร์เน็ต</string>
+    <string name="audio_only_playback_summary">อัลบั้มจะเล่นเป็นเพลง และการประหยัดอินเทอร์เน็ตจะมี \"ไม่เล่นมิวสิกวิดีโอ\"</string>
+    <string name="remember_shuffle_and_repeat">จำการสุ่มเพลงและการเล่นซ้ำ</string>
+    <string name="remember_shuffle_and_repeat_summary">คงไว้เมื่อคุณเริ่มเพลง อัลบั้ม หรือเพลย์ลิสต์อื่น</string>
+    <string name="keep_full_volume">คงระดับเสียงเต็ม</string>
+    <string name="keep_full_volume_summary">เสียงแจ้งเตือนและเสียงนำทางจะเล่นซ้อนบนเพลง</string>
+    <string name="pause_on_mute">หยุดชั่วคราวเมื่อปิดเสียง</string>
+    <string name="pause_on_mute_summary">เล่นต่อเมื่อคุณเพิ่มเสียงสื่ออีกครั้ง</string>
+    <string name="remove_viewer_discretion_dialog">ข้ามกล่องโต้ตอบให้ผู้ชมใช้วิจารณญาณ</string>
+    <string name="remove_viewer_discretion_dialog_summary">เพลงและวิดีโอที่จำกัดอายุยังคงถูกจำกัด</string>
+    <string name="allow_other_media_apps">อนุญาตแอปสื่ออื่นๆ</string>
+    <string name="allow_other_media_apps_summary">แอปใดก็ได้ในโทรศัพท์ของคุณจะอ่านหน้าแรกและคลังเพลงของคุณได้</string>
     <string name="hide_video_ads">บล็อกโฆษณาวิดีโอ</string>
     <string name="hide_home_tab">ซ่อนแท็บหน้าหลัก</string>
     <string name="hide_samples_tab">ซ่อนแท็บตัวอย่างเพลง</string>
@@ -117,5 +127,7 @@
     <string name="section_background">เบื้องหลัง</string>
     <string name="section_downloads">ดาวน์โหลด</string>
     <string name="section_speed">ความเร็ว</string>
+    <string name="section_queue">คิว</string>
+    <string name="section_age_restriction">การจำกัดอายุ</string>
     <string name="section_branding">แบรนด์</string>
 </resources>

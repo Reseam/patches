@@ -45,13 +45,23 @@
     <string name="user_agent_client_spoof">사용자 에이전트 위장</string>
     <string name="user_agent_client_spoof_description">요청에서 원래 앱으로 보고해 YouTube Music이 받아들이게 합니다.</string>
     <string name="audio_only_playback">오디오만 재생</string>
-    <string name="audio_only_playback_description">노래를 동영상 없이 재생하는 \'뮤직비디오 재생 안함\'을 잠금 해제합니다.</string>
+    <string name="audio_only_playback_description">앨범을 뮤직비디오 대신 노래로 재생하고 \'뮤직비디오 재생 안함\'을 잠금 해제합니다.</string>
     <string name="background_playback">백그라운드 재생</string>
     <string name="background_playback_description">백그라운드와 화면이 꺼진 상태에서도 계속 재생합니다.</string>
     <string name="force_original_audio">원래 오디오 강제</string>
     <string name="force_original_audio_description">더빙 트랙 대신 원래 오디오를 재생합니다.</string>
     <string name="playback_speed">재생 속도</string>
     <string name="playback_speed_description">모든 노래를 선택한 속도로 재생합니다.</string>
+    <string name="remember_shuffle_and_repeat">셔플 및 반복 기억</string>
+    <string name="remember_shuffle_and_repeat_description">다른 노래, 앨범, 재생목록을 시작해도 셔플과 반복을 켠 상태로 유지합니다.</string>
+    <string name="keep_full_volume">볼륨 그대로 유지</string>
+    <string name="keep_full_volume_description">알림음과 내비게이션 안내 때문에 음악 소리가 줄어들지 않게 합니다.</string>
+    <string name="pause_on_mute">음소거 시 일시중지</string>
+    <string name="pause_on_mute_description">미디어 볼륨을 음소거하면 일시중지하고 볼륨을 올리면 다시 재생합니다.</string>
+    <string name="remove_viewer_discretion_dialog">시청자 판단 대화상자 건너뛰기</string>
+    <string name="remove_viewer_discretion_dialog_description">연령 제한 경고를 대신 수락합니다. 연령 제한 노래와 동영상은 계속 제한됩니다.</string>
+    <string name="allow_other_media_apps">다른 미디어 앱 허용</string>
+    <string name="allow_other_media_apps_description">Android Auto 외의 차량용 앱과 미디어 앱이 홈과 보관함을 탐색할 수 있게 합니다.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">SponsorBlock 커뮤니티가 표시한 뮤직비디오의 음악이 아닌 부분을 건너뜁니다.</string>
 </resources>

@@ -45,13 +45,23 @@
     <string name="user_agent_client_spoof">Fałszuj user agent</string>
     <string name="user_agent_client_spoof_description">Zgłasza w żądaniach oryginalną aplikację, aby YouTube Music je akceptował.</string>
     <string name="audio_only_playback">Odtwarzanie tylko dźwięku</string>
-    <string name="audio_only_playback_description">Odblokowuje Nie odtwarzaj teledysków, co odtwarza utwory bez obrazu.</string>
+    <string name="audio_only_playback_description">Odtwarza albumy jako utwory zamiast teledysków i odblokowuje Nie odtwarzaj teledysków.</string>
     <string name="background_playback">Odtwarzanie w tle</string>
     <string name="background_playback_description">Odtwarza dalej w tle i przy wyłączonym ekranie.</string>
     <string name="force_original_audio">Wymuś oryginalny dźwięk</string>
     <string name="force_original_audio_description">Odtwarza oryginalny dźwięk zamiast ścieżki z dubbingiem.</string>
     <string name="playback_speed">Szybkość odtwarzania</string>
     <string name="playback_speed_description">Odtwarza każdy utwór z wybraną szybkością.</string>
+    <string name="remember_shuffle_and_repeat">Zapamiętuj losowo i powtarzanie</string>
+    <string name="remember_shuffle_and_repeat_description">Zostawia włączone odtwarzanie losowe i powtarzanie, gdy zaczynasz inny utwór, album lub playlistę.</string>
+    <string name="keep_full_volume">Utrzymuj pełną głośność</string>
+    <string name="keep_full_volume_description">Nie pozwala, by dźwięki powiadomień i wskazówki nawigacji ściszały muzykę.</string>
+    <string name="pause_on_mute">Wstrzymuj po wyciszeniu</string>
+    <string name="pause_on_mute_description">Wstrzymuje, gdy wyciszysz głośność multimediów, i wznawia, gdy ją zwiększysz.</string>
+    <string name="remove_viewer_discretion_dialog">Pomijaj okno o treściach dla dorosłych</string>
+    <string name="remove_viewer_discretion_dialog_description">Akceptuje za ciebie ostrzeżenie o ograniczeniu wiekowym. Utwory i filmy z ograniczeniem wiekowym pozostają ograniczone.</string>
+    <string name="allow_other_media_apps">Zezwalaj innym aplikacjom multimedialnym</string>
+    <string name="allow_other_media_apps_description">Pozwala aplikacjom samochodowym i multimedialnym innym niż Android Auto przeglądać twoją Główną i Bibliotekę.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Pomija niemuzyczne fragmenty teledysków oznaczone przez społeczność SponsorBlock.</string>
 </resources>
