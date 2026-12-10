@@ -6,7 +6,9 @@
 package app.reseam.redditclient
 
 import android.net.Uri
+import app.reseam.bundle.Logger
 import app.reseam.runtime.Export
+import java.io.IOException
 import java.net.URLDecoder
 
 internal enum class BlockedEndpoint {
@@ -26,14 +28,20 @@ internal fun blockedEndpoint(uri: Uri): BlockedEndpoint? {
     }
 }
 
+// Without an answer the app sends its own request and handles Reddit's refusal, such as refreshing an expired token.
 internal fun answer(endpoint: BlockedEndpoint, uri: Uri, form: Map<String, String>, authorization: String): String? {
     val api = RedditApi(HttpFetch(userAgent()), authorization)
     val params = uri.queryParameterNames.associateWith { uri.getQueryParameter(it).orEmpty() } + form
-    return when (endpoint) {
-        BlockedEndpoint.MoreChildren -> MoreChildren(api, params).answer()
-        BlockedEndpoint.Info -> Posts(api, params["id"].orEmpty().split(','), params).answer()
-        BlockedEndpoint.ById -> Posts(api, uri.pathSegments[1].split(','), params).answer()
-    }?.toString()
+    return try {
+        when (endpoint) {
+            BlockedEndpoint.MoreChildren -> MoreChildren(api, params).answer()
+            BlockedEndpoint.Info -> Posts(api, params["id"].orEmpty().split(','), params).answer()
+            BlockedEndpoint.ById -> Posts(api, uri.pathSegments[1].split(','), params).answer()
+        }?.toString()
+    } catch (e: IOException) {
+        Logger.warn(e) { "Could not answer $uri" }
+        null
+    }
 }
 
 internal fun formFields(body: String): Map<String, String> =
