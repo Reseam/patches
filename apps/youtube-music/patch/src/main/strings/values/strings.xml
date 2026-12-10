@@ -45,7 +45,7 @@
     <string name="user_agent_client_spoof">Spoof user agent</string>
     <string name="user_agent_client_spoof_description">Reports the original app in requests, so YouTube Music accepts them.</string>
     <string name="audio_only_playback">Audio-only playback</string>
-    <string name="audio_only_playback_description">Unlocks Don\'t play music videos, which plays songs without their video.</string>
+    <string name="audio_only_playback_description">Plays albums as songs instead of music videos, and unlocks Don\'t play music videos.</string>
     <string name="background_playback">Background playback</string>
     <string name="background_playback_description">Keeps playing in the background and with the screen off.</string>
     <string name="force_original_audio">Force original audio</string>

@@ -20,7 +20,7 @@
     <string name="background_playback">Background playback</string>
     <string name="background_playback_summary">Keeps playing in the background and with the screen off.</string>
     <string name="audio_only_playback">Audio-only playback</string>
-    <string name="audio_only_playback_summary">Unlocks Don\'t play music videos in Data saving.</string>
+    <string name="audio_only_playback_summary">Albums play as songs, and Data saving gets Don\'t play music videos.</string>
     <string name="remember_shuffle_and_repeat">Remember shuffle and repeat</string>
     <string name="remember_shuffle_and_repeat_summary">Keeps them when you start another song, album or playlist.</string>
     <string name="keep_full_volume">Keep full volume</string>
