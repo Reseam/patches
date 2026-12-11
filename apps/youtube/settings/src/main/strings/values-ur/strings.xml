@@ -786,4 +786,5 @@
     <string name="alternative_thumbnails_invalid_api_url">DeArrow API URL غلط ہے۔ ڈیفالٹ استعمال ہو رہا ہے۔</string>
     <string name="alternative_thumbnails_http_error">DeArrow نے HTTP <xliff:g id="status">%1$d</xliff:g> لوٹایا</string>
     <string name="alternative_thumbnails_connection_failed">DeArrow سے منسلک نہیں ہو سکا</string>
+    <string name="inbox_channel">ان باکس</string>
 </resources>

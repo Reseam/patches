@@ -789,4 +789,5 @@
     <string name="alternative_thumbnails_invalid_api_url">عنوان URL لواجهة DeArrow API غير صالح. سيتم استخدام العنوان الافتراضي.</string>
     <string name="alternative_thumbnails_http_error">DeArrow: خطأ HTTP <xliff:g id="status">%1$d</xliff:g></string>
     <string name="alternative_thumbnails_connection_failed">تعذّر الاتصال بـ DeArrow</string>
+    <string name="inbox_channel">البريد الوارد</string>
 </resources>

@@ -792,4 +792,5 @@
     <string name="alternative_thumbnails_invalid_api_url">Недійсна URL-адреса API DeArrow. Використовується стандартна.</string>
     <string name="alternative_thumbnails_http_error">DeArrow повернув HTTP <xliff:g id="status">%1$d</xliff:g></string>
     <string name="alternative_thumbnails_connection_failed">Не вдалося під’єднатися до DeArrow</string>
+    <string name="inbox_channel">Вхідні</string>
 </resources>

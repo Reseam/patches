@@ -786,4 +786,5 @@
     <string name="alternative_thumbnails_invalid_api_url">DeArrow API का URL सही नहीं है। डिफ़ॉल्ट इस्तेमाल हो रहा है।</string>
     <string name="alternative_thumbnails_http_error">DeArrow ने HTTP <xliff:g id="status">%1$d</xliff:g> लौटाया</string>
     <string name="alternative_thumbnails_connection_failed">DeArrow से कनेक्ट नहीं हो सका</string>
+    <string name="inbox_channel">इनबॉक्स</string>
 </resources>

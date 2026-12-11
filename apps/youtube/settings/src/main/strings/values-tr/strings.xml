@@ -786,4 +786,5 @@
     <string name="alternative_thumbnails_invalid_api_url">Geçersiz DeArrow API URL\'si. Varsayılan kullanılıyor.</string>
     <string name="alternative_thumbnails_http_error">DeArrow HTTP <xliff:g id="status">%1$d</xliff:g> döndürdü</string>
     <string name="alternative_thumbnails_connection_failed">DeArrow\'a bağlanılamadı</string>
+    <string name="inbox_channel">Gelen kutusu</string>
 </resources>

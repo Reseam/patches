@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="gmscore_missing_title">GmsCore가 설치되지 않음</string>
-    <string name="gmscore_missing_message">이 앱은 GmsCore(<xliff:g id="packageName">%1$s</xliff:g>)로 로그인하도록 패치되었지만 GmsCore가 설치되어 있지 않습니다. 설치한 후 한 번 열어 요청하는 권한을 허용하고, 이 앱을 다시 여세요.</string>
+    <string name="gmscore_missing_message">이 앱은 GmsCore(<xliff:g id="packageName">%1$s</xliff:g>)로 로그인하지만 GmsCore가 설치되어 있지 않습니다. 설치한 후 한 번 열어 요청하는 권한을 허용하고, 이 앱을 다시 여세요.</string>
     <string name="gmscore_get">GmsCore 받기</string>
     <string name="gmscore_close">닫기</string>
     <string name="gmscore_mount_unsupported">GmsCore 지원 패치는 마운트 설치를 깨뜨립니다</string>
@@ -12,5 +12,14 @@
     <string name="gmscore_unavailable_message">앱이 GmsCore에 접근할 수 없습니다. GmsCore를 열어 권한과 백그라운드 활동 설정을 확인하세요.</string>
     <string name="gmscore_open_website">웹사이트 열기</string>
     <string name="gmscore_ignore">무시</string>
+    <string name="section_google_account">Google 계정</string>
+    <string name="google_sign_in">로그인 방법</string>
+    <string name="google_sign_in_summary">Google Play 서비스가 없는 휴대전화는 항상 GmsCore를 사용합니다.</string>
+    <string name="google_sign_in_play_services">Google Play 서비스(기본값)</string>
+    <string name="google_sign_in_gmscore">GmsCore(별도 앱)</string>
+    <string name="google_sign_in_choice_title"><xliff:g id="app">%1$s</xliff:g>에서 Google 계정에 어떻게 로그인할까요?</string>
+    <string name="google_sign_in_choose_account">계정 선택</string>
+    <string name="google_sign_in_add_account">다른 계정 추가</string>
+    <string name="google_sign_in_failed">Google에 로그인하지 못했습니다 (<xliff:g id="reason">%1$s</xliff:g>)</string>
     <string name="gmscore_no_screen_handler">이 화면을 열 수 있는 앱이 없습니다</string>
 </resources>

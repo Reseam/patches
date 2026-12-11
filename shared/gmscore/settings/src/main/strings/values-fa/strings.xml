@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="gmscore_missing_title">GmsCore نصب نیست</string>
-    <string name="gmscore_missing_message">این برنامه طوری وصله شده که از طریق GmsCore (<xliff:g id="packageName">%1$s</xliff:g>) وارد حساب شود، اما GmsCore نصب نیست. آن را نصب کنید، یک بار بازش کنید و مجوزهایی را که درخواست می‌کند بدهید، سپس دوباره این برنامه را باز کنید.</string>
+    <string name="gmscore_missing_message">این برنامه از طریق GmsCore (<xliff:g id="packageName">%1$s</xliff:g>) وارد حساب می‌شود، اما GmsCore نصب نیست. آن را نصب کنید، یک بار بازش کنید و مجوزهایی را که درخواست می‌کند بدهید، سپس دوباره این برنامه را باز کنید.</string>
     <string name="gmscore_get">دریافت GmsCore</string>
     <string name="gmscore_close">بستن</string>
     <string name="gmscore_mount_unsupported">وصلهٔ پشتیبانی از GmsCore نصب به روش سوار کردن را خراب می‌کند</string>
@@ -12,5 +12,14 @@
     <string name="gmscore_unavailable_message">برنامه نمی‌تواند به GmsCore دسترسی پیدا کند. GmsCore را باز کنید و مجوزها و تنظیمات فعالیت در پس‌زمینهٔ آن را بررسی کنید.</string>
     <string name="gmscore_open_website">باز کردن وب‌سایت</string>
     <string name="gmscore_ignore">نادیده گرفتن</string>
+    <string name="section_google_account">حساب Google</string>
+    <string name="google_sign_in">ورود از طریق</string>
+    <string name="google_sign_in_summary">تلفن‌های بدون خدمات Google Play همیشه از GmsCore استفاده می‌کنند.</string>
+    <string name="google_sign_in_play_services">خدمات Google Play (پیش‌فرض)</string>
+    <string name="google_sign_in_gmscore">GmsCore (برنامه جداگانه)</string>
+    <string name="google_sign_in_choice_title"><xliff:g id="app">%1$s</xliff:g> چطور وارد حساب Google شما شود؟</string>
+    <string name="google_sign_in_choose_account">انتخاب حساب</string>
+    <string name="google_sign_in_add_account">افزودن حساب دیگر</string>
+    <string name="google_sign_in_failed">ورود به Google انجام نشد (<xliff:g id="reason">%1$s</xliff:g>)</string>
     <string name="gmscore_no_screen_handler">هیچ برنامه‌ای برای باز کردن این صفحه در دسترس نیست</string>
 </resources>

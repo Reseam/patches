@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="gmscore_missing_title">GmsCore no está instalado</string>
-    <string name="gmscore_missing_message">Esta app se parcheó para iniciar sesión mediante GmsCore (<xliff:g id="packageName">%1$s</xliff:g>), que no está instalado. Instálalo, ábrelo una vez y concédele los permisos que pida; después vuelve a abrir esta app.</string>
+    <string name="gmscore_missing_message">Esta app inicia sesión mediante GmsCore (<xliff:g id="packageName">%1$s</xliff:g>), que no está instalado. Instálalo, ábrelo una vez y concédele los permisos que pida; después vuelve a abrir esta app.</string>
     <string name="gmscore_get">Obtener GmsCore</string>
     <string name="gmscore_close">Cerrar</string>
     <string name="gmscore_mount_unsupported">El parche de compatibilidad con GmsCore rompe las instalaciones montadas</string>
@@ -12,5 +12,14 @@
     <string name="gmscore_unavailable_message">La app no puede acceder a GmsCore. Abre GmsCore y revisa sus permisos y sus ajustes de actividad en segundo plano.</string>
     <string name="gmscore_open_website">Abrir sitio web</string>
     <string name="gmscore_ignore">Ignorar</string>
+    <string name="section_google_account">Cuenta de Google</string>
+    <string name="google_sign_in">Iniciar sesión con</string>
+    <string name="google_sign_in_summary">Los teléfonos sin servicios de Google Play siempre usan GmsCore.</string>
+    <string name="google_sign_in_play_services">Servicios de Google Play (predeterminado)</string>
+    <string name="google_sign_in_gmscore">GmsCore (app aparte)</string>
+    <string name="google_sign_in_choice_title">¿Cómo debe iniciar sesión <xliff:g id="app">%1$s</xliff:g> en tu cuenta de Google?</string>
+    <string name="google_sign_in_choose_account">Elige una cuenta</string>
+    <string name="google_sign_in_add_account">Añadir otra cuenta</string>
+    <string name="google_sign_in_failed">No se pudo iniciar sesión en Google (<xliff:g id="reason">%1$s</xliff:g>)</string>
     <string name="gmscore_no_screen_handler">No hay ninguna app disponible para abrir esta pantalla</string>
 </resources>

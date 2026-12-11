@@ -783,4 +783,5 @@
     <string name="alternative_thumbnails_invalid_api_url">URL ของ DeArrow API ไม่ถูกต้อง กำลังใช้ค่าเริ่มต้น</string>
     <string name="alternative_thumbnails_http_error">DeArrow ตอบกลับ HTTP <xliff:g id="status">%1$d</xliff:g></string>
     <string name="alternative_thumbnails_connection_failed">เชื่อมต่อกับ DeArrow ไม่ได้</string>
+    <string name="inbox_channel">กล่องข้อความ</string>
 </resources>

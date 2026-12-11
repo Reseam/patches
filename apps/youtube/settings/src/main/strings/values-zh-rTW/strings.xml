@@ -783,4 +783,5 @@
     <string name="alternative_thumbnails_invalid_api_url">DeArrow API 網址無效。正在使用預設網址。</string>
     <string name="alternative_thumbnails_http_error">DeArrow 傳回了 HTTP <xliff:g id="status">%1$d</xliff:g></string>
     <string name="alternative_thumbnails_connection_failed">無法連線到 DeArrow</string>
+    <string name="inbox_channel">收件匣</string>
 </resources>

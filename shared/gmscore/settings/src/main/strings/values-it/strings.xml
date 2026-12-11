@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="gmscore_missing_title">GmsCore non è installato</string>
-    <string name="gmscore_missing_message">Questa app è stata modificata per accedere tramite GmsCore (<xliff:g id="packageName">%1$s</xliff:g>), che non è installato. Installalo, aprilo una volta e concedi le autorizzazioni che chiede, poi riapri questa app.</string>
+    <string name="gmscore_missing_message">Questa app accede tramite GmsCore (<xliff:g id="packageName">%1$s</xliff:g>), che non è installato. Installalo, aprilo una volta e concedi le autorizzazioni che chiede, poi riapri questa app.</string>
     <string name="gmscore_get">Scarica GmsCore</string>
     <string name="gmscore_close">Chiudi</string>
     <string name="gmscore_mount_unsupported">La patch di supporto di GmsCore fa smettere di funzionare le installazioni montate</string>
@@ -12,5 +12,14 @@
     <string name="gmscore_unavailable_message">L’app non riesce ad accedere a GmsCore. Apri GmsCore e controlla le sue autorizzazioni e le impostazioni dell’attività in background.</string>
     <string name="gmscore_open_website">Apri il sito web</string>
     <string name="gmscore_ignore">Ignora</string>
+    <string name="section_google_account">Account Google</string>
+    <string name="google_sign_in">Accedi con</string>
+    <string name="google_sign_in_summary">I telefoni senza Google Play Services usano sempre GmsCore.</string>
+    <string name="google_sign_in_play_services">Google Play Services (predefinito)</string>
+    <string name="google_sign_in_gmscore">GmsCore (app separata)</string>
+    <string name="google_sign_in_choice_title">Come deve accedere <xliff:g id="app">%1$s</xliff:g> al tuo account Google?</string>
+    <string name="google_sign_in_choose_account">Scegli un account</string>
+    <string name="google_sign_in_add_account">Aggiungi un altro account</string>
+    <string name="google_sign_in_failed">Impossibile accedere a Google (<xliff:g id="reason">%1$s</xliff:g>)</string>
     <string name="gmscore_no_screen_handler">Nessuna app disponibile per aprire questa schermata</string>
 </resources>

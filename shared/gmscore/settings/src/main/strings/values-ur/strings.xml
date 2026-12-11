@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="gmscore_missing_title">GmsCore انسٹال نہیں ہے</string>
-    <string name="gmscore_missing_message">یہ ایپ GmsCore (<xliff:g id="packageName">%1$s</xliff:g>) کے ذریعے سائن ان کرنے کے لیے پیچ کی گئی تھی، جو انسٹال نہیں ہے۔ اسے انسٹال کریں، ایک بار کھولیں اور مانگی گئی اجازتیں دیں، پھر یہ ایپ دوبارہ کھولیں۔</string>
+    <string name="gmscore_missing_message">یہ ایپ GmsCore (<xliff:g id="packageName">%1$s</xliff:g>) کے ذریعے سائن ان کرتی ہے، جو انسٹال نہیں ہے۔ اسے انسٹال کریں، ایک بار کھولیں اور مانگی گئی اجازتیں دیں، پھر یہ ایپ دوبارہ کھولیں۔</string>
     <string name="gmscore_get">GmsCore حاصل کریں</string>
     <string name="gmscore_close">بند کریں</string>
     <string name="gmscore_mount_unsupported">GmsCore سپورٹ پیچ ماؤنٹ انسٹالیشنز کو خراب کر دیتا ہے</string>
@@ -12,5 +12,14 @@
     <string name="gmscore_unavailable_message">ایپ GmsCore تک رسائی حاصل نہیں کر سکتی۔ GmsCore کھولیں اور اس کی اجازتیں اور پس منظر کی سرگرمی کی ترتیبات چیک کریں۔</string>
     <string name="gmscore_open_website">ویب سائٹ کھولیں</string>
     <string name="gmscore_ignore">نظر انداز کریں</string>
+    <string name="section_google_account">Google اکاؤنٹ</string>
+    <string name="google_sign_in">سائن ان کا طریقہ</string>
+    <string name="google_sign_in_summary">جن فونز میں Google Play سروسز نہیں ہیں وہ ہمیشہ GmsCore استعمال کرتے ہیں۔</string>
+    <string name="google_sign_in_play_services">Google Play سروسز (ڈیفالٹ)</string>
+    <string name="google_sign_in_gmscore">GmsCore (الگ ایپ)</string>
+    <string name="google_sign_in_choice_title"><xliff:g id="app">%1$s</xliff:g> آپ کے Google اکاؤنٹ میں کیسے سائن ان کرے؟</string>
+    <string name="google_sign_in_choose_account">اکاؤنٹ منتخب کریں</string>
+    <string name="google_sign_in_add_account">دوسرا اکاؤنٹ شامل کریں</string>
+    <string name="google_sign_in_failed">Google میں سائن ان نہیں ہو سکا (<xliff:g id="reason">%1$s</xliff:g>)</string>
     <string name="gmscore_no_screen_handler">یہ اسکرین کھولنے کے لیے کوئی ایپ دستیاب نہیں</string>
 </resources>

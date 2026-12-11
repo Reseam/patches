@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="gmscore_missing_title">GmsCore がインストールされていません</string>
-    <string name="gmscore_missing_message">このアプリは GmsCore (<xliff:g id="packageName">%1$s</xliff:g>) でログインするようにパッチが適用されていますが、GmsCore がインストールされていません。インストールして一度開き、求められた権限を許可してから、このアプリを開き直してください。</string>
+    <string name="gmscore_missing_message">このアプリは GmsCore (<xliff:g id="packageName">%1$s</xliff:g>) でログインしますが、GmsCore がインストールされていません。インストールして一度開き、求められた権限を許可してから、このアプリを開き直してください。</string>
     <string name="gmscore_get">GmsCore を入手</string>
     <string name="gmscore_close">閉じる</string>
     <string name="gmscore_mount_unsupported">GmsCore サポートのパッチを適用すると、マウントでのインストールは動作しません</string>
@@ -12,5 +12,14 @@
     <string name="gmscore_unavailable_message">アプリが GmsCore にアクセスできません。GmsCore を開いて、権限とバックグラウンド動作の設定を確認してください。</string>
     <string name="gmscore_open_website">ウェブサイトを開く</string>
     <string name="gmscore_ignore">無視</string>
+    <string name="section_google_account">Google アカウント</string>
+    <string name="google_sign_in">ログイン方法</string>
+    <string name="google_sign_in_summary">Google Play 開発者サービスがないスマートフォンでは常に GmsCore を使います。</string>
+    <string name="google_sign_in_play_services">Google Play 開発者サービス（デフォルト）</string>
+    <string name="google_sign_in_gmscore">GmsCore（別アプリ）</string>
+    <string name="google_sign_in_choice_title"><xliff:g id="app">%1$s</xliff:g> は Google アカウントにどの方法でログインしますか？</string>
+    <string name="google_sign_in_choose_account">アカウントの選択</string>
+    <string name="google_sign_in_add_account">別のアカウントを追加</string>
+    <string name="google_sign_in_failed">Google にログインできませんでした (<xliff:g id="reason">%1$s</xliff:g>)</string>
     <string name="gmscore_no_screen_handler">この画面を開けるアプリがありません</string>
 </resources>

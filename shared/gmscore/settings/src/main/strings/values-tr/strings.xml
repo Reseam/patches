@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="gmscore_missing_title">GmsCore yüklü değil</string>
-    <string name="gmscore_missing_message">Bu uygulama GmsCore (<xliff:g id="packageName">%1$s</xliff:g>) üzerinden oturum açacak şekilde yamalandı, ancak GmsCore yüklü değil. Yükleyin, bir kez açıp istediği izinleri verin, ardından bu uygulamayı yeniden açın.</string>
+    <string name="gmscore_missing_message">Bu uygulama GmsCore (<xliff:g id="packageName">%1$s</xliff:g>) üzerinden oturum açar, ancak GmsCore yüklü değil. Yükleyin, bir kez açıp istediği izinleri verin, ardından bu uygulamayı yeniden açın.</string>
     <string name="gmscore_get">GmsCore\'u edin</string>
     <string name="gmscore_close">Kapat</string>
     <string name="gmscore_mount_unsupported">GmsCore desteği yaması bağlama kurulumlarını bozar</string>
@@ -12,5 +12,14 @@
     <string name="gmscore_unavailable_message">Uygulama GmsCore\'a erişemiyor. GmsCore\'u açıp izinlerini ve arka plan etkinliği ayarlarını denetleyin.</string>
     <string name="gmscore_open_website">Web sitesini aç</string>
     <string name="gmscore_ignore">Yok say</string>
+    <string name="section_google_account">Google hesabı</string>
+    <string name="google_sign_in">Oturum açma yöntemi</string>
+    <string name="google_sign_in_summary">Google Play hizmetleri olmayan telefonlar her zaman GmsCore kullanır.</string>
+    <string name="google_sign_in_play_services">Google Play hizmetleri (varsayılan)</string>
+    <string name="google_sign_in_gmscore">GmsCore (ayrı uygulama)</string>
+    <string name="google_sign_in_choice_title"><xliff:g id="app">%1$s</xliff:g>, Google hesabınızda nasıl oturum açsın?</string>
+    <string name="google_sign_in_choose_account">Bir hesap seçin</string>
+    <string name="google_sign_in_add_account">Başka bir hesap ekle</string>
+    <string name="google_sign_in_failed">Google\'da oturum açılamadı (<xliff:g id="reason">%1$s</xliff:g>)</string>
     <string name="gmscore_no_screen_handler">Bu ekranı açabilecek bir uygulama yok</string>
 </resources>

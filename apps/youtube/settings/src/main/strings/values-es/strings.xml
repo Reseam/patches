@@ -786,4 +786,5 @@
     <string name="alternative_thumbnails_invalid_api_url">La URL de la API de DeArrow no es válida. Se usa la predeterminada.</string>
     <string name="alternative_thumbnails_http_error">DeArrow devolvió HTTP <xliff:g id="status">%1$d</xliff:g></string>
     <string name="alternative_thumbnails_connection_failed">No se pudo conectar con DeArrow</string>
+    <string name="inbox_channel">Bandeja de entrada</string>
 </resources>

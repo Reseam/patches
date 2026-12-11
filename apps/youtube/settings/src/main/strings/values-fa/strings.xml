@@ -786,4 +786,5 @@
     <string name="alternative_thumbnails_invalid_api_url">نشانی API در DeArrow نامعتبر است. از نشانی پیش‌فرض استفاده می‌شود.</string>
     <string name="alternative_thumbnails_http_error">DeArrow خطای HTTP <xliff:g id="status">%1$d</xliff:g> برگرداند</string>
     <string name="alternative_thumbnails_connection_failed">اتصال به DeArrow برقرار نشد</string>
+    <string name="inbox_channel">صندوق ورودی</string>
 </resources>

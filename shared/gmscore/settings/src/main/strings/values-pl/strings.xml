@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="gmscore_missing_title">GmsCore nie jest zainstalowany</string>
-    <string name="gmscore_missing_message">Ta aplikacja została załatana, aby logować się przez GmsCore (<xliff:g id="packageName">%1$s</xliff:g>), który nie jest zainstalowany. Zainstaluj go, otwórz raz i przyznaj żądane uprawnienia, a potem ponownie otwórz tę aplikację.</string>
+    <string name="gmscore_missing_message">Ta aplikacja loguje się przez GmsCore (<xliff:g id="packageName">%1$s</xliff:g>), który nie jest zainstalowany. Zainstaluj go, otwórz raz i przyznaj żądane uprawnienia, a potem ponownie otwórz tę aplikację.</string>
     <string name="gmscore_get">Pobierz GmsCore</string>
     <string name="gmscore_close">Zamknij</string>
     <string name="gmscore_mount_unsupported">Łatka obsługi GmsCore psuje instalacje montowane</string>
@@ -12,5 +12,14 @@
     <string name="gmscore_unavailable_message">Aplikacja nie ma dostępu do GmsCore. Otwórz GmsCore i sprawdź jego uprawnienia oraz ustawienia aktywności w tle.</string>
     <string name="gmscore_open_website">Otwórz stronę</string>
     <string name="gmscore_ignore">Ignoruj</string>
+    <string name="section_google_account">Konto Google</string>
+    <string name="google_sign_in">Logowanie przez</string>
+    <string name="google_sign_in_summary">Telefony bez Usług Google Play zawsze używają GmsCore.</string>
+    <string name="google_sign_in_play_services">Usługi Google Play (domyślnie)</string>
+    <string name="google_sign_in_gmscore">GmsCore (osobna aplikacja)</string>
+    <string name="google_sign_in_choice_title">Jak <xliff:g id="app">%1$s</xliff:g> ma logować się na Twoje konto Google?</string>
+    <string name="google_sign_in_choose_account">Wybierz konto</string>
+    <string name="google_sign_in_add_account">Dodaj kolejne konto</string>
+    <string name="google_sign_in_failed">Nie udało się zalogować do Google (<xliff:g id="reason">%1$s</xliff:g>)</string>
     <string name="gmscore_no_screen_handler">Brak aplikacji, która może otworzyć ten ekran</string>
 </resources>

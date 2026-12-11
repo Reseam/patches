@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="gmscore_missing_title">ไม่ได้ติดตั้ง GmsCore</string>
-    <string name="gmscore_missing_message">แอปนี้ถูกแพตช์ให้ลงชื่อเข้าใช้ผ่าน GmsCore (<xliff:g id="packageName">%1$s</xliff:g>) แต่ยังไม่ได้ติดตั้ง GmsCore ให้ติดตั้ง เปิดหนึ่งครั้ง และให้สิทธิ์ที่ขอ จากนั้นเปิดแอปนี้อีกครั้ง</string>
+    <string name="gmscore_missing_message">แอปนี้ลงชื่อเข้าใช้ผ่าน GmsCore (<xliff:g id="packageName">%1$s</xliff:g>) แต่ยังไม่ได้ติดตั้ง GmsCore ให้ติดตั้ง เปิดหนึ่งครั้ง และให้สิทธิ์ที่ขอ จากนั้นเปิดแอปนี้อีกครั้ง</string>
     <string name="gmscore_get">รับ GmsCore</string>
     <string name="gmscore_close">ปิด</string>
     <string name="gmscore_mount_unsupported">แพตช์การรองรับ GmsCore ทำให้การติดตั้งแบบเมานต์ใช้งานไม่ได้</string>
@@ -12,5 +12,14 @@
     <string name="gmscore_unavailable_message">แอปเข้าถึง GmsCore ไม่ได้ เปิด GmsCore และตรวจสอบสิทธิ์และการตั้งค่ากิจกรรมในเบื้องหลัง</string>
     <string name="gmscore_open_website">เปิดเว็บไซต์</string>
     <string name="gmscore_ignore">ไม่สนใจ</string>
+    <string name="section_google_account">บัญชี Google</string>
+    <string name="google_sign_in">ลงชื่อเข้าใช้ด้วย</string>
+    <string name="google_sign_in_summary">โทรศัพท์ที่ไม่มีบริการ Google Play จะใช้ GmsCore เสมอ</string>
+    <string name="google_sign_in_play_services">บริการ Google Play (ค่าเริ่มต้น)</string>
+    <string name="google_sign_in_gmscore">GmsCore (แอปแยก)</string>
+    <string name="google_sign_in_choice_title"><xliff:g id="app">%1$s</xliff:g> จะลงชื่อเข้าใช้บัญชี Google ของคุณอย่างไร</string>
+    <string name="google_sign_in_choose_account">เลือกบัญชี</string>
+    <string name="google_sign_in_add_account">เพิ่มบัญชีอื่น</string>
+    <string name="google_sign_in_failed">ลงชื่อเข้าใช้ Google ไม่สำเร็จ (<xliff:g id="reason">%1$s</xliff:g>)</string>
     <string name="gmscore_no_screen_handler">ไม่มีแอปที่เปิดหน้าจอนี้ได้</string>
 </resources>

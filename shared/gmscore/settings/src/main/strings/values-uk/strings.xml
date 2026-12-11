@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="gmscore_missing_title">GmsCore не встановлено</string>
-    <string name="gmscore_missing_message">Цей застосунок пропатчено для входу через GmsCore (<xliff:g id="packageName">%1$s</xliff:g>), який не встановлено. Встановіть його, відкрийте один раз і надайте запитані дозволи, а потім знову відкрийте цей застосунок.</string>
+    <string name="gmscore_missing_message">Цей застосунок входить через GmsCore (<xliff:g id="packageName">%1$s</xliff:g>), який не встановлено. Встановіть його, відкрийте один раз і надайте запитані дозволи, а потім знову відкрийте цей застосунок.</string>
     <string name="gmscore_get">Отримати GmsCore</string>
     <string name="gmscore_close">Закрити</string>
     <string name="gmscore_mount_unsupported">Патч підтримки GmsCore ламає змонтовані встановлення</string>
@@ -12,5 +12,14 @@
     <string name="gmscore_unavailable_message">Застосунок не має доступу до GmsCore. Відкрийте GmsCore і перевірте його дозволи та налаштування фонової активності.</string>
     <string name="gmscore_open_website">Відкрити вебсайт</string>
     <string name="gmscore_ignore">Ігнорувати</string>
+    <string name="section_google_account">Акаунт Google</string>
+    <string name="google_sign_in">Вхід через</string>
+    <string name="google_sign_in_summary">Телефони без сервісів Google Play завжди використовують GmsCore.</string>
+    <string name="google_sign_in_play_services">Сервіси Google Play (за замовчуванням)</string>
+    <string name="google_sign_in_gmscore">GmsCore (окремий застосунок)</string>
+    <string name="google_sign_in_choice_title">Як <xliff:g id="app">%1$s</xliff:g> має входити у ваш акаунт Google?</string>
+    <string name="google_sign_in_choose_account">Виберіть акаунт</string>
+    <string name="google_sign_in_add_account">Додати інший акаунт</string>
+    <string name="google_sign_in_failed">Не вдалося увійти в Google (<xliff:g id="reason">%1$s</xliff:g>)</string>
     <string name="gmscore_no_screen_handler">Немає застосунку, щоб відкрити цей екран</string>
 </resources>

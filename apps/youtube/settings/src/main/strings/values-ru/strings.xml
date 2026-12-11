@@ -792,4 +792,5 @@
     <string name="alternative_thumbnails_invalid_api_url">Недопустимый URL API DeArrow. Используется адрес по умолчанию.</string>
     <string name="alternative_thumbnails_http_error">DeArrow вернул HTTP <xliff:g id="status">%1$d</xliff:g></string>
     <string name="alternative_thumbnails_connection_failed">Не удалось подключиться к DeArrow</string>
+    <string name="inbox_channel">Входящие</string>
 </resources>

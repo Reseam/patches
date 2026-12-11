@@ -783,4 +783,5 @@
     <string name="alternative_thumbnails_invalid_api_url">DeArrow API の URL が正しくありません。デフォルトを使用します。</string>
     <string name="alternative_thumbnails_http_error">DeArrow が HTTP <xliff:g id="status">%1$d</xliff:g> を返しました</string>
     <string name="alternative_thumbnails_connection_failed">DeArrow に接続できませんでした</string>
+    <string name="inbox_channel">受信トレイ</string>
 </resources>
