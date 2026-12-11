@@ -20,10 +20,10 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.youtubecommon.parseProtobuf
 import app.reseam.patches.youtubecommon.protobufBytes
 import app.reseam.patches.youtubecommon.videoIdGetter
+import app.reseam.patches.youtubecommon.videoStageEventConstructor
 import app.reseam.patches.youtubemusic.YouTubeMusicPatchStrings
 import app.reseam.patches.youtubemusic.core.YOUTUBE_MUSIC
 import app.reseam.patches.youtubemusic.core.YouTubeMusicSettingsPages
-import app.reseam.patches.youtubemusic.core.videoStageEventConstructor
 import app.reseam.patches.youtubemusic.core.youTubeMusicSettings
 import app.reseam.patches.youtubemusic.misc.spoofVideoStreams
 import app.reseam.patches.youtubespoof.answerAllowedDownloads

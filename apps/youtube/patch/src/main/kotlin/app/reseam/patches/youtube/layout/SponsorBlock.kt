@@ -10,6 +10,9 @@ import app.reseam.patches.youtube.YouTubePatchStrings
 import app.reseam.patches.youtube.core.*
 import app.reseam.patches.youtube.interaction.seekbarOnDraw
 import app.reseam.patches.youtube.internal.*
+import app.reseam.patches.youtubecommon.playerTimeMethod
+import app.reseam.patches.youtubecommon.videoIdGetter
+import app.reseam.patches.youtubecommon.videoStageEventConstructor
 import app.reseam.youtube.settings.AppearanceSettings
 import app.reseam.youtube.settings.VideoSettings
 import app.reseam.youtube.settings.YouTubeStrings
@@ -47,10 +50,11 @@ val sponsorBlock = patch(YouTubePatchStrings.sponsorBlock) {
             "reseam_sponsorblock_button", position = 6)
         registerPlayerControlInitializer(SponsorBlock.initializeMenuButton)
 
-        hookVideoId(SponsorBlockSession.newVideoLoaded)
-        hookBackgroundPlayVideoId(SponsorBlockSession.newVideoLoaded)
+        videoStageEventConstructor.before {
+            whenNotNull(param(1)) { SponsorBlockSession.setVideo(param(1).call(videoIdGetter), param(4)) }
+        }
         onCreateHook(SponsorBlockPlayback.initialize)
-        videoTimeHook(SponsorBlockPlayback.setVideoTime)
+        playerTimeMethod.before { SponsorBlockPlayback.setVideoTime(param(0), param(8)) }
         mainActivityOnCreate.after { SponsorBlock.attach(thisObject) }
         nativePlayerTypeSetter.before { SponsorBlock.playerView(thisObject) }
 

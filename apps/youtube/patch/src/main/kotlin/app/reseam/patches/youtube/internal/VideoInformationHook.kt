@@ -101,12 +101,6 @@ val videoInformationHook = patch {
             }
         }
 
-        if (videoTimeHooks.values.isNotEmpty()) {
-            playerTimeMethod.before {
-                videoTimeHooks.values.forEach { call(it, param(0)) }
-            }
-        }
-
         if (videoSpeedChangedHooks.values.isNotEmpty()) {
             setPlaybackSpeedMethod.before {
                 videoSpeedChangedHooks.values.forEach { call(it, param(0)) }

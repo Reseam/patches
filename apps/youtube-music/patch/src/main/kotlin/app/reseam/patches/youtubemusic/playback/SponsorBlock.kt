@@ -17,10 +17,10 @@ import app.reseam.patches.youtubecommon.playerSeekMethod
 import app.reseam.patches.youtubecommon.playerSeekSource
 import app.reseam.patches.youtubecommon.playerTimeMethod
 import app.reseam.patches.youtubecommon.videoIdGetter
+import app.reseam.patches.youtubecommon.videoStageEventConstructor
 import app.reseam.patches.youtubemusic.YouTubeMusicPatchStrings
 import app.reseam.patches.youtubemusic.core.YOUTUBE_MUSIC
 import app.reseam.patches.youtubemusic.core.YouTubeMusicSettingsPages
-import app.reseam.patches.youtubemusic.core.videoStageEventConstructor
 import app.reseam.patches.youtubemusic.core.youTubeMusicSettings
 import app.reseam.youtubecommon.settings.SponsorBlockSettings
 import app.reseam.youtubecommon.settings.YouTubeCommonStrings

@@ -3,6 +3,7 @@
 
 package app.reseam.youtube.sponsorblock
 
+import android.util.LruCache
 import app.reseam.runtime.Export
 import app.reseam.youtube.sponsorblock.common.Segment
 import app.reseam.youtube.sponsorblock.common.SegmentSession
@@ -10,10 +11,10 @@ import app.reseam.youtube.video.VideoInformation
 import app.reseam.youtubecommon.settings.SponsorBlockSettings
 
 internal object SponsorBlockSession {
-    private val session =
-        SegmentSession(Segment.Category.entries) {
-            SponsorBlockPlayback.setVideoTime(VideoInformation.videoTime)
-        }
+    private val session = SegmentSession(Segment.Category.entries) { SponsorBlockPlayback.refresh() }
+    private val videos = LruCache<String, String>(16)
+    private var playing = ""
+    private var opened = ""
 
     val segments
         get() = session.segments
@@ -21,18 +22,32 @@ internal object SponsorBlockSession {
     val videoId
         get() = session.videoId
 
+    val isCurrent: Boolean
+        get() = opened == playing
+
     @Export
     @JvmStatic
-    fun newVideoLoaded(id: String?) {
-        if (id.isNullOrEmpty()) return
+    fun setVideo(id: String?, cpn: String?) {
+        if (id.isNullOrEmpty() || cpn.isNullOrEmpty()) return
         sponsorBlockMain.post {
-            if (!session.open(id)) return@post
-            SponsorBlockSkips.reset()
-            sponsorBlockMain.removeCallbacks(SponsorBlockPlayback.tickTask)
-            updateOverlay(null)
-            if (!SponsorBlockSettings.sbEnabled.value || VideoInformation.lastVideoIdIsShort)
-                return@post
-            session.load()
+            videos.put(cpn, id)
+            if (cpn == playing) open(cpn)
         }
+    }
+
+    fun follow(cpn: String) {
+        playing = cpn
+        open(cpn)
+    }
+
+    private fun open(cpn: String) {
+        if (cpn == opened) return
+        val id = videos[cpn] ?: return
+        opened = cpn
+        if (!session.open(id)) return
+        SponsorBlockSkips.reset()
+        updateOverlay(null)
+        if (!SponsorBlockSettings.sbEnabled.value || VideoInformation.lastVideoIdIsShort) return
+        session.load()
     }
 }

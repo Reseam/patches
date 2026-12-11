@@ -27,7 +27,7 @@ internal object SponsorBlockPlayback {
     @JvmStatic
     fun initialize(controller: VideoInformation.PlaybackController) {
         sponsorBlockMain.post {
-            // Controller construction can follow the ID callback; only the ID invalidates segments.
+            // Controller construction can follow the video's stage event; only a new video invalidates segments.
             adPlaying = false
             sponsorBlockMain.removeCallbacks(tickTask)
             updateOverlay(null)
@@ -36,8 +36,10 @@ internal object SponsorBlockPlayback {
 
     @Export
     @JvmStatic
-    fun setVideoTime(time: Long) {
+    fun setVideoTime(time: Long, cpn: String?) {
+        if (cpn.isNullOrEmpty()) return
         sponsorBlockMain.post {
+            SponsorBlockSession.follow(cpn)
             position.sample(time)
             sponsorBlockMain.removeCallbacks(tickTask)
             tick()
@@ -59,7 +61,7 @@ internal object SponsorBlockPlayback {
                 !adPlaying &&
                 !VideoInformation.lastVideoIdIsShort &&
                 !ShortsPlayer.isOpen &&
-                SponsorBlockSession.videoId == VideoInformation.videoId
+                SponsorBlockSession.isCurrent
 
     val estimatedTime: Long
         get() =

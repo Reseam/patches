@@ -17,7 +17,6 @@ internal val EXTENSION_VIDEO_QUALITY_INTERFACE = VideoQuality.Option.descriptor
 internal val VIDEO_QUALITY_ARRAY = "[$EXTENSION_VIDEO_QUALITY_INTERFACE"
 
 internal val onCreateHooks = RunList<ExtMethod>()
-internal val videoTimeHooks = RunList<ExtMethod>()
 internal val videoSpeedChangedHooks = RunList<ExtMethod>()
 internal val userSelectedPlaybackSpeedHooks = RunList<ExtMethod>()
 
@@ -27,14 +26,6 @@ fun onCreateHook(hook: ExtMethod) {
         "An onCreate hook must be static (PlaybackController) -> Unit: $hook"
     }
     onCreateHooks.add(hook)
-}
-
-/** Register a callback for the regular player's periodic time update. */
-fun videoTimeHook(hook: ExtMethod) {
-    require(hook.isStatic && hook.proto == "(J)V") {
-        "A video-time hook must be static (long) -> Unit: $hook"
-    }
-    videoTimeHooks.add(hook)
 }
 
 /** Register a callback when YouTube changes playback speed outside a menu selection. */
