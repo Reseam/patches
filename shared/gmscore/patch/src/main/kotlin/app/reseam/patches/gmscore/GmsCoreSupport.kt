@@ -114,13 +114,14 @@ fun gmsCoreSupportFor(
         playServicesChecks.forEach { before { whenTrue(PlayServicesProvider.usesGmsCore()) { returnVoid() } } }
         availabilityCheck.before { whenTrue(PlayServicesProvider.usesGmsCore()) { returnValue(int(0)) } }
         mainActivityOnCreate.after { GmsCoreSupport.check(activity()) }
-        // An empty affinity puts the startup dialogs in their own task, out of reach of the app closing its own.
-        listOf(SignInChoiceActivity, GmsCoreMissingActivity).forEach { dialog ->
-            manifest.addActivity(className(dialog.descriptor)) {
-                this["android:theme"] = "@android:style/Theme.Translucent.NoTitleBar"
-                this["android:taskAffinity"] = ""
-                this["android:excludeFromRecents"] = "true"
-            }
+        manifest.addActivity(className(SignInChoiceActivity.descriptor)) {
+            this["android:theme"] = "@android:style/Theme.Translucent.NoTitleBar"
+        }
+        // An empty affinity puts the dialog in its own task, out of reach of the app closing its own.
+        manifest.addActivity(className(GmsCoreMissingActivity.descriptor)) {
+            this["android:theme"] = "@android:style/Theme.Translucent.NoTitleBar"
+            this["android:taskAffinity"] = ""
+            this["android:excludeFromRecents"] = "true"
         }
 
         extra()

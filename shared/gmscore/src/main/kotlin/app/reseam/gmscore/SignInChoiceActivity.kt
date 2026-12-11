@@ -4,6 +4,7 @@
 package app.reseam.gmscore
 
 import android.app.Activity
+import android.app.Application
 import android.content.Context
 import android.content.Intent
 import android.os.Bundle
@@ -12,28 +13,64 @@ import app.reseam.bundle.ReseamPatches
 import app.reseam.gmscore.settings.GmsCoreSettings
 import app.reseam.gmscore.settings.GmsCoreStrings
 import app.reseam.runtime.Export
+import java.lang.ref.WeakReference
 
 private const val PREFERENCES = "reseam_gmscore"
 private const val CHOSEN = "sign_in_chosen"
 
 private val CHOICES = listOf(CHOICE_PLAY_SERVICES, CHOICE_GMSCORE)
 
+private var settled = false
+private var shown = WeakReference<SignInChoiceActivity>(null)
+
 internal fun isSignInChosen(context: Context) = context.preferences().getBoolean(CHOSEN, false)
 
-/** Asks once how the app signs in. Runs in its own task, as GmsCoreMissingActivity does. */
+/**
+ * Keeps the question over the app until it is answered or dismissed. On first launch the app may open
+ * its next screen over the question, so the question moves over whichever screen comes to the front.
+ */
+internal fun askSignIn(app: Application) = app.registerActivityLifecycleCallbacks(
+    object : Application.ActivityLifecycleCallbacks {
+        override fun onActivityResumed(activity: Activity) {
+            if (activity is SignInChoiceActivity) return
+            if (settled) return app.unregisterActivityLifecycleCallbacks(this)
+            shown.get()?.cover()
+            activity.startActivity(Intent(activity, SignInChoiceActivity::class.java))
+        }
+
+        override fun onActivityCreated(activity: Activity, state: Bundle?) {}
+
+        override fun onActivityStarted(activity: Activity) {}
+
+        override fun onActivityPaused(activity: Activity) {}
+
+        override fun onActivityStopped(activity: Activity) {}
+
+        override fun onActivitySaveInstanceState(activity: Activity, state: Bundle) {}
+
+        override fun onActivityDestroyed(activity: Activity) {}
+    },
+)
+
+/** Asks once how the app signs in, over the app's own screen. */
 @Export
 class SignInChoiceActivity : Activity() {
     private var restart = false
+    private var covered = false
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        shown = WeakReference(this)
         ReseamPatches.bundle().ui(this).dialog()
             .title(GmsCoreStrings.googleSignInChoiceTitle(applicationInfo.loadLabel(packageManager).toString()))
             .choices(
                 arrayOf(GmsCoreStrings.googleSignInPlayServices, GmsCoreStrings.googleSignInGmscore),
                 CHOICES.indexOf(GmsCoreSettings.googleSignIn.value),
             ) { choose(CHOICES[it]) }
-            .onDismiss { finish() }
+            .onDismiss {
+                if (!covered) settled = true
+                finish()
+            }
             .show()
     }
 
@@ -42,6 +79,11 @@ class SignInChoiceActivity : Activity() {
     override fun onDestroy() {
         super.onDestroy()
         if (restart) restartApp()
+    }
+
+    internal fun cover() {
+        covered = true
+        finish()
     }
 
     private fun choose(choice: String) {

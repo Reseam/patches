@@ -32,8 +32,9 @@ fun check(activity: Activity) {
         // relaunch loops.
         activity.showToast(GmsCoreStrings.gmscoreMountUnsupported)
     }
-    if (!isSignInChosen(activity) && hasPlayServices(activity)) {
-        activity.openScreen(Intent(activity, SignInChoiceActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+    // Only someone with GmsCore installed has a choice to make; the rest keep the default, which settings can change.
+    if (!isSignInChosen(activity) && hasPlayServices(activity) && isInstalled(activity, gmsCore)) {
+        askSignIn(activity.application)
         return
     }
     if (!usesGmsCore()) return
