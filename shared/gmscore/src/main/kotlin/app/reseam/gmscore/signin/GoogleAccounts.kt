@@ -6,6 +6,7 @@ package app.reseam.gmscore.signin
 import android.accounts.Account
 import android.accounts.AccountManager
 import android.content.Context
+import android.content.pm.PackageManager
 import android.os.Bundle
 import app.reseam.gmscore.originalPackageName
 import java.io.IOException
@@ -20,20 +21,33 @@ private const val EXPIRY_MARGIN_SECONDS = 300
 fun signedInToken(context: Context, scope: String): String? =
     GoogleAccounts(context).run { list().firstOrNull()?.let { token(it, scope).value } }
 
-internal class GoogleAccounts(context: Context) {
+internal class GoogleAccounts(private val context: Context) {
     private val manager = AccountManager.get(context)
     private val client by lazy { GoogleAuthClient(context) }
 
     fun list(): Array<Account> = manager.getAccountsByType(accountType())
 
-    fun add(oauthToken: String): Account {
-        val credentials = client.signIn(oauthToken)
-        val account = Account(credentials.email, accountType())
-        if (!manager.addAccountExplicitly(account, credentials.masterToken, null)) {
-            manager.setPassword(account, credentials.masterToken)
-        }
-        return account
+    /**
+     * Accounts other patched apps signed in to, by name, that this app has not. Every patched app
+     * names its account type after its package. Only an app signed with the same key may read
+     * another's secret in [adopt]; Android 7 still lists other keys' accounts to apps allowed to get accounts.
+     */
+    fun shared(): List<Account> {
+        val own = list().mapTo(HashSet()) { it.name }
+        return manager.authenticatorTypes
+            .filter { it.type != accountType() && it.type == "${it.packageName}.google" }
+            .filter { context.packageManager.checkSignatures(context.packageName, it.packageName) == PackageManager.SIGNATURE_MATCH }
+            .flatMap { manager.getAccountsByType(it.type).asList() }
+            .filter { it.name !in own }
+            .distinctBy { it.name }
     }
+
+    fun add(oauthToken: String): Account = client.signIn(oauthToken).let { store(it.email, it.masterToken) }
+
+    /** Returns [account] as this app's own, copying it from the app that holds it. */
+    fun adopt(account: Account): Account =
+        if (account.type == accountType()) account
+        else store(account.name, manager.getPassword(account) ?: throw AuthException("BadAuthentication"))
 
     fun token(account: Account, scope: String): AppToken =
         cached(account, scope) ?: request(account, scope).also { token ->
@@ -63,6 +77,12 @@ internal class GoogleAccounts(context: Context) {
         } catch (_: IOException) {
             putString(KEY_ERROR, "NetworkError")
         }
+    }
+
+    private fun store(email: String, masterToken: String): Account {
+        val account = Account(email, accountType())
+        if (!manager.addAccountExplicitly(account, masterToken, null)) manager.setPassword(account, masterToken)
+        return account
     }
 
     private fun request(account: Account, scope: String, options: String? = null): AppToken {

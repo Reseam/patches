@@ -4,6 +4,7 @@
 
 package app.reseam.gmscore.signin
 
+import android.accounts.Account
 import android.accounts.AccountAuthenticatorResponse
 import android.accounts.AccountManager
 import android.annotation.SuppressLint
@@ -22,6 +23,7 @@ import android.widget.ProgressBar
 import app.reseam.bundle.Logger
 import app.reseam.bundle.showToast
 import app.reseam.gmscore.settings.GmsCoreStrings
+import app.reseam.gmscore.themedDialog
 import app.reseam.runtime.Export
 import java.io.IOException
 import java.util.Locale
@@ -31,16 +33,19 @@ internal const val EMBEDDED_SETUP_URL = "https://accounts.google.com/EmbeddedSet
 private const val PROGRAMMATIC_AUTH_URL = "https://accounts.google.com/o/oauth2/programmatic_auth"
 private const val GOOGLE_SUITE_URL = "https://accounts.google.com/signin/continue"
 private const val OAUTH_TOKEN_COOKIE = "oauth_token"
+internal const val NEW_ACCOUNT = "new_account"
 
 /**
  * Google's Android sign-in page, which hands Play services an `oauth_token` cookie once the user is
- * through. The page drives its host over the `mm` JavaScript bridge.
+ * through. The page drives its host over the `mm` JavaScript bridge. Accounts other patched apps
+ * share are offered first, unless [NEW_ACCOUNT] says the caller already offered them.
  */
 @Export
 class SignInActivity : Activity() {
     private lateinit var webView: WebView
     private lateinit var progress: ProgressBar
     private var response: AccountAuthenticatorResponse? = null
+    private val accounts by lazy { GoogleAccounts(this) }
     private var finished = false
 
     @SuppressLint("SetJavaScriptEnabled", "AddJavascriptInterface")
@@ -67,10 +72,13 @@ class SignInActivity : Activity() {
             addView(webView, FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.MATCH_PARENT))
             addView(progress, FrameLayout.LayoutParams(FrameLayout.LayoutParams.WRAP_CONTENT, FrameLayout.LayoutParams.WRAP_CONTENT, Gravity.CENTER))
         })
-        CookieManager.getInstance().apply {
-            setAcceptCookie(true)
-            removeAllCookies { webView.loadUrl(setupUrl(Locale.getDefault())) }
-        }
+        val shared = if (intent.getBooleanExtra(NEW_ACCOUNT, false)) emptyList() else accounts.shared()
+        if (shared.isEmpty()) loadPage() else chooseAccount(shared, { add { accounts.adopt(it) } }, ::loadPage, ::finish)
+    }
+
+    private fun loadPage() = CookieManager.getInstance().apply {
+        setAcceptCookie(true)
+        removeAllCookies { webView.loadUrl(setupUrl(Locale.getDefault())) }
     }
 
     override fun onDestroy() {
@@ -108,13 +116,15 @@ class SignInActivity : Activity() {
             .map { it.trim().split('=', limit = 2) }
             .firstOrNull { it.size == 2 && it[0] == OAUTH_TOKEN_COOKIE }?.get(1)
             ?: return@runOnUiThread fail(IOException("The sign-in page set no $OAUTH_TOKEN_COOKIE cookie"))
-        thread {
-            try {
-                val account = GoogleAccounts(this).add(oauthToken)
-                runOnUiThread { succeed(account.name, account.type) }
-            } catch (exception: IOException) {
-                runOnUiThread { fail(exception) }
-            }
+        add { accounts.add(oauthToken) }
+    }
+
+    private fun add(account: () -> Account) = thread {
+        try {
+            val added = account()
+            runOnUiThread { succeed(added.name, added.type) }
+        } catch (exception: IOException) {
+            runOnUiThread { fail(exception) }
         }
     }
 
@@ -145,6 +155,16 @@ class SignInActivity : Activity() {
             }
         }
     }
+}
+
+internal fun Context.chooseAccount(accounts: List<Account>, choose: (Account) -> Unit, addAnother: () -> Unit, cancel: () -> Unit) {
+    themedDialog()
+        .setTitle(GmsCoreStrings.googleSignInChooseAccount)
+        .setItems((accounts.map { it.name } + GmsCoreStrings.googleSignInAddAccount).toTypedArray()) { _, index ->
+            accounts.getOrNull(index)?.let(choose) ?: addAnother()
+        }
+        .setOnCancelListener { cancel() }
+        .show()
 }
 
 internal fun Context.showSignInFailure(exception: IOException) {

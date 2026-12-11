@@ -22,6 +22,7 @@ import app.reseam.patch.point
 import app.reseam.patch.points
 
 private const val AUTHENTICATOR_XML = "reseam_google_authenticator"
+private const val AUTHENTICATOR = "android.accounts.AccountAuthenticator"
 private const val PLAY_SERVICES = "com.google.android.gms"
 private const val TOKEN_SERVICE = "com.google.android.gms.auth.GetToken"
 private const val TOKEN_DATA = "com.google.android.gms.auth.TokenData"
@@ -85,6 +86,8 @@ internal fun PatchRuntime.playServicesSignIn(
     permissions.forEach(manifest::addPermission)
     manifest.edit {
         queryPackage(PLAY_SERVICES)
+        // From Android 11 the app cannot see the other patched apps it copies shared accounts from.
+        queryIntent(AUTHENTICATOR)
         val application = application()
         resources.addFile(
             "xml",
@@ -96,11 +99,9 @@ internal fun PatchRuntime.playServicesSignIn(
         component("service", TokenService)
         // Android binds the authenticator from the system process, so it has to be exported.
         component("service", AuthenticatorService, exported = true) {
-            appendChild(createElement("intent-filter").apply {
-                appendChild(createElement("action").apply { this["android:name"] = "android.accounts.AccountAuthenticator" })
-            })
+            appendChild(createElement("intent-filter").apply { appendChild(action(AUTHENTICATOR)) })
             appendChild(createElement("meta-data").apply {
-                this["android:name"] = "android.accounts.AccountAuthenticator"
+                this["android:name"] = AUTHENTICATOR
                 this["android:resource"] = "@xml/$AUTHENTICATOR_XML"
             })
         }

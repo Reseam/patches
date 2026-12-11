@@ -11,8 +11,6 @@ import android.app.Activity
 import android.content.Intent
 import android.os.Bundle
 import android.os.Parcelable
-import app.reseam.gmscore.settings.GmsCoreStrings
-import app.reseam.gmscore.themedDialog
 import app.reseam.gmscore.usesGmsCore
 import app.reseam.runtime.Export
 import java.io.IOException
@@ -68,26 +66,32 @@ class GoogleIdActivity : Activity() {
     @Deprecated("Deprecated in Java")
     override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
         val name = data?.getStringExtra(AccountManager.KEY_ACCOUNT_NAME)
-        if (requestCode != SIGN_IN || resultCode != RESULT_OK || name == null) return choose()
-        signIn(accounts.list().first { it.name == name })
+        if (requestCode == SIGN_IN && resultCode == RESULT_OK && name != null) {
+            signIn(accounts.list().first { it.name == name })
+        } else {
+            val available = available()
+            if (available.isEmpty()) finishWith(CANCELED) else offer(available)
+        }
     }
 
+    // With no account in this app or any other there is nothing to choose, so the sign-in page opens directly.
     private fun choose() {
-        val signedIn = accounts.list()
-        themedDialog()
-            .setTitle(GmsCoreStrings.googleSignInChooseAccount)
-            .setItems((signedIn.map { it.name } + GmsCoreStrings.googleSignInAddAccount).toTypedArray()) { _, index ->
-                signedIn.getOrNull(index)?.let(::signIn)
-                    ?: startActivityForResult(Intent(this, SignInActivity::class.java), SIGN_IN)
-            }
-            .setOnCancelListener { finishWith(CANCELED) }
-            .show()
+        val available = available()
+        if (available.isEmpty()) addAccount() else offer(available)
     }
+
+    private fun offer(available: List<Account>) = chooseAccount(available, ::signIn, ::addAccount) { finishWith(CANCELED) }
+
+    private fun available() = accounts.list().asList() + accounts.shared()
+
+    private fun addAccount() =
+        startActivityForResult(Intent(this, SignInActivity::class.java).putExtra(NEW_ACCOUNT, true), SIGN_IN)
 
     private fun signIn(account: Account) = thread {
         try {
-            val token = accounts.idToken(account, request.serverClientId, request.nonce)
-            runOnUiThread { finishWith(SUCCESS, safeParcel { string(1, account.name); string(7, token) }) }
+            val own = accounts.adopt(account)
+            val token = accounts.idToken(own, request.serverClientId, request.nonce)
+            runOnUiThread { finishWith(SUCCESS, safeParcel { string(1, own.name); string(7, token) }) }
         } catch (exception: IOException) {
             showSignInFailure(exception)
             runOnUiThread { finishWith(CANCELED) }

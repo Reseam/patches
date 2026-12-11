@@ -12,9 +12,17 @@ internal fun XmlDocument.application(): XmlElement =
     findByTag("application").firstOrNull() ?: error("manifest has no <application> element")
 
 internal fun XmlDocument.queryPackage(name: String) {
-    val queries = findByTag("queries").firstOrNull() ?: createElement("queries").also { root.appendChild(it) }
-    queries.appendChild(createElement("package").apply { this["android:name"] = name })
+    queries().appendChild(createElement("package").apply { this["android:name"] = name })
 }
+
+internal fun XmlDocument.queryIntent(action: String) {
+    queries().appendChild(createElement("intent").apply { appendChild(action(action)) })
+}
+
+internal fun XmlDocument.action(name: String): XmlElement = createElement("action").apply { this["android:name"] = name }
+
+private fun XmlDocument.queries(): XmlElement =
+    findByTag("queries").firstOrNull() ?: createElement("queries").also { root.appendChild(it) }
 
 internal fun XmlDocument.component(tag: String, extension: ExtClass, exported: Boolean = false, block: XmlElement.() -> Unit = {}) =
     application().appendChild(
