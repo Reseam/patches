@@ -19,6 +19,8 @@ import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XColors
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
+import app.reseam.patches.x.featureswitches.disableFeatureSwitches
+import app.reseam.patches.x.featureswitches.featureSwitchOverrides
 import app.reseam.x.settings.XSettings
 import app.reseam.x.settings.XStrings
 import app.reseam.x.theme.bindings.XTheme
@@ -26,6 +28,7 @@ import app.reseam.x.theme.bindings.XTheme
 val themes = patch(XPatchStrings.themes) {
     description(XPatchStrings.themesDescription)
     compatibleWith(X)
+    dependsOn(featureSwitchOverrides)
     settings(
         xSettings,
         section(XSettingsPages.Appearance, XStrings.sectionTheme, XSettings.darkTheme, XSettings.accentColor, XSettings.customAccentColor, XSettings.twitterBranding),
@@ -41,6 +44,7 @@ val themes = patch(XPatchStrings.themes) {
     execute {
         appEntry { XTheme.init(application) }
         addTwitterBranding(options[twitterAppIdentity])
+        disableFeatureSwitches(XSettings.twitterBranding, "app_launch_animated_launch_screen_enabled")
         // X keeps the Dim palette but resolves every dark appearance to Lights out.
         themeResolver.after {
             whenEqual(result, staticField(lightsOut)) {
