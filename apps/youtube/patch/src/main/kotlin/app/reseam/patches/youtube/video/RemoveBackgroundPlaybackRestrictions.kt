@@ -64,9 +64,11 @@ val removeBackgroundPlaybackRestrictions = patch(YouTubePatchStrings.removeBackg
             params()
             literals(categoryId)
         }
-        val settingsBoolean = settingsMethod.point("background setting boolean") {
+        // The category is titled from two checks, downloads and then background play; only the
+        // second decides whether the Downloads page offers the background play setting.
+        val settingsBoolean = settingsMethod.point("downloads setting boolean") {
             invokeVirtual { returns(Type.Boolean) }
-        }.callee("background setting boolean method")
+        }.next { invokeVirtual { returns(Type.Boolean) } }.callee("background setting boolean method")
 
         gate(VideoSettings.removeBackgroundPlaybackRestrictions) {
             playableInBackground.after { result.assign(BackgroundPlayback.isAllowed()) }
