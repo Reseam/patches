@@ -9,7 +9,7 @@ import app.reseam.patch.dex.methodRef
 import app.reseam.patch.methods
 import app.reseam.patch.points
 import app.reseam.patches.gmscore.gmsCoreSupportFor
-import app.reseam.patches.gmscore.signInThroughGmsCore
+import app.reseam.patches.gmscore.credentialManagerSignIn
 import app.reseam.patches.pinterest.core.PINTEREST
 import app.reseam.patches.pinterest.core.PINTEREST_PACKAGE
 import app.reseam.patches.pinterest.core.PINTEREST_SIGNATURE
@@ -23,7 +23,7 @@ val gmsCoreSupport = gmsCoreSupportFor(
     defaultPackageName = "app.reseam.android.pinterest",
     mainActivityOnCreate,
 ) {
-    signInThroughGmsCore()
+    credentialManagerSignIn()
     // Pinterest's reCAPTCHA key allows only the original package name. The SDK's own PackageManager
     // lookups keep the installed one.
     val reported = recaptchaPackageReads.points { invokeVirtual { name("getPackageName") } }.all.filter { read ->

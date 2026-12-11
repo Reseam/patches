@@ -9,6 +9,7 @@ import android.content.Context
 import android.net.Uri
 import android.os.Build
 import android.provider.Settings
+import android.util.Base64
 import app.reseam.bundle.openHttp
 import app.reseam.bundle.send
 import app.reseam.gmscore.PLAY_SERVICES
@@ -107,4 +108,26 @@ internal class GoogleAuthClient(context: Context) {
             response
         }
     }
+}
+
+/** The token request options that put [nonce] into an ID token: protobuf with remote 1, the nonce and version 6. */
+internal fun nonceOptions(nonce: String): String {
+    val wrapper = lengthDelimited(1, nonce.toByteArray())
+    val options = varintField(7, 1) + lengthDelimited(8, wrapper) + varintField(10, 6)
+    return Base64.encodeToString(options, Base64.NO_WRAP)
+}
+
+private fun varintField(field: Int, value: Int) = varint(field shl 3) + varint(value)
+
+private fun lengthDelimited(field: Int, value: ByteArray) = varint((field shl 3) or 2) + varint(value.size) + value
+
+private fun varint(value: Int): ByteArray {
+    val bytes = ArrayList<Byte>()
+    var rest = value
+    while (rest >= 0x80) {
+        bytes += ((rest and 0x7F) or 0x80).toByte()
+        rest = rest ushr 7
+    }
+    bytes += rest.toByte()
+    return bytes.toByteArray()
 }

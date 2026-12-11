@@ -4,11 +4,9 @@
 package app.reseam.gmscore
 
 import android.app.Activity
-import android.app.AlertDialog
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
-import app.reseam.bundle.isNightMode
 import app.reseam.gmscore.settings.GmsCoreStrings
 import app.reseam.runtime.Export
 
@@ -17,10 +15,7 @@ import app.reseam.runtime.Export
 class GmsCoreMissingActivity : Activity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        val theme =
-            if (resources.isNightMode()) android.R.style.Theme_DeviceDefault_Dialog_Alert
-            else android.R.style.Theme_DeviceDefault_Light_Dialog_Alert
-        AlertDialog.Builder(this, theme)
+        themedDialog()
             .setTitle(GmsCoreStrings.gmscoreMissingTitle)
             .setMessage(GmsCoreStrings.gmscoreMissingMessage(gmsCorePackageName()))
             .setPositiveButton(GmsCoreStrings.gmscoreGet) { _, _ ->

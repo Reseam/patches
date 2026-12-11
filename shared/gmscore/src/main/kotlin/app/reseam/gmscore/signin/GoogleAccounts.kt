@@ -40,6 +40,9 @@ internal class GoogleAccounts(context: Context) {
             token.accountId?.let { manager.setUserData(account, ACCOUNT_ID, it) }
         }
 
+    fun idToken(account: Account, serverClientId: String, nonce: String?): String =
+        request(account, "audience:server:client_id:$serverClientId", nonce?.let(::nonceOptions)).value
+
     fun invalidate(token: String) = manager.invalidateAuthToken(accountType(), token)
 
     fun accountsResult() = Bundle().apply { putParcelableArray("accounts", list()) }

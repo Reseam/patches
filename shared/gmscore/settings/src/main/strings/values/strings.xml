@@ -18,6 +18,8 @@
     <string name="google_sign_in_play_services">Google Play services (default)</string>
     <string name="google_sign_in_gmscore">GmsCore (separate app)</string>
     <string name="google_sign_in_choice_title">How should <xliff:g id="app">%1$s</xliff:g> sign in to your Google account?</string>
+    <string name="google_sign_in_choose_account">Choose an account</string>
+    <string name="google_sign_in_add_account">Add another account</string>
     <string name="google_sign_in_failed">Couldn\'t sign in to Google (<xliff:g id="reason">%1$s</xliff:g>)</string>
     <string name="gmscore_no_screen_handler">No app is available to open this screen</string>
 </resources>

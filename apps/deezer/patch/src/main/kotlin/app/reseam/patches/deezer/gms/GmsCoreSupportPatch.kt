@@ -8,7 +8,7 @@ import app.reseam.patches.deezer.core.DEEZER_SIGNATURE
 import app.reseam.patches.deezer.core.deezerSettings
 import app.reseam.patches.deezer.core.launcherOnCreate
 import app.reseam.patches.gmscore.gmsCoreSupportFor
-import app.reseam.patches.gmscore.signInThroughGmsCore
+import app.reseam.patches.gmscore.credentialManagerSignIn
 
 val gmsCoreSupport = gmsCoreSupportFor(
     DEEZER,
@@ -16,4 +16,4 @@ val gmsCoreSupport = gmsCoreSupportFor(
     signature = DEEZER_SIGNATURE,
     defaultPackageName = "app.reseam.android.deezer",
     launcherOnCreate,
-) { signInThroughGmsCore() }
+) { credentialManagerSignIn() }
