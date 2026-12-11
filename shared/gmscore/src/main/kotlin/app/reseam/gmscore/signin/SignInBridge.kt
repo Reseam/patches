@@ -11,6 +11,9 @@ import android.webkit.JavascriptInterface
 import android.webkit.WebView
 import org.json.JSONArray
 
+// FIDO2's ErrorCode.NOT_SUPPORTED_ERR.
+private const val FIDO2_NOT_SUPPORTED = 9
+
 /** What the page asks of its Android host. Calls for steps a phone alone cannot take answer empty. */
 @Suppress("unused")
 internal class SignInBridge(private val page: SignInActivity, private val webView: WebView) {
@@ -102,7 +105,12 @@ internal class SignInBridge(private val page: SignInActivity, private val webVie
 
     @JavascriptInterface fun startAfw() = Unit
 
-    @JavascriptInterface fun startFido2SignRequest(request: String) = Unit
+    // A passkey or security key step waits on Play services' FIDO2 stack, which the app does not have,
+    // and Android keeps google.com passkeys to Google's own apps. Refusing at once lets the page offer
+    // the account's other ways to verify instead of waiting forever.
+    @JavascriptInterface fun startFido2SignRequest(request: String) = page.runOnUiThread {
+        webView.evaluateJavascript("window.setFido2SkResult({errorCode: $FIDO2_NOT_SUPPORTED})", null)
+    }
 
     @JavascriptInterface fun sendFido2SkUiEvent(event: String) = Unit
 
