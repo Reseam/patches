@@ -17,6 +17,9 @@ private const val KEY_ERROR = "Error"
 // A token is refreshed this long before Google lets it expire, so a request never carries a dead one.
 private const val EXPIRY_MARGIN_SECONDS = 300
 
+fun signedInToken(context: Context, scope: String): String? =
+    GoogleAccounts(context).run { list().firstOrNull()?.let { token(it, scope).value } }
+
 internal class GoogleAccounts(context: Context) {
     private val manager = AccountManager.get(context)
     private val client by lazy { GoogleAuthClient(context) }

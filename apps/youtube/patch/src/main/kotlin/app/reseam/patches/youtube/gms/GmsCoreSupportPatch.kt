@@ -32,6 +32,7 @@ val gmsCoreSupport = gmsCoreSupportFor(
     settingsPage = YouTubeSettingsPages.Advanced,
 ) {
     adaptGoogleLibraries(YOUTUBE.name)
+    notifyFromInbox()
     // GmsCore reports the device as not Play Protect certified, and the app answers by hiding
     // behind UncertifiedDeviceActivity. With the check's Gservices switch read as off, the app
     // takes its own path that skips the check.
