@@ -6,6 +6,7 @@ package app.reseam.patches.facebook.gms
 import app.reseam.patch.Type
 import app.reseam.patch.method
 import app.reseam.patches.facebook.core.FACEBOOK
+import app.reseam.patches.facebook.core.FacebookSettingsPages
 import app.reseam.patches.facebook.core.facebookSettings
 import app.reseam.patches.facebook.core.mainActivityCreated
 import app.reseam.patches.facebook.core.mainActivityOfDelegate
@@ -29,6 +30,7 @@ val gmsCoreSupport = gmsCoreSupportFor(
     signature = FACEBOOK_SIGNATURE,
     defaultPackageName = "app.reseam.android.facebook",
     mainActivityCreated,
+    settingsPage = FacebookSettingsPages.Advanced,
     enabledByDefault = false,
     availabilityCheck = playServicesAvailability,
     activity = { thisObject.field(mainActivityOfDelegate) },

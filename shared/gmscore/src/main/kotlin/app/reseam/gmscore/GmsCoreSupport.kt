@@ -19,18 +19,9 @@ import app.reseam.bundle.showToast
 import app.reseam.gmscore.settings.GmsCoreStrings
 import app.reseam.runtime.Export
 
-// Replaced at patch time with the vendor group the bundle was built for.
-@Export private external fun vendorGroupId(): String
-
-// Replaced at patch time with the package name the app had before patching.
-@Export private external fun originalPackageName(): String
-
-internal fun gmsCorePackageName(): String = "${vendorGroupId()}.android.gms"
-
-/** Restricts a media-route discovery intent to the GmsCore package chosen at patch time. */
 @Export
 fun restrictCastDiscovery(intent: Intent) {
-    intent.setPackage(gmsCorePackageName())
+    intent.setPackage(name(PLAY_SERVICES))
 }
 
 @Export
@@ -41,6 +32,11 @@ fun check(activity: Activity) {
         // relaunch loops.
         activity.showToast(GmsCoreStrings.gmscoreMountUnsupported)
     }
+    if (!isSignInChosen(activity) && hasPlayServices(activity)) {
+        activity.openScreen(Intent(activity, SignInChoiceActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+        return
+    }
+    if (!usesGmsCore()) return
     if (!isInstalled(activity, gmsCore)) {
         activity.openScreen(
             Intent(activity, GmsCoreMissingActivity::class.java)
@@ -92,14 +88,6 @@ private fun isProviderAvailable(context: Context): Boolean =
     }
 
 fun isOriginalPackageName(context: Context): Boolean = originalPackageName() == context.packageName
-
-private fun isInstalled(context: Context, packageName: String): Boolean =
-    try {
-        context.packageManager.getPackageInfo(packageName, 0)
-        true
-    } catch (_: PackageManager.NameNotFoundException) {
-        false
-    }
 
 private fun isBatteryOptimized(context: Context, packageName: String): Boolean =
     (context.getSystemService(Context.POWER_SERVICE) as PowerManager?)

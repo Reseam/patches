@@ -3,7 +3,13 @@
 
 package app.reseam.patches.gmscore
 
+import app.reseam.gmscore.bindings.GmsCoreMissingActivity
 import app.reseam.gmscore.bindings.GmsCoreSupport
+import app.reseam.gmscore.bindings.Packages
+import app.reseam.gmscore.bindings.PlayServicesProvider
+import app.reseam.gmscore.bindings.SignInChoiceActivity
+import app.reseam.gmscore.settings.GmsCoreSettings
+import app.reseam.gmscore.settings.GmsCoreStrings
 import app.reseam.patch.CodeScope
 import app.reseam.patch.CompatiblePackage
 import app.reseam.patch.MethodTarget
@@ -11,15 +17,17 @@ import app.reseam.patch.PatchRuntime
 import app.reseam.patch.ReseamPatch
 import app.reseam.patch.ValueRef
 import app.reseam.patch.after
-import app.reseam.patch.alwaysReturn
+import app.reseam.patch.before
+import app.reseam.patch.className
 import app.reseam.patch.patch
 import app.reseam.patch.settings.SettingsHost
-
-private const val GMS_CORE_MISSING_ACTIVITY = "app.reseam.gmscore.GmsCoreMissingActivity"
+import app.reseam.patch.settings.SettingsPage
+import app.reseam.patch.settings.section
 
 /**
  * [signature] is the SHA-1 of the certificate Google's servers know the app by. [settings] starts
  * the app runtime and ships [GmsCoreStrings], which the startup check's dialogs read.
+ * [settingsPage] holds the choice between GmsCore and Google Play services, for hosts with pages.
  * [availabilityCheck] replaces the default target for apps whose optimizer moved its key string out of it.
  * [activity] reads the activity when [mainActivityOnCreate] runs on an object that only holds it.
  */
@@ -29,6 +37,7 @@ fun gmsCoreSupportFor(
     signature: String,
     defaultPackageName: String,
     mainActivityOnCreate: MethodTarget,
+    settingsPage: SettingsPage? = null,
     enabledByDefault: Boolean = true,
     availabilityCheck: MethodTarget = playServicesAvailability,
     activity: CodeScope.() -> ValueRef = { thisObject },
@@ -38,6 +47,11 @@ fun gmsCoreSupportFor(
     compatibleWith(app)
     dependsOn(settings)
     enabledByDefault(enabledByDefault)
+    settings(
+        settings,
+        settingsPage?.let { section(it, GmsCoreStrings.sectionGoogleAccount, GmsCoreSettings.googleSignIn) }
+            ?: section(GmsCoreStrings.sectionGoogleAccount, GmsCoreSettings.googleSignIn),
+    )
     val vendorGroupId = stringOption(
         "gmsCoreVendorGroupId",
         title = GmsCorePatchStrings.gmsCoreSupportGmsCoreVendorGroupId,
@@ -73,51 +87,63 @@ fun gmsCoreSupportFor(
         // resource table is renamed with the manifest; otherwise its icons resolve to nothing.
         resources.components().forEach { resources.component(it).setPackageName(newPackage) }
 
-        manifest.edit {
-            val gmsCore = "$vendor.android.gms"
-            val queries = findByTag("queries").firstOrNull() ?: createElement("queries").also { root.appendChild(it) }
-            queries.appendChild(createElement("package").apply { this["android:name"] = gmsCore })
-
-            // GmsCore signs in as the app Google knows, not as the renamed clone.
-            val application = findByTag("application").firstOrNull() ?: error("manifest has no <application> element")
-            for ((name, value) in listOf(
-                "$gmsCore.SPOOFED_PACKAGE_NAME" to originalPackage,
-                "$gmsCore.SPOOFED_PACKAGE_SIGNATURE" to signature,
-            )) {
-                application.appendChild(
-                    createElement("meta-data").apply {
-                        this["android:name"] = name
-                        this["android:value"] = value
-                    },
-                )
-            }
-        }
-
-        val constants = names.constants
-        val count = constants.sumOf { old -> names.rename(old)?.let { bytecode.replaceAllStrings(old, it) } ?: 0 }
-        log.info("Rewrote $count constants across ${constants.size} package, permission and authority names")
+        // Who serves Play services is chosen when the app starts, so only the app's own names move here.
+        val (servedNames, ownNames) = names.constants.partition(names::isPlayServicesName)
+        val count = ownNames.sumOf { old -> names.rename(old)?.let { bytecode.replaceAllStrings(old, it) } ?: 0 }
+        log.info("Rewrote $count constants across ${ownNames.size} package, permission and authority names")
 
         // An authority also appears inside the content:// URI built around it, which a whole-string
         // replace cannot reach.
-        val uris = bytecode.replaceStringsStartingWith("content://") { names.renameUri(it) }
+        val servedUris = mutableSetOf<String>()
+        val uris = bytecode.replaceStringsStartingWith("content://") { uri ->
+            if (names.isPlayServicesUri(uri)) {
+                servedUris += uri
+                null
+            } else {
+                names.renameUri(uri)
+            }
+        }
         log.info("Rewrote $uris content:// URIs")
 
-        // Play Services is not installed, so every check for it has to stop reporting that.
-        // Builds that inline the check into its callers leave no method to match; the availability code covers them.
-        playServicesChecks.forEach { alwaysReturn() }
-        availabilityCheck.alwaysReturn(0)
+        Packages.vendorGroupId.implement { returnValue(string(vendor)) }
+        Packages.originalPackageName.implement { returnValue(string(originalPackage)) }
 
-        GmsCoreSupport.vendorGroupId.implement { returnValue(string(vendor)) }
-        GmsCoreSupport.originalPackageName.implement { returnValue(string(originalPackage)) }
-
+        pointAtGmsCore(vendor, originalPackage, signature)
+        playServicesSignIn(servedNames, servedUris, names.playServicesPermissions, newPackage, signature)
+        // Play services checks stop reporting it missing only while GmsCore stands in for it.
+        playServicesChecks.forEach { before { whenTrue(PlayServicesProvider.usesGmsCore()) { returnVoid() } } }
+        availabilityCheck.before { whenTrue(PlayServicesProvider.usesGmsCore()) { returnValue(int(0)) } }
         mainActivityOnCreate.after { GmsCoreSupport.check(activity()) }
-        // An empty affinity puts it in its own task, out of reach of the app closing its own.
-        manifest.addActivity(GMS_CORE_MISSING_ACTIVITY) {
-            this["android:theme"] = "@android:style/Theme.Translucent.NoTitleBar"
-            this["android:taskAffinity"] = ""
-            this["android:excludeFromRecents"] = "true"
+        // An empty affinity puts the startup dialogs in their own task, out of reach of the app closing its own.
+        listOf(SignInChoiceActivity, GmsCoreMissingActivity).forEach { dialog ->
+            manifest.addActivity(className(dialog.descriptor)) {
+                this["android:theme"] = "@android:style/Theme.Translucent.NoTitleBar"
+                this["android:taskAffinity"] = ""
+                this["android:excludeFromRecents"] = "true"
+            }
         }
 
         extra()
+    }
+}
+
+private fun PatchRuntime.pointAtGmsCore(vendor: String, originalPackage: String, signature: String) {
+    manifest.edit {
+        val gmsCore = "$vendor.android.gms"
+        queryPackage(gmsCore)
+
+        // GmsCore signs in as the app Google knows, not as the renamed clone.
+        val application = application()
+        for ((name, value) in listOf(
+            "$gmsCore.SPOOFED_PACKAGE_NAME" to originalPackage,
+            "$gmsCore.SPOOFED_PACKAGE_SIGNATURE" to signature,
+        )) {
+            application.appendChild(
+                createElement("meta-data").apply {
+                    this["android:name"] = name
+                    this["android:value"] = value
+                },
+            )
+        }
     }
 }

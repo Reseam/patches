@@ -33,7 +33,8 @@ private val GMS_AUTHORITIES = listOf(
     "com.google.android.gsf.gservices",
 )
 
-private val PERMISSION_DECLARATIONS = setOf("permission", "uses-permission", "uses-permission-sdk-23")
+private val PERMISSION_USES = setOf("uses-permission", "uses-permission-sdk-23")
+private val PERMISSION_DECLARATIONS = PERMISSION_USES + "permission"
 private val PERMISSION_ATTRIBUTES = listOf("android:permission", "android:readPermission", "android:writePermission")
 
 internal class GmsCoreNames(private val vendor: String, private val newPackage: String, private val originalPackage: String) {
@@ -43,8 +44,15 @@ internal class GmsCoreNames(private val vendor: String, private val newPackage: 
     private val declaredPermissions = mutableSetOf<String>()
     val constants: Set<String> get() = renamed + GMS_PACKAGES + GMS_AUTHORITIES
 
+    private val usedPlayServicesPermissions = mutableSetOf<String>()
+    val playServicesPermissions: Set<String> get() = usedPlayServicesPermissions
+
+    fun isPlayServicesName(value: String) = value in GMS_PACKAGES || GMS_NAMESPACES.any { value.startsWith("$it.") }
+
+    fun isPlayServicesUri(uri: String) = isPlayServicesName(authority(uri))
+
     fun rename(value: String): String? = when {
-        value in GMS_PACKAGES || GMS_NAMESPACES.any { value.startsWith("$it.") } ->
+        isPlayServicesName(value) ->
             vendor + value.removePrefix("com.google")
         value == originalPackage || value.startsWith("$originalPackage.") ->
             newPackage + value.removePrefix(originalPackage)
@@ -54,6 +62,8 @@ internal class GmsCoreNames(private val vendor: String, private val newPackage: 
 
     fun rewrite(root: XmlElement) {
         root.descendants().filter { it.tag == "permission" }.mapNotNullTo(declaredPermissions) { it["android:name"] }
+        root.descendants().filter { it.tag in PERMISSION_USES }.mapNotNull { it["android:name"] }
+            .filterTo(usedPlayServicesPermissions, ::isPlayServicesName)
         root.descendants().forEach { element ->
             if (element.tag in PERMISSION_DECLARATIONS) rewriteAttribute(element, "android:name")
             PERMISSION_ATTRIBUTES.forEach { rewriteAttribute(element, it) }
@@ -75,11 +85,11 @@ internal class GmsCoreNames(private val vendor: String, private val newPackage: 
     }
 
     fun renameUri(uri: String): String? {
-        if (!uri.startsWith("content://")) return null
-        val rest = uri.removePrefix("content://")
-        val authority = rest.takeWhile { it != '/' && it != '?' && it != '#' }
-        return rename(authority)?.let { "content://$it${rest.removePrefix(authority)}" }
+        val authority = authority(uri)
+        return rename(authority)?.let { uri.replaceFirst(authority, it) }
     }
+
+    private fun authority(uri: String) = uri.removePrefix("content://").takeWhile { it != '/' && it != '?' && it != '#' }
 }
 
 private fun XmlElement.descendants(): Sequence<XmlElement> =

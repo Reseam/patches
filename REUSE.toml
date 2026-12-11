@@ -216,6 +216,17 @@ path = "shared/bundle/patch/src/main/resources/socials/**"
 SPDX-FileCopyrightText = "Simple Icons Collaborators <https://simpleicons.org>"
 SPDX-License-Identifier = "CC0-1.0"
 
+# ── Ported from microG (stays Apache-2.0) ───────────────────────────────────
+
+[[annotations]]
+path = [
+    "shared/gmscore/src/main/kotlin/app/reseam/gmscore/signin/GoogleAuthClient.kt",
+    "shared/gmscore/src/main/kotlin/app/reseam/gmscore/signin/SignInActivity.kt",
+    "shared/gmscore/src/main/kotlin/app/reseam/gmscore/signin/SignInBridge.kt",
+]
+SPDX-FileCopyrightText = ["2013-2026 microG Project Team", "2026 Reseam contributors <https://reseam.app>"]
+SPDX-License-Identifier = "Apache-2.0"
+
 # ── Gradle wrapper (Apache-2.0, from the Gradle project) ────────────────────
 
 [[annotations]]

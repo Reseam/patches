@@ -11,6 +11,7 @@ import app.reseam.patch.point
 import app.reseam.patches.gmscore.adaptGoogleLibraries
 import app.reseam.patches.gmscore.gmsCoreSupportFor
 import app.reseam.patches.youtube.core.YOUTUBE
+import app.reseam.patches.youtube.core.YouTubeSettingsPages
 import app.reseam.patches.youtube.core.mainActivityOnCreate
 import app.reseam.patches.youtube.core.youTubeSettings
 import app.reseam.patches.youtube.internal.enableBooleanFeature
@@ -28,6 +29,7 @@ val gmsCoreSupport = gmsCoreSupportFor(
     signature = "24bb24c05e47e0aefa68a58a766179d9b613a600",
     defaultPackageName = "app.reseam.android.youtube",
     mainActivityOnCreate,
+    settingsPage = YouTubeSettingsPages.Advanced,
 ) {
     adaptGoogleLibraries(YOUTUBE.name)
     // GmsCore reports the device as not Play Protect certified, and the app answers by hiding

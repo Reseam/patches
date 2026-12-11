@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="gmscore_missing_title">GmsCore is not installed</string>
-    <string name="gmscore_missing_message">This app was patched to sign in through GmsCore (<xliff:g id="packageName">%1$s</xliff:g>), which is not installed. Install it, open it once and grant the permissions it asks for, then open this app again.</string>
+    <string name="gmscore_missing_message">This app signs in through GmsCore (<xliff:g id="packageName">%1$s</xliff:g>), which is not installed. Install it, open it once and grant the permissions it asks for, then open this app again.</string>
     <string name="gmscore_get">Get GmsCore</string>
     <string name="gmscore_close">Close</string>
     <string name="gmscore_mount_unsupported">The GmsCore support patch breaks mount installations</string>
@@ -12,5 +12,12 @@
     <string name="gmscore_unavailable_message">The app cannot access GmsCore. Open GmsCore and check its permissions and background activity settings.</string>
     <string name="gmscore_open_website">Open website</string>
     <string name="gmscore_ignore">Ignore</string>
+    <string name="section_google_account">Google account</string>
+    <string name="google_sign_in">Sign in with</string>
+    <string name="google_sign_in_summary">Phones without Google Play services always use GmsCore.</string>
+    <string name="google_sign_in_play_services">Google Play services (default)</string>
+    <string name="google_sign_in_gmscore">GmsCore (separate app)</string>
+    <string name="google_sign_in_choice_title">How should <xliff:g id="app">%1$s</xliff:g> sign in to your Google account?</string>
+    <string name="google_sign_in_failed">Couldn\'t sign in to Google (<xliff:g id="reason">%1$s</xliff:g>)</string>
     <string name="gmscore_no_screen_handler">No app is available to open this screen</string>
 </resources>
