@@ -33,6 +33,14 @@
     <string name="draft_preview_summary">Mesajınızı göndermeden önce önizlemek için gönder düğmesine uzun basın.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">Kilitli özel emojileri resim bağlantısı olarak gönderir.</string>
+    <string name="allow_region_blocked_video">Engellenen bölgelerde kamera ve ekran paylaşımına izin ver</string>
+    <string name="allow_region_blocked_video_summary">Discord, yerel yasalara uymak için bazı ülkelerdeki hesaplarda, örneğin Brezilya\'da, kamerayı ve ekran paylaşımını kapatır. Bu seçenek onları uygulamada yeniden açar. Kullanmak Discord\'un şartlarını veya yerel yasaları ihlal edebilir ve Discord\'un sunucuları videoyu yine de reddedebilir.</string>
+    <string name="add_to_favorites">Favorilere ekle</string>
+    <string name="remove_from_favorites">Favorilerden kaldır</string>
+    <string name="favorite_any_media">Her medyayı favorilere ekle</string>
+    <string name="favorite_any_media_summary">Her görsele ve videoya favori yıldızını ekler, böylece onları GIF favorilerinden gönderebilirsin.</string>
+    <string name="full_search_dates">Aramada tam tarihler</string>
+    <string name="full_search_dates_summary">Arama sonuçlarının ne kadar önce gönderildiği yerine tarihini ve saatini gösterir.</string>
     <string name="hide_activity_invites">Etkinlik davetlerini gizle</string>
     <string name="hide_blocked_messages">Engellenen mesajları gizle</string>
     <string name="hide_blocked_messages_summary">Engellenen ve yok sayılan kullanıcıların mesajlarını gizler.</string>
@@ -42,6 +50,14 @@
     <string name="hide_group_chat_promotion">Grup sohbeti tanıtımını gizle</string>
     <string name="hide_link_cards">Bağlantı kartlarını gizle</string>
     <string name="hide_link_cards_summary">Bağlantı önizlemelerini gizler; bağlantılar, ekler, emojiler ve çıkartmalar kalır.</string>
+    <string name="hide_message_menu_bookmark">Yer İşareti\'ni gizle</string>
+    <string name="hide_message_menu_reminder">Hatırlatıcı Oluştur\'u gizle</string>
+    <string name="hide_message_menu_create_thread">Alt Başlık Oluştur\'u gizle</string>
+    <string name="hide_message_menu_forward">İlet\'i gizle</string>
+    <string name="hide_message_menu_apps">Uygulamalar\'ı gizle</string>
+    <string name="hide_message_menu_mark_unread">Okunmadı Olarak İşaretle\'yi gizle</string>
+    <string name="hide_message_menu_copy_link">Mesaj Bağlantısını Kopyala\'yı gizle</string>
+    <string name="hide_message_menu_mention">Bahset\'i gizle</string>
     <string name="hide_nitro_buttons">Nitro düğmelerini gizle</string>
     <string name="hide_picker_promotions">Seçici tanıtımlarını gizle</string>
     <string name="hide_picker_promotions_summary">Emoji ve çıkartma aramasındaki Nitro tanıtımlarını gizler.</string>
@@ -49,10 +65,21 @@
     <string name="hide_reactions">Tepkileri gizle</string>
     <string name="hide_reply_previews">Yanıt önizlemelerini gizle</string>
     <string name="hide_reply_previews_summary">Yanıtların üstündeki alıntılanan mesajı gizler.</string>
+    <string name="hide_settings_menu_family_center">Aile Merkezi\'ni gizle</string>
+    <string name="hide_settings_menu_clips">Klipler\'i gizle</string>
+    <string name="hide_settings_menu_scan_qr_code">QR Kodu Tara\'yı gizle</string>
+    <string name="hide_settings_menu_support">Destek\'i gizle</string>
+    <string name="hide_settings_menu_acknowledgements">Teşekkürler\'i gizle</string>
+    <string name="hide_settings_menu_whats_new">Yenilikler\'i gizle</string>
     <string name="hide_shop_entry">Mağazayı gizle</string>
     <string name="hide_theme_activity_previews">Tema etkinlik önizlemelerini gizle</string>
     <string name="hide_theme_activity_previews_summary">Görünüm önizlemesindeki etkinlik kartlarını gizler.</string>
+    <string name="hide_top_server_emoji">Sunucunun en çok kullanılan emojilerini gizle</string>
+    <string name="hide_top_server_emoji_summary">Sunucunun en çok kullanılan emojilerini emoji seçiciden kaldırır, böylece Sık Kullanılanlar önce gelir.</string>
     <string name="hide_typing_indicator">Yazıyor göstergesini gizle</string>
+    <string name="hide_upload_menu_poll">Anket\'i gizle</string>
+    <string name="hide_upload_menu_thread">Alt Başlık\'ı gizle</string>
+    <string name="hide_upload_menu_apps">Uygulamalar\'ı gizle</string>
     <string name="hide_typing_indicator_summary">Başkalarının yazdığınızı görmesini engeller.</string>
     <string name="instant_chat_jumps">Sohbette anında atla</string>
     <string name="instant_chat_jumps_summary">Mesajlara kaydırmadan doğrudan atlar.</string>
@@ -68,8 +95,14 @@
     <string name="local_themes_summary">Nitro temalarının kilidini bu telefonda açar.</string>
     <string name="mark_all_servers_read">Tüm sunucuları okundu olarak işaretle</string>
     <string name="mark_all_servers_read_summary">Her sunucunun menüsüne Tüm Sunucuları Okundu Olarak İşaretle seçeneğini ekler.</string>
+    <string name="message_translator">Çevirmen</string>
+    <string name="message_translator_summary">Mesajları kimin çevireceği. Reseam Translate ve Google Translate çevirdikleri metni alır. Her mesajın dili telefonunda algılanır.</string>
     <string name="moderator_badges">Moderatör rozetleri</string>
     <string name="moderator_badges_summary">Sohbette sahibi, yöneticileri ve moderatörleri adlarının yanında işaretler.</string>
+    <string name="phone_mic_with_bluetooth">Bluetooth ile telefon mikrofonu</string>
+    <string name="phone_mic_with_bluetooth_summary">Aramalarda sesi Bluetooth kulaklıkta tam kalitede tutar ve telefonun mikrofonuyla kaydeder.</string>
+    <string name="plain_sticker_links">Düz çıkartma bağlantıları</string>
+    <string name="plain_sticker_links_summary">Çıkartmaları, Discord\'un yalnızca görsel olarak gösterdiği düz bağlantılar olarak gönderir.</string>
     <string name="precise_timestamps">Hassas zaman damgaları</string>
     <string name="premium_app_icons">Premium uygulama simgeleri</string>
     <string name="premium_app_icons_summary">Nitro uygulama simgelerinin kilidini açar.</string>
@@ -79,6 +112,31 @@
     <string name="quiet_super_reactions_summary">Süper Tepki animasyonlarının tekrar tekrar oynamasını durdurur.</string>
     <string name="replies_without_pings">Bildirimsiz yanıtlar</string>
     <string name="replies_without_pings_summary">Yanıtları bahsetme kapalı olarak başlatır.</string>
+    <string name="review_db">ReviewDB yorumları</string>
+    <string name="review_db_summary">Mesaj menüsüne ReviewDB yorumlarını ekler; böylece yazar hakkındaki yorumları okuyup yazabilirsin. ReviewDB üçüncü taraf bir hizmettir: yorumları açmak kullanıcının kimliğini ona gönderir, yorum yazmak ise Discord hesabınla oturum açmanı sağlar.</string>
+    <string name="review_db_menu">ReviewDB yorumları</string>
+    <string name="reviews_of"><xliff:g id="user">%1$s</xliff:g> hakkındaki yorumlar</string>
+    <string name="search_reviews">Yorumlarda ara</string>
+    <string name="reviews_loading">Yorumlar yükleniyor…</string>
+    <string name="no_reviews">Henüz yorum yok</string>
+    <plurals name="review_count">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> yorum</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> yorum</item>
+    </plurals>
+    <string name="more_reviews">Daha fazla yorum göster</string>
+    <string name="write_review">Yorum yaz</string>
+    <string name="review_hint">Yorumun</string>
+    <string name="post_review">Paylaş</string>
+    <string name="review_cancel">İptal</string>
+    <string name="review_close">Kapat</string>
+    <string name="report_review">Bildir</string>
+    <string name="report_review_message">Bu yorum ReviewDB moderatörlerine bildirilsin mi?</string>
+    <string name="review_reported">Yorum bildirildi</string>
+    <string name="delete_review">Sil</string>
+    <string name="review_db_sign_in">ReviewDB\'de oturum aç</string>
+    <string name="review_db_sign_in_message">ReviewDB üçüncü taraf bir hizmettir. Oturum açarak Discord uygulamasının kullanıcı adını ve avatarını görmesine izin verirsin. Yazdığın yorumlar herkese açıktır.</string>
+    <string name="review_db_sign_in_action">Giriş yap</string>
+    <string name="review_db_failed">ReviewDB: <xliff:g id="reason">%1$s</xliff:g></string>
     <string name="reveal_spoilers">Spoiler\'ları göster</string>
     <string name="server_details">Sunucu ayrıntıları</string>
     <string name="server_details_summary">Sunucunun seçeneklerinde sahibini, oluşturulma tarihini, üyelerini ve takviyelerini gösterir.</string>
@@ -90,12 +148,26 @@
     <string name="static_stickers">Sabit çıkartmalar</string>
     <string name="sticker_links">Çıkartma bağlantıları</string>
     <string name="sticker_links_summary">Kilitli çıkartmaları resim bağlantısı olarak gönderir.</string>
+    <string name="translate_messages">Mesajları çevir</string>
+    <string name="translate_messages_summary">Mesaj menüsüne \"Çevir\" ve \"Bu sohbeti çevir\" seçeneklerini ekler. Çeviriler, orijinal metnin altında telefonunun dilinde görünür.</string>
+    <string name="translate_message">Çevir</string>
+    <string name="show_original">Orijinali göster</string>
+    <string name="translate_chat">Bu sohbeti çevir</string>
+    <string name="stop_translating_chat">Bu sohbeti çevirmeyi durdur</string>
+    <string name="translated_from">Kaynak dil: <xliff:g id="language">%1$s</xliff:g></string>
+    <string name="translating">Çevriliyor…</string>
+    <string name="translation_failed">Bu mesaj çevrilemedi</string>
+    <string name="translation_unneeded">Zaten senin dilinde</string>
+    <string name="translation_unavailable">Bu dil çevrilemiyor</string>
     <string name="section_chat">Sohbet</string>
     <string name="section_developer">Geliştirici</string>
     <string name="section_layout">Düzen</string>
     <string name="section_media">Medya</string>
+    <string name="section_message_menu">Mesaj menüsü</string>
     <string name="section_nitro">Nitro</string>
     <string name="section_privacy">Gizlilik</string>
     <string name="section_servers">Sunucular</string>
+    <string name="section_settings_menu">Ayarlar menüsü</string>
+    <string name="section_upload_menu">Yükleme menüsü</string>
     <string name="section_appearance">Görünüm</string>
 </resources>

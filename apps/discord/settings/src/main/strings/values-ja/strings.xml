@@ -33,6 +33,14 @@
     <string name="draft_preview_summary">送信ボタンを長押しすると、送信前にメッセージを確認できます。</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">ロックされたカスタム絵文字を画像リンクとして送信します。</string>
+    <string name="allow_region_blocked_video">ブロックされた地域でカメラと画面共有を許可</string>
+    <string name="allow_region_blocked_video_summary">Discord は現地の法律に従うため、ブラジルなど一部の国のアカウントでカメラと画面共有をオフにしています。このオプションはアプリ内で再びオンにします。利用は Discord の規約や現地の法律に反する場合があり、Discord のサーバーが動画を拒否することもあります。</string>
+    <string name="add_to_favorites">お気に入りに追加</string>
+    <string name="remove_from_favorites">お気に入りから削除</string>
+    <string name="favorite_any_media">どのメディアでもお気に入りに追加</string>
+    <string name="favorite_any_media_summary">すべての画像と動画にお気に入りの星を追加し、お気に入りの GIF から送信できるようにします。</string>
+    <string name="full_search_dates">検索で完全な日付</string>
+    <string name="full_search_dates_summary">検索結果に、送信からの経過時間ではなく日付と時刻を表示します。</string>
     <string name="hide_activity_invites">アクティビティの招待を非表示</string>
     <string name="hide_blocked_messages">ブロックしたメッセージを非表示</string>
     <string name="hide_blocked_messages_summary">ブロックまたは無視したユーザーのメッセージを非表示にします。</string>
@@ -42,6 +50,14 @@
     <string name="hide_group_chat_promotion">グループチャットの宣伝を非表示</string>
     <string name="hide_link_cards">リンクカードを非表示</string>
     <string name="hide_link_cards_summary">リンクのプレビューを非表示にし、リンク、添付ファイル、絵文字、スタンプは残します。</string>
+    <string name="hide_message_menu_bookmark">「ブックマーク」を非表示</string>
+    <string name="hide_message_menu_reminder">「リマインダーを作成」を非表示</string>
+    <string name="hide_message_menu_create_thread">「スレッドを作成」を非表示</string>
+    <string name="hide_message_menu_forward">「転送」を非表示</string>
+    <string name="hide_message_menu_apps">「アプリ」を非表示</string>
+    <string name="hide_message_menu_mark_unread">「未読にする」を非表示</string>
+    <string name="hide_message_menu_copy_link">「メッセージリンクをコピー」を非表示</string>
+    <string name="hide_message_menu_mention">「メンション」を非表示</string>
     <string name="hide_nitro_buttons">Nitro ボタンを非表示</string>
     <string name="hide_picker_promotions">ピッカーの宣伝を非表示</string>
     <string name="hide_picker_promotions_summary">絵文字とスタンプの検索に出る Nitro の宣伝を非表示にします。</string>
@@ -49,10 +65,21 @@
     <string name="hide_reactions">リアクションを非表示</string>
     <string name="hide_reply_previews">返信のプレビューを非表示</string>
     <string name="hide_reply_previews_summary">返信の上に表示される引用メッセージを非表示にします。</string>
+    <string name="hide_settings_menu_family_center">「ファミリーセンター」を非表示</string>
+    <string name="hide_settings_menu_clips">「クリップ」を非表示</string>
+    <string name="hide_settings_menu_scan_qr_code">「QRコードをスキャン」を非表示</string>
+    <string name="hide_settings_menu_support">「サポート」を非表示</string>
+    <string name="hide_settings_menu_acknowledgements">「謝辞」を非表示</string>
+    <string name="hide_settings_menu_whats_new">「新機能」を非表示</string>
     <string name="hide_shop_entry">ショップを非表示</string>
     <string name="hide_theme_activity_previews">テーマのアクティビティプレビューを非表示</string>
     <string name="hide_theme_activity_previews_summary">外観のプレビューにあるアクティビティカードを非表示にします。</string>
+    <string name="hide_top_server_emoji">サーバーのよく使われる絵文字を非表示</string>
+    <string name="hide_top_server_emoji_summary">絵文字ピッカーからサーバーのよく使われる絵文字を外し、よく使う絵文字が先に来るようにします。</string>
     <string name="hide_typing_indicator">入力中の表示を隠す</string>
+    <string name="hide_upload_menu_poll">「投票」を非表示</string>
+    <string name="hide_upload_menu_thread">「スレッド」を非表示</string>
+    <string name="hide_upload_menu_apps">「アプリ」を非表示</string>
     <string name="hide_typing_indicator_summary">入力中であることが他の人に見えないようにします。</string>
     <string name="instant_chat_jumps">チャット内をすぐにジャンプ</string>
     <string name="instant_chat_jumps_summary">スクロールせずにメッセージへジャンプします。</string>
@@ -68,8 +95,14 @@
     <string name="local_themes_summary">このスマートフォンで Nitro のテーマをロック解除します。</string>
     <string name="mark_all_servers_read">すべてのサーバーを既読にする</string>
     <string name="mark_all_servers_read_summary">各サーバーのメニューに「すべてのサーバーを既読にする」を追加します。</string>
+    <string name="message_translator">翻訳サービス</string>
+    <string name="message_translator_summary">メッセージを翻訳するサービスです。Reseam Translate と Google Translate は翻訳するテキストを受け取ります。各メッセージの言語はスマートフォン上で判定されます。</string>
     <string name="moderator_badges">モデレーターバッジ</string>
     <string name="moderator_badges_summary">チャットで所有者、管理者、モデレーターの名前の横に印を付けます。</string>
+    <string name="phone_mic_with_bluetooth">Bluetooth使用時はスマホのマイク</string>
+    <string name="phone_mic_with_bluetooth_summary">通話中、Bluetoothヘッドホンの音を高音質のまま保ち、スマホのマイクで録音します。</string>
+    <string name="plain_sticker_links">シンプルなスタンプリンク</string>
+    <string name="plain_sticker_links_summary">スタンプをリンクだけで送信し、Discordでは画像だけが表示されます。</string>
     <string name="precise_timestamps">正確な時刻表示</string>
     <string name="premium_app_icons">プレミアムアプリアイコン</string>
     <string name="premium_app_icons_summary">Nitro のアプリアイコンをロック解除します。</string>
@@ -79,6 +112,30 @@
     <string name="quiet_super_reactions_summary">スーパーリアクションのアニメーションが繰り返されないようにします。</string>
     <string name="replies_without_pings">通知なしで返信</string>
     <string name="replies_without_pings_summary">メンションをオフにした状態で返信を始めます。</string>
+    <string name="review_db">ReviewDB レビュー</string>
+    <string name="review_db_summary">メッセージメニューに ReviewDB レビューを追加し、投稿者についてのレビューを読んだり書いたりできるようにします。ReviewDB はサードパーティのサービスです。レビューを開くとユーザーの ID が送信され、レビューを書くには Discord アカウントでログインします。</string>
+    <string name="review_db_menu">ReviewDB レビュー</string>
+    <string name="reviews_of"><xliff:g id="user">%1$s</xliff:g> のレビュー</string>
+    <string name="search_reviews">レビューを検索</string>
+    <string name="reviews_loading">レビューを読み込み中…</string>
+    <string name="no_reviews">まだレビューはありません</string>
+    <plurals name="review_count">
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> 件のレビュー</item>
+    </plurals>
+    <string name="more_reviews">レビューをさらに表示</string>
+    <string name="write_review">レビューを書く</string>
+    <string name="review_hint">あなたのレビュー</string>
+    <string name="post_review">投稿</string>
+    <string name="review_cancel">キャンセル</string>
+    <string name="review_close">閉じる</string>
+    <string name="report_review">報告</string>
+    <string name="report_review_message">このレビューを ReviewDB のモデレーターに報告しますか?</string>
+    <string name="review_reported">レビューを報告しました</string>
+    <string name="delete_review">削除</string>
+    <string name="review_db_sign_in">ReviewDB にログイン</string>
+    <string name="review_db_sign_in_message">ReviewDB はサードパーティのサービスです。ログインすると、その Discord アプリにユーザー名とアバターの閲覧を許可します。書いたレビューは公開されます。</string>
+    <string name="review_db_sign_in_action">ログイン</string>
+    <string name="review_db_failed">ReviewDB: <xliff:g id="reason">%1$s</xliff:g></string>
     <string name="reveal_spoilers">スポイラーを表示</string>
     <string name="server_details">サーバーの詳細</string>
     <string name="server_details_summary">サーバーのオプションに所有者、作成日、メンバー、ブーストを表示します。</string>
@@ -90,12 +147,26 @@
     <string name="static_stickers">スタンプを静止</string>
     <string name="sticker_links">スタンプのリンク</string>
     <string name="sticker_links_summary">ロックされたスタンプを画像リンクとして送信します。</string>
+    <string name="translate_messages">メッセージを翻訳</string>
+    <string name="translate_messages_summary">メッセージメニューに「翻訳」と「このチャットを翻訳」を追加します。翻訳は元のテキストの下に、スマートフォンの言語で表示されます。</string>
+    <string name="translate_message">翻訳</string>
+    <string name="show_original">原文を表示</string>
+    <string name="translate_chat">このチャットを翻訳</string>
+    <string name="stop_translating_chat">このチャットの翻訳を停止</string>
+    <string name="translated_from"><xliff:g id="language">%1$s</xliff:g>から翻訳</string>
+    <string name="translating">翻訳中…</string>
+    <string name="translation_failed">このメッセージを翻訳できませんでした</string>
+    <string name="translation_unneeded">すでにあなたの言語です</string>
+    <string name="translation_unavailable">この言語は翻訳できません</string>
     <string name="section_chat">チャット</string>
     <string name="section_developer">開発者</string>
     <string name="section_layout">レイアウト</string>
     <string name="section_media">メディア</string>
+    <string name="section_message_menu">メッセージメニュー</string>
     <string name="section_nitro">Nitro</string>
     <string name="section_privacy">プライバシー</string>
     <string name="section_servers">サーバー</string>
+    <string name="section_settings_menu">設定メニュー</string>
+    <string name="section_upload_menu">アップロードメニュー</string>
     <string name="section_appearance">外観</string>
 </resources>

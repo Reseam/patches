@@ -19,7 +19,7 @@
     <string name="choose_theme">Choisir un thème</string>
     <string name="choose_theme_summary">Choisit le thème utilisé par les deux clients Discord.</string>
     <string name="import_theme">Importer un thème</string>
-    <string name="import_theme_summary">Ajoute un thème depuis un fichier .reseam-theme.json et l\'applique.</string>
+    <string name="import_theme_summary">Ajoute un thème depuis un fichier .reseam-theme.json et l’applique.</string>
     <string name="default_to_phoenix">Phoenix par défaut</string>
     <string name="default_to_phoenix_summary">Lance le client natif Phoenix de Discord au lieu de celui en React Native.</string>
     <string name="delete_without_confirmation">Supprimer sans confirmation</string>
@@ -33,6 +33,14 @@
     <string name="draft_preview_summary">Maintenez le bouton d’envoi pour voir votre message avant de l’envoyer.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">Envoie les émojis personnalisés verrouillés sous forme de liens d’image.</string>
+    <string name="allow_region_blocked_video">Autoriser la caméra et le partage d’écran dans les régions bloquées</string>
+    <string name="allow_region_blocked_video_summary">Discord désactive la caméra et le partage d’écran pour les comptes de certains pays, comme le Brésil, afin de respecter la loi locale. Cette option les réactive dans l’application. Elle peut enfreindre les conditions de Discord ou la loi locale, et les serveurs de Discord peuvent quand même refuser la vidéo.</string>
+    <string name="add_to_favorites">Ajouter aux favoris</string>
+    <string name="remove_from_favorites">Retirer des favoris</string>
+    <string name="favorite_any_media">Mettre n’importe quel média en favori</string>
+    <string name="favorite_any_media_summary">Ajoute l’étoile des favoris à chaque image et vidéo, pour les envoyer depuis vos GIF favoris.</string>
+    <string name="full_search_dates">Dates complètes dans la recherche</string>
+    <string name="full_search_dates_summary">Affiche la date et l’heure des résultats de recherche au lieu de leur ancienneté.</string>
     <string name="hide_activity_invites">Masquer les invitations aux activités</string>
     <string name="hide_blocked_messages">Masquer les messages bloqués</string>
     <string name="hide_blocked_messages_summary">Masque les messages des utilisateurs bloqués et ignorés.</string>
@@ -42,6 +50,14 @@
     <string name="hide_group_chat_promotion">Masquer la promotion des groupes privés</string>
     <string name="hide_link_cards">Masquer les cartes de liens</string>
     <string name="hide_link_cards_summary">Masque les aperçus de liens et garde les liens, pièces jointes, émojis et autocollants.</string>
+    <string name="hide_message_menu_bookmark">Masquer Signet</string>
+    <string name="hide_message_menu_reminder">Masquer Créer un rappel</string>
+    <string name="hide_message_menu_create_thread">Masquer Créer un fil</string>
+    <string name="hide_message_menu_forward">Masquer Transférer</string>
+    <string name="hide_message_menu_apps">Masquer Applications</string>
+    <string name="hide_message_menu_mark_unread">Masquer Marquer comme non lu</string>
+    <string name="hide_message_menu_copy_link">Masquer Copier le lien du message</string>
+    <string name="hide_message_menu_mention">Masquer Mentionner</string>
     <string name="hide_nitro_buttons">Masquer les boutons Nitro</string>
     <string name="hide_picker_promotions">Masquer les promotions du sélecteur</string>
     <string name="hide_picker_promotions_summary">Masque les promotions de Nitro dans la recherche d’émojis et d’autocollants.</string>
@@ -49,10 +65,21 @@
     <string name="hide_reactions">Masquer les réactions</string>
     <string name="hide_reply_previews">Masquer les aperçus de réponse</string>
     <string name="hide_reply_previews_summary">Masque le message cité au-dessus des réponses.</string>
+    <string name="hide_settings_menu_family_center">Masquer Centre familial</string>
+    <string name="hide_settings_menu_clips">Masquer Clips</string>
+    <string name="hide_settings_menu_scan_qr_code">Masquer Scanner le code QR</string>
+    <string name="hide_settings_menu_support">Masquer Assistance</string>
+    <string name="hide_settings_menu_acknowledgements">Masquer Remerciements</string>
+    <string name="hide_settings_menu_whats_new">Masquer Nouveautés</string>
     <string name="hide_shop_entry">Masquer la boutique</string>
     <string name="hide_theme_activity_previews">Masquer les aperçus d’activité des thèmes</string>
     <string name="hide_theme_activity_previews_summary">Masque les cartes d’activité dans l’aperçu d’Apparence.</string>
+    <string name="hide_top_server_emoji">Masquer les emojis populaires du serveur</string>
+    <string name="hide_top_server_emoji_summary">Retire les emojis populaires du serveur du sélecteur d’emojis, pour que Fréquemment utilisés apparaisse en premier.</string>
     <string name="hide_typing_indicator">Masquer l’indicateur de saisie</string>
+    <string name="hide_upload_menu_poll">Masquer Sondage</string>
+    <string name="hide_upload_menu_thread">Masquer Fil</string>
+    <string name="hide_upload_menu_apps">Masquer Applications</string>
     <string name="hide_typing_indicator_summary">Empêche les autres de voir que vous écrivez.</string>
     <string name="instant_chat_jumps">Sauts instantanés dans le chat</string>
     <string name="instant_chat_jumps_summary">Va aux messages sans faire défiler jusqu’à eux.</string>
@@ -68,8 +95,14 @@
     <string name="local_themes_summary">Débloque les thèmes Nitro sur ce téléphone.</string>
     <string name="mark_all_servers_read">Marquer tous les serveurs comme lus</string>
     <string name="mark_all_servers_read_summary">Ajoute « Marquer tous les serveurs comme lus » au menu de chaque serveur.</string>
+    <string name="message_translator">Traducteur</string>
+    <string name="message_translator_summary">Qui traduit les messages. Reseam Translate et Google Translate reçoivent le texte qu’ils traduisent. La langue de chaque message est détectée sur votre téléphone.</string>
     <string name="moderator_badges">Badges de modérateur</string>
     <string name="moderator_badges_summary">Signale le propriétaire, les admins et les modérateurs à côté de leur nom dans le chat.</string>
+    <string name="phone_mic_with_bluetooth">Micro du téléphone avec le Bluetooth</string>
+    <string name="phone_mic_with_bluetooth_summary">Pendant les appels, garde le son sur les écouteurs Bluetooth en pleine qualité et enregistre avec le micro du téléphone.</string>
+    <string name="plain_sticker_links">Liens de stickers simples</string>
+    <string name="plain_sticker_links_summary">Envoie les stickers sous forme de liens bruts, que Discord affiche comme simple image.</string>
     <string name="precise_timestamps">Horodatage précis</string>
     <string name="premium_app_icons">Icônes d’application premium</string>
     <string name="premium_app_icons_summary">Débloque les icônes d’application Nitro.</string>
@@ -79,6 +112,32 @@
     <string name="quiet_super_reactions_summary">Empêche les animations des super-réactions de tourner en boucle.</string>
     <string name="replies_without_pings">Réponses sans mention</string>
     <string name="replies_without_pings_summary">Commence les réponses avec la mention désactivée.</string>
+    <string name="review_db">Avis ReviewDB</string>
+    <string name="review_db_summary">Ajoute les avis ReviewDB au menu du message, pour lire et rédiger des avis sur l’auteur. ReviewDB est un service tiers : ouvrir les avis lui envoie l’ID de l’utilisateur, et en rédiger un vous connecte avec votre compte Discord.</string>
+    <string name="review_db_menu">Avis ReviewDB</string>
+    <string name="reviews_of">Avis sur <xliff:g id="user">%1$s</xliff:g></string>
+    <string name="search_reviews">Rechercher dans les avis</string>
+    <string name="reviews_loading">Chargement des avis…</string>
+    <string name="no_reviews">Aucun avis pour le moment</string>
+    <plurals name="review_count">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> avis</item>
+        <item quantity="many"><xliff:g id="count">%1$d</xliff:g> d’avis</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> avis</item>
+    </plurals>
+    <string name="more_reviews">Afficher plus d’avis</string>
+    <string name="write_review">Rédiger un avis</string>
+    <string name="review_hint">Votre avis</string>
+    <string name="post_review">Publier</string>
+    <string name="review_cancel">Annuler</string>
+    <string name="review_close">Fermer</string>
+    <string name="report_review">Signaler</string>
+    <string name="report_review_message">Signaler cet avis aux modérateurs de ReviewDB ?</string>
+    <string name="review_reported">Avis signalé</string>
+    <string name="delete_review">Supprimer</string>
+    <string name="review_db_sign_in">Se connecter à ReviewDB</string>
+    <string name="review_db_sign_in_message">ReviewDB est un service tiers. En vous connectant, vous autorisez son application Discord à voir votre nom d’utilisateur et votre avatar. Les avis que vous rédigez sont publics.</string>
+    <string name="review_db_sign_in_action">Se connecter</string>
+    <string name="review_db_failed">ReviewDB : <xliff:g id="reason">%1$s</xliff:g></string>
     <string name="reveal_spoilers">Révéler les spoilers</string>
     <string name="server_details">Détails du serveur</string>
     <string name="server_details_summary">Affiche le propriétaire, la date de création, les membres et les boosts d’un serveur dans ses options.</string>
@@ -90,12 +149,26 @@
     <string name="static_stickers">Autocollants fixes</string>
     <string name="sticker_links">Liens d’autocollants</string>
     <string name="sticker_links_summary">Envoie les autocollants verrouillés sous forme de liens d’image.</string>
+    <string name="translate_messages">Traduire les messages</string>
+    <string name="translate_messages_summary">Ajoute « Traduire » et « Traduire cette discussion » au menu du message. Les traductions s’affichent sous le texte original, dans la langue de votre téléphone.</string>
+    <string name="translate_message">Traduire</string>
+    <string name="show_original">Afficher l’original</string>
+    <string name="translate_chat">Traduire cette discussion</string>
+    <string name="stop_translating_chat">Ne plus traduire cette discussion</string>
+    <string name="translated_from">Langue d’origine : <xliff:g id="language">%1$s</xliff:g></string>
+    <string name="translating">Traduction…</string>
+    <string name="translation_failed">Impossible de traduire ce message</string>
+    <string name="translation_unneeded">Déjà dans votre langue</string>
+    <string name="translation_unavailable">Impossible de traduire cette langue</string>
     <string name="section_chat">Chat</string>
     <string name="section_developer">Développeur</string>
     <string name="section_layout">Mise en page</string>
     <string name="section_media">Médias</string>
+    <string name="section_message_menu">Menu des messages</string>
     <string name="section_nitro">Nitro</string>
     <string name="section_privacy">Confidentialité</string>
     <string name="section_servers">Serveurs</string>
+    <string name="section_settings_menu">Menu des paramètres</string>
+    <string name="section_upload_menu">Menu d’envoi</string>
     <string name="section_appearance">Apparence</string>
 </resources>

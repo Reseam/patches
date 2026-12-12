@@ -33,6 +33,14 @@
     <string name="draft_preview_summary">بھیجنے سے پہلے پیغام کا پیش منظر دیکھنے کے لیے بھیجیں بٹن کو دیر تک دبائیں۔</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">لاک شدہ حسب ضرورت ایموجی کو تصویری لنکس کے طور پر بھیجتا ہے۔</string>
+    <string name="allow_region_blocked_video">بلاک شدہ علاقوں میں کیمرا اور اسکرین شیئر کی اجازت دیں</string>
+    <string name="allow_region_blocked_video_summary">Discord مقامی قانون کی پابندی کے لیے کچھ ممالک، جیسے برازیل، کے اکاؤنٹس کے لیے کیمرا اور اسکرین شیئر بند کر دیتا ہے۔ یہ اختیار انہیں ایپ میں دوبارہ آن کرتا ہے۔ اس کا استعمال Discord کی شرائط یا مقامی قانون کی خلاف ورزی ہو سکتا ہے، اور Discord کے سرورز پھر بھی ویڈیو مسترد کر سکتے ہیں۔</string>
+    <string name="add_to_favorites">پسندیدہ میں شامل کریں</string>
+    <string name="remove_from_favorites">پسندیدہ سے ہٹائیں</string>
+    <string name="favorite_any_media">کسی بھی میڈیا کو پسندیدہ بنائیں</string>
+    <string name="favorite_any_media_summary">ہر تصویر اور ویڈیو میں پسندیدہ کا ستارہ شامل کرتا ہے، تاکہ آپ انہیں اپنے پسندیدہ GIFs سے بھیج سکیں۔</string>
+    <string name="full_search_dates">تلاش میں مکمل تاریخیں</string>
+    <string name="full_search_dates_summary">تلاش کے نتائج کی تاریخ اور وقت دکھاتا ہے، یہ نہیں کہ کتنی دیر پہلے بھیجے گئے۔</string>
     <string name="hide_activity_invites">ایکٹیویٹی کے دعوت نامے چھپائیں</string>
     <string name="hide_blocked_messages">بلاک شدہ پیغامات چھپائیں</string>
     <string name="hide_blocked_messages_summary">بلاک کیے گئے اور نظر انداز کیے گئے صارفین کے پیغامات چھپاتا ہے۔</string>
@@ -42,6 +50,14 @@
     <string name="hide_group_chat_promotion">گروپ چیٹ کی پروموشن چھپائیں</string>
     <string name="hide_link_cards">لنک کارڈز چھپائیں</string>
     <string name="hide_link_cards_summary">لنکس کے پیش منظر چھپاتا ہے اور لنکس، اٹیچمنٹس، ایموجی اور اسٹیکرز برقرار رکھتا ہے۔</string>
+    <string name="hide_message_menu_bookmark">«بُک مارک» چھپائیں</string>
+    <string name="hide_message_menu_reminder">«ریمائنڈر بنائیں» چھپائیں</string>
+    <string name="hide_message_menu_create_thread">«تھریڈ بنائیں» چھپائیں</string>
+    <string name="hide_message_menu_forward">«فارورڈ» چھپائیں</string>
+    <string name="hide_message_menu_apps">«ایپس» چھپائیں</string>
+    <string name="hide_message_menu_mark_unread">«نہ پڑھا ہوا نشان زد کریں» چھپائیں</string>
+    <string name="hide_message_menu_copy_link">«پیغام کا لنک کاپی کریں» چھپائیں</string>
+    <string name="hide_message_menu_mention">«ذکر کریں» چھپائیں</string>
     <string name="hide_nitro_buttons">Nitro بٹنز چھپائیں</string>
     <string name="hide_picker_promotions">پکر کی پروموشنز چھپائیں</string>
     <string name="hide_picker_promotions_summary">ایموجی اور اسٹیکر کی تلاش میں Nitro کی پروموشنز چھپاتا ہے۔</string>
@@ -49,10 +65,21 @@
     <string name="hide_reactions">ری ایکشنز چھپائیں</string>
     <string name="hide_reply_previews">جواب کے پیش منظر چھپائیں</string>
     <string name="hide_reply_previews_summary">جوابات کے اوپر حوالہ دیا گیا پیغام چھپاتا ہے۔</string>
+    <string name="hide_settings_menu_family_center">«فیملی سینٹر» چھپائیں</string>
+    <string name="hide_settings_menu_clips">«کلپس» چھپائیں</string>
+    <string name="hide_settings_menu_scan_qr_code">«QR کوڈ اسکین کریں» چھپائیں</string>
+    <string name="hide_settings_menu_support">«سپورٹ» چھپائیں</string>
+    <string name="hide_settings_menu_acknowledgements">«اعترافات» چھپائیں</string>
+    <string name="hide_settings_menu_whats_new">«نیا کیا ہے» چھپائیں</string>
     <string name="hide_shop_entry">شاپ چھپائیں</string>
     <string name="hide_theme_activity_previews">تھیم کے ایکٹیویٹی پیش منظر چھپائیں</string>
     <string name="hide_theme_activity_previews_summary">ظاہری شکل کے پیش منظر میں ایکٹیویٹی کارڈز چھپاتا ہے۔</string>
+    <string name="hide_top_server_emoji">سرور کے سب سے زیادہ استعمال ہونے والے ایموجی چھپائیں</string>
+    <string name="hide_top_server_emoji_summary">سرور کے سب سے زیادہ استعمال ہونے والے ایموجی، ایموجی پکر سے ہٹاتا ہے تاکہ اکثر استعمال شدہ پہلے آئیں۔</string>
     <string name="hide_typing_indicator">ٹائپنگ کا اشارہ چھپائیں</string>
+    <string name="hide_upload_menu_poll">«پول» چھپائیں</string>
+    <string name="hide_upload_menu_thread">«تھریڈ» چھپائیں</string>
+    <string name="hide_upload_menu_apps">«ایپس» چھپائیں</string>
     <string name="hide_typing_indicator_summary">دوسروں کو یہ دیکھنے سے روکتا ہے کہ آپ ٹائپ کر رہے ہیں۔</string>
     <string name="instant_chat_jumps">چیٹ میں فوری جمپ</string>
     <string name="instant_chat_jumps_summary">اسکرول کیے بغیر سیدھا پیغامات پر لے جاتا ہے۔</string>
@@ -68,8 +95,14 @@
     <string name="local_themes_summary">اس فون پر Nitro تھیمز ان لاک کرتا ہے۔</string>
     <string name="mark_all_servers_read">تمام سرورز کو پڑھا ہوا نشان زد کریں</string>
     <string name="mark_all_servers_read_summary">ہر سرور کے مینو میں “تمام سرورز کو پڑھا ہوا نشان زد کریں” شامل کرتا ہے۔</string>
+    <string name="message_translator">مترجم</string>
+    <string name="message_translator_summary">پیغامات کا ترجمہ کون کرے۔ Reseam Translate اور Google Translate وہ متن وصول کرتے ہیں جس کا وہ ترجمہ کرتے ہیں۔ ہر پیغام کی زبان آپ کے فون پر پہچانی جاتی ہے۔</string>
     <string name="moderator_badges">ماڈریٹر بیجز</string>
     <string name="moderator_badges_summary">چیٹ میں مالک، ایڈمنز اور ماڈریٹرز کے ناموں کے ساتھ نشان لگاتا ہے۔</string>
+    <string name="phone_mic_with_bluetooth">بلوٹوتھ کے ساتھ فون کا مائیک</string>
+    <string name="phone_mic_with_bluetooth_summary">کالز میں آواز بلوٹوتھ ہیڈفون پر پوری کوالٹی میں رکھتا ہے اور فون کے مائیکروفون سے ریکارڈ کرتا ہے۔</string>
+    <string name="plain_sticker_links">سادہ اسٹیکر لنکس</string>
+    <string name="plain_sticker_links_summary">اسٹیکرز کو سادہ لنکس کے طور پر بھیجتا ہے جنہیں Discord صرف تصویر کے طور پر دکھاتا ہے۔</string>
     <string name="precise_timestamps">درست ٹائم اسٹیمپس</string>
     <string name="premium_app_icons">پریمیم ایپ آئیکنز</string>
     <string name="premium_app_icons_summary">Nitro ایپ آئیکنز ان لاک کرتا ہے۔</string>
@@ -79,6 +112,31 @@
     <string name="quiet_super_reactions_summary">Super Reaction کی اینیمیشنز کو بار بار چلنے سے روکتا ہے۔</string>
     <string name="replies_without_pings">پنگ کے بغیر جوابات</string>
     <string name="replies_without_pings_summary">جوابات کو مینشن بند کر کے شروع کرتا ہے۔</string>
+    <string name="review_db">ReviewDB جائزے</string>
+    <string name="review_db_summary">پیغام کے مینو میں ReviewDB جائزے شامل کرتا ہے، تاکہ آپ مصنف کے بارے میں جائزے پڑھ اور لکھ سکیں۔ ReviewDB ایک تھرڈ پارٹی سروس ہے: جائزے کھولنے سے صارف کی ID اسے بھیجی جاتی ہے، اور جائزہ لکھنے کے لیے آپ اپنے Discord اکاؤنٹ سے سائن ان کرتے ہیں۔</string>
+    <string name="review_db_menu">ReviewDB جائزے</string>
+    <string name="reviews_of"><xliff:g id="user">%1$s</xliff:g> کے بارے میں جائزے</string>
+    <string name="search_reviews">جائزوں میں تلاش کریں</string>
+    <string name="reviews_loading">جائزے لوڈ ہو رہے ہیں…</string>
+    <string name="no_reviews">ابھی کوئی جائزہ نہیں</string>
+    <plurals name="review_count">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> جائزہ</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> جائزے</item>
+    </plurals>
+    <string name="more_reviews">مزید جائزے دکھائیں</string>
+    <string name="write_review">جائزہ لکھیں</string>
+    <string name="review_hint">آپ کا جائزہ</string>
+    <string name="post_review">پوسٹ کریں</string>
+    <string name="review_cancel">منسوخ کریں</string>
+    <string name="review_close">بند کریں</string>
+    <string name="report_review">رپورٹ کریں</string>
+    <string name="report_review_message">یہ جائزہ ReviewDB کے ماڈریٹرز کو رپورٹ کریں؟</string>
+    <string name="review_reported">جائزہ رپورٹ ہو گیا</string>
+    <string name="delete_review">حذف کریں</string>
+    <string name="review_db_sign_in">ReviewDB میں سائن ان کریں</string>
+    <string name="review_db_sign_in_message">ReviewDB ایک تھرڈ پارٹی سروس ہے۔ سائن ان کرنے سے آپ اس کی Discord ایپ کو اپنا صارف نام اور اوتار دیکھنے کی اجازت دیتے ہیں۔ آپ کے لکھے ہوئے جائزے عوامی ہوتے ہیں۔</string>
+    <string name="review_db_sign_in_action">سائن ان کریں</string>
+    <string name="review_db_failed">ReviewDB: <xliff:g id="reason">%1$s</xliff:g></string>
     <string name="reveal_spoilers">اسپوائلرز دکھائیں</string>
     <string name="server_details">سرور کی تفصیلات</string>
     <string name="server_details_summary">سرور کے اختیارات میں اس کا مالک، بننے کی تاریخ، ممبرز اور بوسٹس دکھاتا ہے۔</string>
@@ -90,12 +148,26 @@
     <string name="static_stickers">ساکن اسٹیکرز</string>
     <string name="sticker_links">اسٹیکر لنکس</string>
     <string name="sticker_links_summary">لاک شدہ اسٹیکرز کو تصویری لنکس کے طور پر بھیجتا ہے۔</string>
+    <string name="translate_messages">پیغامات کا ترجمہ</string>
+    <string name="translate_messages_summary">پیغام کے مینو میں «ترجمہ کریں» اور «اس چیٹ کا ترجمہ کریں» شامل کرتا ہے۔ ترجمے اصل متن کے نیچے آپ کے فون کی زبان میں دکھائی دیتے ہیں۔</string>
+    <string name="translate_message">ترجمہ کریں</string>
+    <string name="show_original">اصل دکھائیں</string>
+    <string name="translate_chat">اس چیٹ کا ترجمہ کریں</string>
+    <string name="stop_translating_chat">اس چیٹ کا ترجمہ بند کریں</string>
+    <string name="translated_from"><xliff:g id="language">%1$s</xliff:g> سے ترجمہ شدہ</string>
+    <string name="translating">ترجمہ ہو رہا ہے…</string>
+    <string name="translation_failed">اس پیغام کا ترجمہ نہیں ہو سکا</string>
+    <string name="translation_unneeded">پہلے سے آپ کی زبان میں</string>
+    <string name="translation_unavailable">اس زبان کا ترجمہ نہیں ہو سکتا</string>
     <string name="section_chat">چیٹ</string>
     <string name="section_developer">ڈویلپر</string>
     <string name="section_layout">لے آؤٹ</string>
     <string name="section_media">میڈیا</string>
+    <string name="section_message_menu">پیغام مینو</string>
     <string name="section_nitro">Nitro</string>
     <string name="section_privacy">رازداری</string>
     <string name="section_servers">سرورز</string>
+    <string name="section_settings_menu">سیٹنگز مینو</string>
+    <string name="section_upload_menu">اپ لوڈ مینو</string>
     <string name="section_appearance">ظاہری شکل</string>
 </resources>

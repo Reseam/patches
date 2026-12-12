@@ -33,6 +33,14 @@
     <string name="draft_preview_summary">Удерживайте кнопку отправки, чтобы посмотреть сообщение перед отправкой.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">Отправляет недоступные пользовательские эмодзи как ссылки на изображения.</string>
+    <string name="allow_region_blocked_video">Разрешить камеру и демонстрацию экрана в заблокированных регионах</string>
+    <string name="allow_region_blocked_video_summary">Discord отключает камеру и демонстрацию экрана для аккаунтов в некоторых странах, например в Бразилии, чтобы соблюдать местные законы. Эта функция снова включает их в приложении. Это может нарушать условия Discord или местные законы, и серверы Discord всё равно могут отклонить видео.</string>
+    <string name="add_to_favorites">Добавить в избранное</string>
+    <string name="remove_from_favorites">Удалить из избранного</string>
+    <string name="favorite_any_media">Любые медиа в избранное</string>
+    <string name="favorite_any_media_summary">Добавляет звёздочку избранного ко всем изображениям и видео, чтобы отправлять их из избранных GIF.</string>
+    <string name="full_search_dates">Полные даты в поиске</string>
+    <string name="full_search_dates_summary">Показывает дату и время результатов поиска вместо того, как давно они отправлены.</string>
     <string name="hide_activity_invites">Скрыть приглашения в активности</string>
     <string name="hide_blocked_messages">Скрыть заблокированные сообщения</string>
     <string name="hide_blocked_messages_summary">Скрывает сообщения заблокированных и игнорируемых пользователей.</string>
@@ -42,6 +50,14 @@
     <string name="hide_group_chat_promotion">Скрыть рекламу в групповых чатах</string>
     <string name="hide_link_cards">Скрыть карточки ссылок</string>
     <string name="hide_link_cards_summary">Скрывает предпросмотр ссылок и оставляет ссылки, вложения, эмодзи и стикеры.</string>
+    <string name="hide_message_menu_bookmark">Скрыть «Закладка»</string>
+    <string name="hide_message_menu_reminder">Скрыть «Создать напоминание»</string>
+    <string name="hide_message_menu_create_thread">Скрыть «Создать ветку»</string>
+    <string name="hide_message_menu_forward">Скрыть «Переслать»</string>
+    <string name="hide_message_menu_apps">Скрыть «Приложения»</string>
+    <string name="hide_message_menu_mark_unread">Скрыть «Отметить как непрочитанное»</string>
+    <string name="hide_message_menu_copy_link">Скрыть «Копировать ссылку на сообщение»</string>
+    <string name="hide_message_menu_mention">Скрыть «Упомянуть»</string>
     <string name="hide_nitro_buttons">Скрыть кнопки Nitro</string>
     <string name="hide_picker_promotions">Скрыть рекламу в выборе эмодзи</string>
     <string name="hide_picker_promotions_summary">Скрывает рекламу Nitro в поиске эмодзи и стикеров.</string>
@@ -49,10 +65,21 @@
     <string name="hide_reactions">Скрыть реакции</string>
     <string name="hide_reply_previews">Скрыть предпросмотр ответов</string>
     <string name="hide_reply_previews_summary">Скрывает цитируемое сообщение над ответами.</string>
+    <string name="hide_settings_menu_family_center">Скрыть «Семейный центр»</string>
+    <string name="hide_settings_menu_clips">Скрыть «Клипы»</string>
+    <string name="hide_settings_menu_scan_qr_code">Скрыть «Сканировать QR-код»</string>
+    <string name="hide_settings_menu_support">Скрыть «Поддержка»</string>
+    <string name="hide_settings_menu_acknowledgements">Скрыть «Благодарности»</string>
+    <string name="hide_settings_menu_whats_new">Скрыть «Что нового»</string>
     <string name="hide_shop_entry">Скрыть магазин</string>
     <string name="hide_theme_activity_previews">Скрыть активности в предпросмотре тем</string>
     <string name="hide_theme_activity_previews_summary">Скрывает карточки активностей в предпросмотре раздела «Внешний вид».</string>
+    <string name="hide_top_server_emoji">Скрыть популярные эмодзи сервера</string>
+    <string name="hide_top_server_emoji_summary">Убирает популярные эмодзи сервера из выбора эмодзи, чтобы первыми шли часто используемые.</string>
     <string name="hide_typing_indicator">Скрыть индикатор набора</string>
+    <string name="hide_upload_menu_poll">Скрыть «Опрос»</string>
+    <string name="hide_upload_menu_thread">Скрыть «Ветка»</string>
+    <string name="hide_upload_menu_apps">Скрыть «Приложения»</string>
     <string name="hide_typing_indicator_summary">Другие не видят, что вы печатаете.</string>
     <string name="instant_chat_jumps">Мгновенные переходы в чате</string>
     <string name="instant_chat_jumps_summary">Переходит к сообщениям без прокрутки.</string>
@@ -68,8 +95,14 @@
     <string name="local_themes_summary">Открывает темы Nitro на этом телефоне.</string>
     <string name="mark_all_servers_read">Отметить все серверы прочитанными</string>
     <string name="mark_all_servers_read_summary">Добавляет «Отметить все серверы прочитанными» в меню каждого сервера.</string>
+    <string name="message_translator">Переводчик</string>
+    <string name="message_translator_summary">Кто переводит сообщения. Reseam Translate и Google Translate получают текст, который переводят. Язык каждого сообщения определяется на телефоне.</string>
     <string name="moderator_badges">Значки модераторов</string>
     <string name="moderator_badges_summary">Отмечает владельца, администраторов и модераторов рядом с их именами в чате.</string>
+    <string name="phone_mic_with_bluetooth">Микрофон телефона с Bluetooth</string>
+    <string name="phone_mic_with_bluetooth_summary">Во время звонков оставляет звук в Bluetooth-наушниках в полном качестве и записывает через микрофон телефона.</string>
+    <string name="plain_sticker_links">Простые ссылки на стикеры</string>
+    <string name="plain_sticker_links_summary">Отправляет стикеры простыми ссылками, которые Discord показывает только как изображение.</string>
     <string name="precise_timestamps">Точное время</string>
     <string name="premium_app_icons">Премиум-значки приложения</string>
     <string name="premium_app_icons_summary">Открывает значки приложения Nitro.</string>
@@ -79,6 +112,33 @@
     <string name="quiet_super_reactions_summary">Не даёт анимации суперреакций повторяться.</string>
     <string name="replies_without_pings">Ответы без пинга</string>
     <string name="replies_without_pings_summary">Ответы начинаются с отключённым упоминанием.</string>
+    <string name="review_db">Отзывы ReviewDB</string>
+    <string name="review_db_summary">Добавляет отзывы ReviewDB в меню сообщения, чтобы читать и писать отзывы об авторе. ReviewDB — сторонний сервис: при открытии отзывов ему отправляется ID пользователя, а чтобы написать отзыв, нужно войти через аккаунт Discord.</string>
+    <string name="review_db_menu">Отзывы ReviewDB</string>
+    <string name="reviews_of">Отзывы о пользователе <xliff:g id="user">%1$s</xliff:g></string>
+    <string name="search_reviews">Поиск по отзывам</string>
+    <string name="reviews_loading">Загрузка отзывов…</string>
+    <string name="no_reviews">Отзывов пока нет</string>
+    <plurals name="review_count">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> отзыв</item>
+        <item quantity="few"><xliff:g id="count">%1$d</xliff:g> отзыва</item>
+        <item quantity="many"><xliff:g id="count">%1$d</xliff:g> отзывов</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> отзыва</item>
+    </plurals>
+    <string name="more_reviews">Показать ещё отзывы</string>
+    <string name="write_review">Написать отзыв</string>
+    <string name="review_hint">Ваш отзыв</string>
+    <string name="post_review">Опубликовать</string>
+    <string name="review_cancel">Отмена</string>
+    <string name="review_close">Закрыть</string>
+    <string name="report_review">Пожаловаться</string>
+    <string name="report_review_message">Пожаловаться на этот отзыв модераторам ReviewDB?</string>
+    <string name="review_reported">Жалоба отправлена</string>
+    <string name="delete_review">Удалить</string>
+    <string name="review_db_sign_in">Вход в ReviewDB</string>
+    <string name="review_db_sign_in_message">ReviewDB — сторонний сервис. Входя, вы разрешаете его приложению Discord видеть ваше имя пользователя и аватар. Ваши отзывы видны всем.</string>
+    <string name="review_db_sign_in_action">Войти</string>
+    <string name="review_db_failed">ReviewDB: <xliff:g id="reason">%1$s</xliff:g></string>
     <string name="reveal_spoilers">Показывать спойлеры</string>
     <string name="server_details">Сведения о сервере</string>
     <string name="server_details_summary">Показывает владельца, дату создания, участников и бусты сервера в его параметрах.</string>
@@ -90,12 +150,26 @@
     <string name="static_stickers">Статичные стикеры</string>
     <string name="sticker_links">Ссылки на стикеры</string>
     <string name="sticker_links_summary">Отправляет недоступные стикеры как ссылки на изображения.</string>
+    <string name="translate_messages">Перевод сообщений</string>
+    <string name="translate_messages_summary">Добавляет «Перевести» и «Переводить этот чат» в меню сообщения. Перевод появляется под исходным текстом, на языке телефона.</string>
+    <string name="translate_message">Перевести</string>
+    <string name="show_original">Показать оригинал</string>
+    <string name="translate_chat">Переводить этот чат</string>
+    <string name="stop_translating_chat">Не переводить этот чат</string>
+    <string name="translated_from">Язык оригинала: <xliff:g id="language">%1$s</xliff:g></string>
+    <string name="translating">Перевод…</string>
+    <string name="translation_failed">Не удалось перевести сообщение</string>
+    <string name="translation_unneeded">Уже на вашем языке</string>
+    <string name="translation_unavailable">Этот язык нельзя перевести</string>
     <string name="section_chat">Чат</string>
     <string name="section_developer">Для разработчиков</string>
     <string name="section_layout">Интерфейс</string>
     <string name="section_media">Медиа</string>
+    <string name="section_message_menu">Меню сообщения</string>
     <string name="section_nitro">Nitro</string>
     <string name="section_privacy">Конфиденциальность</string>
     <string name="section_servers">Серверы</string>
+    <string name="section_settings_menu">Меню настроек</string>
+    <string name="section_upload_menu">Меню загрузки</string>
     <string name="section_appearance">Внешний вид</string>
 </resources>

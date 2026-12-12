@@ -33,6 +33,14 @@
     <string name="draft_preview_summary">Nhấn giữ nút gửi để xem trước tin nhắn trước khi gửi.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">Gửi biểu tượng cảm xúc tùy chỉnh bị khóa dưới dạng đường liên kết hình ảnh.</string>
+    <string name="allow_region_blocked_video">Cho phép camera và chia sẻ màn hình ở khu vực bị chặn</string>
+    <string name="allow_region_blocked_video_summary">Discord tắt camera và chia sẻ màn hình cho tài khoản ở một số quốc gia, như Brazil, để tuân thủ luật địa phương. Tùy chọn này bật lại chúng trong ứng dụng. Việc sử dụng có thể vi phạm điều khoản của Discord hoặc luật địa phương, và máy chủ Discord vẫn có thể từ chối video.</string>
+    <string name="add_to_favorites">Thêm vào mục yêu thích</string>
+    <string name="remove_from_favorites">Xóa khỏi mục yêu thích</string>
+    <string name="favorite_any_media">Yêu thích mọi nội dung đa phương tiện</string>
+    <string name="favorite_any_media_summary">Thêm ngôi sao yêu thích vào mọi hình ảnh và video để bạn gửi chúng từ GIF yêu thích.</string>
+    <string name="full_search_dates">Ngày đầy đủ trong tìm kiếm</string>
+    <string name="full_search_dates_summary">Hiện ngày giờ của kết quả tìm kiếm thay vì đã gửi bao lâu trước.</string>
     <string name="hide_activity_invites">Ẩn lời mời hoạt động</string>
     <string name="hide_blocked_messages">Ẩn tin nhắn bị chặn</string>
     <string name="hide_blocked_messages_summary">Ẩn tin nhắn từ người dùng bị chặn và bị bỏ qua.</string>
@@ -42,6 +50,14 @@
     <string name="hide_group_chat_promotion">Ẩn quảng bá trong nhóm chat</string>
     <string name="hide_link_cards">Ẩn thẻ đường liên kết</string>
     <string name="hide_link_cards_summary">Ẩn bản xem trước đường liên kết, vẫn giữ đường liên kết, tệp đính kèm, biểu tượng cảm xúc và nhãn dán.</string>
+    <string name="hide_message_menu_bookmark">Ẩn Đánh dấu trang</string>
+    <string name="hide_message_menu_reminder">Ẩn Tạo lời nhắc</string>
+    <string name="hide_message_menu_create_thread">Ẩn Tạo chủ đề</string>
+    <string name="hide_message_menu_forward">Ẩn Chuyển tiếp</string>
+    <string name="hide_message_menu_apps">Ẩn Ứng dụng</string>
+    <string name="hide_message_menu_mark_unread">Ẩn Đánh dấu chưa đọc</string>
+    <string name="hide_message_menu_copy_link">Ẩn Sao chép liên kết tin nhắn</string>
+    <string name="hide_message_menu_mention">Ẩn Nhắc đến</string>
     <string name="hide_nitro_buttons">Ẩn nút Nitro</string>
     <string name="hide_picker_promotions">Ẩn quảng bá trong bộ chọn</string>
     <string name="hide_picker_promotions_summary">Ẩn quảng bá Nitro khi tìm biểu tượng cảm xúc và nhãn dán.</string>
@@ -49,10 +65,21 @@
     <string name="hide_reactions">Ẩn biểu cảm</string>
     <string name="hide_reply_previews">Ẩn bản xem trước câu trả lời</string>
     <string name="hide_reply_previews_summary">Ẩn tin nhắn được trích dẫn phía trên câu trả lời.</string>
+    <string name="hide_settings_menu_family_center">Ẩn Trung tâm gia đình</string>
+    <string name="hide_settings_menu_clips">Ẩn Clip</string>
+    <string name="hide_settings_menu_scan_qr_code">Ẩn Quét mã QR</string>
+    <string name="hide_settings_menu_support">Ẩn Hỗ trợ</string>
+    <string name="hide_settings_menu_acknowledgements">Ẩn Lời cảm ơn</string>
+    <string name="hide_settings_menu_whats_new">Ẩn Có gì mới</string>
     <string name="hide_shop_entry">Ẩn cửa hàng</string>
     <string name="hide_theme_activity_previews">Ẩn bản xem trước hoạt động của giao diện</string>
     <string name="hide_theme_activity_previews_summary">Ẩn thẻ hoạt động trong bản xem trước Giao diện.</string>
+    <string name="hide_top_server_emoji">Ẩn emoji dùng nhiều nhất của máy chủ</string>
+    <string name="hide_top_server_emoji_summary">Bỏ emoji dùng nhiều nhất của máy chủ khỏi bảng chọn emoji, để Thường dùng hiện trước.</string>
     <string name="hide_typing_indicator">Ẩn trạng thái đang nhập</string>
+    <string name="hide_upload_menu_poll">Ẩn Khảo sát</string>
+    <string name="hide_upload_menu_thread">Ẩn Chủ đề</string>
+    <string name="hide_upload_menu_apps">Ẩn Ứng dụng</string>
     <string name="hide_typing_indicator_summary">Ngăn người khác thấy bạn đang nhập.</string>
     <string name="instant_chat_jumps">Chuyển nhanh trong cuộc trò chuyện</string>
     <string name="instant_chat_jumps_summary">Chuyển thẳng đến tin nhắn mà không cuộn qua.</string>
@@ -68,8 +95,14 @@
     <string name="local_themes_summary">Mở khóa giao diện Nitro trên điện thoại này.</string>
     <string name="mark_all_servers_read">Đánh dấu tất cả máy chủ là đã đọc</string>
     <string name="mark_all_servers_read_summary">Thêm Đánh dấu tất cả máy chủ là đã đọc vào trình đơn của mọi máy chủ.</string>
+    <string name="message_translator">Trình dịch</string>
+    <string name="message_translator_summary">Dịch vụ dịch tin nhắn. Reseam Translate và Google Translate nhận văn bản mà chúng dịch. Ngôn ngữ của mỗi tin nhắn được phát hiện trên điện thoại của bạn.</string>
     <string name="moderator_badges">Huy hiệu người kiểm duyệt</string>
     <string name="moderator_badges_summary">Đánh dấu chủ sở hữu, quản trị viên và người kiểm duyệt bên cạnh tên của họ trong cuộc trò chuyện.</string>
+    <string name="phone_mic_with_bluetooth">Micrô điện thoại với Bluetooth</string>
+    <string name="phone_mic_with_bluetooth_summary">Trong cuộc gọi, giữ âm thanh trên tai nghe Bluetooth với chất lượng đầy đủ và thu âm bằng micrô của điện thoại.</string>
+    <string name="plain_sticker_links">Liên kết nhãn dán đơn giản</string>
+    <string name="plain_sticker_links_summary">Gửi nhãn dán dưới dạng liên kết trần, Discord chỉ hiện chúng như hình ảnh.</string>
     <string name="precise_timestamps">Dấu thời gian chính xác</string>
     <string name="premium_app_icons">Biểu tượng ứng dụng Premium</string>
     <string name="premium_app_icons_summary">Mở khóa biểu tượng ứng dụng Nitro.</string>
@@ -79,6 +112,30 @@
     <string name="quiet_super_reactions_summary">Ngăn ảnh động Super Reaction phát lặp lại.</string>
     <string name="replies_without_pings">Trả lời không nhắc tên</string>
     <string name="replies_without_pings_summary">Bắt đầu trả lời với chế độ nhắc tên đã tắt.</string>
+    <string name="review_db">Đánh giá ReviewDB</string>
+    <string name="review_db_summary">Thêm đánh giá ReviewDB vào menu tin nhắn để đọc và viết đánh giá về tác giả. ReviewDB là dịch vụ của bên thứ ba: mở đánh giá sẽ gửi ID người dùng đến dịch vụ đó, và viết đánh giá sẽ đăng nhập bằng tài khoản Discord của bạn.</string>
+    <string name="review_db_menu">Đánh giá ReviewDB</string>
+    <string name="reviews_of">Đánh giá về <xliff:g id="user">%1$s</xliff:g></string>
+    <string name="search_reviews">Tìm trong đánh giá</string>
+    <string name="reviews_loading">Đang tải đánh giá…</string>
+    <string name="no_reviews">Chưa có đánh giá nào</string>
+    <plurals name="review_count">
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> đánh giá</item>
+    </plurals>
+    <string name="more_reviews">Hiện thêm đánh giá</string>
+    <string name="write_review">Viết đánh giá</string>
+    <string name="review_hint">Đánh giá của bạn</string>
+    <string name="post_review">Đăng</string>
+    <string name="review_cancel">Hủy</string>
+    <string name="review_close">Đóng</string>
+    <string name="report_review">Báo cáo</string>
+    <string name="report_review_message">Báo cáo đánh giá này cho người kiểm duyệt của ReviewDB?</string>
+    <string name="review_reported">Đã báo cáo đánh giá</string>
+    <string name="delete_review">Xóa</string>
+    <string name="review_db_sign_in">Đăng nhập ReviewDB</string>
+    <string name="review_db_sign_in_message">ReviewDB là dịch vụ của bên thứ ba. Khi đăng nhập, bạn cho phép ứng dụng Discord của dịch vụ này xem tên người dùng và ảnh đại diện của bạn. Các đánh giá bạn viết là công khai.</string>
+    <string name="review_db_sign_in_action">Đăng nhập</string>
+    <string name="review_db_failed">ReviewDB: <xliff:g id="reason">%1$s</xliff:g></string>
     <string name="reveal_spoilers">Hiện nội dung tiết lộ</string>
     <string name="server_details">Chi tiết máy chủ</string>
     <string name="server_details_summary">Hiển thị chủ sở hữu, ngày tạo, thành viên và lượt nâng cấp của máy chủ trong phần tùy chọn.</string>
@@ -90,12 +147,26 @@
     <string name="static_stickers">Nhãn dán tĩnh</string>
     <string name="sticker_links">Đường liên kết nhãn dán</string>
     <string name="sticker_links_summary">Gửi nhãn dán bị khóa dưới dạng đường liên kết hình ảnh.</string>
+    <string name="translate_messages">Dịch tin nhắn</string>
+    <string name="translate_messages_summary">Thêm \"Dịch\" và \"Dịch cuộc trò chuyện này\" vào menu tin nhắn. Bản dịch hiện bên dưới văn bản gốc, bằng ngôn ngữ điện thoại của bạn.</string>
+    <string name="translate_message">Dịch</string>
+    <string name="show_original">Xem bản gốc</string>
+    <string name="translate_chat">Dịch cuộc trò chuyện này</string>
+    <string name="stop_translating_chat">Ngừng dịch cuộc trò chuyện này</string>
+    <string name="translated_from">Đã dịch từ <xliff:g id="language">%1$s</xliff:g></string>
+    <string name="translating">Đang dịch…</string>
+    <string name="translation_failed">Không thể dịch tin nhắn này</string>
+    <string name="translation_unneeded">Đã ở ngôn ngữ của bạn</string>
+    <string name="translation_unavailable">Không thể dịch ngôn ngữ này</string>
     <string name="section_chat">Chat</string>
     <string name="section_developer">Nhà phát triển</string>
     <string name="section_layout">Bố cục</string>
     <string name="section_media">Nội dung nghe nhìn</string>
+    <string name="section_message_menu">Menu tin nhắn</string>
     <string name="section_nitro">Nitro</string>
     <string name="section_privacy">Quyền riêng tư</string>
     <string name="section_servers">Máy chủ</string>
+    <string name="section_settings_menu">Menu cài đặt</string>
+    <string name="section_upload_menu">Menu tải lên</string>
     <string name="section_appearance">Giao diện</string>
 </resources>

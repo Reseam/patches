@@ -33,6 +33,14 @@
     <string name="draft_preview_summary">长按发送按钮，可在发送前预览消息。</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">将锁定的自定义表情作为图片链接发送。</string>
+    <string name="allow_region_blocked_video">在受限地区允许摄像头和屏幕共享</string>
+    <string name="allow_region_blocked_video_summary">为遵守当地法律，Discord 会为部分国家（例如巴西）的账号关闭摄像头和屏幕共享。此选项会在应用中重新开启它们。使用此功能可能违反 Discord 条款或当地法律，Discord 的服务器仍可能拒绝视频。</string>
+    <string name="add_to_favorites">添加到收藏</string>
+    <string name="remove_from_favorites">从收藏中移除</string>
+    <string name="favorite_any_media">收藏任意媒体</string>
+    <string name="favorite_any_media_summary">为每张图片和每个视频添加收藏星标，方便你从收藏的 GIF 中发送。</string>
+    <string name="full_search_dates">搜索中显示完整日期</string>
+    <string name="full_search_dates_summary">在搜索结果中显示日期和时间，而不是发送了多久。</string>
     <string name="hide_activity_invites">隐藏活动邀请</string>
     <string name="hide_blocked_messages">隐藏已屏蔽的消息</string>
     <string name="hide_blocked_messages_summary">隐藏已屏蔽和已忽略用户的消息。</string>
@@ -42,6 +50,14 @@
     <string name="hide_group_chat_promotion">隐藏群聊推广</string>
     <string name="hide_link_cards">隐藏链接卡片</string>
     <string name="hide_link_cards_summary">隐藏链接预览，保留链接、附件、表情和贴纸。</string>
+    <string name="hide_message_menu_bookmark">隐藏“书签”</string>
+    <string name="hide_message_menu_reminder">隐藏“创建提醒”</string>
+    <string name="hide_message_menu_create_thread">隐藏“创建子区”</string>
+    <string name="hide_message_menu_forward">隐藏“转发”</string>
+    <string name="hide_message_menu_apps">隐藏“应用”</string>
+    <string name="hide_message_menu_mark_unread">隐藏“标记为未读”</string>
+    <string name="hide_message_menu_copy_link">隐藏“复制消息链接”</string>
+    <string name="hide_message_menu_mention">隐藏“提及”</string>
     <string name="hide_nitro_buttons">隐藏 Nitro 按钮</string>
     <string name="hide_picker_promotions">隐藏选择器推广</string>
     <string name="hide_picker_promotions_summary">隐藏表情和贴纸搜索中的 Nitro 推广。</string>
@@ -49,10 +65,21 @@
     <string name="hide_reactions">隐藏回应</string>
     <string name="hide_reply_previews">隐藏回复预览</string>
     <string name="hide_reply_previews_summary">隐藏回复上方引用的消息。</string>
+    <string name="hide_settings_menu_family_center">隐藏“家庭中心”</string>
+    <string name="hide_settings_menu_clips">隐藏“剪辑”</string>
+    <string name="hide_settings_menu_scan_qr_code">隐藏“扫描二维码”</string>
+    <string name="hide_settings_menu_support">隐藏“支持”</string>
+    <string name="hide_settings_menu_acknowledgements">隐藏“致谢”</string>
+    <string name="hide_settings_menu_whats_new">隐藏“新功能”</string>
     <string name="hide_shop_entry">隐藏商店</string>
     <string name="hide_theme_activity_previews">隐藏主题中的活动预览</string>
     <string name="hide_theme_activity_previews_summary">隐藏外观预览中的活动卡片。</string>
+    <string name="hide_top_server_emoji">隐藏服务器常用表情</string>
+    <string name="hide_top_server_emoji_summary">从表情选择器中移除服务器常用表情，让“最近常用”排在最前。</string>
     <string name="hide_typing_indicator">隐藏正在输入提示</string>
+    <string name="hide_upload_menu_poll">隐藏“投票”</string>
+    <string name="hide_upload_menu_thread">隐藏“子区”</string>
+    <string name="hide_upload_menu_apps">隐藏“应用”</string>
     <string name="hide_typing_indicator_summary">不让他人看到你正在输入。</string>
     <string name="instant_chat_jumps">即时跳转聊天</string>
     <string name="instant_chat_jumps_summary">直接跳到消息位置，不经过滚动。</string>
@@ -68,8 +95,14 @@
     <string name="local_themes_summary">在这部手机上解锁 Nitro 主题。</string>
     <string name="mark_all_servers_read">将所有服务器标为已读</string>
     <string name="mark_all_servers_read_summary">在每个服务器的菜单中添加“将所有服务器标为已读”。</string>
+    <string name="message_translator">翻译服务</string>
+    <string name="message_translator_summary">由谁翻译消息。Reseam Translate 和 Google Translate 会收到它们翻译的文本。每条消息的语言在你的手机上识别。</string>
     <string name="moderator_badges">管理员徽章</string>
     <string name="moderator_badges_summary">在聊天中，于所有者、管理员和版主的名字旁加上标记。</string>
+    <string name="phone_mic_with_bluetooth">蓝牙时使用手机麦克风</string>
+    <string name="phone_mic_with_bluetooth_summary">通话时，蓝牙耳机保持完整音质，并用手机麦克风录音。</string>
+    <string name="plain_sticker_links">简单贴纸链接</string>
+    <string name="plain_sticker_links_summary">将贴纸作为纯链接发送，Discord 只显示其图片。</string>
     <string name="precise_timestamps">精确时间戳</string>
     <string name="premium_app_icons">高级应用图标</string>
     <string name="premium_app_icons_summary">解锁 Nitro 应用图标。</string>
@@ -79,6 +112,30 @@
     <string name="quiet_super_reactions_summary">让超级回应动画不再循环播放。</string>
     <string name="replies_without_pings">不提醒的回复</string>
     <string name="replies_without_pings_summary">开始回复时默认关闭提及。</string>
+    <string name="review_db">ReviewDB 评价</string>
+    <string name="review_db_summary">在消息菜单中添加 ReviewDB 评价，用于阅读和撰写关于作者的评价。ReviewDB 是第三方服务：打开评价会向其发送该用户的 ID，撰写评价需要用你的 Discord 账号登录。</string>
+    <string name="review_db_menu">ReviewDB 评价</string>
+    <string name="reviews_of"><xliff:g id="user">%1$s</xliff:g> 的评价</string>
+    <string name="search_reviews">搜索评价</string>
+    <string name="reviews_loading">正在加载评价…</string>
+    <string name="no_reviews">暂无评价</string>
+    <plurals name="review_count">
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> 条评价</item>
+    </plurals>
+    <string name="more_reviews">显示更多评价</string>
+    <string name="write_review">撰写评价</string>
+    <string name="review_hint">你的评价</string>
+    <string name="post_review">发布</string>
+    <string name="review_cancel">取消</string>
+    <string name="review_close">关闭</string>
+    <string name="report_review">举报</string>
+    <string name="report_review_message">要向 ReviewDB 管理员举报这条评价吗？</string>
+    <string name="review_reported">已举报评价</string>
+    <string name="delete_review">删除</string>
+    <string name="review_db_sign_in">登录 ReviewDB</string>
+    <string name="review_db_sign_in_message">ReviewDB 是第三方服务。登录即表示允许其 Discord 应用查看你的用户名和头像。你撰写的评价是公开的。</string>
+    <string name="review_db_sign_in_action">登录</string>
+    <string name="review_db_failed">ReviewDB：<xliff:g id="reason">%1$s</xliff:g></string>
     <string name="reveal_spoilers">显示剧透内容</string>
     <string name="server_details">服务器详情</string>
     <string name="server_details_summary">在服务器选项中显示其所有者、创建日期、成员数和助力数。</string>
@@ -90,12 +147,26 @@
     <string name="static_stickers">静态贴纸</string>
     <string name="sticker_links">贴纸链接</string>
     <string name="sticker_links_summary">将锁定的贴纸作为图片链接发送。</string>
+    <string name="translate_messages">翻译消息</string>
+    <string name="translate_messages_summary">在消息菜单中添加“翻译”和“翻译此聊天”。译文会以手机语言显示在原文下方。</string>
+    <string name="translate_message">翻译</string>
+    <string name="show_original">显示原文</string>
+    <string name="translate_chat">翻译此聊天</string>
+    <string name="stop_translating_chat">停止翻译此聊天</string>
+    <string name="translated_from">译自<xliff:g id="language">%1$s</xliff:g></string>
+    <string name="translating">正在翻译…</string>
+    <string name="translation_failed">无法翻译此消息</string>
+    <string name="translation_unneeded">已是你的语言</string>
+    <string name="translation_unavailable">无法翻译此语言</string>
     <string name="section_chat">聊天</string>
     <string name="section_developer">开发者</string>
     <string name="section_layout">布局</string>
     <string name="section_media">媒体</string>
+    <string name="section_message_menu">消息菜单</string>
     <string name="section_nitro">Nitro</string>
     <string name="section_privacy">隐私</string>
     <string name="section_servers">服务器</string>
+    <string name="section_settings_menu">设置菜单</string>
+    <string name="section_upload_menu">上传菜单</string>
     <string name="section_appearance">外观</string>
 </resources>

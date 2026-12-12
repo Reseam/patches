@@ -33,6 +33,14 @@
     <string name="draft_preview_summary">اضغط مع الاستمرار على زر الإرسال لمعاينة رسالتك قبل إرسالها.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">يرسل الرموز التعبيرية المخصصة المقفلة كروابط صور.</string>
+    <string name="allow_region_blocked_video">السماح بالكاميرا ومشاركة الشاشة في المناطق المحظورة</string>
+    <string name="allow_region_blocked_video_summary">يوقف Discord الكاميرا ومشاركة الشاشة للحسابات في بعض الدول، مثل البرازيل، التزامًا بالقانون المحلي. يعيد هذا الخيار تشغيلهما في التطبيق. قد يخالف استخدامه شروط Discord أو القانون المحلي، وقد ترفض خوادم Discord الفيديو مع ذلك.</string>
+    <string name="add_to_favorites">إضافة إلى المفضلة</string>
+    <string name="remove_from_favorites">إزالة من المفضلة</string>
+    <string name="favorite_any_media">تفضيل أي وسائط</string>
+    <string name="favorite_any_media_summary">يضيف نجمة المفضلة إلى كل صورة وفيديو، لتتمكن من إرسالها من صور GIF المفضلة.</string>
+    <string name="full_search_dates">تواريخ كاملة في البحث</string>
+    <string name="full_search_dates_summary">يعرض تاريخ نتائج البحث ووقتها بدلًا من المدة منذ إرسالها.</string>
     <string name="hide_activity_invites">إخفاء دعوات الأنشطة</string>
     <string name="hide_blocked_messages">إخفاء الرسائل المحظورة</string>
     <string name="hide_blocked_messages_summary">يُخفي رسائل المستخدمين المحظورين والمتجاهَلين.</string>
@@ -42,6 +50,14 @@
     <string name="hide_group_chat_promotion">إخفاء الترويج في الدردشات الجماعية</string>
     <string name="hide_link_cards">إخفاء بطاقات الروابط</string>
     <string name="hide_link_cards_summary">يُخفي معاينات الروابط ويُبقي الروابط والمرفقات والرموز التعبيرية والملصقات.</string>
+    <string name="hide_message_menu_bookmark">إخفاء «إشارة مرجعية»</string>
+    <string name="hide_message_menu_reminder">إخفاء «إنشاء تذكير»</string>
+    <string name="hide_message_menu_create_thread">إخفاء «إنشاء سلسلة»</string>
+    <string name="hide_message_menu_forward">إخفاء «إعادة توجيه»</string>
+    <string name="hide_message_menu_apps">إخفاء «التطبيقات»</string>
+    <string name="hide_message_menu_mark_unread">إخفاء «تعليم كغير مقروءة»</string>
+    <string name="hide_message_menu_copy_link">إخفاء «نسخ رابط الرسالة»</string>
+    <string name="hide_message_menu_mention">إخفاء «إشارة»</string>
     <string name="hide_nitro_buttons">إخفاء أزرار Nitro</string>
     <string name="hide_picker_promotions">إخفاء الترويج في منتقي الرموز</string>
     <string name="hide_picker_promotions_summary">يُخفي ترويج Nitro في البحث عن الرموز التعبيرية والملصقات.</string>
@@ -49,10 +65,21 @@
     <string name="hide_reactions">إخفاء التفاعلات</string>
     <string name="hide_reply_previews">إخفاء معاينات الردود</string>
     <string name="hide_reply_previews_summary">يُخفي الرسالة المقتبسة فوق الردود.</string>
+    <string name="hide_settings_menu_family_center">إخفاء «مركز العائلة»</string>
+    <string name="hide_settings_menu_clips">إخفاء «المقاطع»</string>
+    <string name="hide_settings_menu_scan_qr_code">إخفاء «مسح رمز QR»</string>
+    <string name="hide_settings_menu_support">إخفاء «الدعم»</string>
+    <string name="hide_settings_menu_acknowledgements">إخفاء «شكر وتقدير»</string>
+    <string name="hide_settings_menu_whats_new">إخفاء «ما الجديد»</string>
     <string name="hide_shop_entry">إخفاء المتجر</string>
     <string name="hide_theme_activity_previews">إخفاء معاينات الأنشطة في المظاهر</string>
     <string name="hide_theme_activity_previews_summary">يُخفي بطاقات الأنشطة في معاينة «المظهر».</string>
+    <string name="hide_top_server_emoji">إخفاء أكثر رموز الخادم استخدامًا</string>
+    <string name="hide_top_server_emoji_summary">يزيل أكثر رموز الخادم استخدامًا من منتقي الرموز، ليأتي «الأكثر استخدامًا» أولًا.</string>
     <string name="hide_typing_indicator">إخفاء مؤشر الكتابة</string>
+    <string name="hide_upload_menu_poll">إخفاء «استطلاع»</string>
+    <string name="hide_upload_menu_thread">إخفاء «سلسلة»</string>
+    <string name="hide_upload_menu_apps">إخفاء «التطبيقات»</string>
     <string name="hide_typing_indicator_summary">يمنع الآخرين من رؤية أنك تكتب.</string>
     <string name="instant_chat_jumps">الانتقال الفوري في الدردشة</string>
     <string name="instant_chat_jumps_summary">ينتقل إلى الرسائل دون التمرير إليها.</string>
@@ -68,8 +95,14 @@
     <string name="local_themes_summary">يفتح مظاهر Nitro على هذا الهاتف.</string>
     <string name="mark_all_servers_read">تعليم كل الخوادم كمقروءة</string>
     <string name="mark_all_servers_read_summary">يضيف «تعليم كل الخوادم كمقروءة» إلى قائمة كل خادم.</string>
+    <string name="message_translator">المترجم</string>
+    <string name="message_translator_summary">من يترجم الرسائل. يتلقى Reseam Translate وGoogle Translate النص الذي يترجمانه. تُكتشف لغة كل رسالة على هاتفك.</string>
     <string name="moderator_badges">شارات المشرفين</string>
     <string name="moderator_badges_summary">يميّز المالك والمسؤولين والمشرفين بجانب أسمائهم في الدردشة.</string>
+    <string name="phone_mic_with_bluetooth">ميكروفون الهاتف مع البلوتوث</string>
+    <string name="phone_mic_with_bluetooth_summary">في المكالمات، يُبقي الصوت على سماعات البلوتوث بجودة كاملة ويسجّل بميكروفون الهاتف.</string>
+    <string name="plain_sticker_links">روابط ملصقات بسيطة</string>
+    <string name="plain_sticker_links_summary">يرسل الملصقات روابطَ مجردة يعرضها Discord صورةً فقط.</string>
     <string name="precise_timestamps">طوابع زمنية دقيقة</string>
     <string name="premium_app_icons">أيقونات التطبيق المميزة</string>
     <string name="premium_app_icons_summary">يفتح أيقونات التطبيق الخاصة بـ Nitro.</string>
@@ -79,6 +112,35 @@
     <string name="quiet_super_reactions_summary">يمنع تكرار حركة التفاعلات الفائقة.</string>
     <string name="replies_without_pings">ردود بلا إشارة</string>
     <string name="replies_without_pings_summary">يبدأ الردود مع إيقاف الإشارة.</string>
+    <string name="review_db">مراجعات ReviewDB</string>
+    <string name="review_db_summary">يضيف مراجعات ReviewDB إلى قائمة الرسالة لقراءة المراجعات عن الكاتب وكتابتها. ReviewDB خدمة تابعة لجهة خارجية: فتح المراجعات يرسل إليها معرّف المستخدم، وكتابة مراجعة تسجّل دخولك بحساب Discord.</string>
+    <string name="review_db_menu">مراجعات ReviewDB</string>
+    <string name="reviews_of">مراجعات <xliff:g id="user">%1$s</xliff:g></string>
+    <string name="search_reviews">البحث في المراجعات</string>
+    <string name="reviews_loading">جارٍ تحميل المراجعات…</string>
+    <string name="no_reviews">لا توجد مراجعات بعد</string>
+    <plurals name="review_count">
+        <item quantity="zero"><xliff:g id="count">%1$d</xliff:g> مراجعة</item>
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> مراجعة</item>
+        <item quantity="two"><xliff:g id="count">%1$d</xliff:g> مراجعتان</item>
+        <item quantity="few"><xliff:g id="count">%1$d</xliff:g> مراجعات</item>
+        <item quantity="many"><xliff:g id="count">%1$d</xliff:g> مراجعة</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> مراجعة</item>
+    </plurals>
+    <string name="more_reviews">عرض مزيد من المراجعات</string>
+    <string name="write_review">كتابة مراجعة</string>
+    <string name="review_hint">مراجعتك</string>
+    <string name="post_review">نشر</string>
+    <string name="review_cancel">إلغاء</string>
+    <string name="review_close">إغلاق</string>
+    <string name="report_review">إبلاغ</string>
+    <string name="report_review_message">هل تريد الإبلاغ عن هذه المراجعة لمشرفي ReviewDB؟</string>
+    <string name="review_reported">تم الإبلاغ عن المراجعة</string>
+    <string name="delete_review">حذف</string>
+    <string name="review_db_sign_in">تسجيل الدخول إلى ReviewDB</string>
+    <string name="review_db_sign_in_message">ReviewDB خدمة تابعة لجهة خارجية. بتسجيل الدخول تسمح لتطبيقها على Discord برؤية اسم المستخدم والصورة الرمزية. المراجعات التي تكتبها عامة.</string>
+    <string name="review_db_sign_in_action">تسجيل الدخول</string>
+    <string name="review_db_failed">ReviewDB: <xliff:g id="reason">%1$s</xliff:g></string>
     <string name="reveal_spoilers">كشف محتوى الحرق</string>
     <string name="server_details">تفاصيل الخادم</string>
     <string name="server_details_summary">يعرض مالك الخادم وتاريخ إنشائه وأعضاءه وتعزيزاته في خياراته.</string>
@@ -90,12 +152,26 @@
     <string name="static_stickers">ملصقات ثابتة</string>
     <string name="sticker_links">روابط الملصقات</string>
     <string name="sticker_links_summary">يرسل الملصقات المقفلة كروابط صور.</string>
+    <string name="translate_messages">ترجمة الرسائل</string>
+    <string name="translate_messages_summary">يضيف «ترجمة» و«ترجمة هذه المحادثة» إلى قائمة الرسالة. تظهر الترجمات أسفل النص الأصلي بلغة هاتفك.</string>
+    <string name="translate_message">ترجمة</string>
+    <string name="show_original">عرض الأصل</string>
+    <string name="translate_chat">ترجمة هذه المحادثة</string>
+    <string name="stop_translating_chat">إيقاف ترجمة هذه المحادثة</string>
+    <string name="translated_from">مترجمة من <xliff:g id="language">%1$s</xliff:g></string>
+    <string name="translating">جارٍ الترجمة…</string>
+    <string name="translation_failed">تعذّرت ترجمة هذه الرسالة</string>
+    <string name="translation_unneeded">بلغتك بالفعل</string>
+    <string name="translation_unavailable">لا يمكن ترجمة هذه اللغة</string>
     <string name="section_chat">الدردشة</string>
     <string name="section_developer">المطوّر</string>
     <string name="section_layout">التخطيط</string>
     <string name="section_media">الوسائط</string>
+    <string name="section_message_menu">قائمة الرسالة</string>
     <string name="section_nitro">Nitro</string>
     <string name="section_privacy">الخصوصية</string>
     <string name="section_servers">الخوادم</string>
+    <string name="section_settings_menu">قائمة الإعدادات</string>
+    <string name="section_upload_menu">قائمة الرفع</string>
     <string name="section_appearance">المظهر</string>
 </resources>

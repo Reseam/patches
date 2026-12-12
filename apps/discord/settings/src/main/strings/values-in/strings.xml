@@ -33,6 +33,14 @@
     <string name="draft_preview_summary">Tekan lama tombol kirim untuk melihat pratinjau pesan sebelum mengirimnya.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">Mengirim emoji kustom yang terkunci sebagai link gambar.</string>
+    <string name="allow_region_blocked_video">Izinkan kamera dan berbagi layar di wilayah yang diblokir</string>
+    <string name="allow_region_blocked_video_summary">Discord menonaktifkan kamera dan berbagi layar untuk akun di beberapa negara, seperti Brasil, untuk mematuhi hukum setempat. Opsi ini mengaktifkannya kembali di aplikasi. Menggunakannya bisa melanggar ketentuan Discord atau hukum setempat, dan server Discord tetap bisa menolak videonya.</string>
+    <string name="add_to_favorites">Tambahkan ke Favorit</string>
+    <string name="remove_from_favorites">Hapus dari Favorit</string>
+    <string name="favorite_any_media">Favoritkan media apa pun</string>
+    <string name="favorite_any_media_summary">Menambahkan bintang favorit ke setiap gambar dan video, sehingga Anda bisa mengirimnya dari GIF favorit.</string>
+    <string name="full_search_dates">Tanggal lengkap di pencarian</string>
+    <string name="full_search_dates_summary">Menampilkan tanggal dan waktu hasil pencarian, bukan berapa lama sejak dikirim.</string>
     <string name="hide_activity_invites">Sembunyikan undangan aktivitas</string>
     <string name="hide_blocked_messages">Sembunyikan pesan yang diblokir</string>
     <string name="hide_blocked_messages_summary">Menyembunyikan pesan dari pengguna yang diblokir dan diabaikan.</string>
@@ -42,6 +50,14 @@
     <string name="hide_group_chat_promotion">Sembunyikan promosi chat grup</string>
     <string name="hide_link_cards">Sembunyikan kartu link</string>
     <string name="hide_link_cards_summary">Menyembunyikan pratinjau link, tetapi tetap menampilkan link, lampiran, emoji, dan stiker.</string>
+    <string name="hide_message_menu_bookmark">Sembunyikan Penanda</string>
+    <string name="hide_message_menu_reminder">Sembunyikan Buat Pengingat</string>
+    <string name="hide_message_menu_create_thread">Sembunyikan Buat Utas</string>
+    <string name="hide_message_menu_forward">Sembunyikan Teruskan</string>
+    <string name="hide_message_menu_apps">Sembunyikan Aplikasi</string>
+    <string name="hide_message_menu_mark_unread">Sembunyikan Tandai Belum Dibaca</string>
+    <string name="hide_message_menu_copy_link">Sembunyikan Salin Tautan Pesan</string>
+    <string name="hide_message_menu_mention">Sembunyikan Sebut</string>
     <string name="hide_nitro_buttons">Sembunyikan tombol Nitro</string>
     <string name="hide_picker_promotions">Sembunyikan promosi pemilih</string>
     <string name="hide_picker_promotions_summary">Menyembunyikan promosi Nitro di pencarian emoji dan stiker.</string>
@@ -49,10 +65,21 @@
     <string name="hide_reactions">Sembunyikan reaksi</string>
     <string name="hide_reply_previews">Sembunyikan pratinjau balasan</string>
     <string name="hide_reply_previews_summary">Menyembunyikan pesan yang dikutip di atas balasan.</string>
+    <string name="hide_settings_menu_family_center">Sembunyikan Pusat Keluarga</string>
+    <string name="hide_settings_menu_clips">Sembunyikan Klip</string>
+    <string name="hide_settings_menu_scan_qr_code">Sembunyikan Pindai Kode QR</string>
+    <string name="hide_settings_menu_support">Sembunyikan Dukungan</string>
+    <string name="hide_settings_menu_acknowledgements">Sembunyikan Ucapan Terima Kasih</string>
+    <string name="hide_settings_menu_whats_new">Sembunyikan Yang Baru</string>
     <string name="hide_shop_entry">Sembunyikan toko</string>
     <string name="hide_theme_activity_previews">Sembunyikan pratinjau aktivitas tema</string>
     <string name="hide_theme_activity_previews_summary">Menyembunyikan kartu aktivitas di pratinjau Tampilan.</string>
+    <string name="hide_top_server_emoji">Sembunyikan emoji teratas server</string>
+    <string name="hide_top_server_emoji_summary">Menghapus emoji teratas server dari pemilih emoji, agar Sering Digunakan muncul lebih dulu.</string>
     <string name="hide_typing_indicator">Sembunyikan indikator mengetik</string>
+    <string name="hide_upload_menu_poll">Sembunyikan Polling</string>
+    <string name="hide_upload_menu_thread">Sembunyikan Utas</string>
+    <string name="hide_upload_menu_apps">Sembunyikan Aplikasi</string>
     <string name="hide_typing_indicator_summary">Mencegah orang lain melihat bahwa Anda sedang mengetik.</string>
     <string name="instant_chat_jumps">Lompat chat instan</string>
     <string name="instant_chat_jumps_summary">Langsung melompat ke pesan tanpa menggulir ke sana.</string>
@@ -68,8 +95,14 @@
     <string name="local_themes_summary">Membuka tema Nitro di ponsel ini.</string>
     <string name="mark_all_servers_read">Tandai semua server sudah dibaca</string>
     <string name="mark_all_servers_read_summary">Menambahkan Tandai Semua Server Sudah Dibaca ke menu setiap server.</string>
+    <string name="message_translator">Penerjemah</string>
+    <string name="message_translator_summary">Siapa yang menerjemahkan pesan. Reseam Translate dan Google Translate menerima teks yang mereka terjemahkan. Bahasa setiap pesan dideteksi di ponsel Anda.</string>
     <string name="moderator_badges">Lencana moderator</string>
     <string name="moderator_badges_summary">Menandai pemilik, admin, dan moderator di samping nama mereka di chat.</string>
+    <string name="phone_mic_with_bluetooth">Mikrofon ponsel dengan Bluetooth</string>
+    <string name="phone_mic_with_bluetooth_summary">Saat panggilan, suara tetap di headphone Bluetooth dengan kualitas penuh dan merekam dengan mikrofon ponsel.</string>
+    <string name="plain_sticker_links">Tautan stiker polos</string>
+    <string name="plain_sticker_links_summary">Mengirim stiker sebagai tautan polos, yang ditampilkan Discord hanya sebagai gambar.</string>
     <string name="precise_timestamps">Stempel waktu presisi</string>
     <string name="premium_app_icons">Ikon aplikasi Premium</string>
     <string name="premium_app_icons_summary">Membuka ikon aplikasi Nitro.</string>
@@ -79,6 +112,30 @@
     <string name="quiet_super_reactions_summary">Menghentikan animasi Super Reaction agar tidak berulang.</string>
     <string name="replies_without_pings">Balasan tanpa ping</string>
     <string name="replies_without_pings_summary">Memulai balasan dengan sebutan dinonaktifkan.</string>
+    <string name="review_db">Ulasan ReviewDB</string>
+    <string name="review_db_summary">Menambahkan ulasan ReviewDB ke menu pesan, untuk membaca dan menulis ulasan tentang penulis. ReviewDB adalah layanan pihak ketiga: membuka ulasan mengirim ID pengguna ke layanan itu, dan menulis ulasan membuat Anda login dengan akun Discord.</string>
+    <string name="review_db_menu">Ulasan ReviewDB</string>
+    <string name="reviews_of">Ulasan untuk <xliff:g id="user">%1$s</xliff:g></string>
+    <string name="search_reviews">Cari ulasan</string>
+    <string name="reviews_loading">Memuat ulasan…</string>
+    <string name="no_reviews">Belum ada ulasan</string>
+    <plurals name="review_count">
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> ulasan</item>
+    </plurals>
+    <string name="more_reviews">Tampilkan ulasan lainnya</string>
+    <string name="write_review">Tulis ulasan</string>
+    <string name="review_hint">Ulasan Anda</string>
+    <string name="post_review">Posting</string>
+    <string name="review_cancel">Batal</string>
+    <string name="review_close">Tutup</string>
+    <string name="report_review">Laporkan</string>
+    <string name="report_review_message">Laporkan ulasan ini ke moderator ReviewDB?</string>
+    <string name="review_reported">Ulasan dilaporkan</string>
+    <string name="delete_review">Hapus</string>
+    <string name="review_db_sign_in">Login ke ReviewDB</string>
+    <string name="review_db_sign_in_message">ReviewDB adalah layanan pihak ketiga. Dengan login, Anda mengizinkan aplikasi Discord-nya melihat nama pengguna dan avatar Anda. Ulasan yang Anda tulis bersifat publik.</string>
+    <string name="review_db_sign_in_action">Masuk</string>
+    <string name="review_db_failed">ReviewDB: <xliff:g id="reason">%1$s</xliff:g></string>
     <string name="reveal_spoilers">Tampilkan spoiler</string>
     <string name="server_details">Detail server</string>
     <string name="server_details_summary">Menampilkan pemilik, tanggal dibuat, anggota, dan boost server di opsinya.</string>
@@ -90,12 +147,26 @@
     <string name="static_stickers">Stiker statis</string>
     <string name="sticker_links">Link stiker</string>
     <string name="sticker_links_summary">Mengirim stiker yang terkunci sebagai link gambar.</string>
+    <string name="translate_messages">Terjemahkan pesan</string>
+    <string name="translate_messages_summary">Menambahkan \"Terjemahkan\" dan \"Terjemahkan chat ini\" ke menu pesan. Terjemahan muncul di bawah teks asli, dalam bahasa ponsel Anda.</string>
+    <string name="translate_message">Terjemahkan</string>
+    <string name="show_original">Tampilkan asli</string>
+    <string name="translate_chat">Terjemahkan chat ini</string>
+    <string name="stop_translating_chat">Berhenti menerjemahkan chat ini</string>
+    <string name="translated_from">Diterjemahkan dari <xliff:g id="language">%1$s</xliff:g></string>
+    <string name="translating">Menerjemahkan…</string>
+    <string name="translation_failed">Pesan ini tidak dapat diterjemahkan</string>
+    <string name="translation_unneeded">Sudah dalam bahasa Anda</string>
+    <string name="translation_unavailable">Bahasa ini tidak dapat diterjemahkan</string>
     <string name="section_chat">Chat</string>
     <string name="section_developer">Developer</string>
     <string name="section_layout">Tata letak</string>
     <string name="section_media">Media</string>
+    <string name="section_message_menu">Menu pesan</string>
     <string name="section_nitro">Nitro</string>
     <string name="section_privacy">Privasi</string>
     <string name="section_servers">Server</string>
+    <string name="section_settings_menu">Menu pengaturan</string>
+    <string name="section_upload_menu">Menu unggah</string>
     <string name="section_appearance">Tampilan</string>
 </resources>

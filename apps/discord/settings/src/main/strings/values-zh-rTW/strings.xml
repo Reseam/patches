@@ -33,6 +33,14 @@
     <string name="draft_preview_summary">長按傳送按鈕，即可在傳送前預覽訊息。</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">將鎖定的自訂表情符號以圖片連結傳送。</string>
+    <string name="allow_region_blocked_video">在受限地區允許攝影機和螢幕分享</string>
+    <string name="allow_region_blocked_video_summary">為遵守當地法律，Discord 會為部分國家（例如巴西）的帳號關閉攝影機和螢幕分享。此選項會在應用程式中重新開啟這些功能。使用此功能可能違反 Discord 條款或當地法律，Discord 的伺服器仍可能拒絕視訊。</string>
+    <string name="add_to_favorites">加入收藏</string>
+    <string name="remove_from_favorites">從收藏中移除</string>
+    <string name="favorite_any_media">收藏任何媒體</string>
+    <string name="favorite_any_media_summary">為每張圖片和每部影片加上收藏星號，方便你從收藏的 GIF 傳送。</string>
+    <string name="full_search_dates">搜尋中顯示完整日期</string>
+    <string name="full_search_dates_summary">在搜尋結果中顯示日期和時間，而不是傳送了多久。</string>
     <string name="hide_activity_invites">隱藏活動邀請</string>
     <string name="hide_blocked_messages">隱藏已封鎖的訊息</string>
     <string name="hide_blocked_messages_summary">隱藏已封鎖和已忽略使用者的訊息。</string>
@@ -42,6 +50,14 @@
     <string name="hide_group_chat_promotion">隱藏群組聊天推廣</string>
     <string name="hide_link_cards">隱藏連結卡片</string>
     <string name="hide_link_cards_summary">隱藏連結預覽，保留連結、附件、表情符號和貼圖。</string>
+    <string name="hide_message_menu_bookmark">隱藏「書籤」</string>
+    <string name="hide_message_menu_reminder">隱藏「建立提醒」</string>
+    <string name="hide_message_menu_create_thread">隱藏「建立討論串」</string>
+    <string name="hide_message_menu_forward">隱藏「轉傳」</string>
+    <string name="hide_message_menu_apps">隱藏「應用程式」</string>
+    <string name="hide_message_menu_mark_unread">隱藏「標記為未讀」</string>
+    <string name="hide_message_menu_copy_link">隱藏「複製訊息連結」</string>
+    <string name="hide_message_menu_mention">隱藏「提及」</string>
     <string name="hide_nitro_buttons">隱藏 Nitro 按鈕</string>
     <string name="hide_picker_promotions">隱藏選擇器推廣</string>
     <string name="hide_picker_promotions_summary">隱藏表情符號和貼圖搜尋中的 Nitro 推廣。</string>
@@ -49,10 +65,21 @@
     <string name="hide_reactions">隱藏反應</string>
     <string name="hide_reply_previews">隱藏回覆預覽</string>
     <string name="hide_reply_previews_summary">隱藏回覆上方引用的訊息。</string>
+    <string name="hide_settings_menu_family_center">隱藏「家庭中心」</string>
+    <string name="hide_settings_menu_clips">隱藏「剪輯」</string>
+    <string name="hide_settings_menu_scan_qr_code">隱藏「掃描 QR 碼」</string>
+    <string name="hide_settings_menu_support">隱藏「支援」</string>
+    <string name="hide_settings_menu_acknowledgements">隱藏「致謝」</string>
+    <string name="hide_settings_menu_whats_new">隱藏「最新消息」</string>
     <string name="hide_shop_entry">隱藏商店</string>
     <string name="hide_theme_activity_previews">隱藏主題中的活動預覽</string>
     <string name="hide_theme_activity_previews_summary">隱藏外觀預覽中的活動卡片。</string>
+    <string name="hide_top_server_emoji">隱藏伺服器熱門表情符號</string>
+    <string name="hide_top_server_emoji_summary">從表情符號選擇器移除伺服器熱門表情符號，讓「常用」排在最前。</string>
     <string name="hide_typing_indicator">隱藏正在輸入提示</string>
+    <string name="hide_upload_menu_poll">隱藏「投票」</string>
+    <string name="hide_upload_menu_thread">隱藏「討論串」</string>
+    <string name="hide_upload_menu_apps">隱藏「應用程式」</string>
     <string name="hide_typing_indicator_summary">不讓別人看到你正在輸入。</string>
     <string name="instant_chat_jumps">聊天即時跳轉</string>
     <string name="instant_chat_jumps_summary">直接跳到訊息，不經過捲動。</string>
@@ -68,8 +95,14 @@
     <string name="local_themes_summary">在這支手機上解鎖 Nitro 主題。</string>
     <string name="mark_all_servers_read">將所有伺服器標示為已讀</string>
     <string name="mark_all_servers_read_summary">在每個伺服器的選單中新增「將所有伺服器標示為已讀」。</string>
+    <string name="message_translator">翻譯服務</string>
+    <string name="message_translator_summary">由誰翻譯訊息。Reseam Translate 和 Google Translate 會收到它們翻譯的文字。每則訊息的語言會在你的手機上偵測。</string>
     <string name="moderator_badges">管理員徽章</string>
     <string name="moderator_badges_summary">在聊天中，於擁有者、管理員和版主的名稱旁加上標示。</string>
+    <string name="phone_mic_with_bluetooth">藍牙時使用手機麥克風</string>
+    <string name="phone_mic_with_bluetooth_summary">通話時，藍牙耳機維持完整音質，並用手機麥克風錄音。</string>
+    <string name="plain_sticker_links">簡單貼圖連結</string>
+    <string name="plain_sticker_links_summary">將貼圖以純連結傳送，Discord 只顯示其圖片。</string>
     <string name="precise_timestamps">精確時間戳記</string>
     <string name="premium_app_icons">Premium 應用程式圖示</string>
     <string name="premium_app_icons_summary">解鎖 Nitro 應用程式圖示。</string>
@@ -79,6 +112,30 @@
     <string name="quiet_super_reactions_summary">讓超級反應動畫不再重複播放。</string>
     <string name="replies_without_pings">不通知的回覆</string>
     <string name="replies_without_pings_summary">開始回覆時預設關閉提及。</string>
+    <string name="review_db">ReviewDB 評價</string>
+    <string name="review_db_summary">在訊息選單中加入 ReviewDB 評價，用於閱讀和撰寫關於作者的評價。ReviewDB 是第三方服務：開啟評價會將該使用者的 ID 傳送給它，撰寫評價則需以你的 Discord 帳號登入。</string>
+    <string name="review_db_menu">ReviewDB 評價</string>
+    <string name="reviews_of"><xliff:g id="user">%1$s</xliff:g> 的評價</string>
+    <string name="search_reviews">搜尋評價</string>
+    <string name="reviews_loading">正在載入評價…</string>
+    <string name="no_reviews">尚無評價</string>
+    <plurals name="review_count">
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> 則評價</item>
+    </plurals>
+    <string name="more_reviews">顯示更多評價</string>
+    <string name="write_review">撰寫評價</string>
+    <string name="review_hint">你的評價</string>
+    <string name="post_review">發布</string>
+    <string name="review_cancel">取消</string>
+    <string name="review_close">關閉</string>
+    <string name="report_review">檢舉</string>
+    <string name="report_review_message">要向 ReviewDB 管理員檢舉這則評價嗎？</string>
+    <string name="review_reported">已檢舉評價</string>
+    <string name="delete_review">刪除</string>
+    <string name="review_db_sign_in">登入 ReviewDB</string>
+    <string name="review_db_sign_in_message">ReviewDB 是第三方服務。登入即表示允許其 Discord 應用程式查看你的使用者名稱和大頭貼。你撰寫的評價是公開的。</string>
+    <string name="review_db_sign_in_action">登入</string>
+    <string name="review_db_failed">ReviewDB：<xliff:g id="reason">%1$s</xliff:g></string>
     <string name="reveal_spoilers">顯示暴雷內容</string>
     <string name="server_details">伺服器詳細資料</string>
     <string name="server_details_summary">在伺服器選項中顯示擁有者、建立日期、成員數和加成數。</string>
@@ -90,12 +147,26 @@
     <string name="static_stickers">靜態貼圖</string>
     <string name="sticker_links">貼圖連結</string>
     <string name="sticker_links_summary">將鎖定的貼圖以圖片連結傳送。</string>
+    <string name="translate_messages">翻譯訊息</string>
+    <string name="translate_messages_summary">在訊息選單中加入「翻譯」和「翻譯此聊天」。譯文會以手機語言顯示在原文下方。</string>
+    <string name="translate_message">翻譯</string>
+    <string name="show_original">顯示原文</string>
+    <string name="translate_chat">翻譯此聊天</string>
+    <string name="stop_translating_chat">停止翻譯此聊天</string>
+    <string name="translated_from">翻譯自<xliff:g id="language">%1$s</xliff:g></string>
+    <string name="translating">翻譯中…</string>
+    <string name="translation_failed">無法翻譯此訊息</string>
+    <string name="translation_unneeded">已是你的語言</string>
+    <string name="translation_unavailable">無法翻譯此語言</string>
     <string name="section_chat">聊天</string>
     <string name="section_developer">開發人員</string>
     <string name="section_layout">版面配置</string>
     <string name="section_media">媒體</string>
+    <string name="section_message_menu">訊息選單</string>
     <string name="section_nitro">Nitro</string>
     <string name="section_privacy">隱私權</string>
     <string name="section_servers">伺服器</string>
+    <string name="section_settings_menu">設定選單</string>
+    <string name="section_upload_menu">上傳選單</string>
     <string name="section_appearance">外觀</string>
 </resources>

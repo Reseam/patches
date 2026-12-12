@@ -33,6 +33,14 @@
     <string name="draft_preview_summary">भेजने से पहले अपना मैसेज देखने के लिए भेजें बटन को देर तक दबाएँ।</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">लॉक किए गए कस्टम इमोजी को तस्वीर के लिंक के रूप में भेजता है।</string>
+    <string name="allow_region_blocked_video">ब्लॉक किए गए क्षेत्रों में कैमरा और स्क्रीन शेयर की अनुमति दें</string>
+    <string name="allow_region_blocked_video_summary">Discord स्थानीय कानून का पालन करने के लिए कुछ देशों, जैसे ब्राज़ील, के खातों के लिए कैमरा और स्क्रीन शेयर बंद कर देता है. यह विकल्प उन्हें ऐप में फिर से चालू करता है. इसका इस्तेमाल Discord की शर्तों या स्थानीय कानून का उल्लंघन हो सकता है, और Discord के सर्वर फिर भी वीडियो को अस्वीकार कर सकते हैं.</string>
+    <string name="add_to_favorites">पसंदीदा में जोड़ें</string>
+    <string name="remove_from_favorites">पसंदीदा से हटाएं</string>
+    <string name="favorite_any_media">किसी भी मीडिया को पसंदीदा बनाएं</string>
+    <string name="favorite_any_media_summary">हर इमेज और वीडियो में पसंदीदा का स्टार जोड़ता है, ताकि आप उन्हें अपने पसंदीदा GIF से भेज सकें.</string>
+    <string name="full_search_dates">खोज में पूरी तारीखें</string>
+    <string name="full_search_dates_summary">खोज परिणामों में कितनी देर पहले भेजा गया, इसके बजाय तारीख और समय दिखाता है।</string>
     <string name="hide_activity_invites">एक्टिविटी के न्योते छिपाएँ</string>
     <string name="hide_blocked_messages">ब्लॉक किए गए मैसेज छिपाएँ</string>
     <string name="hide_blocked_messages_summary">ब्लॉक और अनदेखा किए गए लोगों के मैसेज छिपाता है।</string>
@@ -42,6 +50,14 @@
     <string name="hide_group_chat_promotion">ग्रुप चैट का प्रचार छिपाएँ</string>
     <string name="hide_link_cards">लिंक कार्ड छिपाएँ</string>
     <string name="hide_link_cards_summary">लिंक की झलक छिपाता है और लिंक, अटैचमेंट, इमोजी और स्टिकर रहने देता है।</string>
+    <string name="hide_message_menu_bookmark">«बुकमार्क» छिपाएँ</string>
+    <string name="hide_message_menu_reminder">«रिमाइंडर बनाएँ» छिपाएँ</string>
+    <string name="hide_message_menu_create_thread">«थ्रेड बनाएँ» छिपाएँ</string>
+    <string name="hide_message_menu_forward">«फ़ॉरवर्ड» छिपाएँ</string>
+    <string name="hide_message_menu_apps">«ऐप्स» छिपाएँ</string>
+    <string name="hide_message_menu_mark_unread">«अपठित मार्क करें» छिपाएँ</string>
+    <string name="hide_message_menu_copy_link">«मैसेज लिंक कॉपी करें» छिपाएँ</string>
+    <string name="hide_message_menu_mention">«मेंशन» छिपाएँ</string>
     <string name="hide_nitro_buttons">Nitro बटन छिपाएँ</string>
     <string name="hide_picker_promotions">पिकर के प्रचार छिपाएँ</string>
     <string name="hide_picker_promotions_summary">इमोजी और स्टिकर की खोज में Nitro के प्रचार छिपाता है।</string>
@@ -49,10 +65,21 @@
     <string name="hide_reactions">रिएक्शन छिपाएँ</string>
     <string name="hide_reply_previews">जवाब की झलक छिपाएँ</string>
     <string name="hide_reply_previews_summary">जवाबों के ऊपर दिखने वाला मूल मैसेज छिपाता है।</string>
+    <string name="hide_settings_menu_family_center">«फ़ैमिली सेंटर» छिपाएँ</string>
+    <string name="hide_settings_menu_clips">«क्लिप्स» छिपाएँ</string>
+    <string name="hide_settings_menu_scan_qr_code">«QR कोड स्कैन करें» छिपाएँ</string>
+    <string name="hide_settings_menu_support">«सपोर्ट» छिपाएँ</string>
+    <string name="hide_settings_menu_acknowledgements">«आभार» छिपाएँ</string>
+    <string name="hide_settings_menu_whats_new">«नया क्या है» छिपाएँ</string>
     <string name="hide_shop_entry">शॉप छिपाएँ</string>
     <string name="hide_theme_activity_previews">थीम में एक्टिविटी की झलक छिपाएँ</string>
     <string name="hide_theme_activity_previews_summary">Appearance की झलक में एक्टिविटी कार्ड छिपाता है।</string>
+    <string name="hide_top_server_emoji">सर्वर के सबसे ज़्यादा इस्तेमाल होने वाले इमोजी छिपाएँ</string>
+    <string name="hide_top_server_emoji_summary">सर्वर के सबसे ज़्यादा इस्तेमाल होने वाले इमोजी इमोजी पिकर से हटाता है, ताकि अक्सर इस्तेमाल किए गए पहले आएँ।</string>
     <string name="hide_typing_indicator">टाइपिंग का संकेत छिपाएँ</string>
+    <string name="hide_upload_menu_poll">«पोल» छिपाएँ</string>
+    <string name="hide_upload_menu_thread">«थ्रेड» छिपाएँ</string>
+    <string name="hide_upload_menu_apps">«ऐप्स» छिपाएँ</string>
     <string name="hide_typing_indicator_summary">दूसरों को यह नहीं दिखता कि आप टाइप कर रहे हैं।</string>
     <string name="instant_chat_jumps">चैट में तुरंत जाएँ</string>
     <string name="instant_chat_jumps_summary">बिना स्क्रोल किए सीधे मैसेज पर पहुँचाता है।</string>
@@ -68,8 +95,14 @@
     <string name="local_themes_summary">इस फ़ोन पर Nitro की थीम अनलॉक करता है।</string>
     <string name="mark_all_servers_read">सभी सर्वर को पढ़ा हुआ मार्क करें</string>
     <string name="mark_all_servers_read_summary">हर सर्वर के मेन्यू में \"सभी सर्वर को पढ़ा हुआ मार्क करें\" जोड़ता है।</string>
+    <string name="message_translator">अनुवादक</string>
+    <string name="message_translator_summary">मैसेज का अनुवाद कौन करे. Reseam Translate और Google Translate को वह टेक्स्ट मिलता है जिसका वे अनुवाद करते हैं. हर मैसेज की भाषा आपके फ़ोन पर पहचानी जाती है.</string>
     <string name="moderator_badges">मॉडरेटर बैज</string>
     <string name="moderator_badges_summary">चैट में मालिक, एडमिन और मॉडरेटर के नाम के आगे निशान लगाता है।</string>
+    <string name="phone_mic_with_bluetooth">ब्लूटूथ के साथ फ़ोन का माइक</string>
+    <string name="phone_mic_with_bluetooth_summary">कॉल में आवाज़ ब्लूटूथ हेडफ़ोन पर पूरी क्वालिटी में रखता है और फ़ोन के माइक से रिकॉर्ड करता है।</string>
+    <string name="plain_sticker_links">सादे स्टिकर लिंक</string>
+    <string name="plain_sticker_links_summary">स्टिकर को सादे लिंक के रूप में भेजता है, जिन्हें Discord सिर्फ़ इमेज के रूप में दिखाता है।</string>
     <string name="precise_timestamps">सटीक समय</string>
     <string name="premium_app_icons">प्रीमियम ऐप आइकन</string>
     <string name="premium_app_icons_summary">Nitro के ऐप आइकन अनलॉक करता है।</string>
@@ -79,6 +112,31 @@
     <string name="quiet_super_reactions_summary">Super Reaction के ऐनिमेशन को बार-बार चलने से रोकता है।</string>
     <string name="replies_without_pings">बिना पिंग के जवाब</string>
     <string name="replies_without_pings_summary">जवाब की शुरुआत में मेंशन बंद रहता है।</string>
+    <string name="review_db">ReviewDB समीक्षाएं</string>
+    <string name="review_db_summary">मैसेज मेन्यू में ReviewDB समीक्षाएं जोड़ता है, ताकि आप लेखक के बारे में समीक्षाएं पढ़ और लिख सकें. ReviewDB एक तृतीय-पक्ष सेवा है: समीक्षाएं खोलने पर उपयोगकर्ता की ID उसे भेजी जाती है, और समीक्षा लिखने के लिए आप अपने Discord खाते से साइन इन करते हैं.</string>
+    <string name="review_db_menu">ReviewDB समीक्षाएं</string>
+    <string name="reviews_of"><xliff:g id="user">%1$s</xliff:g> की समीक्षाएं</string>
+    <string name="search_reviews">समीक्षाओं में खोजें</string>
+    <string name="reviews_loading">समीक्षाएं लोड हो रही हैं…</string>
+    <string name="no_reviews">अभी कोई समीक्षा नहीं</string>
+    <plurals name="review_count">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> समीक्षा</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> समीक्षाएं</item>
+    </plurals>
+    <string name="more_reviews">और समीक्षाएं दिखाएं</string>
+    <string name="write_review">समीक्षा लिखें</string>
+    <string name="review_hint">आपकी समीक्षा</string>
+    <string name="post_review">पोस्ट करें</string>
+    <string name="review_cancel">रद्द करें</string>
+    <string name="review_close">बंद करें</string>
+    <string name="report_review">रिपोर्ट करें</string>
+    <string name="report_review_message">इस समीक्षा की ReviewDB के मॉडरेटर को रिपोर्ट करें?</string>
+    <string name="review_reported">समीक्षा की रिपोर्ट की गई</string>
+    <string name="delete_review">मिटाएं</string>
+    <string name="review_db_sign_in">ReviewDB में साइन इन करें</string>
+    <string name="review_db_sign_in_message">ReviewDB एक तृतीय-पक्ष सेवा है. साइन इन करके आप इसके Discord ऐप को अपना उपयोगकर्ता नाम और अवतार देखने की अनुमति देते हैं. आपकी लिखी समीक्षाएं सार्वजनिक होती हैं.</string>
+    <string name="review_db_sign_in_action">साइन इन करें</string>
+    <string name="review_db_failed">ReviewDB: <xliff:g id="reason">%1$s</xliff:g></string>
     <string name="reveal_spoilers">स्पॉइलर दिखाएँ</string>
     <string name="server_details">सर्वर की जानकारी</string>
     <string name="server_details_summary">सर्वर के विकल्पों में उसका मालिक, बनने की तारीख़, सदस्य और बूस्ट दिखाता है।</string>
@@ -90,12 +148,26 @@
     <string name="static_stickers">स्थिर स्टिकर</string>
     <string name="sticker_links">स्टिकर लिंक</string>
     <string name="sticker_links_summary">लॉक किए गए स्टिकर को तस्वीर के लिंक के रूप में भेजता है।</string>
+    <string name="translate_messages">मैसेज का अनुवाद करें</string>
+    <string name="translate_messages_summary">मैसेज मेन्यू में \"अनुवाद करें\" और \"इस चैट का अनुवाद करें\" जोड़ता है. अनुवाद मूल टेक्स्ट के नीचे, आपके फ़ोन की भाषा में दिखते हैं.</string>
+    <string name="translate_message">अनुवाद करें</string>
+    <string name="show_original">मूल दिखाएं</string>
+    <string name="translate_chat">इस चैट का अनुवाद करें</string>
+    <string name="stop_translating_chat">इस चैट का अनुवाद बंद करें</string>
+    <string name="translated_from"><xliff:g id="language">%1$s</xliff:g> से अनुवादित</string>
+    <string name="translating">अनुवाद हो रहा है…</string>
+    <string name="translation_failed">इस मैसेज का अनुवाद नहीं हो सका</string>
+    <string name="translation_unneeded">पहले से आपकी भाषा में है</string>
+    <string name="translation_unavailable">इस भाषा का अनुवाद नहीं हो सकता</string>
     <string name="section_chat">चैट</string>
     <string name="section_developer">डेवलपर</string>
     <string name="section_layout">लेआउट</string>
     <string name="section_media">मीडिया</string>
+    <string name="section_message_menu">मैसेज मेन्यू</string>
     <string name="section_nitro">Nitro</string>
     <string name="section_privacy">निजता</string>
     <string name="section_servers">सर्वर</string>
+    <string name="section_settings_menu">सेटिंग्स मेन्यू</string>
+    <string name="section_upload_menu">अपलोड मेन्यू</string>
     <string name="section_appearance">दिखावट</string>
 </resources>
