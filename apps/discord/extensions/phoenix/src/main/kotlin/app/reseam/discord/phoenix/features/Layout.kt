@@ -13,6 +13,7 @@ import app.reseam.discord.phoenix.gateway.Gateway
 import app.reseam.discord.phoenix.gateway.MessageReactionAdd
 import app.reseam.discord.phoenix.rest.GetQuestPlacement
 import app.reseam.discord.phoenix.rest.ListCurrentUserQuests
+import app.reseam.discord.phoenix.rest.ListGuildTopEmojis
 import app.reseam.discord.phoenix.rest.Rest
 import app.reseam.discord.phoenix.ui.KeyedIds
 import app.reseam.discord.phoenix.ui.View
@@ -27,6 +28,7 @@ import java.util.concurrent.ConcurrentHashMap
 
 private val NITRO_ICON = icon("ic_mana_nitro_wheel")
 private val SHOP_ICON = icon("ic_mana_shop")
+private val QUESTS_ICON = icon("ic_mana_quests")
 private const val PROFILE_NITRO = "profile-upsell-premium"
 private const val PROFILE_SHOP = "profile-upsell-shop"
 private val GIFT_ART = listOf("bg_light", "bg_dark").map { icon("rn_gift_embed_$it") } + listOf("light", "dark").map { icon("rn_media_poop_$it") }
@@ -68,6 +70,8 @@ fun hideActivityInvites(gate: Gate) = gate {
 fun hideQuests(gate: Gate) = gate {
     Rest.onResponse(ListCurrentUserQuests) { it.body.quests.clear() }
     Rest.onResponse(GetQuestPlacement) { it.body.quest = null }
+    hideRow(settingsRow(QUESTS_ICON), gate)
+    Views.hide(profileTab(QUESTS_ICON))
 }
 
 @Export
@@ -78,14 +82,14 @@ fun hideGiftButton(gate: Gate) = gate {
 @Export
 fun hideNitroButtons(gate: Gate) = gate {
     ProfileUpsell.hide(PROFILE_NITRO, gate)
-    hideRow(settingsRow(NITRO_ICON))
+    hideRow(settingsRow(NITRO_ICON), gate)
     Views.hide(profileTab(NITRO_ICON))
 }
 
 @Export
 fun hideShopEntry(gate: Gate) = gate {
     ProfileUpsell.hide(PROFILE_SHOP, gate)
-    hideRow(settingsRow(SHOP_ICON))
+    hideRow(settingsRow(SHOP_ICON), gate)
     Views.hide(profileTab(SHOP_ICON))
 }
 
@@ -107,6 +111,12 @@ fun hideGroupChatPromotion(gate: Gate) = gate {
 @Export
 fun hidePickerPromotions(gate: Gate) = gate {
     Views.hide(view { child(view { on("press"); contains(NITRO_ICON) }); within(EXPRESSION_LIST) })
+}
+
+// The picker shows a server's top emoji only when Discord has some for it.
+@Export
+fun hideTopServerEmoji(gate: Gate) = gate {
+    Rest.answer(ListGuildTopEmojis) { it.respond { items = mutableListOf() } }
 }
 
 // The App Theme preview, a sample DM list beside the theme swatches, opens with a row of activity cards.

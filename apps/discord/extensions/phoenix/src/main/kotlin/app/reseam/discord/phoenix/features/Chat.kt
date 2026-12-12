@@ -8,6 +8,7 @@ package app.reseam.discord.phoenix.features
 import app.reseam.discord.phoenix.Messages
 import app.reseam.discord.phoenix.WireValue
 import app.reseam.discord.phoenix.bridge.Gate
+import app.reseam.discord.phoenix.bridge.application
 import app.reseam.discord.phoenix.discord.AllowedMentions
 import app.reseam.discord.phoenix.rest.CreateMessage
 import app.reseam.discord.phoenix.rest.Rest
@@ -18,6 +19,7 @@ import app.reseam.discord.phoenix.ui.text
 import app.reseam.discord.phoenix.ui.view
 import app.reseam.discord.phoenix.ui.with
 import app.reseam.discord.phoenix.wire
+import app.reseam.discord.translate.MessageTranslations
 import app.reseam.runtime.Export
 import java.util.concurrent.ConcurrentHashMap
 
@@ -70,10 +72,10 @@ fun instantChatJumps(gate: Gate) = gate {
 fun jumpToFirstMessage(gate: Gate) = gate { JumpToFirstMessage }
 
 @Export
-fun keepDeletedMessages(gate: Gate) = gate { DeletedMessages }
+fun keepDeletedMessages(gate: Gate) = gate { DeletedMessages(archive) }
 
 @Export
-fun localEditHistory(gate: Gate) = gate { EditHistory }
+fun localEditHistory(gate: Gate) = gate { EditHistory(archive) }
 
 @Export
 fun moderatorBadges(gate: Gate) = gate { ModeratorBadges }
@@ -111,6 +113,9 @@ fun revealSpoilers(gate: Gate) = gate {
     }
 }
 
+@Export
+fun reviewDb(gate: Gate) = gate { Reviews() }
+
 // A blocked group is collapsed to a row holding one pressable label until Discord's own press opens it.
 @Export
 fun showBlockedMessages(gate: Gate) = gate {
@@ -127,11 +132,11 @@ fun showBlockedMessages(gate: Gate) = gate {
     Views.edit(collapsed) { if (BlockedUsers.any && opened.add(id)) Views.send(this, "press") }
 }
 
-// Discord's own Leaving Discord warning, answered with its first, primary button.
+// Discord's own Leaving Discord warning, answered with its primary button.
 @Export
 fun skipMaskedLinkWarnings(gate: Gate) = gate {
-    val answered = ConcurrentHashMap.newKeySet<Int>()
-    Views.edit(view { matching(AlertAction.match); within(view { contains(view { accessibilityId("masked-link-url") }) }) }) {
-        if (previous == null && answered.add(id)) Views.send(this, "press")
-    }
+    acceptAlerts(view { matching(ALERT); contains(view { accessibilityId("masked-link-url") }) })
 }
+
+@Export
+fun translateMessages(gate: Gate) = gate { Translations(MessageTranslations.of(application)) }

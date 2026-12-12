@@ -4,6 +4,8 @@
 package app.reseam.discord.themes
 
 import android.content.Context
+import app.reseam.bundle.readAtomically
+import app.reseam.bundle.writeAtomically
 import org.json.JSONArray
 import org.json.JSONObject
 

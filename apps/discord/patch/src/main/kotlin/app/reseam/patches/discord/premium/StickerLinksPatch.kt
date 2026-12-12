@@ -9,8 +9,10 @@ import app.reseam.discord.settings.DiscordSettings
 import app.reseam.discord.settings.DiscordStrings
 import app.reseam.patch.function
 import app.reseam.patch.patch
+import app.reseam.patch.settings.enabledWhile
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
+import app.reseam.patch.settings.valueOf
 import app.reseam.patches.discord.DiscordPatchStrings
 import app.reseam.patches.discord.core.DISCORD
 import app.reseam.patches.discord.core.discordModules
@@ -22,16 +24,17 @@ val stickerLinks = patch(DiscordPatchStrings.stickerLinks) {
     description(DiscordPatchStrings.stickerLinksDescription)
     compatibleWith(DISCORD)
     dependsOn(discordModules, phoenixRuntime)
-    settings(discordSettings, section(DiscordStrings.sectionNitro, DiscordSettings.stickerLinks))
+    settings(discordSettings, section(DiscordStrings.sectionNitro, DiscordSettings.stickerLinks, DiscordSettings.plainStickerLinks))
 
     execute {
+        enabledWhile(DiscordSettings.plainStickerLinks, DiscordSettings.stickerLinks)
         gate(DiscordSettings.stickerLinks) {
             phoenix(Premium.stickerLinks)
             getStickerSendability.after {
                 returnValue(StickerLinks.sendability(result, param(0), param(2)))
             }
             sendStickers.before {
-                val content = StickerLinks.withStickerLinks(param(0), param(1), param(2))
+                val content = StickerLinks.withStickerLinks(param(0), param(1), param(2), valueOf(DiscordSettings.plainStickerLinks))
                 param(1).assign(StickerLinks.unlinkedStickers(param(0), param(1)))
                 param(2).assign(content)
             }

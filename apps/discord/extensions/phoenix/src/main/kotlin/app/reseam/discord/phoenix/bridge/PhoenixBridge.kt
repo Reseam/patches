@@ -10,6 +10,7 @@ import android.os.Handler
 import android.os.HandlerThread
 import app.reseam.bundle.Logger
 import app.reseam.bundle.ReseamPatches
+import app.reseam.bundle.trackResumedActivity
 import app.reseam.discord.phoenix.Phoenix
 import app.reseam.discord.phoenix.gateway.Gateway
 import app.reseam.discord.phoenix.host.Host
@@ -19,7 +20,7 @@ import app.reseam.discord.phoenix.ui.Views
 import app.reseam.discord.phoenix.ui.view
 import app.reseam.runtime.Export
 import app.reseam.runtime.ToggleValue
-import com.discord.nativeapp.bridge.WasmRuntime
+import com.discord.nativeapp.leyline.bridge.WasmRuntime
 
 @Export
 fun invoke(host: Any, frame: ByteArray): ByteArray? {
@@ -35,6 +36,11 @@ fun reply(frame: ByteArray, reply: ByteArray?): ByteArray? = Host.reply(frame, r
 fun deliver(host: Any, frame: ByteArray): ByteArray? {
     connect(host)
     return Host.deliver(frame)
+}
+
+@Export
+fun delivered() {
+    Host.delivered()
 }
 
 @Export
@@ -75,6 +81,7 @@ lateinit var application: Application
 @Export
 fun start(app: Application) {
     application = app
+    trackResumedActivity(app)
 }
 
 @Export

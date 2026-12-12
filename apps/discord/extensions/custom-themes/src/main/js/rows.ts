@@ -2,7 +2,9 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import { PaintbrushThinIcon } from "discord:design/components/Icon/native/redesign/generated/PaintbrushThinIcon.tsx";
-import { THEME_EDITOR_ROUTE, ThemeEditorScreen, THEMES_ROUTE, ThemesScreen } from "./screens";
+import { ThemeEditorScreen } from "./editor-screen";
+import { THEME_EDITOR_ROUTE, THEMES_ROUTE } from "./screen-parts";
+import { ThemesScreen } from "./themes-screen";
 
 // Discord reads rows from this frozen map on every lookup, so a copy with the theme rows replaces it.
 export function addThemeRows(settings: { SETTING_RENDERER_CONFIG: Record<string, unknown> }) {

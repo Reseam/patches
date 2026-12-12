@@ -15,6 +15,7 @@ import app.reseam.patches.discord.core.DISCORD
 val keepPatchedBundle = patch(DiscordPatchStrings.keepPatchedBundle) {
     description(DiscordPatchStrings.keepPatchedBundleDescription)
     compatibleWith(DISCORD)
+    dependsOn(stableVersionCode)
 
     execute {
         otaBundleLookup.alwaysReturnNull()

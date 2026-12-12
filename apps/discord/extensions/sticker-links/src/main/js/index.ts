@@ -39,16 +39,16 @@ export function sendability(sendability: number, sticker: any, channel: any) {
     return StickerSendability.SENDABLE;
 }
 
-function links(channelId: string, stickerIds: string[]): string[] {
+function links(channelId: string, stickerIds: string[], plain = false): string[] {
     return stickerIds.flatMap(id => {
         const sticker = linkableStickers.get(stickerKey(channelId, id));
         const url = sticker && imageUrl(sticker);
-        return url ? [markdownLink(sticker, url)] : [];
+        return url ? [plain ? url : markdownLink(sticker, url)] : [];
     });
 }
 
-export function withStickerLinks(channelId: string, stickerIds: string[], content: any = "") {
-    const added = links(channelId, stickerIds);
+export function withStickerLinks(channelId: string, stickerIds: string[], content: any = "", plain: boolean) {
+    const added = links(channelId, stickerIds, plain);
     if (added.length === 0) return content;
     const withLinks = (text: string) => (text ? `${text}\n` : "") + added.join("\n");
     return typeof content === "string" ? withLinks(content) : { ...content, content: withLinks(content.content) };

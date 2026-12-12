@@ -3,7 +3,8 @@
 
 package app.reseam.patches.discord.layout
 
-import app.reseam.discord.bindings.Shop
+import app.reseam.discord.bindings.ProfileUpsell
+import app.reseam.discord.bindings.SettingsRow
 import app.reseam.discord.phoenix.features.bindings.Layout
 import app.reseam.discord.settings.DiscordSettings
 import app.reseam.discord.settings.DiscordStrings
@@ -11,9 +12,12 @@ import app.reseam.patch.function
 import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
+import app.reseam.patches.bundle.moduleExports
 import app.reseam.patches.discord.DiscordPatchStrings
 import app.reseam.patches.discord.core.DISCORD
 import app.reseam.patches.discord.core.discordSettings
+import app.reseam.patches.discord.core.profileUpsellCard
+import app.reseam.patches.discord.core.settingRows
 import app.reseam.patches.discord.phoenix.phoenix
 import app.reseam.patches.discord.phoenix.phoenixRuntime
 
@@ -27,8 +31,8 @@ val hideShopEntry = patch(DiscordPatchStrings.hideShopEntry) {
         gate(DiscordSettings.hideShopEntry) {
             phoenix(Layout.hideShopEntry)
             shopEntryButton.alwaysReturnNull()
-            nitroCard.after { returnValue(Shop.withoutShop(result)) }
-            createRoute.before { param(0).assign(Shop.withoutShopRoute(param(0))) }
+            profileUpsellCard.after { returnValue(ProfileUpsell.withoutButton(result, string("ShopIcon"))) }
+            settingRows.after { SettingsRow.withoutRow(moduleExports, string("COLLECTIBLES_SHOP")) }
         }
     }
 }
@@ -36,17 +40,5 @@ val hideShopEntry = patch(DiscordPatchStrings.hideShopEntry) {
 private val shopEntryButton = function {
     name("CollectiblesShopEntryButton")
     strings("COLLECTIBLES_SHOP_ENTRY_MARKETING", "navigateToShop")
-    paramCount(1)
-}
-
-private val nitroCard = function {
-    name("children")
-    strings("USER_PROFILE_PREMIUM_AND_SHOP_ENTRY_POINTS", "ShopIcon", "NitroWheelIcon")
-    paramCount(1)
-}
-
-private val createRoute = function {
-    name("createRoute")
-    strings("ROUTE")
     paramCount(1)
 }

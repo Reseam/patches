@@ -8,5 +8,7 @@ import app.reseam.patch.ExtMethod
 import app.reseam.patch.appEntry
 import app.reseam.patch.settings.GateScope
 
-/** Starts the Phoenix [feature] while this gate's setting is on. Requires [phoenixRuntime]. */
-fun GateScope.phoenix(feature: ExtMethod) = appEntry { feature(PhoenixBridge.gate(string(setting.key), bool(setting.default))) }
+/** Starts the Phoenix [feature] while this gate's setting is on, passing [arguments] after the gate. Requires [phoenixRuntime]. */
+fun GateScope.phoenix(feature: ExtMethod, vararg arguments: String) = appEntry {
+    feature(PhoenixBridge.gate(string(setting.key), bool(setting.default)), *arguments.map(::string).toTypedArray())
+}

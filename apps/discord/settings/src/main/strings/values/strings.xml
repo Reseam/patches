@@ -33,6 +33,14 @@
     <string name="draft_preview_summary">Long-press the send button to preview your message before sending it.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">Sends locked custom emoji as image links.</string>
+    <string name="allow_region_blocked_video">Allow camera and screen share in blocked regions</string>
+    <string name="allow_region_blocked_video_summary">Discord turns off camera and screen sharing for accounts in some countries, such as Brazil, to follow local law. This turns them back on in the app. Using it may break Discord\'s terms or local law, and Discord\'s servers can still refuse the video.</string>
+    <string name="add_to_favorites">Add to Favorites</string>
+    <string name="remove_from_favorites">Remove from Favorites</string>
+    <string name="favorite_any_media">Favorite any media</string>
+    <string name="favorite_any_media_summary">Adds the favorite star to every image and video, so you can send them from your GIF favorites.</string>
+    <string name="full_search_dates">Full search dates</string>
+    <string name="full_search_dates_summary">Shows the date and time of search results instead of how long ago they were sent.</string>
     <string name="hide_activity_invites">Hide activity invites</string>
     <string name="hide_blocked_messages">Hide blocked messages</string>
     <string name="hide_blocked_messages_summary">Hides messages from blocked and ignored users.</string>
@@ -42,6 +50,14 @@
     <string name="hide_group_chat_promotion">Hide group chat promotion</string>
     <string name="hide_link_cards">Hide link cards</string>
     <string name="hide_link_cards_summary">Hides link previews and keeps the links, attachments, emoji and stickers.</string>
+    <string name="hide_message_menu_bookmark">Hide Bookmark</string>
+    <string name="hide_message_menu_reminder">Hide Create Reminder</string>
+    <string name="hide_message_menu_create_thread">Hide Create Thread</string>
+    <string name="hide_message_menu_forward">Hide Forward</string>
+    <string name="hide_message_menu_apps">Hide Apps</string>
+    <string name="hide_message_menu_mark_unread">Hide Mark Unread</string>
+    <string name="hide_message_menu_copy_link">Hide Copy Message Link</string>
+    <string name="hide_message_menu_mention">Hide Mention</string>
     <string name="hide_nitro_buttons">Hide Nitro buttons</string>
     <string name="hide_picker_promotions">Hide picker promotions</string>
     <string name="hide_picker_promotions_summary">Hides Nitro promotions in emoji and sticker search.</string>
@@ -49,10 +65,21 @@
     <string name="hide_reactions">Hide reactions</string>
     <string name="hide_reply_previews">Hide reply previews</string>
     <string name="hide_reply_previews_summary">Hides the quoted message above replies.</string>
+    <string name="hide_settings_menu_family_center">Hide Family Center</string>
+    <string name="hide_settings_menu_clips">Hide Clips</string>
+    <string name="hide_settings_menu_scan_qr_code">Hide Scan QR Code</string>
+    <string name="hide_settings_menu_support">Hide Support</string>
+    <string name="hide_settings_menu_acknowledgements">Hide Acknowledgements</string>
+    <string name="hide_settings_menu_whats_new">Hide What\'s New</string>
     <string name="hide_shop_entry">Hide shop</string>
     <string name="hide_theme_activity_previews">Hide theme activity previews</string>
     <string name="hide_theme_activity_previews_summary">Hides activity cards in the Appearance preview.</string>
+    <string name="hide_top_server_emoji">Hide top server emoji</string>
+    <string name="hide_top_server_emoji_summary">Removes the server\'s top emoji from the emoji picker, so Frequently Used comes first.</string>
     <string name="hide_typing_indicator">Hide typing indicator</string>
+    <string name="hide_upload_menu_poll">Hide Poll</string>
+    <string name="hide_upload_menu_thread">Hide Thread</string>
+    <string name="hide_upload_menu_apps">Hide Apps</string>
     <string name="hide_typing_indicator_summary">Stops others from seeing that you are typing.</string>
     <string name="instant_chat_jumps">Instant chat jumps</string>
     <string name="instant_chat_jumps_summary">Jumps to messages without scrolling there.</string>
@@ -68,8 +95,16 @@
     <string name="local_themes_summary">Unlocks the Nitro themes on this phone.</string>
     <string name="mark_all_servers_read">Mark all servers as read</string>
     <string name="mark_all_servers_read_summary">Adds Mark All Servers As Read to every server\'s menu.</string>
+    <string name="message_translator">Translator</string>
+    <string name="message_translator_summary">Who translates messages. Reseam Translate and Google Translate receive the text they translate. The language of each message is detected on your phone.</string>
+    <string name="message_translator_reseam" translatable="false">Reseam Translate</string>
+    <string name="message_translator_google" translatable="false">Google Translate</string>
     <string name="moderator_badges">Moderator badges</string>
     <string name="moderator_badges_summary">Marks the owner, admins and moderators next to their names in chat.</string>
+    <string name="phone_mic_with_bluetooth">Phone mic with Bluetooth</string>
+    <string name="phone_mic_with_bluetooth_summary">In calls, keeps sound on Bluetooth headphones at full quality and records with the phone\'s microphone.</string>
+    <string name="plain_sticker_links">Plain sticker links</string>
+    <string name="plain_sticker_links_summary">Sends stickers as bare links, which Discord shows as just the image.</string>
     <string name="precise_timestamps">Precise timestamps</string>
     <string name="premium_app_icons">Premium app icons</string>
     <string name="premium_app_icons_summary">Unlocks the Nitro app icons.</string>
@@ -79,6 +114,31 @@
     <string name="quiet_super_reactions_summary">Stops Super Reaction animations from looping.</string>
     <string name="replies_without_pings">Replies without pings</string>
     <string name="replies_without_pings_summary">Starts replies with the mention turned off.</string>
+    <string name="review_db">ReviewDB reviews</string>
+    <string name="review_db_summary">Adds ReviewDB reviews to the message menu, to read and write reviews of the author. ReviewDB is a third-party service: opening reviews sends the user\'s ID to it, and writing one signs you in with your Discord account.</string>
+    <string name="review_db_menu">ReviewDB reviews</string>
+    <string name="reviews_of">Reviews of <xliff:g id="user">%1$s</xliff:g></string>
+    <string name="search_reviews">Search reviews</string>
+    <string name="reviews_loading">Loading reviews…</string>
+    <string name="no_reviews">No reviews yet</string>
+    <plurals name="review_count">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> review</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> reviews</item>
+    </plurals>
+    <string name="more_reviews">Show more reviews</string>
+    <string name="write_review">Write a review</string>
+    <string name="review_hint">Your review</string>
+    <string name="post_review">Post</string>
+    <string name="review_cancel">Cancel</string>
+    <string name="review_close">Close</string>
+    <string name="report_review">Report</string>
+    <string name="report_review_message">Report this review to ReviewDB\'s moderators?</string>
+    <string name="review_reported">Review reported</string>
+    <string name="delete_review">Delete</string>
+    <string name="review_db_sign_in">Sign in to ReviewDB</string>
+    <string name="review_db_sign_in_message">ReviewDB is a third-party service. Signing in authorizes its Discord app to see your username and avatar. Reviews you write are public.</string>
+    <string name="review_db_sign_in_action">Sign in</string>
+    <string name="review_db_failed">ReviewDB: <xliff:g id="reason">%1$s</xliff:g></string>
     <string name="reveal_spoilers">Reveal spoilers</string>
     <string name="server_details">Server details</string>
     <string name="server_details_summary">Shows a server\'s owner, creation date, members and boosts in its options.</string>
@@ -90,12 +150,26 @@
     <string name="static_stickers">Static stickers</string>
     <string name="sticker_links">Sticker links</string>
     <string name="sticker_links_summary">Sends locked stickers as image links.</string>
+    <string name="translate_messages">Translate messages</string>
+    <string name="translate_messages_summary">Adds Translate and Translate this chat to the message menu. Translations show under the original text, in your phone\'s language.</string>
+    <string name="translate_message">Translate</string>
+    <string name="show_original">Show original</string>
+    <string name="translate_chat">Translate this chat</string>
+    <string name="stop_translating_chat">Stop translating this chat</string>
+    <string name="translated_from">Translated from <xliff:g id="language">%1$s</xliff:g></string>
+    <string name="translating">Translating…</string>
+    <string name="translation_failed">Couldn\'t translate this message</string>
+    <string name="translation_unneeded">Already in your language</string>
+    <string name="translation_unavailable">Can\'t translate this language</string>
     <string name="section_chat">Chat</string>
     <string name="section_developer">Developer</string>
     <string name="section_layout">Layout</string>
     <string name="section_media">Media</string>
+    <string name="section_message_menu">Message menu</string>
     <string name="section_nitro">Nitro</string>
     <string name="section_privacy">Privacy</string>
     <string name="section_servers">Servers</string>
+    <string name="section_settings_menu">Settings menu</string>
+    <string name="section_upload_menu">Upload menu</string>
     <string name="section_appearance">Appearance</string>
 </resources>

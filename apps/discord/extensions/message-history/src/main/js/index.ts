@@ -1,6 +1,7 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+import { NativeModules } from "react-native";
 import ChannelMessages from "discord:lib/ChannelMessages.tsx";
 import { resolveHighlightThemedColors } from "discord:modules/messages/native/renderer/RowGeneratorUtils.tsx";
 
@@ -12,7 +13,6 @@ const DELETED_MARKER = "​";
 interface Shown {
     text: string;
     canRecordEdit: boolean;
-    edits: string[];
     editedAt: string | null;
     deleted: boolean;
 }
@@ -23,24 +23,51 @@ interface Message {
     content: string;
 }
 
+// A message as Discord's API sends it, the form the archive keeps so either client can show it again.
+type ApiMessage = Message & Record<string, unknown>;
+
+interface Action {
+    type: string;
+    channelId?: string;
+    message?: ApiMessage;
+    messages?: ApiMessage[];
+    hasMoreBefore?: boolean;
+    hasMoreAfter?: boolean;
+}
+
+interface Archive {
+    kept: ApiMessage[];
+    edits: Record<string, string[]>;
+}
+
+const archive = NativeModules.ReseamMessageArchive;
 const shownMessages = new Map<string, Shown>();
+const apiMessages = new Map<string, ApiMessage>();
+
+let saved: { kept: Map<string, ApiMessage>; edits: Map<string, string[]> } | null = null;
+
+function archived() {
+    if (saved == null) {
+        const { kept, edits } = JSON.parse(archive.load()) as Archive;
+        saved = { kept: new Map(kept.map(message => [message.id, message])), edits: new Map(Object.entries(edits)) };
+    }
+    return saved;
+}
 
 const messageKey = (channelId: string, messageId: string) => `${channelId}:${messageId}`;
 
-// Only text this phone showed is kept, once per shown version. Map order is the eviction order, so a
-// message moves to the end each time it is shown.
+// Map order is the eviction order, so a message moves to the end each time it is seen.
+function remember<T>(map: Map<string, T>, key: string, value: T) {
+    map.delete(key);
+    map.set(key, value);
+    if (map.size > MAX_MESSAGES) map.delete(map.keys().next().value!);
+}
+
+// Only text this phone showed is kept, once per shown version.
 function recordShown(message: Message): Shown {
     const key = messageKey(message.channel_id, message.id);
-    const shown = shownMessages.get(key) ?? {
-        text: message.content,
-        canRecordEdit: true,
-        edits: [],
-        editedAt: null,
-        deleted: false,
-    };
-    shownMessages.delete(key);
-    shownMessages.set(key, shown);
-    if (shownMessages.size > MAX_MESSAGES) shownMessages.delete(shownMessages.keys().next().value!);
+    const shown = shownMessages.get(key) ?? { text: message.content, canRecordEdit: true, editedAt: null, deleted: false };
+    remember(shownMessages, key, shown);
     if (shown.text !== message.content) shown.canRecordEdit = true;
     shown.text = message.content;
     return shown;
@@ -50,7 +77,13 @@ const canKeep = (channelId: string, messageId: string) =>
     shownMessages.has(messageKey(channelId, messageId)) && ChannelMessages.getOrCreate(channelId).has(messageId);
 
 function keepDeleted(channelId: string, messageIds: string[]) {
-    for (const id of messageIds) shownMessages.get(messageKey(channelId, id))!.deleted = true;
+    for (const id of messageIds) {
+        shownMessages.get(messageKey(channelId, id))!.deleted = true;
+        const message = apiMessages.get(id);
+        if (message == null) continue;
+        remember(archived().kept, id, message);
+        archive.keep(JSON.stringify(message));
+    }
     // The row diff compares messages by value, so a kept message must change to be drawn again.
     const messages = messageIds.reduce(
         (all, id) =>
@@ -64,37 +97,71 @@ function keepDeleted(channelId: string, messageIds: string[]) {
     ChannelMessages.commit(messages);
 }
 
-// Old versions show as code blocks, so they cannot mention anyone or create link cards.
-function codeBlock(text: string): string {
-    const longestRun = Math.max(2, ...(text.match(/`+/g) ?? []).map(run => run.length));
-    const fence = "`".repeat(longestRun + 1);
-    return `${fence}\n${text}\n${fence}`;
+const isDeleted = (message: Message) =>
+    shownMessages.get(messageKey(message.channel_id, message.id))?.deleted === true || archived().kept.has(message.id);
+
+// Snowflakes grow with time and never have leading zeros, so the longer id is the later one.
+const compareIds = (a: string, b: string) => a.length - b.length || (a < b ? -1 : a > b ? 1 : 0);
+
+// A load covers its oldest to newest message, or up to the chat's start or end when there is no more.
+function withKeptMessages(action: Action) {
+    const messages = action.messages!;
+    const ids = new Set(messages.map(message => message.id));
+    const oldest = messages.reduce<string | null>((min, { id }) => (min == null || compareIds(id, min) < 0 ? id : min), null);
+    const newest = messages.reduce<string | null>((max, { id }) => (max == null || compareIds(id, max) > 0 ? id : max), null);
+    const covered = (id: string) =>
+        (!action.hasMoreBefore || (oldest != null && compareIds(id, oldest) >= 0)) &&
+        (!action.hasMoreAfter || (newest != null && compareIds(id, newest) <= 0));
+    const missing = [...archived().kept.values()].filter(
+        message => message.channel_id === action.channelId && !ids.has(message.id) && covered(message.id),
+    );
+    if (missing.length > 0) action.messages = [...messages, ...missing].sort((a, b) => compareIds(b.id, a.id));
 }
 
-function displayText(content: string, shown: Shown): string {
-    const deleted = shown.deleted ? "\n\n[deleted]" : "";
-    const history = shown.edits.map((text, index) => `\n\n[previous edit ${index + 1}]\n${codeBlock(text)}`);
-    return content + deleted + history.join("");
-}
+// Old versions go above the text, so Discord's (edited) mark stays beside the text it marks.
+const quoted = (text: string) => text.split("\n").map(line => `> -# ${line}`).join("\n");
+
+const displayText = (content: string, edits: string[]) =>
+    [...edits.map(quoted), content.endsWith(DELETED_MARKER) ? content.slice(0, -DELETED_MARKER.length) : content]
+        .filter(part => part !== "")
+        .join("\n");
 
 export function withHistory(args: any) {
     if (args.isInlineReplyPreview) return args;
     const shown = recordShown(args.message);
-    if (args.isEditing || (!shown.deleted && shown.edits.length === 0)) return args;
-    return { ...args, message: args.message.set("content", displayText(args.message.content, shown)) };
+    const edits = archived().edits.get(args.message.id) ?? [];
+    if (args.isEditing || (!shown.deleted && edits.length === 0)) return args;
+    return { ...args, message: args.message.set("content", displayText(args.message.content, edits)) };
 }
 
 export function deletedHighlight(args: { message: Message; theme: unknown; isEditing: boolean }, highlight: unknown) {
-    if (args.isEditing || shownMessages.get(messageKey(args.message.channel_id, args.message.id))?.deleted !== true) {
-        return highlight;
-    }
+    if (args.isEditing || !isDeleted(args.message)) return highlight;
     const colors = resolveHighlightThemedColors(args.theme);
     return { backgroundColor: colors.automodBlockedBackgroundColor, gutterColor: colors.automodBlockedGutterColor };
 }
 
-// Kept text belongs to the account that saw it.
-export function onDispatch(action: { type: string }) {
-    if (action.type === "LOGOUT") shownMessages.clear();
+export function onDispatch(action: Action) {
+    switch (action.type) {
+        case "MESSAGE_CREATE":
+            remember(apiMessages, action.message!.id, { ...action.message! });
+            break;
+        case "MESSAGE_UPDATE": {
+            const known = apiMessages.get(action.message!.id);
+            if (known != null) Object.assign(known, action.message);
+            break;
+        }
+        case "LOAD_MESSAGES_SUCCESS":
+            for (const message of action.messages!) remember(apiMessages, message.id, { ...message });
+            withKeptMessages(action);
+            break;
+        // What was kept belongs to the account that saw it.
+        case "LOGOUT":
+            shownMessages.clear();
+            apiMessages.clear();
+            saved = { kept: new Map(), edits: new Map() };
+            archive.clear();
+            break;
+    }
 }
 
 // True when the message stays, marked deleted; Flux then redraws its row.
@@ -125,7 +192,9 @@ export function recordEdit(message: Message, update: any, updated: Message) {
         update.edited_timestamp != null && typeof update.content === "string" && updated.content !== message.content;
     if (shown?.canRecordEdit && isTextEdit && String(update.edited_timestamp) !== shown.editedAt) {
         shown.editedAt = String(update.edited_timestamp);
-        shown.edits = [...shown.edits, shown.text.slice(0, MAX_EDIT_LENGTH)].slice(-MAX_EDITS);
         shown.canRecordEdit = false;
+        const edits = [...(archived().edits.get(message.id) ?? []), shown.text.slice(0, MAX_EDIT_LENGTH)].slice(-MAX_EDITS);
+        remember(archived().edits, message.id, edits);
+        archive.setEdits(message.id, edits);
     }
 }

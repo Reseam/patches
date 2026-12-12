@@ -20,9 +20,10 @@ import app.reseam.patches.discord.core.DISCORD
 
 val phoenixRuntime = patch {
     compatibleWith(DISCORD)
+    dependsOn(phoenixMotionValues)
 
     execute {
-        val table = nameTable.method.instructions.mapNotNull { it.stringValue?.substringBeforeLast(' ') }.toSet()
+        val table = nameTableClinit.method.instructions.mapNotNull { it.stringValue }.flatMap { it.split('\n') }.toSet()
         val missing = RuntimeNames.used.filterNot(table::contains)
         check(missing.isEmpty()) { "Discord's Phoenix bridge lacks names the runtime uses, regenerate its schema: ${missing.joinToString()}" }
 
@@ -43,13 +44,15 @@ val phoenixRuntime = patch {
             whenNull(frame) { returnVoid() }
             capture("frame").assign(frame)
         }
+        eventSender.after { PhoenixBridge.delivered() }
         applyOps.before {
             val batch = PhoenixBridge.views(param(0), param(1))
             param(0).assign(batch)
             param(1).assign(batch.size())
         }
-        bytecode.redirectCalls("com.discord.nativeapp.bridge.WasmRuntime", "nativeDispatch", PhoenixBridge.dispatch)
-        PhoenixBridge.names.implement { returnValue(call(nameTable)) }
+        val redirected = bytecode.redirectCalls("com.discord.nativeapp.leyline.bridge.WasmRuntime", "nativeDispatch", PhoenixBridge.dispatch)
+        check(redirected > 0) { "Discord's Phoenix bridge dispatch moved, the runtime can't intercept guest events" }
+        PhoenixBridge.names.implement { returnValue(staticField(nameTable)) }
         PhoenixBridge.props.implement { returnValue(staticField(viewProps)) }
         PhoenixBridge.render.implement {
             param(0).cast(guestApplyOps.owner).call(guestApplyOps, param(1), param(2))
@@ -86,11 +89,13 @@ private val gatewayFrame = method("gatewayFrame") {
     paramCount(4)
 }
 
-// GuestHost.applyOps hands each batch to the UIManager module, which consumes it here.
+// GuestHost.applyOps hands each batch to the UIManager module, which parses it here. Only the batch and
+// its length are pinned: the rest of the signature changes between builds.
 private val applyOps = method("applyOps") {
     strings("view wire version ")
-    params("[B", Type.Int)
-    returns(Type.Void)
+    param(0, "[B")
+    param(1, Type.Int)
+    paramCount(3)
 }
 
 private val guestApplyOps = method("guestApplyOps") {
@@ -105,11 +110,15 @@ private val viewProps = method("viewPropTable") {
     strings("accessibilityId", "swipeStages", "rowAccessibilityActions")
 }.field("viewProps") { type("[Ljava/lang/String;") }
 
-private val nameTable = method("bridgeNameTable") {
-    stringsStartingWith("Networking.request ")
-    returns("[Ljava/lang/String;")
+// A class initializer splits newline-joined literals into the host-name table, indexed by name id.
+private val nameTableClinit = method("bridgeNameTable") {
+    name("<clinit>")
+    stringsContaining("\nNetworking.request\n")
+    returns(Type.Void)
     paramCount(0)
 }
+
+private val nameTable = nameTableClinit.field("bridgeNames") { type("[Ljava/lang/String;") }
 
 // The host queues an event as its frame in an entry, the entry in an item, and the item on its queue.
 private val eventSender = method("eventSender") { strings("guest.enqueue:?") }

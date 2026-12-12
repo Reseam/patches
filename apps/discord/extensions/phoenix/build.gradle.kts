@@ -3,5 +3,8 @@
 
 dependencies {
     compileOnly(project(":shared:bundle"))
-    implementation("app.reseam:phoenix-runtime:0.1.0")
+    compileOnly(project(":apps:discord:extensions:message-history-native"))
+    compileOnly(project(":apps:discord:extensions:reviews-native"))
+    compileOnly(project(":apps:discord:extensions:translate-native"))
+    implementation("app.reseam:phoenix-runtime:0.1.2")
 }

@@ -6,6 +6,8 @@ package app.reseam.discord.themes
 import android.content.ClipData
 import android.content.Intent
 import androidx.core.content.FileProvider
+import app.reseam.bundle.readAtomically
+import app.reseam.bundle.writeAtomically
 import com.facebook.react.bridge.ReactApplicationContext
 import com.facebook.react.bridge.ReactContextBaseJavaModule
 import com.facebook.react.bridge.ReactMethod

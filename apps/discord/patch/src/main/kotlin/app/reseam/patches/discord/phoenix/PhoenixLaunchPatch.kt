@@ -21,6 +21,7 @@ import app.reseam.patches.discord.core.discordSettings
 val grantPhoenixAccess = patch(DiscordPatchStrings.grantPhoenixAccess) {
     description(DiscordPatchStrings.grantPhoenixAccessDescription)
     compatibleWith(DISCORD)
+    dependsOn(phoenixMotionValues)
 
     execute {
         appAccessCheck.replaceBytes(
@@ -48,13 +49,13 @@ val defaultToPhoenix = patch(DiscordPatchStrings.defaultToPhoenix) {
     }
 }
 
-// The evaluator is the second function referencing the string. It returns its enum through x8, so
-// the bytes store the granted variant instead of using alwaysReturn.
+// The evaluator is the third function referencing the string, after an exposure helper and a boolean
+// check. It returns its enum through x8, so the bytes store the granted variant instead of using alwaysReturn.
 private val appAccessCheck = nativeFunction("phoenixAccessEvaluator") {
     library("liblibdiscord_wasm_host.so")
     abi(NativeAbi.ARM64_V8A)
     referencesString("2026-11-phoenix-app-access")
-    nth(1)
+    nth(2)
 }
 
 // Decides whether this launch runs Phoenix: it needs the stored launch_client to name Phoenix and

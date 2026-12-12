@@ -21,15 +21,6 @@ val changeVersionCode = patch(UniversalPatchStrings.changeVersionCode) {
         val versionCode = chosen.toIntOrNull()?.takeIf { it > 0 }
             ?: error("Version code: '$chosen' is not a whole number from 1 to ${Int.MAX_VALUE}")
 
-        // Split APKs must agree on the version code, so every component's manifest gets it.
-        for (name in manifest.components()) {
-            val component = manifest.component(name)
-
-            val previousVersionCode =
-                component.versionCode ?: error("Version code: $name has no versionCode")
-
-            component.setVersionCode(versionCode)
-            log.info("Version code: $name versionCode $previousVersionCode -> $versionCode.")
-        }
+        setVersionCode { versionCode }
     }
 }

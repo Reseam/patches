@@ -44,17 +44,27 @@ internal fun protoFields(message: ByteArray): List<ProtoField> = buildList {
 }
 
 internal fun protoMessage(fields: List<ProtoField>): ByteArray = ByteArrayOutputStream().apply {
-    fun varint(value: Long) {
-        var rest = value
-        while (rest >= 0x80) {
-            write(((rest and 0x7F) or 0x80).toInt())
-            rest = rest ushr 7
-        }
-        write(rest.toInt())
-    }
     for (field in fields) {
-        varint((field.number.toLong() shl 3) or field.type.toLong())
-        if (field.type == LENGTH_DELIMITED) varint(field.value.size.toLong())
+        writeVarint((field.number.toLong() shl 3) or field.type.toLong())
+        if (field.type == LENGTH_DELIMITED) writeVarint(field.value.size.toLong())
         write(field.value)
     }
 }.toByteArray()
+
+internal fun varintField(number: Int, value: Long) = ProtoField(number, VARINT, ByteArrayOutputStream().apply { writeVarint(value) }.toByteArray())
+
+internal fun stringField(number: Int, value: String) = ProtoField(number, LENGTH_DELIMITED, value.toByteArray())
+
+internal fun messageField(number: Int, fields: List<ProtoField>) = ProtoField(number, LENGTH_DELIMITED, protoMessage(fields))
+
+internal val ProtoField.varint: Long
+    get() = value.foldIndexed(0L) { index, sum, byte -> sum or ((byte.toLong() and 0x7F) shl (7 * index)) }
+
+private fun ByteArrayOutputStream.writeVarint(value: Long) {
+    var rest = value
+    while (rest >= 0x80) {
+        write(((rest and 0x7F) or 0x80).toInt())
+        rest = rest ushr 7
+    }
+    write(rest.toInt())
+}

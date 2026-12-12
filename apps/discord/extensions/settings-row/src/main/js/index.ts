@@ -25,3 +25,8 @@ export function addReseamRow(settings: { SETTING_RENDERER_CONFIG: Record<string,
 export function withReseamSection<List extends { sections: { settings: string[] }[] }>(list: List): List {
     return { ...list, sections: [{ label: "Reseam", settings: [RESEAM_SETTINGS] }, ...list.sections] };
 }
+
+export function withoutRow(settings: { SETTING_RENDERER_CONFIG: Record<string, any> }, key: string) {
+    const rows = settings.SETTING_RENDERER_CONFIG;
+    settings.SETTING_RENDERER_CONFIG = Object.freeze({ ...rows, [key]: { ...rows[key], usePredicate: () => false } });
+}

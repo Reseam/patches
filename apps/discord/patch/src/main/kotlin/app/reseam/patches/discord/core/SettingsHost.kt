@@ -16,10 +16,11 @@ import app.reseam.patches.bundle.moduleExports
 import app.reseam.patches.bundle.reseamAbout
 import app.reseam.patches.bundle.reseamBrand
 import app.reseam.patches.discord.phoenix.phoenixRuntime
+import app.reseam.patches.discord.update.stableVersionCode
 
 val discordSettings = settingsHost("discord") {
     compatibleWith(DISCORD)
-    dependsOn(discordModules, phoenixRuntime)
+    dependsOn(discordModules, phoenixRuntime, stableVersionCode)
     brand(reseamBrand)
     about(reseamAbout)
 
