@@ -3,6 +3,9 @@
 
 package app.reseam.x.translate
 
+import app.reseam.translate.GoogleTranslate
+import app.reseam.translate.ReseamTranslate
+import app.reseam.translate.TranslationService
 import app.reseam.x.settings.XSettings
 
 /** Who translates posts, as chosen in settings. Grok and None leave posts to X. */

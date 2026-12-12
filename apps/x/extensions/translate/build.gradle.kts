@@ -3,6 +3,7 @@
 
 dependencies {
     compileOnly(project(":shared:bundle"))
+    compileOnly(project(":shared:translate"))
     compileOnly(project(":apps:x:extensions:api"))
     compileOnly(project(":apps:x:extensions:featureswitches"))
 }

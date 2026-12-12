@@ -3,6 +3,8 @@
 
 package app.reseam.x.translate
 
+import app.reseam.translate.TranslationKey
+import app.reseam.translate.engineLanguage
 import app.reseam.x.api.ApiRequest
 import app.reseam.x.api.ApiResponder
 import java.util.Locale

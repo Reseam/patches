@@ -1,7 +1,7 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-package app.reseam.x.translate
+package app.reseam.translate
 
 import app.reseam.bundle.send
 import app.reseam.bundle.strings
@@ -10,7 +10,7 @@ import org.json.JSONArray
 import org.json.JSONObject
 
 /** Google Translate through its keyless web endpoint (`client=gtx`). */
-internal object GoogleTranslate : TranslationService {
+object GoogleTranslate : TranslationService {
     private const val API = "https://translate.googleapis.com/translate_a"
 
     override val name = "Google Translate"

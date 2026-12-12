@@ -1,14 +1,14 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-package app.reseam.x.translate
+package app.reseam.translate
 
 import app.reseam.bundle.send
 import app.reseam.bundle.strings
 import org.json.JSONArray
 import org.json.JSONObject
 
-internal object ReseamTranslate : TranslationService {
+object ReseamTranslate : TranslationService {
     private const val API = "https://api.reseam.app/v1/translate"
 
     override val name = "Reseam Translate"
