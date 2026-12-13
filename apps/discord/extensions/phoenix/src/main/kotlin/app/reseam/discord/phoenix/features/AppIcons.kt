@@ -28,7 +28,7 @@ internal object AppIcons {
     private val radio = AppIconRow.part(view { follows(label) })
 
     init {
-        Views.hide(view { kind("stack"); contains(icon("ic_mana_nitro_wheel")); follows(view { contains(AppIconRow.match) }) })
+        Views.hide(view { kind("stack"); follows(view { contains(AppIconRow.match) }); contains(icon("ic_mana_nitro_wheel")) })
         Views.on(AppIconRow, "press") { _, id, _ ->
             Host.request(AppIcon.Set, AppIconResult, AppIconResult::id, { request -> AppIcon.Set(id, request) }) { result ->
                 result.error?.let { Log.w("Reseam", "app icon: $it") }

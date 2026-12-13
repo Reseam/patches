@@ -30,7 +30,7 @@ internal val ROW_SUBTITLE = view { matching(TEXT); follows(TEXT) }
 internal val ROW_TRAILING = view { last(); follows(view { child(TEXT) }) }
 
 // A row of Discord's settings, by the icon it shows, since its id is its translated label.
-internal fun settingsRow(icon: ViewMatch) = view { matching(ROW); contains(icon); within(view { accessibilityId("settings-phone") }) }
+internal fun settingsRow(icon: ViewMatch) = view { matching(ROW); within(view { accessibilityId("settings-phone") }); contains(icon) }
 
 private val hiddenRows = ConcurrentHashMap<ViewMatch, Gate>()
 

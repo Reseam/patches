@@ -97,7 +97,7 @@ fun hideShopEntry(gate: Gate) = gate {
 @Export
 fun hideGiftCards(gate: Gate) = gate {
     (listOf(view { accessibilityIdStartingWith("gift-embed") }) + GIFT_ART).forEach { part ->
-        Views.hide(view { kind("stack"); contains(part); within(MESSAGE_ROW) })
+        Views.hide(view { kind("stack"); within(MESSAGE_ROW); contains(part) })
     }
 }
 
@@ -131,7 +131,7 @@ fun hideContactSyncPrompt(gate: Gate) = gate {
     Views.hide(view { accessibilityId("add-friends-find") })
 }
 
-private fun profileTab(icon: ViewMatch) = view { on("press"); contains(icon); within(view { accessibilityId("you-nav") }) }
+private fun profileTab(icon: ViewMatch) = view { on("press"); within(view { accessibilityId("you-nav") }); contains(icon) }
 
 // The profile's upsell card offers Nitro and the Shop; it goes once neither button is left.
 private object ProfileUpsell {
