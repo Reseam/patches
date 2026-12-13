@@ -6,14 +6,14 @@ package app.reseam.patches.discord.phoenix
 import app.reseam.discord.settings.DiscordSettings
 import app.reseam.discord.settings.DiscordStrings
 import app.reseam.patch.NativeAbi
-import app.reseam.patch.alwaysReturn
+import app.reseam.patch.before
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.nativeFunction
 import app.reseam.patch.patch
 import app.reseam.patch.replaceBytes
-import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
+import app.reseam.patch.settings.valueOf
 import app.reseam.patches.discord.DiscordPatchStrings
 import app.reseam.patches.discord.core.DISCORD
 import app.reseam.patches.discord.core.discordSettings
@@ -43,9 +43,7 @@ val defaultToPhoenix = patch(DiscordPatchStrings.defaultToPhoenix) {
     settings(discordSettings, section(DiscordStrings.sectionDeveloper, DiscordSettings.defaultToPhoenix))
 
     execute {
-        gate(DiscordSettings.defaultToPhoenix) {
-            launchDecision.alwaysReturn(true)
-        }
+        launchDecision.before { returnValue(valueOf(DiscordSettings.defaultToPhoenix)) }
     }
 }
 
@@ -58,11 +56,10 @@ private val appAccessCheck = nativeFunction("phoenixAccessEvaluator") {
     nth(2)
 }
 
-// Decides whether this launch runs Phoenix: it needs the stored launch_client to name Phoenix and
-// fewer than three unhealthy launches. The counter only clears on a healthy Phoenix launch, so once
-// React Native is forced, by a stored choice or three crash fallbacks, the toggle alone never brings
-// Phoenix back. Forcing it makes the toggle the real switch; the launch still falls back to React
-// Native when Phoenix fails to start.
+// Decides whether this launch runs Phoenix from the stored launch_client and the count of unhealthy
+// launches. Discord's rollout stores Phoenix for accounts it moves, and the count only clears on a
+// healthy Phoenix launch, so the setting decides instead, both ways; the launch still falls back to
+// React Native when Phoenix fails to start.
 private val launchDecision = method("launchDecision") {
     inClass(klass("com.discord.phoenix_launch.PhoenixLaunch"))
     strings("launch_client", "Phoenix didn't stay up for 3 launches; launching React Native")

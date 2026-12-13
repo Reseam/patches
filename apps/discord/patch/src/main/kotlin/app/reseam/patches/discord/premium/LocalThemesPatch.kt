@@ -30,7 +30,7 @@ val localThemes = patch(DiscordPatchStrings.localThemes) {
             isPreview.alwaysReturn(false)
             initialize.setArgument(0, "canUseClientThemes", true)
             themePicker.before { param(0).assign(LocalThemes.withoutPreview(param(0))) }
-            shouldSync.before { whenEqual(param(0), string("appearance")) { returnFalse() } }
+            selectivelySyncedUpdate.before { param(0).assign(LocalThemes.withLocalAppearance(param(0))) }
         }
     }
 }
@@ -59,8 +59,8 @@ private val themePicker = function {
     paramCount(1)
 }
 
-private val shouldSync = function {
-    name("shouldSync")
-    strings("shouldSync")
+private val selectivelySyncedUpdate = function {
+    name("handleSelectivelySyncedUserSettingsUpdate")
+    strings("changes", "shouldSync", "settings")
     paramCount(1)
 }

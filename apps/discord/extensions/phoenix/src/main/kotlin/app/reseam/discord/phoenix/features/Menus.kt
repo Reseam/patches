@@ -15,12 +15,16 @@ fun hideMessageAction(gate: Gate, action: String) = gate {
     hideRow(view { accessibilityId(MessageAction.id(action)) }, gate)
 }
 
-// The bar of the composer's upload menu, the one holding Files.
-private val UPLOAD_BAR = view { child(view { on("press"); contains(icon("ic_mana_attachment")) }) }
+// An item of the composer's upload menus, its icon its own child. The + button holds its long-press menu
+// and with it every item's icon, but none as a child.
+private fun uploadItem(iconName: String) = view { on("press"); child(icon(iconName)) }
+
+// The upload bar and the + button's long-press menu, both holding Files.
+private val UPLOAD_MENU = view { child(uploadItem("ic_mana_attachment")) }
 
 @Export
 fun hideUploadMenuItem(gate: Gate, iconName: String) = gate {
-    Views.hide(view { on("press"); contains(icon(iconName)); within(UPLOAD_BAR) })
+    Views.hide(view { matching(uploadItem(iconName)); within(UPLOAD_MENU) })
 }
 
 // Settings rows by Discord's key for them. What's New, in a list of its own, shows the icon of Acknowledgements,

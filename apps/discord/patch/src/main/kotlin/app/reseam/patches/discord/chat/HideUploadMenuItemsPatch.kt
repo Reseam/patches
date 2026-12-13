@@ -18,11 +18,11 @@ import app.reseam.patches.discord.core.discordSettings
 import app.reseam.patches.discord.phoenix.phoenix
 import app.reseam.patches.discord.phoenix.phoenixRuntime
 
-private class UploadItem(val setting: ToggleSetting, val icon: String, val phoenixIcon: String)
+private class UploadItem(val setting: ToggleSetting, val icon: String, vararg val phoenixIcons: String)
 
 private val items = listOf(
     UploadItem(DiscordSettings.hideUploadMenuPoll, "PollsIcon", "ic_mana_polls"),
-    UploadItem(DiscordSettings.hideUploadMenuThread, "ThreadIcon", "ic_mana_thread"),
+    UploadItem(DiscordSettings.hideUploadMenuThread, "ThreadIcon", "ic_mana_thread", "ic_mana_thread_plus"),
     UploadItem(DiscordSettings.hideUploadMenuApps, "AppsIcon", "ic_mana_apps"),
 )
 
@@ -35,7 +35,7 @@ val hideUploadMenuItems = patch(DiscordPatchStrings.hideUploadMenuItems) {
     execute {
         for (item in items) {
             gate(item.setting) {
-                phoenix(Menus.hideUploadMenuItem, item.phoenixIcon)
+                item.phoenixIcons.forEach { phoenix(Menus.hideUploadMenuItem, it) }
                 uploadMenuItems.after { returnValue(MenuItems.withoutItems(result, string(item.icon))) }
             }
         }
