@@ -113,7 +113,7 @@
     <string name="replies_without_pings">ตอบกลับโดยไม่ปิง</string>
     <string name="replies_without_pings_summary">เริ่มการตอบกลับโดยปิดการกล่าวถึง</string>
     <string name="review_db">รีวิว ReviewDB</string>
-    <string name="review_db_summary">เพิ่มรีวิว ReviewDB ในเมนูข้อความ เพื่ออ่านและเขียนรีวิวเกี่ยวกับผู้เขียน ReviewDB เป็นบริการของบุคคลที่สาม การเปิดรีวิวจะส่ง ID ของผู้ใช้ไปยังบริการนั้น และการเขียนรีวิวจะให้คุณลงชื่อเข้าใช้ด้วยบัญชี Discord</string>
+    <string name="review_db_summary">เพิ่มรีวิว ReviewDB ในโปรไฟล์ เพื่ออ่านและเขียนรีวิวเกี่ยวกับผู้ใช้ ReviewDB เป็นบริการของบุคคลที่สาม การเปิดรีวิวจะส่ง ID ของผู้ใช้ไปยังบริการนั้น และการเขียนรีวิวจะให้คุณลงชื่อเข้าใช้ด้วยบัญชี Discord</string>
     <string name="review_db_menu">รีวิว ReviewDB</string>
     <string name="reviews_of">รีวิวของ <xliff:g id="user">%1$s</xliff:g></string>
     <string name="search_reviews">ค้นหารีวิว</string>

@@ -41,7 +41,7 @@
     <string name="reveal_spoilers">स्पॉइलर दिखाएँ</string>
     <string name="reveal_spoilers_description">स्पॉइलर बिना टैप किए दिखाता है।</string>
     <string name="review_db">ReviewDB समीक्षाएं</string>
-    <string name="review_db_description">मैसेज मेन्यू में ReviewDB समीक्षाएं जोड़ता है, ताकि आप लेखक के बारे में समीक्षाएं पढ़ और लिख सकें. ReviewDB एक तृतीय-पक्ष सेवा है.</string>
+    <string name="review_db_description">प्रोफ़ाइल में ReviewDB समीक्षाएं जोड़ता है, ताकि आप उपयोगकर्ता के बारे में समीक्षाएं पढ़ और लिख सकें. ReviewDB एक तृतीय-पक्ष सेवा है.</string>
     <string name="show_blocked_messages">ब्लॉक किए गए मैसेज दिखाएँ</string>
     <string name="show_blocked_messages_description">ब्लॉक किए गए लोगों के मैसेज उन्हें अनब्लॉक किए बिना दिखाता है।</string>
     <string name="skip_masked_link_warnings">छिपे लिंक की चेतावनी छोड़ें</string>

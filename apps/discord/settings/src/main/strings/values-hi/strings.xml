@@ -113,7 +113,7 @@
     <string name="replies_without_pings">बिना पिंग के जवाब</string>
     <string name="replies_without_pings_summary">जवाब की शुरुआत में मेंशन बंद रहता है।</string>
     <string name="review_db">ReviewDB समीक्षाएं</string>
-    <string name="review_db_summary">मैसेज मेन्यू में ReviewDB समीक्षाएं जोड़ता है, ताकि आप लेखक के बारे में समीक्षाएं पढ़ और लिख सकें. ReviewDB एक तृतीय-पक्ष सेवा है: समीक्षाएं खोलने पर उपयोगकर्ता की ID उसे भेजी जाती है, और समीक्षा लिखने के लिए आप अपने Discord खाते से साइन इन करते हैं.</string>
+    <string name="review_db_summary">प्रोफ़ाइल में ReviewDB समीक्षाएं जोड़ता है, ताकि आप उपयोगकर्ता के बारे में समीक्षाएं पढ़ और लिख सकें. ReviewDB एक तृतीय-पक्ष सेवा है: समीक्षाएं खोलने पर उपयोगकर्ता की ID उसे भेजी जाती है, और समीक्षा लिखने के लिए आप अपने Discord खाते से साइन इन करते हैं.</string>
     <string name="review_db_menu">ReviewDB समीक्षाएं</string>
     <string name="reviews_of"><xliff:g id="user">%1$s</xliff:g> की समीक्षाएं</string>
     <string name="search_reviews">समीक्षाओं में खोजें</string>

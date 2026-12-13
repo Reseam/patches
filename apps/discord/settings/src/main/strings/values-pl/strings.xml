@@ -113,7 +113,7 @@
     <string name="replies_without_pings">Odpowiedzi bez pingów</string>
     <string name="replies_without_pings_summary">Rozpoczyna odpowiedzi z wyłączoną wzmianką.</string>
     <string name="review_db">Opinie ReviewDB</string>
-    <string name="review_db_summary">Dodaje opinie ReviewDB do menu wiadomości, aby czytać i pisać opinie o autorze. ReviewDB to usługa firmy zewnętrznej: otwarcie opinii wysyła do niej identyfikator użytkownika, a napisanie opinii loguje Cię kontem Discord.</string>
+    <string name="review_db_summary">Dodaje opinie ReviewDB do profili, aby czytać i pisać opinie o użytkowniku. ReviewDB to usługa firmy zewnętrznej: otwarcie opinii wysyła do niej identyfikator użytkownika, a napisanie opinii loguje Cię kontem Discord.</string>
     <string name="review_db_menu">Opinie ReviewDB</string>
     <string name="reviews_of">Opinie o użytkowniku <xliff:g id="user">%1$s</xliff:g></string>
     <string name="search_reviews">Szukaj w opiniach</string>

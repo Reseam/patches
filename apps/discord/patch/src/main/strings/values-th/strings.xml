@@ -41,7 +41,7 @@
     <string name="reveal_spoilers">เปิดเผยสปอยเลอร์</string>
     <string name="reveal_spoilers_description">แสดงสปอยเลอร์โดยไม่ต้องแตะ</string>
     <string name="review_db">รีวิว ReviewDB</string>
-    <string name="review_db_description">เพิ่มรีวิว ReviewDB ในเมนูข้อความ เพื่ออ่านและเขียนรีวิวเกี่ยวกับผู้เขียน ReviewDB เป็นบริการของบุคคลที่สาม</string>
+    <string name="review_db_description">เพิ่มรีวิว ReviewDB ในโปรไฟล์ เพื่ออ่านและเขียนรีวิวเกี่ยวกับผู้ใช้ ReviewDB เป็นบริการของบุคคลที่สาม</string>
     <string name="show_blocked_messages">แสดงข้อความที่บล็อก</string>
     <string name="show_blocked_messages_description">แสดงข้อความจากผู้ใช้ที่บล็อกโดยไม่ต้องเลิกบล็อก</string>
     <string name="skip_masked_link_warnings">ข้ามคำเตือนลิงก์ที่ซ่อนไว้</string>

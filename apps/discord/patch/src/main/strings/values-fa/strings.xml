@@ -41,7 +41,7 @@
     <string name="reveal_spoilers">نمایش اسپویلرها</string>
     <string name="reveal_spoilers_description">اسپویلرها را بدون نیاز به ضربه زدن نشان می‌دهد.</string>
     <string name="review_db">نظرهای ReviewDB</string>
-    <string name="review_db_description">نظرهای ReviewDB را به منوی پیام اضافه می‌کند تا نظرها دربارهٔ نویسنده را بخوانید و بنویسید. ReviewDB یک سرویس شخص ثالث است.</string>
+    <string name="review_db_description">نظرهای ReviewDB را به نمایه‌ها اضافه می‌کند تا نظرها دربارهٔ کاربر را بخوانید و بنویسید. ReviewDB یک سرویس شخص ثالث است.</string>
     <string name="show_blocked_messages">نمایش پیام‌های مسدودشده</string>
     <string name="show_blocked_messages_description">پیام‌های کاربران مسدودشده را بدون رفع مسدودیت نشان می‌دهد.</string>
     <string name="skip_masked_link_warnings">رد شدن از هشدار پیوندهای پنهان</string>

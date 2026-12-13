@@ -41,7 +41,7 @@
     <string name="reveal_spoilers">Révéler les spoilers</string>
     <string name="reveal_spoilers_description">Affiche les spoilers sans avoir à toucher.</string>
     <string name="review_db">Avis ReviewDB</string>
-    <string name="review_db_description">Ajoute les avis ReviewDB au menu du message, pour lire et rédiger des avis sur l’auteur. ReviewDB est un service tiers.</string>
+    <string name="review_db_description">Ajoute les avis ReviewDB aux profils, pour lire et rédiger des avis sur l’utilisateur. ReviewDB est un service tiers.</string>
     <string name="show_blocked_messages">Afficher les messages bloqués</string>
     <string name="show_blocked_messages_description">Affiche les messages des utilisateurs bloqués sans les débloquer.</string>
     <string name="skip_masked_link_warnings">Ignorer les avertissements de liens masqués</string>

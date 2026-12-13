@@ -41,7 +41,7 @@
     <string name="reveal_spoilers">كشف محتوى الحرق</string>
     <string name="reveal_spoilers_description">يعرض محتوى الحرق دون الحاجة إلى النقر.</string>
     <string name="review_db">مراجعات ReviewDB</string>
-    <string name="review_db_description">يضيف مراجعات ReviewDB إلى قائمة الرسالة لقراءة المراجعات عن الكاتب وكتابتها. ReviewDB خدمة تابعة لجهة خارجية.</string>
+    <string name="review_db_description">يضيف مراجعات ReviewDB إلى الملفات الشخصية لقراءة المراجعات عن المستخدم وكتابتها. ReviewDB خدمة تابعة لجهة خارجية.</string>
     <string name="show_blocked_messages">إظهار الرسائل المحظورة</string>
     <string name="show_blocked_messages_description">يعرض رسائل المستخدمين المحظورين دون إلغاء حظرهم.</string>
     <string name="skip_masked_link_warnings">تخطي تحذيرات الروابط المقنّعة</string>

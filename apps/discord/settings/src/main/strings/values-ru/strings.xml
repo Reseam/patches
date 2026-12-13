@@ -113,7 +113,7 @@
     <string name="replies_without_pings">Ответы без пинга</string>
     <string name="replies_without_pings_summary">Ответы начинаются с отключённым упоминанием.</string>
     <string name="review_db">Отзывы ReviewDB</string>
-    <string name="review_db_summary">Добавляет отзывы ReviewDB в меню сообщения, чтобы читать и писать отзывы об авторе. ReviewDB — сторонний сервис: при открытии отзывов ему отправляется ID пользователя, а чтобы написать отзыв, нужно войти через аккаунт Discord.</string>
+    <string name="review_db_summary">Добавляет отзывы ReviewDB в профили, чтобы читать и писать отзывы о пользователе. ReviewDB — сторонний сервис: при открытии отзывов ему отправляется ID пользователя, а чтобы написать отзыв, нужно войти через аккаунт Discord.</string>
     <string name="review_db_menu">Отзывы ReviewDB</string>
     <string name="reviews_of">Отзывы о пользователе <xliff:g id="user">%1$s</xliff:g></string>
     <string name="search_reviews">Поиск по отзывам</string>

@@ -41,7 +41,7 @@
     <string name="reveal_spoilers">스포일러 표시</string>
     <string name="reveal_spoilers_description">탭하지 않아도 스포일러를 표시합니다.</string>
     <string name="review_db">ReviewDB 리뷰</string>
-    <string name="review_db_description">메시지 메뉴에 ReviewDB 리뷰를 추가해 작성자에 대한 리뷰를 읽고 쓸 수 있게 합니다. ReviewDB는 서드파티 서비스입니다.</string>
+    <string name="review_db_description">프로필에 ReviewDB 리뷰를 추가해 사용자에 대한 리뷰를 읽고 쓸 수 있게 합니다. ReviewDB는 서드파티 서비스입니다.</string>
     <string name="show_blocked_messages">차단한 메시지 표시</string>
     <string name="show_blocked_messages_description">차단을 해제하지 않고 차단한 사용자의 메시지를 표시합니다.</string>
     <string name="skip_masked_link_warnings">가려진 링크 경고 건너뛰기</string>

@@ -41,7 +41,7 @@
     <string name="reveal_spoilers">Spoiler aufdecken</string>
     <string name="reveal_spoilers_description">Zeigt Spoiler ohne Antippen.</string>
     <string name="review_db">ReviewDB-Bewertungen</string>
-    <string name="review_db_description">Fügt dem Nachrichtenmenü ReviewDB-Bewertungen hinzu, um Bewertungen über den Verfasser zu lesen und zu schreiben. ReviewDB ist ein Drittanbieterdienst.</string>
+    <string name="review_db_description">Fügt Profilen ReviewDB-Bewertungen hinzu, um Bewertungen über den Nutzer zu lesen und zu schreiben. ReviewDB ist ein Drittanbieterdienst.</string>
     <string name="show_blocked_messages">Blockierte Nachrichten anzeigen</string>
     <string name="show_blocked_messages_description">Zeigt Nachrichten blockierter Nutzer, ohne die Blockierung aufzuheben.</string>
     <string name="skip_masked_link_warnings">Warnungen bei maskierten Links überspringen</string>

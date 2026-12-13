@@ -113,7 +113,7 @@
     <string name="replies_without_pings">ردود بلا إشارة</string>
     <string name="replies_without_pings_summary">يبدأ الردود مع إيقاف الإشارة.</string>
     <string name="review_db">مراجعات ReviewDB</string>
-    <string name="review_db_summary">يضيف مراجعات ReviewDB إلى قائمة الرسالة لقراءة المراجعات عن الكاتب وكتابتها. ReviewDB خدمة تابعة لجهة خارجية: فتح المراجعات يرسل إليها معرّف المستخدم، وكتابة مراجعة تسجّل دخولك بحساب Discord.</string>
+    <string name="review_db_summary">يضيف مراجعات ReviewDB إلى الملفات الشخصية لقراءة المراجعات عن المستخدم وكتابتها. ReviewDB خدمة تابعة لجهة خارجية: فتح المراجعات يرسل إليها معرّف المستخدم، وكتابة مراجعة تسجّل دخولك بحساب Discord.</string>
     <string name="review_db_menu">مراجعات ReviewDB</string>
     <string name="reviews_of">مراجعات <xliff:g id="user">%1$s</xliff:g></string>
     <string name="search_reviews">البحث في المراجعات</string>

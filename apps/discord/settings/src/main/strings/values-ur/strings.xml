@@ -113,7 +113,7 @@
     <string name="replies_without_pings">پنگ کے بغیر جوابات</string>
     <string name="replies_without_pings_summary">جوابات کو مینشن بند کر کے شروع کرتا ہے۔</string>
     <string name="review_db">ReviewDB جائزے</string>
-    <string name="review_db_summary">پیغام کے مینو میں ReviewDB جائزے شامل کرتا ہے، تاکہ آپ مصنف کے بارے میں جائزے پڑھ اور لکھ سکیں۔ ReviewDB ایک تھرڈ پارٹی سروس ہے: جائزے کھولنے سے صارف کی ID اسے بھیجی جاتی ہے، اور جائزہ لکھنے کے لیے آپ اپنے Discord اکاؤنٹ سے سائن ان کرتے ہیں۔</string>
+    <string name="review_db_summary">پروفائلز میں ReviewDB جائزے شامل کرتا ہے، تاکہ آپ صارف کے بارے میں جائزے پڑھ اور لکھ سکیں۔ ReviewDB ایک تھرڈ پارٹی سروس ہے: جائزے کھولنے سے صارف کی ID اسے بھیجی جاتی ہے، اور جائزہ لکھنے کے لیے آپ اپنے Discord اکاؤنٹ سے سائن ان کرتے ہیں۔</string>
     <string name="review_db_menu">ReviewDB جائزے</string>
     <string name="reviews_of"><xliff:g id="user">%1$s</xliff:g> کے بارے میں جائزے</string>
     <string name="search_reviews">جائزوں میں تلاش کریں</string>

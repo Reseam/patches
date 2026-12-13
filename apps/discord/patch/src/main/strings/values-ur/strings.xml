@@ -41,7 +41,7 @@
     <string name="reveal_spoilers">اسپوائلرز دکھائیں</string>
     <string name="reveal_spoilers_description">تھپتھپائے بغیر اسپوائلرز دکھاتا ہے۔</string>
     <string name="review_db">ReviewDB جائزے</string>
-    <string name="review_db_description">پیغام کے مینو میں ReviewDB جائزے شامل کرتا ہے، تاکہ آپ مصنف کے بارے میں جائزے پڑھ اور لکھ سکیں۔ ReviewDB ایک تھرڈ پارٹی سروس ہے۔</string>
+    <string name="review_db_description">پروفائلز میں ReviewDB جائزے شامل کرتا ہے، تاکہ آپ صارف کے بارے میں جائزے پڑھ اور لکھ سکیں۔ ReviewDB ایک تھرڈ پارٹی سروس ہے۔</string>
     <string name="show_blocked_messages">بلاک شدہ پیغامات دکھائیں</string>
     <string name="show_blocked_messages_description">بلاک کیے گئے صارفین کو ان بلاک کیے بغیر ان کے پیغامات دکھاتا ہے۔</string>
     <string name="skip_masked_link_warnings">چھپے ہوئے لنکس کی وارننگ چھوڑیں</string>

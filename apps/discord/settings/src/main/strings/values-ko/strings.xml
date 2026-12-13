@@ -113,7 +113,7 @@
     <string name="replies_without_pings">핑 없는 답장</string>
     <string name="replies_without_pings_summary">멘션을 끈 상태로 답장을 시작합니다.</string>
     <string name="review_db">ReviewDB 리뷰</string>
-    <string name="review_db_summary">메시지 메뉴에 ReviewDB 리뷰를 추가해 작성자에 대한 리뷰를 읽고 쓸 수 있게 합니다. ReviewDB는 서드파티 서비스입니다. 리뷰를 열면 사용자 ID가 전송되고, 리뷰를 쓰려면 Discord 계정으로 로그인합니다.</string>
+    <string name="review_db_summary">프로필에 ReviewDB 리뷰를 추가해 사용자에 대한 리뷰를 읽고 쓸 수 있게 합니다. ReviewDB는 서드파티 서비스입니다. 리뷰를 열면 사용자 ID가 전송되고, 리뷰를 쓰려면 Discord 계정으로 로그인합니다.</string>
     <string name="review_db_menu">ReviewDB 리뷰</string>
     <string name="reviews_of"><xliff:g id="user">%1$s</xliff:g> 님에 대한 리뷰</string>
     <string name="search_reviews">리뷰 검색</string>

@@ -41,7 +41,7 @@
     <string name="reveal_spoilers">Розкривати спойлери</string>
     <string name="reveal_spoilers_description">Показує спойлери без натискання.</string>
     <string name="review_db">Відгуки ReviewDB</string>
-    <string name="review_db_description">Додає відгуки ReviewDB у меню повідомлення, щоб читати й писати відгуки про автора. ReviewDB — сторонній сервіс.</string>
+    <string name="review_db_description">Додає відгуки ReviewDB у профілі, щоб читати й писати відгуки про користувача. ReviewDB — сторонній сервіс.</string>
     <string name="show_blocked_messages">Показувати заблоковані повідомлення</string>
     <string name="show_blocked_messages_description">Показує повідомлення від заблокованих користувачів без розблокування.</string>
     <string name="skip_masked_link_warnings">Пропускати попередження про приховані посилання</string>

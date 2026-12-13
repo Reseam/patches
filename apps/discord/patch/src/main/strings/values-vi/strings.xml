@@ -41,7 +41,7 @@
     <string name="reveal_spoilers">Hiện nội dung tiết lộ</string>
     <string name="reveal_spoilers_description">Hiện nội dung tiết lộ mà không cần nhấn.</string>
     <string name="review_db">Đánh giá ReviewDB</string>
-    <string name="review_db_description">Thêm đánh giá ReviewDB vào menu tin nhắn để đọc và viết đánh giá về tác giả. ReviewDB là dịch vụ của bên thứ ba.</string>
+    <string name="review_db_description">Thêm đánh giá ReviewDB vào hồ sơ để đọc và viết đánh giá về người dùng. ReviewDB là dịch vụ của bên thứ ba.</string>
     <string name="show_blocked_messages">Hiện tin nhắn bị chặn</string>
     <string name="show_blocked_messages_description">Hiện tin nhắn từ người dùng bị chặn mà không cần bỏ chặn.</string>
     <string name="skip_masked_link_warnings">Bỏ qua cảnh báo đường liên kết ẩn</string>

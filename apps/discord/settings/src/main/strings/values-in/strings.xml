@@ -113,7 +113,7 @@
     <string name="replies_without_pings">Balasan tanpa ping</string>
     <string name="replies_without_pings_summary">Memulai balasan dengan sebutan dinonaktifkan.</string>
     <string name="review_db">Ulasan ReviewDB</string>
-    <string name="review_db_summary">Menambahkan ulasan ReviewDB ke menu pesan, untuk membaca dan menulis ulasan tentang penulis. ReviewDB adalah layanan pihak ketiga: membuka ulasan mengirim ID pengguna ke layanan itu, dan menulis ulasan membuat Anda login dengan akun Discord.</string>
+    <string name="review_db_summary">Menambahkan ulasan ReviewDB ke profil, untuk membaca dan menulis ulasan tentang pengguna. ReviewDB adalah layanan pihak ketiga: membuka ulasan mengirim ID pengguna ke layanan itu, dan menulis ulasan membuat Anda login dengan akun Discord.</string>
     <string name="review_db_menu">Ulasan ReviewDB</string>
     <string name="reviews_of">Ulasan untuk <xliff:g id="user">%1$s</xliff:g></string>
     <string name="search_reviews">Cari ulasan</string>

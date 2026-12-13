@@ -41,7 +41,7 @@
     <string name="reveal_spoilers">Spoiler\'ları göster</string>
     <string name="reveal_spoilers_description">Spoiler\'ları dokunmadan gösterir.</string>
     <string name="review_db">ReviewDB yorumları</string>
-    <string name="review_db_description">Mesaj menüsüne ReviewDB yorumlarını ekler; böylece yazar hakkındaki yorumları okuyup yazabilirsin. ReviewDB üçüncü taraf bir hizmettir.</string>
+    <string name="review_db_description">Profillere ReviewDB yorumlarını ekler; böylece kullanıcı hakkındaki yorumları okuyup yazabilirsin. ReviewDB üçüncü taraf bir hizmettir.</string>
     <string name="show_blocked_messages">Engellenen mesajları göster</string>
     <string name="show_blocked_messages_description">Engellenen kullanıcıların mesajlarını engeli kaldırmadan gösterir.</string>
     <string name="skip_masked_link_warnings">Gizli bağlantı uyarılarını atla</string>

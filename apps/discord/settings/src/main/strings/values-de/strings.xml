@@ -113,7 +113,7 @@
     <string name="replies_without_pings">Antworten ohne Ping</string>
     <string name="replies_without_pings_summary">Beginnt Antworten mit ausgeschalteter Erwähnung.</string>
     <string name="review_db">ReviewDB-Bewertungen</string>
-    <string name="review_db_summary">Fügt dem Nachrichtenmenü ReviewDB-Bewertungen hinzu, um Bewertungen über den Verfasser zu lesen und zu schreiben. ReviewDB ist ein Drittanbieterdienst: Beim Öffnen von Bewertungen wird die ID des Nutzers dorthin gesendet, und zum Schreiben meldest du dich mit deinem Discord-Konto an.</string>
+    <string name="review_db_summary">Fügt Profilen ReviewDB-Bewertungen hinzu, um Bewertungen über den Nutzer zu lesen und zu schreiben. ReviewDB ist ein Drittanbieterdienst: Beim Öffnen von Bewertungen wird die ID des Nutzers dorthin gesendet, und zum Schreiben meldest du dich mit deinem Discord-Konto an.</string>
     <string name="review_db_menu">ReviewDB-Bewertungen</string>
     <string name="reviews_of">Bewertungen von <xliff:g id="user">%1$s</xliff:g></string>
     <string name="search_reviews">Bewertungen durchsuchen</string>

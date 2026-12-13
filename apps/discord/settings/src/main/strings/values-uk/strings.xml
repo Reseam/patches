@@ -113,7 +113,7 @@
     <string name="replies_without_pings">Відповіді без згадки</string>
     <string name="replies_without_pings_summary">Починає відповіді з вимкненою згадкою.</string>
     <string name="review_db">Відгуки ReviewDB</string>
-    <string name="review_db_summary">Додає відгуки ReviewDB у меню повідомлення, щоб читати й писати відгуки про автора. ReviewDB — сторонній сервіс: під час відкриття відгуків йому надсилається ID користувача, а щоб написати відгук, потрібно ввійти через акаунт Discord.</string>
+    <string name="review_db_summary">Додає відгуки ReviewDB у профілі, щоб читати й писати відгуки про користувача. ReviewDB — сторонній сервіс: під час відкриття відгуків йому надсилається ID користувача, а щоб написати відгук, потрібно ввійти через акаунт Discord.</string>
     <string name="review_db_menu">Відгуки ReviewDB</string>
     <string name="reviews_of">Відгуки про користувача <xliff:g id="user">%1$s</xliff:g></string>
     <string name="search_reviews">Пошук у відгуках</string>

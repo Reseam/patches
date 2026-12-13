@@ -113,7 +113,7 @@
     <string name="replies_without_pings">不通知的回覆</string>
     <string name="replies_without_pings_summary">開始回覆時預設關閉提及。</string>
     <string name="review_db">ReviewDB 評價</string>
-    <string name="review_db_summary">在訊息選單中加入 ReviewDB 評價，用於閱讀和撰寫關於作者的評價。ReviewDB 是第三方服務：開啟評價會將該使用者的 ID 傳送給它，撰寫評價則需以你的 Discord 帳號登入。</string>
+    <string name="review_db_summary">在個人檔案中加入 ReviewDB 評價，用於閱讀和撰寫關於該使用者的評價。ReviewDB 是第三方服務：開啟評價會將該使用者的 ID 傳送給它，撰寫評價則需以你的 Discord 帳號登入。</string>
     <string name="review_db_menu">ReviewDB 評價</string>
     <string name="reviews_of"><xliff:g id="user">%1$s</xliff:g> 的評價</string>
     <string name="search_reviews">搜尋評價</string>

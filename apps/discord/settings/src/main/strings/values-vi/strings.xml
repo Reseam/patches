@@ -113,7 +113,7 @@
     <string name="replies_without_pings">Trả lời không nhắc tên</string>
     <string name="replies_without_pings_summary">Bắt đầu trả lời với chế độ nhắc tên đã tắt.</string>
     <string name="review_db">Đánh giá ReviewDB</string>
-    <string name="review_db_summary">Thêm đánh giá ReviewDB vào menu tin nhắn để đọc và viết đánh giá về tác giả. ReviewDB là dịch vụ của bên thứ ba: mở đánh giá sẽ gửi ID người dùng đến dịch vụ đó, và viết đánh giá sẽ đăng nhập bằng tài khoản Discord của bạn.</string>
+    <string name="review_db_summary">Thêm đánh giá ReviewDB vào hồ sơ để đọc và viết đánh giá về người dùng. ReviewDB là dịch vụ của bên thứ ba: mở đánh giá sẽ gửi ID người dùng đến dịch vụ đó, và viết đánh giá sẽ đăng nhập bằng tài khoản Discord của bạn.</string>
     <string name="review_db_menu">Đánh giá ReviewDB</string>
     <string name="reviews_of">Đánh giá về <xliff:g id="user">%1$s</xliff:g></string>
     <string name="search_reviews">Tìm trong đánh giá</string>

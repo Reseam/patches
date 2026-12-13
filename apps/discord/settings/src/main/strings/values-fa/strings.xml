@@ -113,7 +113,7 @@
     <string name="replies_without_pings">پاسخ بدون منشن</string>
     <string name="replies_without_pings_summary">پاسخ‌ها را با منشنِ خاموش شروع می‌کند.</string>
     <string name="review_db">نظرهای ReviewDB</string>
-    <string name="review_db_summary">نظرهای ReviewDB را به منوی پیام اضافه می‌کند تا نظرها دربارهٔ نویسنده را بخوانید و بنویسید. ReviewDB یک سرویس شخص ثالث است: باز کردن نظرها شناسهٔ کاربر را برایش می‌فرستد و نوشتن نظر شما را با حساب Discord وارد می‌کند.</string>
+    <string name="review_db_summary">نظرهای ReviewDB را به نمایه‌ها اضافه می‌کند تا نظرها دربارهٔ کاربر را بخوانید و بنویسید. ReviewDB یک سرویس شخص ثالث است: باز کردن نظرها شناسهٔ کاربر را برایش می‌فرستد و نوشتن نظر شما را با حساب Discord وارد می‌کند.</string>
     <string name="review_db_menu">نظرهای ReviewDB</string>
     <string name="reviews_of">نظرها دربارهٔ <xliff:g id="user">%1$s</xliff:g></string>
     <string name="search_reviews">جستجو در نظرها</string>

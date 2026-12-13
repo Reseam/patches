@@ -113,7 +113,7 @@
     <string name="replies_without_pings">Risposte senza menzione</string>
     <string name="replies_without_pings_summary">Avvia le risposte con la menzione disattivata.</string>
     <string name="review_db">Recensioni ReviewDB</string>
-    <string name="review_db_summary">Aggiunge le recensioni ReviewDB al menu del messaggio, per leggere e scrivere recensioni sull’autore. ReviewDB è un servizio di terze parti: aprire le recensioni gli invia l’ID dell’utente, e scriverne una ti fa accedere con il tuo account Discord.</string>
+    <string name="review_db_summary">Aggiunge le recensioni ReviewDB ai profili, per leggere e scrivere recensioni sull’utente. ReviewDB è un servizio di terze parti: aprire le recensioni gli invia l’ID dell’utente, e scriverne una ti fa accedere con il tuo account Discord.</string>
     <string name="review_db_menu">Recensioni ReviewDB</string>
     <string name="reviews_of">Recensioni di <xliff:g id="user">%1$s</xliff:g></string>
     <string name="search_reviews">Cerca nelle recensioni</string>

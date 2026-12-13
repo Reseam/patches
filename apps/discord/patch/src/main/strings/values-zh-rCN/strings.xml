@@ -41,7 +41,7 @@
     <string name="reveal_spoilers">显示剧透内容</string>
     <string name="reveal_spoilers_description">无需点击即可显示剧透内容。</string>
     <string name="review_db">ReviewDB 评价</string>
-    <string name="review_db_description">在消息菜单中添加 ReviewDB 评价，用于阅读和撰写关于作者的评价。ReviewDB 是第三方服务。</string>
+    <string name="review_db_description">在个人资料中添加 ReviewDB 评价，用于阅读和撰写关于该用户的评价。ReviewDB 是第三方服务。</string>
     <string name="show_blocked_messages">显示已屏蔽的消息</string>
     <string name="show_blocked_messages_description">无需解除屏蔽即可显示已屏蔽用户的消息。</string>
     <string name="skip_masked_link_warnings">跳过隐藏链接警告</string>

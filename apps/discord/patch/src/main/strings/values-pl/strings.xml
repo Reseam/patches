@@ -41,7 +41,7 @@
     <string name="reveal_spoilers">Odkrywaj spoilery</string>
     <string name="reveal_spoilers_description">Pokazuje spoilery bez klikania.</string>
     <string name="review_db">Opinie ReviewDB</string>
-    <string name="review_db_description">Dodaje opinie ReviewDB do menu wiadomości, aby czytać i pisać opinie o autorze. ReviewDB to usługa firmy zewnętrznej.</string>
+    <string name="review_db_description">Dodaje opinie ReviewDB do profili, aby czytać i pisać opinie o użytkowniku. ReviewDB to usługa firmy zewnętrznej.</string>
     <string name="show_blocked_messages">Pokaż zablokowane wiadomości</string>
     <string name="show_blocked_messages_description">Pokazuje wiadomości od zablokowanych użytkowników bez odblokowywania ich.</string>
     <string name="skip_masked_link_warnings">Pomijaj ostrzeżenia o ukrytych linkach</string>

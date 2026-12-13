@@ -41,7 +41,7 @@
     <string name="reveal_spoilers">スポイラーを表示</string>
     <string name="reveal_spoilers_description">タップしなくてもスポイラーを表示します。</string>
     <string name="review_db">ReviewDB レビュー</string>
-    <string name="review_db_description">メッセージメニューに ReviewDB レビューを追加し、投稿者についてのレビューを読んだり書いたりできるようにします。ReviewDB はサードパーティのサービスです。</string>
+    <string name="review_db_description">プロフィールに ReviewDB レビューを追加し、ユーザーについてのレビューを読んだり書いたりできるようにします。ReviewDB はサードパーティのサービスです。</string>
     <string name="show_blocked_messages">ブロックしたメッセージを表示</string>
     <string name="show_blocked_messages_description">ブロックを解除せずに、ブロックしたユーザーのメッセージを表示します。</string>
     <string name="skip_masked_link_warnings">マスクされたリンクの警告をスキップ</string>

@@ -113,7 +113,7 @@
     <string name="replies_without_pings">Bildirimsiz yanıtlar</string>
     <string name="replies_without_pings_summary">Yanıtları bahsetme kapalı olarak başlatır.</string>
     <string name="review_db">ReviewDB yorumları</string>
-    <string name="review_db_summary">Mesaj menüsüne ReviewDB yorumlarını ekler; böylece yazar hakkındaki yorumları okuyup yazabilirsin. ReviewDB üçüncü taraf bir hizmettir: yorumları açmak kullanıcının kimliğini ona gönderir, yorum yazmak ise Discord hesabınla oturum açmanı sağlar.</string>
+    <string name="review_db_summary">Profillere ReviewDB yorumlarını ekler; böylece kullanıcı hakkındaki yorumları okuyup yazabilirsin. ReviewDB üçüncü taraf bir hizmettir: yorumları açmak kullanıcının kimliğini ona gönderir, yorum yazmak ise Discord hesabınla oturum açmanı sağlar.</string>
     <string name="review_db_menu">ReviewDB yorumları</string>
     <string name="reviews_of"><xliff:g id="user">%1$s</xliff:g> hakkındaki yorumlar</string>
     <string name="search_reviews">Yorumlarda ara</string>

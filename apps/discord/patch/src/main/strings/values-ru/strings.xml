@@ -41,7 +41,7 @@
     <string name="reveal_spoilers">Показывать спойлеры</string>
     <string name="reveal_spoilers_description">Показывает спойлеры без нажатия.</string>
     <string name="review_db">Отзывы ReviewDB</string>
-    <string name="review_db_description">Добавляет отзывы ReviewDB в меню сообщения, чтобы читать и писать отзывы об авторе. ReviewDB — сторонний сервис.</string>
+    <string name="review_db_description">Добавляет отзывы ReviewDB в профили, чтобы читать и писать отзывы о пользователе. ReviewDB — сторонний сервис.</string>
     <string name="show_blocked_messages">Показывать заблокированные сообщения</string>
     <string name="show_blocked_messages_description">Показывает сообщения заблокированных пользователей без разблокировки.</string>
     <string name="skip_masked_link_warnings">Не предупреждать о замаскированных ссылках</string>

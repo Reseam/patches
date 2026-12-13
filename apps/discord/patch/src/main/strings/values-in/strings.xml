@@ -41,7 +41,7 @@
     <string name="reveal_spoilers">Tampilkan spoiler</string>
     <string name="reveal_spoilers_description">Menampilkan spoiler tanpa perlu diketuk.</string>
     <string name="review_db">Ulasan ReviewDB</string>
-    <string name="review_db_description">Menambahkan ulasan ReviewDB ke menu pesan, untuk membaca dan menulis ulasan tentang penulis. ReviewDB adalah layanan pihak ketiga.</string>
+    <string name="review_db_description">Menambahkan ulasan ReviewDB ke profil, untuk membaca dan menulis ulasan tentang pengguna. ReviewDB adalah layanan pihak ketiga.</string>
     <string name="show_blocked_messages">Tampilkan pesan yang diblokir</string>
     <string name="show_blocked_messages_description">Menampilkan pesan dari pengguna yang diblokir tanpa membuka blokirnya.</string>
     <string name="skip_masked_link_warnings">Lewati peringatan link tersamar</string>

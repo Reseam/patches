@@ -113,7 +113,7 @@
     <string name="replies_without_pings">通知なしで返信</string>
     <string name="replies_without_pings_summary">メンションをオフにした状態で返信を始めます。</string>
     <string name="review_db">ReviewDB レビュー</string>
-    <string name="review_db_summary">メッセージメニューに ReviewDB レビューを追加し、投稿者についてのレビューを読んだり書いたりできるようにします。ReviewDB はサードパーティのサービスです。レビューを開くとユーザーの ID が送信され、レビューを書くには Discord アカウントでログインします。</string>
+    <string name="review_db_summary">プロフィールに ReviewDB レビューを追加し、ユーザーについてのレビューを読んだり書いたりできるようにします。ReviewDB はサードパーティのサービスです。レビューを開くとユーザーの ID が送信され、レビューを書くには Discord アカウントでログインします。</string>
     <string name="review_db_menu">ReviewDB レビュー</string>
     <string name="reviews_of"><xliff:g id="user">%1$s</xliff:g> のレビュー</string>
     <string name="search_reviews">レビューを検索</string>

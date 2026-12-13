@@ -41,7 +41,7 @@
     <string name="reveal_spoilers">顯示暴雷內容</string>
     <string name="reveal_spoilers_description">不需輕觸即可顯示暴雷內容。</string>
     <string name="review_db">ReviewDB 評價</string>
-    <string name="review_db_description">在訊息選單中加入 ReviewDB 評價，用於閱讀和撰寫關於作者的評價。ReviewDB 是第三方服務。</string>
+    <string name="review_db_description">在個人檔案中加入 ReviewDB 評價，用於閱讀和撰寫關於該使用者的評價。ReviewDB 是第三方服務。</string>
     <string name="show_blocked_messages">顯示已封鎖的訊息</string>
     <string name="show_blocked_messages_description">不需解除封鎖即可顯示已封鎖使用者的訊息。</string>
     <string name="skip_masked_link_warnings">略過隱藏連結警告</string>
