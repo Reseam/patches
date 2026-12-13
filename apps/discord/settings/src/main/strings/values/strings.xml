@@ -115,7 +115,7 @@
     <string name="replies_without_pings">Replies without pings</string>
     <string name="replies_without_pings_summary">Starts replies with the mention turned off.</string>
     <string name="review_db">ReviewDB reviews</string>
-    <string name="review_db_summary">Adds ReviewDB reviews to the message menu, to read and write reviews of the author. ReviewDB is a third-party service: opening reviews sends the user\'s ID to it, and writing one signs you in with your Discord account.</string>
+    <string name="review_db_summary">Adds ReviewDB reviews to profiles, to read and write reviews of the user. ReviewDB is a third-party service: opening reviews sends the user\'s ID to it, and writing one signs you in with your Discord account.</string>
     <string name="review_db_menu">ReviewDB reviews</string>
     <string name="reviews_of">Reviews of <xliff:g id="user">%1$s</xliff:g></string>
     <string name="search_reviews">Search reviews</string>

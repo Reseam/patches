@@ -4,22 +4,9 @@
 import type { ReactNode } from "react";
 import { NativeModules } from "react-native";
 import { ChatDotsIcon } from "discord:design/components/Icon/native/redesign/generated/ChatDotsIcon.tsx";
-import { ActionSheetRow } from "discord:design/native.tsx";
-import ActionSheets from "discord:modules/action_sheet/native/ActionSheetActionCreators.tsx";
+import { TableRow } from "discord:design/native.tsx";
 import { authorize } from "discord:modules/oauth2/actions.tsx";
 import UserStore from "discord:stores/UserStore.tsx";
-
-interface Author {
-    id: string;
-    username: string;
-    globalName?: string | null;
-}
-
-interface Row {
-    icon: ReactNode;
-    label: string;
-    onPress(): void;
-}
 
 interface AuthorizationRequest {
     clientId: string;
@@ -50,24 +37,28 @@ async function answerSignIns() {
     }
 }
 
-function open(author: Author) {
+function open(userId: string) {
     if (!answeringSignIns) {
         answeringSignIns = true;
         answerSignIns();
     }
-    reviews.open(author.id, author.globalName ?? author.username, UserStore.getCurrentUser().id);
+    const user = UserStore.getUser(userId);
+    reviews.open(userId, user.globalName ?? user.username, UserStore.getCurrentUser().id);
 }
 
-export function render(groups: Row[][] | null, sheet: { message: { author: Author } } | null) {
-    if (sheet === null || groups === null) return groups;
-    const { author } = sheet.message;
-    const row: Row = {
-        icon: <ActionSheetRow.Icon IconComponent={ChatDotsIcon} />,
-        label: reviews.menuLabel(),
-        onPress: () => {
-            ActionSheets.hideActionSheet();
-            open(author);
-        },
-    };
-    return [...groups, [row]];
+// The profile's Note card, followed by the user's reviews.
+export function withReviews(note: ReactNode, props: { userId: string }) {
+    return (
+        <>
+            {note}
+            <TableRow
+                label={reviews.menuLabel()}
+                icon={<TableRow.Icon IconComponent={ChatDotsIcon} />}
+                arrow
+                start
+                end
+                onPress={() => open(props.userId)}
+            />
+        </>
+    );
 }

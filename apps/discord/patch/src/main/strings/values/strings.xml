@@ -41,7 +41,7 @@
     <string name="reveal_spoilers">Reveal spoilers</string>
     <string name="reveal_spoilers_description">Shows spoilers without a tap.</string>
     <string name="review_db">ReviewDB reviews</string>
-    <string name="review_db_description">Adds ReviewDB reviews to the message menu, to read and write reviews of the author. ReviewDB is a third-party service.</string>
+    <string name="review_db_description">Adds ReviewDB reviews to profiles, to read and write reviews of the user. ReviewDB is a third-party service.</string>
     <string name="show_blocked_messages">Show blocked messages</string>
     <string name="show_blocked_messages_description">Shows messages from blocked users without unblocking them.</string>
     <string name="skip_masked_link_warnings">Skip masked link warnings</string>
