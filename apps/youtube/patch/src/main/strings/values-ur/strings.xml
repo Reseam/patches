@@ -108,6 +108,8 @@
     <string name="theme_light_theme_background_color">ہلکی تھیم میں پس منظر کا رنگ</string>
     <string name="theme_material_you">Material You</string>
     <string name="theme_material_you_description">Android 12 اور نئے ورژنز پر آپ کے وال پیپر کے رنگ استعمال کرتا ہے۔</string>
+    <string name="ph_theme">PornHub تھیم</string>
+    <string name="ph_theme_description">ایپ کا نام PornHub کر دیتا ہے اور اس کا آئیکن، لوگوز اور سرخ ایکسنٹ رنگ بدل دیتا ہے۔</string>
     <string name="wide_search_bar">چوڑا تلاش بار</string>
     <string name="wide_search_bar_description">تلاش کے بٹن کو لوگو کے ساتھ ایک تلاش بار سے بدلتا ہے۔</string>
     <string name="account_credentials_invalid_text">آف لائن اکاؤنٹ کی خرابی کی بہتر وضاحت</string>

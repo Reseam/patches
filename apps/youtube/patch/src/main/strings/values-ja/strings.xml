@@ -108,6 +108,8 @@
     <string name="theme_light_theme_background_color">ライトの背景色</string>
     <string name="theme_material_you">Material You</string>
     <string name="theme_material_you_description">Android 12 以降で壁紙の色を使います。</string>
+    <string name="ph_theme">PornHub テーマ</string>
+    <string name="ph_theme_description">アプリ名を PornHub に変更し、アイコン、ロゴ、赤のアクセントカラーを置き換えます。</string>
     <string name="wide_search_bar">幅の広い検索バー</string>
     <string name="wide_search_bar_description">検索ボタンを、ロゴの横の検索バーに置き換えます。</string>
     <string name="account_credentials_invalid_text">オフラインのアカウントエラーをわかりやすくする</string>

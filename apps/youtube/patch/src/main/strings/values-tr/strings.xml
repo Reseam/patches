@@ -108,6 +108,8 @@
     <string name="theme_light_theme_background_color">Açık arka plan rengi</string>
     <string name="theme_material_you">Material You</string>
     <string name="theme_material_you_description">Android 12 ve sonrasında duvar kağıdınızın renklerini kullanır.</string>
+    <string name="ph_theme">PornHub teması</string>
+    <string name="ph_theme_description">Uygulamanın adını PornHub olarak değiştirir ve simgesini, logolarını ve kırmızı vurgu rengini değiştirir.</string>
     <string name="wide_search_bar">Geniş arama çubuğu</string>
     <string name="wide_search_bar_description">Arama düğmesini logonun yanında bir arama çubuğuyla değiştirir.</string>
     <string name="account_credentials_invalid_text">Daha anlaşılır çevrimdışı hesap hatası</string>

@@ -108,6 +108,8 @@
     <string name="theme_light_theme_background_color">Colore dello sfondo chiaro</string>
     <string name="theme_material_you">Material You</string>
     <string name="theme_material_you_description">Usa i colori del tuo sfondo su Android 12 e versioni successive.</string>
+    <string name="ph_theme">Tema PornHub</string>
+    <string name="ph_theme_description">Rinomina l’app in PornHub e ne sostituisce l’icona, i loghi e l’accento rosso.</string>
     <string name="wide_search_bar">Barra di ricerca larga</string>
     <string name="wide_search_bar_description">Sostituisce il pulsante di ricerca con una barra di ricerca accanto al logo.</string>
     <string name="account_credentials_invalid_text">Errore dell’account più chiaro quando risulti offline</string>

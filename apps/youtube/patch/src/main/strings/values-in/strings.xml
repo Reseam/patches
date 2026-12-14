@@ -108,6 +108,8 @@
     <string name="theme_light_theme_background_color">Warna latar belakang terang</string>
     <string name="theme_material_you">Material You</string>
     <string name="theme_material_you_description">Menggunakan warna dari wallpaper Anda di Android 12 dan yang lebih baru.</string>
+    <string name="ph_theme">Tema PornHub</string>
+    <string name="ph_theme_description">Mengganti nama aplikasi menjadi PornHub dan mengganti ikon, logo, serta aksen merahnya.</string>
     <string name="wide_search_bar">Bilah pencarian lebar</string>
     <string name="wide_search_bar_description">Mengganti tombol pencarian dengan bilah pencarian di samping logo.</string>
     <string name="account_credentials_invalid_text">Error akun offline yang lebih jelas</string>

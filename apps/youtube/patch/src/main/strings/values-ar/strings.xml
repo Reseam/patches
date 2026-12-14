@@ -108,6 +108,8 @@
     <string name="theme_light_theme_background_color">لون الخلفية الفاتحة</string>
     <string name="theme_material_you">Material You</string>
     <string name="theme_material_you_description">يستخدم ألوانًا من خلفية الشاشة على Android 12 والإصدارات الأحدث.</string>
+    <string name="ph_theme">سمة PornHub</string>
+    <string name="ph_theme_description">يغيّر اسم التطبيق إلى PornHub ويستبدل أيقونته وشعاراته واللون الأحمر المميز.</string>
     <string name="wide_search_bar">شريط بحث عريض</string>
     <string name="wide_search_bar_description">يستبدل زر البحث بشريط بحث بجانب الشعار.</string>
     <string name="account_credentials_invalid_text">رسالة أوضح لخطأ الحساب</string>

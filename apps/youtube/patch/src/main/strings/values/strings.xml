@@ -108,6 +108,8 @@
     <string name="theme_light_theme_background_color">Light background color</string>
     <string name="theme_material_you">Material You</string>
     <string name="theme_material_you_description">Uses colors from your wallpaper on Android 12 and newer.</string>
+    <string name="ph_theme">PornHub theme</string>
+    <string name="ph_theme_description">Renames the app to PornHub and replaces its icon, logos and red accent.</string>
     <string name="wide_search_bar">Wide search bar</string>
     <string name="wide_search_bar_description">Replaces the search button with a search bar next to the logo.</string>
     <string name="account_credentials_invalid_text">Clearer offline account error</string>

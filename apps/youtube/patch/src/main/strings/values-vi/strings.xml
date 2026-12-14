@@ -108,6 +108,8 @@
     <string name="theme_light_theme_background_color">Màu nền sáng</string>
     <string name="theme_material_you">Material You</string>
     <string name="theme_material_you_description">Dùng màu từ hình nền trên Android 12 trở lên.</string>
+    <string name="ph_theme">Giao diện PornHub</string>
+    <string name="ph_theme_description">Đổi tên ứng dụng thành PornHub và thay biểu tượng, logo và màu nhấn đỏ.</string>
     <string name="wide_search_bar">Thanh tìm kiếm rộng</string>
     <string name="wide_search_bar_description">Thay nút tìm kiếm bằng thanh tìm kiếm bên cạnh biểu trưng.</string>
     <string name="account_credentials_invalid_text">Lỗi tài khoản ngoại tuyến rõ ràng hơn</string>

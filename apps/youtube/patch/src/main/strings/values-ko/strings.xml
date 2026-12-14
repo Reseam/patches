@@ -108,6 +108,8 @@
     <string name="theme_light_theme_background_color">밝은 배경 색상</string>
     <string name="theme_material_you">Material You</string>
     <string name="theme_material_you_description">Android 12 이상에서 배경화면 색상을 사용합니다.</string>
+    <string name="ph_theme">PornHub 테마</string>
+    <string name="ph_theme_description">앱 이름을 PornHub로 바꾸고 아이콘, 로고, 빨간색 강조 색상을 교체합니다.</string>
     <string name="wide_search_bar">넓은 검색창</string>
     <string name="wide_search_bar_description">검색 버튼을 로고 옆의 검색창으로 바꿉니다.</string>
     <string name="account_credentials_invalid_text">더 명확한 오프라인 계정 오류</string>

@@ -108,6 +108,8 @@
     <string name="theme_light_theme_background_color">رنگ پس‌زمینهٔ روشن</string>
     <string name="theme_material_you">Material You</string>
     <string name="theme_material_you_description">در Android 12 و بالاتر از رنگ‌های کاغذدیواری شما استفاده می‌کند.</string>
+    <string name="ph_theme">پوسته PornHub</string>
+    <string name="ph_theme_description">نام برنامه را به PornHub تغییر می‌دهد و نماد، نشان‌ها و رنگ تأکیدی قرمز آن را جایگزین می‌کند.</string>
     <string name="wide_search_bar">نوار جستجوی پهن</string>
     <string name="wide_search_bar_description">دکمهٔ جستجو را با نوار جستجو در کنار لوگو جایگزین می‌کند.</string>
     <string name="account_credentials_invalid_text">پیام واضح‌تر برای خطای آفلاین حساب</string>

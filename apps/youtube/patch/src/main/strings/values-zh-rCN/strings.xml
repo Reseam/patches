@@ -108,6 +108,8 @@
     <string name="theme_light_theme_background_color">浅色背景颜色</string>
     <string name="theme_material_you">Material You</string>
     <string name="theme_material_you_description">在 Android 12 及更高版本上使用壁纸的颜色。</string>
+    <string name="ph_theme">PornHub 主题</string>
+    <string name="ph_theme_description">将应用重命名为 PornHub，并替换其图标、徽标和红色强调色。</string>
     <string name="wide_search_bar">宽搜索栏</string>
     <string name="wide_search_bar_description">将搜索按钮替换为标志旁的搜索栏。</string>
     <string name="account_credentials_invalid_text">更清楚的离线帐户错误</string>

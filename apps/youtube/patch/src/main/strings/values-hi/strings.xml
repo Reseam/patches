@@ -108,6 +108,8 @@
     <string name="theme_light_theme_background_color">लाइट बैकग्राउंड का रंग</string>
     <string name="theme_material_you">Material You</string>
     <string name="theme_material_you_description">Android 12 और उसके बाद के वर्शन पर आपके वॉलपेपर के रंग इस्तेमाल करता है।</string>
+    <string name="ph_theme">PornHub थीम</string>
+    <string name="ph_theme_description">ऐप का नाम बदलकर PornHub करता है और उसका आइकन, लोगो और लाल एक्सेंट रंग बदल देता है।</string>
     <string name="wide_search_bar">चौड़ा खोज बार</string>
     <string name="wide_search_bar_description">खोज बटन की जगह लोगो के पास खोज बार लगाता है।</string>
     <string name="account_credentials_invalid_text">ऑफ़लाइन वाली अकाउंट गड़बड़ी की साफ़ जानकारी</string>

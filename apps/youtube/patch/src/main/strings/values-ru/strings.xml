@@ -108,6 +108,8 @@
     <string name="theme_light_theme_background_color">Цвет светлого фона</string>
     <string name="theme_material_you">Material You</string>
     <string name="theme_material_you_description">Использует цвета ваших обоев на Android 12 и новее.</string>
+    <string name="ph_theme">Тема PornHub</string>
+    <string name="ph_theme_description">Переименовывает приложение в PornHub и заменяет его значок, логотипы и красный акцентный цвет.</string>
     <string name="wide_search_bar">Широкая строка поиска</string>
     <string name="wide_search_bar_description">Заменяет кнопку поиска строкой поиска рядом с логотипом.</string>
     <string name="account_credentials_invalid_text">Понятная ошибка аккаунта вместо «нет сети»</string>

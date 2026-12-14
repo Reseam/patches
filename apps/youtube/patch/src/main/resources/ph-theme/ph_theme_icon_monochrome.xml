@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app> -->
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+  <path
+      android:pathData="M2.5,11.5H15.3C19.8,11.5 22.6,14.3 22.6,18.9C22.6,23.5 19.8,26.5 15.3,26.5H8V36H2.5ZM8,16.3H14.4C15.9,16.3 16.6,17.2 16.6,19C16.6,20.8 15.9,21.7 14.4,21.7H8Z"
+      android:fillColor="#FFFFFF"
+      android:fillType="evenOdd"/>
+  <path
+      android:pathData="M24.5,11.5H30V21.4H40V11.5H45.5V36H40V25.4H30V36H24.5Z"
+      android:fillColor="#FFFFFF"
+      android:fillType="evenOdd"/>
+</vector>

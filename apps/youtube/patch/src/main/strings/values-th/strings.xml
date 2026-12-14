@@ -108,6 +108,8 @@
     <string name="theme_light_theme_background_color">สีพื้นหลังแบบสว่าง</string>
     <string name="theme_material_you">Material You</string>
     <string name="theme_material_you_description">ใช้สีจากวอลเปเปอร์ของคุณใน Android 12 ขึ้นไป</string>
+    <string name="ph_theme">ธีม PornHub</string>
+    <string name="ph_theme_description">เปลี่ยนชื่อแอปเป็น PornHub และแทนที่ไอคอน โลโก้ และสีเน้นสีแดง</string>
     <string name="wide_search_bar">แถบค้นหาแบบกว้าง</string>
     <string name="wide_search_bar_description">แทนที่ปุ่มค้นหาด้วยแถบค้นหาข้างโลโก้</string>
     <string name="account_credentials_invalid_text">ข้อผิดพลาดบัญชีออฟไลน์ที่ชัดเจนขึ้น</string>
