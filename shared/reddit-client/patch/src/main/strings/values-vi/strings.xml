@@ -18,6 +18,8 @@
     <string name="fix_redgifs_description">Giúp video Redgifs phát lại được, có âm thanh.</string>
     <string name="fix_share_links">Sửa lỗi liên kết chia sẻ</string>
     <string name="fix_share_links_description">Mở liên kết chia sẻ Reddit trong ứng dụng.</string>
+    <string name="fix_thumbnails">Sửa lỗi hình thu nhỏ</string>
+    <string name="fix_thumbnails_description">Giúp tải lại hình thu nhỏ của bài viết.</string>
     <string name="fix_imgur">Sửa lỗi imgur</string>
     <string name="fix_imgur_description">Giúp tải lại album imgur và hình thu nhỏ của chúng.</string>
     <string name="fix_video_downloads">Sửa lỗi tải video</string>

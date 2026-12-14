@@ -18,6 +18,8 @@
     <string name="fix_redgifs_description">Fait de nouveau lire les vidéos Redgifs, avec le son.</string>
     <string name="fix_share_links">Réparer les liens de partage</string>
     <string name="fix_share_links_description">Ouvre les liens de partage Reddit dans l’application.</string>
+    <string name="fix_thumbnails">Réparer les miniatures</string>
+    <string name="fix_thumbnails_description">Fait de nouveau charger les miniatures des publications.</string>
     <string name="fix_imgur">Réparer imgur</string>
     <string name="fix_imgur_description">Fait de nouveau charger les albums imgur et leurs miniatures.</string>
     <string name="fix_video_downloads">Réparer les téléchargements de vidéos</string>

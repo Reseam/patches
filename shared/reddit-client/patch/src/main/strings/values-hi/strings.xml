@@ -18,6 +18,8 @@
     <string name="fix_redgifs_description">Redgifs वीडियो फिर से आवाज़ के साथ चलाता है।</string>
     <string name="fix_share_links">शेयर लिंक ठीक करें</string>
     <string name="fix_share_links_description">Reddit के शेयर लिंक ऐप में खोलता है।</string>
+    <string name="fix_thumbnails">थंबनेल ठीक करें</string>
+    <string name="fix_thumbnails_description">पोस्ट के थंबनेल फिर से लोड करता है।</string>
     <string name="fix_imgur">imgur ठीक करें</string>
     <string name="fix_imgur_description">imgur एल्बम और उनके थंबनेल फिर से लोड करता है।</string>
     <string name="fix_video_downloads">वीडियो डाउनलोड ठीक करें</string>

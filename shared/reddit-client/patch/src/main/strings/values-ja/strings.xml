@@ -18,6 +18,8 @@
     <string name="fix_redgifs_description">Redgifs の動画を再び音声付きで再生できるようにします。</string>
     <string name="fix_share_links">共有リンクを修正</string>
     <string name="fix_share_links_description">Reddit の共有リンクをアプリ内で開きます。</string>
+    <string name="fix_thumbnails">サムネイルを修正</string>
+    <string name="fix_thumbnails_description">投稿のサムネイルを再び読み込めるようにします。</string>
     <string name="fix_imgur">imgur を修正</string>
     <string name="fix_imgur_description">imgur のアルバムとサムネイルを再び読み込めるようにします。</string>
     <string name="fix_video_downloads">動画のダウンロードを修正</string>

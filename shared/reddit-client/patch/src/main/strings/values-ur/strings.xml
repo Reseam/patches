@@ -18,6 +18,8 @@
     <string name="fix_redgifs_description">Redgifs ویڈیوز دوبارہ آواز کے ساتھ چلاتا ہے۔</string>
     <string name="fix_share_links">شیئر لنکس ٹھیک کریں</string>
     <string name="fix_share_links_description">Reddit کے شیئر لنکس ایپ میں کھولتا ہے۔</string>
+    <string name="fix_thumbnails">تھمب نیلز ٹھیک کریں</string>
+    <string name="fix_thumbnails_description">پوسٹس کے تھمب نیلز دوبارہ لوڈ کرتا ہے۔</string>
     <string name="fix_imgur">imgur ٹھیک کریں</string>
     <string name="fix_imgur_description">imgur البمز اور ان کے تھمب نیلز دوبارہ لوڈ کرتا ہے۔</string>
     <string name="fix_video_downloads">ویڈیو ڈاؤن لوڈز ٹھیک کریں</string>

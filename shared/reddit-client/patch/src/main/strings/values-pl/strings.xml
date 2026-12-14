@@ -18,6 +18,8 @@
     <string name="fix_redgifs_description">Sprawia, że filmy z Redgifs znów się odtwarzają, z dźwiękiem.</string>
     <string name="fix_share_links">Napraw linki udostępniania</string>
     <string name="fix_share_links_description">Otwiera linki udostępniania Reddita w aplikacji.</string>
+    <string name="fix_thumbnails">Napraw miniatury</string>
+    <string name="fix_thumbnails_description">Sprawia, że miniatury postów znów się wczytują.</string>
     <string name="fix_imgur">Napraw imgur</string>
     <string name="fix_imgur_description">Sprawia, że albumy imgur i ich miniatury znów się wczytują.</string>
     <string name="fix_video_downloads">Napraw pobieranie filmów</string>

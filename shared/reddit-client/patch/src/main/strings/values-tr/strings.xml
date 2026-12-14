@@ -18,6 +18,8 @@
     <string name="fix_redgifs_description">Redgifs videolarının yeniden sesli oynamasını sağlar.</string>
     <string name="fix_share_links">Paylaşım bağlantılarını düzelt</string>
     <string name="fix_share_links_description">Reddit paylaşım bağlantılarını uygulamada açar.</string>
+    <string name="fix_thumbnails">Küçük resimleri düzelt</string>
+    <string name="fix_thumbnails_description">Gönderilerin küçük resimlerinin yeniden yüklenmesini sağlar.</string>
     <string name="fix_imgur">imgur\'u düzelt</string>
     <string name="fix_imgur_description">imgur albümlerinin ve küçük resimlerinin yeniden yüklenmesini sağlar.</string>
     <string name="fix_video_downloads">Video indirmelerini düzelt</string>

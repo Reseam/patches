@@ -18,6 +18,8 @@
     <string name="fix_redgifs_description">ทำให้วิดีโอ Redgifs เล่นได้อีกครั้งพร้อมเสียง</string>
     <string name="fix_share_links">แก้ไขลิงก์แชร์</string>
     <string name="fix_share_links_description">เปิดลิงก์แชร์ของ Reddit ในแอป</string>
+    <string name="fix_thumbnails">แก้ไขภาพขนาดย่อ</string>
+    <string name="fix_thumbnails_description">ทำให้ภาพขนาดย่อของโพสต์โหลดได้อีกครั้ง</string>
     <string name="fix_imgur">แก้ไข imgur</string>
     <string name="fix_imgur_description">ทำให้อัลบั้ม imgur และภาพขนาดย่อโหลดได้อีกครั้ง</string>
     <string name="fix_video_downloads">แก้ไขการดาวน์โหลดวิดีโอ</string>

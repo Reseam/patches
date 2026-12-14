@@ -18,6 +18,8 @@
     <string name="fix_redgifs_description">پخش ویدیوهای Redgifs را دوباره همراه با صدا ممکن می‌کند.</string>
     <string name="fix_share_links">رفع مشکل پیوندهای اشتراک</string>
     <string name="fix_share_links_description">پیوندهای اشتراک Reddit را در برنامه باز می‌کند.</string>
+    <string name="fix_thumbnails">رفع مشکل تصویرهای کوچک</string>
+    <string name="fix_thumbnails_description">بارگیری تصویرهای کوچک پست‌ها را دوباره ممکن می‌کند.</string>
     <string name="fix_imgur">رفع مشکل imgur</string>
     <string name="fix_imgur_description">بارگیری آلبوم‌های imgur و تصویرهای کوچک آن‌ها را دوباره ممکن می‌کند.</string>
     <string name="fix_video_downloads">رفع مشکل دانلود ویدیو</string>

@@ -18,6 +18,8 @@
     <string name="fix_redgifs_description">Hace que los videos de Redgifs vuelvan a reproducirse con sonido.</string>
     <string name="fix_share_links">Arreglar enlaces compartidos</string>
     <string name="fix_share_links_description">Abre en la app los enlaces compartidos de Reddit.</string>
+    <string name="fix_thumbnails">Arreglar miniaturas</string>
+    <string name="fix_thumbnails_description">Hace que las miniaturas de las publicaciones vuelvan a cargar.</string>
     <string name="fix_imgur">Arreglar imgur</string>
     <string name="fix_imgur_description">Hace que los álbumes de imgur y sus miniaturas vuelvan a cargar.</string>
     <string name="fix_video_downloads">Arreglar descargas de videos</string>

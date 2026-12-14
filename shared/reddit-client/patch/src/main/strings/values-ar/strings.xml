@@ -18,6 +18,8 @@
     <string name="fix_redgifs_description">يجعل مقاطع Redgifs تعمل مجددًا مع الصوت.</string>
     <string name="fix_share_links">إصلاح روابط المشاركة</string>
     <string name="fix_share_links_description">يفتح روابط مشاركة Reddit داخل التطبيق.</string>
+    <string name="fix_thumbnails">إصلاح الصور المصغّرة</string>
+    <string name="fix_thumbnails_description">يجعل الصور المصغّرة للمنشورات تُحمَّل مجددًا.</string>
     <string name="fix_imgur">إصلاح imgur</string>
     <string name="fix_imgur_description">يجعل ألبومات imgur وصورها المصغّرة تُحمَّل مجددًا.</string>
     <string name="fix_video_downloads">إصلاح تنزيل الفيديو</string>

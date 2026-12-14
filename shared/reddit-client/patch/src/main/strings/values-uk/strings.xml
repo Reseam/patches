@@ -18,6 +18,8 @@
     <string name="fix_redgifs_description">Відео Redgifs знову відтворюються зі звуком.</string>
     <string name="fix_share_links">Виправити посилання для поширення</string>
     <string name="fix_share_links_description">Відкриває посилання Reddit для поширення в застосунку.</string>
+    <string name="fix_thumbnails">Виправити мініатюри</string>
+    <string name="fix_thumbnails_description">Мініатюри дописів знову завантажуються.</string>
     <string name="fix_imgur">Виправити imgur</string>
     <string name="fix_imgur_description">Альбоми imgur та їхні мініатюри знову завантажуються.</string>
     <string name="fix_video_downloads">Виправити завантаження відео</string>

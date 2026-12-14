@@ -18,6 +18,8 @@
     <string name="fix_redgifs_description">Membuat video Redgifs bisa diputar lagi dengan suara.</string>
     <string name="fix_share_links">Perbaiki link berbagi</string>
     <string name="fix_share_links_description">Membuka link berbagi Reddit di aplikasi.</string>
+    <string name="fix_thumbnails">Perbaiki thumbnail</string>
+    <string name="fix_thumbnails_description">Membuat thumbnail postingan bisa dimuat lagi.</string>
     <string name="fix_imgur">Perbaiki imgur</string>
     <string name="fix_imgur_description">Membuat album imgur dan thumbnail-nya bisa dimuat lagi.</string>
     <string name="fix_video_downloads">Perbaiki unduhan video</string>

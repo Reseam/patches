@@ -18,6 +18,8 @@
     <string name="fix_redgifs_description">Sorgt dafür, dass Redgifs-Videos wieder mit Ton abgespielt werden.</string>
     <string name="fix_share_links">Teilen-Links reparieren</string>
     <string name="fix_share_links_description">Öffnet Teilen-Links von Reddit in der App.</string>
+    <string name="fix_thumbnails">Vorschaubilder reparieren</string>
+    <string name="fix_thumbnails_description">Sorgt dafür, dass Vorschaubilder von Beiträgen wieder laden.</string>
     <string name="fix_imgur">imgur reparieren</string>
     <string name="fix_imgur_description">Sorgt dafür, dass imgur-Alben und ihre Vorschaubilder wieder laden.</string>
     <string name="fix_video_downloads">Video-Downloads reparieren</string>

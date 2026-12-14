@@ -18,6 +18,8 @@
     <string name="fix_redgifs_description">让 Redgifs 视频重新播放，并带有声音。</string>
     <string name="fix_share_links">修复分享链接</string>
     <string name="fix_share_links_description">在应用内打开 Reddit 分享链接。</string>
+    <string name="fix_thumbnails">修复缩略图</string>
+    <string name="fix_thumbnails_description">让帖子缩略图重新加载。</string>
     <string name="fix_imgur">修复 imgur</string>
     <string name="fix_imgur_description">让 imgur 相册及其缩略图重新加载。</string>
     <string name="fix_video_downloads">修复视频下载</string>
