@@ -58,6 +58,11 @@ val downloads =
                 log.info(
                     "Downloads: ${downloadPermission.descriptor} asks for the original, untranscoded file."
                 )
+
+                commentPhotoWatermark.skip()
+                log.info(
+                    "Downloads: ${commentPhotoSaved.descriptor} saves comment photos without the watermark."
+                )
             }
             gate(DownloadSettings.downloadAnyPost) {
                 downloadPermission.after { returnValue(DownloadPermission.allow(result)) }
