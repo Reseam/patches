@@ -48,13 +48,12 @@ private const val SCROLL_HIDES_HEADER = 45649805L
 private const val SCROLL_HIDES_PIVOT_BAR = 45677535L
 private const val RECYCLER_VIEW = "android.support.v7.widget.RecyclerView"
 
-private val iconType = klass("icon type") { enumConstants("TAB_ACTIVITY", "TAB_ACTIVITY_CAIRO") }
-
 // The icon of a navigation tab, its filled one when selected. Older releases pick between two lookups.
 private val tabIcons = methods("navigation tab icon") {
-    params(iconType.descriptor, Type.Boolean)
+    paramCount(2)
+    param(1, Type.Boolean)
     returns(Type.Int)
-    calls { name("containsKey") }
+    calls { owner("Ljava/util/EnumMap;"); name("containsKey") }
 }
 
 val navigationButtons = patch(YouTubePatchStrings.navigationButtons) {
@@ -95,7 +94,7 @@ val navigationButtons = patch(YouTubePatchStrings.navigationButtons) {
         )
 
         tabIcons.all.forEach {
-            it.before { param(0).assign(NavigationButtons.selectedTabIconType(param(0), param(1)).cast(iconType.descriptor)) }
+            it.before { param(0).assign(NavigationButtons.selectedTabIconType(param(0), param(1)).cast(it.parameterTypes[0])) }
         }
 
         val pivotBarClass = klass(PIVOT_BAR)

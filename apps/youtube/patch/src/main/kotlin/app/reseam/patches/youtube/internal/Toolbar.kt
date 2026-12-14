@@ -21,8 +21,8 @@ val toolbarButtonCreate = method("toolbarButtonCreate") {
     flags(AccessFlags.PUBLIC or AccessFlags.FINAL)
     returns(Type.Void)
     hasParam("android.view.MenuItem")
-    calls { owner("Landroid/widget/ImageView;"); name("setImageDrawable") }
     calls { owner("Landroid/content/res/Resources;"); name("getDrawable") }
+    calls { owner("Landroid/widget/ImageView;"); name("setImageDrawable") }
 }
 
 val toolbarButtonClass = classTarget("toolbarButtonClass") {

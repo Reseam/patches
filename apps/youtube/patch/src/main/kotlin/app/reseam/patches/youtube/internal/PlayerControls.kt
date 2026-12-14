@@ -38,7 +38,7 @@ private const val BUTTON_STROKE = 45713296L
 private val BOLD_PLAYER_BUTTONS = listOf(BOLD_BOTTOM_CONTROLS, 45709810L, BUTTON_STROKE, 45686474L, 45724241L)
 
 // Releases before the button stroke experiment only have the thin player buttons.
-private fun boldPlayerButtons() = optionalBooleanFeatureReads(BUTTON_STROKE).isNotEmpty()
+private fun boldPlayerButtons() = hasFeature(BUTTON_STROKE)
 
 private fun ResourceScope.id(name: String): Long = id("id", name)?.toLong()
     ?: error("id/$name is missing")

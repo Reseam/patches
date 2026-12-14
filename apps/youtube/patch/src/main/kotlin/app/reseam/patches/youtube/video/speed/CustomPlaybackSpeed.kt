@@ -20,6 +20,7 @@ import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patch.settings.section
+import app.reseam.patch.types.MethodRef
 import app.reseam.patch.types.NewField
 import app.reseam.patches.youtube.YouTubePatchStrings
 import app.reseam.patches.youtube.core.YOUTUBE
@@ -77,7 +78,7 @@ private val tapAndHoldSpeed = method("tap and hold playback speed") {
     returns(Type.Void)
     params()
     literals(2.0f.toRawBits().toLong())
-    calls { owner("Landroid/os/Handler;"); name("removeCallbacks") }
+    calls(MethodRef("Landroid/os/Handler;", "removeCallbacks", "(Ljava/lang/Runnable;)V"))
 }
 
 private val tapAndHoldSpeedLiteral = tapAndHoldSpeed.point("tap and hold speed literal") {

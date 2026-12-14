@@ -10,6 +10,11 @@ import app.reseam.patch.after
 import app.reseam.patch.methods
 import app.reseam.patch.points
 
+private fun featureUsers(flag: Long) = methods("feature $flag") { literals(flag) }
+
+/** Whether the release mentions experiment [flag] at all. */
+internal fun hasFeature(flag: Long) = featureUsers(flag).all.isNotEmpty()
+
 /** All reads of a YouTube boolean experiment, including inlined wrappers. */
 internal fun booleanFeatureReads(flag: Long): List<PointTarget> =
     optionalBooleanFeatureReads(flag).also { check(it.isNotEmpty()) { "Feature $flag is missing" } }
@@ -19,7 +24,7 @@ internal fun booleanFeatureReads(flag: Long): List<PointTarget> =
  * release never mentions [flag], and a failure when it does but none of its reads match.
  */
 internal fun optionalBooleanFeatureReads(flag: Long): List<PointTarget> {
-    val users = methods("feature $flag") { literals(flag) }
+    val users = featureUsers(flag)
     if (users.all.isEmpty()) return emptyList()
     return users.points {
         invokeVirtual { hasParam(Type.Long); returns(Type.Boolean) }

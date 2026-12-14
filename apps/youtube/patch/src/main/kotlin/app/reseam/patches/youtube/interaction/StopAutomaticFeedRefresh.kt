@@ -24,8 +24,8 @@ import app.reseam.youtube.settings.YouTubeStrings
 private val reloadTimer = method("feed reload timer") {
     params(Type.Boolean)
     returns(Type.Void)
-    calls { owner("java.lang.Math"); name("max"); params(Type.Long, Type.Long) }
     calls { owner("java.util.concurrent.ScheduledExecutorService"); name("schedule") }
+    calls { owner("java.lang.Math"); name("max"); params(Type.Long, Type.Long) }
 }
 
 private val feedPage = classTarget("feed page") {

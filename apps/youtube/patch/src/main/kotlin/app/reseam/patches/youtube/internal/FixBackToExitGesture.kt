@@ -52,8 +52,8 @@ val scrollFeedsToTop = methods("scrollFeedsToTop") {
     flags(AccessFlags.PUBLIC or AccessFlags.FINAL)
     params()
     returns(Type.Void)
-    calls { owner(ITERATOR); name("next") }
     calls { owner(RECYCLER_VIEW); params(Type.Int); returns(Type.Void) }
+    calls { owner(ITERATOR); name("next") }
     opcodeSequence(
         Opcode.INVOKE_INTERFACE,
         Opcode.MOVE_RESULT_OBJECT,
