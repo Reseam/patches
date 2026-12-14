@@ -108,6 +108,8 @@
     <string name="disable_like_long_press_summary">Holding Like no longer opens the reaction options.</string>
     <string name="disable_comment_long_press">Disable comment long-press</string>
     <string name="disable_comment_long_press_summary">Holding Comments no longer opens the emoji options.</string>
+    <string name="overlay_comments">Overlay comments</string>
+    <string name="overlay_comments_summary">Comments open over the video instead of shrinking it.</string>
     <string name="show_poll_results">Show poll results</string>
     <string name="show_poll_results_summary">Shows poll results in comments before you vote.</string>
     <string name="hide_notification_prompts">Hide notification prompts</string>
