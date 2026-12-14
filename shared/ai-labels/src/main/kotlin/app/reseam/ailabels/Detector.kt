@@ -25,6 +25,7 @@ sealed interface Verdict {
     val source: String
 }
 
+/** [hasPage] is false for a result the detector has no page for, which can be neither shared nor opened there. */
 class TextVerdict(
     override val id: String,
     override val label: Label,
@@ -35,6 +36,7 @@ class TextVerdict(
     val shares: Shares?,
     val distribution: Distribution?,
     val segments: List<Segment>,
+    val hasPage: Boolean = true,
 ) : Verdict
 
 /** [confidence] is the detector's own wording, such as `Medium`. */

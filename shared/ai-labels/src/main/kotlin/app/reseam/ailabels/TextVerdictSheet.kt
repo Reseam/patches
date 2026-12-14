@@ -32,7 +32,7 @@ internal fun showTextVerdict(activity: Activity, detector: Detector, post: Post,
         }
         verdict.distribution?.let { add(distributionCard(it, verdict.segments), top = Tokens.SPACE_XXL) }
         if (shortText) detector.shortTextUrl?.let { add(shortTextNote(it), top = Tokens.SPACE_LG) }
-        add(actions({ detector.text.share(post, verdict) }, { detector.text.fullAnalysis(post, verdict) }), top = Tokens.SPACE_XXL)
+        if (verdict.hasPage) add(actions({ detector.text.share(post, verdict) }, { detector.text.fullAnalysis(post, verdict) }), top = Tokens.SPACE_XXL)
         show()
     }
 }

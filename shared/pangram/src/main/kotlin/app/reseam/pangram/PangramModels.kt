@@ -95,6 +95,7 @@ internal fun JSONObject.toTextVerdict(): TextVerdict {
         shares = Shares(getDouble("fraction_ai"), getDouble("fraction_ai_assisted"), getDouble("fraction_human")),
         distribution = optJSONObject("ai_distribution")?.let { Distribution(it.getString("title"), it.getString("description")) },
         segments = optJSONArray("windows")?.objects().orEmpty().map { Segment(it.getInt("word_count"), windowLabel(it.getString("label"))) },
+        hasPage = !optBoolean("guest"),
     )
 }
 
