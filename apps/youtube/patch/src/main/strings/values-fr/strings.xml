@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="hide_ads">Masquer les publicités</string>
-    <string name="hide_ads_description">Masque les publicités et les promotions dans les fils, la recherche et le lecteur.</string>
+    <string name="hide_ads_description">Masque les publicités et les promotions dans les flux, la recherche et le lecteur.</string>
     <string name="video_ads">Bloquer les publicités vidéo</string>
     <string name="video_ads_description">Passe les publicités avant et pendant les vidéos.</string>
     <string name="settings_entry">Entrée Paramètres Reseam</string>
     <string name="settings_entry_description">Ajoute Paramètres Reseam aux paramètres de YouTube.</string>
     <string name="hide_layout_components">Masquer des éléments de l’interface</string>
-    <string name="hide_layout_components_description">Masque les parties de votre choix dans les fils, le lecteur, les descriptions, les commentaires et les pages de chaîne.</string>
+    <string name="hide_layout_components_description">Masque les parties de votre choix dans les flux, le lecteur, les descriptions, les commentaires et les pages de chaîne.</string>
     <string name="hide_settings_menu_items">Masquer des éléments du menu des paramètres</string>
     <string name="hide_settings_menu_items_description">Masque les lignes de votre choix dans les paramètres de YouTube.</string>
     <string name="hide_shorts_components">Masquer des éléments des Shorts</string>
@@ -34,12 +34,12 @@
     <string name="download_format_description">Télécharge les vidéos en MP4 ou WebM, le format que garde Enregistrer sur l’appareil.</string>
     <string name="external_downloader">Téléchargeur externe</string>
     <string name="external_downloader_description">Envoie les vidéos à l’application de téléchargement de votre choix.</string>
-    <string name="live_rings_open_channel">Les cercles de direct ouvrent la chaîne</string>
-    <string name="live_rings_open_channel_description">Ouvre la chaîne quand vous touchez son cercle de direct, au lieu du direct.</string>
-    <string name="remove_feed_scroll_speed_limit">Retirer la limite de vitesse de défilement des fils</string>
-    <string name="remove_feed_scroll_speed_limit_description">Laisse les fils défiler aussi vite que les autres listes de votre téléphone.</string>
-    <string name="stop_automatic_feed_refresh">Arrêter l’actualisation automatique des fils</string>
-    <string name="stop_automatic_feed_refresh_description">Garde les fils tels quels jusqu’à ce que vous les actualisiez vous-même.</string>
+    <string name="live_rings_open_channel">Les anneaux de direct ouvrent la chaîne</string>
+    <string name="live_rings_open_channel_description">Ouvre la chaîne quand vous touchez son anneau de direct, au lieu du direct.</string>
+    <string name="remove_feed_scroll_speed_limit">Retirer la limite de vitesse de défilement des flux</string>
+    <string name="remove_feed_scroll_speed_limit_description">Laisse les flux défiler aussi vite que les autres listes de votre téléphone.</string>
+    <string name="stop_automatic_feed_refresh">Arrêter l’actualisation automatique des flux</string>
+    <string name="stop_automatic_feed_refresh_description">Garde les flux tels quels jusqu’à ce que vous les actualisiez vous-même.</string>
     <string name="remove_viewer_discretion_dialog">Ignorer l’avertissement de contenu sensible</string>
     <string name="remove_viewer_discretion_dialog_description">Accepte pour vous l’avertissement de limite d’âge. Les vidéos soumises à une limite d’âge restent restreintes.</string>
     <string name="restore_cast_queue">Rétablir la boîte de dialogue Lire/Mettre en file d’attente de Cast</string>
@@ -74,9 +74,9 @@
     <string name="change_start_page_description">Ouvre la page de votre choix à la place de l’Accueil.</string>
     <string name="compact_miniplayer">Mini-lecteur compact</string>
     <string name="compact_miniplayer_description">Affiche la vidéo réduite sous forme de barre au-dessus de la barre de navigation.</string>
-    <string name="disable_ambient_mode">Désactiver le mode Ambiance</string>
+    <string name="disable_ambient_mode">Désactiver l’éclairage de cinéma</string>
     <string name="disable_ambient_mode_description">Arrête le halo derrière le lecteur.</string>
-    <string name="disable_fullscreen_ambient_mode">Désactiver le mode Ambiance en plein écran</string>
+    <string name="disable_fullscreen_ambient_mode">Désactiver l’éclairage de cinéma en plein écran</string>
     <string name="disable_fullscreen_ambient_mode_description">Arrête le halo derrière la vidéo en plein écran.</string>
     <string name="disable_sign_in_to_tv_popup">Masquer l’invite de connexion à la TV</string>
     <string name="disable_sign_in_to_tv_popup_description">Masque l’invite à se connecter à une TV de votre réseau.</string>
