@@ -139,7 +139,7 @@
     <string name="hide_region_popups">Hide region popups</string>
     <string name="hide_region_popups_summary">Hides popups about features not in your region.</string>
     <string name="hide_surveys">Hide surveys</string>
-    <string name="hide_surveys_summary">In the feed.</string>
+    <string name="hide_surveys_summary">In the feed and in the comments.</string>
     <string name="hide_shop_tab">Hide Shop tab</string>
     <string name="hide_shop_tab_summary">Swiping from For You no longer opens Shop.</string>
     <string name="hide_friends_tab">Hide Friends tab</string>
