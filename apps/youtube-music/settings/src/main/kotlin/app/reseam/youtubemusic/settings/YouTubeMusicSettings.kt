@@ -35,6 +35,19 @@ object YouTubeMusicSettings : SettingsGroup(YouTubeMusicStrings) {
                 ),
         )
 
+    val smartDownloadsListened by toggle(default = true)
+    val smartDownloadsLimit by
+        choice(
+            default = "100",
+            choices =
+                listOf(
+                    Choice("25", Verbatim("25")),
+                    Choice("50", Verbatim("50")),
+                    Choice("100", Verbatim("100")),
+                    Choice("250", Verbatim("250")),
+                ),
+        )
+
     val allowOtherMediaApps by toggle(default = false)
 
     val hideVideoAds by toggle(default = true)

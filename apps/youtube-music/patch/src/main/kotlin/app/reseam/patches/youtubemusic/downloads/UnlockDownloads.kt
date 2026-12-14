@@ -112,7 +112,7 @@ val unlockDownloads = patch(YouTubeMusicPatchStrings.unlockDownloads) {
 }
 
 // Every command the app runs passes here, a list's one by one.
-private val resolveCommand = method("resolve command") {
+internal val resolveCommand = method("resolve command") {
     strings("internalResolveCommand", "Unknown command not resolved %s")
     hasParam(Type.Map)
     returns(Type.Void)
