@@ -22,6 +22,9 @@ fun fixRedgifsFor(app: CompatiblePackage, hooks: PatchRuntime.() -> Unit) =
 fun fixImgurFor(app: CompatiblePackage, hooks: PatchRuntime.() -> Unit) =
     clientPatch(Strings.fixImgur, Strings.fixImgurDescription, app, hooks)
 
+fun fixThumbnailsFor(app: CompatiblePackage, hooks: PatchRuntime.() -> Unit) =
+    clientPatch(Strings.fixThumbnails, Strings.fixThumbnailsDescription, app, hooks)
+
 fun fixVideoDownloadsFor(app: CompatiblePackage, hooks: PatchRuntime.() -> Unit) =
     clientPatch(Strings.fixVideoDownloads, Strings.fixVideoDownloadsDescription, app, hooks)
 

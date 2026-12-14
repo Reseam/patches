@@ -18,6 +18,8 @@
     <string name="fix_redgifs_description">Makes Redgifs videos play again, with sound.</string>
     <string name="fix_share_links">Fix share links</string>
     <string name="fix_share_links_description">Opens Reddit share links in the app.</string>
+    <string name="fix_thumbnails">Fix thumbnails</string>
+    <string name="fix_thumbnails_description">Makes post thumbnails load again.</string>
     <string name="fix_imgur">Fix imgur</string>
     <string name="fix_imgur_description">Makes imgur albums and their thumbnails load again.</string>
     <string name="fix_video_downloads">Fix video downloads</string>
