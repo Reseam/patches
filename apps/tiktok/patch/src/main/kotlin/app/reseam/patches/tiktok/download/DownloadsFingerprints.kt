@@ -6,6 +6,7 @@ package app.reseam.patches.tiktok.download
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.methods
+import app.reseam.patch.point
 import app.reseam.patches.tiktok.core.AWEME
 
 // Picks a post's no-watermark address as the download source.
@@ -35,3 +36,16 @@ private val video = klass("com.ss.android.ugc.aweme.feed.model.Video")
 internal val downloadAddress = video.method("getDownloadAddr")
 
 internal val noWatermarkAddress = video.method("getDownloadNoWatermarkAddr")
+
+// Saving a comment's photo stamps the TikTok logo and the commenter's name, rendered into their own
+// bitmap, onto a copy of the photo with its only drawBitmap call. The logo's placeholder names the
+// method. The stamp has no method of its own, so skipping that one call is the narrowest change.
+internal val commentPhotoSaved = method("commentPhotoSaved") { strings("[tiktok_logo]") }
+
+internal val commentPhotoWatermark =
+    commentPhotoSaved.point {
+        invokeVirtual {
+            owner("android.graphics.Canvas")
+            name("drawBitmap")
+        }
+    }
