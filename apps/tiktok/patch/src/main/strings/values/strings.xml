@@ -86,6 +86,8 @@
     <string name="hide_notification_prompts_description">Hides the prompts to turn on notifications.</string>
     <string name="hide_region_popups">Hide region popups</string>
     <string name="hide_region_popups_description">Hides popups saying a feature is not in your region. The feature stays unavailable.</string>
+    <string name="hide_surveys">Hide surveys</string>
+    <string name="hide_surveys_description">Hides the surveys that replace a post in the feed.</string>
     <string name="disable_search_autoplay">Disable search autoplay</string>
     <string name="disable_search_autoplay_description">Plays videos in search results only when you open them.</string>
     <string name="hide_search_suggestions">Hide search suggestions</string>
