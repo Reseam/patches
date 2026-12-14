@@ -13,7 +13,6 @@
     <string name="ai_label_mixed">混在</string>
     <string name="ai_label_ai_assisted">AI 支援</string>
     <string name="ai_label_checking">チェック中</string>
-    <string name="ai_label_sign_in">ログイン</string>
     <string name="ai_label_limit">1 日の上限</string>
     <string name="ai_label_retry">再試行</string>
     <string name="ai_label_allow_images">画像を許可</string>

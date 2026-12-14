@@ -64,6 +64,9 @@ sealed class DetectorException(message: String) : IOException(message) {
 interface Login {
     val isSignedIn: Boolean
 
+    /** Whether new items go to the detector; without it, items show only results others shared. */
+    val canCheck: Boolean
+
     fun signOut()
 }
 

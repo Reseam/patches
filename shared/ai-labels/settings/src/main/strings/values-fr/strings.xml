@@ -13,7 +13,6 @@
     <string name="ai_label_mixed">Mixte</string>
     <string name="ai_label_ai_assisted">Assisté par IA</string>
     <string name="ai_label_checking">Vérification</string>
-    <string name="ai_label_sign_in">Se connecter</string>
     <string name="ai_label_limit">Limite quotidienne</string>
     <string name="ai_label_retry">Réessayer</string>
     <string name="ai_label_allow_images">Autoriser les images</string>

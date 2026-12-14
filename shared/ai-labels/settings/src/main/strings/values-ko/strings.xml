@@ -13,7 +13,6 @@
     <string name="ai_label_mixed">혼합</string>
     <string name="ai_label_ai_assisted">AI 지원</string>
     <string name="ai_label_checking">확인 중</string>
-    <string name="ai_label_sign_in">로그인</string>
     <string name="ai_label_limit">일일 한도</string>
     <string name="ai_label_retry">다시 시도</string>
     <string name="ai_label_allow_images">이미지 허용</string>

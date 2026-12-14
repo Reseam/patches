@@ -13,7 +13,6 @@
     <string name="ai_label_mixed">Hỗn hợp</string>
     <string name="ai_label_ai_assisted">Có AI hỗ trợ</string>
     <string name="ai_label_checking">Đang kiểm tra</string>
-    <string name="ai_label_sign_in">Đăng nhập</string>
     <string name="ai_label_limit">Giới hạn ngày</string>
     <string name="ai_label_retry">Thử lại</string>
     <string name="ai_label_allow_images">Cho phép hình ảnh</string>

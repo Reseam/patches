@@ -16,6 +16,7 @@ import java.util.UUID
 internal object Session : Login {
     private const val ID = "session_id"
     private const val INSTALL_ID = "install_id"
+    private const val PLAN_ACTIVE = "plan_active"
 
     private lateinit var prefs: SharedPreferences
 
@@ -30,13 +31,19 @@ internal object Session : Login {
 
     override val isSignedIn: Boolean get() = id != null
 
+    override val canCheck: Boolean get() = isSignedIn && prefs.getBoolean(PLAN_ACTIVE, false)
+
     fun require(): String = id ?: throw DetectorException.SignedOut()
 
     fun save(id: String) {
         prefs.edit().putString(ID, id).apply()
     }
 
+    fun savePlan(active: Boolean) {
+        prefs.edit().putBoolean(PLAN_ACTIVE, active).apply()
+    }
+
     override fun signOut() {
-        prefs.edit().remove(ID).apply()
+        prefs.edit().remove(ID).remove(PLAN_ACTIVE).apply()
     }
 }

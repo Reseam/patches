@@ -93,7 +93,6 @@ internal val Label.text: String
 
 /** What a check that has no verdict yet says. */
 internal fun CheckState<*>.waitingText(): String = when (this) {
-    CheckState.SignedOut -> AiLabelsStrings.aiLabelSignIn
     CheckState.DailyLimit -> AiLabelsStrings.aiLabelLimit
     CheckState.NeedsConsent -> AiLabelsStrings.aiLabelAllowImages
     CheckState.Failed -> AiLabelsStrings.aiLabelRetry

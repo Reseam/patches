@@ -13,7 +13,6 @@
     <string name="ai_label_mixed">Gemischt</string>
     <string name="ai_label_ai_assisted">KI-gestützt</string>
     <string name="ai_label_checking">Wird geprüft</string>
-    <string name="ai_label_sign_in">Anmelden</string>
     <string name="ai_label_limit">Tageslimit</string>
     <string name="ai_label_retry">Wiederholen</string>
     <string name="ai_label_allow_images">Bilder erlauben</string>

@@ -39,7 +39,6 @@ class ImageLabelView(context: Context) : LabelView(context) {
         val detector = detector ?: return
         when (val state = detector.images.state(image)) {
             is CheckState.Done -> showImageVerdict(activity, detector, image, state.verdict)
-            CheckState.SignedOut -> detector.openAccount(activity)
             CheckState.NeedsConsent -> detector.requestImageConsent(activity)
             CheckState.Failed -> detector.images.retry(image)
             else -> Unit

@@ -13,7 +13,6 @@
     <string name="ai_label_mixed">مختلط</string>
     <string name="ai_label_ai_assisted">بمساعدة الذكاء الاصطناعي</string>
     <string name="ai_label_checking">جارٍ الفحص</string>
-    <string name="ai_label_sign_in">تسجيل الدخول</string>
     <string name="ai_label_limit">الحد اليومي</string>
     <string name="ai_label_retry">إعادة المحاولة</string>
     <string name="ai_label_allow_images">السماح بالصور</string>

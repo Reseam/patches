@@ -13,7 +13,6 @@
     <string name="ai_label_mixed">混合</string>
     <string name="ai_label_ai_assisted">AI 輔助</string>
     <string name="ai_label_checking">檢查中</string>
-    <string name="ai_label_sign_in">登入</string>
     <string name="ai_label_limit">每日上限</string>
     <string name="ai_label_retry">重試</string>
     <string name="ai_label_allow_images">允許圖片</string>

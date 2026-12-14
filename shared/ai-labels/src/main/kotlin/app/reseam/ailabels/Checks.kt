@@ -20,8 +20,6 @@ sealed interface CheckState<out V : Verdict> {
 
     class Done<out V : Verdict>(val verdict: V) : CheckState<V>
 
-    data object SignedOut : CheckState<Nothing>
-
     data object DailyLimit : CheckState<Nothing>
 
     data object NeedsConsent : CheckState<Nothing>
@@ -31,8 +29,8 @@ sealed interface CheckState<out V : Verdict> {
 
 /**
  * One kind of check by one detector. An item's verdict comes from memory, then crowdcache under
- * [namespace], then the detector under the user's [login]; the detector's result goes to crowdcache as it
- * returned it. The detector's daily limit resets at midnight in [limitZone].
+ * [namespace], then, when the user's [login] can check, the detector; the detector's result goes to crowdcache
+ * as it returned it. The detector's daily limit resets at midnight in [limitZone].
  */
 abstract class Checks<I, V : Verdict>(
     private val detector: String,
@@ -63,11 +61,15 @@ abstract class Checks<I, V : Verdict>(
     /** The detector's page with [verdict] of [item] in full. Runs off the main thread. */
     abstract fun fullAnalysis(item: I, verdict: V): String
 
-    fun state(item: I): CheckState<V> {
+    /** Null for an item crowdcache does not have while the login cannot check, so it shows no label. */
+    fun state(item: I): CheckState<V>? {
         val key = key(item)
         verdicts[key]?.let { return CheckState.Done(it) }
         if (key in failed) return CheckState.Failed
-        if (key in notCached) blocked()?.let { return it }
+        if (key in notCached) {
+            if (!login.canCheck) return null
+            blocked()?.let { return it }
+        }
         request(key, item)
         return CheckState.Checking
     }
@@ -87,7 +89,6 @@ abstract class Checks<I, V : Verdict>(
     }
 
     private fun blocked(): CheckState<Nothing>? = when {
-        !login.isSignedIn -> CheckState.SignedOut
         needsConsent -> CheckState.NeedsConsent
         limitedOn == LocalDate.now(limitZone) -> CheckState.DailyLimit
         else -> null
@@ -100,7 +101,7 @@ abstract class Checks<I, V : Verdict>(
             val verdict = cached?.let { readCached(key, it) }
             if (verdict != null) return@lookup finish(key, verdict)
             notCached.add(key)
-            if (blocked() == null) network.execute { scan(key, item) } else finish(key, null)
+            if (login.canCheck && blocked() == null) network.execute { scan(key, item) } else finish(key, null)
         }
     }
 

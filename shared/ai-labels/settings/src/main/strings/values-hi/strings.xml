@@ -13,7 +13,6 @@
     <string name="ai_label_mixed">मिला-जुला</string>
     <string name="ai_label_ai_assisted">AI की मदद से</string>
     <string name="ai_label_checking">जाँच रहा है</string>
-    <string name="ai_label_sign_in">साइन इन करें</string>
     <string name="ai_label_limit">रोज़ की सीमा</string>
     <string name="ai_label_retry">फिर से कोशिश करें</string>
     <string name="ai_label_allow_images">तस्वीरों की अनुमति दें</string>

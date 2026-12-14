@@ -15,7 +15,6 @@
     <string name="ai_label_mixed">Mixed</string>
     <string name="ai_label_ai_assisted">AI-assisted</string>
     <string name="ai_label_checking">Checking</string>
-    <string name="ai_label_sign_in">Sign in</string>
     <string name="ai_label_limit">Daily limit</string>
     <string name="ai_label_retry">Retry</string>
     <string name="ai_label_allow_images">Allow images</string>

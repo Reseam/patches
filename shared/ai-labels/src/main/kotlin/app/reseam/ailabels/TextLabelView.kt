@@ -35,7 +35,6 @@ class TextLabelView(context: Context) : LabelView(context) {
         val detector = detector ?: return
         when (val state = detector.text.state(post)) {
             is CheckState.Done -> showTextVerdict(activity, detector, post, state.verdict)
-            CheckState.SignedOut -> detector.openAccount(activity)
             CheckState.Failed -> detector.text.retry(post)
             else -> Unit
         }

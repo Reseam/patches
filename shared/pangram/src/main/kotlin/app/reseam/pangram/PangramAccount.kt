@@ -28,7 +28,7 @@ internal object PangramAccount {
     fun open(activity: Activity) {
         val session = Session.id ?: return showSignedOut(activity)
         thread.execute {
-            val account = runCatching { PangramApi.account(session) }
+            val account = runCatching { loadAccount(session) }
             postToMainThread {
                 account
                     .onSuccess { showAccount(activity, it) }
@@ -41,6 +41,17 @@ internal object PangramAccount {
                             activity.showToast(PangramStrings.pangramUnavailable)
                         }
                     }
+            }
+        }
+    }
+
+    /** Plans start and end outside the app, so the signed-in plan is read again each time the app starts. */
+    fun refreshPlan() {
+        val session = Session.id ?: return
+        thread.execute {
+            runCatching { loadAccount(session) }.onFailure { error ->
+                if (error is DetectorException.SignedOut) signOut()
+                else Logger.warn(error) { "Loading the Pangram account failed" }
             }
         }
     }
@@ -66,7 +77,7 @@ internal object PangramAccount {
             Session.save(session)
             CheckEvents.notifyChanged()
             activity.showToast(PangramStrings.pangramSignedIn)
-            val account = runCatching { PangramApi.account(session) }
+            val account = runCatching { loadAccount(session) }
                 .onFailure { Logger.warn(it) { "Loading the Pangram account failed" } }
                 .getOrNull()
             if (account?.feedConsentAnswered == false) postToMainThread { askFeedConsent(session) }
@@ -108,6 +119,12 @@ internal object PangramAccount {
             .action(PangramStrings.pangramFeedConsentAgree) { answer(true) }
             .show()
     }
+
+    private fun loadAccount(session: String): Account =
+        PangramApi.account(session).also {
+            Session.savePlan(it.planActive)
+            CheckEvents.notifyChanged()
+        }
 
     private fun signOut() {
         Session.signOut()

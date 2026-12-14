@@ -13,7 +13,6 @@
     <string name="ai_label_mixed">Mieszany</string>
     <string name="ai_label_ai_assisted">Wspomagany przez AI</string>
     <string name="ai_label_checking">Sprawdzanie</string>
-    <string name="ai_label_sign_in">Zaloguj się</string>
     <string name="ai_label_limit">Limit dzienny</string>
     <string name="ai_label_retry">Ponów</string>
     <string name="ai_label_allow_images">Zezwól na obrazy</string>

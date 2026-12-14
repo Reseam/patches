@@ -29,6 +29,7 @@ object Pangram : Detector {
     fun init(application: Application) {
         Session.init(application)
         register("pangram", this)
+        PangramAccount.refreshPlan()
     }
 
     override fun openAccount(activity: Activity) = PangramAccount.open(activity)

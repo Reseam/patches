@@ -13,7 +13,6 @@
     <string name="ai_label_mixed">Змішаний</string>
     <string name="ai_label_ai_assisted">За допомогою ШІ</string>
     <string name="ai_label_checking">Перевірка</string>
-    <string name="ai_label_sign_in">Увійти</string>
     <string name="ai_label_limit">Денний ліміт</string>
     <string name="ai_label_retry">Повторити</string>
     <string name="ai_label_allow_images">Дозволити зображення</string>

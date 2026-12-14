@@ -13,7 +13,6 @@
     <string name="ai_label_mixed">ترکیبی</string>
     <string name="ai_label_ai_assisted">با کمک هوش مصنوعی</string>
     <string name="ai_label_checking">در حال بررسی</string>
-    <string name="ai_label_sign_in">ورود</string>
     <string name="ai_label_limit">محدودیت روزانه</string>
     <string name="ai_label_retry">تلاش دوباره</string>
     <string name="ai_label_allow_images">مجاز کردن تصاویر</string>
