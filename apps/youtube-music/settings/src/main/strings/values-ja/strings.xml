@@ -96,6 +96,9 @@
     <string name="unlock_downloads_summary">Premium なしで曲、アルバム、プレイリストをオフラインに保存します。</string>
     <string name="download_format">ダウンロード形式</string>
     <string name="download_format_automatic">自動</string>
+    <string name="download_songs_as_they_play">再生した曲をダウンロード</string>
+    <string name="download_songs_as_they_play_summary">上限に達すると、曲を削除するまで停止します。</string>
+    <string name="played_songs_limit">曲数の上限</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">広告</string>
     <string name="section_diagnostics">診断</string>

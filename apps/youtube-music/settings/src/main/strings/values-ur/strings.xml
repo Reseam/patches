@@ -96,6 +96,9 @@
     <string name="unlock_downloads_summary">Premium کے بغیر گانے، البمز اور پلے لسٹس ڈاؤن لوڈ کرتا ہے۔</string>
     <string name="download_format">ڈاؤن لوڈ فارمیٹ</string>
     <string name="download_format_automatic">خودکار</string>
+    <string name="download_songs_as_they_play">گانے چلتے وقت ڈاؤن لوڈ کریں</string>
+    <string name="download_songs_as_they_play_summary">گانوں کی حد پر رک جاتا ہے جب تک آپ کچھ گانے ہٹا نہ دیں۔</string>
+    <string name="played_songs_limit">گانوں کی حد</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">اشتہارات</string>
     <string name="section_diagnostics">تشخیص</string>

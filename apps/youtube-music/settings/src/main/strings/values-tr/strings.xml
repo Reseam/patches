@@ -96,6 +96,9 @@
     <string name="unlock_downloads_summary">Şarkıları, albümleri ve oynatma listelerini Premium olmadan indirir.</string>
     <string name="download_format">İndirme biçimi</string>
     <string name="download_format_automatic">Otomatik</string>
+    <string name="download_songs_as_they_play">Şarkıları çalarken indir</string>
+    <string name="download_songs_as_they_play_summary">Şarkı sınırına ulaşınca, siz bazılarını kaldırana kadar durur.</string>
+    <string name="played_songs_limit">Şarkı sınırı</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">Reklamlar</string>
     <string name="section_diagnostics">Tanılama</string>

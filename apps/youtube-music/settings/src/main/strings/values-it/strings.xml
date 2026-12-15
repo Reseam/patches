@@ -96,6 +96,9 @@
     <string name="unlock_downloads_summary">Scarica brani, album e playlist senza Premium.</string>
     <string name="download_format">Formato di download</string>
     <string name="download_format_automatic">Automatica</string>
+    <string name="download_songs_as_they_play">Scarica i brani durante la riproduzione</string>
+    <string name="download_songs_as_they_play_summary">Si ferma al limite di brani finché non ne rimuovi alcuni.</string>
+    <string name="played_songs_limit">Limite di brani</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">Annunci</string>
     <string name="section_diagnostics">Diagnostica</string>

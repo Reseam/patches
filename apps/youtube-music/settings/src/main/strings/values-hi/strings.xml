@@ -96,6 +96,9 @@
     <string name="unlock_downloads_summary">गाने, एल्बम और प्लेलिस्ट बिना Premium के डाउनलोड करता है।</string>
     <string name="download_format">डाउनलोड फ़ॉर्मैट</string>
     <string name="download_format_automatic">अपने-आप</string>
+    <string name="download_songs_as_they_play">चलते समय गाने डाउनलोड करें</string>
+    <string name="download_songs_as_they_play_summary">गानों की सीमा पूरी होने पर रुक जाता है, जब तक आप कुछ गाने हटा न दें।</string>
+    <string name="played_songs_limit">गानों की सीमा</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">विज्ञापन</string>
     <string name="section_diagnostics">डायग्नोस्टिक्स</string>

@@ -96,6 +96,9 @@
     <string name="unlock_downloads_summary">ينزّل الأغاني والألبومات وقوائم التشغيل بدون Premium.</string>
     <string name="download_format">صيغة التنزيل</string>
     <string name="download_format_automatic">تلقائي</string>
+    <string name="download_songs_as_they_play">تنزيل الأغاني أثناء تشغيلها</string>
+    <string name="download_songs_as_they_play_summary">يتوقف عند بلوغ حد الأغاني إلى أن تزيل بعضها.</string>
+    <string name="played_songs_limit">حد الأغاني</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">الإعلانات</string>
     <string name="section_diagnostics">التشخيص</string>

@@ -10,6 +10,8 @@
     <string name="save_to_device_description">Guarda las canciones, los álbumes y las playlists como archivos de audio en la carpeta que elijas.</string>
     <string name="unlock_downloads">Desbloquear descargas</string>
     <string name="unlock_downloads_description">Descarga canciones, álbumes y playlists sin Premium.</string>
+    <string name="download_songs_as_they_play">Descargar canciones al reproducirlas</string>
+    <string name="download_songs_as_they_play_description">Descarga cada canción que reproduces, hasta el límite que elijas.</string>
     <string name="download_format">Formato de descarga</string>
     <string name="download_format_description">Descarga las canciones en M4A o WebM, el formato que mantiene Guardar en el dispositivo.</string>
     <string name="hide_action_buttons">Ocultar botones de acción</string>

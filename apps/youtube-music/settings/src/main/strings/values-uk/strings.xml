@@ -96,6 +96,9 @@
     <string name="unlock_downloads_summary">Завантажує пісні, альбоми й плейлисти без Premium.</string>
     <string name="download_format">Формат завантаження</string>
     <string name="download_format_automatic">Автоматично</string>
+    <string name="download_songs_as_they_play">Завантажувати пісні під час відтворення</string>
+    <string name="download_songs_as_they_play_summary">Зупиняється на ліміті пісень, доки ви не видалите кілька з них.</string>
+    <string name="played_songs_limit">Ліміт пісень</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">Реклама</string>
     <string name="section_diagnostics">Діагностика</string>

@@ -96,6 +96,9 @@
     <string name="unlock_downloads_summary">Скачивает треки, альбомы и плейлисты без Premium.</string>
     <string name="download_format">Формат загрузки</string>
     <string name="download_format_automatic">Автоматически</string>
+    <string name="download_songs_as_they_play">Скачивать треки при прослушивании</string>
+    <string name="download_songs_as_they_play_summary">Останавливается при достижении лимита, пока вы не удалите часть треков.</string>
+    <string name="played_songs_limit">Лимит треков</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">Реклама</string>
     <string name="section_diagnostics">Диагностика</string>

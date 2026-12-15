@@ -96,6 +96,9 @@
     <string name="unlock_downloads_summary">Télécharge des titres, des albums et des playlists sans Premium.</string>
     <string name="download_format">Format de téléchargement</string>
     <string name="download_format_automatic">Automatique</string>
+    <string name="download_songs_as_they_play">Télécharger les titres pendant la lecture</string>
+    <string name="download_songs_as_they_play_summary">S’arrête à la limite de titres jusqu’à ce que vous en supprimiez.</string>
+    <string name="played_songs_limit">Limite de titres</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">Publicités</string>
     <string name="section_diagnostics">Diagnostic</string>

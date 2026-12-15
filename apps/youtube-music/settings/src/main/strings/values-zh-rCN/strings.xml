@@ -96,6 +96,9 @@
     <string name="unlock_downloads_summary">无需 Premium 即可下载歌曲、专辑和播放列表。</string>
     <string name="download_format">下载格式</string>
     <string name="download_format_automatic">自动</string>
+    <string name="download_songs_as_they_play">播放时下载歌曲</string>
+    <string name="download_songs_as_they_play_summary">达到歌曲上限后停止，直到你移除一些歌曲。</string>
+    <string name="played_songs_limit">歌曲上限</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">广告</string>
     <string name="section_diagnostics">诊断</string>

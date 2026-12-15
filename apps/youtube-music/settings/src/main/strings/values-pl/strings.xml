@@ -96,6 +96,9 @@
     <string name="unlock_downloads_summary">Pobiera utwory, albumy i playlisty bez Premium.</string>
     <string name="download_format">Format pobierania</string>
     <string name="download_format_automatic">Automatycznie</string>
+    <string name="download_songs_as_they_play">Pobieraj utwory podczas odtwarzania</string>
+    <string name="download_songs_as_they_play_summary">Zatrzymuje się po osiągnięciu limitu utworów, dopóki nie usuniesz kilku z nich.</string>
+    <string name="played_songs_limit">Limit utworów</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">Reklamy</string>
     <string name="section_diagnostics">Diagnostyka</string>

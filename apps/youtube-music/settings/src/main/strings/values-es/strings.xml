@@ -96,6 +96,9 @@
     <string name="unlock_downloads_summary">Descarga canciones, álbumes y playlists sin Premium.</string>
     <string name="download_format">Formato de descarga</string>
     <string name="download_format_automatic">Automática</string>
+    <string name="download_songs_as_they_play">Descargar canciones al reproducirlas</string>
+    <string name="download_songs_as_they_play_summary">Se detiene al llegar al límite de canciones hasta que quites algunas.</string>
+    <string name="played_songs_limit">Límite de canciones</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">Anuncios</string>
     <string name="section_diagnostics">Diagnóstico</string>
