@@ -35,3 +35,11 @@ internal val bottomTabViews =
             returns(Type.View)
         }
     }
+
+// Builds the text label under a navigation bar icon.
+internal val navigationLabel =
+    method("navigationLabel") {
+        returns("com.bytedance.tux.input.TuxTextView")
+        calls { owner("android.widget.TextView"); name("setLetterSpacing") }
+        calls { owner("android.widget.TextView"); name("setEllipsize") }
+    }
