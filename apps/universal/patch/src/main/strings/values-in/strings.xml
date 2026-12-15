@@ -24,6 +24,21 @@
     <string name="remove_ads_description">Mencegah aplikasi memuat iklan dari jaringan iklan umum.</string>
     <string name="report_play_store_installer">Laporkan Play Store sebagai penginstal</string>
     <string name="report_play_store_installer_description">Membuat aplikasi menganggap dirinya dipasang dari Google Play.</string>
+    <string name="spoof_permissions">Palsukan izin</string>
+    <string name="spoof_permissions_description">Membuat aplikasi melihat izin yang kamu pilih sebagai diberikan, tanpa mendapatkan data asli melaluinya: kontak, log panggilan, pesan, lokasi, detail ponsel, kamera, dan mikrofon tetap kosong atau menampilkan entri pengganti.</string>
+    <string name="spoof_permissions_permissions">Izin</string>
+    <string name="spoof_permissions_permissions_description">Izin yang dilihat aplikasi sebagai diberikan, seperti READ_CONTACTS atau android.permission.CAMERA. * memalsukan semua izin.</string>
+    <string name="spoof_permissions_contacts">Kontak</string>
+    <string name="spoof_permissions_call_log">Log panggilan</string>
+    <string name="spoof_permissions_sms">Pesan</string>
+    <string name="spoof_permissions_phone">Telepon</string>
+    <string name="spoof_permissions_location">Lokasi</string>
+    <string name="spoof_permissions_camera_and_microphone">Kamera dan mikrofon</string>
+    <string name="spoof_permissions_every_permission">Semua izin</string>
+    <string name="spoof_permissions_dummy_contacts">Kontak pengganti</string>
+    <string name="spoof_permissions_dummy_contacts_description">Kontak yang dilihat aplikasi saat membaca kontak yang dipalsukan, satu per entri dalam format name=number. Kosong berarti tidak ada kontak.</string>
+    <string name="spoof_permissions_dummy_calls">Panggilan pengganti</string>
+    <string name="spoof_permissions_dummy_calls_description">Panggilan masuk yang dilihat aplikasi saat membaca log panggilan yang dipalsukan, satu per entri dalam format name=number atau number. Kosong berarti tidak ada panggilan.</string>
     <string name="spoof_signature">Palsukan tanda tangan</string>
     <string name="spoof_signature_description">Menunjukkan tanda tangan asli kepada aplikasi, sehingga pemeriksaan aplikasi yang dimodifikasi lolos.</string>
 </resources>

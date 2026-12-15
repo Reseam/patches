@@ -24,6 +24,21 @@
     <string name="remove_ads_description">Не даёт приложению загружать рекламу из распространённых рекламных сетей.</string>
     <string name="report_play_store_installer">Сообщать Play Маркет как установщик</string>
     <string name="report_play_store_installer_description">Приложение считает, что установлено из Google Play.</string>
+    <string name="spoof_permissions">Подменить разрешения</string>
+    <string name="spoof_permissions_description">Приложение видит выбранные разрешения как выданные, но не получает через них настоящих данных: контакты, журнал звонков, сообщения, местоположение, данные телефона, камера и микрофон остаются пустыми или показывают подставные записи.</string>
+    <string name="spoof_permissions_permissions">Разрешения</string>
+    <string name="spoof_permissions_permissions_description">Разрешения, которые приложение видит как выданные, например READ_CONTACTS или android.permission.CAMERA. * подменяет все разрешения.</string>
+    <string name="spoof_permissions_contacts">Контакты</string>
+    <string name="spoof_permissions_call_log">Журнал звонков</string>
+    <string name="spoof_permissions_sms">Сообщения</string>
+    <string name="spoof_permissions_phone">Телефон</string>
+    <string name="spoof_permissions_location">Местоположение</string>
+    <string name="spoof_permissions_camera_and_microphone">Камера и микрофон</string>
+    <string name="spoof_permissions_every_permission">Все разрешения</string>
+    <string name="spoof_permissions_dummy_contacts">Подставные контакты</string>
+    <string name="spoof_permissions_dummy_contacts_description">Контакты, которые приложение видит при чтении подменённых контактов, по одному на запись в виде name=number. Пусто — контактов нет.</string>
+    <string name="spoof_permissions_dummy_calls">Подставные звонки</string>
+    <string name="spoof_permissions_dummy_calls_description">Входящие звонки, которые приложение видит при чтении подменённого журнала звонков, по одному на запись в виде name=number или number. Пусто — звонков нет.</string>
     <string name="spoof_signature">Подменить подпись</string>
     <string name="spoof_signature_description">Показывает приложению его исходную подпись, чтобы проверки на изменение проходили.</string>
 </resources>

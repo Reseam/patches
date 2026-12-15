@@ -24,6 +24,21 @@
     <string name="remove_ads_description">앱이 일반적인 광고 네트워크에서 광고를 불러오지 못하게 합니다.</string>
     <string name="report_play_store_installer">Play 스토어를 설치 프로그램으로 보고</string>
     <string name="report_play_store_installer_description">앱이 Google Play에서 설치되었다고 인식하게 합니다.</string>
+    <string name="spoof_permissions">권한 위장</string>
+    <string name="spoof_permissions_description">선택한 권한이 허용된 것처럼 앱에 보이지만, 그 권한으로 실제 데이터는 받지 못합니다. 연락처, 통화 기록, 메시지, 위치, 전화 정보, 카메라와 마이크는 비어 있거나 대체 항목을 보여 줍니다.</string>
+    <string name="spoof_permissions_permissions">권한</string>
+    <string name="spoof_permissions_permissions_description">앱에 허용된 것으로 보일 권한입니다(예: READ_CONTACTS, android.permission.CAMERA). *는 모든 권한을 위장합니다.</string>
+    <string name="spoof_permissions_contacts">연락처</string>
+    <string name="spoof_permissions_call_log">통화 기록</string>
+    <string name="spoof_permissions_sms">메시지</string>
+    <string name="spoof_permissions_phone">전화</string>
+    <string name="spoof_permissions_location">위치</string>
+    <string name="spoof_permissions_camera_and_microphone">카메라 및 마이크</string>
+    <string name="spoof_permissions_every_permission">모든 권한</string>
+    <string name="spoof_permissions_dummy_contacts">대체 연락처</string>
+    <string name="spoof_permissions_dummy_contacts_description">앱이 위장된 연락처를 읽을 때 보이는 연락처입니다. 항목마다 하나씩 name=number 형식으로 입력합니다. 비워 두면 연락처가 표시되지 않습니다.</string>
+    <string name="spoof_permissions_dummy_calls">대체 통화</string>
+    <string name="spoof_permissions_dummy_calls_description">앱이 위장된 통화 기록을 읽을 때 보이는 수신 전화입니다. 항목마다 하나씩 name=number 또는 number 형식으로 입력합니다. 비워 두면 통화가 표시되지 않습니다.</string>
     <string name="spoof_signature">서명 위장</string>
     <string name="spoof_signature_description">앱에 원래 서명을 보여 줘 수정된 앱 검사를 통과하게 합니다.</string>
 </resources>

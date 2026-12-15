@@ -24,6 +24,21 @@
     <string name="remove_ads_description">Impede que o app carregue anúncios das redes de anúncios mais comuns.</string>
     <string name="report_play_store_installer">Informar a Play Store como instalador</string>
     <string name="report_play_store_installer_description">Faz o app se ver como instalado pelo Google Play.</string>
+    <string name="spoof_permissions">Falsificar permissões</string>
+    <string name="spoof_permissions_description">Faz o app ver como concedidas as permissões que você escolher, sem receber dados reais por meio delas: contatos, registros de chamadas, mensagens, localização, dados do telefone, câmera e microfone ficam vazios ou mostram entradas fictícias.</string>
+    <string name="spoof_permissions_permissions">Permissões</string>
+    <string name="spoof_permissions_permissions_description">As permissões que o app vê como concedidas, como READ_CONTACTS ou android.permission.CAMERA. * falsifica todas as permissões.</string>
+    <string name="spoof_permissions_contacts">Contatos</string>
+    <string name="spoof_permissions_call_log">Registros de chamadas</string>
+    <string name="spoof_permissions_sms">Mensagens</string>
+    <string name="spoof_permissions_phone">Telefone</string>
+    <string name="spoof_permissions_location">Localização</string>
+    <string name="spoof_permissions_camera_and_microphone">Câmera e microfone</string>
+    <string name="spoof_permissions_every_permission">Todas as permissões</string>
+    <string name="spoof_permissions_dummy_contacts">Contatos fictícios</string>
+    <string name="spoof_permissions_dummy_contacts_description">Contatos que o app vê ao ler contatos falsificados, um por entrada no formato name=number. Vazio não mostra contatos.</string>
+    <string name="spoof_permissions_dummy_calls">Chamadas fictícias</string>
+    <string name="spoof_permissions_dummy_calls_description">Chamadas recebidas que o app vê ao ler um registro de chamadas falsificado, uma por entrada no formato name=number ou number. Vazio não mostra chamadas.</string>
     <string name="spoof_signature">Falsificar assinatura</string>
     <string name="spoof_signature_description">Mostra ao app a assinatura original, para que ele passe nas verificações de app modificado.</string>
 </resources>

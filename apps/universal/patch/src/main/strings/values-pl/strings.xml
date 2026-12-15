@@ -24,6 +24,21 @@
     <string name="remove_ads_description">Uniemożliwia aplikacji wczytywanie reklam z popularnych sieci reklamowych.</string>
     <string name="report_play_store_installer">Zgłaszaj Sklep Play jako instalator</string>
     <string name="report_play_store_installer_description">Sprawia, że aplikacja uważa się za zainstalowaną z Google Play.</string>
+    <string name="spoof_permissions">Fałszuj uprawnienia</string>
+    <string name="spoof_permissions_description">Sprawia, że aplikacja widzi wybrane uprawnienia jako przyznane, ale nie dostaje przez nie prawdziwych danych: kontakty, rejestry połączeń, wiadomości, lokalizacja, dane telefonu, aparat i mikrofon pozostają puste lub pokazują zastępcze wpisy.</string>
+    <string name="spoof_permissions_permissions">Uprawnienia</string>
+    <string name="spoof_permissions_permissions_description">Uprawnienia, które aplikacja widzi jako przyznane, np. READ_CONTACTS lub android.permission.CAMERA. * fałszuje wszystkie uprawnienia.</string>
+    <string name="spoof_permissions_contacts">Kontakty</string>
+    <string name="spoof_permissions_call_log">Rejestry połączeń</string>
+    <string name="spoof_permissions_sms">Wiadomości</string>
+    <string name="spoof_permissions_phone">Telefon</string>
+    <string name="spoof_permissions_location">Lokalizacja</string>
+    <string name="spoof_permissions_camera_and_microphone">Aparat i mikrofon</string>
+    <string name="spoof_permissions_every_permission">Wszystkie uprawnienia</string>
+    <string name="spoof_permissions_dummy_contacts">Zastępcze kontakty</string>
+    <string name="spoof_permissions_dummy_contacts_description">Kontakty, które aplikacja widzi, czytając sfałszowane kontakty, jeden na wpis w formacie name=number. Puste nie pokazuje kontaktów.</string>
+    <string name="spoof_permissions_dummy_calls">Zastępcze połączenia</string>
+    <string name="spoof_permissions_dummy_calls_description">Połączenia przychodzące, które aplikacja widzi, czytając sfałszowany rejestr połączeń, jedno na wpis w formacie name=number lub number. Puste nie pokazuje połączeń.</string>
     <string name="spoof_signature">Fałszuj podpis</string>
     <string name="spoof_signature_description">Pokazuje aplikacji jej oryginalny podpis, aby kontrole modyfikacji przechodziły.</string>
 </resources>

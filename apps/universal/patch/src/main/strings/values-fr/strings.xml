@@ -24,6 +24,21 @@
     <string name="remove_ads_description">Empêche l’application de charger des publicités des régies courantes.</string>
     <string name="report_play_store_installer">Déclarer le Play Store comme installateur</string>
     <string name="report_play_store_installer_description">Fait croire à l’application qu’elle a été installée depuis Google Play.</string>
+    <string name="spoof_permissions">Simuler les autorisations</string>
+    <string name="spoof_permissions_description">Fait croire à l’application que les autorisations choisies sont accordées, sans qu’elle obtienne de vraies données par leur biais : contacts, journaux d’appels, messages, position, informations du téléphone, caméra et micro restent vides ou affichent des entrées fictives.</string>
+    <string name="spoof_permissions_permissions">Autorisations</string>
+    <string name="spoof_permissions_permissions_description">Les autorisations que l’application voit comme accordées, comme READ_CONTACTS ou android.permission.CAMERA. * simule toutes les autorisations.</string>
+    <string name="spoof_permissions_contacts">Contacts</string>
+    <string name="spoof_permissions_call_log">Journaux d’appels</string>
+    <string name="spoof_permissions_sms">Messages</string>
+    <string name="spoof_permissions_phone">Téléphone</string>
+    <string name="spoof_permissions_location">Position</string>
+    <string name="spoof_permissions_camera_and_microphone">Caméra et micro</string>
+    <string name="spoof_permissions_every_permission">Toutes les autorisations</string>
+    <string name="spoof_permissions_dummy_contacts">Contacts fictifs</string>
+    <string name="spoof_permissions_dummy_contacts_description">Contacts que voit l’application quand elle lit des contacts simulés, un par entrée sous la forme name=number. Vide n’affiche aucun contact.</string>
+    <string name="spoof_permissions_dummy_calls">Appels fictifs</string>
+    <string name="spoof_permissions_dummy_calls_description">Appels entrants que voit l’application quand elle lit un journal d’appels simulé, un par entrée sous la forme name=number ou number. Vide n’affiche aucun appel.</string>
     <string name="spoof_signature">Simuler la signature</string>
     <string name="spoof_signature_description">Montre à l’application sa signature d’origine, pour que les vérifications d’application modifiée réussissent.</string>
 </resources>

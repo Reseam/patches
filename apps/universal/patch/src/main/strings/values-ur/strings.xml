@@ -24,6 +24,21 @@
     <string name="remove_ads_description">ایپ کو عام اشتہاری نیٹ ورکس سے اشتہارات لوڈ کرنے سے روکتا ہے۔</string>
     <string name="report_play_store_installer">Play Store کو انسٹالر ظاہر کریں</string>
     <string name="report_play_store_installer_description">ایپ کو یہ دکھاتا ہے کہ وہ Google Play سے انسٹال ہوئی ہے۔</string>
+    <string name="spoof_permissions">اجازتیں جعلی ظاہر کریں</string>
+    <string name="spoof_permissions_description">ایپ کو آپ کی منتخب کردہ اجازتیں دی ہوئی دکھاتا ہے، مگر ان کے ذریعے اسے اصل ڈیٹا نہیں ملتا: رابطے، کال لاگ، پیغامات، مقام، فون کی تفصیلات، کیمرا اور مائیکروفون خالی رہتے ہیں یا متبادل اندراجات دکھاتے ہیں۔</string>
+    <string name="spoof_permissions_permissions">اجازتیں</string>
+    <string name="spoof_permissions_permissions_description">وہ اجازتیں جنہیں ایپ دی ہوئی دیکھتی ہے، جیسے READ_CONTACTS یا android.permission.CAMERA۔ * ہر اجازت جعلی ظاہر کرتا ہے۔</string>
+    <string name="spoof_permissions_contacts">رابطے</string>
+    <string name="spoof_permissions_call_log">کال لاگ</string>
+    <string name="spoof_permissions_sms">پیغامات</string>
+    <string name="spoof_permissions_phone">فون</string>
+    <string name="spoof_permissions_location">مقام</string>
+    <string name="spoof_permissions_camera_and_microphone">کیمرا اور مائیکروفون</string>
+    <string name="spoof_permissions_every_permission">ہر اجازت</string>
+    <string name="spoof_permissions_dummy_contacts">متبادل رابطے</string>
+    <string name="spoof_permissions_dummy_contacts_description">وہ رابطے جو ایپ جعلی رابطے پڑھتے وقت دیکھتی ہے، ہر اندراج میں ایک، name=number کی شکل میں۔ خالی ہو تو کوئی رابطہ نہیں دکھایا جاتا۔</string>
+    <string name="spoof_permissions_dummy_calls">متبادل کالیں</string>
+    <string name="spoof_permissions_dummy_calls_description">وہ آنے والی کالیں جو ایپ جعلی کال لاگ پڑھتے وقت دیکھتی ہے، ہر اندراج میں ایک، name=number یا number کی شکل میں۔ خالی ہو تو کوئی کال نہیں دکھائی جاتی۔</string>
     <string name="spoof_signature">دستخط جعلی ظاہر کریں</string>
     <string name="spoof_signature_description">ایپ کو اس کا اصل دستخط دکھاتا ہے تاکہ ترمیم شدہ ایپ کی جانچیں پاس ہو جائیں۔</string>
 </resources>

@@ -24,6 +24,21 @@
     <string name="remove_ads_description">ऐप को आम विज्ञापन नेटवर्क से विज्ञापन लोड करने से रोकता है।</string>
     <string name="report_play_store_installer">Play Store को इंस्टॉलर बताएँ</string>
     <string name="report_play_store_installer_description">ऐप को लगता है कि वह Google Play से इंस्टॉल हुआ है।</string>
+    <string name="spoof_permissions">अनुमतियाँ बदलकर दिखाएँ</string>
+    <string name="spoof_permissions_description">ऐप को आपकी चुनी हुई अनुमतियाँ मिली हुई दिखाता है, पर उनके ज़रिए उसे असली डेटा नहीं मिलता: संपर्क, कॉल लॉग, मैसेज, लोकेशन, फ़ोन की जानकारी, कैमरा और माइक्रोफ़ोन खाली रहते हैं या बदले में दी गई एंट्री दिखाते हैं।</string>
+    <string name="spoof_permissions_permissions">अनुमतियाँ</string>
+    <string name="spoof_permissions_permissions_description">वे अनुमतियाँ जिन्हें ऐप मिली हुई देखता है, जैसे READ_CONTACTS या android.permission.CAMERA। * हर अनुमति बदलकर दिखाता है।</string>
+    <string name="spoof_permissions_contacts">संपर्क</string>
+    <string name="spoof_permissions_call_log">कॉल लॉग</string>
+    <string name="spoof_permissions_sms">मैसेज</string>
+    <string name="spoof_permissions_phone">फ़ोन</string>
+    <string name="spoof_permissions_location">लोकेशन</string>
+    <string name="spoof_permissions_camera_and_microphone">कैमरा और माइक्रोफ़ोन</string>
+    <string name="spoof_permissions_every_permission">हर अनुमति</string>
+    <string name="spoof_permissions_dummy_contacts">बदले के संपर्क</string>
+    <string name="spoof_permissions_dummy_contacts_description">बदली हुई संपर्क सूची पढ़ते समय ऐप को दिखने वाले संपर्क, हर एंट्री में एक, name=number के रूप में। खाली छोड़ने पर कोई संपर्क नहीं दिखता।</string>
+    <string name="spoof_permissions_dummy_calls">बदले की कॉल</string>
+    <string name="spoof_permissions_dummy_calls_description">बदला हुआ कॉल लॉग पढ़ते समय ऐप को दिखने वाली आने वाली कॉल, हर एंट्री में एक, name=number या number के रूप में। खाली छोड़ने पर कोई कॉल नहीं दिखती।</string>
     <string name="spoof_signature">सिग्नेचर बदलकर दिखाएँ</string>
     <string name="spoof_signature_description">ऐप को उसका मूल सिग्नेचर दिखाता है, ताकि बदले हुए ऐप की जाँच पास हो जाए।</string>
 </resources>

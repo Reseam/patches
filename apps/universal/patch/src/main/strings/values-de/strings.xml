@@ -24,6 +24,21 @@
     <string name="remove_ads_description">Verhindert, dass die App Werbung von gängigen Werbenetzwerken lädt.</string>
     <string name="report_play_store_installer">Play Store als Installer melden</string>
     <string name="report_play_store_installer_description">Lässt die App glauben, sie sei über Google Play installiert.</string>
+    <string name="spoof_permissions">Berechtigungen vortäuschen</string>
+    <string name="spoof_permissions_description">Lässt die App die gewählten Berechtigungen als erteilt sehen, ohne dass sie darüber echte Daten erhält: Kontakte, Anruflisten, Nachrichten, Standort, Telefondaten, Kamera und Mikrofon bleiben leer oder zeigen Platzhaltereinträge.</string>
+    <string name="spoof_permissions_permissions">Berechtigungen</string>
+    <string name="spoof_permissions_permissions_description">Die Berechtigungen, die die App als erteilt sieht, etwa READ_CONTACTS oder android.permission.CAMERA. * täuscht jede Berechtigung vor.</string>
+    <string name="spoof_permissions_contacts">Kontakte</string>
+    <string name="spoof_permissions_call_log">Anruflisten</string>
+    <string name="spoof_permissions_sms">Nachrichten</string>
+    <string name="spoof_permissions_phone">Telefon</string>
+    <string name="spoof_permissions_location">Standort</string>
+    <string name="spoof_permissions_camera_and_microphone">Kamera und Mikrofon</string>
+    <string name="spoof_permissions_every_permission">Jede Berechtigung</string>
+    <string name="spoof_permissions_dummy_contacts">Platzhalterkontakte</string>
+    <string name="spoof_permissions_dummy_contacts_description">Kontakte, die die App sieht, wenn sie vorgetäuschte Kontakte liest, einer pro Eintrag als name=number. Leer zeigt keine Kontakte.</string>
+    <string name="spoof_permissions_dummy_calls">Platzhalteranrufe</string>
+    <string name="spoof_permissions_dummy_calls_description">Eingehende Anrufe, die die App sieht, wenn sie eine vorgetäuschte Anrufliste liest, einer pro Eintrag als name=number oder number. Leer zeigt keine Anrufe.</string>
     <string name="spoof_signature">Signatur vortäuschen</string>
     <string name="spoof_signature_description">Zeigt der App ihre Originalsignatur, damit Prüfungen auf eine veränderte App bestehen.</string>
 </resources>

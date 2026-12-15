@@ -24,6 +24,21 @@
     <string name="remove_ads_description">يمنع التطبيق من تحميل الإعلانات من شبكات الإعلانات الشائعة.</string>
     <string name="report_play_store_installer">الإبلاغ عن متجر Play كمثبِّت</string>
     <string name="report_play_store_installer_description">يجعل التطبيق يرى نفسه مثبَّتًا من Google Play.</string>
+    <string name="spoof_permissions">انتحال الأذونات</string>
+    <string name="spoof_permissions_description">يجعل التطبيق يرى الأذونات التي تختارها ممنوحة، من دون أن يحصل عبرها على بيانات حقيقية: تبقى جهات الاتصال وسجلات المكالمات والرسائل والموقع وتفاصيل الهاتف والكاميرا والميكروفون فارغة أو تعرض إدخالات بديلة.</string>
+    <string name="spoof_permissions_permissions">الأذونات</string>
+    <string name="spoof_permissions_permissions_description">الأذونات التي يراها التطبيق ممنوحة، مثل READ_CONTACTS أو android.permission.CAMERA. يؤدي * إلى انتحال كل الأذونات.</string>
+    <string name="spoof_permissions_contacts">جهات الاتصال</string>
+    <string name="spoof_permissions_call_log">سجلات المكالمات</string>
+    <string name="spoof_permissions_sms">الرسائل</string>
+    <string name="spoof_permissions_phone">الهاتف</string>
+    <string name="spoof_permissions_location">الموقع</string>
+    <string name="spoof_permissions_camera_and_microphone">الكاميرا والميكروفون</string>
+    <string name="spoof_permissions_every_permission">كل الأذونات</string>
+    <string name="spoof_permissions_dummy_contacts">جهات اتصال بديلة</string>
+    <string name="spoof_permissions_dummy_contacts_description">جهات الاتصال التي يراها التطبيق عند قراءة جهات اتصال منتحلة، واحدة في كل إدخال بالصيغة name=number. إذا تُرك فارغًا فلن تظهر جهات اتصال.</string>
+    <string name="spoof_permissions_dummy_calls">مكالمات بديلة</string>
+    <string name="spoof_permissions_dummy_calls_description">المكالمات الواردة التي يراها التطبيق عند قراءة سجل مكالمات منتحل، واحدة في كل إدخال بالصيغة name=number أو number. إذا تُرك فارغًا فلن تظهر مكالمات.</string>
     <string name="spoof_signature">انتحال التوقيع</string>
     <string name="spoof_signature_description">يعرض للتطبيق توقيعه الأصلي، فتنجح عمليات التحقق من التطبيقات المعدَّلة.</string>
 </resources>

@@ -24,6 +24,21 @@
     <string name="remove_ads_description">Ngăn ứng dụng tải quảng cáo từ các mạng quảng cáo phổ biến.</string>
     <string name="report_play_store_installer">Báo cáo Cửa hàng Play là trình cài đặt</string>
     <string name="report_play_store_installer_description">Khiến ứng dụng coi như mình được cài từ Google Play.</string>
+    <string name="spoof_permissions">Giả mạo quyền</string>
+    <string name="spoof_permissions_description">Cho ứng dụng thấy các quyền bạn chọn là đã được cấp, nhưng không nhận dữ liệu thật qua chúng: danh bạ, nhật ký cuộc gọi, tin nhắn, vị trí, thông tin điện thoại, camera và micrô sẽ trống hoặc hiển thị mục thay thế.</string>
+    <string name="spoof_permissions_permissions">Quyền</string>
+    <string name="spoof_permissions_permissions_description">Các quyền ứng dụng thấy là đã được cấp, ví dụ READ_CONTACTS hoặc android.permission.CAMERA. * giả mạo mọi quyền.</string>
+    <string name="spoof_permissions_contacts">Danh bạ</string>
+    <string name="spoof_permissions_call_log">Nhật ký cuộc gọi</string>
+    <string name="spoof_permissions_sms">Tin nhắn</string>
+    <string name="spoof_permissions_phone">Điện thoại</string>
+    <string name="spoof_permissions_location">Vị trí</string>
+    <string name="spoof_permissions_camera_and_microphone">Camera và micrô</string>
+    <string name="spoof_permissions_every_permission">Mọi quyền</string>
+    <string name="spoof_permissions_dummy_contacts">Danh bạ thay thế</string>
+    <string name="spoof_permissions_dummy_contacts_description">Các liên hệ ứng dụng thấy khi đọc danh bạ bị giả mạo, mỗi mục một liên hệ dạng name=number. Để trống thì không có liên hệ nào.</string>
+    <string name="spoof_permissions_dummy_calls">Cuộc gọi thay thế</string>
+    <string name="spoof_permissions_dummy_calls_description">Các cuộc gọi đến ứng dụng thấy khi đọc nhật ký cuộc gọi bị giả mạo, mỗi mục một cuộc gọi dạng name=number hoặc number. Để trống thì không có cuộc gọi nào.</string>
     <string name="spoof_signature">Giả mạo chữ ký</string>
     <string name="spoof_signature_description">Cho ứng dụng thấy chữ ký gốc của nó, để vượt qua bước kiểm tra ứng dụng bị sửa đổi.</string>
 </resources>

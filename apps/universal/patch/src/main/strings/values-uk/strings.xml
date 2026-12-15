@@ -24,6 +24,21 @@
     <string name="remove_ads_description">Не дає застосунку завантажувати рекламу з поширених рекламних мереж.</string>
     <string name="report_play_store_installer">Повідомляти Play Маркет як інсталятор</string>
     <string name="report_play_store_installer_description">Застосунок вважає, що його встановлено з Google Play.</string>
+    <string name="spoof_permissions">Підробити дозволи</string>
+    <string name="spoof_permissions_description">Застосунок бачить вибрані дозволи як надані, але не отримує через них справжніх даних: контакти, журнал викликів, повідомлення, місцезнаходження, дані телефона, камера й мікрофон залишаються порожніми або показують підставні записи.</string>
+    <string name="spoof_permissions_permissions">Дозволи</string>
+    <string name="spoof_permissions_permissions_description">Дозволи, які застосунок бачить як надані, наприклад READ_CONTACTS або android.permission.CAMERA. * підробляє всі дозволи.</string>
+    <string name="spoof_permissions_contacts">Контакти</string>
+    <string name="spoof_permissions_call_log">Журнал викликів</string>
+    <string name="spoof_permissions_sms">Повідомлення</string>
+    <string name="spoof_permissions_phone">Телефон</string>
+    <string name="spoof_permissions_location">Місцезнаходження</string>
+    <string name="spoof_permissions_camera_and_microphone">Камера й мікрофон</string>
+    <string name="spoof_permissions_every_permission">Усі дозволи</string>
+    <string name="spoof_permissions_dummy_contacts">Підставні контакти</string>
+    <string name="spoof_permissions_dummy_contacts_description">Контакти, які застосунок бачить під час читання підроблених контактів, по одному на запис у вигляді name=number. Порожньо — контактів немає.</string>
+    <string name="spoof_permissions_dummy_calls">Підставні виклики</string>
+    <string name="spoof_permissions_dummy_calls_description">Вхідні виклики, які застосунок бачить під час читання підробленого журналу викликів, по одному на запис у вигляді name=number або number. Порожньо — викликів немає.</string>
     <string name="spoof_signature">Підробити підпис</string>
     <string name="spoof_signature_description">Показує застосунку його оригінальний підпис, щоб перевірки на модифікацію проходили.</string>
 </resources>

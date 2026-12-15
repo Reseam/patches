@@ -24,6 +24,21 @@
     <string name="remove_ads_description">Uygulamanın yaygın reklam ağlarından reklam yüklemesini durdurur.</string>
     <string name="report_play_store_installer">Yükleyici olarak Play Store bildir</string>
     <string name="report_play_store_installer_description">Uygulamanın kendisini Google Play\'den yüklenmiş görmesini sağlar.</string>
+    <string name="spoof_permissions">İzinleri taklit et</string>
+    <string name="spoof_permissions_description">Uygulamanın seçtiğin izinleri verilmiş görmesini sağlar, ancak bu izinler üzerinden gerçek veri almaz: kişiler, arama kayıtları, mesajlar, konum, telefon bilgileri, kamera ve mikrofon boş kalır veya yer tutucu kayıtlar gösterir.</string>
+    <string name="spoof_permissions_permissions">İzinler</string>
+    <string name="spoof_permissions_permissions_description">Uygulamanın verilmiş gördüğü izinler; örneğin READ_CONTACTS veya android.permission.CAMERA. * tüm izinleri taklit eder.</string>
+    <string name="spoof_permissions_contacts">Kişiler</string>
+    <string name="spoof_permissions_call_log">Arama kayıtları</string>
+    <string name="spoof_permissions_sms">Mesajlar</string>
+    <string name="spoof_permissions_phone">Telefon</string>
+    <string name="spoof_permissions_location">Konum</string>
+    <string name="spoof_permissions_camera_and_microphone">Kamera ve mikrofon</string>
+    <string name="spoof_permissions_every_permission">Tüm izinler</string>
+    <string name="spoof_permissions_dummy_contacts">Yer tutucu kişiler</string>
+    <string name="spoof_permissions_dummy_contacts_description">Uygulamanın taklit edilen kişileri okurken gördüğü kişiler; her girişte bir tane, name=number biçiminde. Boş bırakılırsa kişi gösterilmez.</string>
+    <string name="spoof_permissions_dummy_calls">Yer tutucu aramalar</string>
+    <string name="spoof_permissions_dummy_calls_description">Uygulamanın taklit edilen arama kaydını okurken gördüğü gelen aramalar; her girişte bir tane, name=number veya number biçiminde. Boş bırakılırsa arama gösterilmez.</string>
     <string name="spoof_signature">İmzayı taklit et</string>
     <string name="spoof_signature_description">Uygulamaya orijinal imzasını gösterir, böylece değiştirilmiş uygulama denetimleri geçer.</string>
 </resources>
