@@ -11,17 +11,20 @@ internal const val AWEME_PACKAGE = "com.ss.android.ugc.aweme"
 private const val MAIN_FRAGMENT = "com.bytedance.tiktok.homepage.mainfragment"
 
 internal const val BOTTOM_TAB_PROTOCOL = "$MAIN_FRAGMENT.BottomTabProtocol"
-internal const val SHOP_TOP_TAB = "$AWEME_PACKAGE.ecommerce.mall.ShopTopTabProtocol"
 
-internal val shopTopTabEnabled = klass(SHOP_TOP_TAB).method("enable")
+// Builds the top bar's tab nodes, returning them paired with the tabs they were built from. Every
+// source of top tabs, such as the list preloaded at startup, goes through it.
+internal val topTabNodes =
+    method("topTabNodes") {
+        returns("kotlin.Pair")
+        calls(klass("$AWEME_PACKAGE.hometab.base.TopTabNode").method("<init>"))
+    }
 
-private val tabRegistry =
-    klass("tabRegistry") { hasInstanceField("Lcom/ss/android/ugc/aweme/spi/HomeTabWrapperService;") }
-
-internal val topTabByKey =
-    method("topTabByKey") {
-        inClass(tabRegistry)
-        returns("$MAIN_FRAGMENT.TopTabProtocol")
+// The search icon is the only top bar icon limited to the For You and Following feeds.
+internal val searchButtonEnabled =
+    method("searchButtonEnabled") {
+        name("enabled")
+        strings("homepage_hot", "homepage_follow")
     }
 
 // A tab with top tabs of its own, such as Home, is a group.

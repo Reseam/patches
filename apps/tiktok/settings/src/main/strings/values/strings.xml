@@ -145,6 +145,17 @@
     <string name="hide_friends_tab">Hide Friends tab</string>
     <string name="hide_create_button">Hide create button</string>
     <string name="hide_create_button_summary">Removes the + from the navigation bar.</string>
+    <string name="hide_for_you_tab">Hide For You tab</string>
+    <string name="hide_for_you_tab_summary">Home opens on the next feed tab instead.</string>
+    <string name="hide_following_tab">Hide Following tab</string>
+    <string name="hide_community_tab">Hide Community tab</string>
+    <string name="hide_community_tab_summary">Called Explore in some regions.</string>
+    <string name="hide_local_tab">Hide Local tab</string>
+    <string name="hide_local_tab_summary">Also called Nearby.</string>
+    <string name="hide_live_tab">Hide LIVE tab</string>
+    <string name="hide_stem_tab">Hide STEM tab</string>
+    <string name="hide_search_button">Hide search button</string>
+    <string name="hide_search_button_summary">Removes the magnifier at the top of the feed.</string>
 
     <string name="hide_inbox_stories">Hide stories</string>
     <string name="hide_inbox_suggestions">Hide suggested accounts</string>

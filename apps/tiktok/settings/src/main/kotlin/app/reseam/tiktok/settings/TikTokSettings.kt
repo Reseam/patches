@@ -127,6 +127,13 @@ object InterfaceSettings : SettingsGroup(TikTokStrings) {
     val hideShopTab by toggle(default = false, icon = Vector.lucide("shopping-bag"))
     val hideFriendsTab by toggle(default = false, icon = Vector.lucide("users"))
     val hideCreateButton by toggle(default = false, icon = Vector.lucide("square-plus"))
+    val hideForYouTab by toggle(default = false, icon = Vector.lucide("flame"))
+    val hideFollowingTab by toggle(default = false, icon = Vector.lucide("user-check"))
+    val hideCommunityTab by toggle(default = false, icon = Vector.lucide("users-round"))
+    val hideLocalTab by toggle(default = false, icon = Vector.lucide("map-pin"))
+    val hideLiveTab by toggle(default = false, icon = Vector.lucide("radio-tower"))
+    val hideStemTab by toggle(default = false, icon = Vector.lucide("flask-conical"))
+    val hideSearchButton by toggle(default = false, icon = Vector.lucide("search-x"))
 }
 
 object InboxSettings : SettingsGroup(TikTokStrings) {
