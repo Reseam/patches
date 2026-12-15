@@ -3,11 +3,16 @@
 
 package app.reseam.gmscore.signin
 
+import android.accounts.AccountManager
 import android.app.PendingIntent
+import android.content.ComponentName
 import android.content.Context
+import android.content.Intent
+import android.content.ServiceConnection
 import android.content.pm.PackageInfo
 import android.content.pm.PackageInstaller
 import android.content.pm.PackageManager
+import android.os.IBinder
 import java.io.File
 
 private const val KEYRING_PACKAGE = "app.reseam.keyring"
@@ -40,6 +45,24 @@ private fun Context.shippedKeyring(): PackageInfo {
         packageManager.getPackageArchiveInfo(apk.path, PackageManager.GET_SIGNATURES)!!
     } finally {
         apk.delete()
+    }
+}
+
+/**
+ * Runs [request] with Reseam Keyring bound to this app, which lends it this app's priority. Android binds it
+ * as a background app, and Battery Saver keeps those offline.
+ */
+internal fun <T> Context.withKeyringOnline(request: () -> T): T {
+    val connection = object : ServiceConnection {
+        override fun onServiceConnected(name: ComponentName, service: IBinder) = Unit
+        override fun onServiceDisconnected(name: ComponentName) = Unit
+    }
+    val keyring = Intent(AccountManager.ACTION_AUTHENTICATOR_INTENT).setPackage(KEYRING_PACKAGE)
+    applicationContext.bindService(keyring, connection, Context.BIND_AUTO_CREATE)
+    return try {
+        request()
+    } finally {
+        applicationContext.unbindService(connection)
     }
 }
 

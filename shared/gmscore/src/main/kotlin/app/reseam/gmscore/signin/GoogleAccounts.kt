@@ -37,7 +37,7 @@ internal class GoogleAccounts(private val context: Context) {
     fun token(account: Account, type: String, nonce: String? = null): AppToken {
         val options = Bundle().apply { putString(OPTION_NONCE, nonce) }
         val token = try {
-            manager.getAuthToken(account, type, options, false, null, null).result
+            context.withKeyringOnline { manager.getAuthToken(account, type, options, false, null, null).result }
         } catch (exception: AccountsException) {
             throw AuthException(exception.message, exception)
         }
