@@ -22,6 +22,8 @@
     <string name="override_certificate_pinning_description">به گواهی‌های خودتان اعتماد می‌کند تا پراکسی بتواند ترافیک برنامه را بررسی کند.</string>
     <string name="remove_ads">مسدود کردن تبلیغات</string>
     <string name="remove_ads_description">نمی‌گذارد برنامه از شبکه‌های تبلیغاتی رایج تبلیغ بار کند.</string>
+    <string name="remove_internet_access">مسدود کردن دسترسی به اینترنت</string>
+    <string name="remove_internet_access_description">مجوز اینترنت برنامه را برمی‌دارد تا Android همه اتصال‌های شبکه آن را مسدود کند. سرویس‌هایی که برنامه‌های دیگر برای آن ارائه می‌دهند، مانند سرویس‌های Google Play، همچنان به اینترنت دسترسی دارند.</string>
     <string name="report_play_store_installer">معرفی Play Store به‌عنوان نصب‌کننده</string>
     <string name="report_play_store_installer_description">کاری می‌کند که برنامه خودش را نصب‌شده از Google Play ببیند.</string>
     <string name="spoof_permissions">جعل مجوزها</string>

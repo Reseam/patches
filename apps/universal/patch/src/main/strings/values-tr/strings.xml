@@ -22,6 +22,8 @@
     <string name="override_certificate_pinning_description">Kendi sertifikalarınıza güvenir, böylece bir proxy uygulamanın trafiğini inceleyebilir.</string>
     <string name="remove_ads">Reklamları engelle</string>
     <string name="remove_ads_description">Uygulamanın yaygın reklam ağlarından reklam yüklemesini durdurur.</string>
+    <string name="remove_internet_access">İnternet erişimini engelle</string>
+    <string name="remove_internet_access_description">Uygulamanın internet iznini kaldırır, böylece Android tüm ağ bağlantılarını engeller. Google Play Hizmetleri gibi başka uygulamaların ona sağladığı hizmetler internete erişmeye devam eder.</string>
     <string name="report_play_store_installer">Yükleyici olarak Play Store bildir</string>
     <string name="report_play_store_installer_description">Uygulamanın kendisini Google Play\'den yüklenmiş görmesini sağlar.</string>
     <string name="spoof_permissions">İzinleri taklit et</string>

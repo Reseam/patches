@@ -22,6 +22,8 @@
     <string name="override_certificate_pinning_description">Vertraut deinen eigenen Zertifikaten, sodass ein Proxy den Datenverkehr der App untersuchen kann.</string>
     <string name="remove_ads">Werbung blockieren</string>
     <string name="remove_ads_description">Verhindert, dass die App Werbung von gängigen Werbenetzwerken lädt.</string>
+    <string name="remove_internet_access">Internetzugriff blockieren</string>
+    <string name="remove_internet_access_description">Entzieht der App die Internetberechtigung, sodass Android alle ihre Netzwerkverbindungen blockiert. Dienste, die andere Apps für sie erbringen, etwa die Google Play-Dienste, erreichen das Internet weiterhin.</string>
     <string name="report_play_store_installer">Play Store als Installer melden</string>
     <string name="report_play_store_installer_description">Lässt die App glauben, sie sei über Google Play installiert.</string>
     <string name="spoof_permissions">Berechtigungen vortäuschen</string>

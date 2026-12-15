@@ -22,6 +22,8 @@
     <string name="override_certificate_pinning_description">信任你自己的憑證，讓代理伺服器可以檢查應用程式的流量。</string>
     <string name="remove_ads">封鎖廣告</string>
     <string name="remove_ads_description">阻止應用程式從常見的廣告聯播網載入廣告。</string>
+    <string name="remove_internet_access">封鎖網路存取</string>
+    <string name="remove_internet_access_description">移除應用程式的網路權限，讓 Android 封鎖它的所有網路連線。其他應用程式為它提供的服務（例如 Google Play 服務）仍可存取網路。</string>
     <string name="report_play_store_installer">回報 Play 商店為安裝來源</string>
     <string name="report_play_store_installer_description">讓應用程式認為自己是從 Google Play 安裝的。</string>
     <string name="spoof_permissions">偽裝權限</string>

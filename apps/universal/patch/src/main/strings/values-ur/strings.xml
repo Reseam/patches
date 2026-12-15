@@ -22,6 +22,8 @@
     <string name="override_certificate_pinning_description">آپ کے اپنے سرٹیفکیٹس پر بھروسہ کرتا ہے تاکہ پراکسی ایپ کے ٹریفک کا معائنہ کر سکے۔</string>
     <string name="remove_ads">اشتہارات بلاک کریں</string>
     <string name="remove_ads_description">ایپ کو عام اشتہاری نیٹ ورکس سے اشتہارات لوڈ کرنے سے روکتا ہے۔</string>
+    <string name="remove_internet_access">انٹرنیٹ تک رسائی بلاک کریں</string>
+    <string name="remove_internet_access_description">ایپ سے انٹرنیٹ کی اجازت ہٹا دیتا ہے، تاکہ Android اس کے تمام نیٹ ورک کنکشن بلاک کر دے۔ دوسری ایپس جو خدمات اس کے لیے فراہم کرتی ہیں، جیسے Google Play سروسز، وہ انٹرنیٹ تک پہنچتی رہتی ہیں۔</string>
     <string name="report_play_store_installer">Play Store کو انسٹالر ظاہر کریں</string>
     <string name="report_play_store_installer_description">ایپ کو یہ دکھاتا ہے کہ وہ Google Play سے انسٹال ہوئی ہے۔</string>
     <string name="spoof_permissions">اجازتیں جعلی ظاہر کریں</string>

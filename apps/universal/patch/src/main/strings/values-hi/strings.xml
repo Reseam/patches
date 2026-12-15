@@ -22,6 +22,8 @@
     <string name="override_certificate_pinning_description">आपके अपने सर्टिफ़िकेट पर भरोसा करता है, ताकि प्रॉक्सी ऐप का ट्रैफ़िक जाँच सके।</string>
     <string name="remove_ads">विज्ञापन ब्लॉक करें</string>
     <string name="remove_ads_description">ऐप को आम विज्ञापन नेटवर्क से विज्ञापन लोड करने से रोकता है।</string>
+    <string name="remove_internet_access">इंटरनेट ऐक्सेस ब्लॉक करें</string>
+    <string name="remove_internet_access_description">ऐप से इंटरनेट की अनुमति हटा देता है, ताकि Android उसके सभी नेटवर्क कनेक्शन ब्लॉक कर दे। दूसरे ऐप जो सेवाएँ उसके लिए देते हैं, जैसे Google Play सेवाएँ, वे इंटरनेट तक पहुँचती रहती हैं।</string>
     <string name="report_play_store_installer">Play Store को इंस्टॉलर बताएँ</string>
     <string name="report_play_store_installer_description">ऐप को लगता है कि वह Google Play से इंस्टॉल हुआ है।</string>
     <string name="spoof_permissions">अनुमतियाँ बदलकर दिखाएँ</string>

@@ -22,6 +22,8 @@
     <string name="override_certificate_pinning_description">내 인증서를 신뢰해 프록시가 앱의 트래픽을 검사할 수 있게 합니다.</string>
     <string name="remove_ads">광고 차단</string>
     <string name="remove_ads_description">앱이 일반적인 광고 네트워크에서 광고를 불러오지 못하게 합니다.</string>
+    <string name="remove_internet_access">인터넷 접근 차단</string>
+    <string name="remove_internet_access_description">앱의 인터넷 권한을 없애 Android가 앱의 모든 네트워크 연결을 차단하게 합니다. Google Play 서비스처럼 다른 앱이 이 앱을 위해 제공하는 서비스는 계속 인터넷에 접속합니다.</string>
     <string name="report_play_store_installer">Play 스토어를 설치 프로그램으로 보고</string>
     <string name="report_play_store_installer_description">앱이 Google Play에서 설치되었다고 인식하게 합니다.</string>
     <string name="spoof_permissions">권한 위장</string>

@@ -22,6 +22,8 @@
     <string name="override_certificate_pinning_description">Доверяет вашим сертификатам, чтобы прокси мог просматривать трафик приложения.</string>
     <string name="remove_ads">Блокировать рекламу</string>
     <string name="remove_ads_description">Не даёт приложению загружать рекламу из распространённых рекламных сетей.</string>
+    <string name="remove_internet_access">Запретить доступ в интернет</string>
+    <string name="remove_internet_access_description">Отнимает у приложения разрешение на доступ в интернет, и Android блокирует все его сетевые подключения. Сервисы, которые ему предоставляют другие приложения, например сервисы Google Play, по-прежнему выходят в интернет.</string>
     <string name="report_play_store_installer">Сообщать Play Маркет как установщик</string>
     <string name="report_play_store_installer_description">Приложение считает, что установлено из Google Play.</string>
     <string name="spoof_permissions">Подменить разрешения</string>

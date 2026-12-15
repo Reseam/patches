@@ -22,6 +22,8 @@
     <string name="override_certificate_pinning_description">Tin cậy chứng chỉ của riêng bạn, để proxy có thể kiểm tra lưu lượng của ứng dụng.</string>
     <string name="remove_ads">Chặn quảng cáo</string>
     <string name="remove_ads_description">Ngăn ứng dụng tải quảng cáo từ các mạng quảng cáo phổ biến.</string>
+    <string name="remove_internet_access">Chặn truy cập internet</string>
+    <string name="remove_internet_access_description">Thu hồi quyền internet của ứng dụng để Android chặn mọi kết nối mạng của nó. Các dịch vụ mà ứng dụng khác cung cấp cho nó, như Dịch vụ Google Play, vẫn truy cập được internet.</string>
     <string name="report_play_store_installer">Báo cáo Cửa hàng Play là trình cài đặt</string>
     <string name="report_play_store_installer_description">Khiến ứng dụng coi như mình được cài từ Google Play.</string>
     <string name="spoof_permissions">Giả mạo quyền</string>

@@ -22,6 +22,8 @@
     <string name="override_certificate_pinning_description">เชื่อถือใบรับรองของคุณเอง เพื่อให้พร็อกซีตรวจสอบการรับส่งข้อมูลของแอปได้</string>
     <string name="remove_ads">บล็อกโฆษณา</string>
     <string name="remove_ads_description">ป้องกันไม่ให้แอปโหลดโฆษณาจากเครือข่ายโฆษณาทั่วไป</string>
+    <string name="remove_internet_access">บล็อกการเข้าถึงอินเทอร์เน็ต</string>
+    <string name="remove_internet_access_description">ถอนสิทธิ์อินเทอร์เน็ตของแอป เพื่อให้ Android บล็อกการเชื่อมต่อเครือข่ายทั้งหมดของแอป บริการที่แอปอื่นให้แก่แอปนี้ เช่น บริการ Google Play ยังคงเข้าถึงอินเทอร์เน็ตได้</string>
     <string name="report_play_store_installer">รายงานว่า Play Store เป็นตัวติดตั้ง</string>
     <string name="report_play_store_installer_description">ทำให้แอปเห็นว่าตัวเองติดตั้งจาก Google Play</string>
     <string name="spoof_permissions">ปลอมสิทธิ์</string>

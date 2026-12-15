@@ -22,6 +22,8 @@
     <string name="override_certificate_pinning_description">Fait confiance à vos propres certificats, pour qu’un proxy puisse inspecter le trafic de l’application.</string>
     <string name="remove_ads">Bloquer les publicités</string>
     <string name="remove_ads_description">Empêche l’application de charger des publicités des régies courantes.</string>
+    <string name="remove_internet_access">Bloquer l’accès à internet</string>
+    <string name="remove_internet_access_description">Retire à l’application l’autorisation d’accès à internet, pour qu’Android bloque toutes ses connexions réseau. Les services que d’autres applications lui fournissent, comme les services Google Play, accèdent toujours à internet.</string>
     <string name="report_play_store_installer">Déclarer le Play Store comme installateur</string>
     <string name="report_play_store_installer_description">Fait croire à l’application qu’elle a été installée depuis Google Play.</string>
     <string name="spoof_permissions">Simuler les autorisations</string>

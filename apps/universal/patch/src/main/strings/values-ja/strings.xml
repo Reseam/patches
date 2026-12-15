@@ -22,6 +22,8 @@
     <string name="override_certificate_pinning_description">あなた自身の証明書を信頼し、プロキシでアプリの通信を調べられるようにします。</string>
     <string name="remove_ads">広告をブロック</string>
     <string name="remove_ads_description">一般的な広告ネットワークからの広告をアプリが読み込まないようにします。</string>
+    <string name="remove_internet_access">インターネットアクセスをブロック</string>
+    <string name="remove_internet_access_description">アプリのインターネット権限を外し、Android にすべてのネットワーク接続をブロックさせます。Google Play 開発者サービスなど、他のアプリがこのアプリのために提供するサービスは引き続きインターネットにアクセスします。</string>
     <string name="report_play_store_installer">インストーラーを Play ストアと申告</string>
     <string name="report_play_store_installer_description">アプリに、Google Play からインストールされたと認識させます。</string>
     <string name="spoof_permissions">権限を偽装</string>

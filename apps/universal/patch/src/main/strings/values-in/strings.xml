@@ -22,6 +22,8 @@
     <string name="override_certificate_pinning_description">Memercayai sertifikat Anda sendiri, sehingga proxy dapat memeriksa lalu lintas aplikasi.</string>
     <string name="remove_ads">Blokir iklan</string>
     <string name="remove_ads_description">Mencegah aplikasi memuat iklan dari jaringan iklan umum.</string>
+    <string name="remove_internet_access">Blokir akses internet</string>
+    <string name="remove_internet_access_description">Mencabut izin internet aplikasi, sehingga Android memblokir semua koneksi jaringannya. Layanan yang disediakan aplikasi lain untuknya, seperti layanan Google Play, tetap terhubung ke internet.</string>
     <string name="report_play_store_installer">Laporkan Play Store sebagai penginstal</string>
     <string name="report_play_store_installer_description">Membuat aplikasi menganggap dirinya dipasang dari Google Play.</string>
     <string name="spoof_permissions">Palsukan izin</string>

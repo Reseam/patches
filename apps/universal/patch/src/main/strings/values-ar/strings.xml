@@ -22,6 +22,8 @@
     <string name="override_certificate_pinning_description">يثق بشهاداتك الخاصة، ليتمكن خادم وكيل من فحص حركة بيانات التطبيق.</string>
     <string name="remove_ads">حظر الإعلانات</string>
     <string name="remove_ads_description">يمنع التطبيق من تحميل الإعلانات من شبكات الإعلانات الشائعة.</string>
+    <string name="remove_internet_access">حظر الوصول إلى الإنترنت</string>
+    <string name="remove_internet_access_description">يزيل إذن الإنترنت من التطبيق، فيحظر Android كل اتصالاته بالشبكة. تظل الخدمات التي توفرها له تطبيقات أخرى، مثل خدمات Google Play، تصل إلى الإنترنت.</string>
     <string name="report_play_store_installer">الإبلاغ عن متجر Play كمثبِّت</string>
     <string name="report_play_store_installer_description">يجعل التطبيق يرى نفسه مثبَّتًا من Google Play.</string>
     <string name="spoof_permissions">انتحال الأذونات</string>
