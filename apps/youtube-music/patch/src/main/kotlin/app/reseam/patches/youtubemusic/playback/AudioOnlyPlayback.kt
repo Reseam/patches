@@ -15,6 +15,7 @@ import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.youtubecommon.parseProtobuf
 import app.reseam.patches.youtubecommon.protobufBytes
+import app.reseam.patches.youtubecommon.videoIdGetter
 import app.reseam.patches.youtubemusic.YouTubeMusicPatchStrings
 import app.reseam.patches.youtubemusic.core.YOUTUBE_MUSIC
 import app.reseam.patches.youtubemusic.core.YouTubeMusicSettingsPages
@@ -43,6 +44,13 @@ val audioOnlyPlayback = patch(YouTubeMusicPatchStrings.audioOnlyPlayback) {
                     whenNotNull(songs) { param(0).assign(parseProtobuf(watchNextResponse, "watch next response", songs)) }
                 }
             }
+            // A music video can still report that it loaded after its song took over, and its picture would stay.
+            awaitsCover.after {
+                val response = param(0).cast(loadedResponse.owner).field(loadedResponse)
+                whenNotNull(response) {
+                    whenTrue(AlbumSongs.isReplaced(response.call(videoIdGetter))) { capture("awaitsCover").assign(bool(false)) }
+                }
+            }
         }
     }
 }
@@ -68,6 +76,27 @@ private val albumStart = playbackMode.point("album start") { calls(audioOnlyAllo
     .captureArgumentAs("command", 0)
     .next { resultOf(Type.Boolean) }
     .captureAs("album", Type.Boolean)
+
+private val setPlayerCover = method("player cover setter") {
+    paramCount(1)
+    returns(Type.Void)
+    accesses { owner("android.util.DisplayMetrics"); name("widthPixels") }
+    calls { params("android.graphics.Bitmap"); returns(Type.Void) }
+}
+
+private val playerCoverEvents = method("player cover events") {
+    params(Type.Object)
+    returns(Type.Void)
+    calls(setPlayerCover)
+}
+
+// The player takes its cover from the first response that loads after a new video starts.
+private val coverFromResponse = playerCoverEvents.point("player cover from a response") { calls(setPlayerCover) }
+
+private val loadedResponse = coverFromResponse.previous { field { type(videoIdGetter.owner) } }.field("loaded response")
+
+private val awaitsCover = coverFromResponse.previous { field { owner(setPlayerCover.owner); type(Type.Boolean) } }
+    .captureAs("awaitsCover", Type.Boolean)
 
 private val storeWatchNext = method("store watch next response") { strings("Error inserting watch next response") }
 

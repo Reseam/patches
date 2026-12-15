@@ -13,6 +13,7 @@ import app.reseam.youtube.core.Endpoints
 import app.reseam.youtube.core.InnerTube
 import app.reseam.youtube.core.Proto
 import app.reseam.youtube.core.ProtoTree
+import java.util.concurrent.ConcurrentHashMap
 
 private const val ALBUM_PLAYLIST = "OLAK5uy_"
 private const val REMEMBERED_ALBUMS = 16
@@ -37,8 +38,10 @@ private const val KIND_SONG = 1L
 private const val KIND_VIDEO = 2L
 
 private val albums = LruCache<String, List<String>>(REMEMBERED_ALBUMS)
+private val replacedVideos = ConcurrentHashMap.newKeySet<String>()
 
-private class Track(watch: ByteArray) {
+private class Track(renderer: ByteArray, watch: ByteArray) {
+    val cover = Proto.bytes(renderer, TRACK_COVER)
     val videoId = Proto.string(watch, Endpoints.WATCH_VIDEO_ID)
     val playlistId = Proto.string(watch, Endpoints.WATCH_PLAYLIST_ID)
     val position = Proto.number(watch, WATCH_POSITION, 0).toInt()
@@ -55,6 +58,10 @@ fun startsInAlbum(command: ByteArray): Boolean {
 @Export
 fun canLookUp(): Boolean = !isMainThread()
 
+/** Whether [withSongs] gave this music video's place to its song. */
+@Export
+fun isReplaced(videoId: String): Boolean = videoId in replacedVideos
+
 /**
  * The [response] with the song added to each of an album's tracks that YouTube Music sends only as a music video, null
  * when there is none to add.
@@ -69,30 +76,40 @@ fun withSongs(response: ByteArray): ByteArray? {
         Logger.warn { "The songs of $album are in another order" }
         return null
     }
+    val cover = tracks.firstOrNull { it.playlistId == album && it.kind == KIND_SONG }?.cover
     return ProtoTree.rewriteAt(response, QUEUE) { entries ->
-        Proto.rewriteLength(entries) { number, entry -> if (number == QUEUE_ENTRIES) paired(entry, album, songs) else entry }
+        Proto.rewriteLength(entries) { number, entry -> if (number == QUEUE_ENTRIES) paired(entry, album, songs, cover) else entry }
     }
 }
 
 private fun songs(album: String): List<String>? =
     albums.get(album) ?: InnerTube.playlistVideoIds(album)?.also { albums.put(album, it) }
 
-private fun track(entry: ByteArray): Track? = ProtoTree.bytesAt(entry, listOf(TRACK) + TRACK_WATCH)?.let(::Track)
+private fun track(entry: ByteArray): Track? {
+    val renderer = Proto.bytes(entry, TRACK) ?: return null
+    return ProtoTree.bytesAt(renderer, TRACK_WATCH)?.let { Track(renderer, it) }
+}
 
-private fun paired(entry: ByteArray, album: String, songs: List<String>): ByteArray {
+private fun paired(entry: ByteArray, album: String, songs: List<String>, cover: ByteArray?): ByteArray {
     val track = track(entry) ?: return entry
     val song = songs.getOrNull(track.position)
     if (track.playlistId != album || track.kind != KIND_VIDEO || track.videoId == null || song == null) return entry
     val video = checkNotNull(Proto.bytes(entry, TRACK))
-    val first = Proto.Writer().bytes(TRACK, asSong(video, track.videoId, song))
+    replacedVideos += track.videoId
+    val first = Proto.Writer().bytes(TRACK, asSong(video, track.videoId, song, cover ?: videoCover(song)))
     return Proto.Writer()
         .message(PAIR, Proto.Writer().message(PAIR_FIRST, first).message(PAIR_SECOND, Proto.Writer().bytes(SECOND_TRACK, entry)))
         .toByteArray()
 }
 
-private fun asSong(video: ByteArray, videoId: String, song: String): ByteArray {
-    val cover = Proto.Writer().string(1, "https://i.ytimg.com/vi/$song/maxresdefault.jpg").number(2, 1280).number(3, 720)
-    val covered = Proto.replace(video, mapOf(TRACK_COVER to Proto.Writer().message(1, cover).toByteArray()))
+/** The song's own picture, the album cover between bars. */
+private fun videoCover(song: String): ByteArray {
+    val image = Proto.Writer().string(1, "https://i.ytimg.com/vi/$song/maxresdefault.jpg").number(2, 1280).number(3, 720)
+    return Proto.Writer().message(1, image).toByteArray()
+}
+
+private fun asSong(video: ByteArray, videoId: String, song: String, cover: ByteArray): ByteArray {
+    val covered = Proto.replace(video, mapOf(TRACK_COVER to cover))
     val watched =
         ProtoTree.rewriteAt(covered, TRACK_WATCH) { watch ->
             ProtoTree.rewriteAt(Proto.replace(watch, mapOf(WATCH_PRELOAD to null)), WATCH_KIND) { kind ->
