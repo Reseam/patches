@@ -7,9 +7,6 @@ import android.content.Context
 import android.database.sqlite.SQLiteDatabase
 import android.util.Base64
 import app.reseam.youtube.core.Proto
-import app.reseam.youtube.core.bytes
-import app.reseam.youtube.core.number
-import app.reseam.youtube.core.string
 import java.io.File
 import javax.crypto.SecretKey
 import javax.crypto.spec.SecretKeySpec
@@ -18,48 +15,7 @@ private const val PREFERENCES = "youtube"
 private const val ENCRYPTION_KEY = "downloads_encryption_key"
 private const val ACCOUNT_FOLDER_PREFIX = "offline_identity_nonce_mapping_"
 
-// PlayerResponse.videoDetails and its fields.
-private const val VIDEO_DETAILS = 11
-private const val DETAILS_TITLE = 15
-private const val DETAILS_AUTHOR = 33
-private const val DETAILS_THUMBNAIL = 25
-private const val THUMBNAIL_IMAGES = 1
-private const val IMAGE_URL = 1
-private const val IMAGE_WIDTH = 2
-
-// The offline video record's music metadata extension, which YouTube Music fills for songs.
-private const val OFFLINE_MUSIC_METADATA = 14
-private const val MUSIC_METADATA_EXTENSION = 112520939
-private const val MUSIC_TITLE = 1
-private const val MUSIC_ARTIST = 3
-private const val MUSIC_ALBUM = 9
-
-// FormatStream fields.
-private const val FORMAT_ITAG = 1
-private const val FORMAT_MIME_TYPE = 5
-private const val FORMAT_LAST_MODIFIED = 11
-private const val FORMAT_XTAGS = 23
-
 private const val PLAYLIST_TITLE = 5
-
-internal class SavedStream(
-    val cacheKey: String,
-    val mimeType: String,
-    val length: Long,
-    val folders: List<File>,
-)
-
-internal class SavedVideo(
-    val videoId: String,
-    val title: String,
-    val artist: String?,
-    val album: String?,
-    val cover: File?,
-    val streams: List<SavedStream>,
-)
-
-/** A playlist's downloaded [videos], of the [size] it has. */
-internal class SavedPlaylist(val title: String, val videos: List<SavedVideo>, val size: Int)
 
 // A signed-in account's library: its name, and the folder its streams are in.
 private class Account(val identity: String, val streamFolder: String)
@@ -115,13 +71,15 @@ internal class OfflineStore(private val context: Context) {
     fun inPlaylist(playlist: SaveTarget.Playlist, videoId: String): Boolean =
         inAnyAccount { it.exists(PLAYLIST_VIDEO, playlist.id, videoId) }
 
+    /** The videos stored in full, so none that is downloading or was cut short. */
+    val savedVideoIds: Set<String>
+        get() = accounts.flatMapTo(mutableSetOf()) { account -> read(account) { it.strings(SAVED_VIDEOS) }.orEmpty() }
+
     private fun inAnyAccount(query: (SQLiteDatabase) -> Boolean): Boolean =
         accounts.any { read(it, query) == true }
 
     private fun playlistVideos(database: SQLiteDatabase, playlistId: String): List<String> =
-        database
-            .rawQuery("SELECT video_id FROM playlist_video WHERE playlist_id = ? ORDER BY index_in_playlist", arrayOf(playlistId))
-            .use { rows -> buildList { while (rows.moveToNext()) add(rows.getString(0)) } }
+        database.strings("SELECT video_id FROM playlist_video WHERE playlist_id = ? ORDER BY index_in_playlist", playlistId)
 
     fun video(videoId: String): SavedVideo? =
         accounts.firstNotNullOfOrNull { account -> read(account) { video(it, videoId, account) } }
@@ -163,7 +121,7 @@ internal class OfflineStore(private val context: Context) {
                         while (rows.moveToNext()) {
                             val length = rows.getLong(1)
                             if (length <= 0 || rows.getLong(2) < length) return null
-                            add(stream(videoId, rows.getBlob(0), length, folders))
+                            add(savedStream(videoId, rows.getBlob(0), length, folders))
                         }
                     }
                 }
@@ -175,64 +133,28 @@ internal class OfflineStore(private val context: Context) {
                     arrayOf(videoId),
                 )
                 .use { if (it.moveToFirst()) it.getBlob(0) to it.getBlob(1) else return null }
-        val fields = Proto.fields(checkNotNull(Proto.bytes(response, VIDEO_DETAILS)))
-        val music =
-            record
-                ?.let { Proto.bytes(it, OFFLINE_MUSIC_METADATA) }
-                ?.let { Proto.bytes(it, MUSIC_METADATA_EXTENSION) }
-                ?.let(Proto::fields)
-        return SavedVideo(
-            videoId = videoId,
-            title = music?.text(MUSIC_TITLE) ?: fields.text(DETAILS_TITLE) ?: videoId,
-            artist = music?.text(MUSIC_ARTIST) ?: fields.text(DETAILS_AUTHOR),
-            album = music?.text(MUSIC_ALBUM),
-            cover = fields.bytes(DETAILS_THUMBNAIL)?.let { thumbnail(it, account) },
-            streams = streams,
-        )
-    }
-
-    private fun stream(videoId: String, format: ByteArray, length: Long, folders: List<File>): SavedStream {
-        val fields = Proto.fields(format)
-        val itag = checkNotNull(fields.number(FORMAT_ITAG))
-        val lastModified = checkNotNull(fields.number(FORMAT_LAST_MODIFIED))
-        // A format with extra tags, such as one audio track of several, is keyed by both.
-        val format = fields.string(FORMAT_XTAGS)?.let { "$itag:$it" } ?: "$itag"
-        return SavedStream(
-            cacheKey = "$videoId.$format.$lastModified",
-            mimeType = checkNotNull(fields.string(FORMAT_MIME_TYPE)).substringBefore(';').trim(),
-            length = length,
-            folders = folders,
-        )
-    }
-
-    // The largest of a video's images that the downloader keeps. Each is a file named after the hash of its URL and the
-    // URL's extension, which can carry the query.
-    private fun thumbnail(thumbnail: ByteArray, account: Account): File? {
         val images = File(context.filesDir, "offline/${account.identity}/data/images")
-        val files = images.listFiles().orEmpty().associateBy { it.name.substringBefore('.') }
-        return Proto.fields(thumbnail)
-            .filter { it.number == THUMBNAIL_IMAGES && it.bytes != null }
-            .map { Proto.fields(checkNotNull(it.bytes)) }
-            .sortedByDescending { it.number(IMAGE_WIDTH) ?: 0 }
-            .firstNotNullOfOrNull { image -> image.string(IMAGE_URL)?.let { files[it.hashCode().toString()] } }
+        return savedVideo(videoId, response, record, streams, images)
     }
 }
+
+fun savedVideoIds(context: Context): Set<String> = OfflineStore(context).savedVideoIds
 
 private const val COMPLETE_STREAMS =
     "SELECT video_id FROM streams GROUP BY video_id HAVING MIN(bytes_total > 0 AND bytes_transferred >= bytes_total) = 1"
 private const val VIDEO = "SELECT 1 FROM videosV2 WHERE id = ? AND deleted = 0 LIMIT 1"
 private const val PLAYLIST = "SELECT 1 FROM playlistsV13 WHERE id = ? LIMIT 1"
 private const val PLAYLIST_VIDEO = "SELECT 1 FROM playlist_video WHERE playlist_id = ? AND video_id = ? LIMIT 1"
-private const val SAVED_VIDEO =
-    "SELECT 1 FROM videosV2 WHERE id = ? AND deleted = 0 AND id IN ($COMPLETE_STREAMS) LIMIT 1"
+private const val SAVED_VIDEOS = "SELECT id FROM videosV2 WHERE deleted = 0 AND id IN ($COMPLETE_STREAMS)"
+private const val SAVED_VIDEO = "$SAVED_VIDEOS AND id = ? LIMIT 1"
 private const val SAVED_PLAYLIST_VIDEO =
     "SELECT 1 FROM playlist_video WHERE playlist_id = ? AND video_id IN ($COMPLETE_STREAMS) LIMIT 1"
 
-// Records leave unknown metadata as empty strings.
-private fun List<Proto.Field>.text(number: Int): String? = string(number)?.takeIf(String::isNotBlank)
-
 private fun SQLiteDatabase.exists(sql: String, vararg arguments: String): Boolean =
     rawQuery(sql, arguments).use { it.moveToFirst() }
+
+private fun SQLiteDatabase.strings(sql: String, vararg arguments: String): List<String> =
+    rawQuery(sql, arguments).use { rows -> buildList { while (rows.moveToNext()) add(rows.getString(0)) } }
 
 private fun SQLiteDatabase.blob(sql: String, argument: String): ByteArray? =
     rawQuery(sql, arrayOf(argument)).use { if (it.moveToFirst()) it.getBlob(0) else null }

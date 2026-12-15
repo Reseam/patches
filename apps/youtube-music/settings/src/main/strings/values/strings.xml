@@ -95,14 +95,13 @@
     <string name="playback_speed">Playback speed</string>
     <string name="unlock_downloads">Unlock downloads</string>
     <string name="unlock_downloads_summary">Downloads songs, albums and playlists without Premium.</string>
-    <string name="smart_downloads_listened">Download songs you listen to</string>
-    <string name="smart_downloads_listened_summary">Saves each song to the device as it plays, until the song limit is reached.</string>
-    <string name="smart_downloads_limit">Song limit</string>
-    <string name="smart_downloads_limit_summary">Stops downloading after this many songs.</string>
     <string name="download_format">Download format</string>
     <string name="download_format_automatic">Automatic</string>
     <string name="download_format_mp4" translatable="false">M4A (AAC)</string>
     <string name="download_format_webm" translatable="false">WebM (Opus)</string>
+    <string name="download_songs_as_they_play">Download songs as they play</string>
+    <string name="download_songs_as_they_play_summary">Stops at the song limit until you remove some.</string>
+    <string name="played_songs_limit">Song limit</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">Ads</string>
     <string name="section_diagnostics">Diagnostics</string>

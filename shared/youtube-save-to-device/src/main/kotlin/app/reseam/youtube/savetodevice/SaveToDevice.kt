@@ -79,6 +79,8 @@ fun resumeSaves() {
     }
 }
 
+fun isDownloadOver(status: String): Boolean = status == COMPLETE || status in FAILED
+
 @Export
 fun onDownloadStatus(videoId: String?, status: String?) {
     if (videoId == null) return

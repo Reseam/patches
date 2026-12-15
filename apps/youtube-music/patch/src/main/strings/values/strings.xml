@@ -8,10 +8,10 @@
     <string name="settings_entry_description">Adds Reseam Settings to YouTube Music\'s settings.</string>
     <string name="save_to_device">Save to device</string>
     <string name="save_to_device_description">Saves songs, albums and playlists as audio files in a folder you choose.</string>
-    <string name="unlock_smart_downloads">Unlock smart downloads</string>
-    <string name="unlock_smart_downloads_description">Downloads songs as they play, like Premium\'s smart downloads.</string>
     <string name="unlock_downloads">Unlock downloads</string>
     <string name="unlock_downloads_description">Downloads songs, albums and playlists without Premium.</string>
+    <string name="download_songs_as_they_play">Download songs as they play</string>
+    <string name="download_songs_as_they_play_description">Downloads each song you play, up to a limit you choose.</string>
     <string name="download_format">Download format</string>
     <string name="download_format_description">Downloads songs as M4A or WebM, the format Save to device keeps.</string>
     <string name="hide_action_buttons">Hide action buttons</string>

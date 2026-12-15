@@ -87,7 +87,7 @@ private const val SINGLE_TRACKS = "PPSV"
 private const val INTEGER = "java.lang.Integer"
 
 // Removes a downloaded song the way the app's Remove does once it is confirmed.
-private val removeTrack = method("remove track") {
+internal val removeTrack = method("remove track") {
     strings("Couldn't delete single track through orchestration: %s")
     params(Type.String, Type.String)
 }
