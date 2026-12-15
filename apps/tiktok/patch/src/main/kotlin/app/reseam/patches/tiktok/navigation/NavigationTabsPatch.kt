@@ -16,6 +16,7 @@ import app.reseam.patches.tiktok.TikTokPatchStrings
 import app.reseam.patches.tiktok.core.TIKTOK
 import app.reseam.patches.tiktok.core.TikTokSettingsPages
 import app.reseam.patches.tiktok.core.tiktokSettings
+import app.reseam.tiktok.navigation.bindings.NavigationLabels
 import app.reseam.tiktok.navigation.bindings.TopTabs
 import app.reseam.tiktok.settings.InterfaceSettings
 import app.reseam.tiktok.settings.TikTokStrings
@@ -56,6 +57,7 @@ val navigationTabs =
                     addAll(BOTTOM_TABS.keys)
                     addAll(TOP_TABS)
                     add(InterfaceSettings.hideSearchButton)
+                    add(InterfaceSettings.hideNavigationLabels)
                 }
                     .toTypedArray(),
             ),
@@ -98,6 +100,11 @@ val navigationTabs =
                 log.info(
                     "Navigation: ${searchButtonEnabled.descriptor} returns false: no search button."
                 )
+            }
+
+            gate(InterfaceSettings.hideNavigationLabels) {
+                navigationLabel.after { NavigationLabels.hide(result) }
+                log.info("Navigation: ${navigationLabel.descriptor} hides its label and centers the icons.")
             }
         }
     }
