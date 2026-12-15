@@ -24,5 +24,9 @@
     <string name="sign_in_setup_continue">Dalej</string>
     <string name="sign_in_setup_failed">Nie udało się zainstalować Reseam Keyring. Spróbuj ponownie.</string>
     <string name="sign_in_setup_name_taken">Zainstalowano fałszywe Reseam Keyring. Najpierw je odinstaluj.</string>
+    <string name="sign_in_again_title">Zaloguj się ponownie do Google</string>
+    <string name="sign_in_again_message">Logowanie do Google przeniesiono do Reseam Keyring, dzięki czemu Twoje dane logowania nie trafiają do załatanych aplikacji.\n\nDopóki nie zalogujesz się ponownie, działają tylko pobrane pliki. Użyj tego samego konta, aby je zachować.</string>
+    <string name="sign_in_again_later">Nie teraz</string>
+    <string name="sign_in_again_sign_in">Zaloguj się</string>
     <string name="gmscore_no_screen_handler">Brak aplikacji, która może otworzyć ten ekran</string>
 </resources>

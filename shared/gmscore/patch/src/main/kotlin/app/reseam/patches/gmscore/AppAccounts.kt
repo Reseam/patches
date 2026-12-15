@@ -5,15 +5,17 @@ package app.reseam.patches.gmscore
 
 import app.reseam.gmscore.signin.bindings.AppAccounts
 import app.reseam.gmscore.signin.bindings.AppAccountsService
+import app.reseam.gmscore.signin.bindings.SignInAgainActivity
 import app.reseam.patch.PatchRuntime
 import app.reseam.patch.appEntry
 
 private const val AUTHENTICATOR_XML = "reseam_google_authenticator"
 private const val AUTHENTICATOR = "android.accounts.AccountAuthenticator"
 
-/** Deletes the Google logins earlier patches kept in the app, under an account type only the app itself can declare. */
-internal fun PatchRuntime.deleteAppAccounts(newPackage: String) {
-    appEntry { AppAccounts.deleteAppAccounts(application) }
+/** Deletes the Google logins earlier patches kept in the app, under an account type only the app itself can declare, and asks for a new one. */
+internal fun PatchRuntime.replaceAppLogins(newPackage: String) {
+    appEntry { AppAccounts.deleteAppLogins(application) }
+    addRequestActivity(SignInAgainActivity)
     manifest.edit {
         val application = application()
         resources.addFile(

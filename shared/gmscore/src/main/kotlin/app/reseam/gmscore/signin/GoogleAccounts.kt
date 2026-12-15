@@ -11,12 +11,13 @@ import android.os.Bundle
 import java.io.IOException
 
 private const val KEY_ERROR = "Error"
+private const val NETWORK_ERROR = "NetworkError"
 private const val OPTION_NONCE = "nonce"
 private const val RESULT_EXPIRES_AT = "expiresAt"
 private const val RESULT_SCOPES = "scopes"
 
 fun signedInToken(context: Context, scope: String): String? =
-    GoogleAccounts(context).run { list().firstOrNull()?.let { token(it, scope).value } }
+    GoogleAccounts(context).run { signedIn().firstOrNull()?.let { token(it, scope).value } }
 
 /** [error] is the code the token was refused with, as Play services words it. */
 internal class AuthException(val error: String?, cause: AccountsException) : IOException(error, cause)
@@ -25,10 +26,10 @@ internal class AuthException(val error: String?, cause: AccountsException) : IOE
 internal class AppToken(val value: String, val expiresAt: Long?, val scopes: List<String>)
 
 /** The accounts Reseam Keyring lets this app use, and the tokens it gives for them. */
-internal class GoogleAccounts(context: Context) {
+internal class GoogleAccounts(private val context: Context) {
     private val manager = AccountManager.get(context)
 
-    fun list(): Array<Account> = manager.getAccountsByType(ACCOUNT_TYPE)
+    fun signedIn(): Array<Account> = manager.getAccountsByType(ACCOUNT_TYPE)
 
     fun idToken(account: Account, serverClientId: String, nonce: String?): String =
         token(account, "audience:server:client_id:$serverClientId", nonce).value
@@ -49,11 +50,16 @@ internal class GoogleAccounts(context: Context) {
 
     fun invalidate(token: String) = manager.invalidateAuthToken(ACCOUNT_TYPE, token)
 
-    fun accountsResult() = Bundle().apply { putParcelableArray("accounts", list()) }
+    fun accountsResult() = Bundle().apply { putParcelableArray("accounts", signedIn() + accountsToMove(context).map { Account(it, ACCOUNT_TYPE) }) }
 
     fun tokenResult(account: Account, type: String): Bundle = Bundle().apply {
         putString(AccountManager.KEY_ACCOUNT_NAME, account.name)
         putString(AccountManager.KEY_ACCOUNT_TYPE, account.type)
+        // Google's apps crash or close on a refusal they can't send the user to fix, but put up with a missing connection.
+        if (account.name in accountsToMove(context)) {
+            putString(KEY_ERROR, NETWORK_ERROR)
+            return@apply
+        }
         try {
             val token = token(account, type)
             putString(AccountManager.KEY_AUTHTOKEN, token.value)
@@ -62,7 +68,7 @@ internal class GoogleAccounts(context: Context) {
         } catch (exception: AuthException) {
             putString(KEY_ERROR, exception.error)
         } catch (_: IOException) {
-            putString(KEY_ERROR, "NetworkError")
+            putString(KEY_ERROR, NETWORK_ERROR)
         }
     }
 }

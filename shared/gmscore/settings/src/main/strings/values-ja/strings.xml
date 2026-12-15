@@ -24,5 +24,9 @@
     <string name="sign_in_setup_continue">続行</string>
     <string name="sign_in_setup_failed">Reseam Keyring をインストールできませんでした。もう一度お試しください。</string>
     <string name="sign_in_setup_name_taken">偽の Reseam Keyring が入っています。先にアンインストールしてください。</string>
+    <string name="sign_in_again_title">Google にもう一度ログインしてください</string>
+    <string name="sign_in_again_message">Google へのログインは Reseam Keyring に移行しました。ログイン情報がパッチを適用したアプリに渡ることはありません。\n\nもう一度ログインするまでは、ダウンロードしたものだけを利用できます。残しておくには同じアカウントを使ってください。</string>
+    <string name="sign_in_again_later">後で</string>
+    <string name="sign_in_again_sign_in">ログイン</string>
     <string name="gmscore_no_screen_handler">この画面を開けるアプリがありません</string>
 </resources>

@@ -24,5 +24,9 @@
     <string name="sign_in_setup_continue">ادامه</string>
     <string name="sign_in_setup_failed">نصب Reseam Keyring انجام نشد. دوباره امتحان کنید.</string>
     <string name="sign_in_setup_name_taken">یک Reseam Keyring جعلی نصب است. ابتدا آن را حذف نصب کنید.</string>
+    <string name="sign_in_again_title">دوباره وارد Google شوید</string>
+    <string name="sign_in_again_message">ورود به Google به Reseam Keyring منتقل شده است که اطلاعات ورود شما را از برنامه‌های وصله‌شده دور نگه می‌دارد.\n\nتا وقتی دوباره وارد نشوید، فقط بارگیری‌هایتان کار می‌کنند. برای حفظ آن‌ها از همان حساب استفاده کنید.</string>
+    <string name="sign_in_again_later">اکنون نه</string>
+    <string name="sign_in_again_sign_in">ورود</string>
     <string name="gmscore_no_screen_handler">هیچ برنامه‌ای برای باز کردن این صفحه در دسترس نیست</string>
 </resources>

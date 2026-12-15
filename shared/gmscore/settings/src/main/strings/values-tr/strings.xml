@@ -24,5 +24,9 @@
     <string name="sign_in_setup_continue">Devam</string>
     <string name="sign_in_setup_failed">Reseam Keyring yüklenemedi. Tekrar deneyin.</string>
     <string name="sign_in_setup_name_taken">Sahte bir Reseam Keyring yüklü. Önce onu kaldırın.</string>
+    <string name="sign_in_again_title">Google\'da yeniden oturum açın</string>
+    <string name="sign_in_again_message">Google oturumu artık Reseam Keyring\'de. Böylece giriş bilgileriniz yamalanmış uygulamalarınızın dışında kalır.\n\nYeniden oturum açana kadar yalnızca indirdikleriniz çalışır. Onları korumak için aynı hesabı kullanın.</string>
+    <string name="sign_in_again_later">Şimdi değil</string>
+    <string name="sign_in_again_sign_in">Giriş yap</string>
     <string name="gmscore_no_screen_handler">Bu ekranı açabilecek bir uygulama yok</string>
 </resources>

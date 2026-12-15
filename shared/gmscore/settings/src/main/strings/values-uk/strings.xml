@@ -24,5 +24,9 @@
     <string name="sign_in_setup_continue">Продовжити</string>
     <string name="sign_in_setup_failed">Не вдалося встановити Reseam Keyring. Спробуйте ще раз.</string>
     <string name="sign_in_setup_name_taken">Встановлено підроблений Reseam Keyring. Спочатку видаліть його.</string>
+    <string name="sign_in_again_title">Увійдіть у Google ще раз</string>
+    <string name="sign_in_again_message">Вхід у Google тепер відбувається через Reseam Keyring: дані для входу не потрапляють у пропатчені застосунки.\n\nДоки ви не ввійдете знову, працюватимуть лише завантаження. Щоб зберегти їх, використовуйте той самий обліковий запис.</string>
+    <string name="sign_in_again_later">Не зараз</string>
+    <string name="sign_in_again_sign_in">Увійти</string>
     <string name="gmscore_no_screen_handler">Немає застосунку, щоб відкрити цей екран</string>
 </resources>

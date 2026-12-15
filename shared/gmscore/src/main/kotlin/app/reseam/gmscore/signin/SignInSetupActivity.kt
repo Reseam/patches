@@ -11,17 +11,16 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageInstaller
-import android.graphics.Color
 import android.net.Uri
 import android.os.Build
 import android.os.Bundle
 import android.view.View
-import android.view.WindowManager
 import android.widget.LinearLayout
 import app.reseam.bundle.Logger
 import app.reseam.bundle.ReseamPatches
 import app.reseam.bundle.mainThreadHandler
 import app.reseam.bundle.showToast
+import app.reseam.gmscore.clearSystemBars
 import app.reseam.gmscore.openScreen
 import app.reseam.gmscore.settings.GmsCoreStrings
 import app.reseam.runtime.Export
@@ -50,9 +49,7 @@ class SignInSetupActivity : Activity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        window.addFlags(WindowManager.LayoutParams.FLAG_DRAWS_SYSTEM_BAR_BACKGROUNDS)
-        window.statusBarColor = Color.TRANSPARENT
-        window.navigationBarColor = Color.TRANSPARENT
+        clearSystemBars()
         setup = this
         explain()
     }

@@ -24,5 +24,9 @@
     <string name="sign_in_setup_continue">Продолжить</string>
     <string name="sign_in_setup_failed">Не удалось установить Reseam Keyring. Повторите попытку.</string>
     <string name="sign_in_setup_name_taken">Установлен поддельный Reseam Keyring. Сначала удалите его.</string>
+    <string name="sign_in_again_title">Войдите в Google ещё раз</string>
+    <string name="sign_in_again_message">Вход в Google теперь выполняется через Reseam Keyring: данные для входа не попадают в пропатченные приложения.\n\nПока вы не войдёте снова, будут работать только загрузки. Чтобы сохранить их, используйте тот же аккаунт.</string>
+    <string name="sign_in_again_later">Не сейчас</string>
+    <string name="sign_in_again_sign_in">Войти</string>
     <string name="gmscore_no_screen_handler">Нет приложения, которое может открыть этот экран</string>
 </resources>

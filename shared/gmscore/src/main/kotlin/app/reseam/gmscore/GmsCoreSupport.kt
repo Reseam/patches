@@ -17,6 +17,7 @@ import android.provider.Settings
 import app.reseam.bundle.Logger
 import app.reseam.bundle.showToast
 import app.reseam.gmscore.settings.GmsCoreStrings
+import app.reseam.gmscore.signin.askToSignInAgain
 import app.reseam.runtime.Export
 
 @Export
@@ -37,7 +38,7 @@ fun check(activity: Activity) {
         askSignIn(activity.application)
         return
     }
-    if (!usesGmsCore()) return
+    if (!usesGmsCore()) return askToSignInAgain(activity)
     if (!isInstalled(activity, gmsCore)) {
         activity.openScreen(
             Intent(activity, GmsCoreMissingActivity::class.java)

@@ -24,5 +24,9 @@
     <string name="sign_in_setup_continue">متابعة</string>
     <string name="sign_in_setup_failed">تعذّر تثبيت Reseam Keyring. أعد المحاولة.</string>
     <string name="sign_in_setup_name_taken">توجد نسخة مزيّفة من Reseam Keyring. ألغِ تثبيتها أولًا.</string>
+    <string name="sign_in_again_title">سجّل الدخول إلى Google مجددًا</string>
+    <string name="sign_in_again_message">انتقل تسجيل الدخول إلى Google إلى Reseam Keyring، الذي يُبقي بيانات دخولك بعيدة عن تطبيقاتك المعدَّلة.\n\nإلى أن تسجّل الدخول مجددًا، لن تعمل سوى تنزيلاتك. استخدم الحساب نفسه للاحتفاظ بها.</string>
+    <string name="sign_in_again_later">ليس الآن</string>
+    <string name="sign_in_again_sign_in">تسجيل الدخول</string>
     <string name="gmscore_no_screen_handler">لا يتوفر تطبيق لفتح هذه الشاشة</string>
 </resources>

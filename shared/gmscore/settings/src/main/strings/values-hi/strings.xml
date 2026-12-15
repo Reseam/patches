@@ -24,5 +24,9 @@
     <string name="sign_in_setup_continue">जारी रखें</string>
     <string name="sign_in_setup_failed">Reseam Keyring इंस्टॉल नहीं हो सका। फिर से कोशिश करें।</string>
     <string name="sign_in_setup_name_taken">नकली Reseam Keyring इंस्टॉल है। पहले उसे अनइंस्टॉल करें।</string>
+    <string name="sign_in_again_title">Google में फिर से साइन इन करें</string>
+    <string name="sign_in_again_message">Google साइन इन अब Reseam Keyring में चला गया है, जो आपके लॉगिन को पैच किए गए ऐप्लिकेशन से दूर रखता है।\n\nफिर से साइन इन करने तक सिर्फ़ आपके डाउनलोड काम करेंगे। उन्हें बनाए रखने के लिए वही खाता इस्तेमाल करें।</string>
+    <string name="sign_in_again_later">अभी नहीं</string>
+    <string name="sign_in_again_sign_in">साइन इन करें</string>
     <string name="gmscore_no_screen_handler">यह स्क्रीन खोलने के लिए कोई ऐप उपलब्ध नहीं है</string>
 </resources>

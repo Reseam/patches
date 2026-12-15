@@ -24,5 +24,9 @@
     <string name="sign_in_setup_continue">继续</string>
     <string name="sign_in_setup_failed">无法安装 Reseam Keyring。请重试。</string>
     <string name="sign_in_setup_name_taken">已安装假冒的 Reseam Keyring。请先将其卸载。</string>
+    <string name="sign_in_again_title">请重新登录 Google</string>
+    <string name="sign_in_again_message">Google 登录已移至 Reseam Keyring，你的登录信息不会再留在打补丁后的应用里。\n\n重新登录之前，只能使用已下载的内容。请使用同一账号以保留这些内容。</string>
+    <string name="sign_in_again_later">以后再说</string>
+    <string name="sign_in_again_sign_in">登录</string>
     <string name="gmscore_no_screen_handler">没有可打开此页面的应用</string>
 </resources>
