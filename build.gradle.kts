@@ -16,20 +16,20 @@ val abiTargets =
         "x86_64" to "x86_64-linux-android",
     )
 
-val downloadLame by tasks.registering {
-    val url = lameUrl
-    val sha256 = lameSha256
-    val archive = lameArchive
-    inputs.property("url", url)
-    inputs.property("sha256", sha256)
-    outputs.file(archive)
-    doLast {
-        val bytes = URI(url).toURL().readBytes()
-        val digest = MessageDigest.getInstance("SHA-256").digest(bytes).joinToString("") { "%02x".format(it) }
-        check(digest == sha256) { "$url has SHA-256 $digest, expected $sha256" }
-        archive.get().asFile.writeBytes(bytes)
+fun downloadTask(name: String, url: String, sha256: String, output: Provider<RegularFile>) =
+    tasks.register(name) {
+        inputs.property("url", url)
+        inputs.property("sha256", sha256)
+        outputs.file(output)
+        doLast {
+            val bytes = URI(url).toURL().readBytes()
+            val digest = MessageDigest.getInstance("SHA-256").digest(bytes).joinToString("") { "%02x".format(it) }
+            check(digest == sha256) { "$url has SHA-256 $digest, expected $sha256" }
+            output.get().asFile.writeBytes(bytes)
+        }
     }
-}
+
+val downloadLame = downloadTask("downloadLame", lameUrl, lameSha256, lameArchive)
 
 val lameSource by tasks.registering(Sync::class) {
     dependsOn(downloadLame)
