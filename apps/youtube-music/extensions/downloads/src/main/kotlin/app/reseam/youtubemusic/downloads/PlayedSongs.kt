@@ -13,11 +13,14 @@ import app.reseam.youtube.savetodevice.isDownloadOver
 import app.reseam.youtube.savetodevice.savedVideoIds
 import app.reseam.youtubemusic.settings.YouTubeMusicSettings
 import java.util.concurrent.Executors
+import java.util.concurrent.TimeUnit
 
 private const val PLAYING = "VIDEO_PLAYING"
 private const val DOWNLOADED = "downloaded"
+// An album track can start as its music video for a moment, and skipped songs are not worth keeping.
+private const val SKIP_SECONDS = 10L
 
-private val executor = Executors.newSingleThreadExecutor { Thread(it, "reseam-played-songs") }
+private val executor = Executors.newSingleThreadScheduledExecutor { Thread(it, "reseam-played-songs") }
 
 private val preferences
     get() = YouTubeContext.applicationContext.getSharedPreferences("reseam_played_songs", Context.MODE_PRIVATE)
@@ -36,7 +39,7 @@ fun setDownloadQueue(instance: Any) {
 fun onStage(stage: Enum<*>, videoId: String?) {
     if (stage.name != PLAYING || videoId == null || videoId == playingVideoId) return
     playingVideoId = videoId
-    updateDownloads { download(it, videoId) }
+    executor.schedule({ if (videoId == playingVideoId) updateDownloads { download(it, videoId) } }, SKIP_SECONDS, TimeUnit.SECONDS)
 }
 
 @Export

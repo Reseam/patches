@@ -20,7 +20,11 @@ private const val TIMEOUT_MILLISECONDS = 5_000
 // and old ones keep working for years.
 private const val CLIENT = """{"client":{"clientName":"WEB","clientVersion":"2.20250101.00.00"}}"""
 
-/** Public data the app does not hand to patches. Results arrive on the main thread, null on failure. */
+private const val PLAYLIST_ITEMS =
+    "contents.twoColumnBrowseResultsRenderer.tabs.tabRenderer.content.sectionListRenderer.contents.itemSectionRenderer.contents"
+private val CONTENT_ID = Regex(""""contentId":"([^"]+)"""")
+
+/** Public data the app does not hand to patches. Null on failure; callbacks run on the main thread. */
 object InnerTube {
     private val executor = Executors.newSingleThreadExecutor()
 
@@ -46,21 +50,29 @@ object InnerTube {
                 ?.takeIf { it.startsWith("@") }
         }
 
+    /** The first page of a playlist's videos, in order. Blocks until they arrive. */
+    fun playlistVideoIds(playlistId: String): List<String>? = readOrNull {
+        val page = request("browse", "$PLAYLIST_ITEMS.lockupViewModel.contentId", JSONObject().put("browseId", "VL$playlistId"))
+        CONTENT_ID.findAll(page.toString()).map { it.groupValues[1] }.toList().ifEmpty { null }
+    }
+
     private fun lookup(result: (String?) -> Unit, read: () -> String?) {
         executor.execute {
-            val value =
-                try {
-                    read()?.ifEmpty { null }
-                } catch (e: IOException) {
-                    Logger.warn(e) { "InnerTube lookup failed" }
-                    null
-                } catch (e: JSONException) {
-                    Logger.warn(e) { "InnerTube lookup returned unreadable JSON" }
-                    null
-                }
+            val value = readOrNull(read)?.ifEmpty { null }
             postToMainThread { result(value) }
         }
     }
+
+    private fun <T> readOrNull(read: () -> T?): T? =
+        try {
+            read()
+        } catch (e: IOException) {
+            Logger.warn(e) { "InnerTube lookup failed" }
+            null
+        } catch (e: JSONException) {
+            Logger.warn(e) { "InnerTube lookup returned unreadable JSON" }
+            null
+        }
 
     private fun request(endpoint: String, fields: String, body: JSONObject): JSONObject =
         openHttp("$API/$endpoint?prettyPrint=false&fields=$fields") {
