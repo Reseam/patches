@@ -10,6 +10,8 @@
     <string name="always_translate_comments_description">Translates comments and replies in other languages automatically.</string>
     <string name="keep_video_paused">Keep videos paused</string>
     <string name="keep_video_paused_description">Keeps a video you paused paused when you come back to it from another screen.</string>
+    <string name="keep_clear_display">Keep Clear display</string>
+    <string name="keep_clear_display_description">Keeps Clear display on as you swipe through videos, until you exit it.</string>
     <string name="hide_ads">Hide ads</string>
     <string name="hide_ads_description">Hides ads and promoted posts, and the full-screen ad at startup.</string>
     <string name="flag_overrides">Feature flag overrides</string>
