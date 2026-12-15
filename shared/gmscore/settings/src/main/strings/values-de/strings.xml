@@ -15,11 +15,14 @@
     <string name="section_google_account">Google-Konto</string>
     <string name="google_sign_in">Anmelden über</string>
     <string name="google_sign_in_summary">Handys ohne Google Play-Dienste verwenden immer GmsCore.</string>
-    <string name="google_sign_in_play_services">Google Play-Dienste (Standard)</string>
-    <string name="google_sign_in_gmscore">GmsCore (separate App)</string>
+    <string name="google_sign_in_keyring">Reseam Keyring (Standard)</string>
     <string name="google_sign_in_choice_title">Wie soll sich <xliff:g id="app">%1$s</xliff:g> bei deinem Google-Konto anmelden?</string>
-    <string name="google_sign_in_choose_account">Konto auswählen</string>
-    <string name="google_sign_in_add_account">Weiteres Konto hinzufügen</string>
-    <string name="google_sign_in_failed">Anmeldung bei Google fehlgeschlagen (<xliff:g id="reason">%1$s</xliff:g>)</string>
+    <string name="google_sign_in_failed">Anmeldung bei Google fehlgeschlagen. Versuche es noch einmal.</string>
+    <string name="sign_in_setup_title">Google-Anmeldung einrichten</string>
+    <string name="sign_in_setup_message"><xliff:g id="app">%1$s</xliff:g> muss zuerst Reseam Keyring installieren.\n\n• Deine gepatchten Apps sehen dein Passwort nie\n• Deine Google-Anmeldung bleibt auf diesem Smartphone\n• Jede App bekommt nur den Zugriff, den sie braucht\n\nDas machst du nur einmal. Android fragt dich, ob du die Installation zulassen möchtest.</string>
+    <string name="sign_in_setup_learn_more">Mehr erfahren</string>
+    <string name="sign_in_setup_continue">Weiter</string>
+    <string name="sign_in_setup_failed">Reseam Keyring konnte nicht installiert werden. Versuche es noch einmal.</string>
+    <string name="sign_in_setup_name_taken">Ein gefälschtes Reseam Keyring ist installiert. Deinstalliere es zuerst.</string>
     <string name="gmscore_no_screen_handler">Keine App verfügbar, die diesen Bildschirm öffnen kann</string>
 </resources>

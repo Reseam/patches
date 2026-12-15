@@ -15,11 +15,14 @@
     <string name="section_google_account">Google hesabı</string>
     <string name="google_sign_in">Oturum açma yöntemi</string>
     <string name="google_sign_in_summary">Google Play hizmetleri olmayan telefonlar her zaman GmsCore kullanır.</string>
-    <string name="google_sign_in_play_services">Google Play hizmetleri (varsayılan)</string>
-    <string name="google_sign_in_gmscore">GmsCore (ayrı uygulama)</string>
+    <string name="google_sign_in_keyring">Reseam Keyring (varsayılan)</string>
     <string name="google_sign_in_choice_title"><xliff:g id="app">%1$s</xliff:g>, Google hesabınızda nasıl oturum açsın?</string>
-    <string name="google_sign_in_choose_account">Bir hesap seçin</string>
-    <string name="google_sign_in_add_account">Başka bir hesap ekle</string>
-    <string name="google_sign_in_failed">Google\'da oturum açılamadı (<xliff:g id="reason">%1$s</xliff:g>)</string>
+    <string name="google_sign_in_failed">Google\'da oturum açılamadı. Tekrar deneyin.</string>
+    <string name="sign_in_setup_title">Google oturumunu ayarlayın</string>
+    <string name="sign_in_setup_message"><xliff:g id="app">%1$s</xliff:g> uygulamasının önce Reseam Keyring\'i yüklemesi gerekiyor.\n\n• Yamalanmış uygulamalarınız şifrenizi asla görmez\n• Google oturumunuz bu telefonda kalır\n• Her uygulama yalnızca ihtiyaç duyduğu erişimi alır\n\nBunu yalnızca bir kez yaparsınız. Android, yüklemeye izin vermenizi isteyecek.</string>
+    <string name="sign_in_setup_learn_more">Daha fazla bilgi</string>
+    <string name="sign_in_setup_continue">Devam</string>
+    <string name="sign_in_setup_failed">Reseam Keyring yüklenemedi. Tekrar deneyin.</string>
+    <string name="sign_in_setup_name_taken">Sahte bir Reseam Keyring yüklü. Önce onu kaldırın.</string>
     <string name="gmscore_no_screen_handler">Bu ekranı açabilecek bir uygulama yok</string>
 </resources>

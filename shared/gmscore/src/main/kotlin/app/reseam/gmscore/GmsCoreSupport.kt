@@ -33,7 +33,7 @@ fun check(activity: Activity) {
         activity.showToast(GmsCoreStrings.gmscoreMountUnsupported)
     }
     // Only someone with GmsCore installed has a choice to make; the rest keep the default, which settings can change.
-    if (!isSignInChosen(activity) && hasPlayServices(activity) && isInstalled(activity, gmsCore)) {
+    if (!isSignInChosen(activity) && canUsePlayServices(activity) && isInstalled(activity, gmsCore)) {
         askSignIn(activity.application)
         return
     }

@@ -15,4 +15,7 @@ internal const val PLAY_SERVICES = "com.google.android.gms"
 // Replaced at patch time with the package name the app had before patching.
 @Export internal external fun originalPackageName(): String
 
+// Replaced at patch time with whether the app has the package name Reseam Keyring knows it by.
+@Export internal external fun isKnownToKeyring(): Boolean
+
 internal fun gmsCorePackageName(): String = "${vendorGroupId()}.android.gms"

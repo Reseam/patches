@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="gms_core_support">GmsCore 支持</string>
-    <string name="gms_core_support_description">通过 Google Play 服务或 GmsCore 登录 Google。</string>
+    <string name="gms_core_support_description">通过 Reseam Keyring（首次登录时安装的小型辅助应用）或 GmsCore 登录 Google。</string>
     <string name="gms_core_support_gms_core_vendor_group_id">GmsCore 发布者</string>
     <string name="gms_core_support_gms_core_vendor_group_id_description">你的 GmsCore 发布时所用的组 ID。</string>
     <string name="gms_core_support_package_name">包名</string>
-    <string name="gms_core_support_package_name_description">打补丁后应用的包名。</string>
+    <string name="gms_core_support_package_name_description">打补丁后应用的包名。如果使用默认名称以外的包名，应用将通过 GmsCore 登录。</string>
 </resources>

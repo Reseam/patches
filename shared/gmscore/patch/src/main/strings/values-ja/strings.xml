@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="gms_core_support">GmsCore サポート</string>
-    <string name="gms_core_support_description">Google Play 開発者サービスまたは GmsCore で Google にログインします。</string>
+    <string name="gms_core_support_description">初回ログイン時にインストールされる小さな補助アプリ Reseam Keyring、または GmsCore で Google にログインします。</string>
     <string name="gms_core_support_gms_core_vendor_group_id">GmsCore のベンダー</string>
     <string name="gms_core_support_gms_core_vendor_group_id_description">お使いの GmsCore が公開されているグループ ID。</string>
     <string name="gms_core_support_package_name">パッケージ名</string>
-    <string name="gms_core_support_package_name_description">パッチを適用したアプリのパッケージ名。</string>
+    <string name="gms_core_support_package_name_description">パッチを適用したアプリのパッケージ名。デフォルト以外の名前にすると、アプリは GmsCore でログインします。</string>
 </resources>

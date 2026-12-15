@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="gms_core_support">Obsługa GmsCore</string>
-    <string name="gms_core_support_description">Loguje do Google przez Usługi Google Play lub GmsCore.</string>
+    <string name="gms_core_support_description">Loguje do Google przez Reseam Keyring, małą aplikację pomocniczą instalowaną przy pierwszym logowaniu, lub przez GmsCore.</string>
     <string name="gms_core_support_gms_core_vendor_group_id">Dostawca GmsCore</string>
     <string name="gms_core_support_gms_core_vendor_group_id_description">Identyfikator grupy, pod którym opublikowano twój GmsCore.</string>
     <string name="gms_core_support_package_name">Nazwa pakietu</string>
-    <string name="gms_core_support_package_name_description">Nazwa pakietu załatanej aplikacji.</string>
+    <string name="gms_core_support_package_name_description">Nazwa pakietu załatanej aplikacji. Z nazwą inną niż domyślna aplikacja loguje się przez GmsCore.</string>
 </resources>

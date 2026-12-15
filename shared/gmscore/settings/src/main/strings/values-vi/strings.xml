@@ -15,11 +15,14 @@
     <string name="section_google_account">Tài khoản Google</string>
     <string name="google_sign_in">Đăng nhập bằng</string>
     <string name="google_sign_in_summary">Điện thoại không có dịch vụ Google Play luôn dùng GmsCore.</string>
-    <string name="google_sign_in_play_services">Dịch vụ Google Play (mặc định)</string>
-    <string name="google_sign_in_gmscore">GmsCore (ứng dụng riêng)</string>
+    <string name="google_sign_in_keyring">Reseam Keyring (mặc định)</string>
     <string name="google_sign_in_choice_title"><xliff:g id="app">%1$s</xliff:g> nên đăng nhập vào tài khoản Google của bạn bằng cách nào?</string>
-    <string name="google_sign_in_choose_account">Chọn tài khoản</string>
-    <string name="google_sign_in_add_account">Thêm tài khoản khác</string>
-    <string name="google_sign_in_failed">Không thể đăng nhập vào Google (<xliff:g id="reason">%1$s</xliff:g>)</string>
+    <string name="google_sign_in_failed">Không thể đăng nhập vào Google. Hãy thử lại.</string>
+    <string name="sign_in_setup_title">Thiết lập đăng nhập Google</string>
+    <string name="sign_in_setup_message">Trước tiên, <xliff:g id="app">%1$s</xliff:g> cần cài đặt Reseam Keyring.\n\n• Các ứng dụng đã vá không bao giờ thấy mật khẩu của bạn\n• Thông tin đăng nhập Google của bạn luôn nằm trên điện thoại này\n• Mỗi ứng dụng chỉ nhận được quyền truy cập cần thiết\n\nBạn chỉ cần làm việc này một lần. Android sẽ hỏi bạn có cho phép cài đặt không.</string>
+    <string name="sign_in_setup_learn_more">Tìm hiểu thêm</string>
+    <string name="sign_in_setup_continue">Tiếp tục</string>
+    <string name="sign_in_setup_failed">Không thể cài đặt Reseam Keyring. Hãy thử lại.</string>
+    <string name="sign_in_setup_name_taken">Có Reseam Keyring giả mạo trên máy. Hãy gỡ cài đặt trước.</string>
     <string name="gmscore_no_screen_handler">Không có ứng dụng nào mở được màn hình này</string>
 </resources>

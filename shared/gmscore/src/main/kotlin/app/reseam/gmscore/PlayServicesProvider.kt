@@ -28,10 +28,12 @@ private val servedByGmsCore: Boolean by lazy {
     servesGmsCore(application ?: error("Play services were used before the app started"), GmsCoreSettings.googleSignIn.value)
 }
 
-// Without usable Google Play services, GmsCore is the only way the app can sign in.
-internal fun servesGmsCore(context: Context, choice: String): Boolean = choice == CHOICE_GMSCORE || !hasPlayServices(context)
+// Without usable Google Play services or a package name Reseam Keyring knows, GmsCore is the only way the app can sign in.
+internal fun servesGmsCore(context: Context, choice: String): Boolean = choice == CHOICE_GMSCORE || !canUsePlayServices(context)
 
-internal fun hasPlayServices(context: Context): Boolean =
+internal fun canUsePlayServices(context: Context): Boolean = isKnownToKeyring() && hasPlayServices(context)
+
+private fun hasPlayServices(context: Context): Boolean =
     try {
         context.packageManager.getApplicationInfo(PLAY_SERVICES, 0).enabled
     } catch (_: PackageManager.NameNotFoundException) {

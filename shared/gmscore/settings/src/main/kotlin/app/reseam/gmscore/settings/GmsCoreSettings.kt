@@ -13,7 +13,7 @@ object GmsCoreSettings : SettingsGroup(GmsCoreStrings) {
         choice(
             default = "play_services",
             choices = listOf(
-                Choice("play_services", GmsCoreStrings.googleSignInPlayServices),
+                Choice("play_services", GmsCoreStrings.googleSignInKeyring),
                 Choice("gmscore", GmsCoreStrings.googleSignInGmscore),
             ),
             icon = Vector.lucide("key-round"),

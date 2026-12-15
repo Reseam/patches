@@ -15,11 +15,14 @@
     <string name="section_google_account">Google 계정</string>
     <string name="google_sign_in">로그인 방법</string>
     <string name="google_sign_in_summary">Google Play 서비스가 없는 휴대전화는 항상 GmsCore를 사용합니다.</string>
-    <string name="google_sign_in_play_services">Google Play 서비스(기본값)</string>
-    <string name="google_sign_in_gmscore">GmsCore(별도 앱)</string>
+    <string name="google_sign_in_keyring">Reseam Keyring(기본값)</string>
     <string name="google_sign_in_choice_title"><xliff:g id="app">%1$s</xliff:g>에서 Google 계정에 어떻게 로그인할까요?</string>
-    <string name="google_sign_in_choose_account">계정 선택</string>
-    <string name="google_sign_in_add_account">다른 계정 추가</string>
-    <string name="google_sign_in_failed">Google에 로그인하지 못했습니다 (<xliff:g id="reason">%1$s</xliff:g>)</string>
+    <string name="google_sign_in_failed">Google에 로그인하지 못했습니다. 다시 시도하세요.</string>
+    <string name="sign_in_setup_title">Google 로그인 설정</string>
+    <string name="sign_in_setup_message">먼저 <xliff:g id="app">%1$s</xliff:g>에서 Reseam Keyring을 설치해야 합니다.\n\n• 패치된 앱은 비밀번호를 절대 볼 수 없습니다\n• Google 로그인 정보는 이 휴대전화에만 보관됩니다\n• 각 앱은 필요한 권한만 받습니다\n\n한 번만 하면 됩니다. Android에서 설치를 허용할지 묻습니다.</string>
+    <string name="sign_in_setup_learn_more">자세히 알아보기</string>
+    <string name="sign_in_setup_continue">계속</string>
+    <string name="sign_in_setup_failed">Reseam Keyring을 설치하지 못했습니다. 다시 시도하세요.</string>
+    <string name="sign_in_setup_name_taken">가짜 Reseam Keyring이 설치되어 있습니다. 먼저 제거하세요.</string>
     <string name="gmscore_no_screen_handler">이 화면을 열 수 있는 앱이 없습니다</string>
 </resources>

@@ -100,6 +100,24 @@ val mp3Encoders =
         }
     }
 
+val keyringVersion = "1.0.0"
+val keyringSha256 = ""
+val localKeyring = providers.gradleProperty("reseam.keyringApk")
+val keyringApk =
+    if (localKeyring.isPresent)
+        tasks.register<Copy>("localKeyring") {
+            from(localKeyring)
+            rename { "keyring.apk" }
+            into(layout.buildDirectory.dir("keyring"))
+        }
+    else
+        downloadTask(
+            "downloadKeyring",
+            "https://cdn.reseam.app/keyring/v$keyringVersion/reseam-keyring.apk",
+            keyringSha256,
+            layout.buildDirectory.file("keyring/keyring.apk"),
+        )
+
 reseamBundle {
-    resources.from(mp3Encoders)
+    resources.from(mp3Encoders, keyringApk)
 }

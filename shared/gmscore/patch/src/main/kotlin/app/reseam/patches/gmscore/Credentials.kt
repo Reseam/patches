@@ -19,14 +19,12 @@ import app.reseam.patch.point
  * Sends androidx.credentials' Google sign-in to whoever serves the app's Play services. On Android
  * 14+ the library prefers the system Credential Manager, which reaches only Google Play services,
  * and those refuse the renamed app; the library's Play services path reaches GmsCore, or without
- * it the app's own accounts.
+ * it Reseam Keyring.
  */
 fun PatchRuntime.credentialManagerSignIn() {
     platformCredentialProvider.alwaysReturn(false)
     hiddenActivityDispatch.before { whenTrue(GoogleIdSignIn.start(thisObject, param(0))) { returnVoid() } }
-    manifest.addActivity(className(GoogleIdActivity.descriptor)) {
-        this["android:theme"] = "@android:style/Theme.Translucent.NoTitleBar"
-    }
+    addRequestActivity(GoogleIdActivity)
 }
 
 private val platformCredentialProvider = method("platformCredentialProvider") {

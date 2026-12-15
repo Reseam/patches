@@ -15,11 +15,14 @@
     <string name="section_google_account">Google 帳號</string>
     <string name="google_sign_in">登入方式</string>
     <string name="google_sign_in_summary">沒有 Google Play 服務的手機一律使用 GmsCore。</string>
-    <string name="google_sign_in_play_services">Google Play 服務（預設）</string>
-    <string name="google_sign_in_gmscore">GmsCore（另外安裝的應用程式）</string>
+    <string name="google_sign_in_keyring">Reseam Keyring（預設）</string>
     <string name="google_sign_in_choice_title"><xliff:g id="app">%1$s</xliff:g> 要如何登入你的 Google 帳號？</string>
-    <string name="google_sign_in_choose_account">選擇帳號</string>
-    <string name="google_sign_in_add_account">新增其他帳號</string>
-    <string name="google_sign_in_failed">無法登入 Google (<xliff:g id="reason">%1$s</xliff:g>)</string>
+    <string name="google_sign_in_failed">無法登入 Google。請再試一次。</string>
+    <string name="sign_in_setup_title">設定 Google 登入</string>
+    <string name="sign_in_setup_message"><xliff:g id="app">%1$s</xliff:g> 需要先安裝 Reseam Keyring。\n\n• 修補後的應用程式永遠看不到你的密碼\n• 你的 Google 登入資訊會留在這部手機上\n• 每個應用程式只會取得所需的存取權\n\n只需設定一次。Android 會請你允許安裝。</string>
+    <string name="sign_in_setup_learn_more">瞭解詳情</string>
+    <string name="sign_in_setup_continue">繼續</string>
+    <string name="sign_in_setup_failed">無法安裝 Reseam Keyring。請再試一次。</string>
+    <string name="sign_in_setup_name_taken">已安裝假冒的 Reseam Keyring。請先解除安裝。</string>
     <string name="gmscore_no_screen_handler">沒有可開啟這個畫面的應用程式</string>
 </resources>

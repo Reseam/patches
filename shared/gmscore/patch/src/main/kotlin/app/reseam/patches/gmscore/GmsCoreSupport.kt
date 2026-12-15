@@ -107,9 +107,12 @@ fun gmsCoreSupportFor(
 
         Packages.vendorGroupId.implement { returnValue(string(vendor)) }
         Packages.originalPackageName.implement { returnValue(string(originalPackage)) }
+        Packages.isKnownToKeyring.implement { returnValue(bool(newPackage == defaultPackageName)) }
 
         pointAtGmsCore(vendor, originalPackage, signature)
-        playServicesSignIn(servedNames, servedUris, names.playServicesPermissions, newPackage, signature)
+        playServicesSignIn(servedNames, servedUris, names.playServicesPermissions, newPackage)
+        keyringSetup()
+        deleteAppAccounts(newPackage)
         // Play services checks stop reporting it missing only while GmsCore stands in for it.
         playServicesChecks.forEach { before { whenTrue(PlayServicesProvider.usesGmsCore()) { returnVoid() } } }
         availabilityCheck.before { whenTrue(PlayServicesProvider.usesGmsCore()) { returnValue(int(0)) } }

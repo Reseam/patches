@@ -15,11 +15,14 @@
     <string name="section_google_account">Konto Google</string>
     <string name="google_sign_in">Logowanie przez</string>
     <string name="google_sign_in_summary">Telefony bez Usług Google Play zawsze używają GmsCore.</string>
-    <string name="google_sign_in_play_services">Usługi Google Play (domyślnie)</string>
-    <string name="google_sign_in_gmscore">GmsCore (osobna aplikacja)</string>
+    <string name="google_sign_in_keyring">Reseam Keyring (domyślnie)</string>
     <string name="google_sign_in_choice_title">Jak <xliff:g id="app">%1$s</xliff:g> ma logować się na Twoje konto Google?</string>
-    <string name="google_sign_in_choose_account">Wybierz konto</string>
-    <string name="google_sign_in_add_account">Dodaj kolejne konto</string>
-    <string name="google_sign_in_failed">Nie udało się zalogować do Google (<xliff:g id="reason">%1$s</xliff:g>)</string>
+    <string name="google_sign_in_failed">Nie udało się zalogować do Google. Spróbuj ponownie.</string>
+    <string name="sign_in_setup_title">Skonfiguruj logowanie do Google</string>
+    <string name="sign_in_setup_message"><xliff:g id="app">%1$s</xliff:g> musi najpierw zainstalować Reseam Keyring.\n\n• Załatane aplikacje nigdy nie widzą Twojego hasła\n• Twoje logowanie do Google pozostaje na tym telefonie\n• Każda aplikacja dostaje tylko niezbędny dostęp\n\nRobisz to tylko raz. Android poprosi Cię o zgodę na instalację.</string>
+    <string name="sign_in_setup_learn_more">Więcej informacji</string>
+    <string name="sign_in_setup_continue">Dalej</string>
+    <string name="sign_in_setup_failed">Nie udało się zainstalować Reseam Keyring. Spróbuj ponownie.</string>
+    <string name="sign_in_setup_name_taken">Zainstalowano fałszywe Reseam Keyring. Najpierw je odinstaluj.</string>
     <string name="gmscore_no_screen_handler">Brak aplikacji, która może otworzyć ten ekran</string>
 </resources>

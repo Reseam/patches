@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="gms_core_support">پشتیبانی از GmsCore</string>
-    <string name="gms_core_support_description">از طریق خدمات Google Play یا GmsCore وارد حساب Google می‌شود.</string>
+    <string name="gms_core_support_description">از طریق Reseam Keyring، برنامهٔ کمکی کوچکی که در نخستین ورود نصب می‌شود، یا از طریق GmsCore وارد حساب Google می‌شود.</string>
     <string name="gms_core_support_gms_core_vendor_group_id">ناشر GmsCore</string>
     <string name="gms_core_support_gms_core_vendor_group_id_description">شناسهٔ گروهی که GmsCore شما با آن منتشر شده است.</string>
     <string name="gms_core_support_package_name">نام بسته</string>
-    <string name="gms_core_support_package_name_description">نام بستهٔ برنامهٔ وصله‌شده.</string>
+    <string name="gms_core_support_package_name_description">نام بستهٔ برنامهٔ وصله‌شده. با نامی غیر از نام پیش‌فرض، برنامه از طریق GmsCore وارد می‌شود.</string>
 </resources>

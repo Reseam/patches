@@ -15,11 +15,14 @@
     <string name="section_google_account">حساب Google</string>
     <string name="google_sign_in">ورود از طریق</string>
     <string name="google_sign_in_summary">تلفن‌های بدون خدمات Google Play همیشه از GmsCore استفاده می‌کنند.</string>
-    <string name="google_sign_in_play_services">خدمات Google Play (پیش‌فرض)</string>
-    <string name="google_sign_in_gmscore">GmsCore (برنامه جداگانه)</string>
+    <string name="google_sign_in_keyring">Reseam Keyring (پیش‌فرض)</string>
     <string name="google_sign_in_choice_title"><xliff:g id="app">%1$s</xliff:g> چطور وارد حساب Google شما شود؟</string>
-    <string name="google_sign_in_choose_account">انتخاب حساب</string>
-    <string name="google_sign_in_add_account">افزودن حساب دیگر</string>
-    <string name="google_sign_in_failed">ورود به Google انجام نشد (<xliff:g id="reason">%1$s</xliff:g>)</string>
+    <string name="google_sign_in_failed">ورود به Google انجام نشد. دوباره امتحان کنید.</string>
+    <string name="sign_in_setup_title">راه‌اندازی ورود به Google</string>
+    <string name="sign_in_setup_message"><xliff:g id="app">%1$s</xliff:g> ابتدا باید Reseam Keyring را نصب کند.\n\n• برنامه‌های وصله‌شده هرگز گذرواژهٔ شما را نمی‌بینند\n• اطلاعات ورود شما به Google در همین تلفن می‌ماند\n• هر برنامه فقط دسترسی لازم خود را می‌گیرد\n\nاین کار را فقط یک بار انجام می‌دهید. Android از شما می‌خواهد نصب را مجاز کنید.</string>
+    <string name="sign_in_setup_learn_more">بیشتر بدانید</string>
+    <string name="sign_in_setup_continue">ادامه</string>
+    <string name="sign_in_setup_failed">نصب Reseam Keyring انجام نشد. دوباره امتحان کنید.</string>
+    <string name="sign_in_setup_name_taken">یک Reseam Keyring جعلی نصب است. ابتدا آن را حذف نصب کنید.</string>
     <string name="gmscore_no_screen_handler">هیچ برنامه‌ای برای باز کردن این صفحه در دسترس نیست</string>
 </resources>

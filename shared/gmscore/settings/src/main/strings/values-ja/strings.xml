@@ -15,11 +15,14 @@
     <string name="section_google_account">Google アカウント</string>
     <string name="google_sign_in">ログイン方法</string>
     <string name="google_sign_in_summary">Google Play 開発者サービスがないスマートフォンでは常に GmsCore を使います。</string>
-    <string name="google_sign_in_play_services">Google Play 開発者サービス（デフォルト）</string>
-    <string name="google_sign_in_gmscore">GmsCore（別アプリ）</string>
+    <string name="google_sign_in_keyring">Reseam Keyring（デフォルト）</string>
     <string name="google_sign_in_choice_title"><xliff:g id="app">%1$s</xliff:g> は Google アカウントにどの方法でログインしますか？</string>
-    <string name="google_sign_in_choose_account">アカウントの選択</string>
-    <string name="google_sign_in_add_account">別のアカウントを追加</string>
-    <string name="google_sign_in_failed">Google にログインできませんでした (<xliff:g id="reason">%1$s</xliff:g>)</string>
+    <string name="google_sign_in_failed">Google にログインできませんでした。もう一度お試しください。</string>
+    <string name="sign_in_setup_title">Google ログインの設定</string>
+    <string name="sign_in_setup_message">まず、<xliff:g id="app">%1$s</xliff:g> が Reseam Keyring をインストールする必要があります。\n\n• パッチを適用したアプリにパスワードが知られることはありません\n• Google のログイン情報はこのスマートフォンに保存されます\n• 各アプリには必要なアクセス権だけが渡されます\n\nこの設定は 1 回だけです。Android がインストールの許可を求めます。</string>
+    <string name="sign_in_setup_learn_more">詳細</string>
+    <string name="sign_in_setup_continue">続行</string>
+    <string name="sign_in_setup_failed">Reseam Keyring をインストールできませんでした。もう一度お試しください。</string>
+    <string name="sign_in_setup_name_taken">偽の Reseam Keyring が入っています。先にアンインストールしてください。</string>
     <string name="gmscore_no_screen_handler">この画面を開けるアプリがありません</string>
 </resources>

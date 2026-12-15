@@ -15,11 +15,15 @@
     <string name="section_google_account">Google account</string>
     <string name="google_sign_in">Sign in with</string>
     <string name="google_sign_in_summary">Phones without Google Play services always use GmsCore.</string>
-    <string name="google_sign_in_play_services">Google Play services (default)</string>
-    <string name="google_sign_in_gmscore">GmsCore (separate app)</string>
+    <string name="google_sign_in_keyring">Reseam Keyring (default)</string>
+    <string name="google_sign_in_gmscore" translatable="false">GmsCore</string>
     <string name="google_sign_in_choice_title">How should <xliff:g id="app">%1$s</xliff:g> sign in to your Google account?</string>
-    <string name="google_sign_in_choose_account">Choose an account</string>
-    <string name="google_sign_in_add_account">Add another account</string>
-    <string name="google_sign_in_failed">Couldn\'t sign in to Google (<xliff:g id="reason">%1$s</xliff:g>)</string>
+    <string name="google_sign_in_failed">Couldn\'t sign in to Google. Try again.</string>
+    <string name="sign_in_setup_title">Set up Google sign-in</string>
+    <string name="sign_in_setup_message"><xliff:g id="app">%1$s</xliff:g> needs to install Reseam Keyring first.\n\n• Your patched apps never see your password\n• Your Google login stays on this phone\n• Each app only gets the access it needs\n\nYou only do this once. Android will ask you to allow the install.</string>
+    <string name="sign_in_setup_learn_more">Learn more</string>
+    <string name="sign_in_setup_continue">Continue</string>
+    <string name="sign_in_setup_failed">Couldn\'t install Reseam Keyring. Try again.</string>
+    <string name="sign_in_setup_name_taken">A fake Reseam Keyring is installed. Uninstall it first.</string>
     <string name="gmscore_no_screen_handler">No app is available to open this screen</string>
 </resources>

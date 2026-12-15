@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="gms_core_support">GmsCore सपोर्ट</string>
-    <string name="gms_core_support_description">Google Play services या GmsCore से Google में साइन इन करता है।</string>
+    <string name="gms_core_support_description">Reseam Keyring (पहली बार साइन इन करने पर इंस्टॉल होने वाला एक छोटा सहायक ऐप) या GmsCore से Google में साइन इन करता है।</string>
     <string name="gms_core_support_gms_core_vendor_group_id">GmsCore वेंडर</string>
     <string name="gms_core_support_gms_core_vendor_group_id_description">वह ग्रुप ID जिसके तहत आपका GmsCore पब्लिश हुआ था।</string>
     <string name="gms_core_support_package_name">पैकेज नाम</string>
-    <string name="gms_core_support_package_name_description">पैच किए गए ऐप का पैकेज नाम।</string>
+    <string name="gms_core_support_package_name_description">पैच किए गए ऐप का पैकेज नाम। डिफ़ॉल्ट के अलावा कोई और नाम होने पर ऐप GmsCore से साइन इन करता है।</string>
 </resources>

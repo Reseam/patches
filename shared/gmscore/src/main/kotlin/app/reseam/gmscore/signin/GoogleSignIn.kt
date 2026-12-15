@@ -8,20 +8,14 @@ package app.reseam.gmscore.signin
 import android.os.Parcelable
 import app.reseam.runtime.Export
 
-// Replaced at patch time with the account type the app's Google accounts were renamed to.
-@Export external fun accountType(): String
-
 // Replaced at patch time with the authority of the app's own accounts provider.
 @Export external fun accountsAuthority(): String
-
-// Replaced at patch time with the SHA-1 of the certificate Google's servers know the app by.
-@Export external fun appSignature(): String
 
 // Replaced at patch time with the app's own TokenData, which its Play services client unparcels.
 @Export external fun tokenData(token: String, expiresAt: Long?, scopes: List<String>): Parcelable
 
 internal fun builtInName(google: String): String = when (google) {
-    "com.google" -> accountType()
+    "com.google" -> ACCOUNT_TYPE
     "com.google.android.gms.auth.accounts" -> accountsAuthority()
     else -> google
 }

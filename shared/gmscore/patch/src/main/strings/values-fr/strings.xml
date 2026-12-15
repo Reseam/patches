@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="gms_core_support">Prise en charge de GmsCore</string>
-    <string name="gms_core_support_description">Connecte à Google via les services Google Play ou GmsCore.</string>
+    <string name="gms_core_support_description">Connecte à Google via Reseam Keyring, une petite application auxiliaire installée lors de la première connexion, ou via GmsCore.</string>
     <string name="gms_core_support_gms_core_vendor_group_id">Fournisseur de GmsCore</string>
     <string name="gms_core_support_gms_core_vendor_group_id_description">L’ID de groupe sous lequel votre GmsCore a été publié.</string>
     <string name="gms_core_support_package_name">Nom du paquet</string>
-    <string name="gms_core_support_package_name_description">Le nom de paquet de l’application patchée.</string>
+    <string name="gms_core_support_package_name_description">Le nom de paquet de l’application patchée. Avec un autre nom que celui par défaut, l’application se connecte via GmsCore.</string>
 </resources>

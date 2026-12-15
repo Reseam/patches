@@ -15,11 +15,14 @@
     <string name="section_google_account">حساب Google</string>
     <string name="google_sign_in">تسجيل الدخول عبر</string>
     <string name="google_sign_in_summary">تستخدم الهواتف التي لا تحتوي على خدمات Google Play تطبيق GmsCore دائمًا.</string>
-    <string name="google_sign_in_play_services">خدمات Google Play (الافتراضي)</string>
-    <string name="google_sign_in_gmscore">GmsCore (تطبيق منفصل)</string>
+    <string name="google_sign_in_keyring">Reseam Keyring (الافتراضي)</string>
     <string name="google_sign_in_choice_title">كيف يسجّل <xliff:g id="app">%1$s</xliff:g> الدخول إلى حسابك على Google؟</string>
-    <string name="google_sign_in_choose_account">اختيار حساب</string>
-    <string name="google_sign_in_add_account">إضافة حساب آخر</string>
-    <string name="google_sign_in_failed">تعذّر تسجيل الدخول إلى Google (<xliff:g id="reason">%1$s</xliff:g>)</string>
+    <string name="google_sign_in_failed">تعذّر تسجيل الدخول إلى Google. أعد المحاولة.</string>
+    <string name="sign_in_setup_title">إعداد تسجيل الدخول إلى Google</string>
+    <string name="sign_in_setup_message">يحتاج <xliff:g id="app">%1$s</xliff:g> إلى تثبيت Reseam Keyring أولًا.\n\n• لا ترى تطبيقاتك المعدَّلة كلمة مرورك أبدًا\n• تبقى بيانات تسجيل دخولك إلى Google على هذا الهاتف\n• لا يحصل كل تطبيق إلا على الوصول الذي يحتاج إليه\n\nتفعل ذلك مرة واحدة فقط. سيطلب منك Android السماح بالتثبيت.</string>
+    <string name="sign_in_setup_learn_more">مزيد من المعلومات</string>
+    <string name="sign_in_setup_continue">متابعة</string>
+    <string name="sign_in_setup_failed">تعذّر تثبيت Reseam Keyring. أعد المحاولة.</string>
+    <string name="sign_in_setup_name_taken">توجد نسخة مزيّفة من Reseam Keyring. ألغِ تثبيتها أولًا.</string>
     <string name="gmscore_no_screen_handler">لا يتوفر تطبيق لفتح هذه الشاشة</string>
 </resources>

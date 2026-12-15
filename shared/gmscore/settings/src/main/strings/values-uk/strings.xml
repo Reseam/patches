@@ -15,11 +15,14 @@
     <string name="section_google_account">Акаунт Google</string>
     <string name="google_sign_in">Вхід через</string>
     <string name="google_sign_in_summary">Телефони без сервісів Google Play завжди використовують GmsCore.</string>
-    <string name="google_sign_in_play_services">Сервіси Google Play (за замовчуванням)</string>
-    <string name="google_sign_in_gmscore">GmsCore (окремий застосунок)</string>
+    <string name="google_sign_in_keyring">Reseam Keyring (за замовчуванням)</string>
     <string name="google_sign_in_choice_title">Як <xliff:g id="app">%1$s</xliff:g> має входити у ваш акаунт Google?</string>
-    <string name="google_sign_in_choose_account">Виберіть акаунт</string>
-    <string name="google_sign_in_add_account">Додати інший акаунт</string>
-    <string name="google_sign_in_failed">Не вдалося увійти в Google (<xliff:g id="reason">%1$s</xliff:g>)</string>
+    <string name="google_sign_in_failed">Не вдалося увійти в Google. Спробуйте ще раз.</string>
+    <string name="sign_in_setup_title">Налаштування входу в Google</string>
+    <string name="sign_in_setup_message"><xliff:g id="app">%1$s</xliff:g> спочатку потрібно встановити Reseam Keyring.\n\n• Пропатчені застосунки ніколи не бачать ваш пароль\n• Дані для входу в Google залишаються на цьому телефоні\n• Кожен застосунок отримує лише потрібний йому доступ\n\nЦе потрібно зробити лише один раз. Android попросить дозволити встановлення.</string>
+    <string name="sign_in_setup_learn_more">Докладніше</string>
+    <string name="sign_in_setup_continue">Продовжити</string>
+    <string name="sign_in_setup_failed">Не вдалося встановити Reseam Keyring. Спробуйте ще раз.</string>
+    <string name="sign_in_setup_name_taken">Встановлено підроблений Reseam Keyring. Спочатку видаліть його.</string>
     <string name="gmscore_no_screen_handler">Немає застосунку, щоб відкрити цей екран</string>
 </resources>

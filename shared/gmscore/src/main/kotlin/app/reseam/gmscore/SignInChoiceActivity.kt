@@ -64,7 +64,7 @@ class SignInChoiceActivity : Activity() {
         ReseamPatches.bundle().ui(this).dialog()
             .title(GmsCoreStrings.googleSignInChoiceTitle(applicationInfo.loadLabel(packageManager).toString()))
             .choices(
-                arrayOf(GmsCoreStrings.googleSignInPlayServices, GmsCoreStrings.googleSignInGmscore),
+                arrayOf(GmsCoreStrings.googleSignInKeyring, GmsCoreStrings.googleSignInGmscore),
                 CHOICES.indexOf(GmsCoreSettings.googleSignIn.value),
             ) { choose(CHOICES[it]) }
             .onDismiss {

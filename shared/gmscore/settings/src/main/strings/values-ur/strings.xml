@@ -15,11 +15,14 @@
     <string name="section_google_account">Google اکاؤنٹ</string>
     <string name="google_sign_in">سائن ان کا طریقہ</string>
     <string name="google_sign_in_summary">جن فونز میں Google Play سروسز نہیں ہیں وہ ہمیشہ GmsCore استعمال کرتے ہیں۔</string>
-    <string name="google_sign_in_play_services">Google Play سروسز (ڈیفالٹ)</string>
-    <string name="google_sign_in_gmscore">GmsCore (الگ ایپ)</string>
+    <string name="google_sign_in_keyring">Reseam Keyring (ڈیفالٹ)</string>
     <string name="google_sign_in_choice_title"><xliff:g id="app">%1$s</xliff:g> آپ کے Google اکاؤنٹ میں کیسے سائن ان کرے؟</string>
-    <string name="google_sign_in_choose_account">اکاؤنٹ منتخب کریں</string>
-    <string name="google_sign_in_add_account">دوسرا اکاؤنٹ شامل کریں</string>
-    <string name="google_sign_in_failed">Google میں سائن ان نہیں ہو سکا (<xliff:g id="reason">%1$s</xliff:g>)</string>
+    <string name="google_sign_in_failed">Google میں سائن ان نہیں ہو سکا۔ دوبارہ کوشش کریں۔</string>
+    <string name="sign_in_setup_title">Google سائن ان سیٹ اپ کریں</string>
+    <string name="sign_in_setup_message"><xliff:g id="app">%1$s</xliff:g> کو پہلے Reseam Keyring انسٹال کرنا ہوگا۔\n\n• آپ کی پیچ شدہ ایپس آپ کا پاس ورڈ کبھی نہیں دیکھتیں\n• آپ کا Google لاگ ان اسی فون پر رہتا ہے\n• ہر ایپ کو صرف وہی رسائی ملتی ہے جس کی اسے ضرورت ہے\n\nیہ صرف ایک بار کرنا ہوتا ہے۔ Android آپ سے انسٹال کی اجازت مانگے گا۔</string>
+    <string name="sign_in_setup_learn_more">مزید جانیں</string>
+    <string name="sign_in_setup_continue">جاری رکھیں</string>
+    <string name="sign_in_setup_failed">Reseam Keyring انسٹال نہیں ہو سکا۔ دوبارہ کوشش کریں۔</string>
+    <string name="sign_in_setup_name_taken">جعلی Reseam Keyring انسٹال ہے۔ پہلے اسے ان انسٹال کریں۔</string>
     <string name="gmscore_no_screen_handler">یہ اسکرین کھولنے کے لیے کوئی ایپ دستیاب نہیں</string>
 </resources>

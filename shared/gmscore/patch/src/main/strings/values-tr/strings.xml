@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="gms_core_support">GmsCore desteği</string>
-    <string name="gms_core_support_description">Google Play hizmetleri veya GmsCore üzerinden Google\'da oturum açar.</string>
+    <string name="gms_core_support_description">İlk oturum açışta yüklenen küçük yardımcı uygulama Reseam Keyring veya GmsCore üzerinden Google\'da oturum açar.</string>
     <string name="gms_core_support_gms_core_vendor_group_id">GmsCore sağlayıcısı</string>
     <string name="gms_core_support_gms_core_vendor_group_id_description">GmsCore\'unuzun yayınlandığı grup kimliği.</string>
     <string name="gms_core_support_package_name">Paket adı</string>
-    <string name="gms_core_support_package_name_description">Yamalanmış uygulamanın paket adı.</string>
+    <string name="gms_core_support_package_name_description">Yamalanmış uygulamanın paket adı. Varsayılandan farklı bir adla uygulama GmsCore üzerinden oturum açar.</string>
 </resources>
