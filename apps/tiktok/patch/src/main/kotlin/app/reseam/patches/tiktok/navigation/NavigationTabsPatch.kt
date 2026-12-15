@@ -7,6 +7,7 @@ package app.reseam.patches.tiktok.navigation
 
 import app.reseam.patch.CodeScope
 import app.reseam.patch.ValueRef
+import app.reseam.patch.after
 import app.reseam.patch.patch
 import app.reseam.patch.settings.ToggleSetting
 import app.reseam.patch.settings.gate
@@ -15,6 +16,7 @@ import app.reseam.patches.tiktok.TikTokPatchStrings
 import app.reseam.patches.tiktok.core.TIKTOK
 import app.reseam.patches.tiktok.core.TikTokSettingsPages
 import app.reseam.patches.tiktok.core.tiktokSettings
+import app.reseam.tiktok.navigation.bindings.TopTabs
 import app.reseam.tiktok.settings.InterfaceSettings
 import app.reseam.tiktok.settings.TikTokStrings
 
@@ -31,6 +33,16 @@ private val BOTTOM_TABS: Map<ToggleSetting, List<String>> =
             listOf("homepage.ui.view.tab.bottom.publishtab.PublishTabProtocol"),
     )
 
+private val TOP_TABS =
+    listOf(
+        InterfaceSettings.hideForYouTab,
+        InterfaceSettings.hideFollowingTab,
+        InterfaceSettings.hideCommunityTab,
+        InterfaceSettings.hideLocalTab,
+        InterfaceSettings.hideLiveTab,
+        InterfaceSettings.hideStemTab,
+    )
+
 val navigationTabs =
     patch(TikTokPatchStrings.navigationTabs) {
         description(TikTokPatchStrings.navigationTabsDescription)
@@ -40,29 +52,32 @@ val navigationTabs =
             section(
                 TikTokSettingsPages.SearchAndApp,
                 TikTokStrings.sectionNavigation,
-                *BOTTOM_TABS.keys.toTypedArray(),
+                *buildSet {
+                    addAll(BOTTOM_TABS.keys)
+                    addAll(TOP_TABS)
+                    add(InterfaceSettings.hideSearchButton)
+                }
+                    .toTypedArray(),
             ),
         )
 
         execute {
-            // TikTok drops a top tab that its own check turns off or its key registry doesn't know,
-            // as in regions without Shop.
-            gate(InterfaceSettings.hideShopTab) {
-                shopTopTabEnabled.alwaysReturn(false)
-                log.info(
-                    "Navigation: ${shopTopTabEnabled.descriptor} returns false while the Shop tab is hidden."
-                )
-
-                topTabByKey.after { whenInstanceOf(result, SHOP_TOP_TAB) { returnNull() } }
-                log.info(
-                    "Navigation: ${topTabByKey.descriptor} returns null for the Shop top tab while it is hidden."
-                )
+            topTabNodes.after {
+                whenNotNull(result) {
+                    TopTabs.removeHiddenTabs(
+                        result.callVirtual("kotlin.Pair", "getFirst", "()Ljava/lang/Object;"),
+                        result.callVirtual("kotlin.Pair", "getSecond", "()Ljava/lang/Object;"),
+                    )
+                }
             }
+            log.info("Navigation: ${topTabNodes.descriptor} leaves hidden tabs out of the top bar.")
+
             BOTTOM_TABS.forEach { (toggle, knownTabs) ->
                 // Releases drop tab classes, such as the Friends tab's V3 protocol; checking a
                 // missing class would fail at runtime.
                 val tabs = knownTabs.filter { bytecode.findClass("$AWEME_PACKAGE.$it") != null }
                 check(tabs.isNotEmpty()) { "No tab class for ${toggle.key}" }
+
                 gate(toggle) {
                     bottomTabViews.forEach { bottomTabView ->
                         bottomTabView.after {
@@ -76,6 +91,13 @@ val navigationTabs =
                         )
                     }
                 }
+            }
+
+            gate(InterfaceSettings.hideSearchButton) {
+                searchButtonEnabled.alwaysReturn(false)
+                log.info(
+                    "Navigation: ${searchButtonEnabled.descriptor} returns false: no search button."
+                )
             }
         }
     }
