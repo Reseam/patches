@@ -3,6 +3,7 @@
 
 package app.reseam.youtube.spoof
 
+import android.net.Uri
 import android.os.SystemClock
 import app.reseam.bundle.Logger
 import app.reseam.youtube.core.debug
@@ -137,9 +138,23 @@ internal class StreamRequest(
                 Logger.info { "Spoof client $client has no resolved adaptive audio/video pair" }
                 return null
             }
+            if (offline && !downloadsInFull(streams, attemptDeadline)) {
+                Logger.info { "Spoof client $client cuts off its streams" }
+                return null
+            }
             Logger.debug { "Built stream response for $videoId using ${client.friendlyName}" }
             return StreamingData(streams, client, if (offline) response else null)
         }
+    }
+
+    // Some visitors get only the first minute of a client's streams. The app would store that as the whole video.
+    private fun downloadsInFull(streamingData: ByteArray, attemptDeadline: Long): Boolean {
+        val (stream, length) =
+            streamUrls(streamingData)
+                .map { Uri.parse(it.url) }
+                .mapNotNull { uri -> streamLength(uri)?.let { uri to it } }
+                .maxByOrNull { (_, length) -> length } ?: return false
+        return http.servesLastByte(stream, length, attemptDeadline)
     }
 
     private fun localeFor(client: ClientType): Locale =

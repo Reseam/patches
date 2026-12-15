@@ -3,6 +3,7 @@
 
 package app.reseam.youtube.spoof
 
+import android.net.Uri
 import app.reseam.bundle.openHttp
 import app.reseam.bundle.send
 import app.reseam.youtube.core.readBounded
@@ -21,6 +22,20 @@ internal class StreamRequestHttp(
     fun cancel() {
         connection?.disconnect()
     }
+
+    fun servesLastByte(stream: Uri, length: Long, attemptDeadline: Long): Boolean =
+        try {
+            openHttp(stream.toString()) {
+                connection = this
+                val budget = minOf(HTTP_TIMEOUT_MILLISECONDS, remaining(attemptDeadline))
+                connectTimeout = budget
+                readTimeout = budget
+                setRequestProperty("Range", "bytes=${length - 1}-")
+                responseCode == HttpURLConnection.HTTP_PARTIAL
+            }
+        } finally {
+            connection = null
+        }
 
     fun send(
         client: ClientType,

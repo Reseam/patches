@@ -41,6 +41,8 @@ internal fun streamExpiresAt(uri: Uri): Long =
         ?.takeIf { it in 0..Long.MAX_VALUE / 1000 }
         ?.times(1000) ?: 0
 
+internal fun streamLength(uri: Uri): Long? = uri.getQueryParameter("clen")?.toLongOrNull()
+
 // Preserve unrelated query bytes and duplicate parameters: signatures can cover their encoding.
 internal fun replaceStreamParameters(uri: Uri, replacements: Map<String, String>): String {
     val query = buildList {
