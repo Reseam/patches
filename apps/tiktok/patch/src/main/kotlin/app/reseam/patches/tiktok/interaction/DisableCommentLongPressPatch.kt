@@ -31,8 +31,11 @@ val disableCommentLongPress =
         execute {
             gate(InterfaceSettings.disableCommentLongPress) {
                 commentLongPress.alwaysReturn()
+                commentLongClick.alwaysReturn(false)
+                // Like the Like button's, so holding Comments reaches the video's 2x speed.
+                commentLongPressArea.alwaysReturn(false)
                 log.info(
-                    "Comment long press: ${commentLongPress.descriptor} no longer opens the emoji options."
+                    "Comment long press: ${commentLongPressArea.descriptor} returns false: holding Comments passes to the video."
                 )
             }
         }
