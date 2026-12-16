@@ -9,7 +9,7 @@ Tested on Discord 347.12 Stable, Android 16. Other versions are untested.
 - A patch has JavaScript only when it computes something. Fixed results use `alwaysReturn…`; a single changed option uses `setArgument`. Hooks sit inside `gate(setting) { }`.
 - Extensions are TypeScript, with an `index.ts` or `index.tsx` entry. Each export takes values the hook passes, such as `param(0)` or `result`, and returns the new value. The Kotlin binding is generated from the exports.
 - Every patch has a toggle under Settings › Reseam, read once per process. Keep patched bundle has none: turning it off lets Discord's updater replace the patched bundle.
-- Message history reads and writes chat messages only through Discord's own `ChannelMessages.getOrCreate` and `commit`. Kept text stays in memory, at most 1000 messages, and is cleared on logout.
+- Message history reads and writes chat messages only through Discord's own `ChannelMessages.getOrCreate` and `commit`. Kept text is saved on the phone, at most 1000 messages, and is cleared on logout.
 - A kept deleted message ends with a zero-width space. The chat list redraws only rows whose message changed. Its row uses the colors of a message AutoMod blocked.
 - Quick reply and delete starts the reply 650 ms after a double tap: the chat list reports the third tap only once its own double tap window closes. Double tapping someone else's message still reacts.
 - Delete without confirmation finds the Delete option by its translated label, as Discord's own menu handler does.
