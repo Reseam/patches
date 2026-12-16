@@ -62,9 +62,8 @@ fun dimShortsToolbarButton(button: Enum<*>?, view: View?) {
 // A black scrim dims the player as its alpha would over the black Shorts background, and unlike alpha it does
 // not turn the video surface black before Android 10.
 private fun View.dim(opacity: Float) {
-    val alpha = ((1 - opacity) * 255).roundToInt()
-    if ((foreground as? ColorDrawable)?.alpha == alpha) return
-    foreground = ColorDrawable(Color.BLACK).also { it.alpha = alpha }
+    val color = Color.argb(((1 - opacity) * 255).roundToInt(), 0, 0, 0)
+    if ((foreground as? ColorDrawable)?.color != color) foreground = ColorDrawable(color)
 }
 
 private fun opacity(): Float =
