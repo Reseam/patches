@@ -15,6 +15,9 @@ import app.reseam.gmscore.openScreen
 import app.reseam.gmscore.settings.GmsCoreStrings
 import app.reseam.runtime.Export
 
+/** Set when a sign-in waits for Reseam Keyring, and not just the app's start. */
+internal const val EXTRA_SIGN_IN = "signIn"
+
 /** Asks the user to let Reseam Keyring start, and goes on with the sign-in that needed it once it does. */
 @Export
 class KeyringBlockedActivity : Activity() {
@@ -31,7 +34,7 @@ class KeyringBlockedActivity : Activity() {
     override fun onResume() {
         super.onResume()
         start = KeyringStart(this) {
-            account?.done()
+            if (intent.getBooleanExtra(EXTRA_SIGN_IN, false)) account?.done() ?: addAccountAfterRestart(application)
             finish()
         }
     }

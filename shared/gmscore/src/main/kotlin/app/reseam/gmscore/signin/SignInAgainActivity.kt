@@ -5,6 +5,7 @@ package app.reseam.gmscore.signin
 
 import android.accounts.AccountManager
 import android.app.Activity
+import android.content.Context
 import android.content.Intent
 import android.os.Bundle
 import app.reseam.bundle.ReseamPatches
@@ -14,9 +15,12 @@ import app.reseam.runtime.Export
 
 private var asked = false
 
+/** Whether the app still holds the account of an earlier login, but Reseam Keyring has none for it. */
+internal fun isSignedOut(context: Context) = accountsToMove(context).isNotEmpty() && GoogleAccounts(context).signedIn().isEmpty()
+
 /** Asks at every start while no account works, as the app then has nothing but its downloads to show. */
 internal fun askToSignInAgain(activity: Activity) {
-    if (asked || accountsToMove(activity).isEmpty() || GoogleAccounts(activity).signedIn().isNotEmpty()) return
+    if (asked || !isSignedOut(activity)) return
     asked = true
     activity.startActivity(Intent(activity, SignInAgainActivity::class.java))
 }

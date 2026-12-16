@@ -21,7 +21,7 @@ internal class AccountAfterSetup(
     private val added = CompletableFuture<AccountManagerFuture<Bundle>>()
 
     fun done() {
-        added.complete(add())
+        if (!isCancelled) added.complete(add())
     }
 
     override fun cancel(mayInterruptIfRunning: Boolean): Boolean =

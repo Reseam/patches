@@ -9,6 +9,7 @@ import android.accounts.AccountManager
 import android.accounts.AccountManagerCallback
 import android.accounts.AccountManagerFuture
 import android.app.Activity
+import android.app.Application
 import android.content.Intent
 import android.os.Bundle
 import android.os.Handler
@@ -35,12 +36,23 @@ fun addAccount(
     val account = AccountAfterSetup(add) { canceled -> callback?.let { (handler ?: mainThreadHandler()).post { it.run(canceled) } } }
     val askFirst = { screen: Class<out Activity> ->
         waitingAccount = account
-        activity.startActivity(Intent(activity, screen))
+        activity.startActivity(
+            Intent(activity, screen).putExtra(EXTRA_SIGN_IN, true).putExtra(EXTRA_EXPLAINED, activity is SignInAgainActivity),
+        )
     }
     if (activity.keyringStatus() == KeyringStatus.READY) {
-        activity.startKeyring(account::done) { askFirst(KeyringBlockedActivity::class.java) }
+        KeyringStart(activity, account::done).orBlocked { if (!account.isCancelled) askFirst(KeyringBlockedActivity::class.java) }
     } else {
         askFirst(SignInSetupActivity::class.java)
     }
     return account
+}
+
+/** Adds an account for a setup that outlived the call asking for it, as Android can restart the app meanwhile. */
+internal fun addAccountAfterRestart(app: Application) {
+    AccountManager.get(app).addAccount(ACCOUNT_TYPE, null, null, null, null, { added ->
+        @Suppress("DEPRECATION")
+        val signIn = added.result.getParcelable<Intent>(AccountManager.KEY_INTENT)!!
+        app.startActivity(signIn.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+    }, null)
 }
