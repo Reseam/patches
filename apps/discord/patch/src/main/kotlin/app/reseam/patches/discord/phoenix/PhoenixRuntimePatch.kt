@@ -30,7 +30,7 @@ val phoenixRuntime = patch {
         appEntry { PhoenixBridge.start(application) }
         hostCall.before {
             val frame = PhoenixBridge.invoke(thisObject, param(0))
-            whenNull(frame) { returnNull() }
+            whenNull(frame) { returnValue(PhoenixBridge.taken(param(0))) }
             param(0).assign(frame)
         }
         hostCall.after { returnValue(PhoenixBridge.reply(param(0), result)) }

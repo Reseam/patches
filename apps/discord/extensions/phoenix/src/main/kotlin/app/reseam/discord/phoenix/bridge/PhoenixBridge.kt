@@ -30,6 +30,9 @@ fun invoke(host: Any, frame: ByteArray): ByteArray? {
 }
 
 @Export
+fun taken(frame: ByteArray): ByteArray? = Host.taken(frame)
+
+@Export
 fun reply(frame: ByteArray, reply: ByteArray?): ByteArray? = Host.reply(frame, reply)
 
 @Export
