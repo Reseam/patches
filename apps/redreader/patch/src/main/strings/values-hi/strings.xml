@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="select_text">टेक्स्ट चुनें</string>
+    <string name="select_text_description">पोस्ट और कमेंट के टेक्स्ट को देर तक दबाकर उसका कोई हिस्सा चुनने देता है।</string>
+</resources>

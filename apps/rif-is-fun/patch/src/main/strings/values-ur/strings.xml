@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="show_comment_images">تبصروں میں تصاویر دکھائیں</string>
+    <string name="show_comment_images_description">تبصروں میں لنکس کی بجائے تصاویر اور Giphy کے GIFs دکھاتا ہے۔ GIFs Giphy سے لوڈ ہوتے ہیں، جو آپ کا IP پتہ دیکھتا ہے۔</string>
+</resources>

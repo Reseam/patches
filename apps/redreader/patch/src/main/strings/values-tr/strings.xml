@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="select_text">Metin seç</string>
+    <string name="select_text_description">Gönderi ve yorum metinlerine uzun basıp bir bölümünü seçmenizi sağlar.</string>
+</resources>

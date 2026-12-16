@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="select_text">Pilih teks</string>
+    <string name="select_text_description">Memungkinkan Anda menekan lama teks postingan dan komentar untuk memilih sebagian.</string>
+</resources>

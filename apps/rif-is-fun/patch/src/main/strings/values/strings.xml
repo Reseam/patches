@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="show_comment_images">Show images in comments</string>
+    <string name="show_comment_images_description">Shows images and Giphy GIFs in comments instead of their links. GIFs load from Giphy, which sees your IP address.</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="show_comment_images">Tampilkan gambar di komentar</string>
+    <string name="show_comment_images_description">Menampilkan gambar dan GIF Giphy di komentar sebagai ganti tautannya. GIF dimuat dari Giphy, yang dapat melihat alamat IP Anda.</string>
+</resources>

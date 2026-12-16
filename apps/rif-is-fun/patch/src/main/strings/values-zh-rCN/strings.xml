@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="show_comment_images">在评论中显示图片</string>
+    <string name="show_comment_images_description">在评论中直接显示图片和 Giphy 动图，而不是链接。动图从 Giphy 加载，Giphy 能看到你的 IP 地址。</string>
+</resources>

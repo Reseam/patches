@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="select_text">تحديد النص</string>
+    <string name="select_text_description">يتيح لك الضغط مطولًا على نص المنشورات والتعليقات لتحديد جزء منه.</string>
+</resources>

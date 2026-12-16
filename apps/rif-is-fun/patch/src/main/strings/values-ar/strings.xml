@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="show_comment_images">إظهار الصور في التعليقات</string>
+    <string name="show_comment_images_description">يُظهر الصور وملفات GIF من Giphy في التعليقات بدلًا من روابطها. تُحمَّل ملفات GIF من Giphy، الذي يرى عنوان IP الخاص بك.</string>
+</resources>

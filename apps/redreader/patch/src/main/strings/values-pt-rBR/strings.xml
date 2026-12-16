@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="select_text">Selecionar texto</string>
+    <string name="select_text_description">Permite tocar e segurar o texto de posts e comentários para selecionar uma parte.</string>
+</resources>

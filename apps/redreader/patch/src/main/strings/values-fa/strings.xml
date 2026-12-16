@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="select_text">انتخاب متن</string>
+    <string name="select_text_description">امکان می‌دهد با لمس طولانی متن پست‌ها و نظرها بخشی از آن را انتخاب کنید.</string>
+</resources>

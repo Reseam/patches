@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="select_text">Text auswählen</string>
+    <string name="select_text_description">Lässt dich Text in Beiträgen und Kommentaren lange drücken, um einen Teil davon auszuwählen.</string>
+</resources>

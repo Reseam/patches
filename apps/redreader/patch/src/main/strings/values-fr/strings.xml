@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="select_text">Sélectionner du texte</string>
+    <string name="select_text_description">Permet un appui long sur le texte des publications et des commentaires pour en sélectionner une partie.</string>
+</resources>

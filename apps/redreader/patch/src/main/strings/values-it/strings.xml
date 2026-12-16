@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="select_text">Seleziona testo</string>
+    <string name="select_text_description">Ti permette di tenere premuto il testo di post e commenti per selezionarne una parte.</string>
+</resources>

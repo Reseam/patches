@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="select_text">Chọn văn bản</string>
+    <string name="select_text_description">Cho phép nhấn giữ văn bản của bài viết và bình luận để chọn một phần.</string>
+</resources>

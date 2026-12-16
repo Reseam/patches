@@ -11,7 +11,9 @@ import app.reseam.patches.redditclient.spoofClientFor
 import app.reseam.patches.redditclient.useCurrentTokenEndpoint
 import app.reseam.redditclient.bindings.RedditClient
 
-val spoofClient = spoofClientFor(SYNC_FOR_REDDIT) {
+private val loginScreen = method("loginScreen") { strings("eu_cookie_v2=3;path=/", "CustomInterface") }
+
+val spoofClient = spoofClientFor(SYNC_FOR_REDDIT, loginScreen) {
     authorizeUrl.after { returnValue(RedditClient.authorizeUrl(result)) }
     redirectUri.replace { returnValue(RedditClient.redirectUri()) }
     basicAuthorization.replace { returnValue(RedditClient.basicAuthorization()) }

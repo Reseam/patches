@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="show_comment_images">نمایش تصویرها در نظرها</string>
+    <string name="show_comment_images_description">تصویرها و GIFهای Giphy را به‌جای پیوندشان در نظرها نشان می‌دهد. GIFها از Giphy بار می‌شوند که نشانی IP شما را می‌بیند.</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="select_text">Seleccionar texto</string>
+    <string name="select_text_description">Permite mantener pulsado el texto de publicaciones y comentarios para seleccionar una parte.</string>
+</resources>

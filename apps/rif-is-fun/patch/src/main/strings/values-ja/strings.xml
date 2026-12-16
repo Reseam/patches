@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="show_comment_images">コメントに画像を表示</string>
+    <string name="show_comment_images_description">コメント内の画像と Giphy の GIF を、リンクの代わりに表示します。GIF は Giphy から読み込まれ、Giphy にはあなたの IP アドレスが見えます。</string>
+</resources>

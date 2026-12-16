@@ -13,7 +13,9 @@ import app.reseam.patches.redditclient.replaceString
 import app.reseam.patches.redditclient.spoofClientFor
 import app.reseam.redditclient.bindings.RedditClient
 
-val spoofClient = spoofClientFor(BOOST_FOR_REDDIT) {
+private val loginScreen = klass("com.rubenmayayo.reddit.ui.activities.LoginActivity").method("onCreate")
+
+val spoofClient = spoofClientFor(BOOST_FOR_REDDIT, loginScreen) {
     clientId.replace { returnValue(RedditClient.clientId()) }
     clientSecret.alwaysReturn("")
     newUrl.before {

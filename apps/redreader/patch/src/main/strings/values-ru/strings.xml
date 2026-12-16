@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="select_text">Выделение текста</string>
+    <string name="select_text_description">Позволяет долгим нажатием выделить часть текста в публикациях и комментариях.</string>
+</resources>

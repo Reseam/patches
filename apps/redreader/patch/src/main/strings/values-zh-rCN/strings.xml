@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="select_text">选择文字</string>
+    <string name="select_text_description">长按帖子和评论的文字即可选择其中一部分。</string>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="select_text">Zaznaczanie tekstu</string>
+    <string name="select_text_description">Pozwala przytrzymać tekst postów i komentarzy, aby zaznaczyć jego część.</string>
+</resources>

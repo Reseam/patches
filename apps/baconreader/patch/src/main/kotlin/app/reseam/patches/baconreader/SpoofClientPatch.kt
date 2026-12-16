@@ -12,7 +12,9 @@ import app.reseam.patches.redditclient.spoofClientFor
 import app.reseam.patches.redditclient.useCurrentTokenEndpoint
 import app.reseam.redditclient.bindings.RedditClient
 
-val spoofClient = spoofClientFor(BACONREADER) {
+private val loginScreen = klass("com.onelouder.baconreader.OAuthActivity").method("onCreate")
+
+val spoofClient = spoofClientFor(BACONREADER, loginScreen) {
     authorizeUrl.after { returnValue(RedditClient.authorizeUrl(result)) }
     replaceString("http://baconreader.com/auth") { RedditClient.redirectUri() }
     // The token request signs in with BaconReader's client ID and secret; an installed app has no secret.

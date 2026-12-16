@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="show_comment_images">कमेंट में इमेज दिखाएँ</string>
+    <string name="show_comment_images_description">कमेंट में लिंक के बजाय इमेज और Giphy के GIF दिखाता है। GIF Giphy से लोड होते हैं, जिसे आपका IP पता दिखता है।</string>
+</resources>

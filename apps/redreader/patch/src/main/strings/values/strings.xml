@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="select_text">Select text</string>
+    <string name="select_text_description">Lets you long-press the text of posts and comments to select part of it.</string>
+</resources>

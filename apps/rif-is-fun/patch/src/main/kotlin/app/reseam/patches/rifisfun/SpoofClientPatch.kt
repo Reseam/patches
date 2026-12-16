@@ -6,6 +6,7 @@ package app.reseam.patches.rifisfun
 import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.before
+import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.point
 import app.reseam.patch.replace
@@ -15,7 +16,9 @@ import app.reseam.redditclient.bindings.RedditClient
 
 private const val RIF_REDIRECT_URI = "redditisfun://auth"
 
-val spoofClient = spoofClientFor(RIF_IS_FUN) {
+private val loginScreen = klass("com.andrewshu.android.reddit.login.oauth2.OAuth2Activity").method("onCreate")
+
+val spoofClient = spoofClientFor(RIF_IS_FUN, loginScreen) {
     authorizeUri.after { returnValue(RedditClient.authorizeUri(result)) }
     tokenAuthorization.captureArgumentAs("value", 2).before { capture("value").assign(RedditClient.basicAuthorization()) }
     replaceString(RIF_REDIRECT_URI) { RedditClient.redirectUri() }

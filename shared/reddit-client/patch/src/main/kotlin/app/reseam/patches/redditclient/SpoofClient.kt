@@ -5,6 +5,7 @@ package app.reseam.patches.redditclient
 
 import app.reseam.patch.CodeScope
 import app.reseam.patch.CompatiblePackage
+import app.reseam.patch.MethodTarget
 import app.reseam.patch.OptionPreset
 import app.reseam.patch.PatchRuntime
 import app.reseam.patch.ReseamPatch
@@ -20,7 +21,8 @@ private const val REDREADER_CLIENT_ID = "yH0aTnJEt6qUgGn835B4vg"
 private const val REDREADER_REDIRECT_URI = "redreader://rr_oauth_redir"
 private const val REDREADER_USER_AGENT = "org.quantumbadger.redreader/1.25.1"
 
-fun spoofClientFor(app: CompatiblePackage, hooks: PatchRuntime.() -> Unit): ReseamPatch =
+/** [loginScreen] loads Reddit's login page into its WebView. */
+fun spoofClientFor(app: CompatiblePackage, loginScreen: MethodTarget, hooks: PatchRuntime.() -> Unit): ReseamPatch =
     patch(RedditClientPatchStrings.spoofClient) {
         description(RedditClientPatchStrings.spoofClientDescription)
         compatibleWith(app)
@@ -53,6 +55,7 @@ fun spoofClientFor(app: CompatiblePackage, hooks: PatchRuntime.() -> Unit): Rese
             RedditClient.clientId.implement { returnValue(string(options[clientId])) }
             RedditClient.redirectUri.implement { returnValue(string(options[redirectUri])) }
             RedditClient.userAgent.implement { returnValue(string(options[userAgent])) }
+            logInThroughBrowser(loginScreen, options[redirectUri])
             hooks()
         }
     }

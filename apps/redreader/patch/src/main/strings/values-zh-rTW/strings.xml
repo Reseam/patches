@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="select_text">選取文字</string>
+    <string name="select_text_description">長按貼文和留言的文字，即可選取其中一部分。</string>
+</resources>

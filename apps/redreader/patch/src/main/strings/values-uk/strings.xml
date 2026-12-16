@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="select_text">Виділення тексту</string>
+    <string name="select_text_description">Дає змогу довгим натисканням виділити частину тексту в дописах і коментарях.</string>
+</resources>

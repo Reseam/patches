@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="select_text">เลือกข้อความ</string>
+    <string name="select_text_description">ให้คุณกดค้างที่ข้อความในโพสต์และความคิดเห็นเพื่อเลือกบางส่วน</string>
+</resources>
