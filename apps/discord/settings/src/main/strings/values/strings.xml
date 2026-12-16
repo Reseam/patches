@@ -2,6 +2,15 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="add_source_cards">Add source cards</string>
     <string name="add_source_cards_summary">Shows patch source links as cards with an Add to Reseam Manager button.</string>
+    <string name="app_lock">App lock</string>
+    <string name="app_lock_summary">Asks for your fingerprint, face or screen lock when you open Discord, and hides it in recent apps. Your phone needs a screen lock. Notifications and incoming calls still show.</string>
+    <string name="app_lock_delay">Lock after leaving</string>
+    <string name="app_lock_delay_none">Right away</string>
+    <string name="app_lock_delay_one_minute">After 1 minute</string>
+    <string name="app_lock_delay_five_minutes">After 5 minutes</string>
+    <string name="app_lock_delay_fifteen_minutes">After 15 minutes</string>
+    <string name="app_locked">Discord is locked</string>
+    <string name="app_unlock">Unlock</string>
     <string name="better_stream_quality">Better stream quality</string>
     <string name="better_stream_quality_summary">Streams your screen at the resolutions and frame rates of Nitro.</string>
     <string name="better_video_quality">Better video quality</string>

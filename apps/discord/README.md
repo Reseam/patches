@@ -18,6 +18,7 @@ Tested on Discord 347.12 Stable, Android 16. Other versions are untested.
 - Clean outgoing links leaves signed URLs unchanged.
 - Add source cards shows each `reseam.app/add` link as a card with the source and an add button, in place of the website preview. Messages that already have components keep them unchanged.
 - Search GIFs on Giphy uses the key giphy.com's own pages use, so Giphy can end it at any time. Discord's categories stay, with their Klipy images.
+- App lock covers Discord's activities from outside, so it has no code for either client.
 - Disable idle status leaves `afk` alone, which decides whether notifications reach the phone.
 - The Reseam settings row uses Discord's Advanced icon.
 - Extensions import Discord's modules by source path, as `discord:stores/UserStore.tsx`, and `react`, `react/jsx-runtime` and `react-native` by name. `core/Modules.kt` declares them. UI is built from Discord's own components, so it follows its theme.

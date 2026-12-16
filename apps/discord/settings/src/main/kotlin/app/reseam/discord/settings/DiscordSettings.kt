@@ -5,6 +5,7 @@ package app.reseam.discord.settings
 
 import app.reseam.patch.settings.Choice
 import app.reseam.patch.settings.SettingsGroup
+import app.reseam.patch.settings.TakesEffect
 import app.reseam.patch.settings.Vector
 import app.reseam.patch.settings.action
 import app.reseam.patch.settings.choice
@@ -17,6 +18,19 @@ object DiscordSettings : SettingsGroup(DiscordStrings) {
     val aiTranslatorKey by text(default = "", icon = Vector.lucide("key-round"), showValue = false)
     val aiTranslatorModel by text(default = "openrouter/auto", icon = Vector.lucide("brain"))
     val allowRegionBlockedVideo by toggle(default = false, icon = Vector.lucide("video"))
+    val appLock by toggle(default = false, icon = Vector.lucide("lock"), takesEffect = TakesEffect.IMMEDIATELY)
+    val appLockDelay by
+        choice(
+            default = "0",
+            choices = listOf(
+                Choice("0", DiscordStrings.appLockDelayNone),
+                Choice("60", DiscordStrings.appLockDelayOneMinute),
+                Choice("300", DiscordStrings.appLockDelayFiveMinutes),
+                Choice("900", DiscordStrings.appLockDelayFifteenMinutes),
+            ),
+            icon = Vector.lucide("timer"),
+            takesEffect = TakesEffect.IMMEDIATELY,
+        )
     val betterStreamQuality by toggle(default = true, icon = Vector.lucide("monitor-up"))
     val betterVideoQuality by toggle(default = false, icon = Vector.lucide("video"))
     val blockAnalytics by toggle(default = true, icon = Vector.lucide("eye-off"))

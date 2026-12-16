@@ -126,6 +126,8 @@
     <string name="premium_app_icons_description">Unlocks the Nitro app icons.</string>
     <string name="sticker_links">Sticker links</string>
     <string name="sticker_links_description">Sends locked stickers as image links.</string>
+    <string name="app_lock">App lock</string>
+    <string name="app_lock_description">Asks for your fingerprint, face or screen lock when you open Discord.</string>
     <string name="block_analytics">Block analytics</string>
     <string name="block_analytics_description">Stops Discord from logging what you do.</string>
     <string name="block_crash_reports">Block crash reports</string>
