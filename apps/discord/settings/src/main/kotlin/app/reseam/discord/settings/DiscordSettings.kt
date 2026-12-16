@@ -50,6 +50,7 @@ object DiscordSettings : SettingsGroup(DiscordStrings) {
     val disableMessageSwipes by toggle(default = false, icon = Vector.lucide("move-horizontal"))
     val draftPreview by toggle(default = true, icon = Vector.lucide("message-square"))
     val favoriteAnyMedia by toggle(default = true, icon = Vector.lucide("star"))
+    val forgetDeletedOnRestart by toggle(default = false, icon = Vector.lucide("timer-reset"))
     val freemoji by toggle(default = true, icon = Vector.lucide("face-slightly-smiling"))
     val fullSearchDates by toggle(default = true, icon = Vector.lucide("calendar-search"))
     val giphySearch by toggle(default = false, icon = Vector.lucide("image-play"))

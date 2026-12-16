@@ -101,6 +101,8 @@
     <string name="jump_to_first_message_summary">Adds a button that jumps to the first message of a chat.</string>
     <string name="keep_deleted_messages">Keep deleted messages</string>
     <string name="keep_deleted_messages_summary">Keeps loaded messages after they are deleted and marks them in red.</string>
+    <string name="forget_deleted_on_restart">Forget deleted messages on restart</string>
+    <string name="forget_deleted_on_restart_summary">Keeps deleted messages only until Discord closes, and never saves them on this phone.</string>
     <string name="local_edit_history">Local edit history</string>
     <string name="local_edit_history_summary">Shows up to three earlier versions of edited messages you saw.</string>
     <string name="local_read_state">Local read state</string>

@@ -8,6 +8,7 @@ import app.reseam.bundle.objects
 import app.reseam.bundle.readAtomically
 import app.reseam.bundle.strings
 import app.reseam.bundle.writeAtomically
+import app.reseam.discord.settings.DiscordSettings
 import java.io.File
 import java.util.concurrent.Executors
 import org.json.JSONArray
@@ -25,10 +26,12 @@ class MessageArchive private constructor(private val file: File) {
     private val edits = LinkedHashMap<String, List<String>>()
     private val writer = Executors.newSingleThreadExecutor()
 
+    private val savesKept get() = !DiscordSettings.forgetDeletedOnRestart.value
+
     init {
         file.readAtomically().takeIf(String::isNotEmpty)?.let(::JSONObject)?.let { saved ->
-            saved.getJSONArray("kept").objects().forEach { kept[it.getString("id")] = it }
             saved.getJSONObject("edits").let { all -> all.keys().forEach { edits[it] = all.getJSONArray(it).strings() } }
+            if (savesKept) saved.getJSONArray("kept").objects().forEach { kept[it.getString("id")] = it } else save()
         }
     }
 
@@ -77,7 +80,7 @@ class MessageArchive private constructor(private val file: File) {
     }
 
     private fun save() {
-        val text = snapshot().toString()
+        val text = snapshot().apply { if (!savesKept) put("kept", JSONArray()) }.toString()
         writer.execute { file.writeAtomically(text) }
     }
 

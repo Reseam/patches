@@ -9,6 +9,7 @@ import app.reseam.discord.settings.DiscordSettings
 import app.reseam.discord.settings.DiscordStrings
 import app.reseam.patch.function
 import app.reseam.patch.patch
+import app.reseam.patch.settings.enabledWhile
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.discord.DiscordPatchStrings
@@ -21,9 +22,10 @@ val keepDeletedMessages = patch(DiscordPatchStrings.keepDeletedMessages) {
     description(DiscordPatchStrings.keepDeletedMessagesDescription)
     compatibleWith(DISCORD)
     dependsOn(messageHistory, phoenixRuntime)
-    settings(discordSettings, section(DiscordStrings.sectionChat, DiscordSettings.keepDeletedMessages))
+    settings(discordSettings, section(DiscordStrings.sectionChat, DiscordSettings.keepDeletedMessages, DiscordSettings.forgetDeletedOnRestart))
 
     execute {
+        enabledWhile(DiscordSettings.forgetDeletedOnRestart, DiscordSettings.keepDeletedMessages)
         gate(DiscordSettings.keepDeletedMessages) {
             phoenix(Chat.keepDeletedMessages)
             handleMessageDelete.before {
