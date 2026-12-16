@@ -5,6 +5,7 @@ package app.reseam.patches.universal
 
 import app.reseam.patch.BytecodeScope
 import app.reseam.patch.patch
+import app.reseam.patches.bundle.redirectInstanceCalls
 import app.reseam.universal.network.bindings.Offline
 
 private const val INTERNET = "android.permission.INTERNET"
@@ -36,16 +37,9 @@ val removeInternetAccess = patch(UniversalPatchStrings.removeInternetAccess) {
 }
 
 private fun BytecodeScope.redirectLookups(): Int =
-    redirectCalls("java.net.InetAddress", "getAllByName", Offline.getAllByName) +
-        redirectCalls("java.net.InetAddress", "getByName", Offline.getByName) +
-        CONNECTIONS.sumOf {
-            redirectOn(
-                it,
-                "connect" to Offline.connect,
-                "getInputStream" to Offline.getInputStream,
-                "getOutputStream" to Offline.getOutputStream,
-            )
-        } +
-        HTTP_CONNECTIONS.sumOf {
-            redirectOn(it, "getResponseCode" to Offline.getResponseCode, "getResponseMessage" to Offline.getResponseMessage)
-        }
+    with(Offline) {
+        redirectCalls("java.net.InetAddress", "getAllByName", getAllByName) +
+            redirectCalls("java.net.InetAddress", "getByName", getByName) +
+            CONNECTIONS.sumOf { redirectInstanceCalls(it, connect, getInputStream, getOutputStream) } +
+            HTTP_CONNECTIONS.sumOf { redirectInstanceCalls(it, getResponseCode, getResponseMessage) }
+    }
