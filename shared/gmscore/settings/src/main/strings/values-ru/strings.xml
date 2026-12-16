@@ -22,13 +22,18 @@
     <string name="sign_in_setup_message"><xliff:g id="app">%1$s</xliff:g> сначала нужно установить Reseam Keyring.\n\n• Пропатченные приложения никогда не видят ваш пароль\n• Данные для входа в Google остаются на этом телефоне\n• Каждое приложение получает только нужный ему доступ\n\nЭто нужно сделать только один раз. Android попросит разрешить установку.</string>
     <string name="sign_in_setup_learn_more">Подробнее</string>
     <string name="sign_in_setup_continue">Продолжить</string>
+    <string name="sign_in_setup_installing">Установка Reseam Keyring</string>
     <string name="sign_in_setup_failed">Не удалось установить Reseam Keyring. Повторите попытку.</string>
     <string name="sign_in_setup_name_taken">Установлен поддельный Reseam Keyring. Сначала удалите его.</string>
+    <string name="keyring_update_title">Обновить Reseam Keyring</string>
+    <string name="keyring_update_message">В этом приложении есть более новая версия. Вы останетесь в своих аккаунтах.</string>
+    <string name="keyring_update_action">Обновить</string>
     <string name="keyring_blocked_title">Reseam Keyring заблокирован</string>
     <string name="keyring_blocked_message">Телефон блокирует приложение, через которое вы входите в Google.\n\n1. Нажмите «Открыть настройки»\n2. Включите «Автозапуск» или фоновую активность для Reseam Keyring\n3. Вернитесь сюда</string>
     <string name="keyring_blocked_open_settings">Открыть настройки</string>
     <string name="sign_in_again_title">Войдите в Google ещё раз</string>
-    <string name="sign_in_again_message">Вход в Google теперь выполняется через Reseam Keyring: данные для входа не попадают в пропатченные приложения.\n\nПока вы не войдёте снова, будут работать только загрузки. Чтобы сохранить их, используйте тот же аккаунт.</string>
+    <string name="sign_in_again_message">Вход в Google теперь выполняется через Reseam Keyring: данные для входа не попадают в пропатченные приложения. Android может предложить установить его.\n\nПока вы не войдёте снова, будут работать только загрузки. Чтобы сохранить их, используйте тот же аккаунт.</string>
+    <string name="signed_out">Вы не вошли в аккаунт. Работают только загрузки.</string>
     <string name="sign_in_again_later">Не сейчас</string>
     <string name="sign_in_again_sign_in">Войти</string>
     <string name="gmscore_no_screen_handler">Нет приложения, которое может открыть этот экран</string>

@@ -22,13 +22,18 @@
     <string name="sign_in_setup_message"><xliff:g id="app">%1$s</xliff:g> को पहले Reseam Keyring इंस्टॉल करना होगा।\n\n• पैच किए गए ऐप्लिकेशन आपका पासवर्ड कभी नहीं देखते\n• आपका Google लॉगिन इसी फ़ोन पर रहता है\n• हर ऐप को सिर्फ़ ज़रूरी ऐक्सेस मिलता है\n\nयह सिर्फ़ एक बार करना होता है। Android आपसे इंस्टॉल करने की अनुमति मांगेगा।</string>
     <string name="sign_in_setup_learn_more">और जानें</string>
     <string name="sign_in_setup_continue">जारी रखें</string>
+    <string name="sign_in_setup_installing">Reseam Keyring इंस्टॉल हो रहा है</string>
     <string name="sign_in_setup_failed">Reseam Keyring इंस्टॉल नहीं हो सका। फिर से कोशिश करें।</string>
     <string name="sign_in_setup_name_taken">नकली Reseam Keyring इंस्टॉल है। पहले उसे अनइंस्टॉल करें।</string>
+    <string name="keyring_update_title">Reseam Keyring अपडेट करें</string>
+    <string name="keyring_update_message">इस ऐप्लिकेशन के साथ नया वर्शन आया है। आपके खाते साइन इन रहेंगे।</string>
+    <string name="keyring_update_action">अपडेट करें</string>
     <string name="keyring_blocked_title">Reseam Keyring ब्लॉक है</string>
     <string name="keyring_blocked_message">आपका फ़ोन उस ऐप को ब्लॉक कर रहा है जो आपको Google में साइन इन कराता है।\n\n1. सेटिंग खोलें पर टैप करें\n2. Reseam Keyring के लिए ऑटोस्टार्ट या बैकग्राउंड गतिविधि चालू करें\n3. यहाँ वापस आएँ</string>
     <string name="keyring_blocked_open_settings">सेटिंग खोलें</string>
     <string name="sign_in_again_title">Google में फिर से साइन इन करें</string>
-    <string name="sign_in_again_message">Google साइन इन अब Reseam Keyring में चला गया है, जो आपके लॉगिन को पैच किए गए ऐप्लिकेशन से दूर रखता है।\n\nफिर से साइन इन करने तक सिर्फ़ आपके डाउनलोड काम करेंगे। उन्हें बनाए रखने के लिए वही खाता इस्तेमाल करें।</string>
+    <string name="sign_in_again_message">Google साइन इन अब Reseam Keyring में चला गया है, जो आपके लॉगिन को पैच किए गए ऐप्लिकेशन से दूर रखता है। Android आपसे इसे इंस्टॉल करने के लिए कह सकता है।\n\nफिर से साइन इन करने तक सिर्फ़ आपके डाउनलोड काम करेंगे। उन्हें बनाए रखने के लिए वही खाता इस्तेमाल करें।</string>
+    <string name="signed_out">आप साइन आउट हैं। सिर्फ़ डाउनलोड काम करेंगे।</string>
     <string name="sign_in_again_later">अभी नहीं</string>
     <string name="sign_in_again_sign_in">साइन इन करें</string>
     <string name="gmscore_no_screen_handler">यह स्क्रीन खोलने के लिए कोई ऐप उपलब्ध नहीं है</string>

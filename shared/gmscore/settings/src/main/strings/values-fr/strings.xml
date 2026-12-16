@@ -22,13 +22,18 @@
     <string name="sign_in_setup_message"><xliff:g id="app">%1$s</xliff:g> doit d’abord installer Reseam Keyring.\n\n• Vos applications patchées ne voient jamais votre mot de passe\n• Votre connexion Google reste sur ce téléphone\n• Chaque application ne reçoit que l’accès dont elle a besoin\n\nVous ne le faites qu’une fois. Android vous demandera d’autoriser l’installation.</string>
     <string name="sign_in_setup_learn_more">En savoir plus</string>
     <string name="sign_in_setup_continue">Continuer</string>
+    <string name="sign_in_setup_installing">Installation de Reseam Keyring</string>
     <string name="sign_in_setup_failed">Impossible d’installer Reseam Keyring. Réessayez.</string>
     <string name="sign_in_setup_name_taken">Un faux Reseam Keyring est installé. Désinstallez-le d’abord.</string>
+    <string name="keyring_update_title">Mettre à jour Reseam Keyring</string>
+    <string name="keyring_update_message">Cette application contient une version plus récente. Vos comptes restent connectés.</string>
+    <string name="keyring_update_action">Mettre à jour</string>
     <string name="keyring_blocked_title">Reseam Keyring est bloqué</string>
     <string name="keyring_blocked_message">Votre téléphone bloque l’application qui vous connecte à Google.\n\n1. Appuyez sur Ouvrir les paramètres\n2. Activez Démarrage automatique ou l’activité en arrière-plan pour Reseam Keyring\n3. Revenez ici</string>
     <string name="keyring_blocked_open_settings">Ouvrir les paramètres</string>
     <string name="sign_in_again_title">Reconnectez-vous à Google</string>
-    <string name="sign_in_again_message">La connexion à Google passe désormais par Reseam Keyring, qui garde vos identifiants hors de vos applications patchées.\n\nTant que vous n’êtes pas reconnecté, seuls vos téléchargements fonctionnent. Utilisez le même compte pour les conserver.</string>
+    <string name="sign_in_again_message">La connexion à Google passe désormais par Reseam Keyring, qui garde vos identifiants hors de vos applications patchées. Android peut vous demander de l’installer.\n\nTant que vous n’êtes pas reconnecté, seuls vos téléchargements fonctionnent. Utilisez le même compte pour les conserver.</string>
+    <string name="signed_out">Vous êtes déconnecté. Seuls les téléchargements fonctionnent.</string>
     <string name="sign_in_again_later">Pas maintenant</string>
     <string name="sign_in_again_sign_in">Se connecter</string>
     <string name="gmscore_no_screen_handler">Aucune application ne peut ouvrir cet écran</string>

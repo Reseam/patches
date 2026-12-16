@@ -22,13 +22,18 @@
     <string name="sign_in_setup_message">まず、<xliff:g id="app">%1$s</xliff:g> が Reseam Keyring をインストールする必要があります。\n\n• パッチを適用したアプリにパスワードが知られることはありません\n• Google のログイン情報はこのスマートフォンに保存されます\n• 各アプリには必要なアクセス権だけが渡されます\n\nこの設定は 1 回だけです。Android がインストールの許可を求めます。</string>
     <string name="sign_in_setup_learn_more">詳細</string>
     <string name="sign_in_setup_continue">続行</string>
+    <string name="sign_in_setup_installing">Reseam Keyring をインストールしています</string>
     <string name="sign_in_setup_failed">Reseam Keyring をインストールできませんでした。もう一度お試しください。</string>
     <string name="sign_in_setup_name_taken">偽の Reseam Keyring が入っています。先にアンインストールしてください。</string>
+    <string name="keyring_update_title">Reseam Keyring を更新</string>
+    <string name="keyring_update_message">このアプリには新しいバージョンが含まれています。アカウントはログインしたままです。</string>
+    <string name="keyring_update_action">アップデート</string>
     <string name="keyring_blocked_title">Reseam Keyring がブロックされています</string>
     <string name="keyring_blocked_message">Google にログインするためのアプリを、スマートフォンがブロックしています。\n\n1. ［設定を開く］をタップ\n2. Reseam Keyring の［自動起動］またはバックグラウンド アクティビティをオンにする\n3. ここに戻る</string>
     <string name="keyring_blocked_open_settings">設定を開く</string>
     <string name="sign_in_again_title">Google にもう一度ログインしてください</string>
-    <string name="sign_in_again_message">Google へのログインは Reseam Keyring に移行しました。ログイン情報がパッチを適用したアプリに渡ることはありません。\n\nもう一度ログインするまでは、ダウンロードしたものだけを利用できます。残しておくには同じアカウントを使ってください。</string>
+    <string name="sign_in_again_message">Google へのログインは Reseam Keyring に移行しました。ログイン情報がパッチを適用したアプリに渡ることはありません。Android からインストールを求められることがあります。\n\nもう一度ログインするまでは、ダウンロードしたものだけを利用できます。残しておくには同じアカウントを使ってください。</string>
+    <string name="signed_out">ログアウトしています。利用できるのはダウンロードしたものだけです。</string>
     <string name="sign_in_again_later">後で</string>
     <string name="sign_in_again_sign_in">ログイン</string>
     <string name="gmscore_no_screen_handler">この画面を開けるアプリがありません</string>

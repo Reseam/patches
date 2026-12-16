@@ -22,13 +22,18 @@
     <string name="sign_in_setup_message">يحتاج <xliff:g id="app">%1$s</xliff:g> إلى تثبيت Reseam Keyring أولًا.\n\n• لا ترى تطبيقاتك المعدَّلة كلمة مرورك أبدًا\n• تبقى بيانات تسجيل دخولك إلى Google على هذا الهاتف\n• لا يحصل كل تطبيق إلا على الوصول الذي يحتاج إليه\n\nتفعل ذلك مرة واحدة فقط. سيطلب منك Android السماح بالتثبيت.</string>
     <string name="sign_in_setup_learn_more">مزيد من المعلومات</string>
     <string name="sign_in_setup_continue">متابعة</string>
+    <string name="sign_in_setup_installing">جارٍ تثبيت Reseam Keyring</string>
     <string name="sign_in_setup_failed">تعذّر تثبيت Reseam Keyring. أعد المحاولة.</string>
     <string name="sign_in_setup_name_taken">توجد نسخة مزيّفة من Reseam Keyring. ألغِ تثبيتها أولًا.</string>
+    <string name="keyring_update_title">تحديث Reseam Keyring</string>
+    <string name="keyring_update_message">يأتي هذا التطبيق بإصدار أحدث. ستبقى حساباتك مسجّلة الدخول.</string>
+    <string name="keyring_update_action">تحديث</string>
     <string name="keyring_blocked_title">Reseam Keyring محظور</string>
     <string name="keyring_blocked_message">يحظر هاتفك التطبيق الذي يسجّل دخولك إلى Google.\n\n١. اضغط على \"فتح الإعدادات\"\n٢. فعِّل التشغيل التلقائي أو النشاط في الخلفية لتطبيق Reseam Keyring\n٣. عُد إلى هنا</string>
     <string name="keyring_blocked_open_settings">فتح الإعدادات</string>
     <string name="sign_in_again_title">سجّل الدخول إلى Google مجددًا</string>
-    <string name="sign_in_again_message">انتقل تسجيل الدخول إلى Google إلى Reseam Keyring، الذي يُبقي بيانات دخولك بعيدة عن تطبيقاتك المعدَّلة.\n\nإلى أن تسجّل الدخول مجددًا، لن تعمل سوى تنزيلاتك. استخدم الحساب نفسه للاحتفاظ بها.</string>
+    <string name="sign_in_again_message">انتقل تسجيل الدخول إلى Google إلى Reseam Keyring، الذي يُبقي بيانات دخولك بعيدة عن تطبيقاتك المعدَّلة. قد يطلب منك Android تثبيته.\n\nإلى أن تسجّل الدخول مجددًا، لن تعمل سوى تنزيلاتك. استخدم الحساب نفسه للاحتفاظ بها.</string>
+    <string name="signed_out">سجّلت الخروج. لن تعمل سوى التنزيلات.</string>
     <string name="sign_in_again_later">ليس الآن</string>
     <string name="sign_in_again_sign_in">تسجيل الدخول</string>
     <string name="gmscore_no_screen_handler">لا يتوفر تطبيق لفتح هذه الشاشة</string>

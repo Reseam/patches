@@ -22,13 +22,18 @@
     <string name="sign_in_setup_message"><xliff:g id="app">%1$s</xliff:g> ต้องติดตั้ง Reseam Keyring ก่อน\n\n• แอปที่แพตช์แล้วจะไม่เห็นรหัสผ่านของคุณ\n• ข้อมูลการลงชื่อเข้าใช้ Google ของคุณจะอยู่ในโทรศัพท์เครื่องนี้\n• แต่ละแอปจะได้รับสิทธิ์เข้าถึงเท่าที่จำเป็นเท่านั้น\n\nคุณทำขั้นตอนนี้เพียงครั้งเดียว Android จะขอให้คุณอนุญาตการติดตั้ง</string>
     <string name="sign_in_setup_learn_more">ดูข้อมูลเพิ่มเติม</string>
     <string name="sign_in_setup_continue">ต่อไป</string>
+    <string name="sign_in_setup_installing">กำลังติดตั้ง Reseam Keyring</string>
     <string name="sign_in_setup_failed">ติดตั้ง Reseam Keyring ไม่สำเร็จ ลองอีกครั้ง</string>
     <string name="sign_in_setup_name_taken">มี Reseam Keyring ปลอมติดตั้งอยู่ ถอนการติดตั้งก่อน</string>
+    <string name="keyring_update_title">อัปเดต Reseam Keyring</string>
+    <string name="keyring_update_message">แอปนี้มาพร้อมเวอร์ชันที่ใหม่กว่า บัญชีของคุณจะยังลงชื่อเข้าใช้อยู่</string>
+    <string name="keyring_update_action">อัปเดต</string>
     <string name="keyring_blocked_title">Reseam Keyring ถูกบล็อก</string>
     <string name="keyring_blocked_message">โทรศัพท์ของคุณบล็อกแอปที่ใช้ลงชื่อเข้าใช้ Google\n\n1. แตะเปิดการตั้งค่า\n2. เปิดการเริ่มอัตโนมัติหรือกิจกรรมในเบื้องหลังสำหรับ Reseam Keyring\n3. กลับมาที่นี่</string>
     <string name="keyring_blocked_open_settings">เปิดการตั้งค่า</string>
     <string name="sign_in_again_title">ลงชื่อเข้าใช้ Google อีกครั้ง</string>
-    <string name="sign_in_again_message">การลงชื่อเข้าใช้ Google ย้ายไปอยู่ที่ Reseam Keyring แล้ว ซึ่งเก็บข้อมูลการลงชื่อเข้าใช้ของคุณไว้นอกแอปที่แพตช์แล้ว\n\nจนกว่าคุณจะลงชื่อเข้าใช้อีกครั้ง จะใช้ได้เฉพาะรายการที่ดาวน์โหลดไว้ ใช้บัญชีเดิมเพื่อเก็บรายการเหล่านั้นไว้</string>
+    <string name="sign_in_again_message">การลงชื่อเข้าใช้ Google ย้ายไปอยู่ที่ Reseam Keyring แล้ว ซึ่งเก็บข้อมูลการลงชื่อเข้าใช้ของคุณไว้นอกแอปที่แพตช์แล้ว Android อาจขอให้คุณติดตั้งแอปนี้\n\nจนกว่าคุณจะลงชื่อเข้าใช้อีกครั้ง จะใช้ได้เฉพาะรายการที่ดาวน์โหลดไว้ ใช้บัญชีเดิมเพื่อเก็บรายการเหล่านั้นไว้</string>
+    <string name="signed_out">คุณออกจากระบบอยู่ ใช้ได้เฉพาะรายการที่ดาวน์โหลดไว้</string>
     <string name="sign_in_again_later">ไว้ทีหลัง</string>
     <string name="sign_in_again_sign_in">ลงชื่อเข้าใช้</string>
     <string name="gmscore_no_screen_handler">ไม่มีแอปที่เปิดหน้าจอนี้ได้</string>
