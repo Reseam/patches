@@ -34,6 +34,7 @@ object DiscordSettings : SettingsGroup(DiscordStrings) {
     val favoriteAnyMedia by toggle(default = true, icon = Vector.lucide("star"))
     val freemoji by toggle(default = true, icon = Vector.lucide("face-slightly-smiling"))
     val fullSearchDates by toggle(default = true, icon = Vector.lucide("calendar-search"))
+    val giphySearch by toggle(default = false, icon = Vector.lucide("image-play"))
     val hideActivityInvites by toggle(default = false, icon = Vector.lucide("gamepad-2"))
     val hideBlockedMessages by toggle(default = false, icon = Vector.lucide("ban"))
     val hideContactSyncPrompt by toggle(default = true, icon = Vector.lucide("contact"))

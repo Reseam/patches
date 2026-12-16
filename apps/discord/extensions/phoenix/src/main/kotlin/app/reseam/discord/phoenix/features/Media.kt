@@ -31,6 +31,9 @@ private val ANIMATED_EMOJI = Regex("<a:(\\w+):(\\d+)>")
 fun favoriteAnyMedia(gate: Gate) = gate { FavoriteMedia }
 
 @Export
+fun giphySearch(gate: Gate) = gate { GiphySearch }
+
+@Export
 fun staticChatEmoji(gate: Gate) = gate {
     Messages.edit { it.content = ANIMATED_EMOJI.replace(it.content, "<:$1:$2>") }
 }

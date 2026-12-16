@@ -96,6 +96,8 @@
     <string name="chat_animation_switch_description">Makes the GIF autoplay switch also stop emoji animations in chat.</string>
     <string name="disable_call_idle">Disable call idle</string>
     <string name="disable_call_idle_description">Keeps you in empty DM calls after 3 minutes.</string>
+    <string name="giphy_search">Search GIFs on Giphy</string>
+    <string name="giphy_search_description">Replaces Klipy with Giphy in the GIF picker, which sends your searches to Giphy.</string>
     <string name="phone_mic_with_bluetooth">Phone mic with Bluetooth</string>
     <string name="phone_mic_with_bluetooth_description">In calls, keeps sound on Bluetooth headphones at full quality and records with the phone\'s microphone.</string>
     <string name="quiet_super_reactions">Quiet Super Reactions</string>

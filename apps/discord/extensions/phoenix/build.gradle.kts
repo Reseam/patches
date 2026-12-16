@@ -3,6 +3,7 @@
 
 dependencies {
     compileOnly(project(":shared:bundle"))
+    compileOnly(project(":apps:discord:extensions:giphy-native"))
     compileOnly(project(":apps:discord:extensions:message-history-native"))
     compileOnly(project(":apps:discord:extensions:reviews-native"))
     compileOnly(project(":apps:discord:extensions:translate-native"))
