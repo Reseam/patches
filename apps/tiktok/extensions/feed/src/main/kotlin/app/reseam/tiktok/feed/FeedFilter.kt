@@ -16,12 +16,17 @@ import com.ss.android.ugc.aweme.friendstab.api.FriendsFeedResponse
 import com.ss.android.ugc.aweme.search.pages.result.topsearch.core.model.SearchMixFeedList
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.TimeUnit
+import org.json.JSONObject
 
 // Aweme types, as TikTok's own isLive, isPhotoMode, isImage and isCard compare them.
 private const val TYPE_LIVE = 101
 private const val TYPE_PHOTO_MODE = 150
 private const val TYPE_IMAGE = 2
 private val TYPE_CARDS = setOf(104, 105)
+
+// Anchor types TikTok's AnchorBizUtils treats as shop anchors. The protobuf feed leaves
+// productsCount at 0, so shop posts there carry only these anchors or is_ec_video.
+private val SHOP_ANCHOR_TYPES = setOf(6, 33, 35)
 
 private val hashtag = Regex("#([\\p{L}\\p{N}_]+)")
 private val separators = Regex("[\\s,]+")
@@ -30,7 +35,12 @@ private enum class Rule(val matches: (Aweme) -> Boolean) {
     ADS({ it.isAd || it.isSoftAd }),
     LIVE({ it.awemeType == TYPE_LIVE }),
     PHOTOS({ it.awemeType == TYPE_PHOTO_MODE || it.awemeType == TYPE_IMAGE }),
-    SHOP({ it.productsCount > 0 || it.isLiveHasProduct }),
+    SHOP({ aweme ->
+        aweme.productsCount > 0 ||
+            aweme.isLiveHasProduct ||
+            aweme.anchors?.any { it?.type in SHOP_ANCHOR_TYPES } == true ||
+            isShopVideo(aweme.anchorsExtras)
+    }),
     AI_GENERATED({ aweme ->
         aweme.aigcInfo?.let { it.createByAI || it.aigcLabelType != 0 } == true
     }),
@@ -125,6 +135,12 @@ private fun isHidden(aweme: Aweme?): Boolean {
     if (aweme == null) return false
     return rules.any { (rule, toggle) -> toggle.value && rule.matches(aweme) } ||
         limits.any { (limit, text) -> text.value.isNotBlank() && limit.matches(aweme, text.value) }
+}
+
+/** TikTok's own is_ec_video flag, kept in the post's anchor extras JSON. */
+private fun isShopVideo(anchorsExtras: String?): Boolean {
+    if (anchorsExtras.isNullOrBlank()) return false
+    return runCatching { JSONObject(anchorsExtras).optInt("is_ec_video") == 1 }.getOrDefault(false)
 }
 
 private fun lines(value: String) = value.lines().map { it.trim() }.filter { it.isNotEmpty() }
