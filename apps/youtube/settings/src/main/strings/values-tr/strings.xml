@@ -519,6 +519,8 @@
     <string name="change_header_logo">Üst logo</string>
     <string name="copy_video_url">Bağlantıyı kopyala düğmesi</string>
     <string name="copy_video_url_timestamp">Bağlantıyı zamanla kopyala düğmesi</string>
+    <string name="transcript">Transkript düğmesi</string>
+    <string name="transcript_summary">Videonun altyazılarını kopyalar veya metin dosyası olarak kaydeder.</string>
     <string name="external_downloader">Harici indirici düğmesi</string>
     <string name="external_downloader_summary">Videoyu bir indirici uygulamaya gönderen bir oynatıcı düğmesi ekler.</string>
     <string name="external_downloader_action_button">İndir için harici indiriciyi kullan</string>
@@ -692,6 +694,14 @@
     <string name="copy_video_url_clipboard_label">YouTube bağlantısı</string>
     <string name="copy_video_url_copied_with_timestamp">Zamanlı bağlantı kopyalandı</string>
     <string name="copy_video_url_copied">Bağlantı kopyalandı</string>
+    <string name="transcript_title">Transkript</string>
+    <string name="transcript_copy">Kopyala</string>
+    <string name="transcript_copy_with_times">Zamanlarla kopyala</string>
+    <string name="transcript_save">Metin dosyası olarak kaydet</string>
+    <string name="transcript_copied">Transkript kopyalandı</string>
+    <string name="transcript_saved">İndirilenler’e kaydedildi: <xliff:g id="file_name">%1$s</xliff:g></string>
+    <string name="transcript_unavailable">Bu videoda altyazı yok</string>
+    <string name="transcript_failed">Transkript alınamadı</string>
     <string name="external_downloader_unavailable">İndirici kullanılamıyor: <xliff:g id="package_name">%1$s</xliff:g></string>
     <string name="external_downloader_not_installed_title">Uygulama yüklü değil</string>
     <string name="external_downloader_not_installed_message"><xliff:g id="app_name">%1$s</xliff:g> yüklü değil.</string>

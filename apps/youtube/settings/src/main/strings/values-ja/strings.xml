@@ -519,6 +519,8 @@
     <string name="change_header_logo">ヘッダーのロゴ</string>
     <string name="copy_video_url">リンクをコピーするボタン</string>
     <string name="copy_video_url_timestamp">再生位置付きのリンクをコピーするボタン</string>
+    <string name="transcript">文字起こしボタン</string>
+    <string name="transcript_summary">動画の字幕をコピーするか、テキストファイルとして保存します。</string>
     <string name="external_downloader">外部ダウンローダーのボタン</string>
     <string name="external_downloader_summary">動画をダウンローダーアプリに送るボタンをプレーヤーに追加します。</string>
     <string name="external_downloader_action_button">「オフラインに一時保存」で外部ダウンローダーを使う</string>
@@ -692,6 +694,14 @@
     <string name="copy_video_url_clipboard_label">YouTube リンク</string>
     <string name="copy_video_url_copied_with_timestamp">再生位置付きのリンクをコピーしました</string>
     <string name="copy_video_url_copied">リンクをコピーしました</string>
+    <string name="transcript_title">文字起こし</string>
+    <string name="transcript_copy">コピー</string>
+    <string name="transcript_copy_with_times">時間付きでコピー</string>
+    <string name="transcript_save">テキストファイルとして保存</string>
+    <string name="transcript_copied">文字起こしをコピーしました</string>
+    <string name="transcript_saved">ダウンロードに保存しました: <xliff:g id="file_name">%1$s</xliff:g></string>
+    <string name="transcript_unavailable">この動画には字幕がありません</string>
+    <string name="transcript_failed">文字起こしを取得できませんでした</string>
     <string name="external_downloader_unavailable">ダウンローダーを利用できません: <xliff:g id="package_name">%1$s</xliff:g></string>
     <string name="external_downloader_not_installed_title">アプリがインストールされていません</string>
     <string name="external_downloader_not_installed_message"><xliff:g id="app_name">%1$s</xliff:g> はインストールされていません。</string>

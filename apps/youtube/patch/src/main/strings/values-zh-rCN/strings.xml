@@ -20,6 +20,8 @@
     <string name="add_more_double_tap_to_seek_length_options_description">为双击跳转时长设置添加更长的选项。</string>
     <string name="copy_video_url">复制视频链接</string>
     <string name="copy_video_url_description">添加复制视频链接的播放器按钮，可选择是否包含当前时间点。</string>
+    <string name="copy_transcript">复制文字稿</string>
+    <string name="copy_transcript_description">添加播放器按钮，可复制视频字幕或将其保存为文本文件。</string>
     <string name="disable_double_tap_actions">停用双击跳转章节</string>
     <string name="disable_double_tap_actions_description">双击播放器时快进或快退，而不是跳到下一章节。</string>
     <string name="disable_haptic_feedback">停用触感反馈</string>

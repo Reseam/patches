@@ -20,6 +20,8 @@
     <string name="add_more_double_tap_to_seek_length_options_description">Fügt der Einstellung für die Sprunglänge beim Doppeltippen längere Werte hinzu.</string>
     <string name="copy_video_url">Videolink kopieren</string>
     <string name="copy_video_url_description">Fügt Player-Schaltflächen hinzu, die den Link des Videos kopieren, mit oder ohne aktuelle Zeit.</string>
+    <string name="copy_transcript">Transkript kopieren</string>
+    <string name="copy_transcript_description">Fügt eine Player-Schaltfläche hinzu, die die Untertitel des Videos kopiert oder als Textdatei speichert.</string>
     <string name="disable_double_tap_actions">Kapitelsprünge beim Doppeltippen deaktivieren</string>
     <string name="disable_double_tap_actions_description">Doppeltippen auf den Player spult, statt zum nächsten Kapitel zu springen.</string>
     <string name="disable_haptic_feedback">Haptisches Feedback deaktivieren</string>

@@ -20,6 +20,8 @@
     <string name="add_more_double_tap_to_seek_length_options_description">ダブルタップでシークする時間の設定に、より長い選択肢を追加します。</string>
     <string name="copy_video_url">動画のリンクをコピー</string>
     <string name="copy_video_url_description">動画のリンクを、現在の再生位置付きまたはなしでコピーするボタンをプレーヤーに追加します。</string>
+    <string name="copy_transcript">文字起こしをコピー</string>
+    <string name="copy_transcript_description">動画の字幕をコピーまたはテキストファイルとして保存するボタンをプレーヤーに追加します。</string>
     <string name="disable_double_tap_actions">ダブルタップのチャプター移動を無効にする</string>
     <string name="disable_double_tap_actions_description">プレーヤーをダブルタップすると、次のチャプターへ移動せずにシークします。</string>
     <string name="disable_haptic_feedback">触覚フィードバックを無効にする</string>

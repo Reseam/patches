@@ -519,6 +519,8 @@
     <string name="change_header_logo">Biểu trưng đầu trang</string>
     <string name="copy_video_url">Nút sao chép đường liên kết</string>
     <string name="copy_video_url_timestamp">Nút sao chép đường liên kết kèm thời gian</string>
+    <string name="transcript">Nút bản chép lời</string>
+    <string name="transcript_summary">Sao chép phụ đề của video hoặc lưu thành tệp văn bản.</string>
     <string name="external_downloader">Nút trình tải xuống bên ngoài</string>
     <string name="external_downloader_summary">Thêm nút trên trình phát để gửi video đến ứng dụng tải xuống.</string>
     <string name="external_downloader_action_button">Dùng trình tải xuống bên ngoài cho Tải xuống</string>
@@ -692,6 +694,14 @@
     <string name="copy_video_url_clipboard_label">Đường liên kết YouTube</string>
     <string name="copy_video_url_copied_with_timestamp">Đã sao chép đường liên kết kèm thời gian</string>
     <string name="copy_video_url_copied">Đã sao chép đường liên kết</string>
+    <string name="transcript_title">Bản chép lời</string>
+    <string name="transcript_copy">Sao chép</string>
+    <string name="transcript_copy_with_times">Sao chép kèm thời gian</string>
+    <string name="transcript_save">Lưu thành tệp văn bản</string>
+    <string name="transcript_copied">Đã sao chép bản chép lời</string>
+    <string name="transcript_saved">Đã lưu vào Tệp đã tải xuống: <xliff:g id="file_name">%1$s</xliff:g></string>
+    <string name="transcript_unavailable">Video này không có phụ đề</string>
+    <string name="transcript_failed">Không lấy được bản chép lời</string>
     <string name="external_downloader_unavailable">Không dùng được trình tải xuống: <xliff:g id="package_name">%1$s</xliff:g></string>
     <string name="external_downloader_not_installed_title">Chưa cài ứng dụng</string>
     <string name="external_downloader_not_installed_message">Chưa cài <xliff:g id="app_name">%1$s</xliff:g>.</string>

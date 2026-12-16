@@ -20,6 +20,8 @@
     <string name="add_more_double_tap_to_seek_length_options_description">Adiciona opções mais longas à configuração de duração do toque duplo para avançar.</string>
     <string name="copy_video_url">Copiar link do vídeo</string>
     <string name="copy_video_url_description">Adiciona ao player botões que copiam o link do vídeo, com ou sem o tempo atual.</string>
+    <string name="copy_transcript">Copiar transcrição</string>
+    <string name="copy_transcript_description">Adiciona ao player um botão que copia as legendas do vídeo ou as salva como arquivo de texto.</string>
     <string name="disable_double_tap_actions">Desativar pulo de capítulo com toque duplo</string>
     <string name="disable_double_tap_actions_description">O toque duplo no player avança o vídeo em vez de pular para o próximo capítulo.</string>
     <string name="disable_haptic_feedback">Desativar resposta tátil</string>

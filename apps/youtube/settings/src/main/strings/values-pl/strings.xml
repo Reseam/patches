@@ -519,6 +519,8 @@
     <string name="change_header_logo">Logo w nagłówku</string>
     <string name="copy_video_url">Przycisk kopiowania linku</string>
     <string name="copy_video_url_timestamp">Przycisk kopiowania linku z czasem</string>
+    <string name="transcript">Przycisk transkrypcji</string>
+    <string name="transcript_summary">Kopiuje napisy filmu lub zapisuje je jako plik tekstowy.</string>
     <string name="external_downloader">Przycisk zewnętrznego programu do pobierania</string>
     <string name="external_downloader_summary">Dodaje przycisk odtwarzacza, który wysyła film do aplikacji do pobierania.</string>
     <string name="external_downloader_action_button">Używaj zewnętrznego programu do pobierania dla opcji Pobierz</string>
@@ -692,6 +694,14 @@
     <string name="copy_video_url_clipboard_label">Link YouTube</string>
     <string name="copy_video_url_copied_with_timestamp">Skopiowano link z czasem</string>
     <string name="copy_video_url_copied">Skopiowano link</string>
+    <string name="transcript_title">Transkrypcja</string>
+    <string name="transcript_copy">Kopiuj</string>
+    <string name="transcript_copy_with_times">Kopiuj z czasem</string>
+    <string name="transcript_save">Zapisz jako plik tekstowy</string>
+    <string name="transcript_copied">Skopiowano transkrypcję</string>
+    <string name="transcript_saved">Zapisano w Pobranych: <xliff:g id="file_name">%1$s</xliff:g></string>
+    <string name="transcript_unavailable">Ten film nie ma napisów</string>
+    <string name="transcript_failed">Nie udało się pobrać transkrypcji</string>
     <string name="external_downloader_unavailable">Program do pobierania jest niedostępny: <xliff:g id="package_name">%1$s</xliff:g></string>
     <string name="external_downloader_not_installed_title">Aplikacja nie jest zainstalowana</string>
     <string name="external_downloader_not_installed_message"><xliff:g id="app_name">%1$s</xliff:g> nie jest zainstalowana.</string>

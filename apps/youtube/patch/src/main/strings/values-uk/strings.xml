@@ -20,6 +20,8 @@
     <string name="add_more_double_tap_to_seek_length_options_description">Додає довші варіанти до налаштування тривалості перемотування подвійним торканням.</string>
     <string name="copy_video_url">Копіювати посилання на відео</string>
     <string name="copy_video_url_description">Додає кнопки плеєра, які копіюють посилання на відео з поточним часом або без нього.</string>
+    <string name="copy_transcript">Копіювання розшифровки</string>
+    <string name="copy_transcript_description">Додає кнопку плеєра, яка копіює субтитри відео або зберігає їх у текстовий файл.</string>
     <string name="disable_double_tap_actions">Вимкнути перехід між розділами подвійним торканням</string>
     <string name="disable_double_tap_actions_description">Подвійне торкання плеєра перемотує замість переходу до наступного розділу.</string>
     <string name="disable_haptic_feedback">Вимкнути тактильний відгук</string>

@@ -6,7 +6,6 @@
 package app.reseam.youtube.playerui
 
 import app.reseam.bundle.Logger
-import app.reseam.runtime.Export
 import app.reseam.youtube.core.debug
 import app.reseam.youtube.settings.PlayerOverlaySettings
 import java.lang.ref.WeakReference
@@ -14,27 +13,6 @@ import java.util.Locale
 
 internal const val CAPTION_LANGUAGE_OFF = "off"
 private const val CAPTION_LANGUAGE_APP = "app"
-
-/** Implemented on the app's caption tracks by the patch. */
-@Export
-interface CaptionTrack {
-    @Export fun patch_getLanguageCode(): String?
-
-    /** "." starts an uploaded track, "a." an auto-generated one and "t" a translation. */
-    @Export fun patch_getVssId(): String?
-
-    @Export fun patch_getUrl(): String?
-
-    /** A translation of this track, built as YouTube builds the ones it offers. */
-    @Export fun patch_translate(language: String, vssId: String, url: String, name: String): CaptionTrack
-}
-
-/** Implemented on the current video's caption tracks by the patch. */
-@Export
-interface CaptionTracks {
-    /** The tracks of the playing audio track, as the captions menu lists them. */
-    @Export fun patch_getTracks(): List<*>?
-}
 
 internal fun captionLanguage(setting: String): String? =
     when (setting) {
@@ -69,18 +47,15 @@ private var turnedOnFor = WeakReference<CaptionTracks>(null)
  * auto-generated ones, then a translation of the video's captions. A video starts with captions on
  * once; turning them off later stands, and so does any track picked from the captions menu.
  */
-@Export
-fun selectTrack(tracks: CaptionTracks?, track: CaptionTrack?, reason: String?): CaptionTrack? {
+internal fun selectTrack(tracks: CaptionTracks?, track: CaptionTrack?, reason: String?): CaptionTrack? {
     val language = language
     if (language == null || tracks == null || reason != "DEFAULT") return track
     val vssId = track?.patch_getVssId().orEmpty()
-    // The off entry and the auto-translate entry have no vssId of a real track.
-    val captionsOn = vssId.startsWith(".") || vssId.startsWith("a.") || vssId.startsWith("t")
+    val captionsOn = track?.isReal == true
     if (captionsOn && track?.isIn(language) == true) return track
     if (!captionsOn && turnedOnFor.get() === tracks) return track
-    val own = tracks.patch_getTracks().orEmpty().filterIsInstance<CaptionTrack>()
-    val uploaded = own.filter { it.patch_getVssId()?.startsWith(".") == true }
-    val generated = own.filter { it.patch_getVssId()?.startsWith("a.") == true }
+    val uploaded = tracks.uploaded()
+    val generated = tracks.generated()
     val chosen =
         uploaded.firstOrNull { it.isIn(language) }
             ?: generated.firstOrNull { it.isIn(language) }

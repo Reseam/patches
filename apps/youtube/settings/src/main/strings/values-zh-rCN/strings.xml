@@ -519,6 +519,8 @@
     <string name="change_header_logo">顶部标志</string>
     <string name="copy_video_url">复制链接按钮</string>
     <string name="copy_video_url_timestamp">复制带时间链接按钮</string>
+    <string name="transcript">文字稿按钮</string>
+    <string name="transcript_summary">复制视频字幕或将其保存为文本文件。</string>
     <string name="external_downloader">外部下载器按钮</string>
     <string name="external_downloader_summary">添加一个将视频发送到下载器应用的播放器按钮。</string>
     <string name="external_downloader_action_button">用外部下载器执行“下载”</string>
@@ -692,6 +694,14 @@
     <string name="copy_video_url_clipboard_label">YouTube 链接</string>
     <string name="copy_video_url_copied_with_timestamp">已复制带时间的链接</string>
     <string name="copy_video_url_copied">已复制链接</string>
+    <string name="transcript_title">文字稿</string>
+    <string name="transcript_copy">复制</string>
+    <string name="transcript_copy_with_times">复制并包含时间</string>
+    <string name="transcript_save">保存为文本文件</string>
+    <string name="transcript_copied">已复制文字稿</string>
+    <string name="transcript_saved">已保存到“下载”：<xliff:g id="file_name">%1$s</xliff:g></string>
+    <string name="transcript_unavailable">此视频没有字幕</string>
+    <string name="transcript_failed">无法获取文字稿</string>
     <string name="external_downloader_unavailable">下载器不可用：<xliff:g id="package_name">%1$s</xliff:g></string>
     <string name="external_downloader_not_installed_title">未安装应用</string>
     <string name="external_downloader_not_installed_message">未安装 <xliff:g id="app_name">%1$s</xliff:g>。</string>

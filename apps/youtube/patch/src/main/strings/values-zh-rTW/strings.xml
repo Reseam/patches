@@ -20,6 +20,8 @@
     <string name="add_more_double_tap_to_seek_length_options_description">在輕觸兩下跳轉長度設定中新增更長的選項。</string>
     <string name="copy_video_url">複製影片連結</string>
     <string name="copy_video_url_description">新增可複製影片連結的播放器按鈕，可選擇是否包含目前時間點。</string>
+    <string name="copy_transcript">複製轉錄稿</string>
+    <string name="copy_transcript_description">新增播放器按鈕，可複製影片字幕或儲存為文字檔。</string>
     <string name="disable_double_tap_actions">停用輕觸兩下跳章節</string>
     <string name="disable_double_tap_actions_description">輕觸兩下播放器時快轉或倒轉，而不是跳到下一章節。</string>
     <string name="disable_haptic_feedback">停用觸覺回饋</string>

@@ -20,6 +20,8 @@
     <string name="add_more_double_tap_to_seek_length_options_description">گزینه‌های طولانی‌تری به تنظیم مدت جابه‌جایی با دو ضربه اضافه می‌کند.</string>
     <string name="copy_video_url">کپی پیوند ویدیو</string>
     <string name="copy_video_url_description">دکمه‌هایی به پخش‌کننده اضافه می‌کند که پیوند ویدیو را با زمان فعلی یا بدون آن کپی می‌کنند.</string>
+    <string name="copy_transcript">کپی رونوشت</string>
+    <string name="copy_transcript_description">دکمه‌ای به پخش‌کننده اضافه می‌کند که زیرنویس ویدیو را کپی یا به‌صورت فایل متنی ذخیره می‌کند.</string>
     <string name="disable_double_tap_actions">غیرفعال کردن پرش فصل با دو ضربه</string>
     <string name="disable_double_tap_actions_description">دو ضربه روی پخش‌کننده به‌جای رفتن به فصل بعدی، ویدیو را جلو یا عقب می‌برد.</string>
     <string name="disable_haptic_feedback">غیرفعال کردن بازخورد لمسی</string>

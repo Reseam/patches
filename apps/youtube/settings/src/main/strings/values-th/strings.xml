@@ -519,6 +519,8 @@
     <string name="change_header_logo">โลโก้ส่วนหัว</string>
     <string name="copy_video_url">ปุ่มคัดลอกลิงก์</string>
     <string name="copy_video_url_timestamp">ปุ่มคัดลอกลิงก์พร้อมเวลา</string>
+    <string name="transcript">ปุ่มข้อความถอดเสียง</string>
+    <string name="transcript_summary">คัดลอกคำบรรยายของวิดีโอหรือบันทึกเป็นไฟล์ข้อความ</string>
     <string name="external_downloader">ปุ่มตัวดาวน์โหลดภายนอก</string>
     <string name="external_downloader_summary">เพิ่มปุ่มในโปรแกรมเล่นที่ส่งวิดีโอไปยังแอปดาวน์โหลด</string>
     <string name="external_downloader_action_button">ใช้ตัวดาวน์โหลดภายนอกสำหรับ \"ดาวน์โหลด\"</string>
@@ -692,6 +694,14 @@
     <string name="copy_video_url_clipboard_label">ลิงก์ YouTube</string>
     <string name="copy_video_url_copied_with_timestamp">คัดลอกลิงก์พร้อมเวลาแล้ว</string>
     <string name="copy_video_url_copied">คัดลอกลิงก์แล้ว</string>
+    <string name="transcript_title">ข้อความถอดเสียง</string>
+    <string name="transcript_copy">คัดลอก</string>
+    <string name="transcript_copy_with_times">คัดลอกพร้อมเวลา</string>
+    <string name="transcript_save">บันทึกเป็นไฟล์ข้อความ</string>
+    <string name="transcript_copied">คัดลอกข้อความถอดเสียงแล้ว</string>
+    <string name="transcript_saved">บันทึกไปยังดาวน์โหลดแล้ว: <xliff:g id="file_name">%1$s</xliff:g></string>
+    <string name="transcript_unavailable">วิดีโอนี้ไม่มีคำบรรยาย</string>
+    <string name="transcript_failed">รับข้อความถอดเสียงไม่ได้</string>
     <string name="external_downloader_unavailable">ใช้ตัวดาวน์โหลดไม่ได้: <xliff:g id="package_name">%1$s</xliff:g></string>
     <string name="external_downloader_not_installed_title">ไม่ได้ติดตั้งแอป</string>
     <string name="external_downloader_not_installed_message">ไม่ได้ติดตั้ง <xliff:g id="app_name">%1$s</xliff:g></string>

@@ -20,6 +20,8 @@
     <string name="add_more_double_tap_to_seek_length_options_description">두 번 탭 탐색 길이 설정에 더 긴 옵션을 추가합니다.</string>
     <string name="copy_video_url">동영상 링크 복사</string>
     <string name="copy_video_url_description">현재 시간을 포함하거나 포함하지 않고 동영상 링크를 복사하는 플레이어 버튼을 추가합니다.</string>
+    <string name="copy_transcript">스크립트 복사</string>
+    <string name="copy_transcript_description">동영상 자막을 복사하거나 텍스트 파일로 저장하는 플레이어 버튼을 추가합니다.</string>
     <string name="disable_double_tap_actions">두 번 탭 챕터 이동 사용 중지</string>
     <string name="disable_double_tap_actions_description">플레이어를 두 번 탭하면 다음 챕터로 이동하지 않고 탐색합니다.</string>
     <string name="disable_haptic_feedback">햅틱 반응 사용 중지</string>

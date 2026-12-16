@@ -20,6 +20,8 @@
     <string name="add_more_double_tap_to_seek_length_options_description">Adds longer choices to the double-tap seek length setting.</string>
     <string name="copy_video_url">Copy video link</string>
     <string name="copy_video_url_description">Adds player buttons that copy the video\'s link, with or without the current time.</string>
+    <string name="copy_transcript">Copy transcript</string>
+    <string name="copy_transcript_description">Adds a player button that copies the video\'s captions or saves them as a text file.</string>
     <string name="disable_double_tap_actions">Disable double-tap chapter jumps</string>
     <string name="disable_double_tap_actions_description">Double-tapping the player seeks instead of jumping to the next chapter.</string>
     <string name="disable_haptic_feedback">Disable haptic feedback</string>

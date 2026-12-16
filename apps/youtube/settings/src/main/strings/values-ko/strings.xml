@@ -519,6 +519,8 @@
     <string name="change_header_logo">헤더 로고</string>
     <string name="copy_video_url">링크 복사 버튼</string>
     <string name="copy_video_url_timestamp">시간 포함 링크 복사 버튼</string>
+    <string name="transcript">스크립트 버튼</string>
+    <string name="transcript_summary">동영상 자막을 복사하거나 텍스트 파일로 저장합니다.</string>
     <string name="external_downloader">외부 다운로더 버튼</string>
     <string name="external_downloader_summary">동영상을 다운로더 앱으로 보내는 플레이어 버튼을 추가합니다.</string>
     <string name="external_downloader_action_button">다운로드에 외부 다운로더 사용</string>
@@ -692,6 +694,14 @@
     <string name="copy_video_url_clipboard_label">YouTube 링크</string>
     <string name="copy_video_url_copied_with_timestamp">시간 포함 링크를 복사했습니다</string>
     <string name="copy_video_url_copied">링크를 복사했습니다</string>
+    <string name="transcript_title">스크립트</string>
+    <string name="transcript_copy">복사</string>
+    <string name="transcript_copy_with_times">시간과 함께 복사</string>
+    <string name="transcript_save">텍스트 파일로 저장</string>
+    <string name="transcript_copied">스크립트를 복사했습니다</string>
+    <string name="transcript_saved">다운로드에 저장됨: <xliff:g id="file_name">%1$s</xliff:g></string>
+    <string name="transcript_unavailable">이 동영상에는 자막이 없습니다</string>
+    <string name="transcript_failed">스크립트를 가져올 수 없습니다</string>
     <string name="external_downloader_unavailable">다운로더를 사용할 수 없습니다: <xliff:g id="package_name">%1$s</xliff:g></string>
     <string name="external_downloader_not_installed_title">앱이 설치되지 않았습니다</string>
     <string name="external_downloader_not_installed_message"><xliff:g id="app_name">%1$s</xliff:g>이(가) 설치되지 않았습니다.</string>

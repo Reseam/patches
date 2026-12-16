@@ -20,6 +20,8 @@
     <string name="add_more_double_tap_to_seek_length_options_description">दो बार टैप पर आगे-पीछे करने की सेटिंग में ज़्यादा लंबे विकल्प जोड़ता है।</string>
     <string name="copy_video_url">वीडियो का लिंक कॉपी करें</string>
     <string name="copy_video_url_description">प्लेयर में ऐसे बटन जोड़ता है जो वीडियो का लिंक कॉपी करते हैं, मौजूदा समय के साथ या उसके बिना।</string>
+    <string name="copy_transcript">ट्रांसक्रिप्ट कॉपी करें</string>
+    <string name="copy_transcript_description">प्लेयर में एक बटन जोड़ता है जो वीडियो के कैप्शन कॉपी करता है या उन्हें टेक्स्ट फ़ाइल में सेव करता है।</string>
     <string name="disable_double_tap_actions">दो बार टैप पर चैप्टर बदलना बंद करें</string>
     <string name="disable_double_tap_actions_description">प्लेयर पर दो बार टैप करने से वीडियो अगले चैप्टर पर जाने के बजाय आगे-पीछे होता है।</string>
     <string name="disable_haptic_feedback">वाइब्रेशन बंद करें</string>

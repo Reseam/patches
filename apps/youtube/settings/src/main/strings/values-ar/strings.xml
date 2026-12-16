@@ -519,6 +519,8 @@
     <string name="change_header_logo">الشعار في الشريط العلوي</string>
     <string name="copy_video_url">زر نسخ الرابط</string>
     <string name="copy_video_url_timestamp">زر نسخ الرابط مع الوقت</string>
+    <string name="transcript">زر نص الفيديو</string>
+    <string name="transcript_summary">ينسخ ترجمة الفيديو أو يحفظها كملف نصي.</string>
     <string name="external_downloader">زر أداة التنزيل الخارجية</string>
     <string name="external_downloader_summary">يضيف زرًا إلى المشغّل يرسل الفيديو إلى تطبيق تنزيل.</string>
     <string name="external_downloader_action_button">استخدام أداة التنزيل الخارجية لزر «تنزيل»</string>
@@ -692,6 +694,14 @@
     <string name="copy_video_url_clipboard_label">رابط YouTube</string>
     <string name="copy_video_url_copied_with_timestamp">تم نسخ الرابط مع الوقت</string>
     <string name="copy_video_url_copied">تم نسخ الرابط</string>
+    <string name="transcript_title">نص الفيديو</string>
+    <string name="transcript_copy">نسخ</string>
+    <string name="transcript_copy_with_times">نسخ مع التوقيت</string>
+    <string name="transcript_save">حفظ كملف نصي</string>
+    <string name="transcript_copied">تم نسخ نص الفيديو</string>
+    <string name="transcript_saved">تم الحفظ في التنزيلات: <xliff:g id="file_name">%1$s</xliff:g></string>
+    <string name="transcript_unavailable">لا تتوفر ترجمة لهذا الفيديو</string>
+    <string name="transcript_failed">تعذّر الحصول على نص الفيديو</string>
     <string name="external_downloader_unavailable">أداة التنزيل غير متاحة: <xliff:g id="package_name">%1$s</xliff:g></string>
     <string name="external_downloader_not_installed_title">التطبيق غير مثبَّت</string>
     <string name="external_downloader_not_installed_message"><xliff:g id="app_name">%1$s</xliff:g> غير مثبَّت.</string>

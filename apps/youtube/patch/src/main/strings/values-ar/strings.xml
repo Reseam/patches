@@ -20,6 +20,8 @@
     <string name="add_more_double_tap_to_seek_length_options_description">يضيف خيارات أطول إلى إعداد مدة التقديم بالنقر مرتين.</string>
     <string name="copy_video_url">نسخ رابط الفيديو</string>
     <string name="copy_video_url_description">يضيف أزرارًا إلى المشغّل تنسخ رابط الفيديو، مع الوقت الحالي أو بدونه.</string>
+    <string name="copy_transcript">نسخ نص الفيديو</string>
+    <string name="copy_transcript_description">يضيف زرًا إلى المشغّل ينسخ ترجمة الفيديو أو يحفظها كملف نصي.</string>
     <string name="disable_double_tap_actions">تعطيل الانتقال بين الفصول بالنقر مرتين</string>
     <string name="disable_double_tap_actions_description">النقر مرتين على المشغّل يقدّم الفيديو أو يرجعه بدلًا من الانتقال إلى الفصل التالي.</string>
     <string name="disable_haptic_feedback">تعطيل الاهتزاز عند اللمس</string>

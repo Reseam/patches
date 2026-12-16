@@ -20,6 +20,8 @@
     <string name="add_more_double_tap_to_seek_length_options_description">Añade opciones más largas al ajuste de salto con doble toque.</string>
     <string name="copy_video_url">Copiar enlace del video</string>
     <string name="copy_video_url_description">Añade al reproductor botones que copian el enlace del video, con o sin el momento actual.</string>
+    <string name="copy_transcript">Copiar transcripción</string>
+    <string name="copy_transcript_description">Añade al reproductor un botón que copia los subtítulos del video o los guarda como archivo de texto.</string>
     <string name="disable_double_tap_actions">Desactivar salto de capítulo con doble toque</string>
     <string name="disable_double_tap_actions_description">Tocar dos veces el reproductor avanza o retrocede en lugar de saltar al capítulo siguiente.</string>
     <string name="disable_haptic_feedback">Desactivar vibración</string>

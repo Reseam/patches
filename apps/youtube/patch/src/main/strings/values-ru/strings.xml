@@ -20,6 +20,8 @@
     <string name="add_more_double_tap_to_seek_length_options_description">Добавляет более длинные варианты в настройку перемотки двойным нажатием.</string>
     <string name="copy_video_url">Копировать ссылку на видео</string>
     <string name="copy_video_url_description">Добавляет в плеер кнопки, копирующие ссылку на видео, с текущим временем или без него.</string>
+    <string name="copy_transcript">Копирование расшифровки</string>
+    <string name="copy_transcript_description">Добавляет в плеер кнопку, которая копирует субтитры видео или сохраняет их в текстовый файл.</string>
     <string name="disable_double_tap_actions">Отключить переход по главам двойным нажатием</string>
     <string name="disable_double_tap_actions_description">Двойное нажатие на плеер перематывает, а не переходит к следующей главе.</string>
     <string name="disable_haptic_feedback">Отключить вибрацию</string>

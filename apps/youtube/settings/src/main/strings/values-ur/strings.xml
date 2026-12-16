@@ -519,6 +519,8 @@
     <string name="change_header_logo">ہیڈر لوگو</string>
     <string name="copy_video_url">لنک کاپی کرنے کا بٹن</string>
     <string name="copy_video_url_timestamp">وقت کے ساتھ لنک کاپی کرنے کا بٹن</string>
+    <string name="transcript">ٹرانسکرپٹ کا بٹن</string>
+    <string name="transcript_summary">ویڈیو کے کیپشنز کاپی کرتا ہے یا انہیں ٹیکسٹ فائل میں محفوظ کرتا ہے۔</string>
     <string name="external_downloader">بیرونی ڈاؤن لوڈر بٹن</string>
     <string name="external_downloader_summary">پلیئر میں ایک بٹن شامل کرتا ہے جو ویڈیو کو ڈاؤن لوڈر ایپ پر بھیجتا ہے۔</string>
     <string name="external_downloader_action_button">ڈاؤن لوڈ کے لیے بیرونی ڈاؤن لوڈر استعمال کریں</string>
@@ -692,6 +694,14 @@
     <string name="copy_video_url_clipboard_label">YouTube لنک</string>
     <string name="copy_video_url_copied_with_timestamp">وقت کے ساتھ لنک کاپی ہو گیا</string>
     <string name="copy_video_url_copied">لنک کاپی ہو گیا</string>
+    <string name="transcript_title">ٹرانسکرپٹ</string>
+    <string name="transcript_copy">کاپی کریں</string>
+    <string name="transcript_copy_with_times">وقت کے ساتھ کاپی کریں</string>
+    <string name="transcript_save">ٹیکسٹ فائل کے طور پر محفوظ کریں</string>
+    <string name="transcript_copied">ٹرانسکرپٹ کاپی ہو گیا</string>
+    <string name="transcript_saved">ڈاؤن لوڈز میں محفوظ ہو گیا: <xliff:g id="file_name">%1$s</xliff:g></string>
+    <string name="transcript_unavailable">اس ویڈیو میں کیپشنز نہیں ہیں</string>
+    <string name="transcript_failed">ٹرانسکرپٹ حاصل نہیں ہو سکا</string>
     <string name="external_downloader_unavailable">ڈاؤن لوڈر دستیاب نہیں: <xliff:g id="package_name">%1$s</xliff:g></string>
     <string name="external_downloader_not_installed_title">ایپ انسٹال نہیں ہے</string>
     <string name="external_downloader_not_installed_message"><xliff:g id="app_name">%1$s</xliff:g> انسٹال نہیں ہے۔</string>

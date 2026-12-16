@@ -20,6 +20,8 @@
     <string name="add_more_double_tap_to_seek_length_options_description">เพิ่มตัวเลือกที่ยาวขึ้นในการตั้งค่าระยะข้ามด้วยการแตะสองครั้ง</string>
     <string name="copy_video_url">คัดลอกลิงก์วิดีโอ</string>
     <string name="copy_video_url_description">เพิ่มปุ่มในโปรแกรมเล่นที่คัดลอกลิงก์วิดีโอ โดยมีหรือไม่มีเวลาปัจจุบัน</string>
+    <string name="copy_transcript">คัดลอกข้อความถอดเสียง</string>
+    <string name="copy_transcript_description">เพิ่มปุ่มในโปรแกรมเล่นที่คัดลอกคำบรรยายของวิดีโอหรือบันทึกเป็นไฟล์ข้อความ</string>
     <string name="disable_double_tap_actions">ปิดการข้ามบทด้วยการแตะสองครั้ง</string>
     <string name="disable_double_tap_actions_description">การแตะโปรแกรมเล่นสองครั้งจะเลื่อนเวลาแทนการข้ามไปบทถัดไป</string>
     <string name="disable_haptic_feedback">ปิดการสั่นตอบสนอง</string>

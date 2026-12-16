@@ -71,6 +71,7 @@ object PlayerControlsSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val disablePreciseSeekingGesture by toggle(default = false)
     val copyVideoUrl by toggle(default = false)
     val copyVideoUrlTimestamp by toggle(default = true)
+    val transcript by toggle(default = false)
     val videoQualityDialogButton by toggle(default = false)
     val playbackSpeedDialogButton by toggle(default = false)
 }

@@ -519,6 +519,8 @@
     <string name="change_header_logo">Logotipo do cabeçalho</string>
     <string name="copy_video_url">Botão de copiar link</string>
     <string name="copy_video_url_timestamp">Botão de copiar link com o tempo</string>
+    <string name="transcript">Botão de transcrição</string>
+    <string name="transcript_summary">Copia as legendas do vídeo ou as salva como arquivo de texto.</string>
     <string name="external_downloader">Botão do app de download externo</string>
     <string name="external_downloader_summary">Adiciona ao player um botão que envia o vídeo para um app de download.</string>
     <string name="external_downloader_action_button">Usar o app de download externo em Download</string>
@@ -692,6 +694,14 @@
     <string name="copy_video_url_clipboard_label">Link do YouTube</string>
     <string name="copy_video_url_copied_with_timestamp">Link com o tempo copiado</string>
     <string name="copy_video_url_copied">Link copiado</string>
+    <string name="transcript_title">Transcrição</string>
+    <string name="transcript_copy">Copiar</string>
+    <string name="transcript_copy_with_times">Copiar com tempos</string>
+    <string name="transcript_save">Salvar como arquivo de texto</string>
+    <string name="transcript_copied">Transcrição copiada</string>
+    <string name="transcript_saved">Salvo em Downloads: <xliff:g id="file_name">%1$s</xliff:g></string>
+    <string name="transcript_unavailable">Este vídeo não tem legendas</string>
+    <string name="transcript_failed">Não foi possível obter a transcrição</string>
     <string name="external_downloader_unavailable">App de download indisponível: <xliff:g id="package_name">%1$s</xliff:g></string>
     <string name="external_downloader_not_installed_title">App não instalado</string>
     <string name="external_downloader_not_installed_message"><xliff:g id="app_name">%1$s</xliff:g> não está instalado.</string>

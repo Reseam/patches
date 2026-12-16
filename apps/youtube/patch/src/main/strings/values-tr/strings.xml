@@ -20,6 +20,8 @@
     <string name="add_more_double_tap_to_seek_length_options_description">Çift dokunarak atlama süresi ayarına daha uzun seçenekler ekler.</string>
     <string name="copy_video_url">Video bağlantısını kopyala</string>
     <string name="copy_video_url_description">Videonun bağlantısını geçerli zamanla veya zamansız kopyalayan oynatıcı düğmeleri ekler.</string>
+    <string name="copy_transcript">Transkripti kopyala</string>
+    <string name="copy_transcript_description">Videonun altyazılarını kopyalayan veya metin dosyası olarak kaydeden bir oynatıcı düğmesi ekler.</string>
     <string name="disable_double_tap_actions">Çift dokunmayla bölüm atlamayı kapat</string>
     <string name="disable_double_tap_actions_description">Oynatıcıya çift dokunmak sonraki bölüme atlamak yerine ileri veya geri sarar.</string>
     <string name="disable_haptic_feedback">Dokunsal geri bildirimi kapat</string>

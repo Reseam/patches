@@ -519,6 +519,8 @@
     <string name="change_header_logo">Logo header</string>
     <string name="copy_video_url">Tombol salin link</string>
     <string name="copy_video_url_timestamp">Tombol salin link dengan waktu</string>
+    <string name="transcript">Tombol transkrip</string>
+    <string name="transcript_summary">Menyalin teks video atau menyimpannya sebagai file teks.</string>
     <string name="external_downloader">Tombol downloader eksternal</string>
     <string name="external_downloader_summary">Menambahkan tombol pemutar yang mengirim video ke aplikasi downloader.</string>
     <string name="external_downloader_action_button">Gunakan downloader eksternal untuk Download</string>
@@ -692,6 +694,14 @@
     <string name="copy_video_url_clipboard_label">Link YouTube</string>
     <string name="copy_video_url_copied_with_timestamp">Link dengan waktu disalin</string>
     <string name="copy_video_url_copied">Link disalin</string>
+    <string name="transcript_title">Transkrip</string>
+    <string name="transcript_copy">Salin</string>
+    <string name="transcript_copy_with_times">Salin dengan waktu</string>
+    <string name="transcript_save">Simpan sebagai file teks</string>
+    <string name="transcript_copied">Transkrip disalin</string>
+    <string name="transcript_saved">Disimpan ke Download: <xliff:g id="file_name">%1$s</xliff:g></string>
+    <string name="transcript_unavailable">Video ini tidak memiliki teks</string>
+    <string name="transcript_failed">Tidak dapat mengambil transkrip</string>
     <string name="external_downloader_unavailable">Downloader tidak tersedia: <xliff:g id="package_name">%1$s</xliff:g></string>
     <string name="external_downloader_not_installed_title">Aplikasi tidak terpasang</string>
     <string name="external_downloader_not_installed_message"><xliff:g id="app_name">%1$s</xliff:g> tidak terpasang.</string>

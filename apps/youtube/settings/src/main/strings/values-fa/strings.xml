@@ -519,6 +519,8 @@
     <string name="change_header_logo">لوگوی سربرگ</string>
     <string name="copy_video_url">دکمهٔ کپی پیوند</string>
     <string name="copy_video_url_timestamp">دکمهٔ کپی پیوند با زمان</string>
+    <string name="transcript">دکمهٔ رونوشت</string>
+    <string name="transcript_summary">زیرنویس ویدیو را کپی یا به‌صورت فایل متنی ذخیره می‌کند.</string>
     <string name="external_downloader">دکمهٔ بارگیرندهٔ خارجی</string>
     <string name="external_downloader_summary">دکمه‌ای به پخش‌کننده اضافه می‌کند که ویدیو را به برنامهٔ بارگیرنده می‌فرستد.</string>
     <string name="external_downloader_action_button">استفاده از بارگیرندهٔ خارجی برای «بارگیری»</string>
@@ -692,6 +694,14 @@
     <string name="copy_video_url_clipboard_label">پیوند YouTube</string>
     <string name="copy_video_url_copied_with_timestamp">پیوند با زمان کپی شد</string>
     <string name="copy_video_url_copied">پیوند کپی شد</string>
+    <string name="transcript_title">رونوشت</string>
+    <string name="transcript_copy">کپی</string>
+    <string name="transcript_copy_with_times">کپی با زمان‌ها</string>
+    <string name="transcript_save">ذخیره به‌صورت فایل متنی</string>
+    <string name="transcript_copied">رونوشت کپی شد</string>
+    <string name="transcript_saved">در بارگیری‌ها ذخیره شد: <xliff:g id="file_name">%1$s</xliff:g></string>
+    <string name="transcript_unavailable">این ویدیو زیرنویس ندارد</string>
+    <string name="transcript_failed">دریافت رونوشت ممکن نشد</string>
     <string name="external_downloader_unavailable">بارگیرنده در دسترس نیست: <xliff:g id="package_name">%1$s</xliff:g></string>
     <string name="external_downloader_not_installed_title">برنامه نصب نیست</string>
     <string name="external_downloader_not_installed_message"><xliff:g id="app_name">%1$s</xliff:g> نصب نیست.</string>

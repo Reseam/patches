@@ -20,6 +20,8 @@
     <string name="add_more_double_tap_to_seek_length_options_description">Ajoute des durées plus longues au réglage d’avance par double appui.</string>
     <string name="copy_video_url">Copier le lien de la vidéo</string>
     <string name="copy_video_url_description">Ajoute au lecteur des boutons qui copient le lien de la vidéo, avec ou sans le moment actuel.</string>
+    <string name="copy_transcript">Copier la transcription</string>
+    <string name="copy_transcript_description">Ajoute au lecteur un bouton qui copie les sous-titres de la vidéo ou les enregistre dans un fichier texte.</string>
     <string name="disable_double_tap_actions">Désactiver le saut de chapitre par double appui</string>
     <string name="disable_double_tap_actions_description">Un double appui sur le lecteur avance ou recule au lieu de passer au chapitre suivant.</string>
     <string name="disable_haptic_feedback">Désactiver le retour haptique</string>

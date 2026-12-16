@@ -519,6 +519,8 @@
     <string name="change_header_logo">Logo dell’intestazione</string>
     <string name="copy_video_url">Pulsante Copia link</string>
     <string name="copy_video_url_timestamp">Pulsante Copia link con il minuto</string>
+    <string name="transcript">Pulsante Trascrizione</string>
+    <string name="transcript_summary">Copia i sottotitoli del video o li salva come file di testo.</string>
     <string name="external_downloader">Pulsante del downloader esterno</string>
     <string name="external_downloader_summary">Aggiunge al player un pulsante che invia il video a un’app di download.</string>
     <string name="external_downloader_action_button">Usa il downloader esterno per Scarica</string>
@@ -692,6 +694,14 @@
     <string name="copy_video_url_clipboard_label">Link di YouTube</string>
     <string name="copy_video_url_copied_with_timestamp">Link con il minuto copiato</string>
     <string name="copy_video_url_copied">Link copiato</string>
+    <string name="transcript_title">Trascrizione</string>
+    <string name="transcript_copy">Copia</string>
+    <string name="transcript_copy_with_times">Copia con i tempi</string>
+    <string name="transcript_save">Salva come file di testo</string>
+    <string name="transcript_copied">Trascrizione copiata</string>
+    <string name="transcript_saved">Salvato in Download: <xliff:g id="file_name">%1$s</xliff:g></string>
+    <string name="transcript_unavailable">Questo video non ha sottotitoli</string>
+    <string name="transcript_failed">Impossibile ottenere la trascrizione</string>
     <string name="external_downloader_unavailable">Downloader non disponibile: <xliff:g id="package_name">%1$s</xliff:g></string>
     <string name="external_downloader_not_installed_title">App non installata</string>
     <string name="external_downloader_not_installed_message"><xliff:g id="app_name">%1$s</xliff:g> non è installata.</string>

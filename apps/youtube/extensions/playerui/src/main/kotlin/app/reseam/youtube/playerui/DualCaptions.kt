@@ -20,11 +20,8 @@ import org.chromium.net.UrlResponseInfo
 import org.xmlpull.v1.XmlPullParser
 
 private const val TIMEDTEXT = "/api/timedtext"
-private const val CUE = "p"
 private const val WAIT_SECONDS = 5L
 private const val TRACKED_REQUESTS = 8
-
-private class Cue(val start: Long, val end: Long, val text: String)
 
 private val downloads = Executors.newCachedThreadPool { Thread(it, "Reseam-DualCaptions").apply { isDaemon = true } }
 
@@ -70,23 +67,6 @@ fun response(info: UrlResponseInfo, body: InputStream): InputStream {
     val second = track?.let { runCatching { it.get(WAIT_SECONDS, TimeUnit.SECONDS) }.getOrNull() } ?: return body
     Logger.debug { "Second captions: ${second.size}" }
     return merged(body, second).inputStream()
-}
-
-private fun cues(stream: InputStream): List<Cue> {
-    val parser = Xml.newPullParser().apply { setInput(stream, null) }
-    return buildList {
-        while (parser.next() != XmlPullParser.END_DOCUMENT) {
-            if (parser.eventType == XmlPullParser.START_TAG && parser.name == CUE) add(parser.readCue())
-        }
-    }
-}
-
-// Auto-generated captions time their words one by one.
-private fun XmlPullParser.readCue(): Cue {
-    val start = getAttributeValue(null, "t")?.toLongOrNull() ?: 0
-    val duration = getAttributeValue(null, "d")?.toLongOrNull() ?: 0
-    val text = buildString { while (next() != XmlPullParser.END_TAG || name != CUE) if (eventType == XmlPullParser.TEXT) append(text) }
-    return Cue(start, start + duration, text.trim())
 }
 
 private fun merged(first: InputStream, second: List<Cue>): ByteArray {

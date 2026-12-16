@@ -20,6 +20,8 @@
     <string name="add_more_double_tap_to_seek_length_options_description">Dodaje dłuższe opcje do ustawienia długości przewijania dwukrotnym kliknięciem.</string>
     <string name="copy_video_url">Kopiuj link do filmu</string>
     <string name="copy_video_url_description">Dodaje przyciski odtwarzacza kopiujące link do filmu, z bieżącym czasem lub bez.</string>
+    <string name="copy_transcript">Kopiowanie transkrypcji</string>
+    <string name="copy_transcript_description">Dodaje przycisk odtwarzacza, który kopiuje napisy filmu lub zapisuje je jako plik tekstowy.</string>
     <string name="disable_double_tap_actions">Wyłącz przeskakiwanie rozdziałów dwukrotnym kliknięciem</string>
     <string name="disable_double_tap_actions_description">Dwukrotne kliknięcie odtwarzacza przewija zamiast przechodzić do następnego rozdziału.</string>
     <string name="disable_haptic_feedback">Wyłącz wibracje</string>

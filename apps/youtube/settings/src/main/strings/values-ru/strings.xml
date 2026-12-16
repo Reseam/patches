@@ -519,6 +519,8 @@
     <string name="change_header_logo">Логотип в заголовке</string>
     <string name="copy_video_url">Кнопка копирования ссылки</string>
     <string name="copy_video_url_timestamp">Кнопка копирования ссылки со временем</string>
+    <string name="transcript">Кнопка расшифровки</string>
+    <string name="transcript_summary">Копирует субтитры видео или сохраняет их в текстовый файл.</string>
     <string name="external_downloader">Кнопка внешнего загрузчика</string>
     <string name="external_downloader_summary">Добавляет в плеер кнопку, которая отправляет видео в приложение-загрузчик.</string>
     <string name="external_downloader_action_button">Использовать внешний загрузчик для «Скачать»</string>
@@ -692,6 +694,14 @@
     <string name="copy_video_url_clipboard_label">Ссылка YouTube</string>
     <string name="copy_video_url_copied_with_timestamp">Ссылка со временем скопирована</string>
     <string name="copy_video_url_copied">Ссылка скопирована</string>
+    <string name="transcript_title">Расшифровка</string>
+    <string name="transcript_copy">Копировать</string>
+    <string name="transcript_copy_with_times">Копировать со временем</string>
+    <string name="transcript_save">Сохранить как текстовый файл</string>
+    <string name="transcript_copied">Расшифровка скопирована</string>
+    <string name="transcript_saved">Сохранено в «Загрузки»: <xliff:g id="file_name">%1$s</xliff:g></string>
+    <string name="transcript_unavailable">У этого видео нет субтитров</string>
+    <string name="transcript_failed">Не удалось получить расшифровку</string>
     <string name="external_downloader_unavailable">Загрузчик недоступен: <xliff:g id="package_name">%1$s</xliff:g></string>
     <string name="external_downloader_not_installed_title">Приложение не установлено</string>
     <string name="external_downloader_not_installed_message"><xliff:g id="app_name">%1$s</xliff:g> не установлено.</string>

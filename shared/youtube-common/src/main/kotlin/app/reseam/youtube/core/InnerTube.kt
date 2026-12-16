@@ -35,6 +35,11 @@ object InnerTube {
                 ?.optString("channelId")
         }
 
+    /** Blocks until it arrives. */
+    fun title(videoId: String): String? = readOrNull {
+        request("player", "videoDetails.title", JSONObject().put("videoId", videoId)).optJSONObject("videoDetails")?.optString("title")?.ifEmpty { null }
+    }
+
     /** The channel's handle with its @. */
     fun channelHandle(channelId: String, result: (String?) -> Unit) =
         lookup(result) {
