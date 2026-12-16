@@ -31,9 +31,16 @@ fun addAccount(
     handler: Handler?,
 ): AccountManagerFuture<Bundle> {
     val add = { manager.addAccount(type, tokenType, features, options, activity, callback, handler) }
-    if (type != ACCOUNT_TYPE || activity == null || activity.keyringStatus() == KeyringStatus.READY) return add()
+    if (type != ACCOUNT_TYPE || activity == null) return add()
     val account = AccountAfterSetup(add) { canceled -> callback?.let { (handler ?: mainThreadHandler()).post { it.run(canceled) } } }
-    waitingAccount = account
-    activity.startActivity(Intent(activity, SignInSetupActivity::class.java))
+    val askFirst = { screen: Class<out Activity> ->
+        waitingAccount = account
+        activity.startActivity(Intent(activity, screen))
+    }
+    if (activity.keyringStatus() == KeyringStatus.READY) {
+        activity.startKeyring(account::done) { askFirst(KeyringBlockedActivity::class.java) }
+    } else {
+        askFirst(SignInSetupActivity::class.java)
+    }
     return account
 }

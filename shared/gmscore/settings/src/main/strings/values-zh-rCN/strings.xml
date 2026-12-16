@@ -24,6 +24,9 @@
     <string name="sign_in_setup_continue">继续</string>
     <string name="sign_in_setup_failed">无法安装 Reseam Keyring。请重试。</string>
     <string name="sign_in_setup_name_taken">已安装假冒的 Reseam Keyring。请先将其卸载。</string>
+    <string name="keyring_blocked_title">Reseam Keyring 被阻止</string>
+    <string name="keyring_blocked_message">您的手机阻止了用于登录 Google 的应用。\n\n1. 点按“打开设置”\n2. 为 Reseam Keyring 开启“自启动”或后台活动\n3. 返回此处</string>
+    <string name="keyring_blocked_open_settings">打开设置</string>
     <string name="sign_in_again_title">请重新登录 Google</string>
     <string name="sign_in_again_message">Google 登录已移至 Reseam Keyring，你的登录信息不会再留在打补丁后的应用里。\n\n重新登录之前，只能使用已下载的内容。请使用同一账号以保留这些内容。</string>
     <string name="sign_in_again_later">以后再说</string>

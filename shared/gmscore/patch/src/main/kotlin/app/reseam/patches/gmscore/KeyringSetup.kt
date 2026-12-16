@@ -5,6 +5,7 @@ package app.reseam.patches.gmscore
 
 import app.reseam.gmscore.signin.bindings.SignInInstallReceiver
 import app.reseam.gmscore.signin.bindings.SignInSetup
+import app.reseam.gmscore.signin.bindings.KeyringBlockedActivity
 import app.reseam.gmscore.signin.bindings.SignInSetupActivity
 import app.reseam.patch.PatchRuntime
 
@@ -22,4 +23,5 @@ internal fun PatchRuntime.keyringSetup() {
         component("receiver", SignInInstallReceiver)
     }
     addRequestActivity(SignInSetupActivity)
+    addRequestActivity(KeyringBlockedActivity)
 }

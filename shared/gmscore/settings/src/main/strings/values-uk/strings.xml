@@ -24,6 +24,9 @@
     <string name="sign_in_setup_continue">Продовжити</string>
     <string name="sign_in_setup_failed">Не вдалося встановити Reseam Keyring. Спробуйте ще раз.</string>
     <string name="sign_in_setup_name_taken">Встановлено підроблений Reseam Keyring. Спочатку видаліть його.</string>
+    <string name="keyring_blocked_title">Reseam Keyring заблоковано</string>
+    <string name="keyring_blocked_message">Телефон блокує застосунок, через який ви входите в Google.\n\n1. Натисніть «Відкрити налаштування»\n2. Увімкніть «Автозапуск» або фонову активність для Reseam Keyring\n3. Поверніться сюди</string>
+    <string name="keyring_blocked_open_settings">Відкрити налаштування</string>
     <string name="sign_in_again_title">Увійдіть у Google ще раз</string>
     <string name="sign_in_again_message">Вхід у Google тепер відбувається через Reseam Keyring: дані для входу не потрапляють у пропатчені застосунки.\n\nДоки ви не ввійдете знову, працюватимуть лише завантаження. Щоб зберегти їх, використовуйте той самий обліковий запис.</string>
     <string name="sign_in_again_later">Не зараз</string>

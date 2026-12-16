@@ -15,7 +15,7 @@ import android.content.pm.PackageManager
 import android.os.IBinder
 import java.io.File
 
-private const val KEYRING_PACKAGE = "app.reseam.keyring"
+internal const val KEYRING_PACKAGE = "app.reseam.keyring"
 internal const val KEYRING_ASSET = "reseam-patches/keyring.apk"
 internal const val ACCOUNT_TYPE = "app.reseam.keyring.google"
 
@@ -48,6 +48,8 @@ private fun Context.shippedKeyring(): PackageInfo {
     }
 }
 
+internal fun keyringService() = Intent(AccountManager.ACTION_AUTHENTICATOR_INTENT).setPackage(KEYRING_PACKAGE)
+
 /**
  * Runs [request] with Reseam Keyring bound to this app, which lends it this app's priority. Android binds it
  * as a background app, and Battery Saver keeps those offline.
@@ -57,8 +59,7 @@ internal fun <T> Context.withKeyringOnline(request: () -> T): T {
         override fun onServiceConnected(name: ComponentName, service: IBinder) = Unit
         override fun onServiceDisconnected(name: ComponentName) = Unit
     }
-    val keyring = Intent(AccountManager.ACTION_AUTHENTICATOR_INTENT).setPackage(KEYRING_PACKAGE)
-    applicationContext.bindService(keyring, connection, Context.BIND_AUTO_CREATE)
+    applicationContext.bindService(keyringService(), connection, Context.BIND_AUTO_CREATE)
     return try {
         request()
     } finally {

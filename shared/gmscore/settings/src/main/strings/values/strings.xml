@@ -25,6 +25,9 @@
     <string name="sign_in_setup_continue">Continue</string>
     <string name="sign_in_setup_failed">Couldn\'t install Reseam Keyring. Try again.</string>
     <string name="sign_in_setup_name_taken">A fake Reseam Keyring is installed. Uninstall it first.</string>
+    <string name="keyring_blocked_title">Reseam Keyring is blocked</string>
+    <string name="keyring_blocked_message">Your phone is blocking the app that signs you in to Google.\n\n1. Tap Open settings\n2. Turn on Autostart or background activity for Reseam Keyring\n3. Come back here</string>
+    <string name="keyring_blocked_open_settings">Open settings</string>
     <string name="sign_in_again_title">Sign in to Google again</string>
     <string name="sign_in_again_message">Google sign-in has moved to Reseam Keyring, which keeps your login out of your patched apps.\n\nUntil you sign in again, only your downloads work. Use the same account to keep them.</string>
     <string name="sign_in_again_later">Not now</string>

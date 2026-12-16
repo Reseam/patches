@@ -24,6 +24,9 @@
     <string name="sign_in_setup_continue">Tiếp tục</string>
     <string name="sign_in_setup_failed">Không thể cài đặt Reseam Keyring. Hãy thử lại.</string>
     <string name="sign_in_setup_name_taken">Có Reseam Keyring giả mạo trên máy. Hãy gỡ cài đặt trước.</string>
+    <string name="keyring_blocked_title">Reseam Keyring bị chặn</string>
+    <string name="keyring_blocked_message">Điện thoại của bạn đang chặn ứng dụng giúp bạn đăng nhập vào Google.\n\n1. Nhấn Mở cài đặt\n2. Bật Tự khởi chạy hoặc hoạt động trong nền cho Reseam Keyring\n3. Quay lại đây</string>
+    <string name="keyring_blocked_open_settings">Mở cài đặt</string>
     <string name="sign_in_again_title">Đăng nhập lại vào Google</string>
     <string name="sign_in_again_message">Tính năng đăng nhập Google đã chuyển sang Reseam Keyring, giúp thông tin đăng nhập của bạn nằm ngoài các ứng dụng đã vá.\n\nCho đến khi bạn đăng nhập lại, chỉ các nội dung đã tải xuống hoạt động. Hãy dùng cùng một tài khoản để giữ lại chúng.</string>
     <string name="sign_in_again_later">Để sau</string>

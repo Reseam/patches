@@ -43,7 +43,7 @@ private var setup: SignInSetupActivity? = null
 @Export
 class SignInSetupActivity : Activity() {
     private val handler = mainThreadHandler()
-    private val account = waitingAccount.also { waitingAccount = null }
+    private var account = waitingAccount.also { waitingAccount = null }
     private var dialog: Dialog? = null
     private var needsPermission = false
 
@@ -151,8 +151,15 @@ class SignInSetupActivity : Activity() {
             handler.postDelayed(::addOnceListed, LISTED_CHECK_MILLIS)
             return
         }
-        account?.done() ?: addAccountAfterRestart()
-        finish()
+        startKeyring({
+            account?.done() ?: addAccountAfterRestart()
+            finish()
+        }) {
+            waitingAccount = account
+            account = null
+            startActivity(Intent(this, KeyringBlockedActivity::class.java))
+            finish()
+        }
     }
 
     // Allowing an app to install others can restart it, which loses the call that asked for an account.
