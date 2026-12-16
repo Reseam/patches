@@ -94,4 +94,6 @@
     <string name="disable_search_autoplay_description">Plays videos in search results only when you open them.</string>
     <string name="hide_search_suggestions">Hide search suggestions</string>
     <string name="hide_search_suggestions_description">Hides You may like on the search page.</string>
+    <string name="sort_profiles_by_oldest">Sort profiles by oldest</string>
+    <string name="sort_profiles_by_oldest_description">Adds Oldest to the sort menu on profiles, which shows a creator\'s first posts.</string>
 </resources>
