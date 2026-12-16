@@ -2,6 +2,8 @@
 <resources>
     <string name="custom_themes">Custom themes</string>
     <string name="custom_themes_description">Lets you create, edit, share and use themes, including the Reseam theme.</string>
+    <string name="display_name_fonts">Display name fonts</string>
+    <string name="display_name_fonts_description">Brings back the fonts of display name styles, which Google Play doesn\'t deliver to patched apps.</string>
     <string name="add_source_cards">Add source cards</string>
     <string name="add_source_cards_description">Shows patch source links as cards with an Add to Reseam Manager button.</string>
     <string name="clean_outgoing_links">Clean sent links</string>

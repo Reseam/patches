@@ -17,6 +17,7 @@ Tested on Discord 347.12 Stable, Android 16. Other versions are untested.
 - Hide link cards keeps Discord's own emoji and sticker image previews.
 - Clean outgoing links leaves signed URLs unchanged.
 - Add source cards shows each `reseam.app/add` link as a card with the source and an add button, in place of the website preview. Messages that already have components keep them unchanged.
+- Display name fonts leaves out Discord's Medieval and Pricedown fonts, which aren't openly licensed. Names in them keep the default font.
 - Search GIFs on Giphy uses the key giphy.com's own pages use, so Giphy can end it at any time. Discord's categories stay, with their Klipy images.
 - App lock covers Discord's activities from outside, so it has no code for either client.
 - Disable idle status leaves `afk` alone, which decides whether notifications reach the phone.
