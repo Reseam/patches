@@ -38,6 +38,8 @@
     <string name="pause_history_description">Mencegah Reddit mengingat pencarian, postingan yang dibuka, dan komunitas yang dikunjungi.</string>
     <string name="browse_without_account">Jelajahi tanpa akun</string>
     <string name="browse_without_account_description">Membuka Reddit tanpa login terlebih dahulu.</string>
+    <string name="sign_in_with_google">Login dengan Google</string>
+    <string name="sign_in_with_google_description">Membuat login dengan Google berfungsi lagi. Menggunakan Reseam Keyring, aplikasi pendukung kecil yang diinstal saat login pertama.</string>
     <string name="fix_push_notifications">Perbaiki notifikasi push</string>
     <string name="fix_push_notifications_description">Membuat notifikasi push tetap masuk setelah di-patch.</string>
     <string name="skip_nsfw_warning">Lewati peringatan komunitas NSFW</string>

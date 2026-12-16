@@ -38,6 +38,8 @@
     <string name="pause_history_description">不讓 Reddit 記住搜尋內容、開啟的貼文和造訪過的社群。</string>
     <string name="browse_without_account">不登入帳號瀏覽</string>
     <string name="browse_without_account_description">不必先登入即可開啟 Reddit。</string>
+    <string name="sign_in_with_google">使用 Google 登入</string>
+    <string name="sign_in_with_google_description">讓 Google 登入恢復正常。使用 Reseam Keyring，這是首次登入時安裝的小型輔助應用程式。</string>
     <string name="fix_push_notifications">修正推播通知</string>
     <string name="fix_push_notifications_description">讓修補後的應用程式也能收到推播通知。</string>
     <string name="skip_nsfw_warning">略過 NSFW 社群警告</string>

@@ -38,6 +38,8 @@
     <string name="pause_history_description">ไม่ให้ Reddit จดจำการค้นหา โพสต์ที่เปิด และชุมชนที่เข้าชม</string>
     <string name="browse_without_account">ดูโดยไม่ต้องมีบัญชี</string>
     <string name="browse_without_account_description">เปิด Reddit โดยไม่ต้องเข้าสู่ระบบก่อน</string>
+    <string name="sign_in_with_google">ลงชื่อเข้าใช้ด้วย Google</string>
+    <string name="sign_in_with_google_description">ทำให้การเข้าสู่ระบบด้วย Google ใช้งานได้อีกครั้ง โดยใช้ Reseam Keyring ซึ่งเป็นแอปตัวช่วยขนาดเล็กที่ติดตั้งเมื่อลงชื่อเข้าใช้ครั้งแรก</string>
     <string name="fix_push_notifications">แก้ไขการแจ้งเตือนแบบพุช</string>
     <string name="fix_push_notifications_description">ทำให้การแจ้งเตือนแบบพุชยังเข้ามาหลังจากแพตช์แล้ว</string>
     <string name="skip_nsfw_warning">ข้ามคำเตือนชุมชน NSFW</string>

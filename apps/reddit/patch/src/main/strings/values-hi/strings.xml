@@ -38,6 +38,8 @@
     <string name="pause_history_description">Reddit को खोज, खोली गई पोस्ट और देखी गई कम्युनिटी याद रखने से रोकता है।</string>
     <string name="browse_without_account">बिना अकाउंट के ब्राउज़ करें</string>
     <string name="browse_without_account_description">पहले लॉग इन किए बिना Reddit खोलता है।</string>
+    <string name="sign_in_with_google">Google से साइन इन करें</string>
+    <string name="sign_in_with_google_description">Google लॉगिन को फिर से काम करने लायक बनाता है। Reseam Keyring का इस्तेमाल करता है, जो पहली बार साइन इन करने पर इंस्टॉल होने वाला एक छोटा सहायक ऐप है।</string>
     <string name="fix_push_notifications">पुश नोटिफ़िकेशन ठीक करें</string>
     <string name="fix_push_notifications_description">पैच करने के बाद पुश नोटिफ़िकेशन आने लगते हैं।</string>
     <string name="skip_nsfw_warning">NSFW कम्युनिटी की चेतावनी छोड़ें</string>

@@ -38,6 +38,8 @@
     <string name="pause_history_description">Reddit больше не запоминает поисковые запросы, открытые публикации и посещённые сообщества.</string>
     <string name="browse_without_account">Просмотр без аккаунта</string>
     <string name="browse_without_account_description">Открывает Reddit без предварительного входа.</string>
+    <string name="sign_in_with_google">Войти через Google</string>
+    <string name="sign_in_with_google_description">Вход через Google снова работает. Использует Reseam Keyring, небольшое вспомогательное приложение, которое устанавливается при первом входе.</string>
     <string name="fix_push_notifications">Исправить push-уведомления</string>
     <string name="fix_push_notifications_description">Push-уведомления снова приходят после применения патчей.</string>
     <string name="skip_nsfw_warning">Не предупреждать о сообществах 18+</string>

@@ -38,6 +38,8 @@
     <string name="pause_history_description">Ngăn Reddit ghi nhớ tìm kiếm, bài viết đã mở và cộng đồng đã truy cập.</string>
     <string name="browse_without_account">Xem không cần tài khoản</string>
     <string name="browse_without_account_description">Mở Reddit mà không cần đăng nhập trước.</string>
+    <string name="sign_in_with_google">Đăng nhập bằng Google</string>
+    <string name="sign_in_with_google_description">Giúp đăng nhập bằng Google hoạt động trở lại. Dùng Reseam Keyring, một ứng dụng hỗ trợ nhỏ được cài đặt trong lần đăng nhập đầu tiên.</string>
     <string name="fix_push_notifications">Sửa thông báo đẩy</string>
     <string name="fix_push_notifications_description">Giúp thông báo đẩy vẫn đến sau khi vá.</string>
     <string name="skip_nsfw_warning">Bỏ qua cảnh báo cộng đồng NSFW</string>

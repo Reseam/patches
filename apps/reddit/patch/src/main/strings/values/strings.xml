@@ -38,6 +38,8 @@
     <string name="pause_history_description">Stops Reddit from remembering searches, opened posts and visited communities.</string>
     <string name="browse_without_account">Browse without an account</string>
     <string name="browse_without_account_description">Opens Reddit without logging in first.</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="sign_in_with_google_description">Makes the Google login work again. Uses Reseam Keyring, a small helper app it installs at the first sign-in.</string>
     <string name="fix_push_notifications">Fix push notifications</string>
     <string name="fix_push_notifications_description">Makes push notifications arrive after patching.</string>
     <string name="skip_nsfw_warning">Skip NSFW community warning</string>

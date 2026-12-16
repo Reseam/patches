@@ -38,6 +38,8 @@
     <string name="pause_history_description">Reddit nie zapamiętuje już wyszukiwań, otwartych postów ani odwiedzonych społeczności.</string>
     <string name="browse_without_account">Przeglądaj bez konta</string>
     <string name="browse_without_account_description">Otwiera Reddita bez wcześniejszego logowania.</string>
+    <string name="sign_in_with_google">Zaloguj się przez Google</string>
+    <string name="sign_in_with_google_description">Sprawia, że logowanie przez Google znów działa. Używa Reseam Keyring, małej aplikacji pomocniczej instalowanej przy pierwszym logowaniu.</string>
     <string name="fix_push_notifications">Napraw powiadomienia push</string>
     <string name="fix_push_notifications_description">Sprawia, że powiadomienia push docierają po załataniu.</string>
     <string name="skip_nsfw_warning">Pomijaj ostrzeżenie o społeczności NSFW</string>

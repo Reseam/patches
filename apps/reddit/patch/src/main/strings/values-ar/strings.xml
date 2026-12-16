@@ -38,6 +38,8 @@
     <string name="pause_history_description">يمنع Reddit من تذكّر عمليات البحث والمنشورات المفتوحة والمجتمعات التي زرتها.</string>
     <string name="browse_without_account">التصفح بدون حساب</string>
     <string name="browse_without_account_description">يفتح Reddit دون تسجيل الدخول أولًا.</string>
+    <string name="sign_in_with_google">تسجيل الدخول عبر Google</string>
+    <string name="sign_in_with_google_description">يعيد تسجيل الدخول عبر Google إلى العمل. يستخدم Reseam Keyring، وهو تطبيق مساعد صغير يُثبَّت عند أول تسجيل دخول.</string>
     <string name="fix_push_notifications">إصلاح الإشعارات الفورية</string>
     <string name="fix_push_notifications_description">يجعل الإشعارات الفورية تصل بعد التعديل.</string>
     <string name="skip_nsfw_warning">تخطي تحذير مجتمعات NSFW</string>

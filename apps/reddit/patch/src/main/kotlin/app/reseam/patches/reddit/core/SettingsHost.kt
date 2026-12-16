@@ -3,6 +3,7 @@
 
 package app.reseam.patches.reddit.core
 
+import app.reseam.gmscore.settings.GmsCoreStrings
 import app.reseam.pangram.settings.PangramStrings
 import app.reseam.patch.settings.settingsHost
 import app.reseam.patches.bundle.reseamAbout
@@ -13,4 +14,5 @@ val redditSettings = settingsHost("reddit") {
     brand(reseamBrand)
     about(reseamAbout)
     strings(PangramStrings)
+    strings(GmsCoreStrings)
 }

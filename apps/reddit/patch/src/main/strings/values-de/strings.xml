@@ -38,6 +38,8 @@
     <string name="pause_history_description">Verhindert, dass Reddit sich Suchanfragen, geöffnete Beiträge und besuchte Communitys merkt.</string>
     <string name="browse_without_account">Ohne Konto stöbern</string>
     <string name="browse_without_account_description">Öffnet Reddit, ohne dass du dich erst anmelden musst.</string>
+    <string name="sign_in_with_google">Über Google anmelden</string>
+    <string name="sign_in_with_google_description">Sorgt dafür, dass die Anmeldung über Google wieder funktioniert. Nutzt Reseam Keyring, eine kleine Hilfs-App, die bei der ersten Anmeldung installiert wird.</string>
     <string name="fix_push_notifications">Push-Benachrichtigungen reparieren</string>
     <string name="fix_push_notifications_description">Sorgt dafür, dass Push-Benachrichtigungen nach dem Patchen ankommen.</string>
     <string name="skip_nsfw_warning">NSFW-Warnung bei Communitys überspringen</string>

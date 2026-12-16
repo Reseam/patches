@@ -11,6 +11,7 @@ import android.accounts.AccountManagerFuture
 import android.accounts.AccountsException
 import android.accounts.OperationCanceledException
 import android.app.Activity
+import android.content.Context
 import android.content.Intent
 import android.os.Bundle
 import android.os.Parcelable
@@ -38,9 +39,13 @@ private const val CANCELED = 16
  * recreated [hidden] is already waiting for the result.
  */
 @Export
-fun start(hidden: Activity, state: Bundle?): Boolean {
+fun start(hidden: Activity, state: Bundle?): Boolean = !usesGmsCore() && startKeyring(hidden, state)
+
+/** As [start], for an app that keeps its package name and signs in only through Reseam Keyring. */
+@Export
+fun startKeyring(hidden: Activity, state: Bundle?): Boolean {
     val type = hidden.intent.getStringExtra(TYPE)
-    if (usesGmsCore() || (type != BEGIN_SIGN_IN && type != SIGN_IN_INTENT)) return false
+    if (type != BEGIN_SIGN_IN && type != SIGN_IN_INTENT) return false
     if (state != null) return true
     @Suppress("DEPRECATION")
     val request = hidden.intent.getParcelableExtra<Parcelable>(REQUEST) ?: return false
@@ -50,6 +55,11 @@ fun start(hidden: Activity, state: Bundle?): Boolean {
     )
     return true
 }
+
+/** Opens [hiddenActivity], the library's HiddenActivity, with the [request] of a Google button, as versions before 1.6 do. */
+@Export
+fun googleButtonIntent(context: Context, hiddenActivity: String, request: Parcelable): Intent =
+    Intent().setClassName(context, hiddenActivity).putExtra(REQUEST, request)
 
 private class IdTokenRequest(val serverClientId: String, val nonce: String?, val authorizedOnly: Boolean)
 

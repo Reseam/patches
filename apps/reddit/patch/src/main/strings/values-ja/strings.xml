@@ -38,6 +38,8 @@
     <string name="pause_history_description">検索、開いた投稿、訪問したコミュニティを Reddit が記録しないようにします。</string>
     <string name="browse_without_account">アカウントなしで閲覧</string>
     <string name="browse_without_account_description">最初にログインしなくても Reddit を開けます。</string>
+    <string name="sign_in_with_google">Google でログイン</string>
+    <string name="sign_in_with_google_description">Google でのログインを再び使えるようにします。初回ログイン時にインストールされる小さな補助アプリ Reseam Keyring を使用します。</string>
     <string name="fix_push_notifications">プッシュ通知を修正</string>
     <string name="fix_push_notifications_description">パッチ適用後もプッシュ通知が届くようにします。</string>
     <string name="skip_nsfw_warning">NSFW コミュニティの警告をスキップ</string>

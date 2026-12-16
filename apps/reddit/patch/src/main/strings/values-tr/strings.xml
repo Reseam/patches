@@ -38,6 +38,8 @@
     <string name="pause_history_description">Reddit\'in aramaları, açılan gönderileri ve ziyaret edilen toplulukları hatırlamasını engeller.</string>
     <string name="browse_without_account">Hesapsız göz at</string>
     <string name="browse_without_account_description">Reddit\'i önce giriş yapmadan açar.</string>
+    <string name="sign_in_with_google">Google ile giriş yap</string>
+    <string name="sign_in_with_google_description">Google ile girişin yeniden çalışmasını sağlar. İlk girişte yüklenen küçük yardımcı uygulama Reseam Keyring\'i kullanır.</string>
     <string name="fix_push_notifications">Anlık bildirimleri düzelt</string>
     <string name="fix_push_notifications_description">Yamadan sonra anlık bildirimlerin gelmesini sağlar.</string>
     <string name="skip_nsfw_warning">NSFW topluluk uyarısını atla</string>

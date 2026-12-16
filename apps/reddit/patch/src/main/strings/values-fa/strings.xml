@@ -38,6 +38,8 @@
     <string name="pause_history_description">نمی‌گذارد Reddit جستجوها، پست‌های بازشده و انجمن‌های بازدیدشده را به خاطر بسپارد.</string>
     <string name="browse_without_account">مرور بدون حساب</string>
     <string name="browse_without_account_description">Reddit را بدون نیاز به ورود باز می‌کند.</string>
+    <string name="sign_in_with_google">ورود با Google</string>
+    <string name="sign_in_with_google_description">ورود با Google را دوباره ممکن می‌کند. از Reseam Keyring استفاده می‌کند، برنامهٔ کمکی کوچکی که در نخستین ورود نصب می‌شود.</string>
     <string name="fix_push_notifications">رفع مشکل اعلان‌ها</string>
     <string name="fix_push_notifications_description">کاری می‌کند که اعلان‌ها پس از وصله کردن برسند.</string>
     <string name="skip_nsfw_warning">رد شدن از هشدار انجمن‌های بزرگسالانه</string>

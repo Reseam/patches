@@ -38,6 +38,8 @@
     <string name="pause_history_description">Evita que Reddit recuerde las búsquedas, las publicaciones abiertas y las comunidades visitadas.</string>
     <string name="browse_without_account">Explorar sin cuenta</string>
     <string name="browse_without_account_description">Abre Reddit sin iniciar sesión primero.</string>
+    <string name="sign_in_with_google">Iniciar sesión con Google</string>
+    <string name="sign_in_with_google_description">Hace que el inicio de sesión con Google vuelva a funcionar. Usa Reseam Keyring, una pequeña app auxiliar que se instala en el primer inicio de sesión.</string>
     <string name="fix_push_notifications">Arreglar notificaciones push</string>
     <string name="fix_push_notifications_description">Hace que las notificaciones push lleguen después de aplicar los parches.</string>
     <string name="skip_nsfw_warning">Omitir aviso de comunidad NSFW</string>

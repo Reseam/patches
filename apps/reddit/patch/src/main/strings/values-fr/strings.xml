@@ -38,6 +38,8 @@
     <string name="pause_history_description">Empêche Reddit de retenir les recherches, les publications ouvertes et les communautés visitées.</string>
     <string name="browse_without_account">Naviguer sans compte</string>
     <string name="browse_without_account_description">Ouvre Reddit sans connexion préalable.</string>
+    <string name="sign_in_with_google">Se connecter avec Google</string>
+    <string name="sign_in_with_google_description">Fait de nouveau fonctionner la connexion avec Google. Utilise Reseam Keyring, une petite application auxiliaire installée lors de la première connexion.</string>
     <string name="fix_push_notifications">Réparer les notifications push</string>
     <string name="fix_push_notifications_description">Fait arriver les notifications push après l’application des patchs.</string>
     <string name="skip_nsfw_warning">Ignorer l’avertissement des communautés NSFW</string>

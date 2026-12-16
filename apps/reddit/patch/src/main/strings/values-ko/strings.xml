@@ -38,6 +38,8 @@
     <string name="pause_history_description">Reddit이 검색, 열어 본 게시물, 방문한 커뮤니티를 기억하지 않게 합니다.</string>
     <string name="browse_without_account">계정 없이 둘러보기</string>
     <string name="browse_without_account_description">먼저 로그인하지 않아도 Reddit을 엽니다.</string>
+    <string name="sign_in_with_google">Google 계정으로 로그인</string>
+    <string name="sign_in_with_google_description">Google 로그인이 다시 작동하게 합니다. 처음 로그인할 때 설치되는 작은 도우미 앱 Reseam Keyring을 사용합니다.</string>
     <string name="fix_push_notifications">푸시 알림 수정</string>
     <string name="fix_push_notifications_description">패치 후에도 푸시 알림이 오도록 합니다.</string>
     <string name="skip_nsfw_warning">NSFW 커뮤니티 경고 건너뛰기</string>

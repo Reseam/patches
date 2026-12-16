@@ -23,11 +23,11 @@ import app.reseam.patch.point
  */
 fun PatchRuntime.credentialManagerSignIn() {
     platformCredentialProvider.alwaysReturn(false)
-    hiddenActivityDispatch.before { whenTrue(GoogleIdSignIn.start(thisObject, param(0))) { returnVoid() } }
+    hiddenActivityDispatch(HIDDEN_ACTIVITY).before { whenTrue(GoogleIdSignIn.start(thisObject, param(0))) { returnVoid() } }
     addRequestActivity(GoogleIdActivity)
 }
 
-private val platformCredentialProvider = method("platformCredentialProvider") {
+internal val platformCredentialProvider = method("platformCredentialProvider") {
     name("isAvailableOnDevice")
     params()
     returns(Type.Boolean)
@@ -38,9 +38,9 @@ private const val HIDDEN_ACTIVITY = "androidx.credentials.playservices.HiddenAct
 
 // The waiting-for-result check in onCreate, after the result receiver and saved state are read and
 // before the per-type handlers, which minified apps inline.
-private val hiddenActivityDispatch = klass(HIDDEN_ACTIVITY)
+internal fun hiddenActivityDispatch(hiddenActivity: String) = klass(hiddenActivity)
     .method("onCreate")
     .point {
         opcode(Opcode.IGET_BOOLEAN)
-        field { owner(HIDDEN_ACTIVITY) }
+        field { owner(hiddenActivity) }
     }
