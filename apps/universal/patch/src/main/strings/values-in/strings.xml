@@ -27,16 +27,16 @@
     <string name="report_play_store_installer">Laporkan Play Store sebagai penginstal</string>
     <string name="report_play_store_installer_description">Membuat aplikasi menganggap dirinya dipasang dari Google Play.</string>
     <string name="spoof_permissions">Palsukan izin</string>
-    <string name="spoof_permissions_description">Membuat aplikasi melihat izin yang kamu pilih sebagai diberikan, tanpa mendapatkan data asli melaluinya: kontak, log panggilan, pesan, lokasi, detail ponsel, kamera, dan mikrofon tetap kosong atau menampilkan entri pengganti.</string>
+    <string name="spoof_permissions_description">Membuat aplikasi melihat izin yang Anda pilih sebagai diberikan. Patch menghapusnya dari aplikasi, sehingga Android tidak pernah memberikannya dan aplikasi tidak mendapat data asli: kontak, log panggilan, pesan, lokasi, detail ponsel, kamera, dan mikrofon tetap kosong atau menampilkan entri pengganti.</string>
     <string name="spoof_permissions_permissions">Izin</string>
-    <string name="spoof_permissions_permissions_description">Izin yang dilihat aplikasi sebagai diberikan, seperti READ_CONTACTS atau android.permission.CAMERA. * memalsukan semua izin.</string>
+    <string name="spoof_permissions_permissions_description">Izin yang dilihat aplikasi sebagai diberikan, misalnya READ_CONTACTS atau android.permission.CAMERA. * memalsukan setiap izin yang diminta aplikasi dan memiliki data pengganti: kontak, log panggilan, pesan, telepon, lokasi, kalender, kamera, dan mikrofon.</string>
     <string name="spoof_permissions_contacts">Kontak</string>
     <string name="spoof_permissions_call_log">Log panggilan</string>
     <string name="spoof_permissions_sms">Pesan</string>
     <string name="spoof_permissions_phone">Telepon</string>
     <string name="spoof_permissions_location">Lokasi</string>
     <string name="spoof_permissions_camera_and_microphone">Kamera dan mikrofon</string>
-    <string name="spoof_permissions_every_permission">Semua izin</string>
+    <string name="spoof_permissions_every_permission">Semua izin yang didukung</string>
     <string name="spoof_permissions_dummy_contacts">Kontak pengganti</string>
     <string name="spoof_permissions_dummy_contacts_description">Kontak yang dilihat aplikasi saat membaca kontak yang dipalsukan, satu per entri dalam format name=number. Kosong berarti tidak ada kontak.</string>
     <string name="spoof_permissions_dummy_calls">Panggilan pengganti</string>

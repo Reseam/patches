@@ -27,16 +27,16 @@
     <string name="report_play_store_installer">Yükleyici olarak Play Store bildir</string>
     <string name="report_play_store_installer_description">Uygulamanın kendisini Google Play\'den yüklenmiş görmesini sağlar.</string>
     <string name="spoof_permissions">İzinleri taklit et</string>
-    <string name="spoof_permissions_description">Uygulamanın seçtiğin izinleri verilmiş görmesini sağlar, ancak bu izinler üzerinden gerçek veri almaz: kişiler, arama kayıtları, mesajlar, konum, telefon bilgileri, kamera ve mikrofon boş kalır veya yer tutucu kayıtlar gösterir.</string>
+    <string name="spoof_permissions_description">Seçtiğin izinleri uygulamaya verilmiş gibi gösterir. Yama bunları uygulamadan kaldırır; böylece Android bunları hiç vermez ve uygulama gerçek veri almaz: kişiler, arama kayıtları, mesajlar, konum, telefon bilgileri, kamera ve mikrofon boş kalır ya da yedek girişler gösterir.</string>
     <string name="spoof_permissions_permissions">İzinler</string>
-    <string name="spoof_permissions_permissions_description">Uygulamanın verilmiş gördüğü izinler; örneğin READ_CONTACTS veya android.permission.CAMERA. * tüm izinleri taklit eder.</string>
+    <string name="spoof_permissions_permissions_description">Uygulamanın verilmiş gördüğü izinler; örneğin READ_CONTACTS veya android.permission.CAMERA. *, uygulamanın istediği ve yedek verisi olan her izni taklit eder: kişiler, arama kayıtları, mesajlar, telefon, konum, takvim, kamera ve mikrofon.</string>
     <string name="spoof_permissions_contacts">Kişiler</string>
     <string name="spoof_permissions_call_log">Arama kayıtları</string>
     <string name="spoof_permissions_sms">Mesajlar</string>
     <string name="spoof_permissions_phone">Telefon</string>
     <string name="spoof_permissions_location">Konum</string>
     <string name="spoof_permissions_camera_and_microphone">Kamera ve mikrofon</string>
-    <string name="spoof_permissions_every_permission">Tüm izinler</string>
+    <string name="spoof_permissions_every_permission">Desteklenen tüm izinler</string>
     <string name="spoof_permissions_dummy_contacts">Yer tutucu kişiler</string>
     <string name="spoof_permissions_dummy_contacts_description">Uygulamanın taklit edilen kişileri okurken gördüğü kişiler; her girişte bir tane, name=number biçiminde. Boş bırakılırsa kişi gösterilmez.</string>
     <string name="spoof_permissions_dummy_calls">Yer tutucu aramalar</string>

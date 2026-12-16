@@ -27,16 +27,16 @@
     <string name="report_play_store_installer">Повідомляти Play Маркет як інсталятор</string>
     <string name="report_play_store_installer_description">Застосунок вважає, що його встановлено з Google Play.</string>
     <string name="spoof_permissions">Підробити дозволи</string>
-    <string name="spoof_permissions_description">Застосунок бачить вибрані дозволи як надані, але не отримує через них справжніх даних: контакти, журнал викликів, повідомлення, місцезнаходження, дані телефона, камера й мікрофон залишаються порожніми або показують підставні записи.</string>
+    <string name="spoof_permissions_description">Застосунок бачить вибрані дозволи як надані. Патч прибирає їх із застосунку, тож Android ніколи їх не надає, і застосунок не отримує справжніх даних: контакти, журнали дзвінків, повідомлення, місцезнаходження, дані телефона, камера й мікрофон лишаються порожніми або показують підставні записи.</string>
     <string name="spoof_permissions_permissions">Дозволи</string>
-    <string name="spoof_permissions_permissions_description">Дозволи, які застосунок бачить як надані, наприклад READ_CONTACTS або android.permission.CAMERA. * підробляє всі дозволи.</string>
+    <string name="spoof_permissions_permissions_description">Дозволи, які застосунок бачить як надані, як-от READ_CONTACTS або android.permission.CAMERA. * підробляє кожен запитаний застосунком дозвіл, для якого є підставні дані: контакти, журнали дзвінків, повідомлення, телефон, місцезнаходження, календар, камеру й мікрофон.</string>
     <string name="spoof_permissions_contacts">Контакти</string>
     <string name="spoof_permissions_call_log">Журнал викликів</string>
     <string name="spoof_permissions_sms">Повідомлення</string>
     <string name="spoof_permissions_phone">Телефон</string>
     <string name="spoof_permissions_location">Місцезнаходження</string>
     <string name="spoof_permissions_camera_and_microphone">Камера й мікрофон</string>
-    <string name="spoof_permissions_every_permission">Усі дозволи</string>
+    <string name="spoof_permissions_every_permission">Усі підтримувані дозволи</string>
     <string name="spoof_permissions_dummy_contacts">Підставні контакти</string>
     <string name="spoof_permissions_dummy_contacts_description">Контакти, які застосунок бачить під час читання підроблених контактів, по одному на запис у вигляді name=number. Порожньо — контактів немає.</string>
     <string name="spoof_permissions_dummy_calls">Підставні виклики</string>

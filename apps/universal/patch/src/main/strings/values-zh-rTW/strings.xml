@@ -27,16 +27,16 @@
     <string name="report_play_store_installer">回報 Play 商店為安裝來源</string>
     <string name="report_play_store_installer_description">讓應用程式認為自己是從 Google Play 安裝的。</string>
     <string name="spoof_permissions">偽裝權限</string>
-    <string name="spoof_permissions_description">讓應用程式認為你選擇的權限已獲授予，但不會透過這些權限取得真實資料：聯絡人、通話記錄、簡訊、位置、手機資訊、相機和麥克風會保持空白或顯示替代項目。</string>
+    <string name="spoof_permissions_description">讓應用程式將你選擇的權限視為已授予。修補程式會從應用程式中移除這些權限，因此 Android 永遠不會授予它們，應用程式也拿不到真實資料：聯絡人、通話記錄、簡訊、位置、手機資訊、相機和麥克風都為空或顯示替代項目。</string>
     <string name="spoof_permissions_permissions">權限</string>
-    <string name="spoof_permissions_permissions_description">應用程式視為已授予的權限，例如 READ_CONTACTS 或 android.permission.CAMERA。* 會偽裝所有權限。</string>
+    <string name="spoof_permissions_permissions_description">應用程式視為已授予的權限，例如 READ_CONTACTS 或 android.permission.CAMERA。* 會偽裝應用程式要求的每個有替代資料的權限：聯絡人、通話記錄、簡訊、電話、位置、日曆、相機和麥克風。</string>
     <string name="spoof_permissions_contacts">聯絡人</string>
     <string name="spoof_permissions_call_log">通話記錄</string>
     <string name="spoof_permissions_sms">簡訊</string>
     <string name="spoof_permissions_phone">電話</string>
     <string name="spoof_permissions_location">位置</string>
     <string name="spoof_permissions_camera_and_microphone">相機和麥克風</string>
-    <string name="spoof_permissions_every_permission">所有權限</string>
+    <string name="spoof_permissions_every_permission">所有支援的權限</string>
     <string name="spoof_permissions_dummy_contacts">替代聯絡人</string>
     <string name="spoof_permissions_dummy_contacts_description">應用程式讀取被偽裝的聯絡人時看到的聯絡人，每個項目一位，格式為 name=number。留空則不顯示聯絡人。</string>
     <string name="spoof_permissions_dummy_calls">替代通話</string>

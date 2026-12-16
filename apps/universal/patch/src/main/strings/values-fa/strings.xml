@@ -27,16 +27,16 @@
     <string name="report_play_store_installer">معرفی Play Store به‌عنوان نصب‌کننده</string>
     <string name="report_play_store_installer_description">کاری می‌کند که برنامه خودش را نصب‌شده از Google Play ببیند.</string>
     <string name="spoof_permissions">جعل مجوزها</string>
-    <string name="spoof_permissions_description">باعث می‌شود برنامه مجوزهایی را که انتخاب می‌کنید اعطاشده ببیند، بدون اینکه از طریق آن‌ها داده واقعی دریافت کند: مخاطبین، گزارش تماس‌ها، پیام‌ها، مکان، اطلاعات تلفن، دوربین و میکروفون خالی می‌مانند یا مورد جایگزین نشان می‌دهند.</string>
+    <string name="spoof_permissions_description">کاری می‌کند که برنامه مجوزهای انتخابی شما را اعطاشده ببیند. وصله این مجوزها را از برنامه حذف می‌کند، پس Android هرگز آن‌ها را اعطا نمی‌کند و برنامه داده واقعی دریافت نمی‌کند: مخاطبین، گزارش تماس‌ها، پیام‌ها، مکان، اطلاعات تلفن، دوربین و میکروفون خالی می‌مانند یا ورودی‌های جایگزین نشان می‌دهند.</string>
     <string name="spoof_permissions_permissions">مجوزها</string>
-    <string name="spoof_permissions_permissions_description">مجوزهایی که برنامه اعطاشده می‌بیند، مانند READ_CONTACTS یا android.permission.CAMERA. * همه مجوزها را جعل می‌کند.</string>
+    <string name="spoof_permissions_permissions_description">مجوزهایی که برنامه آن‌ها را اعطاشده می‌بیند، مانند READ_CONTACTS یا android.permission.CAMERA. * هر مجوزی را که برنامه درخواست می‌کند و داده جایگزین دارد جعل می‌کند: مخاطبین، گزارش تماس‌ها، پیام‌ها، تلفن، مکان، تقویم، دوربین و میکروفون.</string>
     <string name="spoof_permissions_contacts">مخاطبین</string>
     <string name="spoof_permissions_call_log">گزارش تماس‌ها</string>
     <string name="spoof_permissions_sms">پیام‌ها</string>
     <string name="spoof_permissions_phone">تلفن</string>
     <string name="spoof_permissions_location">مکان</string>
     <string name="spoof_permissions_camera_and_microphone">دوربین و میکروفون</string>
-    <string name="spoof_permissions_every_permission">همه مجوزها</string>
+    <string name="spoof_permissions_every_permission">همه مجوزهای پشتیبانی‌شده</string>
     <string name="spoof_permissions_dummy_contacts">مخاطبین جایگزین</string>
     <string name="spoof_permissions_dummy_contacts_description">مخاطبینی که برنامه هنگام خواندن مخاطبین جعلی می‌بیند، هر مورد یکی به شکل name=number. اگر خالی باشد مخاطبی نشان داده نمی‌شود.</string>
     <string name="spoof_permissions_dummy_calls">تماس‌های جایگزین</string>

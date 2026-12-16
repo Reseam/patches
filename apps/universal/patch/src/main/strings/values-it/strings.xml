@@ -27,16 +27,16 @@
     <string name="report_play_store_installer">Indica il Play Store come installatore</string>
     <string name="report_play_store_installer_description">Fa credere all’app di essere stata installata da Google Play.</string>
     <string name="spoof_permissions">Simula i permessi</string>
-    <string name="spoof_permissions_description">Fa vedere all’app come concessi i permessi scelti, senza che ottenga dati reali tramite essi: contatti, registro chiamate, messaggi, posizione, dati del telefono, fotocamera e microfono restano vuoti o mostrano voci fittizie.</string>
+    <string name="spoof_permissions_description">Fa vedere all’app come concessi i permessi che scegli. La patch li toglie dall’app, così Android non li concede mai e l’app non riceve dati reali: contatti, registri chiamate, messaggi, posizione, dati del telefono, fotocamera e microfono restano vuoti o mostrano voci sostitutive.</string>
     <string name="spoof_permissions_permissions">Permessi</string>
-    <string name="spoof_permissions_permissions_description">I permessi che l’app vede come concessi, come READ_CONTACTS o android.permission.CAMERA. * simula tutti i permessi.</string>
+    <string name="spoof_permissions_permissions_description">I permessi che l’app vede come concessi, come READ_CONTACTS o android.permission.CAMERA. * simula ogni permesso richiesto dall’app che ha dati sostitutivi: contatti, registri chiamate, messaggi, telefono, posizione, calendario, fotocamera e microfono.</string>
     <string name="spoof_permissions_contacts">Contatti</string>
     <string name="spoof_permissions_call_log">Registro chiamate</string>
     <string name="spoof_permissions_sms">Messaggi</string>
     <string name="spoof_permissions_phone">Telefono</string>
     <string name="spoof_permissions_location">Posizione</string>
     <string name="spoof_permissions_camera_and_microphone">Fotocamera e microfono</string>
-    <string name="spoof_permissions_every_permission">Tutti i permessi</string>
+    <string name="spoof_permissions_every_permission">Tutti i permessi supportati</string>
     <string name="spoof_permissions_dummy_contacts">Contatti fittizi</string>
     <string name="spoof_permissions_dummy_contacts_description">Contatti che l’app vede quando legge contatti simulati, uno per voce nel formato name=number. Vuoto non mostra contatti.</string>
     <string name="spoof_permissions_dummy_calls">Chiamate fittizie</string>

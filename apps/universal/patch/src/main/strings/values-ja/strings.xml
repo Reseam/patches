@@ -27,16 +27,16 @@
     <string name="report_play_store_installer">インストーラーを Play ストアと申告</string>
     <string name="report_play_store_installer_description">アプリに、Google Play からインストールされたと認識させます。</string>
     <string name="spoof_permissions">権限を偽装</string>
-    <string name="spoof_permissions_description">選んだ権限が許可されているようにアプリに見せますが、その権限で本物のデータは渡しません。連絡先、通話履歴、メッセージ、位置情報、電話の情報、カメラ、マイクは空になるか代わりの項目が表示されます。</string>
+    <string name="spoof_permissions_description">選んだ権限が許可されているようにアプリに見せます。パッチはそれらの権限をアプリから取り除くため、Android は決して許可せず、アプリは本物のデータを受け取りません。連絡先、通話履歴、メッセージ、位置情報、電話の情報、カメラ、マイクは空になるか代わりの項目が表示されます。</string>
     <string name="spoof_permissions_permissions">権限</string>
-    <string name="spoof_permissions_permissions_description">アプリに許可済みと見せる権限です（例: READ_CONTACTS、android.permission.CAMERA）。* はすべての権限を偽装します。</string>
+    <string name="spoof_permissions_permissions_description">アプリに許可済みと見せる権限です（例: READ_CONTACTS、android.permission.CAMERA）。* は、アプリが要求する権限のうち代わりのデータがあるもの（連絡先、通話履歴、メッセージ、電話、位置情報、カレンダー、カメラ、マイク）をすべて偽装します。</string>
     <string name="spoof_permissions_contacts">連絡先</string>
     <string name="spoof_permissions_call_log">通話履歴</string>
     <string name="spoof_permissions_sms">メッセージ</string>
     <string name="spoof_permissions_phone">電話</string>
     <string name="spoof_permissions_location">位置情報</string>
     <string name="spoof_permissions_camera_and_microphone">カメラとマイク</string>
-    <string name="spoof_permissions_every_permission">すべての権限</string>
+    <string name="spoof_permissions_every_permission">対応するすべての権限</string>
     <string name="spoof_permissions_dummy_contacts">代わりの連絡先</string>
     <string name="spoof_permissions_dummy_contacts_description">偽装した連絡先を読むときにアプリに見せる連絡先です。1 項目に 1 件、name=number の形式で入力します。空欄なら連絡先は表示されません。</string>
     <string name="spoof_permissions_dummy_calls">代わりの通話</string>

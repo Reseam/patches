@@ -27,16 +27,16 @@
     <string name="report_play_store_installer">Informar a Play Store como instalador</string>
     <string name="report_play_store_installer_description">Faz o app se ver como instalado pelo Google Play.</string>
     <string name="spoof_permissions">Falsificar permissões</string>
-    <string name="spoof_permissions_description">Faz o app ver como concedidas as permissões que você escolher, sem receber dados reais por meio delas: contatos, registros de chamadas, mensagens, localização, dados do telefone, câmera e microfone ficam vazios ou mostram entradas fictícias.</string>
+    <string name="spoof_permissions_description">Faz o app ver como concedidas as permissões que você escolher. O patch as remove do app, então o Android nunca as concede e o app não recebe dados reais: contatos, registros de chamadas, mensagens, localização, dados do telefone, câmera e microfone ficam vazios ou mostram entradas substitutas.</string>
     <string name="spoof_permissions_permissions">Permissões</string>
-    <string name="spoof_permissions_permissions_description">As permissões que o app vê como concedidas, como READ_CONTACTS ou android.permission.CAMERA. * falsifica todas as permissões.</string>
+    <string name="spoof_permissions_permissions_description">As permissões que o app vê como concedidas, como READ_CONTACTS ou android.permission.CAMERA. * falsifica cada permissão que o app pede e que tem dados substitutos: contatos, registros de chamadas, mensagens, telefone, localização, agenda, câmera e microfone.</string>
     <string name="spoof_permissions_contacts">Contatos</string>
     <string name="spoof_permissions_call_log">Registros de chamadas</string>
     <string name="spoof_permissions_sms">Mensagens</string>
     <string name="spoof_permissions_phone">Telefone</string>
     <string name="spoof_permissions_location">Localização</string>
     <string name="spoof_permissions_camera_and_microphone">Câmera e microfone</string>
-    <string name="spoof_permissions_every_permission">Todas as permissões</string>
+    <string name="spoof_permissions_every_permission">Todas as permissões compatíveis</string>
     <string name="spoof_permissions_dummy_contacts">Contatos fictícios</string>
     <string name="spoof_permissions_dummy_contacts_description">Contatos que o app vê ao ler contatos falsificados, um por entrada no formato name=number. Vazio não mostra contatos.</string>
     <string name="spoof_permissions_dummy_calls">Chamadas fictícias</string>

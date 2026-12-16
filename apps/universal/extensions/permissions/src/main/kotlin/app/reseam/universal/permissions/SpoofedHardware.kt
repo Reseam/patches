@@ -12,7 +12,9 @@ import android.hardware.Camera
 import android.hardware.camera2.CameraAccessException
 import android.hardware.camera2.CameraDevice
 import android.hardware.camera2.CameraManager
+import android.media.AudioFormat
 import android.media.AudioRecord
+import android.media.MediaRecorder
 import android.media.MediaSyncEvent
 import android.os.Handler
 import app.reseam.runtime.Export
@@ -41,6 +43,26 @@ fun openCamera(manager: CameraManager, cameraId: String, executor: Executor, cal
     manager.openCamera(cameraId, executor, callback)
 }
 
+/**
+ * A recorder Android can't set up without the microphone. The builder refuses one, but the constructor returns it
+ * uninitialized, which apps check for, so the app gets that instead of a crash.
+ */
+@Export
+fun build(builder: AudioRecord.Builder): AudioRecord =
+    try {
+        builder.build()
+    } catch (refused: UnsupportedOperationException) {
+        if (!usesStandIn(RECORD_AUDIO)) throw refused
+        unavailableRecorder()
+    }
+
+private fun unavailableRecorder(): AudioRecord {
+    val rate = 16_000
+    val channel = AudioFormat.CHANNEL_IN_MONO
+    val encoding = AudioFormat.ENCODING_PCM_16BIT
+    return AudioRecord(MediaRecorder.AudioSource.MIC, rate, channel, encoding, AudioRecord.getMinBufferSize(rate, channel, encoding))
+}
+
 /** The recording never starts, so the app reads no audio. */
 @Export
 fun startRecording(recorder: AudioRecord) {
@@ -50,4 +72,9 @@ fun startRecording(recorder: AudioRecord) {
 @Export(name = "startRecordingAt")
 fun startRecording(recorder: AudioRecord, syncEvent: MediaSyncEvent) {
     if (!usesStandIn(RECORD_AUDIO)) recorder.startRecording(syncEvent)
+}
+
+@Export
+fun stop(recorder: AudioRecord) {
+    if (recorder.state == AudioRecord.STATE_INITIALIZED || !usesStandIn(RECORD_AUDIO)) recorder.stop()
 }

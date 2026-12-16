@@ -5,16 +5,13 @@ package app.reseam.patches.universal
 
 import app.reseam.patch.BytecodeScope
 import app.reseam.patch.ExtMethod
-import app.reseam.patch.descriptor
 import app.reseam.patch.dex.Opcode
 import app.reseam.patch.dex.methodRef
 import app.reseam.patch.dex.parameterTypes
 import app.reseam.patch.dex.returnType
 import app.reseam.patch.methods
 import app.reseam.patch.points
-import app.reseam.patch.proto
 import app.reseam.patch.redirectTo
-import app.reseam.patch.types.MethodRef
 
 private const val OBJECT = "Ljava/lang/Object;"
 
@@ -41,16 +38,6 @@ internal fun isActivity(platformClass: String) =
 internal fun isFragment(platformClass: String) =
     (platformClass.startsWith("Landroid/app/") || platformClass.startsWith("Landroid/preference/")) &&
         platformClass.endsWith("Fragment;")
-
-/**
- * Redirects calls to the instance methods of [owner], each named as its pair's first value, to the extension method
- * that takes the object first. Overloads of one name pair with different extension methods.
- */
-internal fun BytecodeScope.redirectOn(owner: String, vararg methods: Pair<String, ExtMethod>): Int =
-    methods.sumOf { (name, to) ->
-        val parameters = to.ref.parameterTypes.drop(1).toTypedArray()
-        redirectCalls(MethodRef(descriptor(owner), name, proto(to.ref.returnType, *parameters)), to)
-    }
 
 /**
  * Redirects calls to [name] made on a platform class or on an app class built on one, when [accepts] takes that

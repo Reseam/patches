@@ -27,16 +27,16 @@
     <string name="report_play_store_installer">Indicar Play Store como instalador</string>
     <string name="report_play_store_installer_description">Hace que la app se vea como instalada desde Google Play.</string>
     <string name="spoof_permissions">Falsear permisos</string>
-    <string name="spoof_permissions_description">Hace que la app vea como concedidos los permisos que elijas, sin obtener datos reales a través de ellos: contactos, registros de llamadas, mensajes, ubicación, datos del teléfono, cámara y micrófono quedan vacíos o muestran entradas de relleno.</string>
+    <string name="spoof_permissions_description">Hace que la app vea como concedidos los permisos que elijas. El parche se los quita a la app, así que Android nunca los concede y la app no obtiene datos reales: los contactos, registros de llamadas, mensajes, ubicación, datos del teléfono, cámara y micrófono quedan vacíos o muestran entradas sustitutas.</string>
     <string name="spoof_permissions_permissions">Permisos</string>
-    <string name="spoof_permissions_permissions_description">Los permisos que la app ve como concedidos, como READ_CONTACTS o android.permission.CAMERA. * falsea todos los permisos.</string>
+    <string name="spoof_permissions_permissions_description">Los permisos que la app ve como concedidos, como READ_CONTACTS o android.permission.CAMERA. * falsea cada permiso que pide la app y que tiene datos sustitutos: contactos, registros de llamadas, mensajes, teléfono, ubicación, calendario, cámara y micrófono.</string>
     <string name="spoof_permissions_contacts">Contactos</string>
     <string name="spoof_permissions_call_log">Registros de llamadas</string>
     <string name="spoof_permissions_sms">Mensajes</string>
     <string name="spoof_permissions_phone">Teléfono</string>
     <string name="spoof_permissions_location">Ubicación</string>
     <string name="spoof_permissions_camera_and_microphone">Cámara y micrófono</string>
-    <string name="spoof_permissions_every_permission">Todos los permisos</string>
+    <string name="spoof_permissions_every_permission">Todos los permisos compatibles</string>
     <string name="spoof_permissions_dummy_contacts">Contactos de relleno</string>
     <string name="spoof_permissions_dummy_contacts_description">Contactos que ve la app al leer contactos falseados, uno por entrada como name=number. Vacío no muestra contactos.</string>
     <string name="spoof_permissions_dummy_calls">Llamadas de relleno</string>

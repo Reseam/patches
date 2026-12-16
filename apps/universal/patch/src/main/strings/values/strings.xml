@@ -27,16 +27,16 @@
     <string name="report_play_store_installer">Report Play Store as installer</string>
     <string name="report_play_store_installer_description">Makes the app see itself as installed from Google Play.</string>
     <string name="spoof_permissions">Spoof permissions</string>
-    <string name="spoof_permissions_description">Makes the app see the permissions you choose as granted, while it gets no real data through them: contacts, call logs, messages, location, phone details, camera and microphone stay empty or show stand-in entries.</string>
+    <string name="spoof_permissions_description">Makes the app see the permissions you choose as granted. The patch takes them out of the app, so Android never grants them and the app gets no real data: contacts, call logs, messages, location, phone details, camera and microphone stay empty or show stand-in entries.</string>
     <string name="spoof_permissions_permissions">Permissions</string>
-    <string name="spoof_permissions_permissions_description">The permissions the app sees as granted, such as READ_CONTACTS or android.permission.CAMERA. * spoofs every permission.</string>
+    <string name="spoof_permissions_permissions_description">The permissions the app sees as granted, such as READ_CONTACTS or android.permission.CAMERA. * spoofs each permission the app requests that has stand-in data: contacts, call logs, messages, phone, location, calendar, camera and microphone.</string>
     <string name="spoof_permissions_contacts">Contacts</string>
     <string name="spoof_permissions_call_log">Call logs</string>
     <string name="spoof_permissions_sms">Messages</string>
     <string name="spoof_permissions_phone">Phone</string>
     <string name="spoof_permissions_location">Location</string>
     <string name="spoof_permissions_camera_and_microphone">Camera and microphone</string>
-    <string name="spoof_permissions_every_permission">Every permission</string>
+    <string name="spoof_permissions_every_permission">Every supported permission</string>
     <string name="spoof_permissions_dummy_contacts">Stand-in contacts</string>
     <string name="spoof_permissions_dummy_contacts_description">Contacts the app sees while it reads spoofed contacts, one per entry as name=number. Empty shows no contacts.</string>
     <string name="spoof_permissions_dummy_calls">Stand-in calls</string>

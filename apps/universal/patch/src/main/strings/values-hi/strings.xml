@@ -27,16 +27,16 @@
     <string name="report_play_store_installer">Play Store को इंस्टॉलर बताएँ</string>
     <string name="report_play_store_installer_description">ऐप को लगता है कि वह Google Play से इंस्टॉल हुआ है।</string>
     <string name="spoof_permissions">अनुमतियाँ बदलकर दिखाएँ</string>
-    <string name="spoof_permissions_description">ऐप को आपकी चुनी हुई अनुमतियाँ मिली हुई दिखाता है, पर उनके ज़रिए उसे असली डेटा नहीं मिलता: संपर्क, कॉल लॉग, मैसेज, लोकेशन, फ़ोन की जानकारी, कैमरा और माइक्रोफ़ोन खाली रहते हैं या बदले में दी गई एंट्री दिखाते हैं।</string>
+    <string name="spoof_permissions_description">ऐप को आपकी चुनी हुई अनुमतियाँ दी गई दिखाता है। पैच उन्हें ऐप से हटा देता है, इसलिए Android उन्हें कभी नहीं देता और ऐप को असली डेटा नहीं मिलता: संपर्क, कॉल लॉग, मैसेज, जगह, फ़ोन की जानकारी, कैमरा और माइक्रोफ़ोन खाली रहते हैं या बदले की एंट्री दिखाते हैं।</string>
     <string name="spoof_permissions_permissions">अनुमतियाँ</string>
-    <string name="spoof_permissions_permissions_description">वे अनुमतियाँ जिन्हें ऐप मिली हुई देखता है, जैसे READ_CONTACTS या android.permission.CAMERA। * हर अनुमति बदलकर दिखाता है।</string>
+    <string name="spoof_permissions_permissions_description">वे अनुमतियाँ जो ऐप को दी गई दिखती हैं, जैसे READ_CONTACTS या android.permission.CAMERA। * ऐप की माँगी हर उस अनुमति की नकल करता है जिसका बदले का डेटा है: संपर्क, कॉल लॉग, मैसेज, फ़ोन, जगह, कैलेंडर, कैमरा और माइक्रोफ़ोन।</string>
     <string name="spoof_permissions_contacts">संपर्क</string>
     <string name="spoof_permissions_call_log">कॉल लॉग</string>
     <string name="spoof_permissions_sms">मैसेज</string>
     <string name="spoof_permissions_phone">फ़ोन</string>
     <string name="spoof_permissions_location">लोकेशन</string>
     <string name="spoof_permissions_camera_and_microphone">कैमरा और माइक्रोफ़ोन</string>
-    <string name="spoof_permissions_every_permission">हर अनुमति</string>
+    <string name="spoof_permissions_every_permission">सभी समर्थित अनुमतियाँ</string>
     <string name="spoof_permissions_dummy_contacts">बदले के संपर्क</string>
     <string name="spoof_permissions_dummy_contacts_description">बदली हुई संपर्क सूची पढ़ते समय ऐप को दिखने वाले संपर्क, हर एंट्री में एक, name=number के रूप में। खाली छोड़ने पर कोई संपर्क नहीं दिखता।</string>
     <string name="spoof_permissions_dummy_calls">बदले की कॉल</string>

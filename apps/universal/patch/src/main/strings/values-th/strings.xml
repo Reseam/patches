@@ -27,16 +27,16 @@
     <string name="report_play_store_installer">รายงานว่า Play Store เป็นตัวติดตั้ง</string>
     <string name="report_play_store_installer_description">ทำให้แอปเห็นว่าตัวเองติดตั้งจาก Google Play</string>
     <string name="spoof_permissions">ปลอมสิทธิ์</string>
-    <string name="spoof_permissions_description">ทำให้แอปเห็นสิทธิ์ที่คุณเลือกว่าได้รับอนุญาตแล้ว แต่ไม่ได้รับข้อมูลจริงผ่านสิทธิ์เหล่านั้น: รายชื่อติดต่อ ประวัติการโทร ข้อความ ตำแหน่ง ข้อมูลโทรศัพท์ กล้อง และไมโครโฟนจะว่างเปล่าหรือแสดงรายการแทน</string>
+    <string name="spoof_permissions_description">ทำให้แอปเห็นว่าสิทธิ์ที่คุณเลือกได้รับอนุญาตแล้ว แพตช์จะนำสิทธิ์เหล่านี้ออกจากแอป Android จึงไม่ให้สิทธิ์เลยและแอปไม่ได้รับข้อมูลจริง: รายชื่อติดต่อ ประวัติการโทร ข้อความ ตำแหน่ง ข้อมูลโทรศัพท์ กล้อง และไมโครโฟนจะว่างเปล่าหรือแสดงรายการแทน</string>
     <string name="spoof_permissions_permissions">สิทธิ์</string>
-    <string name="spoof_permissions_permissions_description">สิทธิ์ที่แอปเห็นว่าได้รับอนุญาตแล้ว เช่น READ_CONTACTS หรือ android.permission.CAMERA ส่วน * จะปลอมทุกสิทธิ์</string>
+    <string name="spoof_permissions_permissions_description">สิทธิ์ที่แอปเห็นว่าได้รับอนุญาต เช่น READ_CONTACTS หรือ android.permission.CAMERA * ปลอมทุกสิทธิ์ที่แอปขอและมีข้อมูลแทน: รายชื่อติดต่อ ประวัติการโทร ข้อความ โทรศัพท์ ตำแหน่ง ปฏิทิน กล้อง และไมโครโฟน</string>
     <string name="spoof_permissions_contacts">รายชื่อติดต่อ</string>
     <string name="spoof_permissions_call_log">ประวัติการโทร</string>
     <string name="spoof_permissions_sms">ข้อความ</string>
     <string name="spoof_permissions_phone">โทรศัพท์</string>
     <string name="spoof_permissions_location">ตำแหน่ง</string>
     <string name="spoof_permissions_camera_and_microphone">กล้องและไมโครโฟน</string>
-    <string name="spoof_permissions_every_permission">ทุกสิทธิ์</string>
+    <string name="spoof_permissions_every_permission">ทุกสิทธิ์ที่รองรับ</string>
     <string name="spoof_permissions_dummy_contacts">รายชื่อติดต่อแทน</string>
     <string name="spoof_permissions_dummy_contacts_description">รายชื่อที่แอปเห็นเมื่ออ่านรายชื่อติดต่อที่ถูกปลอม รายการละหนึ่งรายชื่อในรูปแบบ name=number หากเว้นว่างจะไม่แสดงรายชื่อ</string>
     <string name="spoof_permissions_dummy_calls">สายโทรแทน</string>
