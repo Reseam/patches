@@ -38,15 +38,19 @@ private const val STATE_NEEDS_PERMISSION = "needsPermission"
 /** Set when the screen before this one said why Reseam Keyring is needed, so its install starts right away. */
 internal const val EXTRA_EXPLAINED = "explained"
 
+/** Set to update an older Reseam Keyring, which nothing waits for. */
+internal const val EXTRA_UPDATE = "update"
+
 private var setup: SignInSetupActivity? = null
 
 /**
- * Explains and runs the install of Reseam Keyring over the screen that asked for an account.
+ * Explains and runs the install of Reseam Keyring over the screen that asked for an account, or its update.
  * Reseam Manager installs it when it can, as the app itself first needs the user to let it install others.
  */
 @Export
 class SignInSetupActivity : Activity() {
     private val handler = mainThreadHandler()
+    private val updating by lazy { intent.getBooleanExtra(EXTRA_UPDATE, false) }
     private var account = waitingAccount.also { waitingAccount = null }
     private var dialog: Dialog? = null
     private var needsPermission = false
@@ -111,6 +115,17 @@ class SignInSetupActivity : Activity() {
     private fun explain() {
         installing = false
         val ui = ReseamPatches.bundle().ui(this)
+        if (updating) {
+            show(
+                ui.dialog()
+                    .icon(ui.theme.logo)
+                    .title(GmsCoreStrings.keyringUpdateTitle)
+                    .message(GmsCoreStrings.keyringUpdateMessage)
+                    .dismissAction(GmsCoreStrings.signInAgainLater)
+                    .action(GmsCoreStrings.keyringUpdateAction, ::continueSetup),
+            )
+            return
+        }
         val popup = ui.dialog()
             .icon(ui.theme.logo)
             .title(GmsCoreStrings.signInSetupTitle)
@@ -145,7 +160,9 @@ class SignInSetupActivity : Activity() {
         dialog = popup.run {
             var shown: Dialog? = null
             onDismiss {
-                if (dialog === shown) finish()
+                if (dialog !== shown) return@onDismiss
+                if (updating && !installed) declineKeyringUpdate()
+                finish()
             }
             show().also { shown = it }
         }
@@ -213,6 +230,11 @@ class SignInSetupActivity : Activity() {
     // Android lists a new app's account type shortly after installing it, and adding an account fails before that.
     private fun addOnceListed() {
         if (installed) return
+        if (updating) {
+            installed = true
+            returnToFront()
+            return finish()
+        }
         if (AccountManager.get(this).authenticatorTypes.none { it.type == ACCOUNT_TYPE }) {
             handler.postDelayed(::addOnceListed, LISTED_CHECK_MILLIS)
             return

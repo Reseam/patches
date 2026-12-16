@@ -5,6 +5,7 @@ package app.reseam.patches.gmscore
 
 import app.reseam.gmscore.signin.bindings.KeyringBlockedActivity
 import app.reseam.gmscore.signin.bindings.KeyringProvider
+import app.reseam.gmscore.signin.bindings.KeyringUpdateReceiver
 import app.reseam.gmscore.signin.bindings.SignInInstallReceiver
 import app.reseam.gmscore.signin.bindings.SignInSetup
 import app.reseam.gmscore.signin.bindings.SignInSetupActivity
@@ -21,10 +22,12 @@ internal fun PatchRuntime.keyringSetup(packageName: String) {
     files.copy("resources/keyring.apk", "assets/reseam-patches/helpers/keyring.apk")
     bytecode.redirectCalls("android.accounts.AccountManager", "addAccount", SignInSetup.addAccount)
     manifest.addPermission("android.permission.REQUEST_INSTALL_PACKAGES")
+    manifest.addPermission("android.permission.UPDATE_PACKAGES_WITHOUT_USER_ACTION")
     manifest.edit {
         queryPackage(KEYRING_PACKAGE)
         queryPackage(MANAGER_PACKAGE)
         component("receiver", SignInInstallReceiver)
+        component("receiver", KeyringUpdateReceiver)
         component("provider", KeyringProvider) {
             this["android:authorities"] = "$packageName.reseam.keyring"
             this["android:grantUriPermissions"] = "true"

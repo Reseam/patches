@@ -19,6 +19,7 @@ import app.reseam.bundle.showToast
 import app.reseam.gmscore.settings.GmsCoreStrings
 import app.reseam.gmscore.signin.askToAllowKeyring
 import app.reseam.gmscore.signin.askToSignInAgain
+import app.reseam.gmscore.signin.updateKeyring
 import app.reseam.runtime.Export
 
 @Export
@@ -41,6 +42,7 @@ fun check(activity: Activity) {
     }
     if (!usesGmsCore()) {
         askToAllowKeyring(activity)
+        updateKeyring(activity)
         return askToSignInAgain(activity)
     }
     if (!isInstalled(activity, gmsCore)) {

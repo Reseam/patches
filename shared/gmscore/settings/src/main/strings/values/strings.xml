@@ -26,6 +26,9 @@
     <string name="sign_in_setup_installing">Installing Reseam Keyring</string>
     <string name="sign_in_setup_failed">Couldn\'t install Reseam Keyring. Try again.</string>
     <string name="sign_in_setup_name_taken">A fake Reseam Keyring is installed. Uninstall it first.</string>
+    <string name="keyring_update_title">Update Reseam Keyring</string>
+    <string name="keyring_update_message">This app comes with a newer version. Your accounts stay signed in.</string>
+    <string name="keyring_update_action">Update</string>
     <string name="keyring_blocked_title">Reseam Keyring is blocked</string>
     <string name="keyring_blocked_message">Your phone is blocking the app that signs you in to Google.\n\n1. Tap Open settings\n2. Turn on Autostart or background activity for Reseam Keyring\n3. Come back here</string>
     <string name="keyring_blocked_open_settings">Open settings</string>
