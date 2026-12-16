@@ -149,6 +149,8 @@
     <string name="skip_masked_link_warnings">Skip masked link warnings</string>
     <string name="static_chat_emoji">Static chat emoji</string>
     <string name="static_chat_gifs">Static chat GIFs</string>
+    <string name="static_profile_decorations">Static profile decorations</string>
+    <string name="static_profile_decorations_summary">Stops avatar decorations, nameplates and profile effects from moving.</string>
     <string name="static_stickers">Static stickers</string>
     <string name="sticker_links">Sticker links</string>
     <string name="sticker_links_summary">Sends locked stickers as image links.</string>

@@ -47,6 +47,9 @@ fun staticChatGifs(gate: Gate) = gate {
 }
 
 @Export
+fun staticProfileDecorations(gate: Gate) = gate { StillDecorations }
+
+@Export
 fun staticStickers(gate: Gate) = gate {
     Messages.edit { message ->
         message.stickerItems?.filter { it.formatType == StickerFormatTypes.APNG }?.forEach { it.formatType = StickerFormatTypes.PNG }

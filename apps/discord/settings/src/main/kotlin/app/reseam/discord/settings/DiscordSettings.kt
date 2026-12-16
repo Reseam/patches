@@ -97,6 +97,7 @@ object DiscordSettings : SettingsGroup(DiscordStrings) {
     val skipMaskedLinkWarnings by toggle(default = false, icon = Vector.lucide("external-link"))
     val staticChatEmoji by toggle(default = false, icon = Vector.lucide("circle-pause"))
     val staticChatGifs by toggle(default = false, icon = Vector.lucide("film"))
+    val staticProfileDecorations by toggle(default = false, icon = Vector.lucide("circle-user-round"))
     val staticStickers by toggle(default = false, icon = Vector.lucide("sticky-note"))
     val stickerLinks by toggle(default = true, icon = Vector.lucide("sticker"))
     val translateMessages by toggle(default = true, icon = Vector.lucide("languages"))

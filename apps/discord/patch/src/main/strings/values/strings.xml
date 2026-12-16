@@ -102,6 +102,8 @@
     <string name="static_chat_emoji_description">Stops custom emoji from animating in chat.</string>
     <string name="static_chat_gifs">Static chat GIFs</string>
     <string name="static_chat_gifs_description">Stops GIFs from playing by themselves in chat.</string>
+    <string name="static_profile_decorations">Static profile decorations</string>
+    <string name="static_profile_decorations_description">Stops avatar decorations, nameplates and profile effects from moving.</string>
     <string name="static_stickers">Static stickers</string>
     <string name="static_stickers_description">Shows stickers as still images.</string>
     <string name="freemoji">Freemoji</string>
