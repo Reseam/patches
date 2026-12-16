@@ -28,8 +28,10 @@ private val CONTEXTS = setOf(
 
 /** Whether a platform class is a context: every platform activity and service is one. */
 internal fun isContext(platformClass: String) =
-    platformClass in CONTEXTS || isActivity(platformClass) ||
-        platformClass.startsWith("Landroid/") && platformClass.endsWith("Service;")
+    platformClass in CONTEXTS || isActivity(platformClass) || isService(platformClass)
+
+internal fun isService(platformClass: String) =
+    platformClass.startsWith("Landroid/") && platformClass.endsWith("Service;")
 
 internal fun isActivity(platformClass: String) =
     platformClass.startsWith("Landroid/") && platformClass.endsWith("Activity;")

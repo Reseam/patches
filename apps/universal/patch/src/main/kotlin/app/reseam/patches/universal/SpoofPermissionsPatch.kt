@@ -83,6 +83,7 @@ val spoofPermissions = patch(UniversalPatchStrings.spoofPermissions) {
             log.info("Permissions: ${bytecode.redirectLocation()} location calls get no location for spoofed permissions.")
         if (spoofsAny(CAMERA_PERMISSIONS + MICROPHONE_PERMISSIONS))
             log.info("Permissions: ${bytecode.redirectHardware(spoofed)} camera and microphone calls stay closed for spoofed permissions.")
+        log.info("Permissions: ${allowSpecialUseServices(spoofed)} foreground services and their starts fall back to special use for spoofed permissions.")
     }
 }
 
@@ -94,7 +95,7 @@ private fun PatchRuntime.forEachRequest(action: (request: XmlElement, permission
     }
 }
 
-private fun PatchRuntime.requestedPermissions(): Set<String> =
+internal fun PatchRuntime.requestedPermissions(): Set<String> =
     buildSet { forEachRequest { _, permission -> add(permission) } }
 
 /** Takes the requests for [spoofed] permissions out of the manifests; returns the permissions they named. */
