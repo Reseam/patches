@@ -30,10 +30,23 @@ val translateMessages = patch(DiscordPatchStrings.translateMessages) {
     description(DiscordPatchStrings.translateMessagesDescription)
     compatibleWith(DISCORD)
     dependsOn(discordModules, messageMenuSheet, phoenixRuntime)
-    settings(discordSettings, section(DiscordStrings.sectionChat, DiscordSettings.translateMessages, DiscordSettings.messageTranslator))
+    settings(
+        discordSettings,
+        section(
+            DiscordStrings.sectionChat,
+            DiscordSettings.translateMessages,
+            DiscordSettings.messageTranslator,
+            DiscordSettings.aiTranslatorModel,
+            DiscordSettings.aiTranslatorKey,
+            DiscordSettings.aiTranslatorAddress,
+        ),
+    )
 
     execute {
         enabledWhile(DiscordSettings.messageTranslator, DiscordSettings.translateMessages)
+        enabledWhile(DiscordSettings.aiTranslatorModel, DiscordSettings.translateMessages)
+        enabledWhile(DiscordSettings.aiTranslatorKey, DiscordSettings.translateMessages)
+        enabledWhile(DiscordSettings.aiTranslatorAddress, DiscordSettings.translateMessages)
         gate(DiscordSettings.translateMessages) {
             phoenix(Chat.translateMessages)
             reactPackageList.after { addReactPackage(result, TranslatePackage.addTo) }

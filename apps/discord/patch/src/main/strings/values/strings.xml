@@ -133,7 +133,7 @@
     <string name="hide_typing_indicator">Hide typing indicator</string>
     <string name="hide_typing_indicator_description">Stops others from seeing that you are typing.</string>
     <string name="translate_messages">Translate messages</string>
-    <string name="translate_messages_description">Translates messages and whole chats into your phone\'s language, with Reseam Translate or Google Translate.</string>
+    <string name="translate_messages_description">Translates messages and whole chats into your phone\'s language, with Reseam Translate, Google Translate or an AI service you choose, which receives the text.</string>
     <string name="local_read_state">Local read state</string>
     <string name="local_read_state_description">Marks messages as read on this phone only.</string>
     <string name="keep_patched_bundle">Keep patches on updates</string>

@@ -8,10 +8,14 @@ import app.reseam.patch.settings.SettingsGroup
 import app.reseam.patch.settings.Vector
 import app.reseam.patch.settings.action
 import app.reseam.patch.settings.choice
+import app.reseam.patch.settings.text
 import app.reseam.patch.settings.toggle
 
 object DiscordSettings : SettingsGroup(DiscordStrings) {
     val addSourceCards by toggle(default = true, icon = Vector.lucide("package-plus"))
+    val aiTranslatorAddress by text(default = "https://openrouter.ai/api/v1", icon = Vector.lucide("link"))
+    val aiTranslatorKey by text(default = "", icon = Vector.lucide("key-round"), showValue = false)
+    val aiTranslatorModel by text(default = "openrouter/auto", icon = Vector.lucide("brain"))
     val allowRegionBlockedVideo by toggle(default = false, icon = Vector.lucide("video"))
     val betterStreamQuality by toggle(default = true, icon = Vector.lucide("monitor-up"))
     val betterVideoQuality by toggle(default = false, icon = Vector.lucide("video"))
@@ -81,6 +85,7 @@ object DiscordSettings : SettingsGroup(DiscordStrings) {
             choices = listOf(
                 Choice("reseam", DiscordStrings.messageTranslatorReseam),
                 Choice("google", DiscordStrings.messageTranslatorGoogle),
+                Choice("ai", DiscordStrings.messageTranslatorAi),
             ),
             icon = Vector.lucide("server"),
         )

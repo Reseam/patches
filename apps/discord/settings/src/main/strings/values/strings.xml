@@ -101,9 +101,16 @@
     <string name="mark_all_servers_read">Mark all servers as read</string>
     <string name="mark_all_servers_read_summary">Adds Mark All Servers As Read to every server\'s menu.</string>
     <string name="message_translator">Translator</string>
-    <string name="message_translator_summary">Who translates messages. Reseam Translate and Google Translate receive the text they translate. The language of each message is detected on your phone.</string>
+    <string name="message_translator_summary">Who translates messages. The one you pick receives the text it translates. The language of each message is detected on your phone.</string>
     <string name="message_translator_reseam" translatable="false">Reseam Translate</string>
     <string name="message_translator_google" translatable="false">Google Translate</string>
+    <string name="message_translator_ai">AI with your own key</string>
+    <string name="ai_translator_model">AI model</string>
+    <string name="ai_translator_model_summary">The model\'s name at the AI service. Your key pays for what it translates.</string>
+    <string name="ai_translator_key">AI key</string>
+    <string name="ai_translator_key_summary">Your own key for the AI service, sent only to the address you set. Exported settings include it.</string>
+    <string name="ai_translator_address">AI address</string>
+    <string name="ai_translator_address_summary">Any service with an OpenAI-compatible API.</string>
     <string name="moderator_badges">Moderator badges</string>
     <string name="moderator_badges_summary">Marks the owner, admins and moderators next to their names in chat.</string>
     <string name="giphy_search">Search GIFs on Giphy</string>

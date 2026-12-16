@@ -6,6 +6,7 @@ package app.reseam.discord.translate
 import android.content.Context
 import app.reseam.discord.settings.DiscordSettings
 import app.reseam.discord.settings.DiscordStrings
+import app.reseam.translate.ChatModelTranslate
 import app.reseam.translate.GoogleTranslate
 import app.reseam.translate.ReseamTranslate
 import app.reseam.translate.Translation
@@ -23,14 +24,15 @@ private const val MAX_MESSAGES = 1000
 private val UNTRANSLATED = Regex("""```[\s\S]*?```|`[^`\n]*`|https?://\S+|<a?:\w+:\d+>|<(?:@[!&]?|#|/[^:>]+:)\d+>|<t:-?\d+(?::\w)?>""")
 private val SPACES = Regex("""[ \t]+""")
 
-private enum class Translator(val key: String, val service: TranslationService) {
-    Reseam("reseam", ReseamTranslate),
-    Google("google", GoogleTranslate),
+private enum class Translator(val key: String, val service: () -> TranslationService) {
+    Reseam("reseam", { ReseamTranslate }),
+    Google("google", { GoogleTranslate }),
+    Ai("ai", { DiscordSettings.run { ChatModelTranslate(aiTranslatorAddress.value, aiTranslatorKey.value, aiTranslatorModel.value) } }),
     ;
 
     companion object {
         val selected: TranslationService
-            get() = entries.first { it.key == DiscordSettings.messageTranslator.value }.service
+            get() = entries.first { it.key == DiscordSettings.messageTranslator.value }.service()
     }
 }
 
