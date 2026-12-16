@@ -105,6 +105,9 @@ fun betterVideoQuality(gate: Gate) = gate {
     Host.edit(MediaTranscoder.VideoEncodingSupport) { it.config.quality = HIGH_QUALITY }
 }
 
+@Export
+fun uploadOriginalMedia(gate: Gate) = gate { OriginalMedia }
+
 // The murmur3 hash of apex experiment 2026-08-video-guard, whose control keeps camera and screen share on.
 private const val VIDEO_GUARD = 3022613762L
 private const val CONTROL = 0

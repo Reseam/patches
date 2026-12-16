@@ -177,6 +177,8 @@
     <string name="translation_failed">Couldn\'t translate this message</string>
     <string name="translation_unneeded">Already in your language</string>
     <string name="translation_unavailable">Can\'t translate this language</string>
+    <string name="upload_original_media">Upload original media</string>
+    <string name="upload_original_media_summary">Uploads photos and videos without compressing them when they fit your upload limit.</string>
     <string name="section_chat">Chat</string>
     <string name="section_developer">Developer</string>
     <string name="section_layout">Layout</string>

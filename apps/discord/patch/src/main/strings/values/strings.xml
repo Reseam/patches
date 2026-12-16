@@ -110,6 +110,8 @@
     <string name="static_profile_decorations_description">Stops avatar decorations, nameplates and profile effects from moving.</string>
     <string name="static_stickers">Static stickers</string>
     <string name="static_stickers_description">Shows stickers as still images.</string>
+    <string name="upload_original_media">Upload original media</string>
+    <string name="upload_original_media_description">Uploads photos and videos without compressing them when they fit your upload limit.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_description">Sends locked custom emoji as image links.</string>
     <string name="default_to_phoenix">Default to Phoenix</string>

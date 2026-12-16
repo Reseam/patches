@@ -108,4 +108,5 @@ object DiscordSettings : SettingsGroup(DiscordStrings) {
     val staticStickers by toggle(default = false, icon = Vector.lucide("sticky-note"))
     val stickerLinks by toggle(default = true, icon = Vector.lucide("sticker"))
     val translateMessages by toggle(default = true, icon = Vector.lucide("languages"))
+    val uploadOriginalMedia by toggle(default = false, icon = Vector.lucide("image-up"))
 }
