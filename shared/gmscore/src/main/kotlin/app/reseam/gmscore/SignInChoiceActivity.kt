@@ -12,6 +12,7 @@ import android.os.Process
 import app.reseam.bundle.ReseamPatches
 import app.reseam.gmscore.settings.GmsCoreSettings
 import app.reseam.gmscore.settings.GmsCoreStrings
+import app.reseam.gmscore.signin.askToSignInAgain
 import app.reseam.runtime.Export
 import java.lang.ref.WeakReference
 
@@ -90,6 +91,7 @@ class SignInChoiceActivity : Activity() {
         GmsCoreSettings.googleSignIn.value = choice
         preferences().edit().putBoolean(CHOSEN, true).apply()
         restart = servesGmsCore(this, choice) != usesGmsCore()
+        if (!restart && !usesGmsCore()) askToSignInAgain(this)
     }
 }
 
@@ -97,7 +99,7 @@ private fun Context.preferences() = getSharedPreferences(PREFERENCES, Context.MO
 
 // As the settings screen restarts the app: native crash reporters hook exit() and kill() in the
 // app's process and can block in them.
-private fun Context.restartApp() {
+internal fun Context.restartApp() {
     val launch = checkNotNull(packageManager.getLaunchIntentForPackage(packageName)) { "The app has no launcher activity" }
     startActivity(Intent.makeRestartActivityTask(launch.component))
     ProcessBuilder("/system/bin/sh", "-c", "kill -9 ${Process.myPid()}").start().waitFor()

@@ -19,6 +19,7 @@ import app.reseam.bundle.showToast
 import app.reseam.gmscore.settings.GmsCoreStrings
 import app.reseam.gmscore.signin.askToAllowKeyring
 import app.reseam.gmscore.signin.askToSignInAgain
+import app.reseam.gmscore.signin.showSignInBar
 import app.reseam.gmscore.signin.updateKeyring
 import app.reseam.runtime.Export
 
@@ -35,6 +36,7 @@ fun check(activity: Activity) {
         // relaunch loops.
         activity.showToast(GmsCoreStrings.gmscoreMountUnsupported)
     }
+    showSignInBar(activity)
     // Only someone with GmsCore installed has a choice to make; the rest keep the default, which settings can change.
     if (!isSignInChosen(activity) && canUsePlayServices(activity) && isInstalled(activity, gmsCore)) {
         askSignIn(activity.application)
