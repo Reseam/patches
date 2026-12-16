@@ -102,6 +102,7 @@ object PrivacySettings : SettingsGroup(TikTokStrings) {
 
 object InterfaceSettings : SettingsGroup(TikTokStrings) {
     val hideLiveButton by toggle(default = false, icon = Vector.lucide("radio"))
+    val disableTako by toggle(default = false, icon = Vector.lucide("message-square-off"))
     val hideTakoButton by toggle(default = false, icon = Vector.lucide("bot-off"))
     val hideVideoSearchBar by toggle(default = false, icon = Vector.lucide("search-x"))
     val hideRewardsIcon by toggle(default = false, icon = Vector.lucide("gift"))
