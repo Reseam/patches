@@ -5,7 +5,6 @@
 
 package app.reseam.patches.tiktok.interaction
 
-import app.reseam.patch.Type
 import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
@@ -30,11 +29,20 @@ val hideTakoButton =
         )
 
         execute {
-            // Also frees the button's slot in the column of buttons on the right.
             gate(InterfaceSettings.hideTakoButton) {
-                takoButtonVisibility.before { paramOfType(Type.Boolean).assign(bool(false)) }
+                takoSlotShown.alwaysReturn(false)
                 log.info(
-                    "Tako button: ${takoButtonVisibility.descriptor} always sets the button hidden."
+                    "Tako button: ${takoSlotShown.descriptor} never loads the button above the author's picture."
+                )
+
+                takoRoofSlotShown.alwaysReturn(false)
+                log.info(
+                    "Tako button: ${takoRoofSlotShown.descriptor} never loads the button's other placement."
+                )
+
+                takoRightBottomEntrance.alwaysReturnNull()
+                log.info(
+                    "Tako button: ${takoRightBottomEntrance.descriptor} never adds the bottom-right entrance."
                 )
             }
         }

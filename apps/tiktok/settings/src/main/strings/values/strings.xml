@@ -99,7 +99,7 @@
 
     <string name="hide_live_button">Hide LIVE button</string>
     <string name="hide_tako_button">Hide Tako button</string>
-    <string name="hide_tako_button_summary">Hides the AI assistant button above the author\'s picture.</string>
+    <string name="hide_tako_button_summary">Hides the AI assistant button in the video\'s side buttons.</string>
     <string name="hide_video_search_bar">Hide search bar under videos</string>
     <string name="hide_video_search_bar_summary">Hides the suggested search between a video\'s caption and the navigation bar.</string>
     <string name="hide_rewards_icon">Hide rewards icon</string>
