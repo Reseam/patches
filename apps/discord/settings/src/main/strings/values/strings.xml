@@ -177,6 +177,8 @@
     <string name="static_stickers">Static stickers</string>
     <string name="sticker_links">Sticker links</string>
     <string name="sticker_links_summary">Sends locked stickers as image links.</string>
+    <string name="system_emoji">System emoji</string>
+    <string name="system_emoji_summary">Shows your phone\'s emoji instead of Discord\'s. Emoji your phone doesn\'t have keep Discord\'s design.</string>
     <string name="translate_messages">Translate messages</string>
     <string name="translate_messages_summary">Adds Translate and Translate this chat to the message menu. Translations show under the original text, in your phone\'s language.</string>
     <string name="translate_message">Translate</string>
