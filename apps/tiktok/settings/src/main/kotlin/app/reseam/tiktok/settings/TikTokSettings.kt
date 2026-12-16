@@ -135,6 +135,7 @@ object InterfaceSettings : SettingsGroup(TikTokStrings) {
     val hideStemTab by toggle(default = false, icon = Vector.lucide("flask-conical"))
     val hideSearchButton by toggle(default = false, icon = Vector.lucide("search-x"))
     val hideNavigationLabels by toggle(default = false, icon = Vector.lucide("type"))
+    val sortProfilesByOldest by toggle(default = true, icon = Vector.lucide("arrow-up-narrow-wide"))
 }
 
 object InboxSettings : SettingsGroup(TikTokStrings) {

@@ -190,4 +190,8 @@
 
     <string name="flag_overrides">Feature flag overrides</string>
     <string name="flag_overrides_summary">One key=value per line, for testing TikTok\'s experiments.</string>
+
+    <string name="sort_profiles_by_oldest">Sort profiles by oldest</string>
+    <string name="sort_profiles_by_oldest_summary">Adds Oldest to the sort menu on profiles. It shows the first posts.</string>
+    <string name="sort_oldest">Oldest</string>
 </resources>
