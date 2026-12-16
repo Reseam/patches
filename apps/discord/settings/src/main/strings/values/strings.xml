@@ -14,6 +14,9 @@
     <string name="clean_outgoing_links_summary">Removes tracking from links when you send them.</string>
     <string name="colored_names">Colored names</string>
     <string name="colored_names_summary">Colors names with their role color in mentions, typing, voice channels and member lists.</string>
+    <string name="copy_profile_text">Copy bio and status</string>
+    <string name="copy_profile_text_summary">Copies a bio or custom status when you long-press it on a profile.</string>
+    <string name="copied">Copied</string>
     <string name="custom_themes">Custom themes</string>
     <string name="custom_themes_summary">Lets you create, edit and share themes, including the Reseam theme.</string>
     <string name="choose_theme">Choose theme</string>

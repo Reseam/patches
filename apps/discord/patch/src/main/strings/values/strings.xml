@@ -8,6 +8,8 @@
     <string name="clean_outgoing_links_description">Removes tracking from links when you send them.</string>
     <string name="colored_names">Colored names</string>
     <string name="colored_names_description">Colors names with their role color in mentions, typing, voice channels and member lists.</string>
+    <string name="copy_profile_text">Copy bio and status</string>
+    <string name="copy_profile_text_description">Copies a bio or custom status when you long-press it on a profile.</string>
     <string name="delete_without_confirmation">Delete without confirmation</string>
     <string name="delete_without_confirmation_description">Deletes your messages from the long-press menu without asking.</string>
     <string name="disable_message_swipes">Disable message swipes</string>

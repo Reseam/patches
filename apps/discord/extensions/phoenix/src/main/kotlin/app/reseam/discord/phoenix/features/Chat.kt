@@ -38,6 +38,9 @@ fun cleanOutgoingLinks(gate: Gate) = gate {
 fun coloredNames(gate: Gate) = gate { ColoredNames }
 
 @Export
+fun copyProfileText(gate: Gate) = gate { ProfileText }
+
+@Export
 fun deleteWithoutConfirmation(gate: Gate) = gate {
     Views.on(view { accessibilityId(MessageAction.id("delete")) }, "press") { _, _ ->
         MessageActions.confirmNext()

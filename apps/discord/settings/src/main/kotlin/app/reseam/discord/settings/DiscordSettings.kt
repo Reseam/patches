@@ -20,6 +20,7 @@ object DiscordSettings : SettingsGroup(DiscordStrings) {
     val chatAnimationSwitch by toggle(default = false, icon = Vector.lucide("sparkles"))
     val cleanOutgoingLinks by toggle(default = true, icon = Vector.lucide("link"))
     val coloredNames by toggle(default = true, icon = Vector.lucide("at-sign"))
+    val copyProfileText by toggle(default = true, icon = Vector.lucide("copy"))
     val customThemes by toggle(default = true, icon = Vector.lucide("swatch-book"))
     val chooseTheme by action(icon = Vector.lucide("palette"))
     val importTheme by action(icon = Vector.lucide("file-input"))
