@@ -25,14 +25,15 @@ fun without(items: List<Any?>): List<Any?> {
         val row = row(item)
         if (row == DrawerRow.DIVIDER || row in sectionHeaders) inHiddenSection = row in hidden
         if (inHiddenSection || row in hidden) continue
-        if (row == DrawerRow.DIVIDER && row(kept.lastOrNull()) == DrawerRow.DIVIDER) continue
+        if (row == DrawerRow.DIVIDER && isDivider(kept.lastOrNull())) continue
         kept += item
     }
-    if (kept.isNotEmpty() && row(kept.first()) == DrawerRow.DIVIDER) kept.removeAt(0)
-    return kept
+    return kept.dropWhile(::isDivider).dropLastWhile(::isDivider)
 }
 
-private val sectionHeaders = setOf(DrawerRow.HEADER, DrawerRow.REDDIT_PRO, DrawerRow.RESOURCES)
+private fun isDivider(item: Any?) = row(item) == DrawerRow.DIVIDER
+
+private val sectionHeaders = setOf(DrawerRow.HEADER, DrawerRow.REDDIT_PRO, DrawerRow.RESOURCES, DrawerRow.ABOUT)
 
 private fun hiddenRows() = buildSet {
     if (RedditSettings.hideDrawerPopular.value) add(DrawerRow.POPULAR)
@@ -40,4 +41,5 @@ private fun hiddenRows() = buildSet {
     if (RedditSettings.hideDrawerLatest.value) add(DrawerRow.LATEST)
     if (RedditSettings.hideDrawerRedditPro.value) add(DrawerRow.REDDIT_PRO)
     if (RedditSettings.hideDrawerResources.value) add(DrawerRow.RESOURCES)
+    if (RedditSettings.hideDrawerAbout.value) add(DrawerRow.ABOUT)
 }

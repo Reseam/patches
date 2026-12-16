@@ -5,8 +5,12 @@ package app.reseam.patches.reddit.core
 
 import app.reseam.patch.CompatiblePackage
 import app.reseam.patch.invoke
+import app.reseam.patch.klass
+import app.reseam.patch.method
 
 const val REDDIT_PACKAGE = "com.reddit.frontpage"
 
 // Pinned: newer versions change code the targets were not read against.
-val REDDIT: CompatiblePackage = REDDIT_PACKAGE("2026.39.0", "2026.41.0")
+val REDDIT: CompatiblePackage = REDDIT_PACKAGE("2026.50.0")
+
+val mainActivityOnCreate = klass("com.reddit.launch.main.MainActivity").method("onCreate")

@@ -13,7 +13,7 @@ import app.reseam.patch.settings.gate
 import app.reseam.reddit.flags.bindings.DynamicConfigOverrides
 
 // The startup store persists what these getters return, so an override also reaches it on the next launch.
-private val dynamicConfig = klass("dynamicConfig") { strings("Illegal DynamicVariableType (NONE) cannot be converted to a DynamicType") }
+private val dynamicConfig = klass("dynamicConfig") { strings("DDG.dynamicConfigLookup") }
 
 private fun dynamicConfigGetter(type: String) = method("dynamicConfig $type") {
     inClass(dynamicConfig)

@@ -6,39 +6,49 @@ package app.reseam.patches.reddit.ailabels
 import app.reseam.patch.ClassTarget
 import app.reseam.patch.MethodTarget
 import app.reseam.patch.Type
+import app.reseam.patch.classTarget
 import app.reseam.patch.dex.descriptor
 import app.reseam.patch.dex.fieldRef
 import app.reseam.patch.dex.methodRef
 import app.reseam.patch.dex.ref
+import app.reseam.patch.dex.returnType
 import app.reseam.patch.fieldTarget
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.methods
 import app.reseam.patch.point
+import app.reseam.patches.reddit.core.composer
+import app.reseam.patches.reddit.core.feedSectionContent
+import app.reseam.patches.reddit.core.metadataHeaderSection
+import app.reseam.patches.reddit.core.ownerOfCoroutine
 
-internal const val BOOLEAN = "Ljava/lang/Boolean;"
 internal const val FUNCTION0 = "Lkotlin/jvm/functions/Function0;"
 internal const val POST_DETAIL_VIEW_MODEL = "Lcom/reddit/postdetail/refactor/RedditPostDetailViewModel;"
 
 // Where posts and comments come from.
 
-// The link data source finishes each batch of posts it maps from GraphQL with a static helper. The data source is
-// renamed; its coroutine classes keep their names and point at it.
-private val linkDataSource = fieldTarget("linkDataSource") {
-    klass("Lcom/reddit/data/remote/RemoteGqlLinkDataSource\$getPostsByIds\$1;").classDef.instanceFields
-        .single { it.name == "this\$0" }.ref
-}
+// The link data source finishes each batch of posts it maps from GraphQL with a static helper.
+private val linkDataSource =
+    ownerOfCoroutine("linkDataSource", "com.reddit.data.remote.RemoteGqlLinkDataSource\$getPostsByIds\$1")
 internal val linkBatch = method("linkBatch") {
-    inClass(klass(linkDataSource.type))
+    inClass(linkDataSource)
     returns(Type.List)
     params(Type.List, Type.Boolean)
 }
 
 // Picks the posts of a loaded feed page whose whole post Reddit fetches and keeps.
 internal val keptPostsFilter = method("keptPostsFilter") {
-    params(Type.List, "Lcom/reddit/feeds/data/FeedType;")
+    params(Type.List)
     returns(Type.ArrayList)
-    calls { owner(BOOLEAN); name("booleanValue") }
+    accesses { owner("com.reddit.common.ThingType"); name("POST") }
+}
+
+// Community feeds draw posts as previews that carry a cut-down Link of their own.
+private val previewElement = klass("postPreviewElement") { strings("PostPreviewFeedElement(linkId=") }
+internal val linkCarrier = classTarget("linkCarrier") {
+    previewElement.classDef.interfaces.mapNotNull(bytecode::findClass).single { type ->
+        type.virtualMethods.singleOrNull()?.returnType == "Lcom/reddit/domain/model/Link;"
+    }
 }
 
 internal val commentBatches = methods("commentBatches") {
@@ -49,19 +59,12 @@ internal val commentBatches = methods("commentBatches") {
 
 // Feed header: the section holding the post's element, and the row of actions it draws.
 
-internal val feedHeaderSection = klass("metadataHeaderSection") { strings("MetadataHeaderSection(data=") }
 internal val feedHeaderElement = klass("metadataHeaderElement") { strings("MetadataHeaderElement(linkId=") }
 internal val feedHeaderSectionElement = fieldTarget("metadataHeaderSectionElement") {
-    feedHeaderSection.classDef.instanceFields.single { it.fieldType == feedHeaderElement.descriptor }.ref
+    metadataHeaderSection.classDef.instanceFields.single { it.fieldType == feedHeaderElement.descriptor }.ref
 }
 
-// A feed section draws itself in its one implementation of the feed section interface's composable.
-private val feedSectionContent get() =
-    klass(feedHeaderSection.classDef.interfaces.single()).classDef.virtualMethods.single { it.returnType == Type.Void }
-internal val feedHeader = method("metadataHeaderContent") {
-    inClass(feedHeaderSection)
-    custom { name == feedSectionContent.name && parameterTypes == feedSectionContent.parameterTypes }
-}
+internal val feedHeader = feedSectionContent("MetadataHeaderSection(data=")
 internal val feedHeaderActions = method("feedHeaderActions") {
     strings("post_overflow")
     hasParam("Lcom/reddit/feeds/ui/composables/HeaderStyle;")
@@ -109,6 +112,7 @@ internal val imageProps = klass("imageComponentProps") { strings("ImageComponent
 internal val imagePropsUrl = fieldAfter(imageProps, "ImageComponentProps(url=")
 internal val imageBox = method("imageComponentBox") {
     hasParam(imageProps.descriptor)
+    hasParam(composer)
     calls { hasParam(imageProps.descriptor); paramCount(6); returns(Type.Void) }
 }
 

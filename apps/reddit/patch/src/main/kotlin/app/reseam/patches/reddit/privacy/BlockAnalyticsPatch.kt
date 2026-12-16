@@ -52,7 +52,7 @@ private val eventLogger = logger("com.reddit.eventkit.EventLoggerImpl\$send\$1")
 
 private val postViewEvent = klass("postViewEvent") { strings("PostViewPost(correlationId=") }
 
-private val metricLogger = logger("com.reddit.eventkit.MetricLoggerImpl\$send\$1")
+private val metricLogger = logger("com.reddit.eventkit.MetricLoggerImpl\$send\$2")
 
 // NONE is the branch that calls AppsFlyerLib.stop.
 private val appsFlyerLevel = method("appsFlyerLevel") {

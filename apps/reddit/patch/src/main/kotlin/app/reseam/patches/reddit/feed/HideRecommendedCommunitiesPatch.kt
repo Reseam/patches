@@ -24,5 +24,5 @@ val hideRecommendedCommunities = patch(RedditPatchStrings.hideRecommendedCommuni
 }
 
 // "recomendation" is Reddit's spelling.
-private val recommendationSections = listOf("", "card_post_", "compact_post_", "list_style_")
-    .map { layout -> feedSectionContent("${layout}community_recomendation_section_") }
+private val recommendationSections = listOf("community_recomendation_section_", "content_forward_community_recommendation_section_")
+    .map(::feedSectionContent)

@@ -35,6 +35,7 @@ val hideDrawerItems = patch(RedditPatchStrings.hideDrawerItems) {
             RedditSettings.hideDrawerLatest,
             RedditSettings.hideDrawerRedditPro,
             RedditSettings.hideDrawerResources,
+            RedditSettings.hideDrawerAbout,
         ),
     )
 
@@ -52,7 +53,7 @@ val hideDrawerItems = patch(RedditPatchStrings.hideDrawerItems) {
             whenInstanceOf(item, divider.descriptor) { returnValue(enumValue(DrawerRow.descriptor, "DIVIDER")) }
             whenInstanceOf(item, header.descriptor) {
                 val type = item.cast(header.descriptor).fieldOfType(descriptor(HEADER_ITEM))
-                for (section in listOf("REDDIT_PRO", "RESOURCES")) {
+                for (section in listOf("REDDIT_PRO", "RESOURCES", "ABOUT")) {
                     whenEqual(type, enumValue(HEADER_ITEM, section)) { returnValue(enumValue(DrawerRow.descriptor, section)) }
                 }
                 returnValue(enumValue(DrawerRow.descriptor, "HEADER"))

@@ -12,6 +12,7 @@ enum class DrawerRow {
     HEADER,
     REDDIT_PRO,
     RESOURCES,
+    ABOUT,
     POPULAR,
     NEWS,
     LATEST,

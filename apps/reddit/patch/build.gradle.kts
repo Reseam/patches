@@ -8,4 +8,5 @@ dependencies {
     compileOnly(project(":apps:universal:patch"))
     compileOnly(project(":shared:ai-labels:patch"))
     compileOnly(project(":shared:pangram:patch"))
+    compileOnly(project(":shared:reddit-client:patch"))
 }

@@ -9,8 +9,6 @@ import app.reseam.patch.before
 import app.reseam.patch.descriptor
 import app.reseam.patch.dex.AccessFlags
 import app.reseam.patch.dex.isSet
-import app.reseam.patch.dex.ref
-import app.reseam.patch.fieldTarget
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
@@ -110,11 +108,6 @@ val privacyPolicyItemContent = method("privacyPolicyItemContent") {
 }
 
 val settingsRow = privacyPolicyItemContent.point { invokeStatic { hasParam(FUNCTION0); hasParam(Type.String) } }.callee("settingsRow")
-
-val unitInstance = fieldTarget("unitInstance") {
-    val unit = bytecode.findClass("kotlin.Unit") ?: error("kotlin.Unit missing")
-    unit.staticFields.single { it.fieldType == descriptor("kotlin.Unit") }.ref
-}
 
 val icon = method("postOverflowItem") { strings("post_overflow_item_icon", "post_overflow_item_label") }
     .point { invokeStatic { returns(Type.Void); paramCount(8); hasParam(Type.String); hasParam(Type.Long) } }

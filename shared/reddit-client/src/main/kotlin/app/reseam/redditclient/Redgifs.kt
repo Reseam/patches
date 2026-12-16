@@ -12,6 +12,7 @@ import java.util.concurrent.ConcurrentHashMap
 import org.json.JSONObject
 
 private const val API_HOST = "api.redgifs.com"
+private val PLAYLIST = Regex("https://$API_HOST/v2/gifs/([^/]+)/hd\\.m3u8")
 private const val TEMPORARY_TOKEN = "https://api.redgifs.com/v2/auth/temporary"
 
 // The anonymous token lasts a day; asking again an hour early keeps requests from meeting an expired one.
@@ -33,6 +34,21 @@ fun certificatePins(host: String?, pins: Array<String>): Array<String> = if (hos
 
 @Export
 fun isRedgifsLink(url: String?): Boolean = url?.let(Uri::parse)?.host?.endsWith("redgifs.com") == true
+
+/**
+ * The playlist of the video a `/watch/<id>` or `/ifr/<id>` link shows, sound included, or null for any other link.
+ * Redgifs serves it without a token.
+ */
+@Export
+fun playlist(url: String?): String? {
+    if (!isRedgifsLink(url)) return null
+    val (page, id) = Uri.parse(url).pathSegments.takeIf { it.size >= 2 } ?: return null
+    return if (page == "watch" || page == "ifr") "https://$API_HOST/v2/gifs/${id.lowercase()}/hd.m3u8" else null
+}
+
+/** The video a [playlist] address plays, or null for any other address. */
+@Export
+fun playlistVideo(url: String): String? = PLAYLIST.matchEntire(url)?.groupValues?.get(1)
 
 private class AnonymousToken(val value: String, val expiresAt: Long)
 

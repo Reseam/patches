@@ -12,6 +12,7 @@ import app.reseam.patch.Type
 import app.reseam.patch.ValueRef
 import app.reseam.patch.after
 import app.reseam.patch.before
+import app.reseam.patch.dex.Opcode
 import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patch.points
@@ -25,6 +26,7 @@ import app.reseam.patches.reddit.core.REDDIT
 import app.reseam.patches.reddit.core.androidView
 import app.reseam.patches.reddit.core.composerAtEntry
 import app.reseam.patches.reddit.core.composerImpl
+import app.reseam.patches.reddit.core.metadataHeaderSection
 import app.reseam.patches.reddit.core.redditSettings
 import app.reseam.patches.reddit.core.unitInstance
 import app.reseam.reddit.ailabels.bindings.RedditAiLabels
@@ -61,11 +63,9 @@ val showAiLabels = patch(AiLabelsPatchStrings.showAiLabels) {
 private fun readPosts() {
     linkBatch.after { RedditAiLabels.onLinks(result) }
 
-    // An experiment flag stops subreddit feeds from keeping their whole posts; its two reads answer false there.
-    keptPostsFilter.points { invokeVirtual { owner(BOOLEAN); name("booleanValue") } }.all.forEach { flag ->
-        flag.next { resultOf(Type.Boolean) }.captureAs("skipKeepingPosts", Type.Boolean)
-            .after { capture("skipKeepingPosts").assign(bool(false)) }
-    }
+    // Reddit does not load the whole post for a preview that carries a Link.
+    keptPostsFilter.point { opcode(Opcode.INSTANCE_OF); type(linkCarrier.descriptor) }.captureAs("carriesLink", Type.Boolean)
+        .after { capture("carriesLink").assign(bool(false)) }
 }
 
 private fun readComments() {
@@ -76,7 +76,7 @@ private fun readComments() {
 // it composes. Each text label sits just before the row's own buttons, so it lays out like them.
 private fun labelFeedHeaders() {
     feedHeader.before {
-        val element = thisObject.cast(feedHeaderSection.descriptor).field(feedHeaderSectionElement)
+        val element = thisObject.cast(metadataHeaderSection.descriptor).field(feedHeaderSectionElement)
         RedditAiLabels.enterPost(element.callVirtual(feedHeaderElement.descriptor, "getLinkId", "()${Type.String}"))
     }
     feedHeader.after { RedditAiLabels.exitPost() }

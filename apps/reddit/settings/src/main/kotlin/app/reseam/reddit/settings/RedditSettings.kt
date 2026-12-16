@@ -6,6 +6,7 @@ package app.reseam.reddit.settings
 import app.reseam.patch.settings.Choice
 import app.reseam.patch.settings.SettingsGroup
 import app.reseam.patch.settings.Vector
+import app.reseam.patch.settings.action
 import app.reseam.patch.settings.choice
 import app.reseam.patch.settings.text
 import app.reseam.patch.settings.toggle
@@ -56,6 +57,7 @@ object RedditSettings : SettingsGroup(RedditStrings) {
     val ignoreSuggestedSort by toggle(default = false, icon = Vector.lucide("arrow-down-wide-narrow"))
     val colorThreadLines by toggle(default = false, icon = Vector.lucide("palette"))
     val threadLineColors by text(default = "#73D98C8C, #73D9A86C, #73C9C26B, #737FBF8A, #736FA8D9, #73A890D9")
+    val startPage by text(default = "", icon = Vector.lucide("house"))
     val hideCommunitiesTab by toggle(default = false, icon = Vector.lucide("users-round"))
     val hideCreateTab by toggle(default = false, icon = Vector.lucide("square-plus"))
     val hideInboxTab by toggle(default = false, icon = Vector.lucide("inbox"))
@@ -64,7 +66,13 @@ object RedditSettings : SettingsGroup(RedditStrings) {
     val hideDrawerLatest by toggle(default = false, icon = Vector.lucide("clock"))
     val hideDrawerRedditPro by toggle(default = false, icon = Vector.lucide("store"))
     val hideDrawerResources by toggle(default = false, icon = Vector.lucide("layout-list"))
+    val hideDrawerAbout by toggle(default = false, icon = Vector.lucide("info"))
+    val disablePostSwipes by toggle(default = false, icon = Vector.lucide("move-horizontal"))
+    val disableGallerySwipes by toggle(default = false, icon = Vector.lucide("images"))
+    val keepViewerInCommunity by toggle(default = false, icon = Vector.lucide("users"))
+    val redgifsSound by toggle(default = false, icon = Vector.lucide("volume-2"))
     val vxredditLinks by toggle(default = false, icon = Vector.lucide("link"))
+    val chooseAppIcon by action(icon = Vector.lucide("smartphone"))
     val hidePremiumSettings by toggle(default = true, icon = Vector.lucide("settings"))
     val blockForcedUpdates by toggle(default = true, icon = Vector.lucide("shield-check"))
     val disableScreenshotBanner by toggle(default = true, icon = Vector.lucide("camera"))
@@ -72,8 +80,13 @@ object RedditSettings : SettingsGroup(RedditStrings) {
     val blockAnalytics by toggle(default = true, icon = Vector.lucide("eye-off"))
     val blockPostViews by toggle(default = false, icon = Vector.lucide("eye"))
     val blockAppsFlyer by toggle(default = true, icon = Vector.lucide("radar"))
+    val pauseSearchHistory by toggle(default = false, icon = Vector.lucide("search-slash"))
+    val pausePostHistory by toggle(default = false, icon = Vector.lucide("rotate-ccw-clock"))
+    val pauseCommunityHistory by toggle(default = false, icon = Vector.lucide("map-pin-off"))
+    val browseWithoutAccount by toggle(default = true, icon = Vector.lucide("user-round-x"))
     val disableAppRatePrompt by toggle(default = true, icon = Vector.lucide("star-off"))
     val hideAnswers by toggle(default = true, icon = Vector.lucide("message-circle-question-mark"))
+    val hideNarratedPosts by toggle(default = true, icon = Vector.lucide("audio-lines"))
     val hideNotificationPrompts by toggle(default = true, icon = Vector.lucide("bell-off"))
     val hideUpdateNudges by toggle(default = true, icon = Vector.lucide("refresh-cw-off"))
     val hideShareNudges by toggle(default = true, icon = Vector.lucide("share-2"))

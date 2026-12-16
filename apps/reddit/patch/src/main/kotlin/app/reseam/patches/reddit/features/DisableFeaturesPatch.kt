@@ -3,11 +3,11 @@
 
 package app.reseam.patches.reddit.features
 
-import app.reseam.patch.MethodTarget
 import app.reseam.patch.Type
 import app.reseam.patch.before
 import app.reseam.patch.klass
 import app.reseam.patch.method
+import app.reseam.patch.methods
 import app.reseam.patch.patch
 import app.reseam.patch.settings.ToggleSetting
 import app.reseam.patch.settings.section
@@ -31,7 +31,10 @@ private val FLAG_GROUPS: Map<ToggleSetting, FlagGroup> = mapOf(
         "android_pdp_answers",
         "android_answers_text_selection_entry_point",
         "android_answers_pdp_preview",
-        "android_search_bar_ask_button",
+    )),
+    RedditSettings.hideNarratedPosts to FlagGroup(disable = listOf(
+        "android_reddit_play",
+        "android_reddit_play_seo_ks",
     )),
     RedditSettings.hideNotificationPrompts to FlagGroup(disable = listOf(
         "android_post_pn_reenablement_prompt",
@@ -46,7 +49,7 @@ private val FLAG_GROUPS: Map<ToggleSetting, FlagGroup> = mapOf(
     RedditSettings.hideShareNudges to FlagGroup(disable = listOf(
         "android_post_create_share_nudge",
         "android_post_save_share_nudge",
-        "android_nudge_to_repost_expansion",
+        "android_post_create_repost_toast",
     )),
     RedditSettings.hideComposerPrompts to FlagGroup(disable = listOf(
         "android_inspiration_prompt_community",
@@ -57,7 +60,7 @@ private val FLAG_GROUPS: Map<ToggleSetting, FlagGroup> = mapOf(
         "android_pro_native_upsell",
     )),
     RedditSettings.disableAdAutoplay to FlagGroup(disable = listOf(
-        "android_ads_pdp_3_video_autoplay",
+        "android_ads_pdp_3_video_v2",
         "android_ads_animated_convo_video_previews",
     )),
     RedditSettings.hideSearchAds to FlagGroup(disable = listOf("android_search_ads_ff")),
@@ -74,11 +77,11 @@ private val FLAG_GROUPS: Map<ToggleSetting, FlagGroup> = mapOf(
         "android_games_bottom_nav",
         "dynamic_games_tab_android",
         "android_games_feed",
-        "android_community_drawer_game",
+        "android_community_drawer_game_ks",
         "android_devvit_games_feed_prewarm",
     )),
     RedditSettings.hideAchievementToasts to FlagGroup(enable = listOf("android_achievements_hide_progress_toast")),
-    RedditSettings.hideChatDiscovery to FlagGroup(disable = listOf("android_chat_discovery_hidden_ks")),
+    RedditSettings.hideChatDiscovery to FlagGroup(enable = listOf("android_chat_discovery_hidden_ks")),
 )
 
 val disableFeatures = patch(RedditPatchStrings.disableFeatures) {
@@ -92,46 +95,29 @@ val disableFeatures = patch(RedditPatchStrings.disableFeatures) {
                 "${setting.key}|${setting.default}|${group.disable.joinToString(",")}|${group.enable.joinToString(",")}"
             }))
         }
-        // A disabled flag reads as no variant, which Reddit treats as off.
-        listOf(mainReader, startupReader).forEach { reader ->
-            reader.variant.before { whenTrue(FlagOverrides.isDisabled(param(0))) { returnNull() } }
-            reader.enabled.before {
-                whenTrue(FlagOverrides.isDisabled(param(0))) { returnFalse() }
-                whenTrue(FlagOverrides.isForced(param(0))) { returnTrue() }
+        hideSearchAnswers()
+        val flagReader = klass(experimentReader.owner).classDef.interfaces.single { type ->
+            bytecode.findClass(type)?.virtualMethods.orEmpty().any { it.name == experimentReader.name && it.proto == experimentReader.proto }
+        }
+        for (reader in bytecode.classesImplementing(flagReader).map { klass(it.descriptor) }) {
+            // Whether a flag is on. A flag ending in _ks is a kill switch, on until Reddit kills its feature.
+            reader.methods { param(0, Type.String); returns(Type.Boolean) }.forEach {
+                before {
+                    whenTrue(FlagOverrides.isDisabled(param(0))) { returnFalse() }
+                    whenTrue(FlagOverrides.isForced(param(0))) { returnTrue() }
+                }
             }
-            // This reader returns the negated enabled state.
-            reader.disabled.before {
-                whenTrue(FlagOverrides.isDisabled(param(0))) { returnTrue() }
-                whenTrue(FlagOverrides.isForced(param(0))) { returnFalse() }
+            // The variant a flag has. Reddit treats no variant as off.
+            reader.methods { param(0, Type.String); returns(Type.String) }.forEach {
+                before { whenTrue(FlagOverrides.isDisabled(param(0))) { returnNull() } }
             }
         }
     }
 }
 
-private class FlagReader(name: String, val enabled: MethodTarget) {
-    val variant = method("$name.variant") { inClass(klass(enabled.owner)); param(0, Type.String); returns(Type.String) }
-    val disabled = method("$name.disabled") { inClass(klass(enabled.owner)); params(Type.String); returns(Type.Boolean) }
-}
-
-private val experimentReader = method("exposeExperiment") {
-    calls(klass("com.reddit.experiments.RedditExperimentReader\$exposeExperiment\$2\$1").method("<init>"))
-    returns(Type.Void)
-}
-
-private val experimentEnabled = method("experimentEnabled") {
-    inClass(klass(experimentReader.owner))
-    params(Type.String, Type.Boolean)
-    returns(Type.Boolean)
-}
-
-private val mainReader = FlagReader("mainFlagReader", method("mainFlagReader") {
-    calls(experimentEnabled)
+// One of Reddit's flag readers, which all share an interface.
+private val experimentReader = method("experimentReader") {
+    calls(klass("com.reddit.common.experiments.ExperimentVariant").method("getName"))
     params(Type.String, Type.Boolean, Type.Boolean, Type.Boolean)
     returns(Type.Boolean)
-})
-
-private val startupReader = FlagReader("startupFlagReader", method("startupFlagReader") {
-    strings("control")
-    params(Type.String, Type.Boolean, Type.Boolean, Type.Boolean)
-    returns(Type.Boolean)
-})
+}
