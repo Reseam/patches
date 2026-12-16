@@ -98,6 +98,8 @@
     <string name="spoof_sim_country_summary">Match it to your VPN.</string>
 
     <string name="hide_live_button">Hide LIVE button</string>
+    <string name="disable_tako">Disable Tako</string>
+    <string name="disable_tako_summary">Turns off the AI assistant everywhere in the app.</string>
     <string name="hide_tako_button">Hide Tako button</string>
     <string name="hide_tako_button_summary">Hides the AI assistant button in the video\'s side buttons.</string>
     <string name="hide_video_search_bar">Hide search bar under videos</string>
