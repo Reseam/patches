@@ -31,6 +31,7 @@ object DiscordSettings : SettingsGroup(DiscordStrings) {
             icon = Vector.lucide("timer"),
             takesEffect = TakesEffect.IMMEDIATELY,
         )
+    val badgeVault by toggle(default = false, icon = Vector.lucide("award"))
     val betterStreamQuality by toggle(default = true, icon = Vector.lucide("monitor-up"))
     val betterVideoQuality by toggle(default = false, icon = Vector.lucide("video"))
     val blockAnalytics by toggle(default = true, icon = Vector.lucide("eye-off"))

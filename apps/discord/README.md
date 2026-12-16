@@ -20,6 +20,7 @@ Tested on Discord 347.12 Stable, Android 16. Other versions are untested.
 - Display name fonts leaves out Discord's Medieval and Pricedown fonts, which aren't openly licensed. Names in them keep the default font.
 - System emoji redraws Discord's emoji images as Android opens them, so both clients share it. An emoji the phone's font lacks keeps Discord's image.
 - Search GIFs on Giphy uses the key giphy.com's own pages use, so Giphy can end it at any time. Discord's categories stay, with their Klipy images.
+- BadgeVault badges downloads BadgeVault's whole list at start, so it doesn't learn whose profile is opened. Only the images of a profile's badges load from its server.
 - App lock covers Discord's activities from outside, so it has no code for either client.
 - Disable idle status leaves `afk` alone, which decides whether notifications reach the phone.
 - The Reseam settings row uses Discord's Advanced icon.

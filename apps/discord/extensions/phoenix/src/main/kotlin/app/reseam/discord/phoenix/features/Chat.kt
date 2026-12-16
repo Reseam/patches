@@ -30,6 +30,9 @@ private val CLOCK = Regex("(?<![:\\d])(\\d{1,2}:\\d{2})(?![:\\d])")
 fun addSourceCards(gate: Gate) = gate { SourceCards }
 
 @Export
+fun badgeVault(gate: Gate) = gate { VaultBadges }
+
+@Export
 fun cleanOutgoingLinks(gate: Gate) = gate {
     Rest.edit(CreateMessage) { it.body.content = it.body.content?.let(::cleanLinks) }
 }

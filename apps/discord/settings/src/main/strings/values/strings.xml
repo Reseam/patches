@@ -126,6 +126,8 @@
     <string name="moderator_badges_summary">Marks the owner, admins and moderators next to their names in chat.</string>
     <string name="giphy_search">Search GIFs on Giphy</string>
     <string name="giphy_search_summary">Replaces Klipy in the GIF picker. Giphy receives what you search for.</string>
+    <string name="badge_vault">BadgeVault badges</string>
+    <string name="badge_vault_summary">Shown on profiles. Their images load from BadgeVault.</string>
     <string name="phone_mic_with_bluetooth">Phone mic with Bluetooth</string>
     <string name="phone_mic_with_bluetooth_summary">In calls, keeps sound on Bluetooth headphones at full quality and records with the phone\'s microphone.</string>
     <string name="plain_sticker_links">Plain sticker links</string>
