@@ -124,6 +124,8 @@
     <string name="moderator_badges_summary">يميّز المالك والمسؤولين والمشرفين بجانب أسمائهم في الدردشة.</string>
     <string name="giphy_search">البحث عن صور GIF في Giphy</string>
     <string name="giphy_search_summary">يحل محل Klipy في منتقي صور GIF. يتلقى Giphy ما تبحث عنه.</string>
+    <string name="badge_vault">شارات BadgeVault</string>
+    <string name="badge_vault_summary">تظهر في الملفات الشخصية. تُحمَّل صورها من BadgeVault.</string>
     <string name="phone_mic_with_bluetooth">ميكروفون الهاتف مع البلوتوث</string>
     <string name="phone_mic_with_bluetooth_summary">في المكالمات، يُبقي الصوت على سماعات البلوتوث بجودة كاملة ويسجّل بميكروفون الهاتف.</string>
     <string name="plain_sticker_links">روابط ملصقات بسيطة</string>

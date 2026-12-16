@@ -124,6 +124,8 @@
     <string name="moderator_badges_summary">在聊天中，於擁有者、管理員和版主的名稱旁加上標示。</string>
     <string name="giphy_search">在 Giphy 上搜尋 GIF</string>
     <string name="giphy_search_summary">取代 GIF 選擇器中的 Klipy。Giphy 會收到你搜尋的內容。</string>
+    <string name="badge_vault">BadgeVault 徽章</string>
+    <string name="badge_vault_summary">顯示在個人檔案上。圖片從 BadgeVault 載入。</string>
     <string name="phone_mic_with_bluetooth">藍牙時使用手機麥克風</string>
     <string name="phone_mic_with_bluetooth_summary">通話時，藍牙耳機維持完整音質，並用手機麥克風錄音。</string>
     <string name="plain_sticker_links">簡單貼圖連結</string>

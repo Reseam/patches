@@ -102,6 +102,8 @@
     <string name="disable_call_idle_description">Hält dich nach 3 Minuten in leeren DM-Anrufen.</string>
     <string name="giphy_search">GIFs auf Giphy suchen</string>
     <string name="giphy_search_description">Ersetzt Klipy in der GIF-Auswahl durch Giphy und sendet deine Suchanfragen an Giphy.</string>
+    <string name="badge_vault">BadgeVault-Abzeichen</string>
+    <string name="badge_vault_description">Zeigt auf Profilen die Abzeichen, die Nutzer bei BadgeVault registriert haben. Die Bilder kommen von BadgeVault.</string>
     <string name="phone_mic_with_bluetooth">Handymikrofon mit Bluetooth</string>
     <string name="phone_mic_with_bluetooth_description">Hält den Ton in Anrufen in voller Qualität auf Bluetooth-Kopfhörern und nimmt mit dem Mikrofon des Handys auf.</string>
     <string name="quiet_super_reactions">Ruhige Super-Reaktionen</string>

@@ -124,6 +124,8 @@
     <string name="moderator_badges_summary">Oznacza właściciela, administratorów i moderatorów obok ich nazw w czacie.</string>
     <string name="giphy_search">Szukaj GIF-ów w Giphy</string>
     <string name="giphy_search_summary">Zastępuje Klipy w wyborze GIF-ów. Giphy otrzymuje to, czego szukasz.</string>
+    <string name="badge_vault">Odznaki BadgeVault</string>
+    <string name="badge_vault_summary">Widoczne na profilach. Ich obrazy są wczytywane z BadgeVault.</string>
     <string name="phone_mic_with_bluetooth">Mikrofon telefonu z Bluetooth</string>
     <string name="phone_mic_with_bluetooth_summary">W rozmowach zostawia dźwięk w słuchawkach Bluetooth w pełnej jakości i nagrywa mikrofonem telefonu.</string>
     <string name="plain_sticker_links">Proste linki do naklejek</string>

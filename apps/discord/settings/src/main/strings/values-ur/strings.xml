@@ -124,6 +124,8 @@
     <string name="moderator_badges_summary">چیٹ میں مالک، ایڈمنز اور ماڈریٹرز کے ناموں کے ساتھ نشان لگاتا ہے۔</string>
     <string name="giphy_search">Giphy پر GIFs تلاش کریں</string>
     <string name="giphy_search_summary">GIF پکر میں Klipy کی جگہ لیتا ہے۔ آپ جو تلاش کرتے ہیں وہ Giphy کو ملتا ہے۔</string>
+    <string name="badge_vault">BadgeVault کے بیجز</string>
+    <string name="badge_vault_summary">پروفائلز پر دکھائے جاتے ہیں۔ ان کی تصاویر BadgeVault سے لوڈ ہوتی ہیں۔</string>
     <string name="phone_mic_with_bluetooth">بلوٹوتھ کے ساتھ فون کا مائیک</string>
     <string name="phone_mic_with_bluetooth_summary">کالز میں آواز بلوٹوتھ ہیڈفون پر پوری کوالٹی میں رکھتا ہے اور فون کے مائیکروفون سے ریکارڈ کرتا ہے۔</string>
     <string name="plain_sticker_links">سادہ اسٹیکر لنکس</string>

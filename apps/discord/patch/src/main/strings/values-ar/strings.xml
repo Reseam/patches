@@ -102,6 +102,8 @@
     <string name="disable_call_idle_description">يُبقيك في مكالمات الرسائل المباشرة الفارغة بعد ٣ دقائق.</string>
     <string name="giphy_search">البحث عن صور GIF في Giphy</string>
     <string name="giphy_search_description">يستبدل Klipy بـ Giphy في منتقي صور GIF، ويرسل عمليات بحثك إلى Giphy.</string>
+    <string name="badge_vault">شارات BadgeVault</string>
+    <string name="badge_vault_description">يعرض في الملفات الشخصية الشارات التي سجّلها أصحابها في BadgeVault، وتُحمَّل صورها من BadgeVault.</string>
     <string name="phone_mic_with_bluetooth">ميكروفون الهاتف مع البلوتوث</string>
     <string name="phone_mic_with_bluetooth_description">في المكالمات، يُبقي الصوت على سماعات البلوتوث بجودة كاملة ويسجّل بميكروفون الهاتف.</string>
     <string name="quiet_super_reactions">تفاعلات فائقة هادئة</string>

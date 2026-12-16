@@ -124,6 +124,8 @@
     <string name="moderator_badges_summary">ทำเครื่องหมายเจ้าของ ผู้ดูแลระบบ และผู้ดูแลไว้ข้างชื่อในแชท</string>
     <string name="giphy_search">ค้นหา GIF บน Giphy</string>
     <string name="giphy_search_summary">แทนที่ Klipy ในตัวเลือก GIF โดย Giphy จะได้รับสิ่งที่คุณค้นหา</string>
+    <string name="badge_vault">ป้าย BadgeVault</string>
+    <string name="badge_vault_summary">แสดงบนโปรไฟล์ รูปภาพโหลดจาก BadgeVault</string>
     <string name="phone_mic_with_bluetooth">ไมค์โทรศัพท์กับบลูทูธ</string>
     <string name="phone_mic_with_bluetooth_summary">ระหว่างการโทร ให้เสียงอยู่ที่หูฟังบลูทูธด้วยคุณภาพเต็ม และบันทึกด้วยไมโครโฟนของโทรศัพท์</string>
     <string name="plain_sticker_links">ลิงก์สติกเกอร์แบบธรรมดา</string>

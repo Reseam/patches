@@ -124,6 +124,8 @@
     <string name="moderator_badges_summary">Segnala proprietario, amministratori e moderatori accanto al loro nome nella chat.</string>
     <string name="giphy_search">Cerca GIF su Giphy</string>
     <string name="giphy_search_summary">Sostituisce Klipy nel selettore di GIF. Giphy riceve ciò che cerchi.</string>
+    <string name="badge_vault">Badge di BadgeVault</string>
+    <string name="badge_vault_summary">Mostrati sui profili. Le immagini vengono caricate da BadgeVault.</string>
     <string name="phone_mic_with_bluetooth">Microfono del telefono con Bluetooth</string>
     <string name="phone_mic_with_bluetooth_summary">Durante le chiamate mantiene l’audio sulle cuffie Bluetooth a piena qualità e registra con il microfono del telefono.</string>
     <string name="plain_sticker_links">Link agli sticker semplici</string>

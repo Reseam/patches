@@ -124,6 +124,8 @@
     <string name="moderator_badges_summary">Đánh dấu chủ sở hữu, quản trị viên và người kiểm duyệt bên cạnh tên của họ trong cuộc trò chuyện.</string>
     <string name="giphy_search">Tìm GIF trên Giphy</string>
     <string name="giphy_search_summary">Thay thế Klipy trong bộ chọn GIF. Giphy nhận nội dung bạn tìm kiếm.</string>
+    <string name="badge_vault">Huy hiệu BadgeVault</string>
+    <string name="badge_vault_summary">Hiện trên hồ sơ. Hình ảnh được tải từ BadgeVault.</string>
     <string name="phone_mic_with_bluetooth">Micrô điện thoại với Bluetooth</string>
     <string name="phone_mic_with_bluetooth_summary">Trong cuộc gọi, giữ âm thanh trên tai nghe Bluetooth với chất lượng đầy đủ và thu âm bằng micrô của điện thoại.</string>
     <string name="plain_sticker_links">Liên kết nhãn dán đơn giản</string>

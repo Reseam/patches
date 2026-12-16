@@ -102,6 +102,8 @@
     <string name="disable_call_idle_description">Vous garde dans les appels privés vides après 3 minutes.</string>
     <string name="giphy_search">Chercher des GIF sur Giphy</string>
     <string name="giphy_search_description">Remplace Klipy par Giphy dans le sélecteur de GIF et envoie vos recherches à Giphy.</string>
+    <string name="badge_vault">Badges BadgeVault</string>
+    <string name="badge_vault_description">Affiche sur les profils les badges que leurs propriétaires ont enregistrés chez BadgeVault, avec des images provenant de BadgeVault.</string>
     <string name="phone_mic_with_bluetooth">Micro du téléphone avec le Bluetooth</string>
     <string name="phone_mic_with_bluetooth_description">Pendant les appels, garde le son sur les écouteurs Bluetooth en pleine qualité et enregistre avec le micro du téléphone.</string>
     <string name="quiet_super_reactions">Super-réactions discrètes</string>

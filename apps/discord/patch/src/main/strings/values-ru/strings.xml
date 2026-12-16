@@ -102,6 +102,8 @@
     <string name="disable_call_idle_description">Не отключает вас от пустого личного звонка через 3 минуты.</string>
     <string name="giphy_search">Искать GIF в Giphy</string>
     <string name="giphy_search_description">Заменяет Klipy на Giphy в выборе GIF и отправляет ваши поисковые запросы в Giphy.</string>
+    <string name="badge_vault">Значки BadgeVault</string>
+    <string name="badge_vault_description">Показывает в профилях значки, которые пользователи зарегистрировали в BadgeVault. Изображения загружаются с BadgeVault.</string>
     <string name="phone_mic_with_bluetooth">Микрофон телефона с Bluetooth</string>
     <string name="phone_mic_with_bluetooth_description">Во время звонков оставляет звук в Bluetooth-наушниках в полном качестве и записывает через микрофон телефона.</string>
     <string name="quiet_super_reactions">Спокойные суперреакции</string>

@@ -124,6 +124,8 @@
     <string name="moderator_badges_summary">チャットで所有者、管理者、モデレーターの名前の横に印を付けます。</string>
     <string name="giphy_search">Giphy で GIF を検索</string>
     <string name="giphy_search_summary">GIF ピッカーの Klipy を置き換えます。検索内容は Giphy に送信されます。</string>
+    <string name="badge_vault">BadgeVault のバッジ</string>
+    <string name="badge_vault_summary">プロフィールに表示されます。画像は BadgeVault から読み込まれます。</string>
     <string name="phone_mic_with_bluetooth">Bluetooth使用時はスマホのマイク</string>
     <string name="phone_mic_with_bluetooth_summary">通話中、Bluetoothヘッドホンの音を高音質のまま保ち、スマホのマイクで録音します。</string>
     <string name="plain_sticker_links">シンプルなスタンプリンク</string>

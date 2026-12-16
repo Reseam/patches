@@ -102,6 +102,8 @@
     <string name="disable_call_idle_description">Boş DM aramalarında 3 dakikadan sonra da kalmanızı sağlar.</string>
     <string name="giphy_search">GIF\'leri Giphy\'de ara</string>
     <string name="giphy_search_description">GIF seçicide Klipy\'yi Giphy ile değiştirir ve aramalarınızı Giphy\'ye gönderir.</string>
+    <string name="badge_vault">BadgeVault rozetleri</string>
+    <string name="badge_vault_description">Kişilerin BadgeVault’a kaydettiği rozetleri profillerinde gösterir. Görseller BadgeVault’tan yüklenir.</string>
     <string name="phone_mic_with_bluetooth">Bluetooth ile telefon mikrofonu</string>
     <string name="phone_mic_with_bluetooth_description">Aramalarda sesi Bluetooth kulaklıkta tam kalitede tutar ve telefonun mikrofonuyla kaydeder.</string>
     <string name="quiet_super_reactions">Sessiz Süper Tepkiler</string>

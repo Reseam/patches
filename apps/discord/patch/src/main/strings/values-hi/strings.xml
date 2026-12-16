@@ -102,6 +102,8 @@
     <string name="disable_call_idle_description">खाली DM कॉल में 3 मिनट बाद भी आपको बनाए रखता है।</string>
     <string name="giphy_search">Giphy पर GIF खोजें</string>
     <string name="giphy_search_description">GIF पिकर में Klipy की जगह Giphy लाता है और आपकी खोजें Giphy को भेजता है।</string>
+    <string name="badge_vault">BadgeVault बैज</string>
+    <string name="badge_vault_description">लोगों ने BadgeVault पर जो बैज रजिस्टर किए हैं, उन्हें उनकी प्रोफ़ाइल पर दिखाता है। इमेज BadgeVault से लोड होती हैं।</string>
     <string name="phone_mic_with_bluetooth">ब्लूटूथ के साथ फ़ोन का माइक</string>
     <string name="phone_mic_with_bluetooth_description">कॉल में आवाज़ ब्लूटूथ हेडफ़ोन पर पूरी क्वालिटी में रखता है और फ़ोन के माइक से रिकॉर्ड करता है।</string>
     <string name="quiet_super_reactions">शांत Super Reactions</string>

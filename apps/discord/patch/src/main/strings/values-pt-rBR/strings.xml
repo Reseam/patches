@@ -102,6 +102,8 @@
     <string name="disable_call_idle_description">Mantém você em chamadas de DM vazias depois de 3 minutos.</string>
     <string name="giphy_search">Buscar GIFs no Giphy</string>
     <string name="giphy_search_description">Substitui o Klipy pelo Giphy no seletor de GIFs e envia suas buscas ao Giphy.</string>
+    <string name="badge_vault">Insígnias do BadgeVault</string>
+    <string name="badge_vault_description">Mostra nos perfis as insígnias que as pessoas registraram no BadgeVault, com imagens do BadgeVault.</string>
     <string name="phone_mic_with_bluetooth">Microfone do celular com Bluetooth</string>
     <string name="phone_mic_with_bluetooth_description">Nas chamadas, mantém o som nos fones Bluetooth em qualidade total e grava com o microfone do celular.</string>
     <string name="quiet_super_reactions">Super Reações discretas</string>

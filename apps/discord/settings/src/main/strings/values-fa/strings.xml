@@ -124,6 +124,8 @@
     <string name="moderator_badges_summary">مالک، سرپرستان و ناظران را کنار نامشان در گفتگو مشخص می‌کند.</string>
     <string name="giphy_search">جستجوی GIF در Giphy</string>
     <string name="giphy_search_summary">در انتخابگر GIF جایگزین Klipy می‌شود. Giphy آنچه را جستجو می‌کنید دریافت می‌کند.</string>
+    <string name="badge_vault">نشان‌های BadgeVault</string>
+    <string name="badge_vault_summary">در نمایه‌ها نشان داده می‌شوند. تصویرهایشان از BadgeVault بارگذاری می‌شود.</string>
     <string name="phone_mic_with_bluetooth">میکروفون گوشی با بلوتوث</string>
     <string name="phone_mic_with_bluetooth_summary">در تماس‌ها صدا را با کیفیت کامل روی هدفون بلوتوث نگه می‌دارد و با میکروفون گوشی ضبط می‌کند.</string>
     <string name="plain_sticker_links">پیوند سادهٔ استیکر</string>

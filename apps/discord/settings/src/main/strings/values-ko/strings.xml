@@ -124,6 +124,8 @@
     <string name="moderator_badges_summary">채팅에서 소유자, 관리자, 모더레이터의 이름 옆에 표시를 붙입니다.</string>
     <string name="giphy_search">Giphy에서 GIF 검색</string>
     <string name="giphy_search_summary">GIF 선택기의 Klipy를 대체합니다. 검색어는 Giphy로 전송됩니다.</string>
+    <string name="badge_vault">BadgeVault 배지</string>
+    <string name="badge_vault_summary">프로필에 표시됩니다. 이미지는 BadgeVault에서 불러옵니다.</string>
     <string name="phone_mic_with_bluetooth">블루투스 사용 시 휴대폰 마이크</string>
     <string name="phone_mic_with_bluetooth_summary">통화 중 소리는 블루투스 헤드폰에서 원래 음질로 유지하고 휴대폰 마이크로 녹음합니다.</string>
     <string name="plain_sticker_links">단순 스티커 링크</string>

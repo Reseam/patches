@@ -102,6 +102,8 @@
     <string name="disable_call_idle_description">空的私信通话超过 3 分钟后仍让你留在通话中。</string>
     <string name="giphy_search">在 Giphy 上搜索 GIF</string>
     <string name="giphy_search_description">将 GIF 选择器中的 Klipy 替换为 Giphy，并将你的搜索内容发送给 Giphy。</string>
+    <string name="badge_vault">BadgeVault 徽章</string>
+    <string name="badge_vault_description">在个人资料上显示用户在 BadgeVault 登记的徽章，图片来自 BadgeVault。</string>
     <string name="phone_mic_with_bluetooth">蓝牙时使用手机麦克风</string>
     <string name="phone_mic_with_bluetooth_description">通话时，蓝牙耳机保持完整音质，并用手机麦克风录音。</string>
     <string name="quiet_super_reactions">安静的超级回应</string>

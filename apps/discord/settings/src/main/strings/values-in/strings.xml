@@ -124,6 +124,8 @@
     <string name="moderator_badges_summary">Menandai pemilik, admin, dan moderator di samping nama mereka di chat.</string>
     <string name="giphy_search">Cari GIF di Giphy</string>
     <string name="giphy_search_summary">Menggantikan Klipy di pemilih GIF. Giphy menerima apa yang Anda cari.</string>
+    <string name="badge_vault">Lencana BadgeVault</string>
+    <string name="badge_vault_summary">Ditampilkan di profil. Gambarnya dimuat dari BadgeVault.</string>
     <string name="phone_mic_with_bluetooth">Mikrofon ponsel dengan Bluetooth</string>
     <string name="phone_mic_with_bluetooth_summary">Saat panggilan, suara tetap di headphone Bluetooth dengan kualitas penuh dan merekam dengan mikrofon ponsel.</string>
     <string name="plain_sticker_links">Tautan stiker polos</string>

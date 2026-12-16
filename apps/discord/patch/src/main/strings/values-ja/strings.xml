@@ -102,6 +102,8 @@
     <string name="disable_call_idle_description">誰もいない DM 通話に 3 分を過ぎても残ります。</string>
     <string name="giphy_search">Giphy で GIF を検索</string>
     <string name="giphy_search_description">GIF ピッカーの Klipy を Giphy に置き換え、検索内容を Giphy に送信します。</string>
+    <string name="badge_vault">BadgeVault のバッジ</string>
+    <string name="badge_vault_description">BadgeVault に登録されたバッジをプロフィールに表示します。画像は BadgeVault から読み込まれます。</string>
     <string name="phone_mic_with_bluetooth">Bluetooth使用時はスマホのマイク</string>
     <string name="phone_mic_with_bluetooth_description">通話中、Bluetoothヘッドホンの音を高音質のまま保ち、スマホのマイクで録音します。</string>
     <string name="quiet_super_reactions">スーパーリアクションを控えめに</string>
