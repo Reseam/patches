@@ -5,6 +5,9 @@
 
 package app.reseam.patches.tiktok.inbox
 
+import app.reseam.patch.Type
+import app.reseam.patch.after
+import app.reseam.patch.before
 import app.reseam.patch.patch
 import app.reseam.patch.settings.ToggleSetting
 import app.reseam.patch.settings.gate
@@ -52,6 +55,7 @@ val inbox =
                 TikTokSettingsPages.Inbox,
                 TikTokStrings.sectionInbox,
                 *SECTIONS.keys.toTypedArray(),
+                InboxSettings.hideInboxCamera,
             ),
         )
 
@@ -66,6 +70,14 @@ val inbox =
                         )
                     }
                 }
+            }
+
+            gate(InboxSettings.hideInboxCamera) {
+                chatCameraIconConstructor.after { thisObject.set(showChatCameraIcon, bool(false)) }
+                chatCameraIconSetter.before { paramOfType(Type.Boolean).assign(bool(false)) }
+                log.info(
+                    "Inbox: ${chatCameraIconConstructor.descriptor} and ${chatCameraIconSetter.descriptor} keep the chat camera button hidden."
+                )
             }
         }
     }
