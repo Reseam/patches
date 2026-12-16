@@ -27,6 +27,8 @@
     <string name="developer_menu_summary">Shows Discord\'s developer tools in settings.</string>
     <string name="disable_call_idle">Disable call idle</string>
     <string name="disable_call_idle_summary">Keeps you in empty DM calls after 3 minutes.</string>
+    <string name="disable_idle_status">Disable idle status</string>
+    <string name="disable_idle_status_summary">Keeps you online instead of idle while Discord is in the background. A status you set yourself stays.</string>
     <string name="disable_message_swipes">Disable message swipes</string>
     <string name="disable_message_swipes_summary">Stops swipes on messages from starting replies or edits.</string>
     <string name="draft_preview">Draft preview</string>

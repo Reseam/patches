@@ -27,6 +27,7 @@ object DiscordSettings : SettingsGroup(DiscordStrings) {
     val deleteWithoutConfirmation by toggle(default = false, icon = Vector.lucide("trash"))
     val developerMenu by toggle(default = false, icon = Vector.lucide("square-terminal"))
     val disableCallIdle by toggle(default = true, icon = Vector.lucide("timer-off"))
+    val disableIdleStatus by toggle(default = false, icon = Vector.lucide("moon"))
     val disableMessageSwipes by toggle(default = false, icon = Vector.lucide("move-horizontal"))
     val draftPreview by toggle(default = true, icon = Vector.lucide("message-square"))
     val favoriteAnyMedia by toggle(default = true, icon = Vector.lucide("star"))

@@ -122,6 +122,8 @@
     <string name="block_analytics_description">Stops Discord from logging what you do.</string>
     <string name="block_crash_reports">Block crash reports</string>
     <string name="block_crash_reports_description">Stops Discord from sending crash reports.</string>
+    <string name="disable_idle_status">Disable idle status</string>
+    <string name="disable_idle_status_description">Keeps you online instead of idle while Discord is in the background.</string>
     <string name="hide_typing_indicator">Hide typing indicator</string>
     <string name="hide_typing_indicator_description">Stops others from seeing that you are typing.</string>
     <string name="translate_messages">Translate messages</string>

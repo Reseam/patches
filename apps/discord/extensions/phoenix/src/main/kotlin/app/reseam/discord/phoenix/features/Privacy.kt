@@ -27,6 +27,9 @@ fun blockAnalytics(gate: Gate) = gate {
 }
 
 @Export
+fun disableIdleStatus(gate: Gate) = gate { IdleStatus }
+
+@Export
 fun hideTypingIndicator(gate: Gate) = gate {
     Rest.answer(TriggerTypingIndicator) { it.respond(204) }
 }

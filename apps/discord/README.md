@@ -17,6 +17,7 @@ Tested on Discord 347.12 Stable, Android 16. Other versions are untested.
 - Hide link cards keeps Discord's own emoji and sticker image previews.
 - Clean outgoing links leaves signed URLs unchanged.
 - Add source cards shows each `reseam.app/add` link as a card with the source and an add button, in place of the website preview. Messages that already have components keep them unchanged.
+- Disable idle status leaves `afk` alone, which decides whether notifications reach the phone.
 - The Reseam settings row uses Discord's Advanced icon.
 - Extensions import Discord's modules by source path, as `discord:stores/UserStore.tsx`, and `react`, `react/jsx-runtime` and `react-native` by name. `core/Modules.kt` declares them. UI is built from Discord's own components, so it follows its theme.
 - Custom themes stay on this phone and never change Discord's synced appearance settings. A theme compiles to a semantic color variant that Discord's resolver selects through the theme context's experiments. Views Discord draws natively, such as the shared theme card's button, keep Discord's colors.
