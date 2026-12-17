@@ -111,6 +111,7 @@ fun gmsCoreSupportFor(
 
         pointAtGmsCore(vendor, originalPackage, signature)
         playServicesSignIn(servedNames, servedUris, names.playServicesPermissions, newPackage)
+        receivePushMessages(names)
         if (newPackage == defaultPackageName) keyringSetup(newPackage)
         replaceAppLogins(newPackage)
         // Play services checks stop reporting it missing only while GmsCore stands in for it.

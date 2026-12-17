@@ -16,9 +16,6 @@ private const val OPTION_NONCE = "nonce"
 private const val RESULT_EXPIRES_AT = "expiresAt"
 private const val RESULT_SCOPES = "scopes"
 
-fun signedInToken(context: Context, scope: String): String? =
-    GoogleAccounts(context).run { signedIn().firstOrNull()?.let { token(it, scope).value } }
-
 /** [error] is the code the token was refused with, as Play services words it. */
 internal class AuthException(val error: String?, cause: AccountsException) : IOException(error, cause)
 
