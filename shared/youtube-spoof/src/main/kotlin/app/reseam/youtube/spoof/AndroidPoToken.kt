@@ -110,6 +110,12 @@ fun mintNativePoToken(binding: ByteArray?, mode: Int): ByteArray? {
         Logger.debug { "Supplied a server integrity token for native playback" }
         Base64.decode(token, Base64.URL_SAFE or Base64.NO_PADDING or Base64.NO_WRAP)
     } catch (exception: Exception) {
+        // The app cancels a mint when playback moves on before it completes; that says nothing about the server.
+        if (exception.isInterruption) {
+            Logger.debug { "Native integrity token mint cancelled" }
+            Thread.currentThread().interrupt()
+            return null
+        }
         Logger.error(exception) { "Could not mint a native integrity token" }
         NativeTokens.recheck()
         null

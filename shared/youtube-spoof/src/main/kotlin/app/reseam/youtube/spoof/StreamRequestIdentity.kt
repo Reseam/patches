@@ -8,6 +8,8 @@ import android.os.SystemClock
 import app.reseam.bundle.Logger
 import app.reseam.youtube.core.Proto
 import app.reseam.youtube.core.debug
+import java.io.InterruptedIOException
+import java.net.SocketTimeoutException
 import java.util.TreeMap
 import java.util.concurrent.TimeoutException
 
@@ -74,6 +76,10 @@ internal fun reloadToken(request: ByteArray?): String? {
         return null
     }
 }
+
+// A blocking read reports an interrupt as InterruptedIOException and clears the flag; a socket timeout is a subclass.
+internal val Exception.isInterruption: Boolean
+    get() = this is InterruptedException || (this is InterruptedIOException && this !is SocketTimeoutException)
 
 internal fun remaining(deadline: Long): Int {
     if (Thread.currentThread().isInterrupted) throw InterruptedException("Stream request cancelled")

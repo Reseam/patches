@@ -80,10 +80,11 @@ internal class StreamRequest(
                 streams(client, visitor, attemptDeadline)?.let {
                     return it
                 }
-            } catch (exception: InterruptedException) {
-                Thread.currentThread().interrupt()
-                throw exception
             } catch (exception: Exception) {
+                if (exception.isInterruption) {
+                    Thread.currentThread().interrupt()
+                    throw exception
+                }
                 Logger.info(exception) { "Spoof client $client failed for $videoId" }
             }
         }
