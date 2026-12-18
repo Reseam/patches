@@ -13,10 +13,7 @@ import java.net.HttpURLConnection
 import java.util.concurrent.ScheduledFuture
 import java.util.concurrent.TimeUnit
 
-internal class StreamRequestHttp(
-    private val headers: Map<String, String>,
-    private val offline: Boolean,
-) {
+internal class StreamRequestHttp(private val headers: Map<String, String>) {
     @Volatile private var connection: HttpURLConnection? = null
 
     fun cancel() {
@@ -40,12 +37,14 @@ internal class StreamRequestHttp(
     fun send(
         client: ClientType,
         json: String,
+        visitor: String?,
         attestation: WebPlayer.Attestation?,
+        fullResponse: Boolean,
         attemptDeadline: Long,
     ): ByteArray {
         val body = json.toByteArray(Charsets.UTF_8)
         var attemptTimeout: ScheduledFuture<*>? = null
-        val url = if (client == ClientType.TV || offline) FULL_PLAYER_URL else PLAYER_URL
+        val url = if (fullResponse) FULL_PLAYER_URL else PLAYER_URL
         return try {
             openHttp(url) {
                 connection = this
@@ -59,7 +58,10 @@ internal class StreamRequestHttp(
                         )
                     connectTimeout = minOf(HTTP_TIMEOUT_MILLISECONDS, budget)
                     readTimeout = minOf(HTTP_TIMEOUT_MILLISECONDS, budget)
-                    headers.forEach { (name, value) -> setRequestProperty(name, value) }
+                    headers
+                        .filterKeys { !it.equals(StreamingDataRequest.VISITOR_ID_HEADER, ignoreCase = true) }
+                        .forEach { (name, value) -> setRequestProperty(name, value) }
+                    visitor?.let { setRequestProperty(StreamingDataRequest.VISITOR_ID_HEADER, it) }
                     setRequestProperty("Content-Type", "application/json")
                     setRequestProperty("User-Agent", client.userAgent)
                     if (client.requiresAccount)

@@ -13,11 +13,14 @@ internal data class PlayerResponse(
     val reason: String?,
     val streamingData: ByteArray?,
     val mediaCommonConfig: ByteArray?,
+    val visitorData: String?,
 ) {
     data class StreamUrl(val url: String?, val signatureCipher: String?)
 }
 
 internal const val PLAYER_STATUS_OK = 0
+private const val RESPONSE_CONTEXT = 1
+private const val VISITOR_DATA = 2
 private const val PLAYABILITY_STATUS = 2
 private const val STREAMING_DATA = 4
 private const val DASH_MANIFEST_URL = 4
@@ -45,6 +48,7 @@ internal fun parsePlayerResponse(response: ByteArray): PlayerResponse {
         playability.string(2),
         fields.bytes(STREAMING_DATA),
         fields.bytes(PLAYER_CONFIG)?.let { Proto.bytes(it, MEDIA_COMMON_CONFIG) },
+        fields.bytes(RESPONSE_CONTEXT)?.let { Proto.string(it, VISITOR_DATA) },
     )
 }
 
