@@ -11,8 +11,8 @@
     <string name="hide_following_tab_summary">Головна показує лише «Для вас». Не діє, поки ввімкнено «Приховати вкладку «Для вас»».</string>
     <string name="hide_add_tab">Приховати вкладку «Додати»</string>
     <string name="hide_add_tab_summary">Також приховує кнопку + поруч із вкладками головної.</string>
-    <string name="hide_home_tabs">Сховати вкладки головної</string>
-    <string name="hide_home_tabs_summary">Ховає рядок із вкладками «Для вас», «Відстежувані» та закріпленими списками. Головна лишається на вкладці, з якою відкривається.</string>
+    <string name="hide_home_tabs">Приховати вкладки головної</string>
+    <string name="hide_home_tabs_summary">Приховує рядок із вкладками «Для вас», «Відстежувані» та закріпленими списками. Головна лишається на вкладці, з якою відкривається.</string>
     <string name="hide_promotion_prompts">Приховати запити просування</string>
     <string name="hide_ads">Приховати рекламу</string>
     <string name="hide_premium_upsells">Приховати пропозиції Premium</string>
@@ -87,20 +87,20 @@
     <string name="hide_replies_summary">У відкритих дописах немає відповідей, лише гілка самого автора.</string>
     <string name="hide_sensitive_posts">Приховати чутливі дописи</string>
     <string name="hide_sensitive_posts_summary">Дописи, які X позначає як чутливі, наприклад вміст для дорослих або насильство, у стрічках, відповідях і пошуку.</string>
-    <string name="hide_sensitive_accounts">Приховати чутливі профілі</string>
-    <string name="hide_sensitive_accounts_summary">Їхні дописи й самі профілі в пошуку та рекомендаціях. Профілі, які ви відстежуєте, лишаються видимими.</string>
+    <string name="hide_sensitive_accounts">Приховати чутливі облікові записи</string>
+    <string name="hide_sensitive_accounts_summary">Їхні дописи й самі облікові записи в пошуку та рекомендаціях. Облікові записи, які ви відстежуєте, лишаються видимими.</string>
     <string name="hide_ai_media_posts">Приховати дописи з медіа від ШІ</string>
     <string name="hide_ai_media_posts_summary">Дописи з фото або відео з позначкою «Створено за допомогою штучного інтелекту».</string>
-    <string name="hide_paid_check_mark_posts">Приховати дописи профілів Premium</string>
+    <string name="hide_paid_check_mark_posts">Приховати дописи облікових записів Premium</string>
     <string name="hide_paid_check_mark_posts_summary">На головній, в «Огляді», пошуку й відповідях. Ті, за ким ви стежите, залишаються видимими.</string>
     <string name="hide_muted_words">Завжди приховувати ігноровані слова</string>
     <string name="hide_muted_words_summary">Приховує всі дописи зі словами, які ви ігноруєте в X, зокрема в описі фото або в цитованому дописі.</string>
-    <string name="show_account_location">Показувати розташування профілю</string>
-    <string name="show_account_location_summary">Прапор біля імені автора: країна, у якій, за даними X, розташований профіль. Торкніться, щоб побачити назву. Прапори завантажуються зі спільного кешу X-Posed, який бачить вашу IP-адресу й профілі, повз які ви гортаєте. Якщо профілю там немає, торкніться шпильки, щоб запитати X. Відповідь X передається в кеш.</string>
+    <string name="show_account_location">Показувати розташування облікового запису</string>
+    <string name="show_account_location_summary">Прапор біля імені автора: країна, у якій, за даними X, розташований обліковий запис. Торкніться, щоб побачити назву. Прапори завантажуються зі спільного кешу X-Posed, який бачить вашу IP-адресу й облікові записи, повз які ви гортаєте. Якщо облікового запису там немає, торкніться шпильки, щоб запитати X. Відповідь X передається в кеш.</string>
     <string name="account_based_in">Країна чи регіон: <xliff:g id="place">%1$s</xliff:g></string>
     <string name="account_based_in_uncertain">Країна чи регіон: <xliff:g id="place">%1$s</xliff:g>. За даними X, може використовуватися VPN.</string>
-    <string name="account_location_ask">Запитати X, де розташований цей профіль</string>
-    <string name="account_location_unknown">X не повідомляє, де розташований цей профіль.</string>
+    <string name="account_location_ask">Запитати X, де розташований цей обліковий запис</string>
+    <string name="account_location_unknown">X не повідомляє, де розташований цей обліковий запис.</string>
     <string name="account_location_unavailable">X не відповідає. Спробуйте пізніше.</string>
     <string name="show_withheld_posts">Показувати приховані дописи</string>
     <string name="show_withheld_posts_summary">Завантажує приховані дописи й профілі з FxTwitter, який бачить вашу IP-адресу й те, що ви відкриваєте.</string>
@@ -153,7 +153,7 @@
     <string name="hide_drawer_analytics">Приховати «Аналітику»</string>
     <string name="hide_drawer_help_center">Приховати «Довідковий центр»</string>
     <string name="hide_drawer_feedback">Приховати «Відгуки й проблеми»</string>
-    <string name="hide_drawer_accounts">Приховати «Профілі»</string>
+    <string name="hide_drawer_accounts">Приховати «Облікові записи»</string>
     <string name="hide_drawer_follow_requests">Приховати «Запити читачів»</string>
     <string name="hide_notification_prompts">Приховати запити сповіщень</string>
     <string name="block_installed_apps_scan">Блокувати сканування встановлених застосунків</string>
@@ -201,7 +201,7 @@
     <string name="phone_layout">Макет телефона на великих екранах</string>
     <string name="phone_layout_summary">Залишає панель навігації внизу на планшетах і розкладених телефонах.</string>
     <string name="filter_for_you_by_topic">Фільтрувати «Для вас» за темами</string>
-    <string name="filter_for_you_by_topic_summary">У меню «Для вас» вибираються теми для показу. Воно замінює «Призупинити теми».</string>
+    <string name="filter_for_you_by_topic_summary">У меню «Для вас» вибираються теми для показу. Воно замінює функцію приховування тем.</string>
     <string name="glass_navigation_bar">Скляна панель навігації</string>
     <string name="glass_navigation_bar_summary">Показує напівпрозору скляну панель навігації X.</string>
     <string name="double_tap_seek">Перемотування подвійним дотиком</string>
@@ -225,7 +225,7 @@
     <string name="ai_translator_model">Модель ШІ</string>
     <string name="ai_translator_model_summary">Назва моделі в ШІ-сервісі. Переклади оплачуються з вашого ключа.</string>
     <string name="ai_translator_key">Ключ ШІ</string>
-    <string name="ai_translator_key_summary">Ваш власний ключ для ШІ-сервісу, надсилається лише на вказану вами адресу. Експортовані налаштування містять його.</string>
+    <string name="ai_translator_key_summary">Ваш власний ключ для ШІ-сервісу, надсилається лише на вказану вами адресу. Входить в експорт налаштувань.</string>
     <string name="ai_translator_address">Адреса ШІ</string>
     <string name="ai_translator_address_summary">Будь-який сервіс з API, сумісним з OpenAI.</string>
     <string name="dark_theme">Темна тема</string>
@@ -259,9 +259,9 @@
     <string name="hide_extra_follower_tabs">Сховати додаткові вкладки читачів</string>
     <string name="hide_extra_follower_tabs_summary">Залишає лише «Читає» і «Читачі».</string>
     <string name="all_posts_tab">Розділ «Усі» у профілях</string>
-    <string name="all_posts_tab_summary">Натисніть «Пости» у профілі й виберіть «Усі», щоб бачити дописи, репости й відповіді разом.</string>
-    <string name="show_likes_count">Показувати кількість ваших уподобань</string>
-    <string name="show_likes_count_summary">Біля «Уподобання» в розділі «Історія».</string>
+    <string name="all_posts_tab_summary">Натисніть «Дописи» у профілі й виберіть «Усі», щоб бачити дописи, репости й відповіді разом.</string>
+    <string name="show_likes_count">Показувати кількість ваших вподобань</string>
+    <string name="show_likes_count_summary">Біля «Вподобання» в розділі «Історія».</string>
     <string name="hide_likes_tab">Приховати вкладку «Вподобання»</string>
     <string name="hide_likes_tab_summary">У вашому власному профілі.</string>
     <string name="hide_grok_stories">Приховати історії Grok</string>
@@ -333,11 +333,11 @@
     <string name="section_links">Посилання</string>
     <string name="section_login">Дані входу</string>
     <string name="section_theme">Тема</string>
-    <string name="other_drawer_items">Інші пункти меню</string>
-    <string name="other_drawer_items_summary">Пункти без перемикача вище, наприклад ті, що X додасть пізніше. Відкрийте меню один раз, щоб вони з’явилися тут.</string>
-    <string name="other_drawer_items_empty">Інших пунктів немає. Пункти без перемикача вище, які додасть X, з’являться тут, коли меню їх покаже.</string>
-    <string name="hidden_drawer_items">Приховані пункти меню</string>
-    <string name="seen_drawer_items">Помічені пункти меню</string>
+    <string name="other_drawer_items">Інші пункти бічної панелі</string>
+    <string name="other_drawer_items_summary">Пункти без перемикача вище, наприклад ті, що X додасть пізніше. Відкрийте бічну панель один раз, щоб вони з’явилися тут.</string>
+    <string name="other_drawer_items_empty">Інших пунктів немає. Пункти без перемикача вище, які додасть X, з’являться тут, коли бічна панель їх покаже.</string>
+    <string name="hidden_drawer_items">Приховані пункти бічної панелі</string>
+    <string name="seen_drawer_items">Помічені пункти бічної панелі</string>
     <string name="deepl_key">Ключ DeepL</string>
     <string name="deepl_key_summary">Ваш ключ API DeepL, надсилається лише до DeepL. Безкоштовні ключі теж підходять. Входить в експорт налаштувань.</string>
     <string name="libre_translate_address">Адреса LibreTranslate</string>

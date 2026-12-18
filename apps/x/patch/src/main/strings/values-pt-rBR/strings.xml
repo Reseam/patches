@@ -119,7 +119,7 @@
     <string name="hide_paid_check_mark_posts">Ocultar posts de contas Premium</string>
     <string name="hide_paid_check_mark_posts_description">Oculta posts de contas com selo pago que você não segue.</string>
     <string name="hide_muted_words">Sempre ocultar palavras silenciadas</string>
-    <string name="hide_muted_words_description">Oculta todos os posts com uma palavra que você silenciou no X, que deixa alguns passarem.</string>
+    <string name="hide_muted_words_description">Oculta todos os posts com uma palavra que você silenciou no X, inclusive os que o X deixa passar.</string>
     <string name="show_account_location">Mostrar localização da conta</string>
     <string name="show_account_location_description">Mostra ao lado do autor a bandeira do país em que o X diz que a conta está baseada.</string>
     <string name="show_poll_results">Mostrar resultados de enquetes</string>
@@ -127,5 +127,5 @@
     <string name="show_withheld_posts">Mostrar posts retidos</string>
     <string name="show_withheld_posts_description">Mostra posts e perfis retidos no seu país.</string>
     <string name="translate_posts">Traduzir posts</string>
-    <string name="translate_posts_description">Permite escolher quem traduz os posts: Reseam Translate, Google Translate ou um serviço de IA, que recebe o texto. Também dá para desativar as traduções.</string>
+    <string name="translate_posts_description">Permite escolher quem traduz os posts ou desativar as traduções. O serviço que você escolher recebe o texto.</string>
 </resources>

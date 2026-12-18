@@ -12,7 +12,7 @@
     <string name="hide_add_tab">إخفاء علامة التبويب «إضافة»</string>
     <string name="hide_add_tab_summary">يُخفي أيضًا الزر + بجانب علامات تبويب «الرئيسية».</string>
     <string name="hide_home_tabs">إخفاء علامات تبويب الرئيسية</string>
-    <string name="hide_home_tabs_summary">يخفي الصف الذي فيه «لك» و«المتابَعون» والقوائم المثبتة. تبقى الرئيسية على علامة التبويب التي تفتح عليها.</string>
+    <string name="hide_home_tabs_summary">يُخفي الصف الذي فيه «لك» و«المتابَعة» والقوائم المثبتة. تبقى الرئيسية على علامة التبويب التي تفتح عليها.</string>
     <string name="hide_promotion_prompts">إخفاء دعوات الترويج</string>
     <string name="hide_ads">إخفاء الإعلانات</string>
     <string name="hide_premium_upsells">إخفاء عروض الترقية إلى Premium</string>
@@ -133,7 +133,7 @@
     <string name="hide_dislike">إخفاء عدم الإعجاب في الردود</string>
     <string name="hide_dislike_summary">تظهر مشاهدات الردود مكانه.</string>
     <string name="hide_drawer_premium">إخفاء Premium</string>
-    <string name="hide_drawer_profile">إخفاء «الملف الشخصي»</string>
+    <string name="hide_drawer_profile">إخفاء الملف الشخصي</string>
     <string name="hide_drawer_money">إخفاء Money</string>
     <string name="hide_drawer_calls">إخفاء المكالمات</string>
     <string name="hide_drawer_communities">إخفاء المجتمعات</string>
@@ -224,7 +224,7 @@
     <string name="ai_translator_model">نموذج الذكاء الاصطناعي</string>
     <string name="ai_translator_model_summary">اسم النموذج لدى خدمة الذكاء الاصطناعي. تُحتسب تكلفة ما يترجمه على مفتاحك.</string>
     <string name="ai_translator_key">مفتاح الذكاء الاصطناعي</string>
-    <string name="ai_translator_key_summary">مفتاحك الخاص لخدمة الذكاء الاصطناعي، ولا يُرسل إلا إلى العنوان الذي تحدده. تتضمنه الإعدادات المصدَّرة.</string>
+    <string name="ai_translator_key_summary">مفتاحك الخاص لخدمة الذكاء الاصطناعي، ولا يُرسل إلا إلى العنوان الذي تحدده. الإعدادات المصدّرة تتضمنه.</string>
     <string name="ai_translator_address">عنوان الذكاء الاصطناعي</string>
     <string name="ai_translator_address_summary">أي خدمة لها API متوافقة مع OpenAI.</string>
     <string name="dark_theme">المظهر الداكن</string>
@@ -288,7 +288,7 @@
     <string name="navigation_tab_communities">المجتمعات</string>
     <string name="navigation_tab_spaces">المساحات</string>
     <string name="navigation_tab_bookmarks">العلامات المرجعية</string>
-    <string name="navigation_tab_profile">الملف الشخصيّ</string>
+    <string name="navigation_tab_profile">الملف الشخصي</string>
     <string name="navigation_tab_settings">الإعدادات</string>
     <string name="navigation_tab_none">بلا</string>
     <string name="section_premium">Premium</string>
@@ -333,8 +333,8 @@
     <string name="section_login">بيانات الدخول</string>
     <string name="section_theme">المظهر</string>
     <string name="other_drawer_items">عناصر أخرى في القائمة الجانبية</string>
-    <string name="other_drawer_items_summary">عناصر ليس لها مفتاح أعلاه، مثل التي يضيفها X لاحقًا. افتح القائمة الجانبية مرة لإظهارها هنا.</string>
-    <string name="other_drawer_items_empty">لا توجد عناصر أخرى. تظهر هنا العناصر التي يضيفها X بلا مفتاح أعلاه بعد أن تعرضها القائمة الجانبية.</string>
+    <string name="other_drawer_items_summary">عناصر ليس لها خيار أعلاه، مثل التي يضيفها X لاحقًا. افتح القائمة الجانبية مرة لإظهارها هنا.</string>
+    <string name="other_drawer_items_empty">لا توجد عناصر أخرى. تظهر هنا العناصر التي يضيفها X بلا خيار أعلاه بعد أن تعرضها القائمة الجانبية.</string>
     <string name="hidden_drawer_items">عناصر القائمة الجانبية المخفية</string>
     <string name="seen_drawer_items">عناصر القائمة الجانبية التي ظهرت</string>
     <string name="deepl_key">مفتاح DeepL</string>

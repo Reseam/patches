@@ -92,7 +92,7 @@
     <string name="hide_paid_check_mark_posts">Ocultar publicaciones de cuentas Premium</string>
     <string name="hide_paid_check_mark_posts_summary">En Inicio, Explorar, la búsqueda y las respuestas. Las cuentas que sigues se siguen mostrando.</string>
     <string name="hide_muted_words">Ocultar siempre las palabras silenciadas</string>
-    <string name="hide_muted_words_summary">Oculta todas las publicaciones con una palabra que silenciaste en X, también en la descripción de una foto o en un post citado.</string>
+    <string name="hide_muted_words_summary">Oculta todas las publicaciones con una palabra que silenciaste en X, también en la descripción de una foto o en una publicación citada.</string>
     <string name="show_account_location">Mostrar ubicación de la cuenta</string>
     <string name="show_account_location_summary">Una bandera junto al nombre del autor con el país donde X dice que tiene sede la cuenta. Tócala para ver el nombre. Las banderas se cargan desde la caché comunitaria de X-Posed, que ve tu dirección IP y las cuentas que pasas al desplazarte. Si no conoce una cuenta, toca el pin para preguntarle a X. La respuesta de X se comparte con la caché.</string>
     <string name="account_based_in">Cuenta con sede en <xliff:g id="place">%1$s</xliff:g></string>
@@ -189,7 +189,7 @@
     <string name="hide_media_menu_grok">Ocultar opciones de Grok</string>
     <string name="hide_media_menu_grok_summary">Editar imagen con Grok y Crear video con Grok.</string>
     <string name="always_show_video_time">Mostrar siempre el tiempo de los videos</string>
-    <string name="always_show_video_time_summary">El tiempo restante, en los videos de las cronologías.</string>
+    <string name="always_show_video_time_summary">El tiempo restante en los videos de las cronologías.</string>
     <string name="disable_video_feed">Desactivar feed de videos</string>
     <string name="disable_video_feed_summary">El reproductor a pantalla completa se queda en el video que abriste, sin deslizar ni pasar a otros.</string>
     <string name="play_videos_during_calls">Reproducir videos durante llamadas</string>
@@ -199,7 +199,7 @@
     <string name="phone_layout">Diseño de teléfono en pantallas grandes</string>
     <string name="phone_layout_summary">Mantiene la barra de navegación abajo en tablets y teléfonos desplegados.</string>
     <string name="filter_for_you_by_topic">Filtrar Para ti por tema</string>
-    <string name="filter_for_you_by_topic_summary">El menú de Para ti elige los temas que se muestran. Sustituye a Aplazar temas.</string>
+    <string name="filter_for_you_by_topic_summary">El menú de Para ti elige los temas que se muestran. Sustituye a la pausa de temas.</string>
     <string name="glass_navigation_bar">Barra de navegación de cristal</string>
     <string name="glass_navigation_bar_summary">Muestra la barra de navegación de cristal translúcida de X.</string>
     <string name="double_tap_seek">Salto con doble toque</string>
@@ -257,7 +257,7 @@
     <string name="hide_extra_follower_tabs">Ocultar pestañas de seguidores extra</string>
     <string name="hide_extra_follower_tabs_summary">Deja solo Siguiendo y Seguidores.</string>
     <string name="all_posts_tab">Vista Todo en los perfiles</string>
-    <string name="all_posts_tab_summary">Toca Posts en un perfil y elige Todo para ver posts, reposts y respuestas juntos.</string>
+    <string name="all_posts_tab_summary">Toca Posts en un perfil y elige Todo para ver publicaciones, reposts y respuestas juntos.</string>
     <string name="show_likes_count">Mostrar tu número de Me gusta</string>
     <string name="show_likes_count_summary">Junto a Me gusta en Historial.</string>
     <string name="hide_likes_tab">Ocultar pestaña Me gusta</string>

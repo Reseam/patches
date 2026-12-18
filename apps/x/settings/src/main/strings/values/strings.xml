@@ -16,7 +16,7 @@
     <string name="hide_add_tab">Hide Add tab</string>
     <string name="hide_add_tab_summary">Also hides the + button next to the Home tabs.</string>
     <string name="hide_home_tabs">Hide Home tabs</string>
-    <string name="hide_home_tabs_summary">Hides the row with For you, Following and pinned lists. Home stays on the tab it opens on.</string>
+    <string name="hide_home_tabs_summary">Hides the row with For You, Following and pinned lists. Home stays on the tab it opens on.</string>
     <string name="hide_promotion_prompts">Hide promotion prompts</string>
     <string name="hide_ads">Hide ads</string>
     <string name="hide_premium_upsells">Hide Premium upsells</string>
@@ -193,7 +193,7 @@
     <string name="hide_media_menu_grok">Hide Grok options</string>
     <string name="hide_media_menu_grok_summary">Edit Image with Grok and Make Video with Grok.</string>
     <string name="always_show_video_time">Always show video time</string>
-    <string name="always_show_video_time_summary">The time left, on videos in timelines.</string>
+    <string name="always_show_video_time_summary">The time left on videos in timelines.</string>
     <string name="disable_video_feed">Disable video feed</string>
     <string name="disable_video_feed_summary">The full-screen player stays on the video you opened, without swiping or moving on to others.</string>
     <string name="play_videos_during_calls">Play videos during calls</string>
@@ -203,7 +203,7 @@
     <string name="phone_layout">Phone layout on large screens</string>
     <string name="phone_layout_summary">Keeps the navigation bar at the bottom on tablets and unfolded phones.</string>
     <string name="filter_for_you_by_topic">Filter For You by topic</string>
-    <string name="filter_for_you_by_topic_summary">The For you menu picks the topics to show. It replaces Snooze topics.</string>
+    <string name="filter_for_you_by_topic_summary">The For You menu picks the topics to show. It replaces Snooze topics.</string>
     <string name="glass_navigation_bar">Glass navigation bar</string>
     <string name="glass_navigation_bar_summary">Shows X\'s translucent glass navigation bar.</string>
     <string name="double_tap_seek">Double-tap seek</string>

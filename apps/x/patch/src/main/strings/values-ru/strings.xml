@@ -113,19 +113,19 @@
     <string name="hide_replies">Скрыть ответы</string>
     <string name="hide_replies_description">Скрывает ответы под каждым постом, который вы открываете.</string>
     <string name="hide_sensitive_posts">Скрыть деликатные посты</string>
-    <string name="hide_sensitive_posts_description">Скрывает посты и учётные записи, которые X отмечает как деликатные, например контент для взрослых или насилие.</string>
+    <string name="hide_sensitive_posts_description">Скрывает посты и аккаунты, которые X отмечает как деликатные, например контент для взрослых или насилие.</string>
     <string name="hide_ai_media_posts">Скрыть посты с медиа от ИИ</string>
     <string name="hide_ai_media_posts_description">Скрывает посты с фото или видео с пометкой «Создано с использованием ИИ».</string>
-    <string name="hide_paid_check_mark_posts">Скрыть посты учётных записей Premium</string>
-    <string name="hide_paid_check_mark_posts_description">Скрывает посты учётных записей с платной галочкой, которые вы не читаете.</string>
+    <string name="hide_paid_check_mark_posts">Скрыть посты аккаунтов Premium</string>
+    <string name="hide_paid_check_mark_posts_description">Скрывает посты аккаунтов с платной галочкой, которые вы не читаете.</string>
     <string name="hide_muted_words">Всегда скрывать игнорируемые слова</string>
-    <string name="hide_muted_words_description">Скрывает все посты со словами, которые вы игнорируете в X: сам X пропускает некоторые из них.</string>
-    <string name="show_account_location">Показывать местоположение учётной записи</string>
-    <string name="show_account_location_description">Показывает рядом с автором флаг страны, в которой, по данным X, находится учётная запись.</string>
+    <string name="hide_muted_words_description">Скрывает все посты со словами, которые вы игнорируете в X, в том числе те, что X пропускает.</string>
+    <string name="show_account_location">Показывать местоположение аккаунта</string>
+    <string name="show_account_location_description">Показывает рядом с автором флаг страны, в которой, по данным X, находится аккаунт.</string>
     <string name="show_poll_results">Показывать результаты опросов</string>
     <string name="show_poll_results_description">Показывает результаты опросов до вашего голоса.</string>
     <string name="show_withheld_posts">Показывать скрытые по требованию посты</string>
     <string name="show_withheld_posts_description">Показывает посты и профили, скрытые в вашей стране.</string>
     <string name="translate_posts">Переводить посты</string>
-    <string name="translate_posts_description">Позволяет выбрать, кто переводит посты: Reseam Translate, Google Translate или сервис ИИ, который получает текст. Переводы можно и отключить.</string>
+    <string name="translate_posts_description">Позволяет выбрать, кто переводит посты, или отключить переводы. Выбранный сервис получает текст.</string>
 </resources>

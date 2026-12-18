@@ -197,8 +197,8 @@
     <string name="not_interested_button_summary">전체 화면 플레이어의 옵션 버튼 옆.</string>
     <string name="phone_layout">큰 화면에서 휴대폰 레이아웃</string>
     <string name="phone_layout_summary">태블릿과 펼친 폴더블 휴대폰에서도 내비게이션 바를 아래에 둡니다.</string>
-    <string name="filter_for_you_by_topic">추천을 토픽별로 필터링</string>
-    <string name="filter_for_you_by_topic_summary">추천 메뉴에서 표시할 토픽을 고릅니다. 토픽 잠시 숨기기를 대신합니다.</string>
+    <string name="filter_for_you_by_topic">추천을 주제별로 필터링</string>
+    <string name="filter_for_you_by_topic_summary">추천 메뉴에서 표시할 주제를 고릅니다. 주제 일시 중지를 대신합니다.</string>
     <string name="glass_navigation_bar">글래스 내비게이션 바</string>
     <string name="glass_navigation_bar_summary">X의 반투명 글래스 내비게이션 바를 표시합니다.</string>
     <string name="double_tap_seek">두 번 탭 이동</string>
@@ -258,7 +258,7 @@
     <string name="all_posts_tab">프로필의 전체 보기</string>
     <string name="all_posts_tab_summary">프로필에서 게시물을 탭하고 전체를 선택하면 게시물, 재게시, 답글이 함께 표시됩니다.</string>
     <string name="show_likes_count">내 마음에 들어요 수 표시</string>
-    <string name="show_likes_count_summary">내역의 마음에 들어요 옆.</string>
+    <string name="show_likes_count_summary">기록의 마음에 들어요 옆.</string>
     <string name="hide_likes_tab">마음에 들어요 탭 숨기기</string>
     <string name="hide_likes_tab_summary">내 프로필에 적용됩니다.</string>
     <string name="hide_grok_stories">Grok 스토리 숨기기</string>
@@ -330,11 +330,11 @@
     <string name="section_links">링크</string>
     <string name="section_login">로그인 정보</string>
     <string name="section_theme">테마</string>
-    <string name="other_drawer_items">기타 메뉴 항목</string>
-    <string name="other_drawer_items_summary">위에 스위치가 없는 항목입니다. X가 나중에 추가하는 항목도 포함됩니다. 메뉴를 한 번 열면 여기에 표시됩니다.</string>
-    <string name="other_drawer_items_empty">다른 항목이 없습니다. 위에 스위치가 없는 항목을 X가 추가하면 메뉴에 표시된 뒤 여기에 나타납니다.</string>
-    <string name="hidden_drawer_items">숨긴 메뉴 항목</string>
-    <string name="seen_drawer_items">표시된 메뉴 항목</string>
+    <string name="other_drawer_items">기타 서랍 항목</string>
+    <string name="other_drawer_items_summary">위에 스위치가 없는 항목입니다. X가 나중에 추가하는 항목도 포함됩니다. 서랍을 한 번 열면 여기에 표시됩니다.</string>
+    <string name="other_drawer_items_empty">다른 항목이 없습니다. 위에 스위치가 없는 항목을 X가 추가하면 서랍에 표시된 뒤 여기에 나타납니다.</string>
+    <string name="hidden_drawer_items">숨긴 서랍 항목</string>
+    <string name="seen_drawer_items">표시된 서랍 항목</string>
     <string name="deepl_key">DeepL 키</string>
     <string name="deepl_key_summary">DeepL API 키이며 DeepL에만 전송됩니다. 무료 키도 사용할 수 있습니다. 내보낸 설정에 포함됩니다.</string>
     <string name="libre_translate_address">LibreTranslate 주소</string>

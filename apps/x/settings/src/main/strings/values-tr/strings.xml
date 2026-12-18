@@ -11,8 +11,8 @@
     <string name="hide_following_tab_summary">Ana Sayfa yalnızca Sana özel sekmesini gösterir. Sana özel sekmesini gizle açıkken etkisi yoktur.</string>
     <string name="hide_add_tab">Ekle sekmesini gizle</string>
     <string name="hide_add_tab_summary">Ana Sayfa sekmelerinin yanındaki + düğmesini de gizler.</string>
-    <string name="hide_home_tabs">Ana sayfa sekmelerini gizle</string>
-    <string name="hide_home_tabs_summary">Sana özel, Takip edilenler ve sabitlenmiş listelerin olduğu satırı gizler. Ana sayfa açıldığı sekmede kalır.</string>
+    <string name="hide_home_tabs">Ana Sayfa sekmelerini gizle</string>
+    <string name="hide_home_tabs_summary">Sana özel, Takip edilenler ve sabitlenmiş listelerin olduğu satırı gizler. Ana Sayfa açıldığı sekmede kalır.</string>
     <string name="hide_promotion_prompts">Tanıtım istemlerini gizle</string>
     <string name="hide_ads">Reklamları gizle</string>
     <string name="hide_premium_upsells">Premium satış tekliflerini gizle</string>
@@ -31,7 +31,7 @@
     <string name="save_all_media_summary">Bir gönderide birden fazla fotoğraf, GIF veya video olduğunda hangilerinin kaydedileceğini sorar.</string>
     <string name="download_button">Gönderilerde indirme düğmesi</string>
     <string name="photo_picker">Fotoğraf seçici</string>
-    <string name="photo_picker_summary">Gönderiler ve sohbetler için fotoğraf ve videoları nereden seçeceğin. X galerisi fotoğraflarına erişim ister.</string>
+    <string name="photo_picker_summary">Gönderiler ve sohbetler için fotoğraf ve videoları nereden seçeceğiniz. X galerisi fotoğraflarınıza erişim ister.</string>
     <string name="photo_picker_x">X karar versin</string>
     <string name="photo_picker_gallery">X galerisi</string>
     <string name="photo_picker_phone">Telefonun fotoğraf seçicisi</string>
@@ -82,7 +82,7 @@
     <string name="hide_discover_more">Daha fazlasını keşfet bölümünü gizle</string>
     <string name="hide_discover_more_summary">X\'in bir gönderinin yanıtlarının altında önerdiği gönderiler.</string>
     <string name="hide_replies">Yanıtları gizle</string>
-    <string name="hide_replies_summary">Açtığın gönderilerde yanıtlar görünmez, yalnızca yazarın kendi dizisi görünür.</string>
+    <string name="hide_replies_summary">Açtığınız gönderilerde yanıtlar görünmez, yalnızca yazarın kendi dizisi görünür.</string>
     <string name="hide_sensitive_posts">Hassas gönderileri gizle</string>
     <string name="hide_sensitive_posts_summary">X\'in hassas olarak işaretlediği gönderiler (yetişkin içeriği veya şiddet gibi); zaman akışlarında, yanıtlarda ve aramada.</string>
     <string name="hide_sensitive_accounts">Hassas hesapları gizle</string>
@@ -90,11 +90,11 @@
     <string name="hide_ai_media_posts">Yapay zeka medyalı gönderileri gizle</string>
     <string name="hide_ai_media_posts_summary">Yapay zeka ile oluşturuldu etiketli fotoğraf veya video içeren gönderiler.</string>
     <string name="hide_paid_check_mark_posts">Premium hesapların gönderilerini gizle</string>
-    <string name="hide_paid_check_mark_posts_summary">Ana sayfada, Keşfet\'te, aramada ve yanıtlarda. Takip ettiğin hesaplar görünmeye devam eder.</string>
+    <string name="hide_paid_check_mark_posts_summary">Ana Sayfa\'da, Keşfet\'te, aramada ve yanıtlarda. Takip ettiğiniz hesaplar görünmeye devam eder.</string>
     <string name="hide_muted_words">Sessize alınan kelimeleri her zaman gizle</string>
-    <string name="hide_muted_words_summary">X\'te sessize aldığın bir kelimeyi içeren her gönderiyi gizler; fotoğraf açıklamalarında ve alıntılanan gönderilerde de.</string>
+    <string name="hide_muted_words_summary">X\'te sessize aldığınız bir kelimeyi içeren her gönderiyi gizler; fotoğraf açıklamalarında ve alıntılanan gönderilerde de.</string>
     <string name="show_account_location">Hesap konumunu göster</string>
-    <string name="show_account_location_summary">Yazarın adının yanında, X\'in hesabın bulunduğunu söylediği ülkenin bayrağı. Adını görmek için dokun. Bayraklar, IP adresinizi ve kaydırarak geçtiğiniz hesapları gören X-Posed topluluk önbelleğinden yüklenir. Önbellekte olmayan bir hesap için X\'e sormak üzere iğneye dokunun. X\'in yanıtı önbellekle paylaşılır.</string>
+    <string name="show_account_location_summary">Yazarın adının yanında, X\'in hesabın bulunduğunu söylediği ülkenin bayrağı. Adını görmek için dokunun. Bayraklar, IP adresinizi ve kaydırarak geçtiğiniz hesapları gören X-Posed topluluk önbelleğinden yüklenir. Önbellekte olmayan bir hesap için X\'e sormak üzere iğneye dokunun. X\'in yanıtı önbellekle paylaşılır.</string>
     <string name="account_based_in">Hesabın bulunduğu ülke/bölge: <xliff:g id="place">%1$s</xliff:g></string>
     <string name="account_based_in_uncertain">Hesabın bulunduğu ülke/bölge: <xliff:g id="place">%1$s</xliff:g>. X\'e göre VPN kullanıyor olabilir.</string>
     <string name="account_location_ask">Bu hesabın nerede bulunduğunu X\'e sor</string>
@@ -126,7 +126,7 @@
     <string name="hide_like_counts">Beğeni sayılarını gizle</string>
     <string name="hide_bookmark_counts">Yer işareti sayılarını gizle</string>
     <string name="show_opened_post_counts">Açılan gönderilerde sayıları göster</string>
-    <string name="show_opened_post_counts_summary">Seçtiğin sayıları yalnızca zaman akışlarında gizler.</string>
+    <string name="show_opened_post_counts_summary">Seçtiğiniz sayıları yalnızca zaman akışlarında gizler.</string>
     <string name="exact_view_counts">Tam görüntülenme sayısını göster</string>
     <string name="exact_view_counts_summary">12 B yerine 12.345.</string>
     <string name="hide_dislike">Yanıtlarda beğenmeme düğmesini gizle</string>
@@ -191,7 +191,7 @@
     <string name="always_show_video_time">Video süresini her zaman göster</string>
     <string name="always_show_video_time_summary">Zaman akışlarındaki videolarda kalan süre.</string>
     <string name="disable_video_feed">Video akışını devre dışı bırak</string>
-    <string name="disable_video_feed_summary">Tam ekran oynatıcı açtığın videoda kalır; kaydırmaz ve başka videolara geçmez.</string>
+    <string name="disable_video_feed_summary">Tam ekran oynatıcı açtığınız videoda kalır; kaydırmaz ve başka videolara geçmez.</string>
     <string name="play_videos_during_calls">Aramalar sırasında video oynat</string>
     <string name="play_videos_during_calls_summary">Sesli videolar arama sırasında da oynar.</string>
     <string name="not_interested_button">Videolarda İlgimi çekmiyor düğmesi</string>
@@ -199,7 +199,7 @@
     <string name="phone_layout">Büyük ekranlarda telefon düzeni</string>
     <string name="phone_layout_summary">Tabletlerde ve açılmış katlanabilir telefonlarda gezinme çubuğunu altta tutar.</string>
     <string name="filter_for_you_by_topic">Sana özel\'i konuya göre filtrele</string>
-    <string name="filter_for_you_by_topic_summary">Gösterilecek konular Sana özel menüsünden seçilir. Konuyu ertele\'nin yerini alır.</string>
+    <string name="filter_for_you_by_topic_summary">Gösterilecek konular Sana özel menüsünden seçilir. Konu ertelemenin yerini alır.</string>
     <string name="glass_navigation_bar">Cam gezinme çubuğu</string>
     <string name="glass_navigation_bar_summary">X\'in yarı saydam cam gezinme çubuğunu gösterir.</string>
     <string name="double_tap_seek">Çift dokunarak atlama</string>
@@ -216,15 +216,15 @@
     <string name="topic_snooze_length_month">30 gün</string>
     <string name="topic_snooze_length_year">1 yıl</string>
     <string name="post_translator">Çevirmen</string>
-    <string name="post_translator_summary">Gönderileri kimin çevireceği. Hiçbiri seçeneği gönderilerin, biyografilerin ve Topluluk Notları\'nın çevirisini kapatır. Seçtiğin hizmet çevirdiği metni alır.</string>
+    <string name="post_translator_summary">Gönderileri kimin çevireceği. Hiçbiri seçeneği gönderilerin, biyografilerin ve Topluluk Notları\'nın çevirisini kapatır. Seçtiğiniz hizmet çevirdiği metni alır.</string>
     <string name="post_translator_none">Hiçbiri</string>
     <string name="post_translator_grok">Grok (X)</string>
-    <string name="post_translator_ai">Kendi anahtarınızla YZ</string>
-    <string name="ai_translator_model">YZ modeli</string>
-    <string name="ai_translator_model_summary">Modelin YZ hizmetindeki adı. Çevirilerin ücreti anahtarınızdan karşılanır.</string>
-    <string name="ai_translator_key">YZ anahtarı</string>
-    <string name="ai_translator_key_summary">YZ hizmeti için kendi anahtarınız, yalnızca ayarladığınız adrese gönderilir. Dışa aktarılan ayarlar bunu içerir.</string>
-    <string name="ai_translator_address">YZ adresi</string>
+    <string name="post_translator_ai">Kendi anahtarınızla yapay zeka</string>
+    <string name="ai_translator_model">Yapay zeka modeli</string>
+    <string name="ai_translator_model_summary">Modelin yapay zeka hizmetindeki adı. Çevirilerin ücreti anahtarınızdan karşılanır.</string>
+    <string name="ai_translator_key">Yapay zeka anahtarı</string>
+    <string name="ai_translator_key_summary">Yapay zeka hizmeti için kendi anahtarınız, yalnızca ayarladığınız adrese gönderilir. Dışa aktarılan ayarlar bunu içerir.</string>
+    <string name="ai_translator_address">Yapay zeka adresi</string>
     <string name="ai_translator_address_summary">OpenAI uyumlu API\'si olan herhangi bir hizmet.</string>
     <string name="dark_theme">Koyu tema</string>
     <string name="dark_theme_summary">X\'in gece kullandığı arka plan.</string>
@@ -257,9 +257,9 @@
     <string name="hide_extra_follower_tabs">Ek takipçi sekmelerini gizle</string>
     <string name="hide_extra_follower_tabs_summary">Yalnızca Takip edilenler ve Takipçiler kalır.</string>
     <string name="all_posts_tab">Profillerde Tümü görünümü</string>
-    <string name="all_posts_tab_summary">Bir profilde Gönderiler\'e dokun, gönderileri, yeniden gönderileri ve yanıtları birlikte görmek için Tümü\'nü seç.</string>
-    <string name="show_likes_count">Beğeni sayını göster</string>
-    <string name="show_likes_count_summary">Geçmiş\'teki Beğeni\'nin yanında.</string>
+    <string name="all_posts_tab_summary">Bir profilde Gönderiler\'e dokunun, gönderileri, yeniden paylaşımları ve yanıtları birlikte görmek için Tümü\'nü seçin.</string>
+    <string name="show_likes_count">Beğeni sayınızı göster</string>
+    <string name="show_likes_count_summary">Geçmiş\'teki Beğeniler\'in yanında.</string>
     <string name="hide_likes_tab">Beğeniler sekmesini gizle</string>
     <string name="hide_likes_tab_summary">Kendi profilinizde.</string>
     <string name="hide_grok_stories">Grok hikayelerini gizle</string>
@@ -331,11 +331,11 @@
     <string name="section_links">Bağlantılar</string>
     <string name="section_login">Giriş bilgileri</string>
     <string name="section_theme">Tema</string>
-    <string name="other_drawer_items">Diğer menü öğeleri</string>
-    <string name="other_drawer_items_summary">Yukarıda anahtarı olmayan öğeler, örneğin X\'in sonradan ekleyecekleri. Burada görünmeleri için menüyü bir kez açın.</string>
-    <string name="other_drawer_items_empty">Başka öğe yok. X\'in yukarıda anahtarı olmadan eklediği öğeler, menüde göründükten sonra burada çıkar.</string>
-    <string name="hidden_drawer_items">Gizli menü öğeleri</string>
-    <string name="seen_drawer_items">Görülen menü öğeleri</string>
+    <string name="other_drawer_items">Diğer çekmece öğeleri</string>
+    <string name="other_drawer_items_summary">Yukarıda seçeneği olmayan öğeler, örneğin X\'in sonradan ekleyecekleri. Burada görünmeleri için çekmeceyi bir kez açın.</string>
+    <string name="other_drawer_items_empty">Başka öğe yok. X\'in yukarıda seçeneği olmadan eklediği öğeler, çekmecede göründükten sonra burada çıkar.</string>
+    <string name="hidden_drawer_items">Gizli çekmece öğeleri</string>
+    <string name="seen_drawer_items">Görülen çekmece öğeleri</string>
     <string name="deepl_key">DeepL anahtarı</string>
     <string name="deepl_key_summary">Yalnızca DeepL\'e gönderilen DeepL API anahtarınız. Ücretsiz anahtarlar da çalışır. Dışa aktarılan ayarlar bunu içerir.</string>
     <string name="libre_translate_address">LibreTranslate adresi</string>

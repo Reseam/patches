@@ -128,7 +128,7 @@
     <string name="show_opened_post_counts">Mostra i numeri nei post aperti</string>
     <string name="show_opened_post_counts_summary">Nasconde i numeri scelti solo nelle cronologie.</string>
     <string name="exact_view_counts">Mostra le visualizzazioni esatte</string>
-    <string name="exact_view_counts_summary">12.345 invece di 12.000.</string>
+    <string name="exact_view_counts_summary">12.345 invece di 12K.</string>
     <string name="hide_dislike">Nascondi Non mi piace nelle risposte</string>
     <string name="hide_dislike_summary">Le risposte mostrano invece le loro visualizzazioni.</string>
     <string name="hide_drawer_premium">Nascondi Premium</string>
@@ -189,7 +189,7 @@
     <string name="hide_media_menu_grok">Nascondi le opzioni di Grok</string>
     <string name="hide_media_menu_grok_summary">Modifica immagine con Grok e Crea video con Grok.</string>
     <string name="always_show_video_time">Mostra sempre il tempo dei video</string>
-    <string name="always_show_video_time_summary">Il tempo rimanente, sui video nelle cronologie.</string>
+    <string name="always_show_video_time_summary">Il tempo rimanente sui video nelle cronologie.</string>
     <string name="disable_video_feed">Disattiva il feed dei video</string>
     <string name="disable_video_feed_summary">Il player a schermo intero resta sul video che hai aperto, senza scorrere o passare ad altri.</string>
     <string name="play_videos_during_calls">Riproduci i video durante le chiamate</string>
@@ -199,7 +199,7 @@
     <string name="phone_layout">Layout da telefono sugli schermi grandi</string>
     <string name="phone_layout_summary">Mantiene la barra di navigazione in basso su tablet e telefoni pieghevoli aperti.</string>
     <string name="filter_for_you_by_topic">Filtra Per te per argomento</string>
-    <string name="filter_for_you_by_topic_summary">Il menu di Per te sceglie gli argomenti da mostrare. Sostituisce Silenzia argomenti.</string>
+    <string name="filter_for_you_by_topic_summary">Il menu di Per te sceglie gli argomenti da mostrare. Sostituisce la sospensione degli argomenti.</string>
     <string name="glass_navigation_bar">Barra di navigazione in vetro</string>
     <string name="glass_navigation_bar_summary">Mostra la barra di navigazione in vetro traslucido di X.</string>
     <string name="double_tap_seek">Salto al doppio tocco</string>

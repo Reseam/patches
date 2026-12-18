@@ -119,7 +119,7 @@
     <string name="hide_paid_check_mark_posts">Hide posts from Premium accounts</string>
     <string name="hide_paid_check_mark_posts_description">Hides posts from accounts with a paid check mark that you don\'t follow.</string>
     <string name="hide_muted_words">Always hide muted words</string>
-    <string name="hide_muted_words_description">Hides every post with a word you muted in X, where X itself lets some through.</string>
+    <string name="hide_muted_words_description">Hides every post with a word you muted in X, including ones X lets through.</string>
     <string name="show_account_location">Show account location</string>
     <string name="show_account_location_description">Shows a flag next to a post\'s author for the country X says the account is based in.</string>
     <string name="show_poll_results">Show poll results</string>
@@ -127,5 +127,5 @@
     <string name="show_withheld_posts">Show withheld posts</string>
     <string name="show_withheld_posts_description">Shows posts and profiles withheld in your country.</string>
     <string name="translate_posts">Translate posts</string>
-    <string name="translate_posts_description">Lets you choose who translates posts: Reseam Translate, Google Translate or an AI service, which receives the text. Or turns translations off.</string>
+    <string name="translate_posts_description">Lets you choose who translates posts, or turn translations off. The service you pick receives the text.</string>
 </resources>

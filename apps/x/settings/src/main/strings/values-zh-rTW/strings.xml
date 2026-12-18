@@ -84,20 +84,20 @@
     <string name="hide_replies_summary">你開啟的貼文不會顯示回覆，只顯示作者自己的討論串。</string>
     <string name="hide_sensitive_posts">隱藏敏感貼文</string>
     <string name="hide_sensitive_posts_summary">X 標示為敏感的貼文，例如成人內容或暴力內容，適用於時間軸、回覆和搜尋。</string>
-    <string name="hide_sensitive_accounts">隱藏敏感帳戶</string>
-    <string name="hide_sensitive_accounts_summary">它們的貼文，以及搜尋和推薦中的這些帳戶本身。你跟隨的帳戶仍會顯示。</string>
+    <string name="hide_sensitive_accounts">隱藏敏感帳號</string>
+    <string name="hide_sensitive_accounts_summary">它們的貼文，以及搜尋和推薦中的這些帳號本身。你跟隨的帳號仍會顯示。</string>
     <string name="hide_ai_media_posts">隱藏含 AI 媒體的貼文</string>
     <string name="hide_ai_media_posts_summary">相片或影片帶有「使用 AI 製作」標籤的貼文。</string>
-    <string name="hide_paid_check_mark_posts">隱藏 Premium 帳戶的貼文</string>
-    <string name="hide_paid_check_mark_posts_summary">適用於首頁、探索、搜尋和回覆。你跟隨的帳戶仍會顯示。</string>
+    <string name="hide_paid_check_mark_posts">隱藏 Premium 帳號的貼文</string>
+    <string name="hide_paid_check_mark_posts_summary">適用於首頁、探索、搜尋和回覆。你跟隨的帳號仍會顯示。</string>
     <string name="hide_muted_words">一律隱藏靜音字詞</string>
     <string name="hide_muted_words_summary">隱藏所有含有你在 X 中靜音的字詞的貼文，包括相片說明和被引用的貼文。</string>
-    <string name="show_account_location">顯示帳戶所在地</string>
-    <string name="show_account_location_summary">在作者名稱旁顯示 X 所標示的帳戶所在國家或地區的旗幟。點按即可查看名稱。旗幟來自 X-Posed 的社群快取，該快取看得到你的 IP 位址和你滑過的帳戶。快取中沒有的帳戶，可點按圖釘向 X 查詢。X 的回答會分享到該快取。</string>
-    <string name="account_based_in">帳戶所在地：<xliff:g id="place">%1$s</xliff:g></string>
-    <string name="account_based_in_uncertain">帳戶所在地：<xliff:g id="place">%1$s</xliff:g>。X 表示該帳戶可能正在使用 VPN。</string>
-    <string name="account_location_ask">向 X 查詢此帳戶的所在地</string>
-    <string name="account_location_unknown">X 未說明此帳戶的所在地。</string>
+    <string name="show_account_location">顯示帳號所在地</string>
+    <string name="show_account_location_summary">在作者名稱旁顯示 X 所標示的帳號所在國家或地區的旗幟。點按即可查看名稱。旗幟來自 X-Posed 的社群快取，該快取看得到你的 IP 位址和你滑過的帳號。快取中沒有的帳號，可點按圖釘向 X 查詢。X 的回答會分享到該快取。</string>
+    <string name="account_based_in">帳號所在地：<xliff:g id="place">%1$s</xliff:g></string>
+    <string name="account_based_in_uncertain">帳號所在地：<xliff:g id="place">%1$s</xliff:g>。X 表示該帳號可能正在使用 VPN。</string>
+    <string name="account_location_ask">向 X 查詢此帳號的所在地</string>
+    <string name="account_location_unknown">X 未說明此帳號的所在地。</string>
     <string name="account_location_unavailable">X 沒有回應。請稍後再試。</string>
     <string name="show_withheld_posts">顯示受限制的貼文</string>
     <string name="show_withheld_posts_summary">從 FxTwitter 載入受限制的貼文和個人檔案，FxTwitter 看得到你的 IP 位址和你開啟的內容。</string>
@@ -131,7 +131,7 @@
     <string name="hide_dislike">隱藏回覆上的「倒讚」</string>
     <string name="hide_dislike_summary">回覆會改為顯示觀看次數。</string>
     <string name="hide_drawer_premium">隱藏 Premium</string>
-    <string name="hide_drawer_profile">隱藏「個人檔案」</string>
+    <string name="hide_drawer_profile">隱藏個人檔案</string>
     <string name="hide_drawer_money">隱藏 Money</string>
     <string name="hide_drawer_calls">隱藏通話</string>
     <string name="hide_drawer_communities">隱藏社群</string>
@@ -150,7 +150,7 @@
     <string name="hide_drawer_analytics">隱藏分析</string>
     <string name="hide_drawer_help_center">隱藏說明中心</string>
     <string name="hide_drawer_feedback">隱藏意見回饋和問題</string>
-    <string name="hide_drawer_accounts">隱藏帳戶</string>
+    <string name="hide_drawer_accounts">隱藏帳號</string>
     <string name="hide_drawer_follow_requests">隱藏跟隨者請求</string>
     <string name="hide_notification_prompts">隱藏通知提示</string>
     <string name="block_installed_apps_scan">封鎖已安裝應用程式掃描</string>
@@ -198,7 +198,7 @@
     <string name="phone_layout">大螢幕上使用手機版面</string>
     <string name="phone_layout_summary">在平板和展開的摺疊手機上，導覽列保持在底部。</string>
     <string name="filter_for_you_by_topic">按主題篩選「為你推薦」</string>
-    <string name="filter_for_you_by_topic_summary">在「為你推薦」選單中選擇要顯示的主題。它會取代「延遲主題」。</string>
+    <string name="filter_for_you_by_topic_summary">在「為你推薦」選單中選擇要顯示的主題。它會取代主題暫停。</string>
     <string name="glass_navigation_bar">玻璃質感導覽列</string>
     <string name="glass_navigation_bar_summary">顯示 X 的半透明玻璃導覽列。</string>
     <string name="double_tap_seek">雙擊快轉/倒轉</string>
@@ -255,10 +255,10 @@
     <string name="hide_subscriptions_tab_summary">在創作者的個人檔案上。</string>
     <string name="hide_extra_follower_tabs">隱藏額外的跟隨者分頁</string>
     <string name="hide_extra_follower_tabs_summary">只保留「正在跟隨」和「跟隨者」。</string>
-    <string name="all_posts_tab">個人資料的「全部」檢視</string>
-    <string name="all_posts_tab_summary">在個人資料中輕觸「貼文」並選擇「全部」，即可一起查看貼文、轉發和回覆。</string>
+    <string name="all_posts_tab">個人檔案的「全部」檢視</string>
+    <string name="all_posts_tab_summary">在個人檔案中輕觸「貼文」並選擇「全部」，即可一起查看貼文、轉發和回覆。</string>
     <string name="show_likes_count">顯示你的喜歡數</string>
-    <string name="show_likes_count_summary">位於「歷史記錄」的「喜歡的內容」旁。</string>
+    <string name="show_likes_count_summary">位於「記錄」的「喜歡」旁。</string>
     <string name="hide_likes_tab">隱藏「喜歡」分頁</string>
     <string name="hide_likes_tab_summary">在你自己的個人檔案上。</string>
     <string name="hide_grok_stories">隱藏 Grok 新聞</string>
@@ -286,7 +286,7 @@
     <string name="navigation_tab_communities">社群</string>
     <string name="navigation_tab_spaces">語音空間</string>
     <string name="navigation_tab_bookmarks">書籤</string>
-    <string name="navigation_tab_profile">個人資料</string>
+    <string name="navigation_tab_profile">個人檔案</string>
     <string name="navigation_tab_settings">設定</string>
     <string name="navigation_tab_none">無</string>
     <string name="section_premium">Premium</string>

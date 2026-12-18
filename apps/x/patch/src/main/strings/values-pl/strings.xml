@@ -77,9 +77,9 @@
     <string name="customize_profile_tabs">Dostosuj karty profilu</string>
     <string name="customize_profile_tabs_description">Ukrywa wybrane karty profilu, np. Wyróżnienia i Polubienia.</string>
     <string name="all_posts_tab">Widok Wszystko na profilach</string>
-    <string name="all_posts_tab_description">Dodaje Wszystko do karty Wpisy na profilach: wpisy, reposty i odpowiedzi razem.</string>
-    <string name="show_likes_count">Pokazuj liczbę Twoich polubień</string>
-    <string name="show_likes_count_description">Pokazuje, ile wpisów polubiono, obok Polubień w Historii.</string>
+    <string name="all_posts_tab_description">Dodaje Wszystko do karty Wpisy na profilach: posty, podania dalej i odpowiedzi razem.</string>
+    <string name="show_likes_count">Pokazuj liczbę twoich polubień</string>
+    <string name="show_likes_count_description">Pokazuje liczbę polubionych postów obok Polubień w Historii.</string>
     <string name="default_media_tab">Domyślna karta multimediów</string>
     <string name="default_media_tab_description">Otwiera kartę Multimedia w profilu na Zdjęciach lub Filmach.</string>
     <string name="share_links">Czyść udostępniane linki</string>
@@ -101,7 +101,7 @@
     <string name="hide_post_metrics">Ukryj statystyki postów</string>
     <string name="hide_post_metrics_description">Ukrywa liczby przy postach. Przyciski nadal działają.</string>
     <string name="exact_view_counts">Pokazuj dokładną liczbę wyświetleń</string>
-    <string name="exact_view_counts_description">Pokazuje pełną liczbę wyświetleń wpisu, np. 12 345 zamiast 12 tys.</string>
+    <string name="exact_view_counts_description">Pokazuje pełną liczbę wyświetleń posta, np. 12 345 zamiast 12 tys.</string>
     <string name="hide_dislike">Ukryj Nie lubię przy odpowiedziach</string>
     <string name="hide_dislike_description">Ukrywa przycisk Nie lubię przy odpowiedziach i znów pokazuje ich wyświetlenia.</string>
     <string name="hide_recommendations">Ukryj rekomendacje</string>
@@ -111,15 +111,15 @@
     <string name="hide_discover_more">Ukryj Odkryj więcej</string>
     <string name="hide_discover_more_description">Ukrywa wpisy Odkryj więcej pod odpowiedziami na wpis.</string>
     <string name="hide_replies">Ukryj odpowiedzi</string>
-    <string name="hide_replies_description">Ukrywa odpowiedzi pod każdym otwartym wpisem.</string>
+    <string name="hide_replies_description">Ukrywa odpowiedzi pod każdym otwartym postem.</string>
     <string name="hide_sensitive_posts">Ukryj posty wrażliwe</string>
-    <string name="hide_sensitive_posts_description">Ukrywa wpisy i konta oznaczone przez X jako wrażliwe, np. treści dla dorosłych lub przemoc.</string>
-    <string name="hide_ai_media_posts">Ukryj wpisy z multimediami AI</string>
-    <string name="hide_ai_media_posts_description">Ukrywa wpisy ze zdjęciami lub filmami oznaczonymi „Utworzone za pomocą AI”.</string>
-    <string name="hide_paid_check_mark_posts">Ukryj wpisy kont Premium</string>
-    <string name="hide_paid_check_mark_posts_description">Ukrywa wpisy kont z płatnym znacznikiem, których nie obserwujesz.</string>
+    <string name="hide_sensitive_posts_description">Ukrywa posty i konta oznaczone przez X jako wrażliwe, np. treści dla dorosłych lub przemoc.</string>
+    <string name="hide_ai_media_posts">Ukryj posty z multimediami AI</string>
+    <string name="hide_ai_media_posts_description">Ukrywa posty ze zdjęciami lub filmami oznaczonymi „Utworzone za pomocą AI”.</string>
+    <string name="hide_paid_check_mark_posts">Ukryj posty kont Premium</string>
+    <string name="hide_paid_check_mark_posts_description">Ukrywa posty kont z płatnym znacznikiem, których nie obserwujesz.</string>
     <string name="hide_muted_words">Zawsze ukrywaj wyciszone słowa</string>
-    <string name="hide_muted_words_description">Ukrywa każdy wpis ze słowem wyciszonym w X, który sam przepuszcza część z nich.</string>
+    <string name="hide_muted_words_description">Ukrywa każdy post ze słowem wyciszonym w X, także te, które X przepuszcza.</string>
     <string name="show_account_location">Pokazuj lokalizację konta</string>
     <string name="show_account_location_description">Pokazuje obok autora flagę kraju, w którym według X znajduje się konto.</string>
     <string name="show_poll_results">Pokazuj wyniki ankiet</string>
@@ -127,5 +127,5 @@
     <string name="show_withheld_posts">Pokazuj wstrzymane posty</string>
     <string name="show_withheld_posts_description">Pokazuje posty i profile wstrzymane w twoim kraju.</string>
     <string name="translate_posts">Tłumacz posty</string>
-    <string name="translate_posts_description">Pozwala wybrać, kto tłumaczy wpisy: Reseam Translate, Google Translate lub usługa AI, która otrzymuje tekst. Tłumaczenia można też wyłączyć.</string>
+    <string name="translate_posts_description">Pozwala wybrać, kto tłumaczy posty, lub wyłączyć tłumaczenia. Wybrana usługa otrzymuje tekst.</string>
 </resources>

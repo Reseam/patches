@@ -101,7 +101,7 @@
     <string name="hide_post_metrics">Nascondi le statistiche dei post</string>
     <string name="hide_post_metrics_description">Nasconde i conteggi sui post. I pulsanti continuano a funzionare.</string>
     <string name="exact_view_counts">Mostra le visualizzazioni esatte</string>
-    <string name="exact_view_counts_description">Mostra per intero le visualizzazioni di un post, ad esempio 12.345 invece di 12.000.</string>
+    <string name="exact_view_counts_description">Mostra per intero le visualizzazioni di un post, ad esempio 12.345 invece di 12K.</string>
     <string name="hide_dislike">Nascondi Non mi piace nelle risposte</string>
     <string name="hide_dislike_description">Nasconde il pulsante Non mi piace nelle risposte e mostra di nuovo le loro visualizzazioni.</string>
     <string name="hide_recommendations">Nascondi i consigli</string>
@@ -119,7 +119,7 @@
     <string name="hide_paid_check_mark_posts">Nascondi i post degli account Premium</string>
     <string name="hide_paid_check_mark_posts_description">Nasconde i post degli account con spunta a pagamento che non segui.</string>
     <string name="hide_muted_words">Nascondi sempre le parole silenziate</string>
-    <string name="hide_muted_words_description">Nasconde ogni post con una parola che hai silenziato in X, che ne lascia passare alcuni.</string>
+    <string name="hide_muted_words_description">Nasconde ogni post con una parola che hai silenziato in X, compresi quelli che X lascia passare.</string>
     <string name="show_account_location">Mostra la posizione dell’account</string>
     <string name="show_account_location_description">Mostra accanto all’autore la bandiera del Paese in cui, secondo X, si trova l’account.</string>
     <string name="show_poll_results">Mostra i risultati dei sondaggi</string>
@@ -127,5 +127,5 @@
     <string name="show_withheld_posts">Mostra i post oscurati</string>
     <string name="show_withheld_posts_description">Mostra i post e i profili oscurati nel tuo paese.</string>
     <string name="translate_posts">Traduci i post</string>
-    <string name="translate_posts_description">Ti permette di scegliere chi traduce i post: Reseam Translate, Google Translate o un servizio di IA, che riceve il testo. Puoi anche disattivare le traduzioni.</string>
+    <string name="translate_posts_description">Ti permette di scegliere chi traduce i post, o di disattivare le traduzioni. Il servizio che scegli riceve il testo.</string>
 </resources>

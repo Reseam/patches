@@ -87,20 +87,20 @@
     <string name="hide_replies_summary">В открытых постах нет ответов, только ветка самого автора.</string>
     <string name="hide_sensitive_posts">Скрыть деликатные посты</string>
     <string name="hide_sensitive_posts_summary">Посты, которые X отмечает как деликатные, например контент для взрослых или насилие, в лентах, ответах и поиске.</string>
-    <string name="hide_sensitive_accounts">Скрыть деликатные учётные записи</string>
-    <string name="hide_sensitive_accounts_summary">Их посты и сами учётные записи в поиске и рекомендациях. Учётные записи, которые вы читаете, остаются видны.</string>
+    <string name="hide_sensitive_accounts">Скрыть деликатные аккаунты</string>
+    <string name="hide_sensitive_accounts_summary">Их посты и сами аккаунты в поиске и рекомендациях. Аккаунты, которые вы читаете, остаются видны.</string>
     <string name="hide_ai_media_posts">Скрыть посты с медиа от ИИ</string>
     <string name="hide_ai_media_posts_summary">Посты с фото или видео с пометкой «Создано с использованием ИИ».</string>
-    <string name="hide_paid_check_mark_posts">Скрыть посты учётных записей Premium</string>
+    <string name="hide_paid_check_mark_posts">Скрыть посты аккаунтов Premium</string>
     <string name="hide_paid_check_mark_posts_summary">На главной, в «Обзоре», поиске и ответах. Те, кого вы читаете, остаются видны.</string>
     <string name="hide_muted_words">Всегда скрывать игнорируемые слова</string>
     <string name="hide_muted_words_summary">Скрывает все посты со словами, которые вы игнорируете в X, в том числе в описании фото или в цитируемом посте.</string>
-    <string name="show_account_location">Показывать местоположение учётной записи</string>
-    <string name="show_account_location_summary">Флаг рядом с именем автора: страна, в которой, по данным X, находится учётная запись. Коснитесь, чтобы увидеть название. Флаги загружаются из общего кеша X-Posed, который видит ваш IP-адрес и учётные записи, мимо которых вы прокручиваете. Если учётной записи там нет, коснитесь булавки, чтобы спросить X. Ответ X передаётся в кеш.</string>
+    <string name="show_account_location">Показывать местоположение аккаунта</string>
+    <string name="show_account_location_summary">Флаг рядом с именем автора: страна, в которой, по данным X, находится аккаунт. Коснитесь, чтобы увидеть название. Флаги загружаются из общего кеша X-Posed, который видит ваш IP-адрес и аккаунты, мимо которых вы прокручиваете. Если аккаунта там нет, коснитесь булавки, чтобы спросить X. Ответ X передаётся в кеш.</string>
     <string name="account_based_in">Страна или регион: <xliff:g id="place">%1$s</xliff:g></string>
     <string name="account_based_in_uncertain">Страна или регион: <xliff:g id="place">%1$s</xliff:g>. По данным X, может использоваться VPN.</string>
-    <string name="account_location_ask">Спросить X, где находится эта учётная запись</string>
-    <string name="account_location_unknown">X не сообщает, где находится эта учётная запись.</string>
+    <string name="account_location_ask">Спросить X, где находится этот аккаунт</string>
+    <string name="account_location_unknown">X не сообщает, где находится этот аккаунт.</string>
     <string name="account_location_unavailable">X не отвечает. Повторите попытку позже.</string>
     <string name="show_withheld_posts">Показывать скрытые по требованию посты</string>
     <string name="show_withheld_posts_summary">Загружает скрытые по требованию посты и профили из FxTwitter, который видит ваш IP-адрес и то, что вы открываете.</string>
@@ -153,7 +153,7 @@
     <string name="hide_drawer_analytics">Скрыть «Аналитику»</string>
     <string name="hide_drawer_help_center">Скрыть «Справочный центр»</string>
     <string name="hide_drawer_feedback">Скрыть «Отзывы и проблемы»</string>
-    <string name="hide_drawer_accounts">Скрыть «Учетные записи»</string>
+    <string name="hide_drawer_accounts">Скрыть «Аккаунты»</string>
     <string name="hide_drawer_follow_requests">Скрыть «Запросы на чтение»</string>
     <string name="hide_notification_prompts">Скрыть предложения включить уведомления</string>
     <string name="block_installed_apps_scan">Блокировать проверку установленных приложений</string>
@@ -201,7 +201,7 @@
     <string name="phone_layout">Телефонный макет на больших экранах</string>
     <string name="phone_layout_summary">Оставляет панель навигации внизу на планшетах и разложенных телефонах.</string>
     <string name="filter_for_you_by_topic">Фильтровать «Для вас» по темам</string>
-    <string name="filter_for_you_by_topic_summary">В меню «Для вас» выбираются темы для показа. Оно заменяет «Приостановку тем».</string>
+    <string name="filter_for_you_by_topic_summary">В меню «Для вас» выбираются темы для показа. Оно заменяет функцию скрытия тем.</string>
     <string name="glass_navigation_bar">Стеклянная панель навигации</string>
     <string name="glass_navigation_bar_summary">Показывает полупрозрачную стеклянную панель навигации X.</string>
     <string name="double_tap_seek">Перемотка двойным касанием</string>
@@ -225,7 +225,7 @@
     <string name="ai_translator_model">Модель ИИ</string>
     <string name="ai_translator_model_summary">Название модели в ИИ-сервисе. Переводы оплачиваются с вашего ключа.</string>
     <string name="ai_translator_key">Ключ ИИ</string>
-    <string name="ai_translator_key_summary">Ваш собственный ключ для ИИ-сервиса, отправляется только на указанный вами адрес. Экспортированные настройки содержат его.</string>
+    <string name="ai_translator_key_summary">Ваш собственный ключ для ИИ-сервиса, отправляется только на указанный вами адрес. Входит в экспорт настроек.</string>
     <string name="ai_translator_address">Адрес ИИ</string>
     <string name="ai_translator_address_summary">Любой сервис с API, совместимым с OpenAI.</string>
     <string name="dark_theme">Тёмная тема</string>
@@ -333,11 +333,11 @@
     <string name="section_links">Ссылки</string>
     <string name="section_login">Данные входа</string>
     <string name="section_theme">Тема</string>
-    <string name="other_drawer_items">Другие пункты меню</string>
-    <string name="other_drawer_items_summary">Пункты без переключателя выше, например те, что X добавит позже. Откройте меню один раз, чтобы они появились здесь.</string>
-    <string name="other_drawer_items_empty">Других пунктов нет. Пункты без переключателя выше, которые добавит X, появятся здесь, когда меню их покажет.</string>
-    <string name="hidden_drawer_items">Скрытые пункты меню</string>
-    <string name="seen_drawer_items">Замеченные пункты меню</string>
+    <string name="other_drawer_items">Другие пункты бокового меню</string>
+    <string name="other_drawer_items_summary">Пункты без переключателя выше, например те, что X добавит позже. Откройте боковое меню один раз, чтобы они появились здесь.</string>
+    <string name="other_drawer_items_empty">Других пунктов нет. Пункты без переключателя выше, которые добавит X, появятся здесь, когда боковое меню их покажет.</string>
+    <string name="hidden_drawer_items">Скрытые пункты бокового меню</string>
+    <string name="seen_drawer_items">Замеченные пункты бокового меню</string>
     <string name="deepl_key">Ключ DeepL</string>
     <string name="deepl_key_summary">Ваш ключ API DeepL, отправляется только в DeepL. Бесплатные ключи тоже подходят. Входит в экспорт настроек.</string>
     <string name="libre_translate_address">Адрес LibreTranslate</string>

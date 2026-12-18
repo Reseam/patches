@@ -119,7 +119,7 @@
     <string name="hide_paid_check_mark_posts">Sembunyikan postingan akun Premium</string>
     <string name="hide_paid_check_mark_posts_description">Menyembunyikan postingan dari akun bercentang berbayar yang tidak Anda ikuti.</string>
     <string name="hide_muted_words">Selalu sembunyikan kata yang dibisukan</string>
-    <string name="hide_muted_words_description">Menyembunyikan setiap postingan dengan kata yang Anda bisukan di X, yang sendiri meloloskan sebagian.</string>
+    <string name="hide_muted_words_description">Menyembunyikan setiap postingan dengan kata yang Anda bisukan di X, termasuk yang diloloskan X.</string>
     <string name="show_account_location">Tampilkan lokasi akun</string>
     <string name="show_account_location_description">Menampilkan bendera di samping penulis postingan untuk negara tempat akun berbasis menurut X.</string>
     <string name="show_poll_results">Tampilkan hasil polling</string>
@@ -127,5 +127,5 @@
     <string name="show_withheld_posts">Tampilkan postingan yang ditahan</string>
     <string name="show_withheld_posts_description">Menampilkan postingan dan profil yang ditahan di negara Anda.</string>
     <string name="translate_posts">Terjemahkan postingan</string>
-    <string name="translate_posts_description">Memungkinkan Anda memilih siapa yang menerjemahkan postingan: Reseam Translate, Google Translate, atau layanan AI, yang menerima teksnya. Terjemahan juga bisa dinonaktifkan.</string>
+    <string name="translate_posts_description">Memungkinkan Anda memilih siapa yang menerjemahkan postingan, atau menonaktifkan terjemahan. Layanan yang Anda pilih menerima teksnya.</string>
 </resources>

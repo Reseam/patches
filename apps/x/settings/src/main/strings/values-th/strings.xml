@@ -188,7 +188,7 @@
     <string name="hide_media_menu_grok">ซ่อนตัวเลือก Grok</string>
     <string name="hide_media_menu_grok_summary">แก้ไขรูปภาพด้วย Grok และสร้างวิดีโอด้วย Grok</string>
     <string name="always_show_video_time">แสดงเวลาวิดีโอเสมอ</string>
-    <string name="always_show_video_time_summary">เวลาที่เหลือ บนวิดีโอในไทม์ไลน์</string>
+    <string name="always_show_video_time_summary">เวลาที่เหลือบนวิดีโอในไทม์ไลน์</string>
     <string name="disable_video_feed">ปิดฟีดวิดีโอ</string>
     <string name="disable_video_feed_summary">โปรแกรมเล่นแบบเต็มหน้าจอจะอยู่ที่วิดีโอที่คุณเปิด โดยไม่ปัดหรือเลื่อนไปวิดีโออื่น</string>
     <string name="play_videos_during_calls">เล่นวิดีโอระหว่างการโทร</string>
@@ -198,7 +198,7 @@
     <string name="phone_layout">เลย์เอาต์แบบโทรศัพท์บนหน้าจอขนาดใหญ่</string>
     <string name="phone_layout_summary">แสดงแถบนำทางไว้ด้านล่างบนแท็บเล็ตและโทรศัพท์แบบพับที่กางออก</string>
     <string name="filter_for_you_by_topic">กรองสำหรับคุณตามหัวข้อ</string>
-    <string name="filter_for_you_by_topic_summary">เมนูสำหรับคุณใช้เลือกหัวข้อที่จะแสดง และใช้แทนการปิดการแจ้งเตือนหัวข้อชั่วคราว</string>
+    <string name="filter_for_you_by_topic_summary">เมนูสำหรับคุณใช้เลือกหัวข้อที่จะแสดง และใช้แทนการเลื่อนหัวข้อ</string>
     <string name="glass_navigation_bar">แถบนำทางกระจก</string>
     <string name="glass_navigation_bar_summary">แสดงแถบนำทางกระจกโปร่งแสงของ X</string>
     <string name="double_tap_seek">ข้ามด้วยการแตะสองครั้ง</string>
@@ -222,7 +222,7 @@
     <string name="ai_translator_model">โมเดล AI</string>
     <string name="ai_translator_model_summary">ชื่อโมเดลที่บริการ AI ค่าแปลจะคิดกับคีย์ของคุณ</string>
     <string name="ai_translator_key">คีย์ AI</string>
-    <string name="ai_translator_key_summary">คีย์ของคุณเองสำหรับบริการ AI ส่งไปยังที่อยู่ที่คุณตั้งไว้เท่านั้น การตั้งค่าที่ส่งออกจะมีคีย์นี้อยู่ด้วย</string>
+    <string name="ai_translator_key_summary">คีย์ของคุณเองสำหรับบริการ AI ส่งไปยังที่อยู่ที่คุณตั้งไว้เท่านั้น การตั้งค่าที่ส่งออกจะรวมคีย์นี้ด้วย</string>
     <string name="ai_translator_address">ที่อยู่ AI</string>
     <string name="ai_translator_address_summary">บริการใดก็ได้ที่มี API ที่เข้ากันได้กับ OpenAI</string>
     <string name="dark_theme">ธีมมืด</string>
@@ -257,8 +257,8 @@
     <string name="hide_extra_follower_tabs_summary">แสดงเฉพาะกำลังติดตามและผู้ติดตาม</string>
     <string name="all_posts_tab">มุมมองทั้งหมดบนโปรไฟล์</string>
     <string name="all_posts_tab_summary">แตะโพสต์บนโปรไฟล์แล้วเลือกทั้งหมดเพื่อดูโพสต์ รีโพสต์ และการตอบกลับไว้ด้วยกัน</string>
-    <string name="show_likes_count">แสดงจำนวนความชอบของคุณ</string>
-    <string name="show_likes_count_summary">ข้างความชอบในประวัติ</string>
+    <string name="show_likes_count">แสดงจำนวนการถูกใจของคุณ</string>
+    <string name="show_likes_count_summary">ข้างการถูกใจในประวัติ</string>
     <string name="hide_likes_tab">ซ่อนแท็บการถูกใจ</string>
     <string name="hide_likes_tab_summary">ในโปรไฟล์ของคุณเอง</string>
     <string name="hide_grok_stories">ซ่อนเรื่องราวจาก Grok</string>
@@ -285,8 +285,8 @@
     <string name="navigation_tab_messages">ข้อความ</string>
     <string name="navigation_tab_communities">ชุมชน</string>
     <string name="navigation_tab_spaces">Spaces</string>
-    <string name="navigation_tab_bookmarks">บุ๊คมาร์ก</string>
-    <string name="navigation_tab_profile">ข้อมูลส่วนตัว</string>
+    <string name="navigation_tab_bookmarks">บุ๊กมาร์ก</string>
+    <string name="navigation_tab_profile">โปรไฟล์</string>
     <string name="navigation_tab_settings">การตั้งค่า</string>
     <string name="navigation_tab_none">ไม่มี</string>
     <string name="section_premium">Premium</string>
@@ -330,11 +330,11 @@
     <string name="section_links">ลิงก์</string>
     <string name="section_login">ข้อมูลเข้าสู่ระบบ</string>
     <string name="section_theme">ธีม</string>
-    <string name="other_drawer_items">รายการอื่นในเมนูด้านข้าง</string>
-    <string name="other_drawer_items_summary">รายการที่ไม่มีสวิตช์ด้านบน เช่นรายการที่ X จะเพิ่มภายหลัง เปิดเมนูด้านข้างหนึ่งครั้งเพื่อให้แสดงที่นี่</string>
-    <string name="other_drawer_items_empty">ไม่มีรายการอื่น รายการที่ X เพิ่มโดยไม่มีสวิตช์ด้านบนจะแสดงที่นี่เมื่อเมนูด้านข้างแสดงรายการนั้น</string>
-    <string name="hidden_drawer_items">รายการในเมนูด้านข้างที่ซ่อนไว้</string>
-    <string name="seen_drawer_items">รายการในเมนูด้านข้างที่เคยแสดง</string>
+    <string name="other_drawer_items">รายการอื่นในลิ้นชัก</string>
+    <string name="other_drawer_items_summary">รายการที่ไม่มีสวิตช์ด้านบน เช่นรายการที่ X จะเพิ่มภายหลัง เปิดลิ้นชักหนึ่งครั้งเพื่อให้แสดงที่นี่</string>
+    <string name="other_drawer_items_empty">ไม่มีรายการอื่น รายการที่ X เพิ่มโดยไม่มีสวิตช์ด้านบนจะแสดงที่นี่เมื่อลิ้นชักแสดงรายการนั้น</string>
+    <string name="hidden_drawer_items">รายการในลิ้นชักที่ซ่อนไว้</string>
+    <string name="seen_drawer_items">รายการในลิ้นชักที่เคยแสดง</string>
     <string name="deepl_key">คีย์ DeepL</string>
     <string name="deepl_key_summary">คีย์ API ของ DeepL ที่ส่งไปยัง DeepL เท่านั้น ใช้คีย์ฟรีได้ การตั้งค่าที่ส่งออกจะรวมคีย์นี้ด้วย</string>
     <string name="libre_translate_address">ที่อยู่ LibreTranslate</string>

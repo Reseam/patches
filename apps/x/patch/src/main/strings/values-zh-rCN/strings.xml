@@ -42,8 +42,8 @@
     <string name="show_sensitive_media_description">显示敏感媒体，不加模糊或警告。</string>
     <string name="topic_snooze_length">话题暂停时长</string>
     <string name="topic_snooze_length_description">可以在“为你推荐”中将话题暂停超过一天。</string>
-    <string name="filter_for_you_by_topic">按主题筛选“为你推荐”</string>
-    <string name="filter_for_you_by_topic_description">让你将“为你推荐”限定为所选主题。</string>
+    <string name="filter_for_you_by_topic">按话题筛选“为你推荐”</string>
+    <string name="filter_for_you_by_topic_description">让你将“为你推荐”限定为所选话题。</string>
     <string name="hide_media_menu_items">隐藏媒体菜单项</string>
     <string name="hide_media_menu_items_description">隐藏长按照片、GIF 或视频时出现的菜单中所选的选项。</string>
     <string name="phone_layout">大屏幕上使用手机布局</string>
@@ -78,8 +78,8 @@
     <string name="customize_profile_tabs_description">隐藏选定的个人资料标签页，例如“精选”和“喜欢”。</string>
     <string name="all_posts_tab">个人资料的“全部”视图</string>
     <string name="all_posts_tab_description">在个人资料的“帖子”标签页中添加“全部”：帖子、转帖和回复一起显示。</string>
-    <string name="show_likes_count">显示你的点赞数</string>
-    <string name="show_likes_count_description">在“历史”的“点赞”旁显示你点赞过多少帖子。</string>
+    <string name="show_likes_count">显示你的喜欢数</string>
+    <string name="show_likes_count_description">在“历史记录”的“喜欢”旁显示你喜欢过多少帖子。</string>
     <string name="default_media_tab">默认媒体标签页</string>
     <string name="default_media_tab_description">让个人资料的“媒体”标签页在“照片”或“视频”上打开。</string>
     <string name="share_links">清理分享链接</string>
@@ -119,7 +119,7 @@
     <string name="hide_paid_check_mark_posts">隐藏 Premium 账号的帖子</string>
     <string name="hide_paid_check_mark_posts_description">隐藏你未关注的付费认证账号的帖子。</string>
     <string name="hide_muted_words">始终隐藏屏蔽的字词</string>
-    <string name="hide_muted_words_description">隐藏所有含有你在 X 中屏蔽的字词的帖子，X 自身会漏掉一些。</string>
+    <string name="hide_muted_words_description">隐藏所有含有你在 X 中屏蔽的字词的帖子，包括 X 自身漏掉的帖子。</string>
     <string name="show_account_location">显示账号所在地</string>
     <string name="show_account_location_description">在帖子作者旁显示 X 所标注的账号所在国家或地区的旗帜。</string>
     <string name="show_poll_results">显示投票结果</string>
@@ -127,5 +127,5 @@
     <string name="show_withheld_posts">显示被限制的帖子</string>
     <string name="show_withheld_posts_description">显示在你所在国家/地区被限制的帖子和个人资料。</string>
     <string name="translate_posts">翻译帖子</string>
-    <string name="translate_posts_description">让你选择由谁翻译帖子：Reseam Translate、Google Translate 或会收到文本的 AI 服务，也可以关闭翻译。</string>
+    <string name="translate_posts_description">让你选择由谁翻译帖子，或关闭翻译。你选择的服务会收到文本。</string>
 </resources>

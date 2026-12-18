@@ -119,7 +119,7 @@
     <string name="hide_paid_check_mark_posts">إخفاء منشورات حسابات Premium</string>
     <string name="hide_paid_check_mark_posts_description">يُخفي منشورات الحسابات ذات علامة التوثيق المدفوعة التي لا تتابعها.</string>
     <string name="hide_muted_words">إخفاء الكلمات المكتومة دائمًا</string>
-    <string name="hide_muted_words_description">يُخفي كل منشور يحتوي على كلمة كتمتها في X، الذي يسمح بمرور بعضها.</string>
+    <string name="hide_muted_words_description">يُخفي كل منشور يحتوي على كلمة كتمتها في X، بما في ذلك ما يسمح X بمروره.</string>
     <string name="show_account_location">إظهار موقع الحساب</string>
     <string name="show_account_location_description">يُظهر بجانب صاحب المنشور علم البلد الذي يقول X إن الحساب موجود فيه.</string>
     <string name="show_poll_results">إظهار نتائج الاستطلاعات</string>
@@ -127,5 +127,5 @@
     <string name="show_withheld_posts">إظهار المنشورات المحجوبة</string>
     <string name="show_withheld_posts_description">يعرض المنشورات والملفات الشخصية المحجوبة في بلدك.</string>
     <string name="translate_posts">ترجمة المنشورات</string>
-    <string name="translate_posts_description">يتيح لك اختيار مَن يترجم المنشورات: Reseam Translate أو Google Translate أو خدمة ذكاء اصطناعي تتلقى النص، أو إيقاف الترجمة.</string>
+    <string name="translate_posts_description">يتيح لك اختيار مَن يترجم المنشورات أو إيقاف الترجمة. تتلقى الخدمة التي تختارها النص.</string>
 </resources>

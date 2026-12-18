@@ -77,9 +77,9 @@
     <string name="customize_profile_tabs">پروفائل ٹیبز کو حسب ضرورت بنائیں</string>
     <string name="customize_profile_tabs_description">منتخب پروفائل ٹیبز چھپاتا ہے، جیسے ہائی لائٹس اور پسند۔</string>
     <string name="all_posts_tab">پروفائلز پر “سبھی” منظر</string>
-    <string name="all_posts_tab_description">پروفائلز کے پوسٹس ٹیب میں “سبھی” شامل کرتا ہے: پوسٹس، ری پوسٹس اور جوابات ایک ساتھ۔</string>
-    <string name="show_likes_count">اپنی لائکس کی تعداد دکھائیں</string>
-    <string name="show_likes_count_description">ہسٹری میں لائکس کے ساتھ دکھاتا ہے کہ آپ نے کتنی پوسٹس لائک کیں۔</string>
+    <string name="all_posts_tab_description">پروفائلز کے “پوسٹس” ٹیب میں “سبھی” شامل کرتا ہے: پوسٹس، ری پوسٹس اور جوابات ایک ساتھ۔</string>
+    <string name="show_likes_count">اپنی پسند کی تعداد دکھائیں</string>
+    <string name="show_likes_count_description">ہسٹری میں “پسند” کے ساتھ دکھاتا ہے کہ آپ نے کتنی پوسٹس پسند کیں۔</string>
     <string name="default_media_tab">ڈیفالٹ میڈیا ٹیب</string>
     <string name="default_media_tab_description">پروفائل کا میڈیا ٹیب تصاویر یا ویڈیوز پر کھولتا ہے۔</string>
     <string name="share_links">شیئر لنکس صاف کریں</string>
@@ -119,7 +119,7 @@
     <string name="hide_paid_check_mark_posts">Premium اکاؤنٹس کی پوسٹس چھپائیں</string>
     <string name="hide_paid_check_mark_posts_description">پیسوں سے لیے گئے چیک مارک والے ان اکاؤنٹس کی پوسٹس چھپاتا ہے جنہیں آپ فالو نہیں کرتے۔</string>
     <string name="hide_muted_words">میوٹ کیے گئے الفاظ ہمیشہ چھپائیں</string>
-    <string name="hide_muted_words_description">ہر وہ پوسٹ چھپاتا ہے جس میں X میں میوٹ کیا گیا لفظ ہو، جن میں سے کچھ X خود دکھا دیتا ہے۔</string>
+    <string name="hide_muted_words_description">ہر وہ پوسٹ چھپاتا ہے جس میں X میں میوٹ کیا گیا لفظ ہو، ان پوسٹس سمیت جنہیں X خود دکھا دیتا ہے۔</string>
     <string name="show_account_location">اکاؤنٹ کا مقام دکھائیں</string>
     <string name="show_account_location_description">پوسٹ کے مصنف کے ساتھ اس ملک کا جھنڈا دکھاتا ہے جہاں X کے مطابق اکاؤنٹ موجود ہے۔</string>
     <string name="show_poll_results">پول کے نتائج دکھائیں</string>
@@ -127,5 +127,5 @@
     <string name="show_withheld_posts">روکی گئی پوسٹس دکھائیں</string>
     <string name="show_withheld_posts_description">آپ کے ملک میں روکی گئی پوسٹس اور پروفائلز دکھاتا ہے۔</string>
     <string name="translate_posts">پوسٹس کا ترجمہ کریں</string>
-    <string name="translate_posts_description">آپ کو منتخب کرنے دیتا ہے کہ پوسٹس کا ترجمہ کون کرے: Reseam Translate، Google Translate یا کوئی AI سروس جسے متن ملتا ہے۔ آپ ترجمے بند بھی کر سکتے ہیں۔</string>
+    <string name="translate_posts_description">آپ کو منتخب کرنے دیتا ہے کہ پوسٹس کا ترجمہ کون کرے، یا ترجمے بند کرنے دیتا ہے۔ آپ کی منتخب کردہ سروس کو متن ملتا ہے۔</string>
 </resources>

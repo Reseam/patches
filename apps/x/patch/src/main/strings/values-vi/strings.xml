@@ -119,7 +119,7 @@
     <string name="hide_paid_check_mark_posts">Ẩn bài đăng của tài khoản Premium</string>
     <string name="hide_paid_check_mark_posts_description">Ẩn bài đăng của tài khoản có dấu tích trả phí mà bạn không theo dõi.</string>
     <string name="hide_muted_words">Luôn ẩn từ đã tắt tiếng</string>
-    <string name="hide_muted_words_description">Ẩn mọi bài đăng có từ bạn đã tắt tiếng trong X, vì X vẫn để lọt một số bài.</string>
+    <string name="hide_muted_words_description">Ẩn mọi bài đăng có từ bạn đã tắt tiếng trong X, kể cả những bài X để lọt.</string>
     <string name="show_account_location">Hiện vị trí tài khoản</string>
     <string name="show_account_location_description">Hiện cờ của quốc gia mà X cho biết tài khoản đang ở, bên cạnh tác giả bài đăng.</string>
     <string name="show_poll_results">Hiển thị kết quả thăm dò</string>
@@ -127,5 +127,5 @@
     <string name="show_withheld_posts">Hiện bài đăng bị giữ lại</string>
     <string name="show_withheld_posts_description">Hiện bài đăng và hồ sơ bị giữ lại ở quốc gia của bạn.</string>
     <string name="translate_posts">Dịch bài đăng</string>
-    <string name="translate_posts_description">Cho phép chọn ai dịch bài đăng: Reseam Translate, Google Translate hoặc một dịch vụ AI, dịch vụ này sẽ nhận văn bản. Bạn cũng có thể tắt bản dịch.</string>
+    <string name="translate_posts_description">Cho phép chọn ai dịch bài đăng, hoặc tắt bản dịch. Dịch vụ bạn chọn sẽ nhận văn bản.</string>
 </resources>

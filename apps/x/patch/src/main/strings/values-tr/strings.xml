@@ -33,7 +33,7 @@
     <string name="download_videos">Videoları indir</string>
     <string name="download_videos_description">Her videoyu orijinal dosyasıyla, filigransız indirir.</string>
     <string name="photo_picker">Fotoğraf seçici</string>
-    <string name="photo_picker_description">Fotoğraf ve videoları X\'in kendi galerisinden veya telefonun fotoğraf seçicisinden seçmeni sağlar.</string>
+    <string name="photo_picker_description">Fotoğraf ve videoları X\'in kendi galerisinden veya telefonun fotoğraf seçicisinden seçmenizi sağlar.</string>
     <string name="save_all_media">Tüm medyayı kaydet</string>
     <string name="save_all_media_description">Bir gönderinin bir medyasını kaydettiğinizde tümünü kaydetmeyi önerir.</string>
     <string name="save_media">Medyayı kaydet</string>
@@ -43,7 +43,7 @@
     <string name="topic_snooze_length">Konu erteleme süresi</string>
     <string name="topic_snooze_length_description">Sana özel sekmesinde konuları bir günden uzun süre ertelemenizi sağlar.</string>
     <string name="filter_for_you_by_topic">Sana özel\'i konuya göre filtrele</string>
-    <string name="filter_for_you_by_topic_description">Sana özel akışını seçtiğin konularla sınırlamanı sağlar.</string>
+    <string name="filter_for_you_by_topic_description">Sana özel akışını seçtiğiniz konularla sınırlamanızı sağlar.</string>
     <string name="hide_media_menu_items">Medya menüsü öğelerini gizle</string>
     <string name="hide_media_menu_items_description">Bir fotoğrafa, GIF\'e veya videoya basılı tuttuğunuzda açılan menüdeki seçilen seçenekleri gizler.</string>
     <string name="phone_layout">Büyük ekranlarda telefon düzeni</string>
@@ -55,7 +55,7 @@
     <string name="always_show_video_time">Video süresini her zaman göster</string>
     <string name="always_show_video_time_description">Zaman akışlarındaki her videoda kalan süreyi gösterir.</string>
     <string name="disable_video_feed">Video akışını devre dışı bırak</string>
-    <string name="disable_video_feed_description">Tam ekran oynatıcıyı açtığın videoda tutar.</string>
+    <string name="disable_video_feed_description">Tam ekran oynatıcıyı açtığınız videoda tutar.</string>
     <string name="play_videos_during_calls">Aramalar sırasında video oynat</string>
     <string name="play_videos_during_calls_description">Aramadayken videoların oynatılmasını sağlar.</string>
     <string name="not_interested_button">Videolarda İlgimi çekmiyor düğmesi</string>
@@ -77,9 +77,9 @@
     <string name="customize_profile_tabs">Profil sekmelerini özelleştir</string>
     <string name="customize_profile_tabs_description">Öne Çıkanlar ve Beğeniler gibi seçilen profil sekmelerini gizler.</string>
     <string name="all_posts_tab">Profillerde Tümü görünümü</string>
-    <string name="all_posts_tab_description">Profillerin Gönderiler sekmesine Tümü\'nü ekler: gönderiler, yeniden gönderiler ve yanıtlar bir arada.</string>
-    <string name="show_likes_count">Beğeni sayını göster</string>
-    <string name="show_likes_count_description">Kaç gönderi beğendiğini Geçmiş\'teki Beğeni\'nin yanında gösterir.</string>
+    <string name="all_posts_tab_description">Profillerin Gönderiler sekmesine Tümü\'nü ekler: gönderiler, yeniden paylaşımlar ve yanıtlar bir arada.</string>
+    <string name="show_likes_count">Beğeni sayınızı göster</string>
+    <string name="show_likes_count_description">Kaç gönderi beğendiğinizi Geçmiş\'teki Beğeniler\'in yanında gösterir.</string>
     <string name="default_media_tab">Varsayılan medya sekmesi</string>
     <string name="default_media_tab_description">Bir profilin Medya sekmesini Fotoğraflar veya Videolar\'da açar.</string>
     <string name="share_links">Paylaşım bağlantılarını temizle</string>
@@ -111,15 +111,15 @@
     <string name="hide_discover_more">Daha fazlasını keşfet bölümünü gizle</string>
     <string name="hide_discover_more_description">Bir gönderinin yanıtlarının altındaki Daha fazlasını keşfet gönderilerini gizler.</string>
     <string name="hide_replies">Yanıtları gizle</string>
-    <string name="hide_replies_description">Açtığın her gönderinin altındaki yanıtları gizler.</string>
+    <string name="hide_replies_description">Açtığınız her gönderinin altındaki yanıtları gizler.</string>
     <string name="hide_sensitive_posts">Hassas gönderileri gizle</string>
     <string name="hide_sensitive_posts_description">X\'in hassas olarak işaretlediği gönderileri ve hesapları gizler (yetişkin içeriği veya şiddet gibi).</string>
     <string name="hide_ai_media_posts">Yapay zeka medyalı gönderileri gizle</string>
     <string name="hide_ai_media_posts_description">Yapay zeka ile oluşturuldu etiketli fotoğraf veya video içeren gönderileri gizler.</string>
     <string name="hide_paid_check_mark_posts">Premium hesapların gönderilerini gizle</string>
-    <string name="hide_paid_check_mark_posts_description">Takip etmediğin, ücretli onay işaretli hesapların gönderilerini gizler.</string>
+    <string name="hide_paid_check_mark_posts_description">Takip etmediğiniz, ücretli onay işaretli hesapların gönderilerini gizler.</string>
     <string name="hide_muted_words">Sessize alınan kelimeleri her zaman gizle</string>
-    <string name="hide_muted_words_description">X\'te sessize aldığın bir kelimeyi içeren her gönderiyi gizler. X bazılarını gözden kaçırır.</string>
+    <string name="hide_muted_words_description">X\'te sessize aldığınız bir kelimeyi içeren her gönderiyi gizler, X\'in gösterdikleri dahil.</string>
     <string name="show_account_location">Hesap konumunu göster</string>
     <string name="show_account_location_description">Gönderiyi yazanın yanında, X\'in hesabın bulunduğunu söylediği ülkenin bayrağını gösterir.</string>
     <string name="show_poll_results">Anket sonuçlarını göster</string>
@@ -127,5 +127,5 @@
     <string name="show_withheld_posts">Kısıtlanan gönderileri göster</string>
     <string name="show_withheld_posts_description">Ülkenizde kısıtlanan gönderileri ve profilleri gösterir.</string>
     <string name="translate_posts">Gönderileri çevir</string>
-    <string name="translate_posts_description">Gönderileri kimin çevireceğini seçmeni sağlar: Reseam Translate, Google Translate veya metni alan bir yapay zeka hizmeti. Çevirileri kapatabilirsin de.</string>
+    <string name="translate_posts_description">Gönderileri kimin çevireceğini seçmenizi veya çevirileri kapatmanızı sağlar. Seçtiğiniz hizmet metni alır.</string>
 </resources>

@@ -11,8 +11,8 @@
     <string name="hide_following_tab_summary">A Página Inicial mostra só Para você. Não faz nada enquanto Ocultar aba Para você estiver ativado.</string>
     <string name="hide_add_tab">Ocultar aba de adicionar</string>
     <string name="hide_add_tab_summary">Também oculta o botão + ao lado das abas da Página Inicial.</string>
-    <string name="hide_home_tabs">Ocultar abas do Início</string>
-    <string name="hide_home_tabs_summary">Oculta a fileira com Para você, Seguindo e listas fixadas. O Início fica na aba em que abre.</string>
+    <string name="hide_home_tabs">Ocultar abas da Página Inicial</string>
+    <string name="hide_home_tabs_summary">Oculta a fileira com Para você, Seguindo e listas fixadas. A Página Inicial fica na aba em que abre.</string>
     <string name="hide_promotion_prompts">Ocultar sugestões de promoção</string>
     <string name="hide_ads">Ocultar anúncios</string>
     <string name="hide_premium_upsells">Ocultar ofertas do Premium</string>
@@ -90,7 +90,7 @@
     <string name="hide_ai_media_posts">Ocultar posts com mídia de IA</string>
     <string name="hide_ai_media_posts_summary">Posts com fotos ou vídeos marcados como Feito com IA.</string>
     <string name="hide_paid_check_mark_posts">Ocultar posts de contas Premium</string>
-    <string name="hide_paid_check_mark_posts_summary">No Início, no Explorar, na busca e nas respostas. As contas que você segue continuam aparecendo.</string>
+    <string name="hide_paid_check_mark_posts_summary">Na Página Inicial, no Explorar, na busca e nas respostas. As contas que você segue continuam aparecendo.</string>
     <string name="hide_muted_words">Sempre ocultar palavras silenciadas</string>
     <string name="hide_muted_words_summary">Oculta todos os posts com uma palavra que você silenciou no X, inclusive na descrição de uma foto ou em um post citado.</string>
     <string name="show_account_location">Mostrar localização da conta</string>
@@ -189,7 +189,7 @@
     <string name="hide_media_menu_grok">Ocultar opções do Grok</string>
     <string name="hide_media_menu_grok_summary">Editar imagem com o Grok e Criar vídeo com o Grok.</string>
     <string name="always_show_video_time">Sempre mostrar o tempo dos vídeos</string>
-    <string name="always_show_video_time_summary">O tempo restante, nos vídeos das timelines.</string>
+    <string name="always_show_video_time_summary">O tempo restante nos vídeos das timelines.</string>
     <string name="disable_video_feed">Desativar feed de vídeos</string>
     <string name="disable_video_feed_summary">O player em tela cheia fica no vídeo que você abriu, sem deslizar nem passar para outros.</string>
     <string name="play_videos_during_calls">Reproduzir vídeos durante chamadas</string>
@@ -199,7 +199,7 @@
     <string name="phone_layout">Layout de celular em telas grandes</string>
     <string name="phone_layout_summary">Mantém a barra de navegação embaixo em tablets e celulares dobráveis abertos.</string>
     <string name="filter_for_you_by_topic">Filtrar Para você por tópico</string>
-    <string name="filter_for_you_by_topic_summary">O menu do Para você escolhe os tópicos exibidos. Ele substitui Suspender tópicos.</string>
+    <string name="filter_for_you_by_topic_summary">O menu do Para você escolhe os tópicos exibidos. Ele substitui a pausa de tópicos.</string>
     <string name="glass_navigation_bar">Barra de navegação de vidro</string>
     <string name="glass_navigation_bar_summary">Mostra a barra de navegação de vidro translúcida do X.</string>
     <string name="double_tap_seek">Pulo com toque duplo</string>
@@ -332,8 +332,8 @@
     <string name="section_login">Login</string>
     <string name="section_theme">Tema</string>
     <string name="other_drawer_items">Outros itens do menu lateral</string>
-    <string name="other_drawer_items_summary">Itens sem uma chave acima, como os que o X adicionar depois. Abra o menu lateral uma vez para eles aparecerem aqui.</string>
-    <string name="other_drawer_items_empty">Não há outros itens. Itens que o X adicionar sem uma chave acima aparecem aqui assim que o menu lateral os mostrar.</string>
+    <string name="other_drawer_items_summary">Itens sem uma opção acima, como os que o X adicionar depois. Abra o menu lateral uma vez para eles aparecerem aqui.</string>
+    <string name="other_drawer_items_empty">Não há outros itens. Itens que o X adicionar sem uma opção acima aparecem aqui assim que o menu lateral os mostrar.</string>
     <string name="hidden_drawer_items">Itens ocultos do menu lateral</string>
     <string name="seen_drawer_items">Itens vistos do menu lateral</string>
     <string name="deepl_key">Chave do DeepL</string>

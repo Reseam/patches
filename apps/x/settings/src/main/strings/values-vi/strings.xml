@@ -11,8 +11,8 @@
     <string name="hide_following_tab_summary">Trang chủ chỉ hiển thị Dành cho bạn. Không có tác dụng khi Ẩn tab Dành cho bạn đang bật.</string>
     <string name="hide_add_tab">Ẩn tab Thêm</string>
     <string name="hide_add_tab_summary">Ẩn cả nút + bên cạnh các tab Trang chủ.</string>
-    <string name="hide_home_tabs">Ẩn các thẻ Trang chủ</string>
-    <string name="hide_home_tabs_summary">Ẩn hàng có Dành cho bạn, Đang theo dõi và các danh sách đã ghim. Trang chủ ở lại thẻ mà nó mở ra.</string>
+    <string name="hide_home_tabs">Ẩn các tab Trang chủ</string>
+    <string name="hide_home_tabs_summary">Ẩn hàng có Dành cho bạn, Đang theo dõi và các danh sách đã ghim. Trang chủ ở lại tab mà nó mở ra.</string>
     <string name="hide_promotion_prompts">Ẩn lời nhắc quảng bá</string>
     <string name="hide_ads">Ẩn quảng cáo</string>
     <string name="hide_premium_upsells">Ẩn lời mời nâng cấp Premium</string>
@@ -131,7 +131,7 @@
     <string name="hide_dislike">Ẩn Không thích ở trả lời</string>
     <string name="hide_dislike_summary">Các trả lời hiện lượt xem ở vị trí đó.</string>
     <string name="hide_drawer_premium">Ẩn Premium</string>
-    <string name="hide_drawer_profile">Ẩn Trang cá nhân</string>
+    <string name="hide_drawer_profile">Ẩn Hồ sơ</string>
     <string name="hide_drawer_money">Ẩn Money</string>
     <string name="hide_drawer_calls">Ẩn Cuộc gọi</string>
     <string name="hide_drawer_communities">Ẩn Cộng đồng</string>
@@ -188,7 +188,7 @@
     <string name="hide_media_menu_grok">Ẩn tùy chọn Grok</string>
     <string name="hide_media_menu_grok_summary">Chỉnh sửa ảnh bằng Grok và Tạo video bằng Grok.</string>
     <string name="always_show_video_time">Luôn hiện thời gian video</string>
-    <string name="always_show_video_time_summary">Thời gian còn lại, trên video trong dòng thời gian.</string>
+    <string name="always_show_video_time_summary">Thời gian còn lại trên video trong dòng thời gian.</string>
     <string name="disable_video_feed">Tắt bảng tin video</string>
     <string name="disable_video_feed_summary">Trình phát toàn màn hình ở lại video bạn đã mở, không vuốt hay chuyển sang video khác.</string>
     <string name="play_videos_during_calls">Phát video khi đang gọi</string>
@@ -198,7 +198,7 @@
     <string name="phone_layout">Bố cục điện thoại trên màn hình lớn</string>
     <string name="phone_layout_summary">Giữ thanh điều hướng ở dưới cùng trên máy tính bảng và điện thoại gập khi mở ra.</string>
     <string name="filter_for_you_by_topic">Lọc Dành cho bạn theo chủ đề</string>
-    <string name="filter_for_you_by_topic_summary">Menu Dành cho bạn chọn các chủ đề sẽ hiện. Menu này thay cho Tạm ẩn chủ đề.</string>
+    <string name="filter_for_you_by_topic_summary">Menu Dành cho bạn chọn các chủ đề sẽ hiện. Menu này thay cho tính năng tạm ẩn chủ đề.</string>
     <string name="glass_navigation_bar">Thanh điều hướng kính</string>
     <string name="glass_navigation_bar_summary">Hiển thị thanh điều hướng kính mờ của X.</string>
     <string name="double_tap_seek">Tua bằng chạm hai lần</string>
@@ -330,11 +330,11 @@
     <string name="section_links">Đường liên kết</string>
     <string name="section_login">Thông tin đăng nhập</string>
     <string name="section_theme">Giao diện</string>
-    <string name="other_drawer_items">Các mục khác trong menu bên</string>
-    <string name="other_drawer_items_summary">Các mục không có công tắc ở trên, như những mục X thêm sau này. Mở menu bên một lần để chúng hiện ở đây.</string>
-    <string name="other_drawer_items_empty">Không có mục nào khác. Các mục X thêm mà không có công tắc ở trên sẽ hiện ở đây khi menu bên hiển thị chúng.</string>
-    <string name="hidden_drawer_items">Các mục đã ẩn trong menu bên</string>
-    <string name="seen_drawer_items">Các mục đã thấy trong menu bên</string>
+    <string name="other_drawer_items">Các mục khác trong ngăn</string>
+    <string name="other_drawer_items_summary">Các mục không có công tắc ở trên, như những mục X thêm sau này. Mở ngăn một lần để chúng hiện ở đây.</string>
+    <string name="other_drawer_items_empty">Không có mục nào khác. Các mục X thêm mà không có công tắc ở trên sẽ hiện ở đây khi ngăn hiển thị chúng.</string>
+    <string name="hidden_drawer_items">Các mục đã ẩn trong ngăn</string>
+    <string name="seen_drawer_items">Các mục đã thấy trong ngăn</string>
     <string name="deepl_key">Khóa DeepL</string>
     <string name="deepl_key_summary">Khóa API DeepL của bạn, chỉ gửi tới DeepL. Khóa miễn phí cũng dùng được. Cài đặt đã xuất có chứa khóa này.</string>
     <string name="libre_translate_address">Địa chỉ LibreTranslate</string>

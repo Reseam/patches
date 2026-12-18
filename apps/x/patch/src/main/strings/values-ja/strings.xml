@@ -42,8 +42,8 @@
     <string name="show_sensitive_media_description">センシティブなメディアを、ぼかしや警告なしで表示します。</string>
     <string name="topic_snooze_length">トピックのスヌーズ期間</string>
     <string name="topic_snooze_length_description">「おすすめ」のトピックを1日より長くスヌーズできます。</string>
-    <string name="filter_for_you_by_topic">おすすめをトピックで絞り込む</string>
-    <string name="filter_for_you_by_topic_description">おすすめを、選んだトピックだけに絞り込めます。</string>
+    <string name="filter_for_you_by_topic">「おすすめ」をトピックで絞り込む</string>
+    <string name="filter_for_you_by_topic_description">「おすすめ」を、選んだトピックだけに絞り込めます。</string>
     <string name="hide_media_menu_items">メディアメニューの項目を非表示</string>
     <string name="hide_media_menu_items_description">写真、GIF、動画を長押ししたときのメニューから、選んだ項目を非表示にします。</string>
     <string name="phone_layout">大画面でスマートフォンのレイアウト</string>
@@ -116,10 +116,10 @@
     <string name="hide_sensitive_posts_description">X がセンシティブと判断したポストとアカウント（成人向けや暴力的な内容など）を非表示にします。</string>
     <string name="hide_ai_media_posts">AI 画像・動画のポストを非表示</string>
     <string name="hide_ai_media_posts_description">「AIで生成」のラベルが付いた画像や動画を含むポストを非表示にします。</string>
-    <string name="hide_paid_check_mark_posts">プレミアムアカウントのポストを非表示</string>
+    <string name="hide_paid_check_mark_posts">Premium アカウントのポストを非表示</string>
     <string name="hide_paid_check_mark_posts_description">フォローしていない有料の認証マーク付きアカウントのポストを非表示にします。</string>
     <string name="hide_muted_words">ミュートしたキーワードを常に非表示</string>
-    <string name="hide_muted_words_description">X でミュートしたキーワードを含むポストをすべて非表示にします。X だけでは一部が表示されてしまいます。</string>
+    <string name="hide_muted_words_description">X でミュートしたキーワードを含むポストを、X が表示してしまうものも含めてすべて非表示にします。</string>
     <string name="show_account_location">アカウントの所在地を表示</string>
     <string name="show_account_location_description">X が示すアカウントの所在国の旗を、ポストの投稿者の横に表示します。</string>
     <string name="show_poll_results">投票結果を表示</string>
@@ -127,5 +127,5 @@
     <string name="show_withheld_posts">表示制限されたポストを表示</string>
     <string name="show_withheld_posts_description">あなたの国で表示制限されているポストとプロフィールを表示します。</string>
     <string name="translate_posts">ポストを翻訳</string>
-    <string name="translate_posts_description">ポストを翻訳するサービスを Reseam Translate、Google Translate、AI サービスから選べます。選んだサービスには翻訳するテキストが送られます。翻訳をオフにすることもできます。</string>
+    <string name="translate_posts_description">ポストを翻訳するサービスを選ぶか、翻訳をオフにできます。選んだサービスにはテキストが送られます。</string>
 </resources>

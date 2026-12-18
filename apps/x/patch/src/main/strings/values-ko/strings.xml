@@ -42,8 +42,8 @@
     <string name="show_sensitive_media_description">민감한 미디어를 흐림 처리나 경고 없이 표시합니다.</string>
     <string name="topic_snooze_length">주제 일시 중지 기간</string>
     <string name="topic_snooze_length_description">추천 탭에서 주제를 하루보다 오래 일시 중지할 수 있습니다.</string>
-    <string name="filter_for_you_by_topic">추천을 토픽별로 필터링</string>
-    <string name="filter_for_you_by_topic_description">추천 타임라인을 선택한 토픽으로 제한할 수 있습니다.</string>
+    <string name="filter_for_you_by_topic">추천을 주제별로 필터링</string>
+    <string name="filter_for_you_by_topic_description">추천 타임라인을 선택한 주제로 제한할 수 있습니다.</string>
     <string name="hide_media_menu_items">미디어 메뉴 항목 숨기기</string>
     <string name="hide_media_menu_items_description">사진, GIF, 동영상을 길게 누르면 나오는 메뉴에서 선택한 옵션을 숨깁니다.</string>
     <string name="phone_layout">큰 화면에서 휴대폰 레이아웃</string>
@@ -79,7 +79,7 @@
     <string name="all_posts_tab">프로필의 전체 보기</string>
     <string name="all_posts_tab_description">프로필의 게시물 탭에 전체를 추가해 게시물, 재게시, 답글을 함께 보여 줍니다.</string>
     <string name="show_likes_count">내 마음에 들어요 수 표시</string>
-    <string name="show_likes_count_description">마음에 들어요를 누른 게시물 수를 내역의 마음에 들어요 옆에 표시합니다.</string>
+    <string name="show_likes_count_description">마음에 들어요를 누른 게시물 수를 기록의 마음에 들어요 옆에 표시합니다.</string>
     <string name="default_media_tab">기본 미디어 탭</string>
     <string name="default_media_tab_description">프로필의 미디어 탭을 사진 또는 동영상으로 엽니다.</string>
     <string name="share_links">공유 링크 정리</string>
@@ -119,7 +119,7 @@
     <string name="hide_paid_check_mark_posts">Premium 계정의 게시물 숨기기</string>
     <string name="hide_paid_check_mark_posts_description">팔로우하지 않는 유료 인증 마크 계정의 게시물을 숨깁니다.</string>
     <string name="hide_muted_words">뮤트한 단어 항상 숨기기</string>
-    <string name="hide_muted_words_description">X에서 뮤트한 단어가 있는 게시물을 모두 숨깁니다. X 자체는 일부를 놓칩니다.</string>
+    <string name="hide_muted_words_description">X에서 뮤트한 단어가 있는 게시물을 X가 놓치는 것까지 모두 숨깁니다.</string>
     <string name="show_account_location">계정 위치 표시</string>
     <string name="show_account_location_description">X가 알려 주는 계정 사용자 거주 국가의 국기를 작성자 옆에 표시합니다.</string>
     <string name="show_poll_results">투표 결과 표시</string>
@@ -127,5 +127,5 @@
     <string name="show_withheld_posts">제한된 게시물 표시</string>
     <string name="show_withheld_posts_description">내 국가에서 제한된 게시물과 프로필을 표시합니다.</string>
     <string name="translate_posts">게시물 번역</string>
-    <string name="translate_posts_description">게시물을 번역할 서비스를 Reseam Translate, Google Translate, AI 서비스 중에서 고를 수 있습니다. 선택한 서비스는 텍스트를 받습니다. 번역을 끌 수도 있습니다.</string>
+    <string name="translate_posts_description">게시물을 번역할 서비스를 고르거나 번역을 끌 수 있습니다. 선택한 서비스는 텍스트를 받습니다.</string>
 </resources>

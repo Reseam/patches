@@ -11,8 +11,8 @@
     <string name="hide_following_tab_summary">«خانه» فقط «برای شما» را نشان می‌دهد. وقتی «پنهان کردن برگهٔ برای شما» روشن است اثری ندارد.</string>
     <string name="hide_add_tab">پنهان کردن برگهٔ «افزودن»</string>
     <string name="hide_add_tab_summary">دکمهٔ + کنار برگه‌های «خانه» را هم پنهان می‌کند.</string>
-    <string name="hide_home_tabs">پنهان کردن زبانه‌های خانه</string>
-    <string name="hide_home_tabs_summary">ردیف «برای شما»، «دنبال‌شده‌ها» و فهرست‌های سنجاق‌شده را پنهان می‌کند. خانه روی زبانه‌ای که با آن باز می‌شود می‌ماند.</string>
+    <string name="hide_home_tabs">پنهان کردن برگه‌های خانه</string>
+    <string name="hide_home_tabs_summary">ردیف «برای شما»، «دنبال‌شونده‌ها» و فهرست‌های سنجاق‌شده را پنهان می‌کند. خانه روی برگه‌ای که با آن باز می‌شود می‌ماند.</string>
     <string name="hide_promotion_prompts">پنهان کردن درخواست‌های تبلیغ پست</string>
     <string name="hide_ads">پنهان کردن تبلیغات</string>
     <string name="hide_premium_upsells">پنهان کردن پیشنهادهای Premium</string>
@@ -223,7 +223,7 @@
     <string name="ai_translator_model">مدل هوش مصنوعی</string>
     <string name="ai_translator_model_summary">نام مدل در سرویس هوش مصنوعی. هزینهٔ ترجمه‌ها از کلید شما کم می‌شود.</string>
     <string name="ai_translator_key">کلید هوش مصنوعی</string>
-    <string name="ai_translator_key_summary">کلید خودتان برای سرویس هوش مصنوعی که فقط به نشانی تنظیم‌شدهٔ شما فرستاده می‌شود. تنظیمات صادرشده آن را در بر دارند.</string>
+    <string name="ai_translator_key_summary">کلید خودتان برای سرویس هوش مصنوعی که فقط به نشانی تنظیم‌شدهٔ شما فرستاده می‌شود. تنظیمات صادرشده آن را دارند.</string>
     <string name="ai_translator_address">نشانی هوش مصنوعی</string>
     <string name="ai_translator_address_summary">هر سرویسی که API سازگار با OpenAI دارد.</string>
     <string name="dark_theme">زمینهٔ تیره</string>
@@ -257,7 +257,7 @@
     <string name="hide_extra_follower_tabs">پنهان کردن برگه‌های اضافی دنبال‌کننده‌ها</string>
     <string name="hide_extra_follower_tabs_summary">فقط «دنبال‌شونده‌ها» و «دنبال‌کننده‌ها» می‌مانند.</string>
     <string name="all_posts_tab">نمای «همه» در نمایه‌ها</string>
-    <string name="all_posts_tab_summary">در یک نمایه روی «پست‌ها» بزنید و «همه» را انتخاب کنید تا پست‌ها، بازنشرها و پاسخ‌ها را با هم ببینید.</string>
+    <string name="all_posts_tab_summary">در یک نمایه روی «پست‌ها» بزنید و «همه» را انتخاب کنید تا پست‌ها، بازپست‌ها و پاسخ‌ها را با هم ببینید.</string>
     <string name="show_likes_count">نمایش تعداد پسندهای شما</string>
     <string name="show_likes_count_summary">کنار «پسندها» در «سابقه».</string>
     <string name="hide_likes_tab">پنهان کردن برگهٔ «پسندها»</string>
@@ -332,8 +332,8 @@
     <string name="section_login">اطلاعات ورود</string>
     <string name="section_theme">زمینه</string>
     <string name="other_drawer_items">موارد دیگر منوی کناری</string>
-    <string name="other_drawer_items_summary">مواردی که بالا کلیدی ندارند، مثل مواردی که X بعداً اضافه می‌کند. یک بار منوی کناری را باز کنید تا اینجا نشان داده شوند.</string>
-    <string name="other_drawer_items_empty">مورد دیگری نیست. مواردی که X بدون کلیدی در بالا اضافه می‌کند، پس از نمایش در منوی کناری اینجا دیده می‌شوند.</string>
+    <string name="other_drawer_items_summary">مواردی که بالا گزینه‌ای ندارند، مثل مواردی که X بعداً اضافه می‌کند. یک بار منوی کناری را باز کنید تا اینجا نشان داده شوند.</string>
+    <string name="other_drawer_items_empty">مورد دیگری نیست. مواردی که X بدون گزینه‌ای در بالا اضافه می‌کند، پس از نمایش در منوی کناری اینجا دیده می‌شوند.</string>
     <string name="hidden_drawer_items">موارد پنهان منوی کناری</string>
     <string name="seen_drawer_items">موارد دیده‌شدهٔ منوی کناری</string>
     <string name="deepl_key">کلید DeepL</string>
