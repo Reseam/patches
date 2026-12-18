@@ -39,14 +39,17 @@ fun rewriteClientContextOsName(original: String?): String? {
     return original
 }
 
+// Incognito still lists the device's accounts with the signed-in account, so this request does not carry the identity
+// the app plays with.
+private const val ACCOUNT_LIST_PATH = "/account/accounts_list"
+
 // Downloads retain request identity even when playback spoofing is disabled.
 @Export
 fun fetchStreams(url: String?, requestHeaders: Map<String?, String?>?, requestBody: ByteArray?) {
     if (url == null) return
     try {
         val uri = Uri.parse(url)
-        if (uri.host == "youtubei.googleapis.com") {
-            StreamingDataRequest.authorization = requestHeaders?.get("Authorization")
+        if (uri.host == "youtubei.googleapis.com" && uri.path?.endsWith(ACCOUNT_LIST_PATH) != true) {
             StreamingDataRequest.setIdentityHeaders(requestHeaders)
         }
         val path = uri.path ?: return

@@ -40,6 +40,7 @@ internal object StreamingDataRequest {
         private set
 
     @Volatile var authorization: String? = null
+        private set
 
     @Synchronized
     fun setClientOrder(
@@ -73,6 +74,7 @@ internal object StreamingDataRequest {
     fun setIdentityHeaders(innertubeHeaders: Map<String?, String?>?) {
         val headers = forwardedHeaders(innertubeHeaders)
         val visitor = headers[VISITOR_ID_HEADER] ?: return
+        authorization = innertubeHeaders?.get("Authorization")
         val previous = requestHeaders[VISITOR_ID_HEADER]
         if (visitor == previous) return
         if (previous != null) clearRequests()
