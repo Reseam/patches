@@ -124,9 +124,9 @@ internal class StreamRequest(
             val attestation =
                 when (client) {
                     ClientType.WEB -> checkNotNull(web).attest(videoId)
-                    ClientType.TV ->
+                    ClientType.TV, ClientType.SAMSUNG_TV ->
                         WebPlayer.Attestation(
-                            TvProfile.get(remaining(attemptDeadline)),
+                            TvProfile.get(client.userAgent, remaining(attemptDeadline)),
                             "",
                             Long.MAX_VALUE,
                             UUID.randomUUID().toString(),
@@ -202,7 +202,7 @@ internal class StreamRequest(
                 throw IOException("Player response is too large")
             return response
         }
-        return http.send(client, json, visitor, attestation, client == ClientType.TV || offline, attemptDeadline)
+        return http.send(client, json, visitor, attestation, client.sabr || offline, attemptDeadline)
     }
 }
 

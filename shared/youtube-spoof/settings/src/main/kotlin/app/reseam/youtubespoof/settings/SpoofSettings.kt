@@ -22,6 +22,7 @@ object SpoofSettings : SettingsGroup(SpoofStrings, "you_tube_settings") {
             choices =
                 listOf(
                     Choice("tv", SpoofStrings.spoofVideoStreamsClientTv),
+                    Choice("samsung_tv", SpoofStrings.spoofVideoStreamsClientSamsungTv),
                     Choice("visionos", SpoofStrings.spoofVideoStreamsClientVisionos),
                     Choice("web", SpoofStrings.spoofVideoStreamsClientWeb),
                     Choice("android", SpoofStrings.spoofVideoStreamsClientAndroid),

@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="spoof_video_streams_client_tv">TV (SABR)</string>
+    <string name="spoof_video_streams_client_samsung_tv" translatable="false">Samsung TV (SABR)</string>
     <string name="spoof_video_streams_client_android" translatable="false">Android</string>
     <string name="spoof_video_streams_client_web">Web (SABR)</string>
     <string name="spoof_video_streams_client_visionos" translatable="false">visionOS</string>
@@ -20,6 +21,7 @@
     <string name="user_agent_client_spoof">Spoof user agent</string>
     <string name="user_agent_client_spoof_summary">Reports the original app in requests, so YouTube accepts them.</string>
     <string name="spoof_client_tv">TV (SABR)</string>
+    <string name="spoof_client_samsung_tv" translatable="false">Samsung TV (SABR)</string>
     <string name="spoof_client_android" translatable="false">Android</string>
     <string name="spoof_client_web">Web (SABR)</string>
     <string name="spoof_client_visionos" translatable="false">visionOS</string>

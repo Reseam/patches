@@ -42,6 +42,17 @@ internal enum class ClientType(
         multiAudioTracks = true,
         requiresAccount = true,
     ),
+    SAMSUNG_TV(
+        "samsung_tv",
+        "TVHTML5",
+        7,
+        TvProfile.SAMSUNG_USER_AGENT,
+        "Samsung TV (SABR)",
+        true,
+        true,
+        { SpoofStrings.spoofClientSamsungTv },
+        multiAudioTracks = true,
+    ),
     VISIONOS(
         "visionos",
         "VISIONOS",
