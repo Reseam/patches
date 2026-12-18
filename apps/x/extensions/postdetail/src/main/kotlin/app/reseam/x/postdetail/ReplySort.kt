@@ -6,16 +6,16 @@
 package app.reseam.x.postdetail
 
 import app.reseam.runtime.Export
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.TimelineSettings
 import java.util.Locale
 
 @Export
 fun initial(sort: Enum<*>): Enum<*> {
-    val chosen = XSettings.defaultReplySort.value
+    val chosen = TimelineSettings.defaultReplySort.value
     return sort.declaringJavaClass.enumConstants?.firstOrNull { it.name.equals(chosen, ignoreCase = true) } ?: sort
 }
 
 @Export
 fun remember(sort: Enum<*>) {
-    XSettings.defaultReplySort.value = sort.name.lowercase(Locale.ROOT)
+    TimelineSettings.defaultReplySort.value = sort.name.lowercase(Locale.ROOT)
 }

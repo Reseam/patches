@@ -11,29 +11,29 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
-import app.reseam.x.settings.XSettings
+import app.reseam.patches.x.core.stringId
 import app.reseam.patches.x.core.xSettings
 import app.reseam.patches.x.featureswitches.disableFeatureSwitches
 import app.reseam.patches.x.featureswitches.featureSwitchOverrides
+import app.reseam.x.settings.HomeSettings
 import app.reseam.x.settings.XStrings
 
 val hideLiveBar = patch(XPatchStrings.hideLiveBar) {
     description(XPatchStrings.hideLiveBarDescription)
     compatibleWith(X)
     dependsOn(featureSwitchOverrides)
-    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionHome, XSettings.hideLiveBar, XSettings.hideLiveAvatarRings))
+    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionHome, HomeSettings.hideLiveBar, HomeSettings.hideLiveAvatarRings))
 
     execute {
         // The bar's row content is the only user of its content description, and only the bar builds it.
-        val barDescription = resources.id("string", "content_description_fleetline")?.toLong()
-            ?: error("string/content_description_fleetline missing")
+        val barDescription = stringId("content_description_fleetline")
         val liveBarContent = method("liveBarContent") { literals(barDescription) }
         val liveBar = method("liveBar") { calls(klass(liveBarContent.owner).method("<init>")) }
         // Skipped before the composable opens its restart group, so Compose groups stay balanced.
-        gate(XSettings.hideLiveBar) {
+        gate(HomeSettings.hideLiveBar) {
             liveBar.alwaysReturn()
         }
-        disableFeatureSwitches(XSettings.hideLiveBar, "x_lite_livestream_pill_enabled")
-        disableFeatureSwitches(XSettings.hideLiveAvatarRings, "x_lite_live_avatar_ring_enabled")
+        disableFeatureSwitches(HomeSettings.hideLiveBar, "x_lite_livestream_pill_enabled")
+        disableFeatureSwitches(HomeSettings.hideLiveAvatarRings, "x_lite_live_avatar_ring_enabled")
     }
 }

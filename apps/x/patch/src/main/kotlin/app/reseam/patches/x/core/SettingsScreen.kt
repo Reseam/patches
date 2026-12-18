@@ -33,10 +33,10 @@ fun PatchRuntime.reseamLogoId(): Int {
 
 /** [section] is built per settings design; [tag] keeps it from being added again when the screen copies its state. */
 fun PatchRuntime.addSettingsSection(tag: String, section: CodeScope.(SettingsDesign) -> ValueRef) {
-    val settingsTitle = resources.id("string", "settings") ?: error("string/settings missing")
+    val settingsTitle = stringId("settings")
     for (design in settingsDesigns()) {
         val rootSettings = method("rootSettings:$tag:${design.packageName}") {
-            literals(settingsTitle.toLong())
+            literals(settingsTitle)
             calls(design.stateCtor)
         }
         // Anchor on the state constructor call itself, so another row patch inserting before it

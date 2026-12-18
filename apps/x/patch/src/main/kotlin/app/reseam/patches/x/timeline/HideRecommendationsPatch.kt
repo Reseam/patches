@@ -10,7 +10,7 @@ import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.TimelineSettings
 import app.reseam.x.settings.XStrings
 import app.reseam.x.timeline.bindings.TimelineQueryFilter
 
@@ -18,11 +18,11 @@ val hideRecommendations = patch(XPatchStrings.hideRecommendations) {
     description(XPatchStrings.hideRecommendationsDescription)
     compatibleWith(X)
     dependsOn(timelineQueryFilter)
-    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, XSettings.hideRecommendations))
+    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, TimelineSettings.hideRecommendations))
 
     execute {
         appEntry {
-            TimelineQueryFilter.hideRecommendations(string(XSettings.hideRecommendations.key), bool(XSettings.hideRecommendations.default))
+            TimelineQueryFilter.hideRecommendations(string(TimelineSettings.hideRecommendations.key), bool(TimelineSettings.hideRecommendations.default))
         }
     }
 }

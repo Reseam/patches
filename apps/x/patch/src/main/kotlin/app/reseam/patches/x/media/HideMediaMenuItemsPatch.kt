@@ -13,9 +13,10 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
+import app.reseam.patches.x.core.stringId
 import app.reseam.patches.x.core.xSettings
 import app.reseam.x.mediamenu.bindings.MediaMenu
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.MediaSettings
 import app.reseam.x.settings.XStrings
 
 val hideMediaMenuItems = patch(XPatchStrings.hideMediaMenuItems) {
@@ -26,16 +27,15 @@ val hideMediaMenuItems = patch(XPatchStrings.hideMediaMenuItems) {
         section(
             XSettingsPages.Media,
             XStrings.sectionMediaMenu,
-            XSettings.hideMediaMenuPost,
-            XSettings.hideMediaMenuOfflineVideos,
-            XSettings.hideMediaMenuGrok,
+            MediaSettings.hideMediaMenuPost,
+            MediaSettings.hideMediaMenuOfflineVideos,
+            MediaSettings.hideMediaMenuGrok,
         ),
     )
 
     execute {
-        val postPhoto = resources.id("string", "post_photo")?.toLong() ?: error("string/post_photo missing")
-        val addToOfflineVideos = resources.id("string", "add_to_offline_videos")?.toLong()
-            ?: error("string/add_to_offline_videos missing")
+        val postPhoto = stringId("post_photo")
+        val addToOfflineVideos = stringId("add_to_offline_videos")
         // The menu turns each action it iterates into a row; the list itself stays X's type.
         method("mediaMenu") { literals(postPhoto, addToOfflineVideos) }
             .point { invokeInterface { owner("java.lang.Iterable"); name("iterator") } }

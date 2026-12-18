@@ -13,16 +13,16 @@ import app.reseam.patches.x.core.COMPOSER
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.TimelineSettings
 import app.reseam.x.settings.XStrings
 
 val hideComposeButton = patch(XPatchStrings.hideComposeButton) {
     description(XPatchStrings.hideComposeButtonDescription)
     compatibleWith(X)
-    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, XSettings.hideComposeButton))
+    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, TimelineSettings.hideComposeButton))
 
     execute {
-        gate(XSettings.hideComposeButton) {
+        gate(TimelineSettings.hideComposeButton) {
             composerFab.alwaysReturn()
         }
     }

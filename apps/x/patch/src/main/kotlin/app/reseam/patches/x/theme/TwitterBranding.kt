@@ -132,6 +132,7 @@ private val themePrimary = method("defaultTabIndicator") {
 private val scrollingTabs = method("scrollingTabs") {
     calls { owner(tabRow.descriptor) }
     accesses { owner(XColors.colors.descriptor) }
+    hasParam(COMPOSER)
 }
 
 private val currentThemeColors = method("currentThemeColors") {

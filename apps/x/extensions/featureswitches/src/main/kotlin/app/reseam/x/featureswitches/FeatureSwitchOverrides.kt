@@ -10,7 +10,7 @@ import app.reseam.bundle.parseOverrides
 import app.reseam.runtime.ChoiceValue
 import app.reseam.runtime.Export
 import app.reseam.runtime.ToggleValue
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.AdvancedSettings
 import com.x.featureswitches.FeatureSwitchesRepository
 import java.util.concurrent.ConcurrentHashMap
 
@@ -41,7 +41,7 @@ fun disableWhile(key: String, condition: () -> Boolean) {
 
 @Export
 fun applyUserOverrides() {
-    userOverrides = parseOverrides(XSettings.featureSwitchOverrides.value).mapValues { typed(it.value) }
+    userOverrides = parseOverrides(AdvancedSettings.featureSwitchOverrides.value).mapValues { typed(it.value) }
 }
 
 /** Null keeps the app's own value. The user's overrides win over the ones patches set. */

@@ -12,7 +12,9 @@ import android.os.Build
 import app.reseam.bundle.parseColor
 import app.reseam.bundle.selectLauncherAlias
 import app.reseam.runtime.Export
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.AppearanceSettings
+
+private const val RGB_MASK = 0xffffff
 
 private lateinit var app: Application
 
@@ -27,7 +29,7 @@ fun init(application: Application) {
 
 @Export external fun twitterBlue(): Int
 
-@Export fun twitter(): Boolean = XSettings.twitterBranding.value
+@Export fun twitter(): Boolean = AppearanceSettings.twitterBranding.value
 
 @Export fun branded(id: Int): Int = if (twitter()) twitterResource(id) else id
 
@@ -44,23 +46,29 @@ fun applyLauncherBranding(activity: Activity?) {
 
 @Export external fun brandColor(composer: Any?): Long
 
-@Export fun dim(): Boolean = XSettings.darkTheme.value == "dim"
-
-// Lights out grays of the newer palette and their Dim shades, mostly from X's own Dim palette.
+// Lights out colors and their Dim shades, mostly from X's own Dim palette (its last release was 12.46).
 private val dimShades =
     mapOf(
-        0xff030303 to 0xff15202b,
-        0xff141414 to 0xff1e2732,
-        0xff262626 to 0xff2c3640,
-        0xff4d4d4d to 0xff3d5466,
-        0xff37434d to 0xff38444d,
-    ).entries.associate { (dark, dim) -> dark.toInt() to dim.toInt() }
+        0x030303 to 0x15202b,
+        0x051d2b to 0x163043,
+        0x121314 to 0x101922,
+        0x141414 to 0x1e2732,
+        0x15181c to 0x182430,
+        0x242424 to 0x15202b,
+        0x262626 to 0x2c3640,
+        0x2f3336 to 0x38444d,
+        0x37434d to 0x38444d,
+        0x4d4d4d to 0x3d5466,
+        0x7c838a to 0x8899a6,
+        0xd9d9d9 to 0xffffff,
+    )
 
 @Export
 fun dimmed(color: Long): Long {
-    if (!dim()) return color
-    val shade = dimShades[(color ushr 32).toInt()] ?: return color
-    return composeColor(shade)
+    if (AppearanceSettings.darkTheme.value != "dim") return color
+    val argb = (color ushr 32).toInt()
+    val shade = dimShades[argb and RGB_MASK] ?: return color
+    return composeColor(argb and RGB_MASK.inv() or shade)
 }
 
 @Export fun overridesAccent(): Boolean = accentArgb() != null
@@ -73,10 +81,10 @@ private fun accentArgb(): Int? =
     pickedAccent() ?: twitterBlue().takeIf { twitter() }
 
 private fun pickedAccent(): Int? =
-    when (XSettings.accentColor.value) {
+    when (AppearanceSettings.accentColor.value) {
         // The wallpaper palette is an overlay on the app's resources; Resources.getSystem() keeps the stock palette.
         "material_you" ->
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) app.getColor(android.R.color.system_accent1_400) else null
-        "custom" -> parseColor(XSettings.customAccentColor.value)
+        "custom" -> parseColor(AppearanceSettings.customAccentColor.value)
         else -> null
     }

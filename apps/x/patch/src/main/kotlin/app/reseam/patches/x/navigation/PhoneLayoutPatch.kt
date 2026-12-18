@@ -11,17 +11,17 @@ import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
 import app.reseam.patches.x.featureswitches.disableFeatureSwitches
 import app.reseam.patches.x.featureswitches.featureSwitchOverrides
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.NavigationSettings
 import app.reseam.x.settings.XStrings
 
 val phoneLayout = patch(XPatchStrings.phoneLayout) {
     description(XPatchStrings.phoneLayoutDescription)
     compatibleWith(X)
     dependsOn(featureSwitchOverrides)
-    settings(xSettings, section(XSettingsPages.Navigation, XStrings.sectionNavigation, XSettings.phoneLayout))
+    settings(xSettings, section(XSettingsPages.Navigation, XStrings.sectionNavigation, NavigationSettings.phoneLayout))
 
     execute {
         // X moves the navigation bar to the side only when this is on and the window is at least 600 dp wide.
-        disableFeatureSwitches(XSettings.phoneLayout, "android_large_screens_horizontal_inset_enabled")
+        disableFeatureSwitches(NavigationSettings.phoneLayout, "android_large_screens_horizontal_inset_enabled")
     }
 }

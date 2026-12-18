@@ -17,7 +17,7 @@ import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
 import app.reseam.x.premium.bindings.Premium
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.AdsSettings
 import app.reseam.x.settings.XStrings
 
 private const val SET = "java.util.Set"
@@ -25,11 +25,11 @@ private const val SET = "java.util.Set"
 val unlockPremium = patch(XPatchStrings.unlockPremium) {
     description(XPatchStrings.unlockPremiumDescription)
     compatibleWith(X)
-    settings(xSettings, section(XSettingsPages.Ads, XStrings.sectionPremium, XSettings.unlockPremium))
+    settings(xSettings, section(XSettingsPages.Ads, XStrings.sectionPremium, AdsSettings.unlockPremium))
 
     execute {
         val reads = subscriptionReads.all.also { check(it.isNotEmpty()) { "No reads of the stored subscriptions" } }
-        gate(XSettings.unlockPremium) {
+        gate(AdsSettings.unlockPremium) {
             reads.forEach { read ->
                 read.next { resultOf(SET) }.captureAs("subscriptions", SET).after {
                     capture("subscriptions").assign(Premium.withPremium(capture("subscriptions")))

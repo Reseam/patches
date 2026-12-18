@@ -11,6 +11,8 @@
     <string name="hide_following_tab_summary">«خانه» فقط «برای شما» را نشان می‌دهد. وقتی «پنهان کردن برگهٔ برای شما» روشن است اثری ندارد.</string>
     <string name="hide_add_tab">پنهان کردن برگهٔ «افزودن»</string>
     <string name="hide_add_tab_summary">دکمهٔ + کنار برگه‌های «خانه» را هم پنهان می‌کند.</string>
+    <string name="hide_home_tabs">پنهان کردن زبانه‌های خانه</string>
+    <string name="hide_home_tabs_summary">ردیف «برای شما»، «دنبال‌شده‌ها» و فهرست‌های سنجاق‌شده را پنهان می‌کند. خانه روی زبانه‌ای که با آن باز می‌شود می‌ماند.</string>
     <string name="hide_promotion_prompts">پنهان کردن درخواست‌های تبلیغ پست</string>
     <string name="hide_ads">پنهان کردن تبلیغات</string>
     <string name="hide_premium_upsells">پنهان کردن پیشنهادهای Premium</string>
@@ -28,6 +30,11 @@
     <string name="save_all_media">پرسش برای انتخاب رسانه</string>
     <string name="save_all_media_summary">وقتی پستی چند عکس، GIF یا ویدیو دارد، می‌پرسد کدام ذخیره شود.</string>
     <string name="download_button">دکمهٔ بارگیری روی پست‌ها</string>
+    <string name="photo_picker">انتخابگر عکس</string>
+    <string name="photo_picker_summary">جایی که عکس و ویدیوی پست‌ها و گفتگوها را انتخاب می‌کنید. گالری X به دسترسی به عکس‌های شما نیاز دارد.</string>
+    <string name="photo_picker_x">به انتخاب X</string>
+    <string name="photo_picker_gallery">گالری X</string>
+    <string name="photo_picker_phone">انتخابگر عکس تلفن</string>
     <string name="show_sensitive_media">نمایش رسانه‌های حساس</string>
     <string name="show_sensitive_media_summary">رسانه‌های حساس را بدون محوشدگی یا هشدار نشان می‌دهد.</string>
     <string name="download_post">بارگیری</string>
@@ -41,6 +48,8 @@
     <string name="save_media_photo">عکس <xliff:g id="number">%1$d</xliff:g></string>
     <string name="save_media_video">ویدیو <xliff:g id="number">%1$d</xliff:g></string>
     <string name="save_media_gif">GIF <xliff:g id="number">%1$d</xliff:g></string>
+    <string name="save_media_stitch_across">چسباندن از چپ به راست</string>
+    <string name="save_media_stitch_down">چسباندن از بالا به پایین</string>
     <string name="download_started">بارگیری شروع شد</string>
     <string name="login_exported">اطلاعات ورود در بریده‌دان کپی شد</string>
     <string name="login_export_empty">حسابی برای صدور وجود ندارد</string>
@@ -72,8 +81,25 @@
     <string name="hide_videos_for_you">پنهان کردن «ویدیوها برای شما»</string>
     <string name="hide_discover_more">پنهان کردن «کشف بیشتر»</string>
     <string name="hide_discover_more_summary">پست‌هایی که X زیر پاسخ‌های یک پست پیشنهاد می‌کند.</string>
+    <string name="hide_replies">پنهان کردن پاسخ‌ها</string>
+    <string name="hide_replies_summary">پست‌هایی که باز می‌کنید پاسخی نشان نمی‌دهند، فقط رشتهٔ خود نویسنده را نشان می‌دهند.</string>
     <string name="hide_sensitive_posts">پنهان کردن پست‌های حساس</string>
     <string name="hide_sensitive_posts_summary">پست‌هایی که X حساس علامت می‌زند، مانند محتوای بزرگسالان یا خشونت، در خط‌های زمانی، پاسخ‌ها و جست‌وجو.</string>
+    <string name="hide_sensitive_accounts">پنهان کردن حساب‌های حساس</string>
+    <string name="hide_sensitive_accounts_summary">پست‌هایشان، و خود حساب‌ها در جست‌وجو و پیشنهادها. حساب‌هایی که دنبال می‌کنید همچنان نشان داده می‌شوند.</string>
+    <string name="hide_ai_media_posts">پنهان کردن پست‌های دارای رسانهٔ هوش مصنوعی</string>
+    <string name="hide_ai_media_posts_summary">پست‌هایی که عکس یا ویدیوی آن‌ها برچسب «ساخته‌شده با هوش مصنوعی» دارد.</string>
+    <string name="hide_paid_check_mark_posts">پنهان کردن پست‌های حساب‌های Premium</string>
+    <string name="hide_paid_check_mark_posts_summary">در خانه، «کاوش»، جست‌وجو و پاسخ‌ها. حساب‌هایی که دنبال می‌کنید همچنان نشان داده می‌شوند.</string>
+    <string name="hide_muted_words">پنهان کردن همیشگی واژه‌های بی‌صدا</string>
+    <string name="hide_muted_words_summary">هر پستی را که واژهٔ بی‌صداشده در X دارد پنهان می‌کند، حتی در توضیح عکس یا پست نقل‌شده.</string>
+    <string name="show_account_location">نمایش مکان حساب</string>
+    <string name="show_account_location_summary">پرچمی کنار نام نویسنده برای کشوری که به گفتهٔ X حساب در آن است. برای دیدن نام کشور روی آن بزنید. پرچم‌ها از حافظهٔ مشترک X-Posed بار می‌شوند که نشانی IP شما و حساب‌هایی را که از کنارشان رد می‌شوید می‌بیند. اگر حسابی را نشناسد، روی سنجاق بزنید تا از X بپرسید. پاسخ X با این حافظهٔ مشترک به اشتراک گذاشته می‌شود.</string>
+    <string name="account_based_in">مکان حساب: <xliff:g id="place">%1$s</xliff:g></string>
+    <string name="account_based_in_uncertain">مکان حساب: <xliff:g id="place">%1$s</xliff:g>. به گفتهٔ X ممکن است از VPN استفاده کند.</string>
+    <string name="account_location_ask">از X بپرسید این حساب کجاست</string>
+    <string name="account_location_unknown">X نمی‌گوید این حساب کجاست.</string>
+    <string name="account_location_unavailable">X پاسخ نمی‌دهد. بعداً دوباره امتحان کنید.</string>
     <string name="show_withheld_posts">نمایش پست‌های محدودشده</string>
     <string name="show_withheld_posts_summary">پست‌ها و نمایه‌های محدودشده را از FxTwitter بار می‌کند که نشانی IP شما و آنچه را باز می‌کنید می‌بیند.</string>
     <string name="withheld_repost_refused">X بازپست کردن پست‌های محدودشده را مسدود می‌کند. به‌جای آن از «نقل‌قول» استفاده کنید.</string>
@@ -99,12 +125,21 @@
     <string name="hide_repost_counts">پنهان کردن تعداد بازپست‌ها</string>
     <string name="hide_like_counts">پنهان کردن تعداد پسندها</string>
     <string name="hide_bookmark_counts">پنهان کردن تعداد نشانک‌ها</string>
+    <string name="show_opened_post_counts">نمایش تعدادها در پست‌های بازشده</string>
+    <string name="show_opened_post_counts_summary">تعدادهای انتخاب‌شده را فقط در خط‌های زمانی پنهان می‌کند.</string>
+    <string name="exact_view_counts">نمایش تعداد دقیق بازدید</string>
+    <string name="exact_view_counts_summary">۱۲٬۳۴۵ به‌جای ۱۲ هزار.</string>
+    <string name="hide_dislike">پنهان کردن نپسندیدن در پاسخ‌ها</string>
+    <string name="hide_dislike_summary">پاسخ‌ها به‌جای آن بازدیدشان را نشان می‌دهند.</string>
     <string name="hide_drawer_premium">پنهان کردن Premium</string>
+    <string name="hide_drawer_profile">پنهان کردن «نمایه»</string>
     <string name="hide_drawer_money">پنهان کردن Money</string>
+    <string name="hide_drawer_calls">پنهان کردن «تماس‌ها»</string>
     <string name="hide_drawer_communities">پنهان کردن «انجمن‌ها»</string>
     <string name="hide_drawer_sports">پنهان کردن «ورزش»</string>
     <string name="hide_drawer_bookmarks">پنهان کردن «نشانک‌ها»</string>
     <string name="hide_drawer_bookmarks_summary">در برخی حساب‌ها با نام «سابقه» نشان داده می‌شود.</string>
+    <string name="hide_drawer_articles">پنهان کردن «مقاله‌ها»</string>
     <string name="hide_drawer_community_notes">پنهان کردن «یادداشت‌های جامعه»</string>
     <string name="hide_drawer_offline">پنهان کردن «آفلاین»</string>
     <string name="hide_drawer_offline_summary">ردیف ویدیوهای ذخیره‌شده برای حالت آفلاین را پنهان می‌کند.</string>
@@ -116,6 +151,8 @@
     <string name="hide_drawer_analytics">پنهان کردن «تحلیل‌ها»</string>
     <string name="hide_drawer_help_center">پنهان کردن «مرکز راهنمایی»</string>
     <string name="hide_drawer_feedback">پنهان کردن «بازخورد و مشکلات»</string>
+    <string name="hide_drawer_accounts">پنهان کردن «حساب‌ها»</string>
+    <string name="hide_drawer_follow_requests">پنهان کردن «درخواست‌های دنبال کردن»</string>
     <string name="hide_notification_prompts">پنهان کردن درخواست‌های اعلان</string>
     <string name="block_installed_apps_scan">مسدود کردن بررسی برنامه‌های نصب‌شده</string>
     <string name="block_installed_apps_scan_summary">نمی‌گذارد X برنامه‌های نصب‌شدهٔ شما را برای هدف‌گیری تبلیغات گزارش کند.</string>
@@ -151,8 +188,18 @@
     <string name="hide_media_menu_offline_videos">پنهان کردن گزینه‌های «ویدیوهای آفلاین»</string>
     <string name="hide_media_menu_grok">پنهان کردن گزینه‌های Grok</string>
     <string name="hide_media_menu_grok_summary">«ویرایش تصویر با Grok» و «ساخت ویدیو با Grok».</string>
+    <string name="always_show_video_time">نمایش همیشگی زمان ویدیو</string>
+    <string name="always_show_video_time_summary">زمان باقی‌مانده روی ویدیوهای خط‌های زمانی.</string>
+    <string name="disable_video_feed">غیرفعال کردن فید ویدیو</string>
+    <string name="disable_video_feed_summary">پخش‌کنندهٔ تمام‌صفحه روی ویدیوی بازشده می‌ماند، بدون کشیدن یا رفتن به ویدیوی دیگر.</string>
+    <string name="play_videos_during_calls">پخش ویدیو هنگام تماس</string>
+    <string name="play_videos_during_calls_summary">ویدیوهای صدادار هنگام تماس پخش می‌شوند.</string>
+    <string name="not_interested_button">دکمهٔ «علاقه‌ای ندارم» در ویدیوها</string>
+    <string name="not_interested_button_summary">کنار دکمهٔ گزینه‌های پخش‌کنندهٔ تمام‌صفحه.</string>
     <string name="phone_layout">چیدمان گوشی در صفحه‌های بزرگ</string>
     <string name="phone_layout_summary">نوار پیمایش را در تبلت‌ها و گوشی‌های تاشوی باز در پایین نگه می‌دارد.</string>
+    <string name="filter_for_you_by_topic">فیلتر کردن «برای شما» بر اساس موضوع</string>
+    <string name="filter_for_you_by_topic_summary">منوی «برای شما» موضوع‌های نمایشی را انتخاب می‌کند و جای به‌تعویق انداختن موضوع‌ها را می‌گیرد.</string>
     <string name="glass_navigation_bar">نوار ناوبری شیشه‌ای</string>
     <string name="glass_navigation_bar_summary">نوار ناوبری شیشه‌ای نیمه‌شفاف X را نشان می‌دهد.</string>
     <string name="double_tap_seek">پرش با دو ضربه</string>
@@ -169,9 +216,16 @@
     <string name="topic_snooze_length_month">۳۰ روز</string>
     <string name="topic_snooze_length_year">۱ سال</string>
     <string name="post_translator">مترجم</string>
-    <string name="post_translator_summary">مترجم پست‌ها. «هیچ‌کدام» ترجمهٔ پست‌ها، بیوگرافی‌ها و «یادداشت‌های جامعه» را خاموش می‌کند. Reseam Translate و Google Translate متنی را که ترجمه می‌کنند دریافت می‌کنند.</string>
+    <string name="post_translator_summary">مترجم پست‌ها. «هیچ‌کدام» ترجمهٔ پست‌ها، بیوگرافی‌ها و «یادداشت‌های جامعه» را خاموش می‌کند. سرویسی که انتخاب می‌کنید متنی را که ترجمه می‌کند دریافت می‌کند.</string>
     <string name="post_translator_none">هیچ‌کدام</string>
     <string name="post_translator_grok">Grok (X)</string>
+    <string name="post_translator_ai">هوش مصنوعی با کلید خودتان</string>
+    <string name="ai_translator_model">مدل هوش مصنوعی</string>
+    <string name="ai_translator_model_summary">نام مدل در سرویس هوش مصنوعی. هزینهٔ ترجمه‌ها از کلید شما کم می‌شود.</string>
+    <string name="ai_translator_key">کلید هوش مصنوعی</string>
+    <string name="ai_translator_key_summary">کلید خودتان برای سرویس هوش مصنوعی که فقط به نشانی تنظیم‌شدهٔ شما فرستاده می‌شود. تنظیمات صادرشده آن را در بر دارند.</string>
+    <string name="ai_translator_address">نشانی هوش مصنوعی</string>
+    <string name="ai_translator_address_summary">هر سرویسی که API سازگار با OpenAI دارد.</string>
     <string name="dark_theme">زمینهٔ تیره</string>
     <string name="dark_theme_summary">پس‌زمینه‌ای که X در شب استفاده می‌کند.</string>
     <string name="dark_theme_lights_out">خاموشی (سیاه)</string>
@@ -202,12 +256,18 @@
     <string name="hide_subscriptions_tab_summary">در نمایهٔ سازندگان.</string>
     <string name="hide_extra_follower_tabs">پنهان کردن برگه‌های اضافی دنبال‌کننده‌ها</string>
     <string name="hide_extra_follower_tabs_summary">فقط «دنبال‌شونده‌ها» و «دنبال‌کننده‌ها» می‌مانند.</string>
+    <string name="all_posts_tab">نمای «همه» در نمایه‌ها</string>
+    <string name="all_posts_tab_summary">در یک نمایه روی «پست‌ها» بزنید و «همه» را انتخاب کنید تا پست‌ها، بازنشرها و پاسخ‌ها را با هم ببینید.</string>
+    <string name="show_likes_count">نمایش تعداد پسندهای شما</string>
+    <string name="show_likes_count_summary">کنار «پسندها» در «سابقه».</string>
     <string name="hide_likes_tab">پنهان کردن برگهٔ «پسندها»</string>
     <string name="hide_likes_tab_summary">در نمایهٔ خودتان.</string>
     <string name="hide_grok_stories">پنهان کردن خبرهای Grok</string>
     <string name="hide_grok_stories_summary">«اخبار امروز» و دیگر فهرست‌های خبری را که Grok می‌نویسد پنهان می‌کند. برگه‌های «اخبار»، «ورزش» و «سرگرمی» فقط همین‌ها را نشان می‌دهند.</string>
     <string name="hide_explore_trends">پنهان کردن ترندها در «برای شما»</string>
     <string name="hide_explore_trends_summary">برگهٔ «پرطرفدار» آن‌ها را نگه می‌دارد.</string>
+    <string name="hide_sports_scores">پنهان کردن نتایج ورزشی</string>
+    <string name="hide_sports_scores_summary">ردیف مسابقه‌ها در بالای «کاوش».</string>
     <string name="hide_explore_posts">پنهان کردن «پست‌ها برای شما» در «برای شما»</string>
     <string name="hide_explore_posts_summary">پست‌هایی که X زیر ترندها نشان می‌دهد.</string>
     <string name="hide_trending_tab">پنهان کردن برگهٔ «پرطرفدار»</string>
@@ -226,6 +286,9 @@
     <string name="navigation_tab_messages">پیام‌ها</string>
     <string name="navigation_tab_communities">انجمن‌ها</string>
     <string name="navigation_tab_spaces">Spaces</string>
+    <string name="navigation_tab_bookmarks">نشانک‌ها</string>
+    <string name="navigation_tab_profile">نمایه</string>
+    <string name="navigation_tab_settings">تنظیمات</string>
     <string name="navigation_tab_none">هیچ‌کدام</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">تبلیغات</string>
@@ -268,4 +331,18 @@
     <string name="section_links">پیوندها</string>
     <string name="section_login">اطلاعات ورود</string>
     <string name="section_theme">زمینه</string>
+    <string name="other_drawer_items">موارد دیگر منوی کناری</string>
+    <string name="other_drawer_items_summary">مواردی که بالا کلیدی ندارند، مثل مواردی که X بعداً اضافه می‌کند. یک بار منوی کناری را باز کنید تا اینجا نشان داده شوند.</string>
+    <string name="other_drawer_items_empty">مورد دیگری نیست. مواردی که X بدون کلیدی در بالا اضافه می‌کند، پس از نمایش در منوی کناری اینجا دیده می‌شوند.</string>
+    <string name="hidden_drawer_items">موارد پنهان منوی کناری</string>
+    <string name="seen_drawer_items">موارد دیده‌شدهٔ منوی کناری</string>
+    <string name="deepl_key">کلید DeepL</string>
+    <string name="deepl_key_summary">کلید API شما برای DeepL که فقط به DeepL فرستاده می‌شود. کلیدهای رایگان هم کار می‌کنند. تنظیمات صادرشده آن را دارند.</string>
+    <string name="libre_translate_address">نشانی LibreTranslate</string>
+    <string name="libre_translate_address_summary">یک سرور LibreTranslate، مثلاً سرور خودتان.</string>
+    <string name="libre_translate_key">کلید LibreTranslate</string>
+    <string name="libre_translate_key_summary">فقط اگر سرور آن را بخواهد. تنظیمات صادرشده آن را دارند.</string>
+    <string name="translation_language">ترجمه به</string>
+    <string name="translation_language_summary">کد زبانی مثل bn یا pt-BR. برای زبان X خالی بگذارید.</string>
+    <string name="translation_language_unknown">هیچ زبانی این کد را ندارد.</string>
 </resources>

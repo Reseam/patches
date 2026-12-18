@@ -13,7 +13,7 @@ import app.reseam.patches.x.core.xSettings
 import app.reseam.patches.x.featureswitches.disableFeatureSwitches
 import app.reseam.patches.x.featureswitches.featureSwitchOverrides
 import app.reseam.patches.x.timeline.timelineQueryFilter
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.AdsSettings
 import app.reseam.x.settings.XStrings
 import app.reseam.x.timeline.bindings.TimelineQueryFilter
 
@@ -21,13 +21,13 @@ val hideAds = patch(XPatchStrings.hideAds) {
     description(XPatchStrings.hideAdsDescription)
     compatibleWith(X)
     dependsOn(featureSwitchOverrides, timelineQueryFilter)
-    settings(xSettings, section(XSettingsPages.Ads, XStrings.sectionAds, XSettings.hideAds))
+    settings(xSettings, section(XSettingsPages.Ads, XStrings.sectionAds, AdsSettings.hideAds))
 
     execute {
-        disableFeatureSwitches(XSettings.hideAds, "android_x_lite_ssp_ads_enabled")
+        disableFeatureSwitches(AdsSettings.hideAds, "android_x_lite_ssp_ads_enabled")
 
         appEntry {
-            TimelineQueryFilter.hidePromoted(string(XSettings.hideAds.key), bool(XSettings.hideAds.default))
+            TimelineQueryFilter.hidePromoted(string(AdsSettings.hideAds.key), bool(AdsSettings.hideAds.default))
         }
     }
 }

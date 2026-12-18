@@ -15,7 +15,7 @@ import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
 import app.reseam.x.download.bindings.GalleryDownloads
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.MediaSettings
 import app.reseam.x.settings.XStrings
 
 private const val LIST = "Ljava/util/List;"
@@ -24,7 +24,7 @@ val saveAllMedia = patch(XPatchStrings.saveAllMedia) {
     description(XPatchStrings.saveAllMediaDescription)
     compatibleWith(X)
     dependsOn(saveMedia)
-    settings(xSettings, section(XSettingsPages.Media, XStrings.sectionMedia, XSettings.saveAllMedia))
+    settings(xSettings, section(XSettingsPages.Media, XStrings.sectionMedia, MediaSettings.saveAllMedia))
 
     execute {
         appEntry { GalleryDownloads.init(application) }

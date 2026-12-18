@@ -6,14 +6,14 @@
 package app.reseam.x.explore
 
 import app.reseam.runtime.Export
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.ExploreSettings
 
 private val hideToggles =
     mapOf(
-        "trending" to XSettings.hideTrendingTab,
-        "news" to XSettings.hideNewsTab,
-        "sports" to XSettings.hideSportsTab,
-        "entertainment" to XSettings.hideEntertainmentTab,
+        "trending" to ExploreSettings.hideTrendingTab,
+        "news" to ExploreSettings.hideNewsTab,
+        "sports" to ExploreSettings.hideSportsTab,
+        "entertainment" to ExploreSettings.hideEntertainmentTab,
     )
 
 @Export external fun segmentedTimelineId(tab: Any): String?

@@ -7,10 +7,9 @@ import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.appEntry
 import app.reseam.patch.before
-import app.reseam.patch.enumConstant
+import app.reseam.patch.dex.ref
 import app.reseam.patch.klass
 import app.reseam.patch.method
-import app.reseam.patch.methods
 import app.reseam.patch.patch
 import app.reseam.patch.settings.section
 import app.reseam.patches.x.XPatchStrings
@@ -21,7 +20,7 @@ import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
 import app.reseam.patches.x.featureswitches.disableFeatureSwitches
 import app.reseam.patches.x.featureswitches.featureSwitchOverrides
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.AppearanceSettings
 import app.reseam.x.settings.XStrings
 import app.reseam.x.theme.bindings.XTheme
 
@@ -31,7 +30,7 @@ val themes = patch(XPatchStrings.themes) {
     dependsOn(featureSwitchOverrides)
     settings(
         xSettings,
-        section(XSettingsPages.Appearance, XStrings.sectionTheme, XSettings.darkTheme, XSettings.accentColor, XSettings.customAccentColor, XSettings.twitterBranding),
+        section(XSettingsPages.Appearance, XStrings.sectionTheme, AppearanceSettings.darkTheme, AppearanceSettings.accentColor, AppearanceSettings.customAccentColor, AppearanceSettings.twitterBranding),
     )
 
     val twitterAppIdentity = boolOption(
@@ -44,20 +43,13 @@ val themes = patch(XPatchStrings.themes) {
     execute {
         appEntry { XTheme.init(application) }
         addTwitterBranding(options[twitterAppIdentity])
-        disableFeatureSwitches(XSettings.twitterBranding, "app_launch_animated_launch_screen_enabled")
-        // X keeps the Dim palette but resolves every dark appearance to Lights out.
-        themeResolver.after {
-            whenEqual(result, staticField(lightsOut)) {
-                whenTrue(XTheme.dim()) { returnValue(staticField(dimTheme)) }
-            }
-        }
-        // Newer components have their own light/dark palette.
-        componentColorsInit.all.forEach { init ->
-            init.before {
+        disableFeatureSwitches(AppearanceSettings.twitterBranding, "app_launch_animated_launch_screen_enabled")
+        // X has no Dim palette since 12.52, so its dark one takes Dim's shades as it is made.
+        for (palette in listOf(themeColors, XColors.colors)) {
+            val shades = palette.classDef.instanceFields.filter { it.fieldType == Type.Long }.map { it.ref }
+            palette.method("<init>") { hasParam(Type.Boolean) }.after {
                 whenFalse(paramOfType(Type.Boolean)) {
-                    init.parameterTypes.forEachIndexed { i, type ->
-                        if (type == Type.Long) param(i).assign(XTheme.dimmed(param(i)))
-                    }
+                    for (shade in shades) thisObject.set(shade, XTheme.dimmed(thisObject.field(shade)))
                 }
             }
         }
@@ -69,21 +61,6 @@ val themes = patch(XPatchStrings.themes) {
             whenTrue(XTheme.overridesAccent()) { returnValue(XTheme.accent()) }
         }
     }
-}
-
-private val themeKind = klass("themeKind") { enumConstants("STANDARD", "DIM", "LIGHTS_OUT") }
-private val lightsOut = themeKind.enumConstant("LIGHTS_OUT")
-private val dimTheme = themeKind.enumConstant("DIM")
-
-private val themeResolver = method("themeResolver") {
-    returns(themeKind.descriptor)
-    param(2, Type.Boolean)
-    accesses { owner(themeKind.descriptor); name("LIGHTS_OUT") }
-}
-
-private val componentColorsInit = XColors.colors.methods("componentColorsInit") {
-    name("<init>")
-    hasParam(Type.Boolean)
 }
 
 internal val themeColors = klass("themeColors") { strings("HorizonThemeColors(isLight=") }

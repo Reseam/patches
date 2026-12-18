@@ -10,7 +10,7 @@ import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.TimelineSettings
 import app.reseam.x.settings.XStrings
 import app.reseam.x.timeline.bindings.TimelineQueryFilter
 
@@ -18,11 +18,11 @@ val hideVideosForYou = patch(XPatchStrings.hideVideosForYou) {
     description(XPatchStrings.hideVideosForYouDescription)
     compatibleWith(X)
     dependsOn(timelineQueryFilter)
-    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, XSettings.hideVideosForYou))
+    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, TimelineSettings.hideVideosForYou))
 
     execute {
         appEntry {
-            TimelineQueryFilter.hideVideosForYou(string(XSettings.hideVideosForYou.key), bool(XSettings.hideVideosForYou.default))
+            TimelineQueryFilter.hideVideosForYou(string(TimelineSettings.hideVideosForYou.key), bool(TimelineSettings.hideVideosForYou.default))
         }
     }
 }

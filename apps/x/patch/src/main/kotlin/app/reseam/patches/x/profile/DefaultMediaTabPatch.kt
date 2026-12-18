@@ -14,13 +14,13 @@ import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
 import app.reseam.x.profile.bindings.ProfileMedia
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.ProfileSettings
 import app.reseam.x.settings.XStrings
 
 val defaultMediaTab = patch(XPatchStrings.defaultMediaTab) {
     description(XPatchStrings.defaultMediaTabDescription)
     compatibleWith(X)
-    settings(xSettings, section(XSettingsPages.Profile, XStrings.sectionProfile, XSettings.defaultMediaTab))
+    settings(xSettings, section(XSettingsPages.Profile, XStrings.sectionProfile, ProfileSettings.defaultMediaTab))
 
     execute {
         combinedTimeline.before {

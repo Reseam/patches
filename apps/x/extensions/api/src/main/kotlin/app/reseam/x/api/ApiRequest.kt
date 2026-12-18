@@ -10,6 +10,14 @@ class ApiRequest(val path: String, body: () -> ByteArray?) {
     val json: JSONObject? by lazy { body()?.let { JSONObject(String(it)) } }
 }
 
+/** Reads the JSON X's REST API answers on the endpoints under [path]. Runs on OkHttp's thread. */
+interface ApiObserver {
+    val path: String
+    val isEnabled: Boolean
+
+    fun observe(answer: JSONObject)
+}
+
 /** Answers requests to one endpoint in place of X. */
 interface ApiResponder {
     val path: String

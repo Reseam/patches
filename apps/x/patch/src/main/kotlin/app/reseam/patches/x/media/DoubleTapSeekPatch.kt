@@ -15,19 +15,19 @@ import app.reseam.patch.settings.valueOf
 import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
+import app.reseam.patches.x.core.stringId
 import app.reseam.patches.x.core.xSettings
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.VideoSettings
 import app.reseam.x.settings.XStrings
 
 val doubleTapSeek = patch(XPatchStrings.doubleTapSeek) {
     description(XPatchStrings.doubleTapSeekDescription)
     compatibleWith(X)
-    settings(xSettings, section(XSettingsPages.Media, XStrings.sectionVideo, XSettings.doubleTapSeek))
+    settings(xSettings, section(XSettingsPages.Media, XStrings.sectionVideo, VideoSettings.doubleTapSeek))
 
     execute {
         // The video player's double-tap labels read the seek step, which a static initializer builds from whole seconds.
-        val skipBackLabel = resources.id("string", "immersive_video_skip_back_action_a11y")?.toLong()
-            ?: error("string/immersive_video_skip_back_action_a11y missing")
+        val skipBackLabel = stringId("immersive_video_skip_back_action_a11y")
         val seekStep = method("doubleTapSeekLabels") { literals(skipBackLabel) }
             .point { opcode(Opcode.SGET_WIDE) }
             .field("doubleTapSeekStep")
@@ -37,7 +37,7 @@ val doubleTapSeek = patch(XPatchStrings.doubleTapSeek) {
             .captureArgumentAs("seconds", 0)
             .before {
                 capture("seconds").assign(
-                    callStatic("java.lang.Integer", "parseInt", "(Ljava/lang/String;)I", valueOf(XSettings.doubleTapSeek)),
+                    callStatic("java.lang.Integer", "parseInt", "(Ljava/lang/String;)I", valueOf(VideoSettings.doubleTapSeek)),
                 )
             }
     }

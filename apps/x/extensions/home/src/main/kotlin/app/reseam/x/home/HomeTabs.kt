@@ -6,7 +6,7 @@
 package app.reseam.x.home
 
 import app.reseam.runtime.Export
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.HomeSettings
 
 @Export external fun isForYou(tab: Any): Boolean
 
@@ -15,7 +15,7 @@ import app.reseam.x.settings.XSettings
 /** Home needs one of the two fixed tabs, so hiding For You wins over hiding Following. */
 @Export
 fun visible(tabs: Array<Any>): Array<Any> = when {
-    XSettings.hideForYouTab.value -> tabs.filterNot(::isForYou).toTypedArray()
-    XSettings.hideFollowingTab.value -> tabs.filterNot(::isFollowing).toTypedArray()
+    HomeSettings.hideForYouTab.value -> tabs.filterNot(::isForYou).toTypedArray()
+    HomeSettings.hideFollowingTab.value -> tabs.filterNot(::isFollowing).toTypedArray()
     else -> tabs
 }

@@ -11,6 +11,8 @@
     <string name="hide_following_tab_summary">Главная показывает только «Для вас». Не действует, пока включено «Скрыть вкладку «Для вас»».</string>
     <string name="hide_add_tab">Скрыть вкладку добавления</string>
     <string name="hide_add_tab_summary">Также скрывает кнопку + рядом с вкладками главной.</string>
+    <string name="hide_home_tabs">Скрыть вкладки главной</string>
+    <string name="hide_home_tabs_summary">Скрывает строку с вкладками «Для вас», «Читаемые» и закреплёнными списками. Главная остаётся на вкладке, с которой открывается.</string>
     <string name="hide_promotion_prompts">Скрыть предложения продвижения</string>
     <string name="hide_ads">Скрыть рекламу</string>
     <string name="hide_premium_upsells">Скрыть предложения Premium</string>
@@ -28,6 +30,11 @@
     <string name="save_all_media">Спрашивать, какие медиа сохранять</string>
     <string name="save_all_media_summary">Если в посте несколько фото, GIF или видео, спрашивает, какие сохранить.</string>
     <string name="download_button">Кнопка скачивания на постах</string>
+    <string name="photo_picker">Выбор фото</string>
+    <string name="photo_picker_summary">Где вы выбираете фото и видео для постов и чатов. Галерее X нужен доступ к вашим фото.</string>
+    <string name="photo_picker_x">На усмотрение X</string>
+    <string name="photo_picker_gallery">Галерея X</string>
+    <string name="photo_picker_phone">Выбор фото на телефоне</string>
     <string name="show_sensitive_media">Показывать деликатные медиа</string>
     <string name="show_sensitive_media_summary">Показывает деликатные медиа без размытия и предупреждения.</string>
     <string name="download_post">Скачать</string>
@@ -43,6 +50,8 @@
     <string name="save_media_photo">Фото <xliff:g id="number">%1$d</xliff:g></string>
     <string name="save_media_video">Видео <xliff:g id="number">%1$d</xliff:g></string>
     <string name="save_media_gif">GIF <xliff:g id="number">%1$d</xliff:g></string>
+    <string name="save_media_stitch_across">Склеить слева направо</string>
+    <string name="save_media_stitch_down">Склеить сверху вниз</string>
     <string name="download_started">Скачивание началось</string>
     <string name="login_exported">Данные входа скопированы в буфер обмена</string>
     <string name="login_export_empty">Нет аккаунта для экспорта</string>
@@ -74,8 +83,25 @@
     <string name="hide_videos_for_you">Скрыть «Видео для вас»</string>
     <string name="hide_discover_more">Скрыть «Узнать больше»</string>
     <string name="hide_discover_more_summary">Посты, которые X предлагает под ответами на пост.</string>
+    <string name="hide_replies">Скрыть ответы</string>
+    <string name="hide_replies_summary">В открытых постах нет ответов, только ветка самого автора.</string>
     <string name="hide_sensitive_posts">Скрыть деликатные посты</string>
     <string name="hide_sensitive_posts_summary">Посты, которые X отмечает как деликатные, например контент для взрослых или насилие, в лентах, ответах и поиске.</string>
+    <string name="hide_sensitive_accounts">Скрыть деликатные учётные записи</string>
+    <string name="hide_sensitive_accounts_summary">Их посты и сами учётные записи в поиске и рекомендациях. Учётные записи, которые вы читаете, остаются видны.</string>
+    <string name="hide_ai_media_posts">Скрыть посты с медиа от ИИ</string>
+    <string name="hide_ai_media_posts_summary">Посты с фото или видео с пометкой «Создано с использованием ИИ».</string>
+    <string name="hide_paid_check_mark_posts">Скрыть посты учётных записей Premium</string>
+    <string name="hide_paid_check_mark_posts_summary">На главной, в «Обзоре», поиске и ответах. Те, кого вы читаете, остаются видны.</string>
+    <string name="hide_muted_words">Всегда скрывать игнорируемые слова</string>
+    <string name="hide_muted_words_summary">Скрывает все посты со словами, которые вы игнорируете в X, в том числе в описании фото или в цитируемом посте.</string>
+    <string name="show_account_location">Показывать местоположение учётной записи</string>
+    <string name="show_account_location_summary">Флаг рядом с именем автора: страна, в которой, по данным X, находится учётная запись. Коснитесь, чтобы увидеть название. Флаги загружаются из общего кеша X-Posed, который видит ваш IP-адрес и учётные записи, мимо которых вы прокручиваете. Если учётной записи там нет, коснитесь булавки, чтобы спросить X. Ответ X передаётся в кеш.</string>
+    <string name="account_based_in">Страна или регион: <xliff:g id="place">%1$s</xliff:g></string>
+    <string name="account_based_in_uncertain">Страна или регион: <xliff:g id="place">%1$s</xliff:g>. По данным X, может использоваться VPN.</string>
+    <string name="account_location_ask">Спросить X, где находится эта учётная запись</string>
+    <string name="account_location_unknown">X не сообщает, где находится эта учётная запись.</string>
+    <string name="account_location_unavailable">X не отвечает. Повторите попытку позже.</string>
     <string name="show_withheld_posts">Показывать скрытые по требованию посты</string>
     <string name="show_withheld_posts_summary">Загружает скрытые по требованию посты и профили из FxTwitter, который видит ваш IP-адрес и то, что вы открываете.</string>
     <string name="withheld_repost_refused">X не даёт репостить скрытые по требованию посты. Используйте цитирование.</string>
@@ -101,12 +127,21 @@
     <string name="hide_repost_counts">Скрыть число репостов</string>
     <string name="hide_like_counts">Скрыть число отметок «Нравится»</string>
     <string name="hide_bookmark_counts">Скрыть число закладок</string>
+    <string name="show_opened_post_counts">Показывать числа в открытых постах</string>
+    <string name="show_opened_post_counts_summary">Выбранные числа скрываются только в лентах.</string>
+    <string name="exact_view_counts">Показывать точное число просмотров</string>
+    <string name="exact_view_counts_summary">12 345 вместо 12 тыс.</string>
+    <string name="hide_dislike">Скрыть «Не нравится» в ответах</string>
+    <string name="hide_dislike_summary">Вместо неё ответы показывают просмотры.</string>
     <string name="hide_drawer_premium">Скрыть Premium</string>
+    <string name="hide_drawer_profile">Скрыть «Профиль»</string>
     <string name="hide_drawer_money">Скрыть «Деньги»</string>
+    <string name="hide_drawer_calls">Скрыть «Звонки»</string>
     <string name="hide_drawer_communities">Скрыть «Сообщества»</string>
     <string name="hide_drawer_sports">Скрыть «Спорт»</string>
     <string name="hide_drawer_bookmarks">Скрыть «Закладки»</string>
     <string name="hide_drawer_bookmarks_summary">В некоторых аккаунтах называется «История».</string>
+    <string name="hide_drawer_articles">Скрыть «Статьи»</string>
     <string name="hide_drawer_community_notes">Скрыть «Заметки сообщества»</string>
     <string name="hide_drawer_offline">Скрыть «Офлайн»</string>
     <string name="hide_drawer_offline_summary">Скрывает строку видео, сохранённых офлайн.</string>
@@ -118,6 +153,8 @@
     <string name="hide_drawer_analytics">Скрыть «Аналитику»</string>
     <string name="hide_drawer_help_center">Скрыть «Справочный центр»</string>
     <string name="hide_drawer_feedback">Скрыть «Отзывы и проблемы»</string>
+    <string name="hide_drawer_accounts">Скрыть «Учетные записи»</string>
+    <string name="hide_drawer_follow_requests">Скрыть «Запросы на чтение»</string>
     <string name="hide_notification_prompts">Скрыть предложения включить уведомления</string>
     <string name="block_installed_apps_scan">Блокировать проверку установленных приложений</string>
     <string name="block_installed_apps_scan_summary">Не даёт X сообщать о ваших установленных приложениях для подбора рекламы.</string>
@@ -153,8 +190,18 @@
     <string name="hide_media_menu_offline_videos">Скрыть параметры офлайн-видео</string>
     <string name="hide_media_menu_grok">Скрыть параметры Grok</string>
     <string name="hide_media_menu_grok_summary">«Изменить изображение с Grok» и «Создать видео с Grok».</string>
+    <string name="always_show_video_time">Всегда показывать время видео</string>
+    <string name="always_show_video_time_summary">Оставшееся время на видео в лентах.</string>
+    <string name="disable_video_feed">Отключить ленту видео</string>
+    <string name="disable_video_feed_summary">Полноэкранный плеер остаётся на открытом видео: без пролистывания и перехода к другим.</string>
+    <string name="play_videos_during_calls">Воспроизводить видео во время звонков</string>
+    <string name="play_videos_during_calls_summary">Видео со звуком идут во время звонка.</string>
+    <string name="not_interested_button">Кнопка «Неинтересно» в видео</string>
+    <string name="not_interested_button_summary">Рядом с кнопкой параметров полноэкранного плеера.</string>
     <string name="phone_layout">Телефонный макет на больших экранах</string>
     <string name="phone_layout_summary">Оставляет панель навигации внизу на планшетах и разложенных телефонах.</string>
+    <string name="filter_for_you_by_topic">Фильтровать «Для вас» по темам</string>
+    <string name="filter_for_you_by_topic_summary">В меню «Для вас» выбираются темы для показа. Оно заменяет «Приостановку тем».</string>
     <string name="glass_navigation_bar">Стеклянная панель навигации</string>
     <string name="glass_navigation_bar_summary">Показывает полупрозрачную стеклянную панель навигации X.</string>
     <string name="double_tap_seek">Перемотка двойным касанием</string>
@@ -171,9 +218,16 @@
     <string name="topic_snooze_length_month">30 дней</string>
     <string name="topic_snooze_length_year">1 год</string>
     <string name="post_translator">Переводчик</string>
-    <string name="post_translator_summary">Кто переводит посты. «Никто» отключает переводы постов, описаний профиля и заметок сообщества. Reseam Translate и Google Translate получают текст, который переводят.</string>
+    <string name="post_translator_summary">Кто переводит посты. «Никто» отключает переводы постов, описаний профиля и заметок сообщества. Выбранный сервис получает текст, который переводит.</string>
     <string name="post_translator_none">Никто</string>
     <string name="post_translator_grok">Grok (X)</string>
+    <string name="post_translator_ai">ИИ с вашим ключом</string>
+    <string name="ai_translator_model">Модель ИИ</string>
+    <string name="ai_translator_model_summary">Название модели в ИИ-сервисе. Переводы оплачиваются с вашего ключа.</string>
+    <string name="ai_translator_key">Ключ ИИ</string>
+    <string name="ai_translator_key_summary">Ваш собственный ключ для ИИ-сервиса, отправляется только на указанный вами адрес. Экспортированные настройки содержат его.</string>
+    <string name="ai_translator_address">Адрес ИИ</string>
+    <string name="ai_translator_address_summary">Любой сервис с API, совместимым с OpenAI.</string>
     <string name="dark_theme">Тёмная тема</string>
     <string name="dark_theme_summary">Фон, который X использует ночью.</string>
     <string name="dark_theme_lights_out">Lights out (чёрная)</string>
@@ -204,12 +258,18 @@
     <string name="hide_subscriptions_tab_summary">В профилях авторов.</string>
     <string name="hide_extra_follower_tabs">Скрыть лишние вкладки подписчиков</string>
     <string name="hide_extra_follower_tabs_summary">Оставляет только «Читаемые» и «Читатели».</string>
+    <string name="all_posts_tab">Раздел «Все» в профилях</string>
+    <string name="all_posts_tab_summary">Нажмите «Посты» в профиле и выберите «Все», чтобы видеть посты, репосты и ответы вместе.</string>
+    <string name="show_likes_count">Показывать число ваших отметок «Нравится»</string>
+    <string name="show_likes_count_summary">Рядом с «Нравится» в разделе «История».</string>
     <string name="hide_likes_tab">Скрыть вкладку «Нравится»</string>
     <string name="hide_likes_tab_summary">В вашем профиле.</string>
     <string name="hide_grok_stories">Скрыть истории Grok</string>
     <string name="hide_grok_stories_summary">Скрывает «Новости дня» и другие списки историй, которые пишет Grok. На вкладках «Новости», «Спорт» и «Развлечения» есть только они.</string>
     <string name="hide_explore_trends">Скрыть тренды в «Для вас»</string>
     <string name="hide_explore_trends_summary">На вкладке «Тренды» они остаются.</string>
+    <string name="hide_sports_scores">Скрыть спортивные результаты</string>
+    <string name="hide_sports_scores_summary">Ряд матчей вверху «Обзора».</string>
     <string name="hide_explore_posts">Скрыть «Посты для вас» в «Для вас»</string>
     <string name="hide_explore_posts_summary">Посты, которые X показывает под трендами.</string>
     <string name="hide_trending_tab">Скрыть вкладку «Тренды»</string>
@@ -228,6 +288,9 @@
     <string name="navigation_tab_messages">Сообщения</string>
     <string name="navigation_tab_communities">Сообщества</string>
     <string name="navigation_tab_spaces">Spaces</string>
+    <string name="navigation_tab_bookmarks">Закладки</string>
+    <string name="navigation_tab_profile">Профиль</string>
+    <string name="navigation_tab_settings">Настройки</string>
     <string name="navigation_tab_none">Никто</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">Реклама</string>
@@ -270,4 +333,18 @@
     <string name="section_links">Ссылки</string>
     <string name="section_login">Данные входа</string>
     <string name="section_theme">Тема</string>
+    <string name="other_drawer_items">Другие пункты меню</string>
+    <string name="other_drawer_items_summary">Пункты без переключателя выше, например те, что X добавит позже. Откройте меню один раз, чтобы они появились здесь.</string>
+    <string name="other_drawer_items_empty">Других пунктов нет. Пункты без переключателя выше, которые добавит X, появятся здесь, когда меню их покажет.</string>
+    <string name="hidden_drawer_items">Скрытые пункты меню</string>
+    <string name="seen_drawer_items">Замеченные пункты меню</string>
+    <string name="deepl_key">Ключ DeepL</string>
+    <string name="deepl_key_summary">Ваш ключ API DeepL, отправляется только в DeepL. Бесплатные ключи тоже подходят. Входит в экспорт настроек.</string>
+    <string name="libre_translate_address">Адрес LibreTranslate</string>
+    <string name="libre_translate_address_summary">Сервер LibreTranslate, например ваш собственный.</string>
+    <string name="libre_translate_key">Ключ LibreTranslate</string>
+    <string name="libre_translate_key_summary">Только если сервер его требует. Входит в экспорт настроек.</string>
+    <string name="translation_language">Переводить на</string>
+    <string name="translation_language_summary">Код языка, например bn или pt-BR. Оставьте пустым, чтобы использовать язык X.</string>
+    <string name="translation_language_unknown">Нет языка с таким кодом.</string>
 </resources>

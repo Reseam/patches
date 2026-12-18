@@ -3,6 +3,7 @@
 
 package app.reseam.patches.x.media
 
+import app.reseam.patch.dex.AccessFlags
 import app.reseam.patch.dex.Opcode
 import app.reseam.patch.klass
 import app.reseam.patch.methods
@@ -14,16 +15,16 @@ import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.MediaSettings
 import app.reseam.x.settings.XStrings
 
 val showSensitiveMedia = patch(XPatchStrings.showSensitiveMedia) {
     description(XPatchStrings.showSensitiveMediaDescription)
     compatibleWith(X)
-    settings(xSettings, section(XSettingsPages.Media, XStrings.sectionMedia, XSettings.showSensitiveMedia))
+    settings(xSettings, section(XSettingsPages.Media, XStrings.sectionMedia, MediaSettings.showSensitiveMedia))
 
     execute {
-        gate(XSettings.showSensitiveMedia) {
+        gate(MediaSettings.showSensitiveMedia) {
             val writes = mediaVisibilityWrites.all
             require(writes.isNotEmpty()) { "no ContextualPost constructor stores its media visibility" }
             // A post without media visibility results shows its media as is.
@@ -40,8 +41,8 @@ private val mediaVisibilityResults = klass("mediaVisibilityResults") { strings("
 
 private val mediaVisibilityWrites = contextualPost
     .methods("contextualPostConstructors") {
-        name("<init>")
         hasParam(mediaVisibilityResults.descriptor)
+        flags(AccessFlags.CONSTRUCTOR)
     }
     .points("mediaVisibilityWrites") {
         opcode(Opcode.IPUT_OBJECT)

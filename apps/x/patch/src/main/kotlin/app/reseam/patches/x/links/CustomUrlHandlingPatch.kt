@@ -12,7 +12,7 @@ import app.reseam.patches.x.core.MAIN_ACTIVITY
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.x.links.bindings.UrlHandling
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.LinkSettings
 import app.reseam.x.settings.XStrings
 import app.reseam.patches.x.core.xSettings
 
@@ -22,7 +22,7 @@ private val mirrorHosts = listOf("vxtwitter.com", "fixvx.com", "fxtwitter.com", 
 val customUrlHandling = patch(XPatchStrings.customUrlHandling) {
     description(XPatchStrings.customUrlHandlingDescription)
     compatibleWith(X)
-    settings(xSettings, section(XSettingsPages.Links, XStrings.sectionLinks, XSettings.customUrlHandling))
+    settings(xSettings, section(XSettingsPages.Links, XStrings.sectionLinks, LinkSettings.customUrlHandling))
 
     execute {
         intentHandler.before { UrlHandling.normalizeIntent(param(0)) }

@@ -17,12 +17,14 @@ import okhttp3.Request
 import okhttp3.RequestBody
 import okhttp3.Response
 import okhttp3.ResponseBody.Companion.toResponseBody
+import org.json.JSONObject
 
-private const val API_HOST = "api.x.com"
+internal const val API_HOST = "api.x.com"
 private val JSON = "application/json".toMediaType()
 private val rewriters = CopyOnWriteArrayList<GraphqlRewriter>()
 private val observers = CopyOnWriteArrayList<GraphqlObserver>()
 private val responders = CopyOnWriteArrayList<ApiResponder>()
+private val apiObservers = CopyOnWriteArrayList<ApiObserver>()
 
 fun register(rewriter: GraphqlRewriter) {
     rewriters.addIfAbsent(rewriter)
@@ -34,6 +36,10 @@ fun register(observer: GraphqlObserver) {
 
 fun register(responder: ApiResponder) {
     responders.addIfAbsent(responder)
+}
+
+fun register(observer: ApiObserver) {
+    apiObservers.addIfAbsent(observer)
 }
 
 @Export
@@ -50,7 +56,9 @@ private object XApiInterceptor : Interceptor {
     override fun intercept(chain: Interceptor.Chain): Response {
         val request = chain.request()
         if (request.url.host != API_HOST) return chain.proceed(request)
-        return answer(request) ?: rewrite(request, chain.proceed(request))
+        if (request.url.isGraphql) rememberAccount(chain.call())
+        val response = answer(request) ?: chain.proceed(request)
+        return if (request.url.isGraphql) rewrite(request, response) else watch(request, response)
     }
 
     private fun answer(request: Request): Response? {
@@ -58,7 +66,7 @@ private object XApiInterceptor : Interceptor {
         val enabled = responders.filter { it.isEnabled && it.path == path }
         if (enabled.isEmpty()) return null
         val apiRequest = ApiRequest(path) { request.body?.let(::requestBytes) }
-        val body = enabled.firstNotNullOfOrNull { it.tryRespond(apiRequest) } ?: return null
+        val body = enabled.firstNotNullOfOrNull { it.guarded(path, null) { it.respond(apiRequest) } } ?: return null
         return Response.Builder()
             .request(request)
             .protocol(Protocol.HTTP_1_1)
@@ -71,30 +79,29 @@ private object XApiInterceptor : Interceptor {
     private fun rewrite(request: Request, response: Response): Response {
         val enabled = rewriters.filter { it.isEnabled }
         val watching = observers.filter { it.isEnabled }
-        if (enabled.isEmpty() && watching.isEmpty() || !request.url.isGraphql || !response.isJson) return response
+        if (enabled.isEmpty() && watching.isEmpty() || !response.isJson) return response
         val type = response.body.contentType()
         val url = request.url
         val graphql = GraphqlResponse(url.pathSegments.last(), url.queryParameter("variables"), response.body.string())
-        val changed = enabled.map { rewriter -> rewriter.tryRewrite(graphql) }.any { it }
-        watching.forEach { it.tryObserve(graphql) }
+        val changed = enabled.map { it.guarded(graphql.operation, false) { it.rewrite(graphql) } }.any { it }
+        watching.forEach { it.guarded(graphql.operation, Unit) { it.observe(graphql) } }
         val body = if (changed) graphql.json.toString() else graphql.body
         return response.newBuilder().body(body.toResponseBody(type)).build()
     }
 
-    private fun GraphqlRewriter.tryRewrite(response: GraphqlResponse): Boolean =
-        runCatching { rewrite(response) }
-            .onFailure { Logger.error(it) { "${this::class.simpleName} failed on ${response.operation}" } }
-            .getOrDefault(false)
-
-    private fun GraphqlObserver.tryObserve(response: GraphqlResponse) {
-        runCatching { observe(response) }
-            .onFailure { Logger.error(it) { "${this::class.simpleName} failed on ${response.operation}" } }
+    private fun watch(request: Request, response: Response): Response {
+        val watching = apiObservers.filter { it.isEnabled && request.url.encodedPath.startsWith(it.path) }
+        if (watching.isEmpty() || !response.isJson) return response
+        val type = response.body.contentType()
+        val body = response.body.string()
+        watching.forEach { it.guarded(it.path, Unit) { it.observe(JSONObject(body)) } }
+        return response.newBuilder().body(body.toResponseBody(type)).build()
     }
 
-    private fun ApiResponder.tryRespond(request: ApiRequest): String? =
-        runCatching { respond(request) }
-            .onFailure { Logger.error(it) { "${this::class.simpleName} failed on ${request.path}" } }
-            .getOrNull()
+    private inline fun <T> Any.guarded(on: String, fallback: T, block: () -> T): T =
+        runCatching(block)
+            .onFailure { Logger.error(it) { "${this::class.simpleName} failed on $on" } }
+            .getOrDefault(fallback)
 
     private val HttpUrl.isGraphql: Boolean
         get() = encodedPath.startsWith("/graphql/")

@@ -11,6 +11,8 @@
     <string name="hide_following_tab_summary">Trang chủ chỉ hiển thị Dành cho bạn. Không có tác dụng khi Ẩn tab Dành cho bạn đang bật.</string>
     <string name="hide_add_tab">Ẩn tab Thêm</string>
     <string name="hide_add_tab_summary">Ẩn cả nút + bên cạnh các tab Trang chủ.</string>
+    <string name="hide_home_tabs">Ẩn các thẻ Trang chủ</string>
+    <string name="hide_home_tabs_summary">Ẩn hàng có Dành cho bạn, Đang theo dõi và các danh sách đã ghim. Trang chủ ở lại thẻ mà nó mở ra.</string>
     <string name="hide_promotion_prompts">Ẩn lời nhắc quảng bá</string>
     <string name="hide_ads">Ẩn quảng cáo</string>
     <string name="hide_premium_upsells">Ẩn lời mời nâng cấp Premium</string>
@@ -28,6 +30,11 @@
     <string name="save_all_media">Hỏi nên lưu nội dung nào</string>
     <string name="save_all_media_summary">Khi một bài đăng có nhiều ảnh, GIF hoặc video, hỏi bạn muốn lưu những mục nào.</string>
     <string name="download_button">Nút tải xuống trên bài đăng</string>
+    <string name="photo_picker">Trình chọn ảnh</string>
+    <string name="photo_picker_summary">Nơi bạn chọn ảnh và video cho bài đăng và cuộc trò chuyện. Thư viện của X cần quyền truy cập ảnh của bạn.</string>
+    <string name="photo_picker_x">Để X quyết định</string>
+    <string name="photo_picker_gallery">Thư viện của X</string>
+    <string name="photo_picker_phone">Trình chọn ảnh của điện thoại</string>
     <string name="show_sensitive_media">Hiện nội dung nhạy cảm</string>
     <string name="show_sensitive_media_summary">Hiện nội dung nhạy cảm mà không làm mờ hoặc cảnh báo.</string>
     <string name="download_post">Tải xuống</string>
@@ -40,6 +47,8 @@
     <string name="save_media_photo">Ảnh <xliff:g id="number">%1$d</xliff:g></string>
     <string name="save_media_video">Video <xliff:g id="number">%1$d</xliff:g></string>
     <string name="save_media_gif">GIF <xliff:g id="number">%1$d</xliff:g></string>
+    <string name="save_media_stitch_across">Ghép từ trái sang phải</string>
+    <string name="save_media_stitch_down">Ghép từ trên xuống dưới</string>
     <string name="download_started">Đã bắt đầu tải xuống</string>
     <string name="login_exported">Đã sao chép thông tin đăng nhập vào bộ nhớ đệm</string>
     <string name="login_export_empty">Không có tài khoản để xuất</string>
@@ -71,8 +80,25 @@
     <string name="hide_videos_for_you">Ẩn Video dành cho bạn</string>
     <string name="hide_discover_more">Ẩn Khám phá thêm</string>
     <string name="hide_discover_more_summary">Các bài đăng X gợi ý bên dưới phần trả lời của bài đăng.</string>
+    <string name="hide_replies">Ẩn phần trả lời</string>
+    <string name="hide_replies_summary">Bài đăng bạn mở không hiện phần trả lời, chỉ hiện chuỗi bài của chính tác giả.</string>
     <string name="hide_sensitive_posts">Ẩn bài đăng nhạy cảm</string>
     <string name="hide_sensitive_posts_summary">Các bài đăng X đánh dấu là nhạy cảm, như nội dung người lớn hoặc bạo lực, trong dòng thời gian, phần trả lời và tìm kiếm.</string>
+    <string name="hide_sensitive_accounts">Ẩn tài khoản nhạy cảm</string>
+    <string name="hide_sensitive_accounts_summary">Bài đăng của họ, và chính các tài khoản đó trong tìm kiếm và gợi ý. Tài khoản bạn theo dõi vẫn hiện.</string>
+    <string name="hide_ai_media_posts">Ẩn bài đăng có nội dung AI</string>
+    <string name="hide_ai_media_posts_summary">Bài đăng có ảnh hoặc video gắn nhãn Được tạo bằng AI.</string>
+    <string name="hide_paid_check_mark_posts">Ẩn bài đăng của tài khoản Premium</string>
+    <string name="hide_paid_check_mark_posts_summary">Trong Trang chủ, Khám phá, tìm kiếm và phần trả lời. Tài khoản bạn theo dõi vẫn hiện.</string>
+    <string name="hide_muted_words">Luôn ẩn từ đã tắt tiếng</string>
+    <string name="hide_muted_words_summary">Ẩn mọi bài đăng có từ bạn đã tắt tiếng trong X, kể cả trong mô tả ảnh hoặc bài đăng được trích dẫn.</string>
+    <string name="show_account_location">Hiện vị trí tài khoản</string>
+    <string name="show_account_location_summary">Cờ bên cạnh tên tác giả cho biết quốc gia mà X nói tài khoản đang ở. Chạm vào để xem tên. Cờ được tải từ bộ nhớ đệm cộng đồng của X-Posed, nơi thấy địa chỉ IP của bạn và các tài khoản bạn cuộn qua. Với tài khoản chưa có trong đó, hãy chạm vào ghim để hỏi X. Câu trả lời của X được chia sẻ với bộ nhớ đệm.</string>
+    <string name="account_based_in">Tài khoản ở <xliff:g id="place">%1$s</xliff:g></string>
+    <string name="account_based_in_uncertain">Tài khoản ở <xliff:g id="place">%1$s</xliff:g>. X cho biết tài khoản có thể đang dùng VPN.</string>
+    <string name="account_location_ask">Hỏi X tài khoản này ở đâu</string>
+    <string name="account_location_unknown">X không cho biết tài khoản này ở đâu.</string>
+    <string name="account_location_unavailable">X không phản hồi. Hãy thử lại sau.</string>
     <string name="show_withheld_posts">Hiện bài đăng bị giữ lại</string>
     <string name="show_withheld_posts_summary">Tải bài đăng và hồ sơ bị giữ lại từ FxTwitter, dịch vụ này thấy địa chỉ IP của bạn và những gì bạn mở.</string>
     <string name="withheld_repost_refused">X chặn đăng lại các bài đăng bị giữ lại. Hãy dùng Trích dẫn thay thế.</string>
@@ -98,12 +124,21 @@
     <string name="hide_repost_counts">Ẩn số lượt đăng lại</string>
     <string name="hide_like_counts">Ẩn số lượt thích</string>
     <string name="hide_bookmark_counts">Ẩn số dấu trang</string>
+    <string name="show_opened_post_counts">Hiện số liệu trên bài đăng đã mở</string>
+    <string name="show_opened_post_counts_summary">Chỉ ẩn những số liệu bạn chọn trong dòng thời gian.</string>
+    <string name="exact_view_counts">Hiện số lượt xem chính xác</string>
+    <string name="exact_view_counts_summary">12.345 thay vì 12 N.</string>
+    <string name="hide_dislike">Ẩn Không thích ở trả lời</string>
+    <string name="hide_dislike_summary">Các trả lời hiện lượt xem ở vị trí đó.</string>
     <string name="hide_drawer_premium">Ẩn Premium</string>
+    <string name="hide_drawer_profile">Ẩn Trang cá nhân</string>
     <string name="hide_drawer_money">Ẩn Money</string>
+    <string name="hide_drawer_calls">Ẩn Cuộc gọi</string>
     <string name="hide_drawer_communities">Ẩn Cộng đồng</string>
     <string name="hide_drawer_sports">Ẩn Thể thao</string>
     <string name="hide_drawer_bookmarks">Ẩn Dấu trang</string>
     <string name="hide_drawer_bookmarks_summary">Hiển thị là Lịch sử trên một số tài khoản.</string>
+    <string name="hide_drawer_articles">Ẩn Bài viết</string>
     <string name="hide_drawer_community_notes">Ẩn Ghi chú cộng đồng</string>
     <string name="hide_drawer_offline">Ẩn Ngoại tuyến</string>
     <string name="hide_drawer_offline_summary">Ẩn hàng video đã lưu để xem ngoại tuyến.</string>
@@ -115,6 +150,8 @@
     <string name="hide_drawer_analytics">Ẩn Số liệu phân tích</string>
     <string name="hide_drawer_help_center">Ẩn Trung tâm trợ giúp</string>
     <string name="hide_drawer_feedback">Ẩn Phản hồi và sự cố</string>
+    <string name="hide_drawer_accounts">Ẩn Tài khoản</string>
+    <string name="hide_drawer_follow_requests">Ẩn Yêu cầu của người theo dõi</string>
     <string name="hide_notification_prompts">Ẩn lời nhắc thông báo</string>
     <string name="block_installed_apps_scan">Chặn quét ứng dụng đã cài</string>
     <string name="block_installed_apps_scan_summary">Ngăn X báo cáo các ứng dụng bạn đã cài để nhắm mục tiêu quảng cáo.</string>
@@ -150,8 +187,18 @@
     <string name="hide_media_menu_offline_videos">Ẩn tùy chọn Video ngoại tuyến</string>
     <string name="hide_media_menu_grok">Ẩn tùy chọn Grok</string>
     <string name="hide_media_menu_grok_summary">Chỉnh sửa ảnh bằng Grok và Tạo video bằng Grok.</string>
+    <string name="always_show_video_time">Luôn hiện thời gian video</string>
+    <string name="always_show_video_time_summary">Thời gian còn lại, trên video trong dòng thời gian.</string>
+    <string name="disable_video_feed">Tắt bảng tin video</string>
+    <string name="disable_video_feed_summary">Trình phát toàn màn hình ở lại video bạn đã mở, không vuốt hay chuyển sang video khác.</string>
+    <string name="play_videos_during_calls">Phát video khi đang gọi</string>
+    <string name="play_videos_during_calls_summary">Video có âm thanh vẫn phát trong cuộc gọi.</string>
+    <string name="not_interested_button">Nút Không quan tâm trong video</string>
+    <string name="not_interested_button_summary">Bên cạnh nút tùy chọn của trình phát toàn màn hình.</string>
     <string name="phone_layout">Bố cục điện thoại trên màn hình lớn</string>
     <string name="phone_layout_summary">Giữ thanh điều hướng ở dưới cùng trên máy tính bảng và điện thoại gập khi mở ra.</string>
+    <string name="filter_for_you_by_topic">Lọc Dành cho bạn theo chủ đề</string>
+    <string name="filter_for_you_by_topic_summary">Menu Dành cho bạn chọn các chủ đề sẽ hiện. Menu này thay cho Tạm ẩn chủ đề.</string>
     <string name="glass_navigation_bar">Thanh điều hướng kính</string>
     <string name="glass_navigation_bar_summary">Hiển thị thanh điều hướng kính mờ của X.</string>
     <string name="double_tap_seek">Tua bằng chạm hai lần</string>
@@ -168,9 +215,16 @@
     <string name="topic_snooze_length_month">30 ngày</string>
     <string name="topic_snooze_length_year">1 năm</string>
     <string name="post_translator">Trình dịch</string>
-    <string name="post_translator_summary">Ai dịch bài đăng. Không có sẽ tắt bản dịch của bài đăng, tiểu sử và Ghi chú cộng đồng. Reseam Translate và Google Translate nhận văn bản mà chúng dịch.</string>
+    <string name="post_translator_summary">Ai dịch bài đăng. Không có sẽ tắt bản dịch của bài đăng, tiểu sử và Ghi chú cộng đồng. Dịch vụ bạn chọn nhận văn bản mà nó dịch.</string>
     <string name="post_translator_none">Không có</string>
     <string name="post_translator_grok">Grok (X)</string>
+    <string name="post_translator_ai">AI dùng khóa của riêng bạn</string>
+    <string name="ai_translator_model">Mô hình AI</string>
+    <string name="ai_translator_model_summary">Tên mô hình tại dịch vụ AI. Chi phí dịch được tính vào khóa của bạn.</string>
+    <string name="ai_translator_key">Khóa AI</string>
+    <string name="ai_translator_key_summary">Khóa của riêng bạn cho dịch vụ AI, chỉ được gửi đến địa chỉ bạn đặt. Cài đặt đã xuất có chứa khóa này.</string>
+    <string name="ai_translator_address">Địa chỉ AI</string>
+    <string name="ai_translator_address_summary">Bất kỳ dịch vụ nào có API tương thích với OpenAI.</string>
     <string name="dark_theme">Giao diện tối</string>
     <string name="dark_theme_summary">Nền mà X dùng vào ban đêm.</string>
     <string name="dark_theme_lights_out">Tắt đèn (đen)</string>
@@ -201,12 +255,18 @@
     <string name="hide_subscriptions_tab_summary">Trên hồ sơ nhà sáng tạo.</string>
     <string name="hide_extra_follower_tabs">Ẩn các thẻ người theo dõi phụ</string>
     <string name="hide_extra_follower_tabs_summary">Chỉ giữ Đang theo dõi và Người theo dõi.</string>
+    <string name="all_posts_tab">Chế độ xem Tất cả trên hồ sơ</string>
+    <string name="all_posts_tab_summary">Chạm vào Bài đăng trên hồ sơ rồi chọn Tất cả để xem bài đăng, đăng lại và trả lời cùng một chỗ.</string>
+    <string name="show_likes_count">Hiện số lượt thích của bạn</string>
+    <string name="show_likes_count_summary">Bên cạnh Lượt thích trong Lịch sử.</string>
     <string name="hide_likes_tab">Ẩn tab Lượt thích</string>
     <string name="hide_likes_tab_summary">Trên hồ sơ của chính bạn.</string>
     <string name="hide_grok_stories">Ẩn tin của Grok</string>
     <string name="hide_grok_stories_summary">Ẩn Tin tức hôm nay và các danh sách tin khác do Grok viết. Các tab Tin tức, Thể thao và Giải trí chỉ hiển thị những tin này.</string>
     <string name="hide_explore_trends">Ẩn xu hướng trong Dành cho bạn</string>
     <string name="hide_explore_trends_summary">Tab Xu hướng vẫn giữ chúng.</string>
+    <string name="hide_sports_scores">Ẩn tỷ số thể thao</string>
+    <string name="hide_sports_scores_summary">Hàng trận đấu ở đầu trang Khám phá.</string>
     <string name="hide_explore_posts">Ẩn Bài đăng dành cho bạn trong Dành cho bạn</string>
     <string name="hide_explore_posts_summary">Các bài đăng X hiển thị bên dưới xu hướng.</string>
     <string name="hide_trending_tab">Ẩn tab Xu hướng</string>
@@ -225,6 +285,9 @@
     <string name="navigation_tab_messages">Tin nhắn</string>
     <string name="navigation_tab_communities">Cộng đồng</string>
     <string name="navigation_tab_spaces">Spaces</string>
+    <string name="navigation_tab_bookmarks">Dấu trang</string>
+    <string name="navigation_tab_profile">Hồ sơ</string>
+    <string name="navigation_tab_settings">Cài đặt</string>
     <string name="navigation_tab_none">Không có</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">Quảng cáo</string>
@@ -267,4 +330,18 @@
     <string name="section_links">Đường liên kết</string>
     <string name="section_login">Thông tin đăng nhập</string>
     <string name="section_theme">Giao diện</string>
+    <string name="other_drawer_items">Các mục khác trong menu bên</string>
+    <string name="other_drawer_items_summary">Các mục không có công tắc ở trên, như những mục X thêm sau này. Mở menu bên một lần để chúng hiện ở đây.</string>
+    <string name="other_drawer_items_empty">Không có mục nào khác. Các mục X thêm mà không có công tắc ở trên sẽ hiện ở đây khi menu bên hiển thị chúng.</string>
+    <string name="hidden_drawer_items">Các mục đã ẩn trong menu bên</string>
+    <string name="seen_drawer_items">Các mục đã thấy trong menu bên</string>
+    <string name="deepl_key">Khóa DeepL</string>
+    <string name="deepl_key_summary">Khóa API DeepL của bạn, chỉ gửi tới DeepL. Khóa miễn phí cũng dùng được. Cài đặt đã xuất có chứa khóa này.</string>
+    <string name="libre_translate_address">Địa chỉ LibreTranslate</string>
+    <string name="libre_translate_address_summary">Một máy chủ LibreTranslate, chẳng hạn của chính bạn.</string>
+    <string name="libre_translate_key">Khóa LibreTranslate</string>
+    <string name="libre_translate_key_summary">Chỉ khi máy chủ yêu cầu. Cài đặt đã xuất có chứa khóa này.</string>
+    <string name="translation_language">Dịch sang</string>
+    <string name="translation_language_summary">Mã ngôn ngữ như bn hoặc pt-BR. Để trống để dùng ngôn ngữ của X.</string>
+    <string name="translation_language_unknown">Không có ngôn ngữ nào có mã này.</string>
 </resources>

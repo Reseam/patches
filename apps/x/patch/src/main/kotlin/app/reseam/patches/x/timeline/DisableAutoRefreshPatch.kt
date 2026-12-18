@@ -19,7 +19,7 @@ import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
 import app.reseam.patches.x.featureswitches.featureSwitchOverrides
 import app.reseam.patches.x.featureswitches.forceFeatureSwitches
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.TimelineSettings
 import app.reseam.x.settings.XStrings
 
 private val HOME_TIMELINES = listOf("FOR_YOU", "FOLLOWING", "RANKED_FOLLOWING", "HOME_SUBSCRIBED")
@@ -28,18 +28,19 @@ val disableAutoRefresh = patch(XPatchStrings.disableAutoRefresh) {
     description(XPatchStrings.disableAutoRefreshDescription)
     compatibleWith(X)
     dependsOn(featureSwitchOverrides)
-    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, XSettings.disableAutoRefresh))
+    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, TimelineSettings.disableAutoRefresh))
 
     execute {
         forceFeatureSwitches(
-            XSettings.disableAutoRefresh,
+            TimelineSettings.disableAutoRefresh,
             "timeline_auto_refresh_on_foreground_timeout_millis" to Int.MAX_VALUE.toString(),
         )
 
         // After a cold start the policy refreshes on first resume regardless of the timeout. Skip it only when
         // posts are already shown: for an empty timeline it is the only load.
-        gate(XSettings.disableAutoRefresh) {
-            resumeRefresh.point { checkCast(timeline.descriptor) }.captureAs("timeline")
+        gate(TimelineSettings.disableAutoRefresh) {
+            resumeRefresh.point { calls(shouldRefresh) }
+                .previous { field { type(timeline.descriptor) } }.captureAs("timeline")
                 .next { calls(shouldRefresh) }
                 .next { resultOf(Type.Boolean) }.captureAs("refresh")
                 .after {

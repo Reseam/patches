@@ -11,6 +11,8 @@
     <string name="hide_following_tab_summary">Головна показує лише «Для вас». Не діє, поки ввімкнено «Приховати вкладку «Для вас»».</string>
     <string name="hide_add_tab">Приховати вкладку «Додати»</string>
     <string name="hide_add_tab_summary">Також приховує кнопку + поруч із вкладками головної.</string>
+    <string name="hide_home_tabs">Сховати вкладки головної</string>
+    <string name="hide_home_tabs_summary">Ховає рядок із вкладками «Для вас», «Відстежувані» та закріпленими списками. Головна лишається на вкладці, з якою відкривається.</string>
     <string name="hide_promotion_prompts">Приховати запити просування</string>
     <string name="hide_ads">Приховати рекламу</string>
     <string name="hide_premium_upsells">Приховати пропозиції Premium</string>
@@ -28,6 +30,11 @@
     <string name="save_all_media">Питати, які медіа зберегти</string>
     <string name="save_all_media_summary">Коли допис має кілька фото, GIF або відео, запитує, які зберегти.</string>
     <string name="download_button">Кнопка завантаження на дописах</string>
+    <string name="photo_picker">Вибір фото</string>
+    <string name="photo_picker_summary">Де ви вибираєте фото й відео для дописів і чатів. Галереї X потрібен доступ до ваших фото.</string>
+    <string name="photo_picker_x">На розсуд X</string>
+    <string name="photo_picker_gallery">Галерея X</string>
+    <string name="photo_picker_phone">Вибір фото на телефоні</string>
     <string name="show_sensitive_media">Показувати делікатні медіа</string>
     <string name="show_sensitive_media_summary">Показує делікатні медіа без розмиття й попередження.</string>
     <string name="download_post">Завантажити</string>
@@ -43,6 +50,8 @@
     <string name="save_media_photo">Фото <xliff:g id="number">%1$d</xliff:g></string>
     <string name="save_media_video">Відео <xliff:g id="number">%1$d</xliff:g></string>
     <string name="save_media_gif">GIF <xliff:g id="number">%1$d</xliff:g></string>
+    <string name="save_media_stitch_across">Склеїти зліва направо</string>
+    <string name="save_media_stitch_down">Склеїти згори донизу</string>
     <string name="download_started">Завантаження почалося</string>
     <string name="login_exported">Дані входу скопійовано в буфер обміну</string>
     <string name="login_export_empty">Немає облікового запису для експорту</string>
@@ -74,8 +83,25 @@
     <string name="hide_videos_for_you">Приховати «Відео для вас»</string>
     <string name="hide_discover_more">Приховати «Відкрийте більше»</string>
     <string name="hide_discover_more_summary">Дописи, які X пропонує під відповідями на допис.</string>
+    <string name="hide_replies">Приховати відповіді</string>
+    <string name="hide_replies_summary">У відкритих дописах немає відповідей, лише гілка самого автора.</string>
     <string name="hide_sensitive_posts">Приховати чутливі дописи</string>
     <string name="hide_sensitive_posts_summary">Дописи, які X позначає як чутливі, наприклад вміст для дорослих або насильство, у стрічках, відповідях і пошуку.</string>
+    <string name="hide_sensitive_accounts">Приховати чутливі профілі</string>
+    <string name="hide_sensitive_accounts_summary">Їхні дописи й самі профілі в пошуку та рекомендаціях. Профілі, які ви відстежуєте, лишаються видимими.</string>
+    <string name="hide_ai_media_posts">Приховати дописи з медіа від ШІ</string>
+    <string name="hide_ai_media_posts_summary">Дописи з фото або відео з позначкою «Створено за допомогою штучного інтелекту».</string>
+    <string name="hide_paid_check_mark_posts">Приховати дописи профілів Premium</string>
+    <string name="hide_paid_check_mark_posts_summary">На головній, в «Огляді», пошуку й відповідях. Ті, за ким ви стежите, залишаються видимими.</string>
+    <string name="hide_muted_words">Завжди приховувати ігноровані слова</string>
+    <string name="hide_muted_words_summary">Приховує всі дописи зі словами, які ви ігноруєте в X, зокрема в описі фото або в цитованому дописі.</string>
+    <string name="show_account_location">Показувати розташування профілю</string>
+    <string name="show_account_location_summary">Прапор біля імені автора: країна, у якій, за даними X, розташований профіль. Торкніться, щоб побачити назву. Прапори завантажуються зі спільного кешу X-Posed, який бачить вашу IP-адресу й профілі, повз які ви гортаєте. Якщо профілю там немає, торкніться шпильки, щоб запитати X. Відповідь X передається в кеш.</string>
+    <string name="account_based_in">Країна чи регіон: <xliff:g id="place">%1$s</xliff:g></string>
+    <string name="account_based_in_uncertain">Країна чи регіон: <xliff:g id="place">%1$s</xliff:g>. За даними X, може використовуватися VPN.</string>
+    <string name="account_location_ask">Запитати X, де розташований цей профіль</string>
+    <string name="account_location_unknown">X не повідомляє, де розташований цей профіль.</string>
+    <string name="account_location_unavailable">X не відповідає. Спробуйте пізніше.</string>
     <string name="show_withheld_posts">Показувати приховані дописи</string>
     <string name="show_withheld_posts_summary">Завантажує приховані дописи й профілі з FxTwitter, який бачить вашу IP-адресу й те, що ви відкриваєте.</string>
     <string name="withheld_repost_refused">X блокує репости прихованих дописів. Скористайтеся цитуванням.</string>
@@ -101,12 +127,21 @@
     <string name="hide_repost_counts">Приховати кількість репостів</string>
     <string name="hide_like_counts">Приховати кількість вподобань</string>
     <string name="hide_bookmark_counts">Приховати кількість закладок</string>
+    <string name="show_opened_post_counts">Показувати числа у відкритих дописах</string>
+    <string name="show_opened_post_counts_summary">Вибрані числа приховуються лише у стрічках.</string>
+    <string name="exact_view_counts">Показувати точну кількість переглядів</string>
+    <string name="exact_view_counts_summary">12 345 замість 12 тис.</string>
+    <string name="hide_dislike">Приховати «Не подобається» у відповідях</string>
+    <string name="hide_dislike_summary">Замість неї відповіді показують перегляди.</string>
     <string name="hide_drawer_premium">Приховати Premium</string>
+    <string name="hide_drawer_profile">Приховати «Профіль»</string>
     <string name="hide_drawer_money">Приховати Money</string>
+    <string name="hide_drawer_calls">Приховати «Дзвінки»</string>
     <string name="hide_drawer_communities">Приховати «Спільноти»</string>
     <string name="hide_drawer_sports">Приховати «Спорт»</string>
     <string name="hide_drawer_bookmarks">Приховати «Закладки»</string>
     <string name="hide_drawer_bookmarks_summary">На деяких облікових записах показується як «Історія».</string>
+    <string name="hide_drawer_articles">Приховати «Статті»</string>
     <string name="hide_drawer_community_notes">Приховати «Нотатки спільноти»</string>
     <string name="hide_drawer_offline">Приховати «Офлайн»</string>
     <string name="hide_drawer_offline_summary">Приховує рядок відео, збережених для перегляду офлайн.</string>
@@ -118,6 +153,8 @@
     <string name="hide_drawer_analytics">Приховати «Аналітику»</string>
     <string name="hide_drawer_help_center">Приховати «Довідковий центр»</string>
     <string name="hide_drawer_feedback">Приховати «Відгуки й проблеми»</string>
+    <string name="hide_drawer_accounts">Приховати «Профілі»</string>
+    <string name="hide_drawer_follow_requests">Приховати «Запити читачів»</string>
     <string name="hide_notification_prompts">Приховати запити сповіщень</string>
     <string name="block_installed_apps_scan">Блокувати сканування встановлених застосунків</string>
     <string name="block_installed_apps_scan_summary">X більше не повідомляє про ваші встановлені застосунки для таргетування реклами.</string>
@@ -153,8 +190,18 @@
     <string name="hide_media_menu_offline_videos">Приховати параметри офлайн-відео</string>
     <string name="hide_media_menu_grok">Приховати параметри Grok</string>
     <string name="hide_media_menu_grok_summary">«Змінити зображення з Grok» і «Створити відео з Grok».</string>
+    <string name="always_show_video_time">Завжди показувати час відео</string>
+    <string name="always_show_video_time_summary">Час, що залишився, на відео у стрічках.</string>
+    <string name="disable_video_feed">Вимкнути стрічку відео</string>
+    <string name="disable_video_feed_summary">Повноекранний програвач залишається на відкритому відео: без гортання й переходу до інших.</string>
+    <string name="play_videos_during_calls">Відтворювати відео під час дзвінків</string>
+    <string name="play_videos_during_calls_summary">Відео зі звуком відтворюються під час дзвінка.</string>
+    <string name="not_interested_button">Кнопка «Не цікавить» у відео</string>
+    <string name="not_interested_button_summary">Біля кнопки параметрів повноекранного програвача.</string>
     <string name="phone_layout">Макет телефона на великих екранах</string>
     <string name="phone_layout_summary">Залишає панель навігації внизу на планшетах і розкладених телефонах.</string>
+    <string name="filter_for_you_by_topic">Фільтрувати «Для вас» за темами</string>
+    <string name="filter_for_you_by_topic_summary">У меню «Для вас» вибираються теми для показу. Воно замінює «Призупинити теми».</string>
     <string name="glass_navigation_bar">Скляна панель навігації</string>
     <string name="glass_navigation_bar_summary">Показує напівпрозору скляну панель навігації X.</string>
     <string name="double_tap_seek">Перемотування подвійним дотиком</string>
@@ -171,9 +218,16 @@
     <string name="topic_snooze_length_month">30 днів</string>
     <string name="topic_snooze_length_year">1 рік</string>
     <string name="post_translator">Перекладач</string>
-    <string name="post_translator_summary">Хто перекладає дописи. «Немає» вимикає переклади дописів, біографій і нотаток спільноти. Reseam Translate і Google Translate отримують текст, який перекладають.</string>
+    <string name="post_translator_summary">Хто перекладає дописи. «Немає» вимикає переклади дописів, біографій і нотаток спільноти. Вибраний сервіс отримує текст, який перекладає.</string>
     <string name="post_translator_none">Немає</string>
     <string name="post_translator_grok">Grok (X)</string>
+    <string name="post_translator_ai">ШІ з вашим ключем</string>
+    <string name="ai_translator_model">Модель ШІ</string>
+    <string name="ai_translator_model_summary">Назва моделі в ШІ-сервісі. Переклади оплачуються з вашого ключа.</string>
+    <string name="ai_translator_key">Ключ ШІ</string>
+    <string name="ai_translator_key_summary">Ваш власний ключ для ШІ-сервісу, надсилається лише на вказану вами адресу. Експортовані налаштування містять його.</string>
+    <string name="ai_translator_address">Адреса ШІ</string>
+    <string name="ai_translator_address_summary">Будь-який сервіс з API, сумісним з OpenAI.</string>
     <string name="dark_theme">Темна тема</string>
     <string name="dark_theme_summary">Фон, який X використовує вночі.</string>
     <string name="dark_theme_lights_out">Вимкнене світло (чорний)</string>
@@ -204,12 +258,18 @@
     <string name="hide_subscriptions_tab_summary">У профілях авторів.</string>
     <string name="hide_extra_follower_tabs">Сховати додаткові вкладки читачів</string>
     <string name="hide_extra_follower_tabs_summary">Залишає лише «Читає» і «Читачі».</string>
+    <string name="all_posts_tab">Розділ «Усі» у профілях</string>
+    <string name="all_posts_tab_summary">Натисніть «Пости» у профілі й виберіть «Усі», щоб бачити дописи, репости й відповіді разом.</string>
+    <string name="show_likes_count">Показувати кількість ваших уподобань</string>
+    <string name="show_likes_count_summary">Біля «Уподобання» в розділі «Історія».</string>
     <string name="hide_likes_tab">Приховати вкладку «Вподобання»</string>
     <string name="hide_likes_tab_summary">У вашому власному профілі.</string>
     <string name="hide_grok_stories">Приховати історії Grok</string>
     <string name="hide_grok_stories_summary">Приховує «Новини дня» та інші добірки історій, які пише Grok. Вкладки «Новини», «Спорт» і «Розваги» показують лише їх.</string>
     <string name="hide_explore_trends">Приховати тренди в «Для вас»</string>
     <string name="hide_explore_trends_summary">Вкладка «Тренди» їх зберігає.</string>
+    <string name="hide_sports_scores">Приховати спортивні рахунки</string>
+    <string name="hide_sports_scores_summary">Ряд матчів угорі «Огляду».</string>
     <string name="hide_explore_posts">Приховати «Дописи для вас» у «Для вас»</string>
     <string name="hide_explore_posts_summary">Дописи, які X показує під трендами.</string>
     <string name="hide_trending_tab">Приховати вкладку «Тренди»</string>
@@ -228,6 +288,9 @@
     <string name="navigation_tab_messages">Повідомлення</string>
     <string name="navigation_tab_communities">Спільноти</string>
     <string name="navigation_tab_spaces">Spaces</string>
+    <string name="navigation_tab_bookmarks">Закладки</string>
+    <string name="navigation_tab_profile">Профіль</string>
+    <string name="navigation_tab_settings">Налаштування</string>
     <string name="navigation_tab_none">Немає</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">Реклама</string>
@@ -270,4 +333,18 @@
     <string name="section_links">Посилання</string>
     <string name="section_login">Дані входу</string>
     <string name="section_theme">Тема</string>
+    <string name="other_drawer_items">Інші пункти меню</string>
+    <string name="other_drawer_items_summary">Пункти без перемикача вище, наприклад ті, що X додасть пізніше. Відкрийте меню один раз, щоб вони з’явилися тут.</string>
+    <string name="other_drawer_items_empty">Інших пунктів немає. Пункти без перемикача вище, які додасть X, з’являться тут, коли меню їх покаже.</string>
+    <string name="hidden_drawer_items">Приховані пункти меню</string>
+    <string name="seen_drawer_items">Помічені пункти меню</string>
+    <string name="deepl_key">Ключ DeepL</string>
+    <string name="deepl_key_summary">Ваш ключ API DeepL, надсилається лише до DeepL. Безкоштовні ключі теж підходять. Входить в експорт налаштувань.</string>
+    <string name="libre_translate_address">Адреса LibreTranslate</string>
+    <string name="libre_translate_address_summary">Сервер LibreTranslate, наприклад ваш власний.</string>
+    <string name="libre_translate_key">Ключ LibreTranslate</string>
+    <string name="libre_translate_key_summary">Лише якщо сервер його вимагає. Входить в експорт налаштувань.</string>
+    <string name="translation_language">Перекладати на</string>
+    <string name="translation_language_summary">Код мови, наприклад bn або pt-BR. Залиште порожнім, щоб використовувати мову X.</string>
+    <string name="translation_language_unknown">Немає мови з таким кодом.</string>
 </resources>

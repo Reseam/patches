@@ -18,7 +18,7 @@ import app.reseam.bundle.Logger
 import app.reseam.bundle.ReseamPatches
 import app.reseam.bundle.showToast
 import app.reseam.runtime.Export
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.AdvancedSettings
 import app.reseam.x.settings.XStrings
 import org.json.JSONObject
 
@@ -52,7 +52,7 @@ fun copyLogin(context: Context) {
 @Export
 fun offerImport(activity: Activity?) {
     activity ?: return
-    if (!XSettings.showImportOnLaunch.value) return
+    if (!AdvancedSettings.showImportOnLaunch.value) return
     if (AccountManager.get(activity).getAccountsByType(activity.accountType()).isNotEmpty()) return
     val ui = ReseamPatches.bundle().ui(activity)
     val login = ui.textField(XStrings.loginImportField)

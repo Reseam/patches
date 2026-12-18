@@ -30,6 +30,8 @@ internal fun mediaKey(url: String): String {
     return if (uri.host == "pbs.twimg.com") standardPhotoUrl(url) else uri.pathSegments.take(2).joinToString("/")
 }
 
+internal fun isGifLink(url: String): Boolean = Uri.parse(url).pathSegments.firstOrNull() == "tweet_video"
+
 /** X's id for the media: a photo's file name, or a video's id. */
 internal fun mediaId(url: String): String {
     val uri = Uri.parse(url)

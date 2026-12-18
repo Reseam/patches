@@ -10,7 +10,7 @@ import app.reseam.bundle.ReseamPatches
 import app.reseam.bundle.resumedActivity
 import app.reseam.bundle.trackResumedActivity
 import app.reseam.runtime.Export
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.MediaSettings
 import app.reseam.x.settings.XStrings
 
 /** X's own save for one gallery item, so each item keeps its photo, GIF or video handling. */
@@ -26,7 +26,7 @@ fun init(app: Application) {
 /** Returns true when it took over the save. */
 @Export
 fun offerSaveAll(gallery: Any, item: Any, media: List<*>?): Boolean {
-    if (saving || !XSettings.saveAllMedia.value) return false
+    if (saving || !MediaSettings.saveAllMedia.value) return false
     val items = media?.filterNotNull()?.takeIf { it.size > 1 } ?: return false
     val activity = resumedActivity() ?: return false
     ReseamPatches.bundle().ui(activity).dialog()

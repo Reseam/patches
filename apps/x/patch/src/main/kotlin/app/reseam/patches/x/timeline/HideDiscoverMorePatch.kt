@@ -10,7 +10,7 @@ import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.TimelineSettings
 import app.reseam.x.settings.XStrings
 import app.reseam.x.timeline.bindings.TimelineQueryFilter
 
@@ -18,11 +18,11 @@ val hideDiscoverMore = patch(XPatchStrings.hideDiscoverMore) {
     description(XPatchStrings.hideDiscoverMoreDescription)
     compatibleWith(X)
     dependsOn(timelineQueryFilter)
-    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, XSettings.hideDiscoverMore))
+    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, TimelineSettings.hideDiscoverMore))
 
     execute {
         appEntry {
-            TimelineQueryFilter.hideDiscoverMore(string(XSettings.hideDiscoverMore.key), bool(XSettings.hideDiscoverMore.default))
+            TimelineQueryFilter.hideDiscoverMore(string(TimelineSettings.hideDiscoverMore.key), bool(TimelineSettings.hideDiscoverMore.default))
         }
     }
 }

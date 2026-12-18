@@ -3,9 +3,6 @@
 
 package app.reseam.patches.x.media
 
-import app.reseam.patch.CodeScope
-import app.reseam.patch.MethodTarget
-import app.reseam.patch.PointTarget
 import app.reseam.patch.Type
 import app.reseam.patch.appEntry
 import app.reseam.patch.before
@@ -18,30 +15,31 @@ import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.COMPOSER
 import app.reseam.patches.x.core.FUNCTION0
 import app.reseam.patches.x.core.MODIFIER
+import app.reseam.patches.x.core.PADDING_MASK_VERTICAL
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
+import app.reseam.patches.x.core.captureArguments
+import app.reseam.patches.x.core.capturedArguments
+import app.reseam.patches.x.core.drawableId
 import app.reseam.patches.x.core.postHeader
 import app.reseam.patches.x.core.postOptionsState
-import app.reseam.patches.x.core.xIcon
 import app.reseam.patches.x.core.unitInstance
+import app.reseam.patches.x.core.with
+import app.reseam.patches.x.core.xIcon
 import app.reseam.patches.x.core.xSettings
+import app.reseam.x.compose.bindings.DownloadClick
 import app.reseam.x.download.bindings.DownloadButton
-import app.reseam.x.postheader.bindings.DownloadClick
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.MediaSettings
 import app.reseam.x.settings.XStrings
-
-
-// Compose's defaults mask for padding(start, top, end, bottom): top and bottom left at 0.
-private const val PADDING_TOP_BOTTOM_DEFAULT = 0b1010
 
 val downloadButton = patch(XPatchStrings.downloadButton) {
     description(XPatchStrings.downloadButtonDescription)
     compatibleWith(X)
     dependsOn(saveMedia, shownPosts)
-    settings(xSettings, section(XSettingsPages.Media, XStrings.sectionMedia, XSettings.downloadButton, XSettings.saveAllMedia))
+    settings(xSettings, section(XSettingsPages.Media, XStrings.sectionMedia, MediaSettings.downloadButton, MediaSettings.saveAllMedia))
 
     execute {
-        val downloadIcon = resources.id("drawable", "ic_vector_arrow_inbox")?.toInt() ?: error("drawable/ic_vector_arrow_inbox missing")
+        val downloadIcon = drawableId("ic_vector_arrow_inbox")
         val (optionsButton, postHeaders) = postHeader()
         val clickable = optionsButton.point { invokeStatic { hasParam(FUNCTION0); returns(MODIFIER) } }.callee("clickable")
         val drawIcon = optionsButton.point { invokeStatic { hasParam(xIcon.descriptor); hasParam(COMPOSER) } }.callee("drawIcon")
@@ -65,7 +63,7 @@ val downloadButton = patch(XPatchStrings.downloadButton) {
             whenNotNull(local(downloadMedia)) {
                 // Spacing outside the clickable keeps the gaps to its neighbours untappable.
                 val spacing = DownloadButton.iconSpacing()
-                val spaced = call(padding, capture("base"), spacing, spacing, spacing, spacing, int(PADDING_TOP_BOTTOM_DEFAULT))
+                val spaced = call(padding, capture("base"), spacing, spacing, spacing, spacing, int(PADDING_MASK_VERTICAL))
                 local(downloadModifier).assign(call(size, spaced, DownloadButton.iconSize()))
             }
         }
@@ -73,23 +71,23 @@ val downloadButton = patch(XPatchStrings.downloadButton) {
         optionsButton.point { invokeStatic { params(Type.Float, Type.Long); returns(Type.Long) } }
             .captureArgumentAs("color", 1)
             .before { local(downloadTint).assign(capture("color")) }
-        optionsButton.point { calls(clickable) }.capturingArguments(clickable).before {
+        optionsButton.point { calls(clickable) }.captureArguments(clickable).before {
             whenNotNull(local(downloadMedia)) {
                 val click = newInstance(DownloadClick.descriptor, "(${Type.Object})V", local(downloadMedia))
-                val args = arguments(clickable)
-                    .withType(clickable, FUNCTION0, click)
-                    .withType(clickable, MODIFIER, local(downloadModifier))
+                val args = capturedArguments(clickable)
+                    .with(clickable, FUNCTION0, click)
+                    .with(clickable, MODIFIER, local(downloadModifier))
                 local(downloadModifier).assign(call(clickable, *args.toTypedArray()))
             }
         }
-        optionsButton.point { calls(drawIcon) }.capturingArguments(drawIcon).before {
+        optionsButton.point { calls(drawIcon) }.captureArguments(drawIcon).before {
             whenNotNull(local(downloadModifier)) {
                 val types = drawIcon.parameterTypes
-                val args = arguments(drawIcon)
-                    .withType(drawIcon, xIcon.descriptor, newInstance(xIcon.descriptor, "(IZ)V", int(downloadIcon), bool(false)))
-                    .withType(drawIcon, Type.String, DownloadButton.downloadLabel())
-                    .withType(drawIcon, MODIFIER, local(downloadModifier))
-                    .withType(drawIcon, Type.Long, local(downloadTint))
+                val args = capturedArguments(drawIcon)
+                    .with(drawIcon, xIcon.descriptor, newInstance(xIcon.descriptor, "(IZ)V", int(downloadIcon), bool(false)))
+                    .with(drawIcon, Type.String, DownloadButton.downloadLabel())
+                    .with(drawIcon, MODIFIER, local(downloadModifier))
+                    .with(drawIcon, Type.Long, local(downloadTint))
                     .toMutableList()
                 // The changed flags follow the composer; none of the menu icon's stability carries over.
                 args[types.indexOf(COMPOSER) + 1] = int(0)
@@ -98,11 +96,3 @@ val downloadButton = patch(XPatchStrings.downloadButton) {
         }
     }
 }
-
-private fun PointTarget.capturingArguments(callee: MethodTarget) =
-    callee.parameterTypes.indices.fold(this) { point, i -> point.captureArgumentAs("$i", i) }
-
-private fun CodeScope.arguments(callee: MethodTarget) = callee.parameterTypes.indices.map { capture("$it") }
-
-private fun <T> List<T>.withType(callee: MethodTarget, type: String, value: T) =
-    mapIndexed { i, arg -> if (callee.parameterTypes[i] == type) value else arg }

@@ -8,6 +8,7 @@ import app.reseam.translate.TranslationKey
 import app.reseam.translate.engineLanguage
 import app.reseam.x.api.GraphqlResponse
 import app.reseam.x.api.GraphqlRewriter
+import app.reseam.x.api.TIMELINE_WAIT_MS
 import java.util.Locale
 
 /** Fills each post in another language with a translation, the way X fills in Grok's as you scroll. */
@@ -19,8 +20,9 @@ internal object PostTranslator : GraphqlRewriter {
         get() = Translator.selected.service != null
 
     override fun rewrite(response: GraphqlResponse): Boolean {
-        val service = Translator.selected.service ?: return false
-        val target = engineLanguage(Locale.getDefault())
+        val translator = Translator.selected
+        val service = translator.service?.invoke() ?: return false
+        val target = targetLanguage(Locale.getDefault())
         val tags = POST_LANGUAGE.findAll(response.body).map { it.groupValues[1] }
         if (tags.none { engineLanguage(Locale.forLanguageTag(it)) != target }) return false
         val languages = service.languages() ?: return false
@@ -30,7 +32,7 @@ internal object PostTranslator : GraphqlRewriter {
             .onEach { SeenPosts.remember(it.id, it.content) }
             .toList()
         val keys = posts.associateWith { TranslationKey(it.content.language, target, it.content.text) }
-        val found = Translations.get(service, keys.values.toSet())
+        val found = Translations.get(translator, keys.values.toSet(), TIMELINE_WAIT_MS)
         val translated = keys.mapNotNull { (post, key) -> found[key]?.let { post to it } }
         translated.forEach { (post, text) ->
             post.tweet.put(TRANSLATION_FIELD, TranslationShapes.automatic(text, post.content.entities))

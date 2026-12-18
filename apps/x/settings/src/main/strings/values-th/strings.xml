@@ -11,6 +11,8 @@
     <string name="hide_following_tab_summary">หน้าแรกจะแสดงเฉพาะสำหรับคุณ ไม่มีผลขณะที่เปิดซ่อนแท็บสำหรับคุณอยู่</string>
     <string name="hide_add_tab">ซ่อนแท็บเพิ่ม</string>
     <string name="hide_add_tab_summary">ซ่อนปุ่ม + ข้างแท็บหน้าแรกด้วย</string>
+    <string name="hide_home_tabs">ซ่อนแท็บหน้าแรก</string>
+    <string name="hide_home_tabs_summary">ซ่อนแถวที่มีสำหรับคุณ กำลังติดตาม และรายการที่ปักหมุด หน้าแรกจะอยู่ที่แท็บที่เปิดขึ้นมา</string>
     <string name="hide_promotion_prompts">ซ่อนข้อความชวนโปรโมต</string>
     <string name="hide_ads">ซ่อนโฆษณา</string>
     <string name="hide_premium_upsells">ซ่อนการชวนอัปเกรด Premium</string>
@@ -28,6 +30,11 @@
     <string name="save_all_media">ถามว่าจะบันทึกสื่อใด</string>
     <string name="save_all_media_summary">เมื่อโพสต์มีรูปภาพ GIF หรือวิดีโอหลายรายการ ระบบจะถามว่าจะบันทึกรายการใด</string>
     <string name="download_button">ปุ่มดาวน์โหลดบนโพสต์</string>
+    <string name="photo_picker">เครื่องมือเลือกรูปภาพ</string>
+    <string name="photo_picker_summary">ที่ที่คุณเลือกรูปภาพและวิดีโอสำหรับโพสต์และแชท แกลเลอรีของ X ต้องเข้าถึงรูปภาพของคุณ</string>
+    <string name="photo_picker_x">ให้ X ตัดสินใจ</string>
+    <string name="photo_picker_gallery">แกลเลอรีของ X</string>
+    <string name="photo_picker_phone">เครื่องมือเลือกรูปภาพของโทรศัพท์</string>
     <string name="show_sensitive_media">แสดงสื่อที่ละเอียดอ่อน</string>
     <string name="show_sensitive_media_summary">แสดงสื่อที่ละเอียดอ่อนโดยไม่เบลอหรือแสดงคำเตือน</string>
     <string name="download_post">ดาวน์โหลด</string>
@@ -40,6 +47,8 @@
     <string name="save_media_photo">รูปภาพ <xliff:g id="number">%1$d</xliff:g></string>
     <string name="save_media_video">วิดีโอ <xliff:g id="number">%1$d</xliff:g></string>
     <string name="save_media_gif">GIF <xliff:g id="number">%1$d</xliff:g></string>
+    <string name="save_media_stitch_across">ต่อภาพจากซ้ายไปขวา</string>
+    <string name="save_media_stitch_down">ต่อภาพจากบนลงล่าง</string>
     <string name="download_started">เริ่มดาวน์โหลดแล้ว</string>
     <string name="login_exported">คัดลอกข้อมูลเข้าสู่ระบบไปยังคลิปบอร์ดแล้ว</string>
     <string name="login_export_empty">ไม่มีบัญชีให้ส่งออก</string>
@@ -71,8 +80,25 @@
     <string name="hide_videos_for_you">ซ่อนวิดีโอสำหรับคุณ</string>
     <string name="hide_discover_more">ซ่อนค้นพบเพิ่มเติม</string>
     <string name="hide_discover_more_summary">โพสต์ที่ X แนะนำใต้การตอบกลับของโพสต์</string>
+    <string name="hide_replies">ซ่อนการตอบกลับ</string>
+    <string name="hide_replies_summary">โพสต์ที่คุณเปิดจะไม่แสดงการตอบกลับ มีเพียงเธรดของผู้เขียนเอง</string>
     <string name="hide_sensitive_posts">ซ่อนโพสต์ที่มีเนื้อหาละเอียดอ่อน</string>
     <string name="hide_sensitive_posts_summary">โพสต์ที่ X ทำเครื่องหมายว่าละเอียดอ่อน เช่น เนื้อหาสำหรับผู้ใหญ่หรือความรุนแรง ในไทม์ไลน์ การตอบกลับ และการค้นหา</string>
+    <string name="hide_sensitive_accounts">ซ่อนบัญชีที่มีเนื้อหาละเอียดอ่อน</string>
+    <string name="hide_sensitive_accounts_summary">โพสต์ของบัญชีเหล่านั้น และตัวบัญชีในการค้นหาและคำแนะนำ บัญชีที่คุณติดตามยังแสดงอยู่</string>
+    <string name="hide_ai_media_posts">ซ่อนโพสต์ที่มีสื่อ AI</string>
+    <string name="hide_ai_media_posts_summary">โพสต์ที่มีรูปภาพหรือวิดีโอติดป้ายสร้างด้วย AI</string>
+    <string name="hide_paid_check_mark_posts">ซ่อนโพสต์จากบัญชี Premium</string>
+    <string name="hide_paid_check_mark_posts_summary">ในหน้าแรก สำรวจ การค้นหา และการตอบกลับ บัญชีที่คุณติดตามยังแสดงอยู่</string>
+    <string name="hide_muted_words">ซ่อนคำที่ปิดเสียงเสมอ</string>
+    <string name="hide_muted_words_summary">ซ่อนทุกโพสต์ที่มีคำที่คุณปิดเสียงใน X รวมถึงในคำอธิบายรูปภาพหรือโพสต์ที่อ้างถึง</string>
+    <string name="show_account_location">แสดงตำแหน่งบัญชี</string>
+    <string name="show_account_location_summary">ธงข้างชื่อผู้เขียนแสดงประเทศที่ X ระบุว่าบัญชีตั้งอยู่ แตะเพื่อดูชื่อประเทศ ธงโหลดจากแคชชุมชนของ X-Posed ซึ่งจะเห็นที่อยู่ IP ของคุณและบัญชีที่คุณเลื่อนผ่าน สำหรับบัญชีที่แคชไม่มี ให้แตะหมุดเพื่อถาม X คำตอบของ X จะถูกแชร์กับแคช</string>
+    <string name="account_based_in">บัญชีตั้งอยู่ใน<xliff:g id="place">%1$s</xliff:g></string>
+    <string name="account_based_in_uncertain">บัญชีตั้งอยู่ใน<xliff:g id="place">%1$s</xliff:g> X ระบุว่าอาจกำลังใช้ VPN</string>
+    <string name="account_location_ask">ถาม X ว่าบัญชีนี้ตั้งอยู่ที่ไหน</string>
+    <string name="account_location_unknown">X ไม่ได้ระบุว่าบัญชีนี้ตั้งอยู่ที่ไหน</string>
+    <string name="account_location_unavailable">X ไม่ตอบสนอง โปรดลองอีกครั้งในภายหลัง</string>
     <string name="show_withheld_posts">แสดงโพสต์ที่ถูกระงับ</string>
     <string name="show_withheld_posts_summary">โหลดโพสต์และโปรไฟล์ที่ถูกระงับจาก FxTwitter ซึ่งจะเห็นที่อยู่ IP ของคุณและสิ่งที่คุณเปิด</string>
     <string name="withheld_repost_refused">X บล็อกการรีโพสต์โพสต์ที่ถูกระงับ ให้ใช้การอ้างอิงแทน</string>
@@ -98,12 +124,21 @@
     <string name="hide_repost_counts">ซ่อนจำนวนการรีโพสต์</string>
     <string name="hide_like_counts">ซ่อนจำนวนถูกใจ</string>
     <string name="hide_bookmark_counts">ซ่อนจำนวนบุ๊กมาร์ก</string>
+    <string name="show_opened_post_counts">แสดงจำนวนในโพสต์ที่เปิด</string>
+    <string name="show_opened_post_counts_summary">ซ่อนจำนวนที่คุณเลือกเฉพาะในไทม์ไลน์</string>
+    <string name="exact_view_counts">แสดงยอดดูแบบเต็ม</string>
+    <string name="exact_view_counts_summary">12,345 แทน 12K</string>
+    <string name="hide_dislike">ซ่อนไม่ชอบในการตอบกลับ</string>
+    <string name="hide_dislike_summary">การตอบกลับจะแสดงยอดดูแทน</string>
     <string name="hide_drawer_premium">ซ่อน Premium</string>
+    <string name="hide_drawer_profile">ซ่อนโปรไฟล์</string>
     <string name="hide_drawer_money">ซ่อน Money</string>
+    <string name="hide_drawer_calls">ซ่อนการโทร</string>
     <string name="hide_drawer_communities">ซ่อนชุมชน</string>
     <string name="hide_drawer_sports">ซ่อนกีฬา</string>
     <string name="hide_drawer_bookmarks">ซ่อนบุ๊กมาร์ก</string>
     <string name="hide_drawer_bookmarks_summary">บางบัญชีจะแสดงเป็นประวัติ</string>
+    <string name="hide_drawer_articles">ซ่อนบทความ</string>
     <string name="hide_drawer_community_notes">ซ่อนบันทึกจากชุมชน</string>
     <string name="hide_drawer_offline">ซ่อนออฟไลน์</string>
     <string name="hide_drawer_offline_summary">ซ่อนแถววิดีโอที่บันทึกไว้ดูแบบออฟไลน์</string>
@@ -115,6 +150,8 @@
     <string name="hide_drawer_analytics">ซ่อนข้อมูลวิเคราะห์</string>
     <string name="hide_drawer_help_center">ซ่อนศูนย์ช่วยเหลือ</string>
     <string name="hide_drawer_feedback">ซ่อนความคิดเห็นและปัญหา</string>
+    <string name="hide_drawer_accounts">ซ่อนบัญชี</string>
+    <string name="hide_drawer_follow_requests">ซ่อนคำร้องขอเป็นผู้ติดตาม</string>
     <string name="hide_notification_prompts">ซ่อนข้อความชวนเปิดการแจ้งเตือน</string>
     <string name="block_installed_apps_scan">บล็อกการสแกนแอปที่ติดตั้ง</string>
     <string name="block_installed_apps_scan_summary">ไม่ให้ X รายงานแอปที่คุณติดตั้งเพื่อกำหนดเป้าหมายโฆษณา</string>
@@ -150,8 +187,18 @@
     <string name="hide_media_menu_offline_videos">ซ่อนตัวเลือกวิดีโอออฟไลน์</string>
     <string name="hide_media_menu_grok">ซ่อนตัวเลือก Grok</string>
     <string name="hide_media_menu_grok_summary">แก้ไขรูปภาพด้วย Grok และสร้างวิดีโอด้วย Grok</string>
+    <string name="always_show_video_time">แสดงเวลาวิดีโอเสมอ</string>
+    <string name="always_show_video_time_summary">เวลาที่เหลือ บนวิดีโอในไทม์ไลน์</string>
+    <string name="disable_video_feed">ปิดฟีดวิดีโอ</string>
+    <string name="disable_video_feed_summary">โปรแกรมเล่นแบบเต็มหน้าจอจะอยู่ที่วิดีโอที่คุณเปิด โดยไม่ปัดหรือเลื่อนไปวิดีโออื่น</string>
+    <string name="play_videos_during_calls">เล่นวิดีโอระหว่างการโทร</string>
+    <string name="play_videos_during_calls_summary">วิดีโอที่มีเสียงจะเล่นระหว่างการโทร</string>
+    <string name="not_interested_button">ปุ่มไม่สนใจในวิดีโอ</string>
+    <string name="not_interested_button_summary">ข้างปุ่มตัวเลือกของโปรแกรมเล่นแบบเต็มหน้าจอ</string>
     <string name="phone_layout">เลย์เอาต์แบบโทรศัพท์บนหน้าจอขนาดใหญ่</string>
     <string name="phone_layout_summary">แสดงแถบนำทางไว้ด้านล่างบนแท็บเล็ตและโทรศัพท์แบบพับที่กางออก</string>
+    <string name="filter_for_you_by_topic">กรองสำหรับคุณตามหัวข้อ</string>
+    <string name="filter_for_you_by_topic_summary">เมนูสำหรับคุณใช้เลือกหัวข้อที่จะแสดง และใช้แทนการปิดการแจ้งเตือนหัวข้อชั่วคราว</string>
     <string name="glass_navigation_bar">แถบนำทางกระจก</string>
     <string name="glass_navigation_bar_summary">แสดงแถบนำทางกระจกโปร่งแสงของ X</string>
     <string name="double_tap_seek">ข้ามด้วยการแตะสองครั้ง</string>
@@ -168,9 +215,16 @@
     <string name="topic_snooze_length_month">30 วัน</string>
     <string name="topic_snooze_length_year">1 ปี</string>
     <string name="post_translator">ผู้แปล</string>
-    <string name="post_translator_summary">ผู้แปลโพสต์ \"ไม่มี\" จะปิดการแปลโพสต์ คำอธิบายโปรไฟล์ และบันทึกจากชุมชน Reseam Translate และ Google Translate จะได้รับข้อความที่แปล</string>
+    <string name="post_translator_summary">ผู้แปลโพสต์ \"ไม่มี\" จะปิดการแปลโพสต์ คำอธิบายโปรไฟล์ และบันทึกจากชุมชน บริการที่คุณเลือกจะได้รับข้อความที่แปล</string>
     <string name="post_translator_none">ไม่มี</string>
     <string name="post_translator_grok">Grok (X)</string>
+    <string name="post_translator_ai">AI ด้วยคีย์ของคุณเอง</string>
+    <string name="ai_translator_model">โมเดล AI</string>
+    <string name="ai_translator_model_summary">ชื่อโมเดลที่บริการ AI ค่าแปลจะคิดกับคีย์ของคุณ</string>
+    <string name="ai_translator_key">คีย์ AI</string>
+    <string name="ai_translator_key_summary">คีย์ของคุณเองสำหรับบริการ AI ส่งไปยังที่อยู่ที่คุณตั้งไว้เท่านั้น การตั้งค่าที่ส่งออกจะมีคีย์นี้อยู่ด้วย</string>
+    <string name="ai_translator_address">ที่อยู่ AI</string>
+    <string name="ai_translator_address_summary">บริการใดก็ได้ที่มี API ที่เข้ากันได้กับ OpenAI</string>
     <string name="dark_theme">ธีมมืด</string>
     <string name="dark_theme_summary">พื้นหลังที่ X ใช้ตอนกลางคืน</string>
     <string name="dark_theme_lights_out">ปิดไฟ (ดำ)</string>
@@ -201,12 +255,18 @@
     <string name="hide_subscriptions_tab_summary">ในโปรไฟล์ของครีเอเตอร์</string>
     <string name="hide_extra_follower_tabs">ซ่อนแท็บผู้ติดตามเพิ่มเติม</string>
     <string name="hide_extra_follower_tabs_summary">แสดงเฉพาะกำลังติดตามและผู้ติดตาม</string>
+    <string name="all_posts_tab">มุมมองทั้งหมดบนโปรไฟล์</string>
+    <string name="all_posts_tab_summary">แตะโพสต์บนโปรไฟล์แล้วเลือกทั้งหมดเพื่อดูโพสต์ รีโพสต์ และการตอบกลับไว้ด้วยกัน</string>
+    <string name="show_likes_count">แสดงจำนวนความชอบของคุณ</string>
+    <string name="show_likes_count_summary">ข้างความชอบในประวัติ</string>
     <string name="hide_likes_tab">ซ่อนแท็บการถูกใจ</string>
     <string name="hide_likes_tab_summary">ในโปรไฟล์ของคุณเอง</string>
     <string name="hide_grok_stories">ซ่อนเรื่องราวจาก Grok</string>
     <string name="hide_grok_stories_summary">ซ่อนข่าววันนี้และรายการเรื่องราวอื่นๆ ที่ Grok เขียน แท็บข่าว กีฬา และบันเทิงจะแสดงเฉพาะเนื้อหาเหล่านี้</string>
     <string name="hide_explore_trends">ซ่อนเทรนด์ในสำหรับคุณ</string>
     <string name="hide_explore_trends_summary">แท็บกำลังเป็นกระแสยังแสดงเทรนด์อยู่</string>
+    <string name="hide_sports_scores">ซ่อนผลกีฬา</string>
+    <string name="hide_sports_scores_summary">แถวการแข่งขันที่ด้านบนของสำรวจ</string>
     <string name="hide_explore_posts">ซ่อนโพสต์สำหรับคุณในสำหรับคุณ</string>
     <string name="hide_explore_posts_summary">โพสต์ที่ X แสดงใต้เทรนด์</string>
     <string name="hide_trending_tab">ซ่อนแท็บกำลังเป็นกระแส</string>
@@ -225,6 +285,9 @@
     <string name="navigation_tab_messages">ข้อความ</string>
     <string name="navigation_tab_communities">ชุมชน</string>
     <string name="navigation_tab_spaces">Spaces</string>
+    <string name="navigation_tab_bookmarks">บุ๊คมาร์ก</string>
+    <string name="navigation_tab_profile">ข้อมูลส่วนตัว</string>
+    <string name="navigation_tab_settings">การตั้งค่า</string>
     <string name="navigation_tab_none">ไม่มี</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">โฆษณา</string>
@@ -267,4 +330,18 @@
     <string name="section_links">ลิงก์</string>
     <string name="section_login">ข้อมูลเข้าสู่ระบบ</string>
     <string name="section_theme">ธีม</string>
+    <string name="other_drawer_items">รายการอื่นในเมนูด้านข้าง</string>
+    <string name="other_drawer_items_summary">รายการที่ไม่มีสวิตช์ด้านบน เช่นรายการที่ X จะเพิ่มภายหลัง เปิดเมนูด้านข้างหนึ่งครั้งเพื่อให้แสดงที่นี่</string>
+    <string name="other_drawer_items_empty">ไม่มีรายการอื่น รายการที่ X เพิ่มโดยไม่มีสวิตช์ด้านบนจะแสดงที่นี่เมื่อเมนูด้านข้างแสดงรายการนั้น</string>
+    <string name="hidden_drawer_items">รายการในเมนูด้านข้างที่ซ่อนไว้</string>
+    <string name="seen_drawer_items">รายการในเมนูด้านข้างที่เคยแสดง</string>
+    <string name="deepl_key">คีย์ DeepL</string>
+    <string name="deepl_key_summary">คีย์ API ของ DeepL ที่ส่งไปยัง DeepL เท่านั้น ใช้คีย์ฟรีได้ การตั้งค่าที่ส่งออกจะรวมคีย์นี้ด้วย</string>
+    <string name="libre_translate_address">ที่อยู่ LibreTranslate</string>
+    <string name="libre_translate_address_summary">เซิร์ฟเวอร์ LibreTranslate เช่นของคุณเอง</string>
+    <string name="libre_translate_key">คีย์ LibreTranslate</string>
+    <string name="libre_translate_key_summary">เฉพาะเมื่อเซิร์ฟเวอร์ขอ การตั้งค่าที่ส่งออกจะรวมคีย์นี้ด้วย</string>
+    <string name="translation_language">แปลเป็น</string>
+    <string name="translation_language_summary">รหัสภาษา เช่น bn หรือ pt-BR เว้นว่างไว้เพื่อใช้ภาษาของ X</string>
+    <string name="translation_language_unknown">ไม่มีภาษาที่ใช้รหัสนี้</string>
 </resources>

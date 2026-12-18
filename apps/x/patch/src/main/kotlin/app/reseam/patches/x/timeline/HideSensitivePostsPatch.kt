@@ -11,17 +11,17 @@ import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xApi
 import app.reseam.patches.x.core.xSettings
-import app.reseam.x.sensitive.bindings.SensitivePosts
-import app.reseam.x.settings.XSettings
+import app.reseam.x.postfilters.bindings.PostFilters
+import app.reseam.x.settings.TimelineSettings
 import app.reseam.x.settings.XStrings
 
 val hideSensitivePosts = patch(XPatchStrings.hideSensitivePosts) {
     description(XPatchStrings.hideSensitivePostsDescription)
     compatibleWith(X)
     dependsOn(xApi)
-    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, XSettings.hideSensitivePosts))
+    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, TimelineSettings.hideSensitivePosts, TimelineSettings.hideSensitiveAccounts))
 
     execute {
-        appEntry { SensitivePosts.hide() }
+        appEntry { PostFilters.hideSensitive() }
     }
 }

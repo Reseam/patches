@@ -6,7 +6,7 @@ package app.reseam.x.featureswitches
 import android.content.Context
 import app.reseam.bundle.objects
 import app.reseam.bundle.parseOverrides
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.AdvancedSettings
 import org.json.JSONArray
 
 private const val CATALOG = "reseam-patches/x-feature-switches.json"
@@ -33,13 +33,13 @@ internal fun loadSwitches(context: Context): List<FeatureSwitch> {
     }
 }
 
-internal fun savedOverrides(): Map<String, String> = parseOverrides(XSettings.featureSwitchOverrides.value)
+internal fun savedOverrides(): Map<String, String> = parseOverrides(AdvancedSettings.featureSwitchOverrides.value)
 
 /** Saves [value] as the user's override for [key], or drops the override when [value] is null. */
 internal fun saveOverride(key: String, value: String?) {
     val overrides = savedOverrides().toMutableMap()
     if (value == null) overrides.remove(key) else overrides[key] = value
-    XSettings.featureSwitchOverrides.value = overrides.entries.joinToString("\n") { (key, value) -> "$key=$value" }
+    AdvancedSettings.featureSwitchOverrides.value = overrides.entries.joinToString("\n") { (key, value) -> "$key=$value" }
 }
 
 private fun overrideText(value: Any, type: SwitchType?): String =

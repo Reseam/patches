@@ -13,7 +13,7 @@ import app.reseam.bundle.saveMedia
 import app.reseam.bundle.showToast
 import app.reseam.runtime.Export
 import app.reseam.x.posts.xPost
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.MediaSettings
 import app.reseam.x.settings.XStrings
 import java.time.Instant
 import java.time.ZoneId
@@ -31,7 +31,9 @@ fun save(context: Context?, uri: Any?, name: String?, mimeType: String?, headers
     val kind = if (mime.startsWith("video") || filename.endsWith(".mp4")) MediaKind.VIDEO else MediaKind.IMAGE
     val headerMap = headers.orEmpty().entries.mapNotNull { (k, v) -> (k as? String)?.let { it to v.toString() } }.toMap()
     val started =
-        runCatching { context.saveMedia(XSettings.downloadFolder.value, url, filename, mime, kind, headerMap) }
+        runCatching {
+            context.saveMedia(MediaSettings.downloadFolder.value, url, filename, mime, kind, headerMap, copy = if (isGifLink(url)) ::copyGif else null)
+        }
             .onFailure { Logger.error(it) { "X media download failed for $url" } }
             .getOrDefault(false)
     if (started) context.showToast(XStrings.downloadStarted, Toast.LENGTH_SHORT)
@@ -44,9 +46,9 @@ private val dateFormat = DateTimeFormatter.ofPattern("yyyy-MM-dd", Locale.ROOT)
 private val timeFormat = DateTimeFormatter.ofPattern("HH-mm-ss", Locale.ROOT)
 private const val MAX_NAME_LENGTH = 80
 
-/** The File name pattern filled in for the media at [url]; null without a pattern or when its post was not drawn lately. */
-private fun postFileName(url: String, mime: String): String? {
-    val pattern = XSettings.downloadFileName.value.trim().ifEmpty { return null }
+/** The File name pattern filled in for the media at [url], [position] standing for `{n}`; null without a pattern or when its post was not drawn lately. */
+internal fun postFileName(url: String, mime: String, position: String? = null): String? {
+    val pattern = MediaSettings.downloadFileName.value.trim().ifEmpty { return null }
     val shown = shownMedia(url) ?: return null
     val post = xPost(shown.post)
     val posted = post.postedAtMillis?.let { Instant.ofEpochMilli(it).atZone(ZoneId.systemDefault()) }
@@ -54,7 +56,7 @@ private fun postFileName(url: String, mime: String): String? {
         "username" to post.authorScreenName,
         "name" to post.authorName,
         "post_id" to post.id,
-        "n" to shown.position.toString(),
+        "n" to (position ?: shown.position.toString()),
         "date" to posted?.format(dateFormat),
         "time" to posted?.format(timeFormat),
         "media_id" to mediaId(url),

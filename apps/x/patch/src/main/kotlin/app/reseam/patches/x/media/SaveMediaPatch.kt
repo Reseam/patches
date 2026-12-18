@@ -22,7 +22,7 @@ import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
 import app.reseam.x.download.bindings.XDownloads
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.MediaSettings
 import app.reseam.x.settings.XStrings
 
 private const val CONTEXT = "Landroid/content/Context;"
@@ -31,7 +31,7 @@ val saveMedia = patch(XPatchStrings.saveMedia) {
     description(XPatchStrings.saveMediaDescription)
     compatibleWith(X)
     dependsOn(shownPosts)
-    settings(xSettings, section(XSettingsPages.Media, XStrings.sectionMedia, XSettings.downloadFolder, XSettings.downloadFileName))
+    settings(xSettings, section(XSettingsPages.Media, XStrings.sectionMedia, MediaSettings.downloadFolder, MediaSettings.downloadFileName))
 
     execute {
         // The media viewer sends videos and GIFs to Offline Videos unless its args allow a free download.

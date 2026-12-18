@@ -11,7 +11,7 @@ import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xApi
 import app.reseam.patches.x.core.xSettings
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.TimelineSettings
 import app.reseam.x.settings.XStrings
 import app.reseam.x.withheld.bindings.WithheldPosts
 
@@ -19,7 +19,7 @@ val showWithheldPosts = patch(XPatchStrings.showWithheldPosts) {
     description(XPatchStrings.showWithheldPostsDescription)
     compatibleWith(X)
     dependsOn(xApi)
-    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, XSettings.showWithheldPosts))
+    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, TimelineSettings.showWithheldPosts))
 
     execute {
         appEntry { WithheldPosts.init(application) }

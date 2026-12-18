@@ -11,7 +11,7 @@ import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
 import app.reseam.patches.x.featureswitches.featureSwitchOverrides
 import app.reseam.patches.x.featureswitches.forceFeatureSwitches
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.TimelineSettings
 import app.reseam.x.settings.XStrings
 
 private const val ONE_YEAR_MINUTES = "525600"
@@ -20,11 +20,11 @@ val restoreTimelinePosition = patch(XPatchStrings.restoreTimelinePosition) {
     description(XPatchStrings.restoreTimelinePositionDescription)
     compatibleWith(X)
     dependsOn(featureSwitchOverrides)
-    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, XSettings.restoreTimelinePosition))
+    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, TimelineSettings.restoreTimelinePosition))
 
     execute {
         forceFeatureSwitches(
-            XSettings.restoreTimelinePosition,
+            TimelineSettings.restoreTimelinePosition,
             "x_android_timeline_resume_position_enabled" to "true",
             "x_android_timeline_resume_position_max_age_minutes" to ONE_YEAR_MINUTES,
         )

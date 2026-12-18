@@ -6,7 +6,7 @@
 package app.reseam.x.mediamenu
 
 import app.reseam.runtime.Export
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.MediaSettings
 
 // Each action is a data class, so its toString starts with its name.
 private val POST = setOf("PostPhoto", "PostGif", "PostVideo")
@@ -17,9 +17,9 @@ private val GROK = setOf("EditImageWithGrok", "MakeVideoWithGrok")
 @Export
 fun visible(actions: Iterable<*>): Iterator<*> {
     val hidden = buildSet {
-        if (XSettings.hideMediaMenuPost.value) addAll(POST)
-        if (XSettings.hideMediaMenuOfflineVideos.value) addAll(OFFLINE_VIDEOS)
-        if (XSettings.hideMediaMenuGrok.value) addAll(GROK)
+        if (MediaSettings.hideMediaMenuPost.value) addAll(POST)
+        if (MediaSettings.hideMediaMenuOfflineVideos.value) addAll(OFFLINE_VIDEOS)
+        if (MediaSettings.hideMediaMenuGrok.value) addAll(GROK)
     }
     if (hidden.isEmpty()) return actions.iterator()
     return actions.filterNot { it.toString().substringBefore('(') in hidden }.iterator()

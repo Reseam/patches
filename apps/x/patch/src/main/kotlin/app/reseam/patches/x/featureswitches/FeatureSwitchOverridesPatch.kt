@@ -21,7 +21,7 @@ import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
 import app.reseam.x.featureswitches.bindings.FeatureSwitchList
 import app.reseam.x.featureswitches.bindings.FeatureSwitchOverrides
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.AdvancedSettings
 import app.reseam.x.settings.XStrings
 
 val featureSwitchOverrides = patch {
@@ -42,14 +42,14 @@ val userFeatureSwitches = patch(XPatchStrings.userFeatureSwitches) {
     dependsOn(featureSwitchOverrides)
     settings(
         xSettings,
-        section(XSettingsPages.Advanced, XStrings.sectionAdvanced, XSettings.featureSwitches),
-        stored(XSettings.featureSwitchOverrides),
+        section(XSettingsPages.Advanced, XStrings.sectionAdvanced, AdvancedSettings.featureSwitches),
+        stored(AdvancedSettings.featureSwitchOverrides),
     )
 
     execute {
         files.write(FEATURE_SWITCH_CATALOG, featureSwitchCatalog().encodeToByteArray())
         appEntry { FeatureSwitchOverrides.applyUserOverrides() }
-        onAction(XSettings.featureSwitches) { FeatureSwitchList.open(activity) }
+        onAction(AdvancedSettings.featureSwitches) { FeatureSwitchList.open(activity) }
     }
 }
 

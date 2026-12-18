@@ -3,7 +3,6 @@
 
 package app.reseam.patches.x.explore
 
-import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.appEntry
 import app.reseam.patch.dex.Opcode
@@ -15,10 +14,11 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
+import app.reseam.patches.x.core.urpTimelines
 import app.reseam.patches.x.core.xSettings
 import app.reseam.patches.x.timeline.timelineQueryFilter
 import app.reseam.x.explore.bindings.ExploreTabs
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.ExploreSettings
 import app.reseam.x.settings.XStrings
 import app.reseam.x.timeline.bindings.TimelineQueryFilter
 
@@ -31,21 +31,23 @@ val customizeExplore = patch(XPatchStrings.customizeExplore) {
         section(
             XSettingsPages.Explore,
             XStrings.sectionExplore,
-            XSettings.hideGrokStories,
-            XSettings.hideExploreTrends,
-            XSettings.hideExplorePosts,
-            XSettings.hideTrendingTab,
-            XSettings.hideNewsTab,
-            XSettings.hideSportsTab,
-            XSettings.hideEntertainmentTab,
+            ExploreSettings.hideGrokStories,
+            ExploreSettings.hideExploreTrends,
+            ExploreSettings.hideSportsScores,
+            ExploreSettings.hideExplorePosts,
+            ExploreSettings.hideTrendingTab,
+            ExploreSettings.hideNewsTab,
+            ExploreSettings.hideSportsTab,
+            ExploreSettings.hideEntertainmentTab,
         ),
     )
 
     execute {
         appEntry {
-            TimelineQueryFilter.hideStories(string(XSettings.hideGrokStories.key), bool(XSettings.hideGrokStories.default))
-            TimelineQueryFilter.hideExploreTrends(string(XSettings.hideExploreTrends.key), bool(XSettings.hideExploreTrends.default))
-            TimelineQueryFilter.hideExplorePosts(string(XSettings.hideExplorePosts.key), bool(XSettings.hideExplorePosts.default))
+            TimelineQueryFilter.hideStories(string(ExploreSettings.hideGrokStories.key), bool(ExploreSettings.hideGrokStories.default))
+            TimelineQueryFilter.hideExploreTrends(string(ExploreSettings.hideExploreTrends.key), bool(ExploreSettings.hideExploreTrends.default))
+            TimelineQueryFilter.hideSportsScores(string(ExploreSettings.hideSportsScores.key), bool(ExploreSettings.hideSportsScores.default))
+            TimelineQueryFilter.hideExplorePosts(string(ExploreSettings.hideExplorePosts.key), bool(ExploreSettings.hideExplorePosts.default))
         }
         ExploreTabs.segmentedTimelineId.implement {
             returnValue(param(0).cast(urpTimeline.descriptor).field(segmentedTimelineId))
@@ -62,10 +64,3 @@ private val segmentedTimelineId = urpTimeline.method("toString")
     .point { string(", scribeConfig=") }
     .previous { opcode(Opcode.IGET_OBJECT) }
     .field("segmentedTimelineId")
-
-private val urpPageFragment = klass("urpPageFragment") { strings("UrpPageFragment(page_body=") }
-
-private val urpTimelines = method("urpTimelines") {
-    returns(Type.List)
-    params(urpPageFragment.descriptor)
-}

@@ -11,6 +11,8 @@
     <string name="hide_following_tab_summary">Die Startseite zeigt nur Für dich. Wirkt nicht, solange Tab Für dich ausblenden an ist.</string>
     <string name="hide_add_tab">Tab zum Hinzufügen ausblenden</string>
     <string name="hide_add_tab_summary">Blendet auch die Schaltfläche + neben den Startseiten-Tabs aus.</string>
+    <string name="hide_home_tabs">Home-Tabs ausblenden</string>
+    <string name="hide_home_tabs_summary">Blendet die Zeile mit „Für dich“, „Folge ich“ und angehefteten Listen aus. Home bleibt auf dem Tab, mit dem es öffnet.</string>
     <string name="hide_promotion_prompts">Werbehinweise ausblenden</string>
     <string name="hide_ads">Werbung ausblenden</string>
     <string name="hide_premium_upsells">Premium-Kaufangebote ausblenden</string>
@@ -28,6 +30,11 @@
     <string name="save_all_media">Fragen, welche Medien gespeichert werden</string>
     <string name="save_all_media_summary">Fragt bei einem Beitrag mit mehreren Fotos, GIFs oder Videos, welche gespeichert werden sollen.</string>
     <string name="download_button">Download-Schaltfläche an Beiträgen</string>
+    <string name="photo_picker">Fotoauswahl</string>
+    <string name="photo_picker_summary">Wo du Fotos und Videos für Posts und Chats auswählst. Die Galerie von X braucht Zugriff auf deine Fotos.</string>
+    <string name="photo_picker_x">X entscheiden lassen</string>
+    <string name="photo_picker_gallery">Galerie von X</string>
+    <string name="photo_picker_phone">Fotoauswahl des Telefons</string>
     <string name="show_sensitive_media">Sensible Medien anzeigen</string>
     <string name="show_sensitive_media_summary">Zeigt sensible Medien ohne Unschärfe oder Warnung.</string>
     <string name="download_post">Herunterladen</string>
@@ -41,6 +48,8 @@
     <string name="save_media_photo">Foto <xliff:g id="number">%1$d</xliff:g></string>
     <string name="save_media_video">Video <xliff:g id="number">%1$d</xliff:g></string>
     <string name="save_media_gif">GIF <xliff:g id="number">%1$d</xliff:g></string>
+    <string name="save_media_stitch_across">Von links nach rechts zusammenfügen</string>
+    <string name="save_media_stitch_down">Von oben nach unten zusammenfügen</string>
     <string name="download_started">Download gestartet</string>
     <string name="login_exported">Login in die Zwischenablage kopiert</string>
     <string name="login_export_empty">Kein Konto zum Exportieren</string>
@@ -72,8 +81,25 @@
     <string name="hide_videos_for_you">„Videos für dich“ ausblenden</string>
     <string name="hide_discover_more">„Mehr entdecken“ ausblenden</string>
     <string name="hide_discover_more_summary">Die Posts, die X unter den Antworten eines Posts vorschlägt.</string>
+    <string name="hide_replies">Antworten ausblenden</string>
+    <string name="hide_replies_summary">Geöffnete Posts zeigen keine Antworten, nur den eigenen Thread des Verfassers.</string>
     <string name="hide_sensitive_posts">Sensible Posts ausblenden</string>
     <string name="hide_sensitive_posts_summary">Posts, die X als sensibel markiert, etwa Inhalte für Erwachsene oder Gewalt, in Timelines, Antworten und der Suche.</string>
+    <string name="hide_sensitive_accounts">Sensible Accounts ausblenden</string>
+    <string name="hide_sensitive_accounts_summary">Ihre Beiträge und die Accounts selbst in Suche und Vorschlägen. Accounts, denen du folgst, bleiben sichtbar.</string>
+    <string name="hide_ai_media_posts">Posts mit KI-Medien ausblenden</string>
+    <string name="hide_ai_media_posts_summary">Posts mit Fotos oder Videos, die als „Mit KI erstellt“ gekennzeichnet sind.</string>
+    <string name="hide_paid_check_mark_posts">Posts von Premium-Accounts ausblenden</string>
+    <string name="hide_paid_check_mark_posts_summary">Auf der Startseite, in Entdecken, der Suche und Antworten. Accounts, denen du folgst, bleiben sichtbar.</string>
+    <string name="hide_muted_words">Stummgeschaltete Wörter immer ausblenden</string>
+    <string name="hide_muted_words_summary">Blendet jeden Post mit einem Wort aus, das du in X stummgeschaltet hast, auch in Bildbeschreibungen und zitierten Posts.</string>
+    <string name="show_account_location">Standort des Accounts anzeigen</string>
+    <string name="show_account_location_summary">Eine Flagge neben dem Namen für das Land, in dem sich der Account laut X befindet. Tippe darauf, um den Namen zu sehen. Die Flaggen kommen aus dem Community-Cache von X-Posed, der deine IP-Adresse sieht und die Accounts, an denen du vorbeiscrollst. Kennt er einen Account nicht, tippe auf die Stecknadel, um X zu fragen. Die Antwort von X wird mit dem Cache geteilt.</string>
+    <string name="account_based_in">Account befindet sich in: <xliff:g id="place">%1$s</xliff:g></string>
+    <string name="account_based_in_uncertain">Account befindet sich in: <xliff:g id="place">%1$s</xliff:g>. Laut X nutzt er möglicherweise ein VPN.</string>
+    <string name="account_location_ask">X fragen, wo sich dieser Account befindet</string>
+    <string name="account_location_unknown">X sagt nicht, wo sich dieser Account befindet.</string>
+    <string name="account_location_unavailable">X antwortet nicht. Versuche es später noch einmal.</string>
     <string name="show_withheld_posts">Zurückgehaltene Beiträge anzeigen</string>
     <string name="show_withheld_posts_summary">Lädt zurückgehaltene Beiträge und Profile von FxTwitter, das deine IP-Adresse sieht und was du öffnest.</string>
     <string name="withheld_repost_refused">X blockiert Reposts zurückgehaltener Beiträge. Verwende stattdessen Zitieren.</string>
@@ -99,12 +125,21 @@
     <string name="hide_repost_counts">Anzahl der Reposts ausblenden</string>
     <string name="hide_like_counts">Anzahl der Likes ausblenden</string>
     <string name="hide_bookmark_counts">Anzahl der Lesezeichen ausblenden</string>
+    <string name="show_opened_post_counts">Zahlen bei geöffneten Posts anzeigen</string>
+    <string name="show_opened_post_counts_summary">Blendet die ausgewählten Zahlen nur in Timelines aus.</string>
+    <string name="exact_view_counts">Genaue Aufrufzahlen anzeigen</string>
+    <string name="exact_view_counts_summary">12.345 statt 12.000.</string>
+    <string name="hide_dislike">Dislike bei Antworten ausblenden</string>
+    <string name="hide_dislike_summary">Antworten zeigen stattdessen ihre Aufrufe.</string>
     <string name="hide_drawer_premium">Premium ausblenden</string>
+    <string name="hide_drawer_profile">Profil ausblenden</string>
     <string name="hide_drawer_money">Geld ausblenden</string>
+    <string name="hide_drawer_calls">Anrufe ausblenden</string>
     <string name="hide_drawer_communities">Communities ausblenden</string>
     <string name="hide_drawer_sports">Sport ausblenden</string>
     <string name="hide_drawer_bookmarks">Lesezeichen ausblenden</string>
     <string name="hide_drawer_bookmarks_summary">Bei manchen Konten als Verlauf angezeigt.</string>
+    <string name="hide_drawer_articles">Artikel ausblenden</string>
     <string name="hide_drawer_community_notes">Community-Notizen ausblenden</string>
     <string name="hide_drawer_offline">Offline ausblenden</string>
     <string name="hide_drawer_offline_summary">Blendet die Zeile mit offline gespeicherten Videos aus.</string>
@@ -116,6 +151,8 @@
     <string name="hide_drawer_analytics">Analytics ausblenden</string>
     <string name="hide_drawer_help_center">Hilfe-Center ausblenden</string>
     <string name="hide_drawer_feedback">Feedback und Probleme ausblenden</string>
+    <string name="hide_drawer_accounts">Accounts ausblenden</string>
+    <string name="hide_drawer_follow_requests">Follower-Anfragen ausblenden</string>
     <string name="hide_notification_prompts">Benachrichtigungshinweise ausblenden</string>
     <string name="block_installed_apps_scan">Scan installierter Apps blockieren</string>
     <string name="block_installed_apps_scan_summary">Verhindert, dass X deine installierten Apps für gezielte Werbung meldet.</string>
@@ -151,8 +188,18 @@
     <string name="hide_media_menu_offline_videos">Optionen für Offline-Videos ausblenden</string>
     <string name="hide_media_menu_grok">Grok-Optionen ausblenden</string>
     <string name="hide_media_menu_grok_summary">„Bild mit Grok bearbeiten“ und „Video mit Grok erstellen“.</string>
+    <string name="always_show_video_time">Videozeit immer anzeigen</string>
+    <string name="always_show_video_time_summary">Die verbleibende Zeit bei Videos in Timelines.</string>
+    <string name="disable_video_feed">Video-Feed deaktivieren</string>
+    <string name="disable_video_feed_summary">Der Vollbild-Player bleibt bei dem geöffneten Video, ohne Wischen und ohne zum nächsten zu wechseln.</string>
+    <string name="play_videos_during_calls">Videos während Anrufen abspielen</string>
+    <string name="play_videos_during_calls_summary">Videos mit Ton laufen während des Anrufs weiter.</string>
+    <string name="not_interested_button">„Kein Interesse“-Taste in Videos</string>
+    <string name="not_interested_button_summary">Neben der Optionstaste des Vollbild-Players.</string>
     <string name="phone_layout">Smartphone-Layout auf großen Bildschirmen</string>
     <string name="phone_layout_summary">Behält die Navigationsleiste auf Tablets und aufgeklappten Smartphones unten.</string>
+    <string name="filter_for_you_by_topic">„Für dich“ nach Thema filtern</string>
+    <string name="filter_for_you_by_topic_summary">Im Menü von „Für dich“ wählst du die angezeigten Themen. Es ersetzt „Themen aussetzen“.</string>
     <string name="glass_navigation_bar">Glas-Navigationsleiste</string>
     <string name="glass_navigation_bar_summary">Zeigt die durchscheinende Glas-Navigationsleiste von X.</string>
     <string name="double_tap_seek">Sprungweite beim Doppeltippen</string>
@@ -169,9 +216,16 @@
     <string name="topic_snooze_length_month">30 Tage</string>
     <string name="topic_snooze_length_year">1 Jahr</string>
     <string name="post_translator">Übersetzer</string>
-    <string name="post_translator_summary">Wer Beiträge übersetzt. „Keiner“ schaltet Übersetzungen von Beiträgen, Biografien und Community-Notizen ab. Reseam Translate und Google Translate erhalten den Text, den sie übersetzen.</string>
+    <string name="post_translator_summary">Wer Posts übersetzt. „Keiner“ schaltet Übersetzungen von Posts, Biografien und Community-Notizen ab. Der gewählte Dienst erhält den Text, den er übersetzt.</string>
     <string name="post_translator_none">Keiner</string>
     <string name="post_translator_grok">Grok (X)</string>
+    <string name="post_translator_ai">KI mit eigenem Schlüssel</string>
+    <string name="ai_translator_model">KI-Modell</string>
+    <string name="ai_translator_model_summary">Der Name des Modells beim KI-Dienst. Die Übersetzungen werden über deinen Schlüssel abgerechnet.</string>
+    <string name="ai_translator_key">KI-Schlüssel</string>
+    <string name="ai_translator_key_summary">Dein eigener Schlüssel für den KI-Dienst, der nur an die eingestellte Adresse gesendet wird. Exportierte Einstellungen enthalten ihn.</string>
+    <string name="ai_translator_address">KI-Adresse</string>
+    <string name="ai_translator_address_summary">Jeder Dienst mit einer OpenAI-kompatiblen API.</string>
     <string name="dark_theme">Dunkles Design</string>
     <string name="dark_theme_summary">Der Hintergrund, den X nachts verwendet.</string>
     <string name="dark_theme_lights_out">Licht aus (schwarz)</string>
@@ -202,12 +256,18 @@
     <string name="hide_subscriptions_tab_summary">In Profilen von Creatorn.</string>
     <string name="hide_extra_follower_tabs">Weitere Follower-Tabs ausblenden</string>
     <string name="hide_extra_follower_tabs_summary">Zeigt nur Folge ich und Follower.</string>
+    <string name="all_posts_tab">Ansicht „Alle“ in Profilen</string>
+    <string name="all_posts_tab_summary">Tippe in einem Profil auf „Posts“ und wähle „Alle“ für Posts, Reposts und Antworten zusammen.</string>
+    <string name="show_likes_count">Anzahl deiner Likes anzeigen</string>
+    <string name="show_likes_count_summary">Neben „Gefällt mir“ im Verlauf.</string>
     <string name="hide_likes_tab">Tab Gefällt mir ausblenden</string>
     <string name="hide_likes_tab_summary">In deinem eigenen Profil.</string>
     <string name="hide_grok_stories">Grok-Storys ausblenden</string>
     <string name="hide_grok_stories_summary">Blendet „Nachrichten von heute“ und die anderen Story-Listen aus, die Grok schreibt. Die Tabs Nachrichten, Sport und Unterhaltung zeigen nur diese.</string>
     <string name="hide_explore_trends">Trends in Für dich ausblenden</string>
     <string name="hide_explore_trends_summary">Der Tab Trends behält sie.</string>
+    <string name="hide_sports_scores">Sportergebnisse ausblenden</string>
+    <string name="hide_sports_scores_summary">Die Reihe mit Spielen oben in Entdecken.</string>
     <string name="hide_explore_posts">„Posts für dich“ in Für dich ausblenden</string>
     <string name="hide_explore_posts_summary">Die Posts, die X unter den Trends zeigt.</string>
     <string name="hide_trending_tab">Tab Trends ausblenden</string>
@@ -226,6 +286,9 @@
     <string name="navigation_tab_messages">Nachrichten</string>
     <string name="navigation_tab_communities">Communitys</string>
     <string name="navigation_tab_spaces">Spaces</string>
+    <string name="navigation_tab_bookmarks">Lesezeichen</string>
+    <string name="navigation_tab_profile">Profil</string>
+    <string name="navigation_tab_settings">Einstellungen</string>
     <string name="navigation_tab_none">Keiner</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">Werbung</string>
@@ -268,4 +331,18 @@
     <string name="section_links">Links</string>
     <string name="section_login">Login</string>
     <string name="section_theme">Design</string>
+    <string name="other_drawer_items">Weitere Menüeinträge</string>
+    <string name="other_drawer_items_summary">Einträge ohne eigenen Schalter oben, etwa solche, die X später hinzufügt. Öffne das Menü einmal, damit sie hier erscheinen.</string>
+    <string name="other_drawer_items_empty">Keine weiteren Einträge. Einträge, die X ohne eigenen Schalter oben hinzufügt, erscheinen hier, sobald das Menü sie zeigt.</string>
+    <string name="hidden_drawer_items">Ausgeblendete Menüeinträge</string>
+    <string name="seen_drawer_items">Gesehene Menüeinträge</string>
+    <string name="deepl_key">DeepL-Schlüssel</string>
+    <string name="deepl_key_summary">Dein DeepL-API-Schlüssel, nur an DeepL gesendet. Kostenlose Schlüssel funktionieren auch. Exportierte Einstellungen enthalten ihn.</string>
+    <string name="libre_translate_address">LibreTranslate-Adresse</string>
+    <string name="libre_translate_address_summary">Ein LibreTranslate-Server, etwa dein eigener.</string>
+    <string name="libre_translate_key">LibreTranslate-Schlüssel</string>
+    <string name="libre_translate_key_summary">Nur wenn der Server einen verlangt. Exportierte Einstellungen enthalten ihn.</string>
+    <string name="translation_language">Übersetzen in</string>
+    <string name="translation_language_summary">Ein Sprachcode wie bn oder pt-BR. Leer lassen für die Sprache von X.</string>
+    <string name="translation_language_unknown">Zu diesem Code gibt es keine Sprache.</string>
 </resources>

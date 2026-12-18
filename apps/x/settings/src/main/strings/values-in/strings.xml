@@ -11,6 +11,8 @@
     <string name="hide_following_tab_summary">Beranda hanya menampilkan Untuk Anda. Tidak berpengaruh selama Sembunyikan tab Untuk Anda aktif.</string>
     <string name="hide_add_tab">Sembunyikan tab Tambah</string>
     <string name="hide_add_tab_summary">Juga menyembunyikan tombol + di samping tab Beranda.</string>
+    <string name="hide_home_tabs">Sembunyikan tab Beranda</string>
+    <string name="hide_home_tabs_summary">Menyembunyikan baris Untuk Anda, Mengikuti, dan daftar yang disematkan. Beranda tetap di tab tempat ia dibuka.</string>
     <string name="hide_promotion_prompts">Sembunyikan ajakan promosi</string>
     <string name="hide_ads">Sembunyikan iklan</string>
     <string name="hide_premium_upsells">Sembunyikan penawaran Premium</string>
@@ -28,6 +30,11 @@
     <string name="save_all_media">Tanyakan media mana yang disimpan</string>
     <string name="save_all_media_summary">Jika sebuah postingan memiliki beberapa foto, GIF, atau video, menanyakan mana yang akan disimpan.</string>
     <string name="download_button">Tombol download di postingan</string>
+    <string name="photo_picker">Pemilih foto</string>
+    <string name="photo_picker_summary">Tempat Anda memilih foto dan video untuk postingan dan obrolan. Galeri X memerlukan akses ke foto Anda.</string>
+    <string name="photo_picker_x">Biarkan X memutuskan</string>
+    <string name="photo_picker_gallery">Galeri X</string>
+    <string name="photo_picker_phone">Pemilih foto ponsel</string>
     <string name="show_sensitive_media">Tampilkan media sensitif</string>
     <string name="show_sensitive_media_summary">Menampilkan media sensitif tanpa buram atau peringatan.</string>
     <string name="download_post">Download</string>
@@ -40,6 +47,8 @@
     <string name="save_media_photo">Foto <xliff:g id="number">%1$d</xliff:g></string>
     <string name="save_media_video">Video <xliff:g id="number">%1$d</xliff:g></string>
     <string name="save_media_gif">GIF <xliff:g id="number">%1$d</xliff:g></string>
+    <string name="save_media_stitch_across">Gabungkan dari kiri ke kanan</string>
+    <string name="save_media_stitch_down">Gabungkan dari atas ke bawah</string>
     <string name="download_started">Download dimulai</string>
     <string name="login_exported">Login disalin ke papan klip</string>
     <string name="login_export_empty">Tidak ada akun untuk diekspor</string>
@@ -71,8 +80,25 @@
     <string name="hide_videos_for_you">Sembunyikan Video untuk Anda</string>
     <string name="hide_discover_more">Sembunyikan Temukan lainnya</string>
     <string name="hide_discover_more_summary">Postingan yang disarankan X di bawah balasan postingan.</string>
+    <string name="hide_replies">Sembunyikan balasan</string>
+    <string name="hide_replies_summary">Postingan yang Anda buka tidak menampilkan balasan, hanya utas penulisnya sendiri.</string>
     <string name="hide_sensitive_posts">Sembunyikan postingan sensitif</string>
     <string name="hide_sensitive_posts_summary">Postingan yang ditandai X sebagai sensitif, seperti konten dewasa atau kekerasan, di timeline, balasan, dan pencarian.</string>
+    <string name="hide_sensitive_accounts">Sembunyikan akun sensitif</string>
+    <string name="hide_sensitive_accounts_summary">Postingan mereka, dan akunnya sendiri di pencarian dan saran. Akun yang Anda ikuti tetap muncul.</string>
+    <string name="hide_ai_media_posts">Sembunyikan postingan dengan media AI</string>
+    <string name="hide_ai_media_posts_summary">Postingan dengan foto atau video berlabel Dibuat dengan AI.</string>
+    <string name="hide_paid_check_mark_posts">Sembunyikan postingan akun Premium</string>
+    <string name="hide_paid_check_mark_posts_summary">Di Beranda, Jelajahi, pencarian, dan balasan. Akun yang Anda ikuti tetap tampil.</string>
+    <string name="hide_muted_words">Selalu sembunyikan kata yang dibisukan</string>
+    <string name="hide_muted_words_summary">Menyembunyikan setiap postingan dengan kata yang Anda bisukan di X, juga di deskripsi foto atau postingan yang dikutip.</string>
+    <string name="show_account_location">Tampilkan lokasi akun</string>
+    <string name="show_account_location_summary">Bendera di samping nama penulis untuk negara tempat akun berbasis menurut X. Ketuk untuk melihat namanya. Bendera dimuat dari cache komunitas X-Posed, yang dapat melihat alamat IP Anda dan akun yang Anda gulir. Untuk akun yang tidak ada di sana, ketuk pin untuk bertanya ke X. Jawaban X dibagikan ke cache tersebut.</string>
+    <string name="account_based_in">Akun berbasis di <xliff:g id="place">%1$s</xliff:g></string>
+    <string name="account_based_in_uncertain">Akun berbasis di <xliff:g id="place">%1$s</xliff:g>. Menurut X, akun ini mungkin menggunakan VPN.</string>
+    <string name="account_location_ask">Tanya X di mana akun ini berbasis</string>
+    <string name="account_location_unknown">X tidak menyebutkan di mana akun ini berbasis.</string>
+    <string name="account_location_unavailable">X tidak menjawab. Coba lagi nanti.</string>
     <string name="show_withheld_posts">Tampilkan postingan yang ditahan</string>
     <string name="show_withheld_posts_summary">Memuat postingan dan profil yang ditahan dari FxTwitter, yang dapat melihat alamat IP Anda dan apa yang Anda buka.</string>
     <string name="withheld_repost_refused">X memblokir posting ulang postingan yang ditahan. Gunakan Kutip sebagai gantinya.</string>
@@ -98,12 +124,21 @@
     <string name="hide_repost_counts">Sembunyikan jumlah posting ulang</string>
     <string name="hide_like_counts">Sembunyikan jumlah suka</string>
     <string name="hide_bookmark_counts">Sembunyikan jumlah markah</string>
+    <string name="show_opened_post_counts">Tampilkan jumlah di postingan yang dibuka</string>
+    <string name="show_opened_post_counts_summary">Menyembunyikan jumlah yang Anda pilih hanya di timeline.</string>
+    <string name="exact_view_counts">Tampilkan jumlah tayangan persis</string>
+    <string name="exact_view_counts_summary">12.345, bukan 12 rb.</string>
+    <string name="hide_dislike">Sembunyikan Tidak suka di balasan</string>
+    <string name="hide_dislike_summary">Balasan menampilkan tayangannya sebagai gantinya.</string>
     <string name="hide_drawer_premium">Sembunyikan Premium</string>
+    <string name="hide_drawer_profile">Sembunyikan Profil</string>
     <string name="hide_drawer_money">Sembunyikan Money</string>
+    <string name="hide_drawer_calls">Sembunyikan Panggilan</string>
     <string name="hide_drawer_communities">Sembunyikan Komunitas</string>
     <string name="hide_drawer_sports">Sembunyikan Olahraga</string>
     <string name="hide_drawer_bookmarks">Sembunyikan Markah</string>
     <string name="hide_drawer_bookmarks_summary">Ditampilkan sebagai Riwayat di beberapa akun.</string>
+    <string name="hide_drawer_articles">Sembunyikan Artikel</string>
     <string name="hide_drawer_community_notes">Sembunyikan Catatan Komunitas</string>
     <string name="hide_drawer_offline">Sembunyikan Offline</string>
     <string name="hide_drawer_offline_summary">Menyembunyikan baris video yang disimpan offline.</string>
@@ -115,6 +150,8 @@
     <string name="hide_drawer_analytics">Sembunyikan Analitik</string>
     <string name="hide_drawer_help_center">Sembunyikan Pusat Bantuan</string>
     <string name="hide_drawer_feedback">Sembunyikan Masukan dan masalah</string>
+    <string name="hide_drawer_accounts">Sembunyikan Akun</string>
+    <string name="hide_drawer_follow_requests">Sembunyikan Permintaan pengikut</string>
     <string name="hide_notification_prompts">Sembunyikan ajakan notifikasi</string>
     <string name="block_installed_apps_scan">Blokir pemindaian aplikasi terpasang</string>
     <string name="block_installed_apps_scan_summary">Mencegah X melaporkan aplikasi terpasang Anda untuk penargetan iklan.</string>
@@ -150,8 +187,18 @@
     <string name="hide_media_menu_offline_videos">Sembunyikan opsi Video Offline</string>
     <string name="hide_media_menu_grok">Sembunyikan opsi Grok</string>
     <string name="hide_media_menu_grok_summary">Edit gambar dengan Grok dan Buat video dengan Grok.</string>
+    <string name="always_show_video_time">Selalu tampilkan waktu video</string>
+    <string name="always_show_video_time_summary">Sisa waktu, di video pada timeline.</string>
+    <string name="disable_video_feed">Nonaktifkan feed video</string>
+    <string name="disable_video_feed_summary">Pemutar layar penuh tetap di video yang Anda buka, tanpa menggeser atau beralih ke video lain.</string>
+    <string name="play_videos_during_calls">Putar video selama panggilan</string>
+    <string name="play_videos_during_calls_summary">Video bersuara tetap diputar selama panggilan.</string>
+    <string name="not_interested_button">Tombol Tidak tertarik di video</string>
+    <string name="not_interested_button_summary">Di samping tombol opsi pemutar layar penuh.</string>
     <string name="phone_layout">Tata letak ponsel di layar besar</string>
     <string name="phone_layout_summary">Menjaga bilah navigasi tetap di bawah pada tablet dan ponsel lipat yang terbuka.</string>
+    <string name="filter_for_you_by_topic">Filter Untuk Anda menurut topik</string>
+    <string name="filter_for_you_by_topic_summary">Menu Untuk Anda memilih topik yang ditampilkan. Menu ini menggantikan Senyapkan topik.</string>
     <string name="glass_navigation_bar">Bilah navigasi kaca</string>
     <string name="glass_navigation_bar_summary">Menampilkan bilah navigasi kaca tembus pandang milik X.</string>
     <string name="double_tap_seek">Lompat ketuk dua kali</string>
@@ -168,9 +215,16 @@
     <string name="topic_snooze_length_month">30 hari</string>
     <string name="topic_snooze_length_year">1 tahun</string>
     <string name="post_translator">Penerjemah</string>
-    <string name="post_translator_summary">Siapa yang menerjemahkan postingan. Tidak ada menonaktifkan terjemahan postingan, bio, dan Catatan Komunitas. Reseam Translate dan Google Translate menerima teks yang mereka terjemahkan.</string>
+    <string name="post_translator_summary">Siapa yang menerjemahkan postingan. Tidak ada menonaktifkan terjemahan postingan, bio, dan Catatan Komunitas. Layanan yang Anda pilih menerima teks yang diterjemahkannya.</string>
     <string name="post_translator_none">Tidak ada</string>
     <string name="post_translator_grok">Grok (X)</string>
+    <string name="post_translator_ai">AI dengan kunci Anda sendiri</string>
+    <string name="ai_translator_model">Model AI</string>
+    <string name="ai_translator_model_summary">Nama model di layanan AI. Biaya terjemahan ditagihkan ke kunci Anda.</string>
+    <string name="ai_translator_key">Kunci AI</string>
+    <string name="ai_translator_key_summary">Kunci Anda sendiri untuk layanan AI, hanya dikirim ke alamat yang Anda atur. Setelan yang diekspor menyertakannya.</string>
+    <string name="ai_translator_address">Alamat AI</string>
+    <string name="ai_translator_address_summary">Layanan apa pun dengan API yang kompatibel dengan OpenAI.</string>
     <string name="dark_theme">Tema gelap</string>
     <string name="dark_theme_summary">Latar belakang yang dipakai X di malam hari.</string>
     <string name="dark_theme_lights_out">Lampu mati (hitam)</string>
@@ -201,12 +255,18 @@
     <string name="hide_subscriptions_tab_summary">Di profil kreator.</string>
     <string name="hide_extra_follower_tabs">Sembunyikan tab pengikut tambahan</string>
     <string name="hide_extra_follower_tabs_summary">Hanya menyisakan Mengikuti dan Pengikut.</string>
+    <string name="all_posts_tab">Tampilan Semua di profil</string>
+    <string name="all_posts_tab_summary">Ketuk Postingan di profil dan pilih Semua untuk melihat postingan, posting ulang, dan balasan sekaligus.</string>
+    <string name="show_likes_count">Tampilkan jumlah suka Anda</string>
+    <string name="show_likes_count_summary">Di samping Suka di Riwayat.</string>
     <string name="hide_likes_tab">Sembunyikan tab Suka</string>
     <string name="hide_likes_tab_summary">Di profil Anda sendiri.</string>
     <string name="hide_grok_stories">Sembunyikan cerita Grok</string>
     <string name="hide_grok_stories_summary">Menyembunyikan Berita Hari Ini dan daftar cerita lain yang ditulis Grok. Tab Berita, Olahraga, dan Hiburan hanya menampilkan ini.</string>
     <string name="hide_explore_trends">Sembunyikan tren di Untuk Anda</string>
     <string name="hide_explore_trends_summary">Tab Trending tetap menampilkannya.</string>
+    <string name="hide_sports_scores">Sembunyikan skor olahraga</string>
+    <string name="hide_sports_scores_summary">Deretan pertandingan di bagian atas Jelajahi.</string>
     <string name="hide_explore_posts">Sembunyikan Postingan untuk Anda di Untuk Anda</string>
     <string name="hide_explore_posts_summary">Postingan yang ditampilkan X di bawah tren.</string>
     <string name="hide_trending_tab">Sembunyikan tab Trending</string>
@@ -225,6 +285,9 @@
     <string name="navigation_tab_messages">Pesan</string>
     <string name="navigation_tab_communities">Komunitas</string>
     <string name="navigation_tab_spaces">Spaces</string>
+    <string name="navigation_tab_bookmarks">Markah</string>
+    <string name="navigation_tab_profile">Profil</string>
+    <string name="navigation_tab_settings">Pengaturan</string>
     <string name="navigation_tab_none">Tidak ada</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">Iklan</string>
@@ -267,4 +330,18 @@
     <string name="section_links">Link</string>
     <string name="section_login">Login</string>
     <string name="section_theme">Tema</string>
+    <string name="other_drawer_items">Item menu samping lainnya</string>
+    <string name="other_drawer_items_summary">Item tanpa tombol di atas, seperti yang ditambahkan X nanti. Buka menu samping sekali agar muncul di sini.</string>
+    <string name="other_drawer_items_empty">Tidak ada item lain. Item yang ditambahkan X tanpa tombol di atas akan muncul di sini setelah menu samping menampilkannya.</string>
+    <string name="hidden_drawer_items">Item menu samping yang disembunyikan</string>
+    <string name="seen_drawer_items">Item menu samping yang pernah muncul</string>
+    <string name="deepl_key">Kunci DeepL</string>
+    <string name="deepl_key_summary">Kunci API DeepL Anda, hanya dikirim ke DeepL. Kunci gratis juga bisa. Pengaturan yang diekspor menyertakannya.</string>
+    <string name="libre_translate_address">Alamat LibreTranslate</string>
+    <string name="libre_translate_address_summary">Server LibreTranslate, misalnya milik Anda sendiri.</string>
+    <string name="libre_translate_key">Kunci LibreTranslate</string>
+    <string name="libre_translate_key_summary">Hanya jika server memintanya. Pengaturan yang diekspor menyertakannya.</string>
+    <string name="translation_language">Terjemahkan ke</string>
+    <string name="translation_language_summary">Kode bahasa seperti bn atau pt-BR. Kosongkan untuk bahasa X.</string>
+    <string name="translation_language_unknown">Tidak ada bahasa dengan kode ini.</string>
 </resources>

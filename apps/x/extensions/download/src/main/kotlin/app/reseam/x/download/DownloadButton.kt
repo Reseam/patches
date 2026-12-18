@@ -16,7 +16,7 @@ import app.reseam.bundle.trackResumedActivity
 import app.reseam.runtime.Export
 import app.reseam.x.posts.photoUrl
 import app.reseam.x.posts.postMedia
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.MediaSettings
 import app.reseam.x.settings.XStrings
 
 private lateinit var app: Context
@@ -29,7 +29,7 @@ fun initButton(application: Application) {
 
 @Export
 fun downloadTarget(options: Any?): Any? {
-    if (!XSettings.downloadButton.value) return null
+    if (!MediaSettings.downloadButton.value) return null
     return composedPost(options)?.let(::postMedia)?.takeIf { it.isNotEmpty() }
 }
 
@@ -45,7 +45,7 @@ fun downloadTarget(options: Any?): Any? {
 fun saveAll(media: Any?) {
     val items = (media as? List<*>).orEmpty().filterNotNull()
     val activity = resumedActivity()
-    if (items.size < 2 || activity == null || !XSettings.saveAllMedia.value) {
+    if (items.size < 2 || activity == null || !MediaSettings.saveAllMedia.value) {
         items.forEach(::saveMediaItem)
         return
     }
@@ -64,6 +64,17 @@ fun saveAll(media: Any?) {
                 saveMediaItem(item)
             },
         )
+    }
+    val photos = items.mapNotNull(::photoUrl)
+    if (photos.size == items.size) {
+        for ((label, direction) in listOf(XStrings.saveMediaStitchAcross to StitchDirection.LeftToRight, XStrings.saveMediaStitchDown to StitchDirection.TopToBottom)) {
+            list.add(
+                ui.listItem(label).onClick {
+                    dialog?.dismiss()
+                    saveStitched(app, photos, direction)
+                },
+            )
+        }
     }
     dialog = ui.dialog()
         .title(XStrings.saveMediaChoose)

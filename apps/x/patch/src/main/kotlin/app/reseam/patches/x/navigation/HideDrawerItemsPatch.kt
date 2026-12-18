@@ -5,14 +5,17 @@ package app.reseam.patches.x.navigation
 
 import app.reseam.patch.after
 import app.reseam.patch.patch
+import app.reseam.patch.settings.onAction
 import app.reseam.patch.settings.section
+import app.reseam.patch.settings.stored
 import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.drawerItems
 import app.reseam.patches.x.core.xSettings
 import app.reseam.x.navigation.bindings.Drawer
-import app.reseam.x.settings.XSettings
+import app.reseam.x.navigation.bindings.DrawerItemList
+import app.reseam.x.settings.DrawerSettings
 import app.reseam.x.settings.XStrings
 
 val hideDrawerItems = patch(XPatchStrings.hideDrawerItems) {
@@ -23,25 +26,34 @@ val hideDrawerItems = patch(XPatchStrings.hideDrawerItems) {
         section(
             XSettingsPages.Navigation,
             XStrings.sectionDrawer,
-            XSettings.hideDrawerPremium,
-            XSettings.hideDrawerMoney,
-            XSettings.hideDrawerCommunities,
-            XSettings.hideDrawerSports,
-            XSettings.hideDrawerBookmarks,
-            XSettings.hideDrawerCommunityNotes,
-            XSettings.hideDrawerOffline,
-            XSettings.hideDrawerLists,
-            XSettings.hideDrawerBoost,
-            XSettings.hideDrawerSpaces,
-            XSettings.hideDrawerMonetization,
-            XSettings.hideDrawerCreatorStudio,
-            XSettings.hideDrawerAnalytics,
-            XSettings.hideDrawerHelpCenter,
-            XSettings.hideDrawerFeedback,
+            DrawerSettings.hideDrawerPremium,
+            DrawerSettings.hideDrawerProfile,
+            DrawerSettings.hideDrawerMoney,
+            DrawerSettings.hideDrawerCalls,
+            DrawerSettings.hideDrawerCommunities,
+            DrawerSettings.hideDrawerSports,
+            DrawerSettings.hideDrawerBookmarks,
+            DrawerSettings.hideDrawerArticles,
+            DrawerSettings.hideDrawerCommunityNotes,
+            DrawerSettings.hideDrawerOffline,
+            DrawerSettings.hideDrawerLists,
+            DrawerSettings.hideDrawerBoost,
+            DrawerSettings.hideDrawerSpaces,
+            DrawerSettings.hideDrawerMonetization,
+            DrawerSettings.hideDrawerCreatorStudio,
+            DrawerSettings.hideDrawerAnalytics,
+            DrawerSettings.hideDrawerHelpCenter,
+            DrawerSettings.hideDrawerFeedback,
+            DrawerSettings.hideDrawerAccounts,
+            DrawerSettings.hideDrawerFollowRequests,
+            DrawerSettings.otherDrawerItems,
         ),
+        stored(DrawerSettings.hiddenDrawerItems),
+        stored(DrawerSettings.seenDrawerItems),
     )
 
     execute {
         drawerItems.after { returnValue(Drawer.visible(result)) }
+        onAction(DrawerSettings.otherDrawerItems) { DrawerItemList.open(activity) }
     }
 }

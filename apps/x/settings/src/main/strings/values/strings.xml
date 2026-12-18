@@ -15,6 +15,8 @@
     <string name="hide_following_tab_summary">Home shows For You only. Does nothing while Hide For You tab is on.</string>
     <string name="hide_add_tab">Hide Add tab</string>
     <string name="hide_add_tab_summary">Also hides the + button next to the Home tabs.</string>
+    <string name="hide_home_tabs">Hide Home tabs</string>
+    <string name="hide_home_tabs_summary">Hides the row with For you, Following and pinned lists. Home stays on the tab it opens on.</string>
     <string name="hide_promotion_prompts">Hide promotion prompts</string>
     <string name="hide_ads">Hide ads</string>
     <string name="hide_premium_upsells">Hide Premium upsells</string>
@@ -32,6 +34,11 @@
     <string name="save_all_media">Ask which media to save</string>
     <string name="save_all_media_summary">When a post has several photos, GIFs or videos, asks which to save.</string>
     <string name="download_button">Download button on posts</string>
+    <string name="photo_picker">Photo picker</string>
+    <string name="photo_picker_summary">Where you pick photos and videos for posts and chats. X\'s gallery needs access to your photos.</string>
+    <string name="photo_picker_x">Let X decide</string>
+    <string name="photo_picker_gallery">X\'s gallery</string>
+    <string name="photo_picker_phone">Phone\'s photo picker</string>
     <string name="show_sensitive_media">Show sensitive media</string>
     <string name="show_sensitive_media_summary">Shows sensitive media without the blur or warning.</string>
     <string name="download_post">Download</string>
@@ -45,6 +52,8 @@
     <string name="save_media_photo">Photo <xliff:g id="number">%1$d</xliff:g></string>
     <string name="save_media_video">Video <xliff:g id="number">%1$d</xliff:g></string>
     <string name="save_media_gif">GIF <xliff:g id="number">%1$d</xliff:g></string>
+    <string name="save_media_stitch_across">Stitch left to right</string>
+    <string name="save_media_stitch_down">Stitch top to bottom</string>
     <string name="download_started">Download started</string>
     <string name="login_exported">Login copied to clipboard</string>
     <string name="login_export_empty">No account to export</string>
@@ -76,8 +85,25 @@
     <string name="hide_videos_for_you">Hide Videos for you</string>
     <string name="hide_discover_more">Hide Discover more</string>
     <string name="hide_discover_more_summary">The posts X suggests under a post\'s replies.</string>
+    <string name="hide_replies">Hide replies</string>
+    <string name="hide_replies_summary">Posts you open show no replies, only their author\'s own thread.</string>
     <string name="hide_sensitive_posts">Hide sensitive posts</string>
     <string name="hide_sensitive_posts_summary">Posts X marks as sensitive, such as adult content or violence, in timelines, replies and search.</string>
+    <string name="hide_sensitive_accounts">Hide sensitive accounts</string>
+    <string name="hide_sensitive_accounts_summary">Their posts, and the accounts themselves in search and suggestions. Accounts you follow still show.</string>
+    <string name="hide_ai_media_posts">Hide posts with AI media</string>
+    <string name="hide_ai_media_posts_summary">Posts with photos or videos labeled Made with AI.</string>
+    <string name="hide_paid_check_mark_posts">Hide posts from Premium accounts</string>
+    <string name="hide_paid_check_mark_posts_summary">In Home, Explore, search and replies. Accounts you follow still show.</string>
+    <string name="hide_muted_words">Always hide muted words</string>
+    <string name="hide_muted_words_summary">Hides every post with a word you muted in X, also in a photo\'s description or a quoted post.</string>
+    <string name="show_account_location">Show account location</string>
+    <string name="show_account_location_summary">A flag by the author\'s name for the country X says the account is based in. Tap it for the name. Flags load from X-Posed\'s community cache, which sees your IP address and the accounts you scroll past. For an account it doesn\'t have, tap the pin to ask X. X\'s answer is shared with the cache.</string>
+    <string name="account_based_in">Account based in <xliff:g id="place">%1$s</xliff:g></string>
+    <string name="account_based_in_uncertain">Account based in <xliff:g id="place">%1$s</xliff:g>. X says it may be using a VPN.</string>
+    <string name="account_location_ask">Ask X where this account is based</string>
+    <string name="account_location_unknown">X doesn\'t say where this account is based.</string>
+    <string name="account_location_unavailable">X isn\'t answering. Try again later.</string>
     <string name="show_withheld_posts">Show withheld posts</string>
     <string name="show_withheld_posts_summary">Loads withheld posts and profiles from FxTwitter, which sees your IP address and what you open.</string>
     <string name="withheld_repost_refused">X blocks reposts of withheld posts. Use Quote instead.</string>
@@ -103,12 +129,21 @@
     <string name="hide_repost_counts">Hide repost counts</string>
     <string name="hide_like_counts">Hide like counts</string>
     <string name="hide_bookmark_counts">Hide bookmark counts</string>
+    <string name="show_opened_post_counts">Show counts on opened posts</string>
+    <string name="show_opened_post_counts_summary">Hides the counts you picked in timelines only.</string>
+    <string name="exact_view_counts">Show exact view counts</string>
+    <string name="exact_view_counts_summary">12,345 instead of 12K.</string>
+    <string name="hide_dislike">Hide Dislike on replies</string>
+    <string name="hide_dislike_summary">Replies show their views in its place.</string>
     <string name="hide_drawer_premium">Hide Premium</string>
+    <string name="hide_drawer_profile">Hide Profile</string>
     <string name="hide_drawer_money">Hide Money</string>
+    <string name="hide_drawer_calls">Hide Calls</string>
     <string name="hide_drawer_communities">Hide Communities</string>
     <string name="hide_drawer_sports">Hide Sports</string>
     <string name="hide_drawer_bookmarks">Hide Bookmarks</string>
     <string name="hide_drawer_bookmarks_summary">Shown as History on some accounts.</string>
+    <string name="hide_drawer_articles">Hide Articles</string>
     <string name="hide_drawer_community_notes">Hide Community Notes</string>
     <string name="hide_drawer_offline">Hide Offline</string>
     <string name="hide_drawer_offline_summary">Hides the row of videos saved offline.</string>
@@ -120,6 +155,8 @@
     <string name="hide_drawer_analytics">Hide Analytics</string>
     <string name="hide_drawer_help_center">Hide Help Center</string>
     <string name="hide_drawer_feedback">Hide Feedback and issues</string>
+    <string name="hide_drawer_accounts">Hide Accounts</string>
+    <string name="hide_drawer_follow_requests">Hide Follow requests</string>
     <string name="hide_notification_prompts">Hide notification prompts</string>
     <string name="block_installed_apps_scan">Block installed-apps scan</string>
     <string name="block_installed_apps_scan_summary">Stops X from reporting your installed apps for ad targeting.</string>
@@ -155,8 +192,18 @@
     <string name="hide_media_menu_offline_videos">Hide Offline Videos options</string>
     <string name="hide_media_menu_grok">Hide Grok options</string>
     <string name="hide_media_menu_grok_summary">Edit Image with Grok and Make Video with Grok.</string>
+    <string name="always_show_video_time">Always show video time</string>
+    <string name="always_show_video_time_summary">The time left, on videos in timelines.</string>
+    <string name="disable_video_feed">Disable video feed</string>
+    <string name="disable_video_feed_summary">The full-screen player stays on the video you opened, without swiping or moving on to others.</string>
+    <string name="play_videos_during_calls">Play videos during calls</string>
+    <string name="play_videos_during_calls_summary">Videos with sound play over the call.</string>
+    <string name="not_interested_button">Not interested button in videos</string>
+    <string name="not_interested_button_summary">Next to the full-screen player\'s options button.</string>
     <string name="phone_layout">Phone layout on large screens</string>
     <string name="phone_layout_summary">Keeps the navigation bar at the bottom on tablets and unfolded phones.</string>
+    <string name="filter_for_you_by_topic">Filter For You by topic</string>
+    <string name="filter_for_you_by_topic_summary">The For you menu picks the topics to show. It replaces Snooze topics.</string>
     <string name="glass_navigation_bar">Glass navigation bar</string>
     <string name="glass_navigation_bar_summary">Shows X\'s translucent glass navigation bar.</string>
     <string name="double_tap_seek">Double-tap seek</string>
@@ -173,11 +220,18 @@
     <string name="topic_snooze_length_month">30 days</string>
     <string name="topic_snooze_length_year">1 year</string>
     <string name="post_translator">Translator</string>
-    <string name="post_translator_summary">Who translates posts. None turns off translations of posts, bios and Community Notes. Reseam Translate and Google Translate receive the text they translate.</string>
+    <string name="post_translator_summary">Who translates posts. None turns off translations of posts, bios and Community Notes. The service you pick receives the text it translates.</string>
     <string name="post_translator_none">None</string>
     <string name="post_translator_grok">Grok (X)</string>
     <string name="post_translator_reseam" translatable="false">Reseam Translate</string>
     <string name="post_translator_google" translatable="false">Google Translate</string>
+    <string name="post_translator_ai">AI with your own key</string>
+    <string name="ai_translator_model">AI model</string>
+    <string name="ai_translator_model_summary">The model\'s name at the AI service. Your key pays for what it translates.</string>
+    <string name="ai_translator_key">AI key</string>
+    <string name="ai_translator_key_summary">Your own key for the AI service, sent only to the address you set. Exported settings include it.</string>
+    <string name="ai_translator_address">AI address</string>
+    <string name="ai_translator_address_summary">Any service with an OpenAI-compatible API.</string>
     <string name="dark_theme">Dark theme</string>
     <string name="dark_theme_summary">The background X uses at night.</string>
     <string name="dark_theme_lights_out">Lights out (black)</string>
@@ -208,12 +262,18 @@
     <string name="hide_subscriptions_tab_summary">On creator profiles.</string>
     <string name="hide_extra_follower_tabs">Hide extra follower tabs</string>
     <string name="hide_extra_follower_tabs_summary">Keeps only Following and Followers.</string>
+    <string name="all_posts_tab">All posts view on profiles</string>
+    <string name="all_posts_tab_summary">Tap Posts on a profile and pick All for posts, reposts and replies together.</string>
+    <string name="show_likes_count">Show your likes count</string>
+    <string name="show_likes_count_summary">Next to Likes in History.</string>
     <string name="hide_likes_tab">Hide Likes tab</string>
     <string name="hide_likes_tab_summary">On your own profile.</string>
     <string name="hide_grok_stories">Hide Grok stories</string>
     <string name="hide_grok_stories_summary">Hides Today\'s News and the other story lists Grok writes. The News, Sports and Entertainment tabs show only these.</string>
     <string name="hide_explore_trends">Hide trends in For You</string>
     <string name="hide_explore_trends_summary">The Trending tab keeps them.</string>
+    <string name="hide_sports_scores">Hide sports scores</string>
+    <string name="hide_sports_scores_summary">The row of games at the top of Explore.</string>
     <string name="hide_explore_posts">Hide Posts for you in For You</string>
     <string name="hide_explore_posts_summary">The posts X lists under the trends.</string>
     <string name="hide_trending_tab">Hide Trending tab</string>
@@ -232,6 +292,9 @@
     <string name="navigation_tab_messages">Messages</string>
     <string name="navigation_tab_communities">Communities</string>
     <string name="navigation_tab_spaces">Spaces</string>
+    <string name="navigation_tab_bookmarks">Bookmarks</string>
+    <string name="navigation_tab_profile">Profile</string>
+    <string name="navigation_tab_settings">Settings</string>
     <string name="navigation_tab_none">None</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">Ads</string>
@@ -274,4 +337,20 @@
     <string name="section_links">Links</string>
     <string name="section_login">Login</string>
     <string name="section_theme">Theme</string>
+    <string name="other_drawer_items">Other drawer items</string>
+    <string name="other_drawer_items_summary">Items with no switch above, such as ones X adds later. Open the drawer once to list them.</string>
+    <string name="other_drawer_items_empty">No other items. Items X adds that have no switch above show here once the drawer lists them.</string>
+    <string name="hidden_drawer_items">Hidden drawer items</string>
+    <string name="seen_drawer_items">Drawer items seen</string>
+    <string name="deepl_key">DeepL key</string>
+    <string name="deepl_key_summary">Your DeepL API key, sent only to DeepL. Free keys work too. Exported settings include it.</string>
+    <string name="libre_translate_address">LibreTranslate address</string>
+    <string name="libre_translate_address_summary">A LibreTranslate server, such as your own.</string>
+    <string name="libre_translate_key">LibreTranslate key</string>
+    <string name="libre_translate_key_summary">Only if the server asks for one. Exported settings include it.</string>
+    <string name="translation_language">Translate into</string>
+    <string name="translation_language_summary">A language code such as bn or pt-BR. Leave it empty for X\'s language.</string>
+    <string name="translation_language_unknown">No language has this code.</string>
+    <string name="post_translator_deepl" translatable="false">DeepL</string>
+    <string name="post_translator_libretranslate" translatable="false">LibreTranslate</string>
 </resources>

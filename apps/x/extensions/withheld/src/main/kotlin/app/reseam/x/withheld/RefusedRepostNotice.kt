@@ -8,14 +8,14 @@ import app.reseam.bundle.objects
 import app.reseam.bundle.showToast
 import app.reseam.x.api.GraphqlResponse
 import app.reseam.x.api.GraphqlRewriter
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.TimelineSettings
 import app.reseam.x.settings.XStrings
 
 // X resolves a repost under the viewer's country, so a withheld post is "not found" there
 // while likes, bookmarks, replies and quotes of it go through. X itself shows nothing.
 internal class RefusedRepostNotice(private val context: Context) : GraphqlRewriter {
     override val isEnabled: Boolean
-        get() = XSettings.showWithheldPosts.value
+        get() = TimelineSettings.showWithheldPosts.value
 
     override fun rewrite(response: GraphqlResponse): Boolean {
         if (response.operation != REPOST_OPERATION) return false

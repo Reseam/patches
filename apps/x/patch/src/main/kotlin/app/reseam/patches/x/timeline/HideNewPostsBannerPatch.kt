@@ -10,15 +10,15 @@ import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.forceFlagWhen
 import app.reseam.patches.x.core.xSettings
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.TimelineSettings
 import app.reseam.x.settings.XStrings
 
 val hideNewPostsBanner = patch(XPatchStrings.hideNewPostsBanner) {
     description(XPatchStrings.hideNewPostsBannerDescription)
     compatibleWith(X)
-    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, XSettings.hideNewPostsBanner))
+    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, TimelineSettings.hideNewPostsBanner))
 
     execute {
-        forceFlagWhen(", isEligibleToShowPill=", XSettings.hideNewPostsBanner, false)
+        forceFlagWhen(", isEligibleToShowPill=", TimelineSettings.hideNewPostsBanner, false)
     }
 }

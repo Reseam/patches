@@ -11,6 +11,8 @@
     <string name="hide_following_tab_summary">首页只显示“为你推荐”。开启“隐藏‘为你推荐’标签页”时无效。</string>
     <string name="hide_add_tab">隐藏“添加”标签页</string>
     <string name="hide_add_tab_summary">同时隐藏首页标签页旁的 + 按钮。</string>
+    <string name="hide_home_tabs">隐藏主页标签</string>
+    <string name="hide_home_tabs_summary">隐藏包含“为你推荐”“正在关注”和置顶列表的那一行。主页会停留在打开时的标签。</string>
     <string name="hide_promotion_prompts">隐藏推广提示</string>
     <string name="hide_ads">隐藏广告</string>
     <string name="hide_premium_upsells">隐藏 Premium 推销</string>
@@ -28,6 +30,11 @@
     <string name="save_all_media">询问要保存哪些媒体</string>
     <string name="save_all_media_summary">当帖子包含多张照片、多个 GIF 或视频时，询问要保存哪些。</string>
     <string name="download_button">帖子上的下载按钮</string>
+    <string name="photo_picker">照片选择器</string>
+    <string name="photo_picker_summary">为帖子和聊天选取照片和视频的位置。X 的图库需要访问你的照片。</string>
+    <string name="photo_picker_x">由 X 决定</string>
+    <string name="photo_picker_gallery">X 的图库</string>
+    <string name="photo_picker_phone">手机的照片选择器</string>
     <string name="show_sensitive_media">显示敏感媒体</string>
     <string name="show_sensitive_media_summary">显示敏感媒体，不加模糊或警告。</string>
     <string name="download_post">下载</string>
@@ -40,6 +47,8 @@
     <string name="save_media_photo">照片 <xliff:g id="number">%1$d</xliff:g></string>
     <string name="save_media_video">视频 <xliff:g id="number">%1$d</xliff:g></string>
     <string name="save_media_gif">GIF <xliff:g id="number">%1$d</xliff:g></string>
+    <string name="save_media_stitch_across">从左到右拼接</string>
+    <string name="save_media_stitch_down">从上到下拼接</string>
     <string name="download_started">已开始下载</string>
     <string name="login_exported">登录信息已复制到剪贴板</string>
     <string name="login_export_empty">没有可导出的帐户</string>
@@ -71,8 +80,25 @@
     <string name="hide_videos_for_you">隐藏“为你推荐的视频”</string>
     <string name="hide_discover_more">隐藏“发现更多”</string>
     <string name="hide_discover_more_summary">X 在帖子回复下方推荐的帖子。</string>
+    <string name="hide_replies">隐藏回复</string>
+    <string name="hide_replies_summary">你打开的帖子不显示回复，只显示作者自己的串文。</string>
     <string name="hide_sensitive_posts">隐藏敏感帖子</string>
     <string name="hide_sensitive_posts_summary">X 标记为敏感的帖子，例如成人内容或暴力内容，适用于时间线、回复和搜索。</string>
+    <string name="hide_sensitive_accounts">隐藏敏感账号</string>
+    <string name="hide_sensitive_accounts_summary">它们的帖子，以及搜索和推荐中的这些账号本身。你关注的账号仍会显示。</string>
+    <string name="hide_ai_media_posts">隐藏含 AI 媒体的帖子</string>
+    <string name="hide_ai_media_posts_summary">照片或视频带有“AI 生成”标签的帖子。</string>
+    <string name="hide_paid_check_mark_posts">隐藏 Premium 账号的帖子</string>
+    <string name="hide_paid_check_mark_posts_summary">适用于主页、探索、搜索和回复。你关注的账号仍会显示。</string>
+    <string name="hide_muted_words">始终隐藏屏蔽的字词</string>
+    <string name="hide_muted_words_summary">隐藏所有含有你在 X 中屏蔽的字词的帖子，包括照片说明和被引用的帖子。</string>
+    <string name="show_account_location">显示账号所在地</string>
+    <string name="show_account_location_summary">在作者名称旁显示 X 所标注的账号所在国家或地区的旗帜。点按可查看名称。旗帜来自 X-Posed 的社区缓存，该缓存能看到你的 IP 地址和你滑过的账号。缓存中没有的账号，可点按图钉向 X 查询。X 的回答会共享到该缓存。</string>
+    <string name="account_based_in">账号所在地：<xliff:g id="place">%1$s</xliff:g></string>
+    <string name="account_based_in_uncertain">账号所在地：<xliff:g id="place">%1$s</xliff:g>。X 表示该账号可能在使用 VPN。</string>
+    <string name="account_location_ask">向 X 查询此账号的所在地</string>
+    <string name="account_location_unknown">X 未说明此账号的所在地。</string>
+    <string name="account_location_unavailable">X 没有响应。请稍后再试。</string>
     <string name="show_withheld_posts">显示被限制的帖子</string>
     <string name="show_withheld_posts_summary">从 FxTwitter 加载被限制的帖子和个人资料，FxTwitter 能看到你的 IP 地址和你打开的内容。</string>
     <string name="withheld_repost_refused">X 不允许转发被限制的帖子。请改用“引用”。</string>
@@ -98,12 +124,21 @@
     <string name="hide_repost_counts">隐藏转帖数</string>
     <string name="hide_like_counts">隐藏喜欢数</string>
     <string name="hide_bookmark_counts">隐藏书签数</string>
+    <string name="show_opened_post_counts">在打开的帖子中显示数量</string>
+    <string name="show_opened_post_counts_summary">仅在时间线中隐藏你选择的数量。</string>
+    <string name="exact_view_counts">显示准确浏览量</string>
+    <string name="exact_view_counts_summary">12,345 而不是 1.2万。</string>
+    <string name="hide_dislike">隐藏回复上的“踩”</string>
+    <string name="hide_dislike_summary">回复会改为显示浏览量。</string>
     <string name="hide_drawer_premium">隐藏 Premium</string>
+    <string name="hide_drawer_profile">隐藏“个人主页”</string>
     <string name="hide_drawer_money">隐藏 Money</string>
+    <string name="hide_drawer_calls">隐藏通话</string>
     <string name="hide_drawer_communities">隐藏社群</string>
     <string name="hide_drawer_sports">隐藏体育</string>
     <string name="hide_drawer_bookmarks">隐藏书签</string>
     <string name="hide_drawer_bookmarks_summary">在某些帐户上显示为“历史记录”。</string>
+    <string name="hide_drawer_articles">隐藏文章</string>
     <string name="hide_drawer_community_notes">隐藏社区笔记</string>
     <string name="hide_drawer_offline">隐藏离线</string>
     <string name="hide_drawer_offline_summary">隐藏离线保存的视频这一行。</string>
@@ -115,6 +150,8 @@
     <string name="hide_drawer_analytics">隐藏分析</string>
     <string name="hide_drawer_help_center">隐藏帮助中心</string>
     <string name="hide_drawer_feedback">隐藏反馈和问题</string>
+    <string name="hide_drawer_accounts">隐藏账号</string>
+    <string name="hide_drawer_follow_requests">隐藏关注请求</string>
     <string name="hide_notification_prompts">隐藏通知提示</string>
     <string name="block_installed_apps_scan">阻止扫描已安装的应用</string>
     <string name="block_installed_apps_scan_summary">阻止 X 报告你已安装的应用以投放定向广告。</string>
@@ -150,8 +187,18 @@
     <string name="hide_media_menu_offline_videos">隐藏离线视频选项</string>
     <string name="hide_media_menu_grok">隐藏 Grok 选项</string>
     <string name="hide_media_menu_grok_summary">“用 Grok 编辑图片”和“用 Grok 制作视频”。</string>
+    <string name="always_show_video_time">始终显示视频时间</string>
+    <string name="always_show_video_time_summary">在时间线的视频上显示剩余时间。</string>
+    <string name="disable_video_feed">关闭视频流</string>
+    <string name="disable_video_feed_summary">全屏播放器停留在你打开的视频上，不会滑动或跳到其他视频。</string>
+    <string name="play_videos_during_calls">通话时播放视频</string>
+    <string name="play_videos_during_calls_summary">带声音的视频会在通话时播放。</string>
+    <string name="not_interested_button">视频中的“不感兴趣”按钮</string>
+    <string name="not_interested_button_summary">位于全屏播放器的选项按钮旁。</string>
     <string name="phone_layout">大屏幕上使用手机布局</string>
     <string name="phone_layout_summary">在平板和展开的折叠屏手机上，导航栏保持在底部。</string>
+    <string name="filter_for_you_by_topic">按主题筛选“为你推荐”</string>
+    <string name="filter_for_you_by_topic_summary">在“为你推荐”菜单中选择要显示的主题。它会取代“暂停话题”。</string>
     <string name="glass_navigation_bar">玻璃质感导航栏</string>
     <string name="glass_navigation_bar_summary">显示 X 的半透明玻璃导航栏。</string>
     <string name="double_tap_seek">双击快进/快退</string>
@@ -168,9 +215,16 @@
     <string name="topic_snooze_length_month">30 天</string>
     <string name="topic_snooze_length_year">1 年</string>
     <string name="post_translator">翻译服务</string>
-    <string name="post_translator_summary">由谁翻译帖子。选择“无”会关闭帖子、简介和社区笔记的翻译。Reseam Translate 和 Google Translate 会收到它们翻译的文本。</string>
+    <string name="post_translator_summary">由谁翻译帖子。选择“无”会关闭帖子、简介和社区笔记的翻译。你选择的服务会收到它翻译的文本。</string>
     <string name="post_translator_none">无</string>
     <string name="post_translator_grok">Grok (X)</string>
+    <string name="post_translator_ai">使用自己密钥的 AI</string>
+    <string name="ai_translator_model">AI 模型</string>
+    <string name="ai_translator_model_summary">AI 服务中的模型名称。翻译费用由你的密钥支付。</string>
+    <string name="ai_translator_key">AI 密钥</string>
+    <string name="ai_translator_key_summary">你自己的 AI 服务密钥，只会发送到你设置的地址。导出的设置中包含此密钥。</string>
+    <string name="ai_translator_address">AI 地址</string>
+    <string name="ai_translator_address_summary">任何提供 OpenAI 兼容 API 的服务。</string>
     <string name="dark_theme">深色主题</string>
     <string name="dark_theme_summary">X 在夜间使用的背景。</string>
     <string name="dark_theme_lights_out">熄灯 (黑色)</string>
@@ -201,12 +255,18 @@
     <string name="hide_subscriptions_tab_summary">在创作者的个人资料上。</string>
     <string name="hide_extra_follower_tabs">隐藏多余的粉丝标签页</string>
     <string name="hide_extra_follower_tabs_summary">只保留“正在关注”和“关注者”。</string>
+    <string name="all_posts_tab">个人资料的“全部”视图</string>
+    <string name="all_posts_tab_summary">在个人资料中点按“帖子”并选择“全部”，即可一起查看帖子、转帖和回复。</string>
+    <string name="show_likes_count">显示你的点赞数</string>
+    <string name="show_likes_count_summary">位于“历史”的“点赞”旁。</string>
     <string name="hide_likes_tab">隐藏“喜欢”标签页</string>
     <string name="hide_likes_tab_summary">在你自己的个人资料上。</string>
     <string name="hide_grok_stories">隐藏 Grok 故事</string>
     <string name="hide_grok_stories_summary">隐藏“今日新闻”和其他由 Grok 编写的故事列表。“新闻”、“体育”和“娱乐”标签页只显示这些内容。</string>
     <string name="hide_explore_trends">隐藏“为你推荐”中的趋势</string>
     <string name="hide_explore_trends_summary">“趋势”标签页中仍会保留。</string>
+    <string name="hide_sports_scores">隐藏体育比分</string>
+    <string name="hide_sports_scores_summary">探索顶部的一排比赛。</string>
     <string name="hide_explore_posts">隐藏“为你推荐”中的“为你推荐的帖子”</string>
     <string name="hide_explore_posts_summary">X 在趋势下方列出的帖子。</string>
     <string name="hide_trending_tab">隐藏“趋势”标签页</string>
@@ -225,6 +285,9 @@
     <string name="navigation_tab_messages">消息</string>
     <string name="navigation_tab_communities">社区</string>
     <string name="navigation_tab_spaces">空间</string>
+    <string name="navigation_tab_bookmarks">书签</string>
+    <string name="navigation_tab_profile">个人资料</string>
+    <string name="navigation_tab_settings">设置</string>
     <string name="navigation_tab_none">无</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">广告</string>
@@ -267,4 +330,18 @@
     <string name="section_links">链接</string>
     <string name="section_login">登录信息</string>
     <string name="section_theme">主题</string>
+    <string name="other_drawer_items">其他侧边栏项目</string>
+    <string name="other_drawer_items_summary">上方没有开关的项目，例如 X 以后新增的项目。打开一次侧边栏后会显示在这里。</string>
+    <string name="other_drawer_items_empty">没有其他项目。X 新增的、上方没有开关的项目会在侧边栏显示后出现在这里。</string>
+    <string name="hidden_drawer_items">已隐藏的侧边栏项目</string>
+    <string name="seen_drawer_items">已出现的侧边栏项目</string>
+    <string name="deepl_key">DeepL 密钥</string>
+    <string name="deepl_key_summary">你的 DeepL API 密钥，只会发送给 DeepL。免费密钥也可以用。导出的设置会包含它。</string>
+    <string name="libre_translate_address">LibreTranslate 地址</string>
+    <string name="libre_translate_address_summary">LibreTranslate 服务器，例如你自己的。</string>
+    <string name="libre_translate_key">LibreTranslate 密钥</string>
+    <string name="libre_translate_key_summary">仅在服务器需要时填写。导出的设置会包含它。</string>
+    <string name="translation_language">翻译成</string>
+    <string name="translation_language_summary">语言代码，例如 bn 或 pt-BR。留空则使用 X 的语言。</string>
+    <string name="translation_language_unknown">没有使用此代码的语言。</string>
 </resources>

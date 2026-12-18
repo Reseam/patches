@@ -14,21 +14,21 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
-import app.reseam.x.settings.XSettings
 import app.reseam.patches.x.core.xSettings
 import app.reseam.patches.x.featureswitches.disableFeatureSwitches
 import app.reseam.patches.x.featureswitches.featureSwitchOverrides
+import app.reseam.x.settings.AdsSettings
 import app.reseam.x.settings.XStrings
 
 val hidePremiumUpsells = patch(XPatchStrings.hidePremiumUpsells) {
     description(XPatchStrings.hidePremiumUpsellsDescription)
     compatibleWith(X)
     dependsOn(featureSwitchOverrides)
-    settings(xSettings, section(XSettingsPages.Ads, XStrings.sectionPremium, XSettings.hidePremiumUpsells, XSettings.hideAppOpenPaywall))
+    settings(xSettings, section(XSettingsPages.Ads, XStrings.sectionPremium, AdsSettings.hidePremiumUpsells, AdsSettings.hideAppOpenPaywall))
 
     execute {
         disableFeatureSwitches(
-            XSettings.hidePremiumUpsells,
+            AdsSettings.hidePremiumUpsells,
             "subscriptions_upsells_get_verified_drawer_card_enabled",
             "subscriptions_upsells_get_verified_drawer_pill_enabled",
             "subscriptions_upsells_home_nav_follow_button_enabled",
@@ -55,9 +55,9 @@ val hidePremiumUpsells = patch(XPatchStrings.hidePremiumUpsells) {
             "x_lite_dismiss_ad_premium_upsell_enabled",
             "x_lite_quick_promote_premium_paywall_enabled",
         )
-        disableFeatureSwitches(XSettings.hideAppOpenPaywall, "premium_paywall_on_app_load_journey_enabled")
+        disableFeatureSwitches(AdsSettings.hideAppOpenPaywall, "premium_paywall_on_app_load_journey_enabled")
         // Both return a model or null; the UI already handles null as "nothing to show".
-        gate(XSettings.hidePremiumUpsells) {
+        gate(AdsSettings.hidePremiumUpsells) {
             homeNavUpgrade.alwaysReturnNull()
             premiumOffer.alwaysReturnNull()
             // The menu wraps the entry in listOfNotNull, so a null leaves it out.

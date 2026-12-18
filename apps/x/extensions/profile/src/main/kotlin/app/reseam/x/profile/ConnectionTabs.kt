@@ -6,7 +6,7 @@
 package app.reseam.x.profile
 
 import app.reseam.runtime.Export
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.ProfileSettings
 
 private const val SEGMENT = "segmentedTimelineId="
 private val extraTabs = setOf("verified_followers", "followers_you_follow", "subscribers", "subscriptions")
@@ -16,5 +16,5 @@ private fun segment(timeline: Any): String = timeline.toString().substringAfter(
 
 @Export
 fun visible(timelines: List<Any?>): List<Any?> =
-    if (!XSettings.hideExtraFollowerTabs.value) timelines
+    if (!ProfileSettings.hideExtraFollowerTabs.value) timelines
     else timelines.filterNot { it != null && segment(it) in extraTabs }

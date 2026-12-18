@@ -6,7 +6,7 @@
 package app.reseam.x.links
 
 import app.reseam.runtime.Export
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.LinkSettings
 import java.util.concurrent.ConcurrentHashMap
 
 private val expansions = ConcurrentHashMap<String, String>()
@@ -20,6 +20,6 @@ fun record(tco: String?, expanded: String?) {
 
 @Export
 fun canonical(url: String?): String? {
-    if (url == null || !XSettings.canonicalLinks.value) return url
+    if (url == null || !LinkSettings.canonicalLinks.value) return url
     return expansions[url] ?: url
 }

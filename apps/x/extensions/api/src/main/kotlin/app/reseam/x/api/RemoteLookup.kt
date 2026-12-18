@@ -11,7 +11,9 @@ import java.util.concurrent.Future
 import java.util.concurrent.TimeUnit
 import java.util.concurrent.TimeoutException
 
-private const val WAIT_MS = 4_000L
+/** How long a timeline may be held back for a lookup. */
+const val TIMELINE_WAIT_MS = 4_000L
+
 private const val FOUND_TTL_MS = 30 * 60_000L
 private const val MISSING_TTL_MS = 5 * 60_000L
 private const val MAX_ENTRIES = 1_000
@@ -22,8 +24,8 @@ private val network =
 /**
  * Values a rewriter fetches from another service, cached by key.
  *
- * X holds the screen until its response returns, so a lookup waits a fixed budget. A fetch that
- * finishes later still lands in the cache and shows on the next load.
+ * X holds the screen until its response returns, so a lookup waits only as long as its caller allows.
+ * A fetch that finishes later still lands in the cache and shows on the next load.
  */
 class RemoteLookup<K : Any, V : Any>(
     private val name: String,
@@ -41,8 +43,8 @@ class RemoteLookup<K : Any, V : Any>(
         }
     private val pending = HashMap<K, Future<Map<K, V>>>()
 
-    fun get(keys: Set<K>): Map<K, V> {
-        val deadline = SystemClock.elapsedRealtime() + WAIT_MS
+    fun get(keys: Set<K>, waitMs: Long = TIMELINE_WAIT_MS): Map<K, V> {
+        val deadline = SystemClock.elapsedRealtime() + waitMs
         val (cached, loads) =
             synchronized(this) {
                 val (fresh, stale) = keys.partition { entries[it]?.isFresh == true }

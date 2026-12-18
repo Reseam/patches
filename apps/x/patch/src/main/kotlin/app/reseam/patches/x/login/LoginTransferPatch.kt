@@ -13,17 +13,17 @@ import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.mainActivityOnCreate
 import app.reseam.patches.x.core.xSettings
 import app.reseam.x.login.bindings.LoginTransfer
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.AdvancedSettings
 import app.reseam.x.settings.XStrings
 
 val loginTransfer = patch(XPatchStrings.loginTransfer) {
     description(XPatchStrings.loginTransferDescription)
     compatibleWith(X)
     enabledByDefault(false)
-    settings(xSettings, section(XSettingsPages.Advanced, XStrings.sectionLogin, XSettings.showImportOnLaunch, XSettings.exportLogin))
+    settings(xSettings, section(XSettingsPages.Advanced, XStrings.sectionLogin, AdvancedSettings.showImportOnLaunch, AdvancedSettings.exportLogin))
 
     execute {
-        onAction(XSettings.exportLogin) { LoginTransfer.copyLogin(activity) }
+        onAction(AdvancedSettings.exportLogin) { LoginTransfer.copyLogin(activity) }
         // Import belongs where you land when signed out; settings need a login.
         mainActivityOnCreate.after { LoginTransfer.offerImport(thisObject) }
     }

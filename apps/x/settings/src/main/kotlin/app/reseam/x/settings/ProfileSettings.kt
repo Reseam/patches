@@ -1,0 +1,36 @@
+// SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
+package app.reseam.x.settings
+
+import app.reseam.patch.settings.Choice
+import app.reseam.patch.settings.SettingsGroup
+import app.reseam.patch.settings.Vector
+import app.reseam.patch.settings.choice
+import app.reseam.patch.settings.toggle
+
+object ProfileSettings : SettingsGroup(XStrings, X_KEYS) {
+    val hideRepliesTab by toggle(default = false, icon = Vector.lucide("message-circle-off"))
+    val hideHighlightsTab by toggle(default = false, icon = Vector.lucide("star-off"))
+    val hideArticlesTab by toggle(default = false, icon = Vector.lucide("newspaper"))
+    val hideMediaTab by toggle(default = false, icon = Vector.lucide("image-off"))
+    val hideRepostsTab by toggle(default = false, icon = Vector.lucide("repeat-2"))
+    val hideAffiliatesTab by toggle(default = false, icon = Vector.lucide("building"))
+    val hideSubscriptionsTab by toggle(default = false, icon = Vector.lucide("hand-coins"))
+    val hideExtraFollowerTabs by toggle(default = false, icon = Vector.lucide("users"))
+    val allPostsTab by toggle(default = false, icon = Vector.lucide("layers"))
+    val showLikesCount by toggle(default = false, icon = Vector.lucide("heart"))
+    val hideLikesTab by toggle(default = false, icon = Vector.lucide("heart-off"))
+
+    val defaultMediaTab by
+        choice(
+            default = "off",
+            choices =
+                listOf(
+                    Choice("photos", XStrings.defaultMediaTabPhotos),
+                    Choice("videos", XStrings.defaultMediaTabVideos),
+                    Choice("off", XStrings.defaultMediaTabOff),
+                ),
+            icon = Vector.lucide("images"),
+        )
+}

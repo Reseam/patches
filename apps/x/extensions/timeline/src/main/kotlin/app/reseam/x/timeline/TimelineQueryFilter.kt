@@ -21,7 +21,13 @@ private class Filter(val conditions: (alias: String) -> List<String>) {
     val enabled get() = toggle?.value == true
 }
 
-private val promoted = Filter { listOf("${it}promoted_metadata IS NULL") }
+// Explore's Promoted Trend Spotlight carries no promoted metadata, only its component's name.
+private val promoted = Filter {
+    listOf(
+        "${it}promoted_metadata IS NULL",
+        "COALESCE(instr(${it}client_event_info, CAST('promoted_trend_spotlight' AS BLOB)), 0) = 0",
+    )
+}
 private val recommendations = Filter { t -> recommendationPrefixes.map { "${t}entry_id NOT LIKE '$it%'" } }
 // A module's items carry the module's entry id as their prefix.
 private val videosForYou = Filter { listOf("${it}entry_id NOT LIKE 'video-carousel-%'") }
@@ -30,6 +36,7 @@ private val discoverMore = Filter { listOf("${it}entry_id NOT LIKE 'tweetdetailr
 private val exploreTrends = Filter {
     listOf("NOT (${it}timeline_id LIKE 'EXPLORE_FOR_YOU%' AND ${it}entry_id LIKE 'trend-%')")
 }
+private val sportsScores = Filter { listOf("${it}entry_id <> 'frame-JetfuelAllSportsCarousel'") }
 // Posts For You starts as a module of posts and continues as every later page, so the bottom cursor
 // that loads those pages goes too.
 private val explorePosts = Filter {
@@ -38,7 +45,7 @@ private val explorePosts = Filter {
             "(${it}entry_id LIKE 'tweet-%' OR ${it}entry_id LIKE 'cursor-bottom-%'))",
     )
 }
-private val filters = listOf(promoted, recommendations, videosForYou, stories, discoverMore, exploreTrends, explorePosts)
+private val filters = listOf(promoted, recommendations, videosForYou, stories, discoverMore, exploreTrends, sportsScores, explorePosts)
 
 @Export
 fun hidePromoted(key: String, defaultValue: Boolean) = promoted.register(key, defaultValue)
@@ -57,6 +64,9 @@ fun hideDiscoverMore(key: String, defaultValue: Boolean) = discoverMore.register
 
 @Export
 fun hideExploreTrends(key: String, defaultValue: Boolean) = exploreTrends.register(key, defaultValue)
+
+@Export
+fun hideSportsScores(key: String, defaultValue: Boolean) = sportsScores.register(key, defaultValue)
 
 @Export
 fun hideExplorePosts(key: String, defaultValue: Boolean) = explorePosts.register(key, defaultValue)

@@ -6,7 +6,6 @@ package app.reseam.patches.x.ailabels
 import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.appEntry
-import app.reseam.patch.before
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
@@ -20,20 +19,19 @@ import app.reseam.patches.x.core.COMPOSER
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XColors
 import app.reseam.patches.x.core.XSettingsPages
+import app.reseam.patches.x.core.addToPostHeaders
 import app.reseam.patches.x.core.androidView
-import app.reseam.patches.x.core.availablePost
 import app.reseam.patches.x.core.composerAtEntry
 import app.reseam.patches.x.core.mediaPhoto
-import app.reseam.patches.x.core.postHeader
 import app.reseam.patches.x.core.unitInstance
 import app.reseam.patches.x.core.xApi
 import app.reseam.patches.x.core.xPosts
 import app.reseam.patches.x.core.xSettings
 import app.reseam.x.ailabels.bindings.XAiLabels
-import app.reseam.x.postheader.bindings.ImageLabelFactory
-import app.reseam.x.postheader.bindings.ImageLabelUpdate
-import app.reseam.x.postheader.bindings.TextLabelFactory
-import app.reseam.x.postheader.bindings.TextLabelUpdate
+import app.reseam.x.compose.bindings.ImageLabelFactory
+import app.reseam.x.compose.bindings.ImageLabelUpdate
+import app.reseam.x.compose.bindings.TextLabelFactory
+import app.reseam.x.compose.bindings.TextLabelUpdate
 import app.reseam.x.settings.XStrings
 
 val showAiLabels = patch(AiLabelsPatchStrings.showAiLabels) {
@@ -59,18 +57,9 @@ val showAiLabels = patch(AiLabelsPatchStrings.showAiLabels) {
             returnValue(staticField(unitInstance))
         }
 
-        // The text label sits in the header row just before the options button, so it lays out like X's own
-        // header items. It is composed for every post, keeping the composition's shape fixed.
-        val (optionsButton, postHeaders) = postHeader()
-        postHeaders.all.forEach { header ->
-            val composer = header.composerAtEntry()
-            header.points { calls(optionsButton) }.forEach {
-                before {
-                    XAiLabels.applyPalette(call(XColors.current, local(composer)))
-                    val update = newInstance(TextLabelUpdate.descriptor, "(${Type.Object})V", paramOfType(availablePost.descriptor))
-                    androidView(newInstance(TextLabelFactory.descriptor), update, local(composer))
-                }
-            }
+        addToPostHeaders { post, composer ->
+            XAiLabels.applyPalette(call(XColors.current, composer))
+            androidView(newInstance(TextLabelFactory.descriptor), newInstance(TextLabelUpdate.descriptor, "(${Type.Object})V", post), composer)
         }
 
         // The image label follows the photo in its box, so it draws on top, at the box's default top start

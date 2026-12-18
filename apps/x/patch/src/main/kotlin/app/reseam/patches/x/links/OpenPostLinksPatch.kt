@@ -12,16 +12,16 @@ import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.LinkSettings
 import app.reseam.x.settings.XStrings
 
 val openPostLinks = patch(XPatchStrings.openPostLinks) {
     description(XPatchStrings.openPostLinksDescription)
     compatibleWith(X)
-    settings(xSettings, section(XSettingsPages.Links, XStrings.sectionLinks, XSettings.openPostLinks))
+    settings(xSettings, section(XSettingsPages.Links, XStrings.sectionLinks, LinkSettings.openPostLinks))
 
     execute {
-        gate(XSettings.openPostLinks) { injectionOptedOut.alwaysReturn(true) }
+        gate(LinkSettings.openPostLinks) { injectionOptedOut.alwaysReturn(true) }
     }
 }
 

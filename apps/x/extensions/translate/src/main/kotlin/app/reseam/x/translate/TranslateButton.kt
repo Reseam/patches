@@ -4,7 +4,6 @@
 package app.reseam.x.translate
 
 import app.reseam.translate.TranslationKey
-import app.reseam.translate.engineLanguage
 import app.reseam.x.api.ApiRequest
 import app.reseam.x.api.ApiResponder
 import java.util.Locale
@@ -14,21 +13,24 @@ import java.util.Locale
  * other kinds of content, and posts it has no text for, still go to Grok.
  */
 internal object TranslateButton : ApiResponder {
+    private const val REQUEST_WAIT_MS = 20_000L
+
     override val path = "/2/grok/translation.json"
 
     override val isEnabled: Boolean
         get() = Translator.selected.service != null
 
     override fun respond(request: ApiRequest): String? {
-        val service = Translator.selected.service ?: return null
+        val translator = Translator.selected
+        val service = translator.service?.invoke() ?: return null
         val asked = request.json ?: return null
         if (asked.optString("content_type") != "POST") return null
         val post = SeenPosts[asked.getString("id")] ?: return null
-        val target = engineLanguage(Locale.forLanguageTag(asked.getString("dst_lang")))
+        val target = targetLanguage(Locale.forLanguageTag(asked.getString("dst_lang")))
         val languages = service.languages() ?: return null
         if (post.language !in languages || target !in languages) return null
         val key = TranslationKey(post.language, target, post.text)
-        val translation = Translations.get(service, setOf(key))[key] ?: return null
+        val translation = Translations.get(translator, setOf(key), REQUEST_WAIT_MS)[key] ?: return null
         return TranslationShapes.requested(translation, post.entities).toString()
     }
 }

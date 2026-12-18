@@ -3,7 +3,9 @@
 
 package app.reseam.patches.x.core
 
+import app.reseam.patch.ClassTarget
 import app.reseam.patch.CodeScope
+import app.reseam.patch.FieldTarget
 import app.reseam.patch.MethodLocal
 import app.reseam.patch.MethodTarget
 import app.reseam.patch.Type
@@ -19,6 +21,7 @@ const val COMPOSER = "Landroidx/compose/runtime/Composer;"
 const val MODIFIER = "Landroidx/compose/ui/Modifier;"
 const val FUNCTION0 = "Lkotlin/jvm/functions/Function0;"
 const val FUNCTION1 = "Lkotlin/jvm/functions/Function1;"
+const val FUNCTION2 = "Lkotlin/jvm/functions/Function2;"
 
 val xIcon = klass("xIcon") { strings("Icon(drawableRes=") }
 
@@ -27,15 +30,17 @@ private val modifierCompanionClass = klass("modifierCompanion") {
     strings("Modifier")
     implements(MODIFIER)
 }
-private val modifierCompanion = fieldTarget("modifierCompanion") {
-    modifierCompanionClass.classDef.staticFields.single { it.fieldType == modifierCompanionClass.descriptor }.ref
-}
+val modifierCompanion = modifierCompanionClass.singleton("modifierCompanion")
 
 private val androidViewComposable = method("androidView") {
     params(FUNCTION1, MODIFIER, FUNCTION1, COMPOSER, Type.Int, Type.Int)
     returns(Type.Void)
     custom { owner.startsWith("Landroidx/compose/ui/viewinterop/") }
 }
+
+/** The instance of a Kotlin object. */
+fun ClassTarget.singleton(name: String): FieldTarget =
+    fieldTarget(name) { classDef.staticFields.single { it.fieldType == descriptor }.ref }
 
 /** Composes the Android view [factory] makes, handing it to [update] on every recomposition. */
 fun CodeScope.androidView(factory: ValueRef, update: ValueRef, composer: ValueRef) {

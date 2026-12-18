@@ -6,10 +6,10 @@
 package app.reseam.x.profile
 
 import app.reseam.runtime.Export
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.ProfileSettings
 
 @Export
 fun initialSubTab(subTabs: List<Enum<*>>, initial: Enum<*>): Enum<*> {
-    val chosen = XSettings.defaultMediaTab.value
+    val chosen = ProfileSettings.defaultMediaTab.value
     return subTabs.firstOrNull { it.name.equals(chosen, ignoreCase = true) } ?: initial
 }

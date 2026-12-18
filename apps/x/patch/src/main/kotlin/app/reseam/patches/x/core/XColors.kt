@@ -3,10 +3,12 @@
 
 package app.reseam.patches.x.core
 
+import app.reseam.patch.Type
 import app.reseam.patch.dex.Opcode
 import app.reseam.patch.dex.fieldRef
 import app.reseam.patch.dex.invokeRegisters
 import app.reseam.patch.dex.opcode
+import app.reseam.patch.dex.ref
 import app.reseam.patch.dex.regA
 import app.reseam.patch.dex.regB
 import app.reseam.patch.dex.stringValue
@@ -37,7 +39,9 @@ internal object XColors {
     val foregroundBrand = labelled("foregroundBrand")
     val borderNormal = labelled("borderNormal")
     val buttonPrimary = labelled("buttonPrimary")
-    val isLight = labelled("isLight")
+    val isLight = fieldTarget("xColors.isLight") {
+        colors.classDef.instanceFields.single { it.fieldType == Type.Boolean }.ref
+    }
 
     private fun labelled(name: String) = fieldTarget("xColors.$name") {
         fieldsByLabel()[name] ?: error("XColors has no $name")

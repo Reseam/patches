@@ -4,25 +4,38 @@
 package app.reseam.bundle
 
 import android.app.DownloadManager
-import android.content.ContentResolver
 import android.content.Context
 import android.net.Uri
+import android.os.Build
 import android.os.Environment
-import android.provider.DocumentsContract
-import kotlin.concurrent.thread
+import android.provider.MediaStore
+import java.io.InputStream
+import java.io.OutputStream
 
 /** Where media apps look for each kind of media. */
 enum class MediaKind(val publicDir: String) {
     IMAGE(Environment.DIRECTORY_PICTURES),
     VIDEO(Environment.DIRECTORY_MOVIES),
     AUDIO(Environment.DIRECTORY_MUSIC),
+    ;
+
+    val collection: Uri
+        get() = when (this) {
+            IMAGE -> MediaStore.Images.Media.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)
+            VIDEO -> MediaStore.Video.Media.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)
+            AUDIO -> MediaStore.Audio.Media.getContentUri(MediaStore.VOLUME_EXTERNAL_PRIMARY)
+        }
 }
+
+/** Writes a downloaded body to its file, so a save can repair what the server sent. */
+typealias MediaCopy = (InputStream, OutputStream) -> Unit
 
 /**
  * Saves [url] as [filename] where the gallery indexes it: into the SAF tree the user picked (a
  * `content://` [folder]), or the public [kind] folder with [folder] as a subdirectory. A SAF write
  * streams on a background thread; the rest go through [DownloadManager] with a completion
- * notification. Returns false only when nothing could be started.
+ * notification, unless a [copy] has to see the body, which streams into the media store instead.
+ * Returns false only when nothing could be started.
  */
 fun Context.saveMedia(
     folder: String,
@@ -32,11 +45,11 @@ fun Context.saveMedia(
     kind: MediaKind,
     headers: Map<String, String> = emptyMap(),
     notificationDescription: String? = null,
+    copy: MediaCopy? = null,
 ): Boolean {
     val target = folder.trim()
-    if (target.startsWith("content://")) {
-        streamToTree(Uri.parse(target), filename, mimeType, url, headers)
-        return true
+    if (target.startsWith("content://") || (copy != null && Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q)) {
+        return saveMediaContent(target, filename, mimeType, kind) { output -> download(url, headers, filename, output, copy ?: plainCopy) }
     }
     val manager = getSystemService(DownloadManager::class.java) ?: return false
     val relative = if (target.isEmpty()) filename else "$target/$filename"
@@ -53,52 +66,22 @@ fun Context.saveMedia(
     return true
 }
 
-private fun Context.streamToTree(
-    tree: Uri,
-    filename: String,
-    mimeType: String,
-    url: String,
-    headers: Map<String, String>,
-) {
-    val resolver = applicationContext.contentResolver
-    thread(name = "reseam-download") {
-        runCatching { writeToTree(resolver, tree, filename, mimeType, url, headers) }
-            .onFailure { Logger.error(it) { "SAF download failed for $filename" } }
-    }
-}
+private val plainCopy: MediaCopy = { input, output -> input.copyTo(output, 16 * 1024) }
 
-private fun writeToTree(
-    resolver: ContentResolver,
-    tree: Uri,
-    filename: String,
-    mimeType: String,
-    url: String,
-    headers: Map<String, String>,
-) {
-    val parent =
-        DocumentsContract.buildDocumentUriUsingTree(tree, DocumentsContract.getTreeDocumentId(tree))
-    val file =
-        DocumentsContract.createDocument(resolver, parent, mimeType, filename)
-            ?: return Logger.error { "createDocument returned null for $filename" }
-    val stream =
-        resolver.openOutputStream(file)
-            ?: return Logger.error { "openOutputStream returned null for $file" }
-    // A failed stream close must not turn a completed download into a failure.
-    stream.useReleasing({ runCatching { close() } }) { output ->
-        openHttp(url) {
-            requestMethod = "GET"
-            headers.forEach { (name, value) -> setRequestProperty(name, value) }
-            connectTimeout = 15000
-            readTimeout = 30000
-            connect()
-            if (responseCode in 200..299) {
-                inputStream.useReleasing({ runCatching { close() } }) { input ->
-                    input.copyTo(output, 16 * 1024)
-                    output.flush()
-                }
-            } else {
-                Logger.error { "HTTP $responseCode fetching $filename" }
-            }
+private fun download(url: String, headers: Map<String, String>, filename: String, output: OutputStream, copy: MediaCopy): Boolean =
+    openHttp(url) {
+        requestMethod = "GET"
+        headers.forEach { (name, value) -> setRequestProperty(name, value) }
+        connectTimeout = 15000
+        readTimeout = 30000
+        connect()
+        if (responseCode !in 200..299) {
+            Logger.error { "HTTP $responseCode fetching $filename" }
+            return@openHttp false
         }
+        inputStream.useReleasing({ runCatching { close() } }) { input ->
+            copy(input, output)
+            output.flush()
+        }
+        true
     }
-}

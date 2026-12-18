@@ -8,7 +8,7 @@ import app.reseam.bundle.objects
 import app.reseam.x.api.GraphqlResponse
 import app.reseam.x.api.GraphqlRewriter
 import app.reseam.x.api.RemoteLookup
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.TimelineSettings
 import org.json.JSONObject
 
 internal object WithheldRewriter : GraphqlRewriter {
@@ -21,7 +21,7 @@ internal object WithheldRewriter : GraphqlRewriter {
     private val profileLookup = RemoteLookup("FxTwitter profile", ::eachAlone) { fetchEach(it, FxTwitter::profile) }
 
     override val isEnabled: Boolean
-        get() = XSettings.showWithheldPosts.value
+        get() = TimelineSettings.showWithheldPosts.value
 
     override fun rewrite(response: GraphqlResponse): Boolean {
         val tab = ProfileTab.of(response.operation)

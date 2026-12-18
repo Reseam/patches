@@ -3,17 +3,24 @@
 
 package app.reseam.patches.x.core
 
+import app.reseam.patch.CodeScope
 import app.reseam.patch.MethodTarget
 import app.reseam.patch.MethodsTarget
 import app.reseam.patch.PatchRuntime
+import app.reseam.patch.ValueRef
+import app.reseam.patch.before
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.methods
+import app.reseam.patch.points
 
 // The Compose model every post on every screen becomes before it is drawn.
 val availablePost = klass("availablePost") { strings("AvailablePost(entryId=") }
 
 val postOptionsState = klass("postOptionsState") { strings("PostOptionsState(showOptionsDialog=") }
+
+/** What a post's buttons and options do: reply, like, report and the rest. */
+val actionType = klass("actionType") { enumConstants("ViewCount", "UndoRetweet") }
 
 val mediaPhoto = klass("mediaPhoto") { strings("MediaContentImage(mediaId=") }
 
@@ -21,9 +28,9 @@ val mediaPhoto = klass("mediaPhoto") { strings("MediaContentImage(mediaId=") }
 data class PostHeader(val optionsButton: MethodTarget, val headers: MethodsTarget)
 
 fun PatchRuntime.postHeader(): PostHeader {
-    val optionsLabel = resources.id("string", "button_action_options_tweet") ?: error("string/button_action_options_tweet missing")
+    val optionsLabel = stringId("button_action_options_tweet")
     val optionsButton = method("postOptionsButton") {
-        literals(optionsLabel.toLong())
+        literals(optionsLabel)
         param(0, postOptionsState.descriptor)
     }
     val headers = methods("postHeaders") {
@@ -31,4 +38,19 @@ fun PatchRuntime.postHeader(): PostHeader {
         calls(optionsButton)
     }
     return PostHeader(optionsButton, headers)
+}
+
+/**
+ * Adds what [draw] composes to every post's header, just before the options button, so it lays out like X's own
+ * header items. [draw] gets the post and the Composer, and must draw for every post: that keeps the
+ * composition's shape fixed.
+ */
+fun PatchRuntime.addToPostHeaders(draw: CodeScope.(post: ValueRef, composer: ValueRef) -> Unit) {
+    val (optionsButton, postHeaders) = postHeader()
+    postHeaders.all.forEach { header ->
+        val composer = header.composerAtEntry()
+        header.points { calls(optionsButton) }.forEach {
+            before { draw(paramOfType(availablePost.descriptor), local(composer)) }
+        }
+    }
 }

@@ -11,6 +11,8 @@
     <string name="hide_following_tab_summary">تعرض «الرئيسية» علامة التبويب «لك» فقط. لا أثر له عند تفعيل «إخفاء علامة التبويب لك».</string>
     <string name="hide_add_tab">إخفاء علامة التبويب «إضافة»</string>
     <string name="hide_add_tab_summary">يُخفي أيضًا الزر + بجانب علامات تبويب «الرئيسية».</string>
+    <string name="hide_home_tabs">إخفاء علامات تبويب الرئيسية</string>
+    <string name="hide_home_tabs_summary">يخفي الصف الذي فيه «لك» و«المتابَعون» والقوائم المثبتة. تبقى الرئيسية على علامة التبويب التي تفتح عليها.</string>
     <string name="hide_promotion_prompts">إخفاء دعوات الترويج</string>
     <string name="hide_ads">إخفاء الإعلانات</string>
     <string name="hide_premium_upsells">إخفاء عروض الترقية إلى Premium</string>
@@ -28,6 +30,11 @@
     <string name="save_all_media">السؤال عن الوسائط المراد حفظها</string>
     <string name="save_all_media_summary">عندما يحتوي المنشور على عدة صور أو صور GIF أو فيديوهات، يسألك عمّا تريد حفظه.</string>
     <string name="download_button">زر التنزيل على المنشورات</string>
+    <string name="photo_picker">أداة اختيار الصور</string>
+    <string name="photo_picker_summary">المكان الذي تختار منه الصور ومقاطع الفيديو للمنشورات والدردشات. يحتاج معرض X إلى الوصول إلى صورك.</string>
+    <string name="photo_picker_x">ترك القرار لـ X</string>
+    <string name="photo_picker_gallery">معرض X</string>
+    <string name="photo_picker_phone">أداة اختيار الصور في الهاتف</string>
     <string name="show_sensitive_media">إظهار الوسائط الحساسة</string>
     <string name="show_sensitive_media_summary">يعرض الوسائط الحساسة دون تمويه أو تحذير.</string>
     <string name="download_post">تنزيل</string>
@@ -42,6 +49,8 @@
     <string name="save_media_photo">الصورة <xliff:g id="number">%1$d</xliff:g></string>
     <string name="save_media_video">فيديو <xliff:g id="number">%1$d</xliff:g></string>
     <string name="save_media_gif">صورة GIF رقم <xliff:g id="number">%1$d</xliff:g></string>
+    <string name="save_media_stitch_across">دمج من اليسار إلى اليمين</string>
+    <string name="save_media_stitch_down">دمج من الأعلى إلى الأسفل</string>
     <string name="download_started">بدأ التنزيل</string>
     <string name="login_exported">تم نسخ بيانات الدخول إلى الحافظة</string>
     <string name="login_export_empty">لا يوجد حساب لتصديره</string>
@@ -73,8 +82,25 @@
     <string name="hide_videos_for_you">إخفاء «فيديوهات لك»</string>
     <string name="hide_discover_more">إخفاء «اكتشف المزيد»</string>
     <string name="hide_discover_more_summary">المنشورات التي يقترحها X أسفل ردود المنشور.</string>
+    <string name="hide_replies">إخفاء الردود</string>
+    <string name="hide_replies_summary">لا تُظهر المنشورات التي تفتحها ردودًا، بل سلسلة صاحبها فقط.</string>
     <string name="hide_sensitive_posts">إخفاء المنشورات الحساسة</string>
     <string name="hide_sensitive_posts_summary">المنشورات التي يصنّفها X حساسة، مثل محتوى البالغين أو العنف، في الخطوط الزمنية والردود والبحث.</string>
+    <string name="hide_sensitive_accounts">إخفاء الحسابات الحساسة</string>
+    <string name="hide_sensitive_accounts_summary">منشوراتها، والحسابات نفسها في البحث والاقتراحات. تبقى الحسابات التي تتابعها ظاهرة.</string>
+    <string name="hide_ai_media_posts">إخفاء المنشورات ذات وسائط الذكاء الاصطناعي</string>
+    <string name="hide_ai_media_posts_summary">المنشورات التي تحمل صورها أو مقاطعها تصنيف «صُنع باستخدام الذكاء الاصطناعي».</string>
+    <string name="hide_paid_check_mark_posts">إخفاء منشورات حسابات Premium</string>
+    <string name="hide_paid_check_mark_posts_summary">في الرئيسية و«استكشاف» والبحث والردود. تبقى الحسابات التي تتابعها ظاهرة.</string>
+    <string name="hide_muted_words">إخفاء الكلمات المكتومة دائمًا</string>
+    <string name="hide_muted_words_summary">يُخفي كل منشور يحتوي على كلمة كتمتها في X، حتى في وصف صورة أو منشور مقتبس.</string>
+    <string name="show_account_location">إظهار موقع الحساب</string>
+    <string name="show_account_location_summary">علم بجانب اسم صاحب المنشور يمثّل البلد الذي يقول X إن الحساب موجود فيه. اضغط عليه لمعرفة الاسم. تُحمَّل الأعلام من ذاكرة X-Posed المشتركة، التي ترى عنوان IP الخاص بك والحسابات التي تمرّ بها. إذا لم تعرف حسابًا، فاضغط على الدبوس لتسأل X. تُشارَك إجابة X مع الذاكرة المشتركة.</string>
+    <string name="account_based_in">الحساب موجود في <xliff:g id="place">%1$s</xliff:g></string>
+    <string name="account_based_in_uncertain">الحساب موجود في <xliff:g id="place">%1$s</xliff:g>. يقول X إنه ربما يستخدم شبكة VPN.</string>
+    <string name="account_location_ask">اسأل X أين يوجد هذا الحساب</string>
+    <string name="account_location_unknown">لا يقول X أين يوجد هذا الحساب.</string>
+    <string name="account_location_unavailable">لا يستجيب X. حاول مرة أخرى لاحقًا.</string>
     <string name="show_withheld_posts">إظهار المنشورات المحجوبة</string>
     <string name="show_withheld_posts_summary">يحمّل المنشورات والملفات الشخصية المحجوبة من FxTwitter، الذي يرى عنوان IP الخاص بك وما تفتحه.</string>
     <string name="withheld_repost_refused">يمنع X إعادة نشر المنشورات المحجوبة. استخدم الاقتباس بدلًا من ذلك.</string>
@@ -100,12 +126,21 @@
     <string name="hide_repost_counts">إخفاء عدد إعادات النشر</string>
     <string name="hide_like_counts">إخفاء عدد الإعجابات</string>
     <string name="hide_bookmark_counts">إخفاء عدد العلامات المرجعية</string>
+    <string name="show_opened_post_counts">إظهار الأعداد في المنشورات المفتوحة</string>
+    <string name="show_opened_post_counts_summary">يُخفي الأعداد التي اخترتها في الخطوط الزمنية فقط.</string>
+    <string name="exact_view_counts">إظهار عدد المشاهدات بدقة</string>
+    <string name="exact_view_counts_summary">١٢٬٣٤٥ بدلًا من ١٢ ألفًا.</string>
+    <string name="hide_dislike">إخفاء عدم الإعجاب في الردود</string>
+    <string name="hide_dislike_summary">تظهر مشاهدات الردود مكانه.</string>
     <string name="hide_drawer_premium">إخفاء Premium</string>
+    <string name="hide_drawer_profile">إخفاء «الملف الشخصي»</string>
     <string name="hide_drawer_money">إخفاء Money</string>
+    <string name="hide_drawer_calls">إخفاء المكالمات</string>
     <string name="hide_drawer_communities">إخفاء المجتمعات</string>
     <string name="hide_drawer_sports">إخفاء الرياضة</string>
     <string name="hide_drawer_bookmarks">إخفاء العلامات المرجعية</string>
     <string name="hide_drawer_bookmarks_summary">يظهر باسم «السجلّ» في بعض الحسابات.</string>
+    <string name="hide_drawer_articles">إخفاء المقالات</string>
     <string name="hide_drawer_community_notes">إخفاء ملاحظات المجتمع</string>
     <string name="hide_drawer_offline">إخفاء «بلا اتصال»</string>
     <string name="hide_drawer_offline_summary">يُخفي صف الفيديوهات المحفوظة للمشاهدة بلا اتصال.</string>
@@ -117,6 +152,8 @@
     <string name="hide_drawer_analytics">إخفاء التحليلات</string>
     <string name="hide_drawer_help_center">إخفاء مركز المساعدة</string>
     <string name="hide_drawer_feedback">إخفاء الملاحظات والمشكلات</string>
+    <string name="hide_drawer_accounts">إخفاء الحسابات</string>
+    <string name="hide_drawer_follow_requests">إخفاء طلبات المتابعة</string>
     <string name="hide_notification_prompts">إخفاء دعوات الإشعارات</string>
     <string name="block_installed_apps_scan">حظر فحص التطبيقات المثبَّتة</string>
     <string name="block_installed_apps_scan_summary">يمنع X من إرسال قائمة تطبيقاتك المثبَّتة لاستهداف الإعلانات.</string>
@@ -152,8 +189,18 @@
     <string name="hide_media_menu_offline_videos">إخفاء خيارات «الفيديوهات دون اتصال»</string>
     <string name="hide_media_menu_grok">إخفاء خيارات Grok</string>
     <string name="hide_media_menu_grok_summary">«تعديل الصورة باستخدام Grok» و«إنشاء فيديو باستخدام Grok».</string>
+    <string name="always_show_video_time">إظهار وقت الفيديو دائمًا</string>
+    <string name="always_show_video_time_summary">الوقت المتبقي على مقاطع الفيديو في الخطوط الزمنية.</string>
+    <string name="disable_video_feed">تعطيل خلاصة الفيديو</string>
+    <string name="disable_video_feed_summary">يبقى المشغّل بملء الشاشة على الفيديو الذي فتحته، دون تمرير أو انتقال إلى غيره.</string>
+    <string name="play_videos_during_calls">تشغيل الفيديو أثناء المكالمات</string>
+    <string name="play_videos_during_calls_summary">تعمل مقاطع الفيديو ذات الصوت أثناء المكالمة.</string>
+    <string name="not_interested_button">زر «لست مهتمًا» في الفيديو</string>
+    <string name="not_interested_button_summary">بجانب زر الخيارات في المشغّل بملء الشاشة.</string>
     <string name="phone_layout">تخطيط الهاتف على الشاشات الكبيرة</string>
     <string name="phone_layout_summary">يُبقي شريط التنقل في الأسفل على الأجهزة اللوحية والهواتف المفتوحة.</string>
+    <string name="filter_for_you_by_topic">تصفية «لك» حسب الموضوع</string>
+    <string name="filter_for_you_by_topic_summary">تختار من قائمة «لك» المواضيع المعروضة. وتحل محل «تأجيل المواضيع».</string>
     <string name="glass_navigation_bar">شريط التنقل الزجاجي</string>
     <string name="glass_navigation_bar_summary">يُظهر شريط التنقل الزجاجي الشفاف في X.</string>
     <string name="double_tap_seek">قفزة النقر مرتين</string>
@@ -170,9 +217,16 @@
     <string name="topic_snooze_length_month">30 يومًا</string>
     <string name="topic_snooze_length_year">سنة واحدة</string>
     <string name="post_translator">المترجم</string>
-    <string name="post_translator_summary">مَن يترجم المنشورات. يؤدي اختيار «بلا» إلى إيقاف ترجمة المنشورات والنبذات التعريفية وملاحظات المجتمع. تتلقى Reseam Translate وGoogle Translate النص الذي تترجمانه.</string>
+    <string name="post_translator_summary">مَن يترجم المنشورات. يؤدي اختيار «بلا» إلى إيقاف ترجمة المنشورات والنبذات التعريفية وملاحظات المجتمع. تتلقى الخدمة التي تختارها النص الذي تترجمه.</string>
     <string name="post_translator_none">بلا</string>
     <string name="post_translator_grok">Grok (X)</string>
+    <string name="post_translator_ai">ذكاء اصطناعي بمفتاحك الخاص</string>
+    <string name="ai_translator_model">نموذج الذكاء الاصطناعي</string>
+    <string name="ai_translator_model_summary">اسم النموذج لدى خدمة الذكاء الاصطناعي. تُحتسب تكلفة ما يترجمه على مفتاحك.</string>
+    <string name="ai_translator_key">مفتاح الذكاء الاصطناعي</string>
+    <string name="ai_translator_key_summary">مفتاحك الخاص لخدمة الذكاء الاصطناعي، ولا يُرسل إلا إلى العنوان الذي تحدده. تتضمنه الإعدادات المصدَّرة.</string>
+    <string name="ai_translator_address">عنوان الذكاء الاصطناعي</string>
+    <string name="ai_translator_address_summary">أي خدمة لها API متوافقة مع OpenAI.</string>
     <string name="dark_theme">المظهر الداكن</string>
     <string name="dark_theme_summary">الخلفية التي يستخدمها X ليلًا.</string>
     <string name="dark_theme_lights_out">إطفاء الأنوار (أسود)</string>
@@ -203,12 +257,18 @@
     <string name="hide_subscriptions_tab_summary">في الملفات الشخصية لصنّاع المحتوى.</string>
     <string name="hide_extra_follower_tabs">إخفاء علامات تبويب المتابعين الإضافية</string>
     <string name="hide_extra_follower_tabs_summary">يُبقي «المتابَعة» و«المتابِعون» فقط.</string>
+    <string name="all_posts_tab">عرض «الكل» في الملفات الشخصية</string>
+    <string name="all_posts_tab_summary">اضغط على «المنشورات» في ملف شخصي واختر «الكل» لعرض المنشورات وإعادات النشر والردود معًا.</string>
+    <string name="show_likes_count">إظهار عدد إعجاباتك</string>
+    <string name="show_likes_count_summary">بجانب «الإعجابات» في «السجل».</string>
     <string name="hide_likes_tab">إخفاء علامة التبويب «الإعجابات»</string>
     <string name="hide_likes_tab_summary">في ملفك الشخصي.</string>
     <string name="hide_grok_stories">إخفاء قصص Grok</string>
     <string name="hide_grok_stories_summary">يُخفي «أخبار اليوم» وقوائم القصص الأخرى التي يكتبها Grok. تعرض علامات تبويب الأخبار والرياضة والترفيه هذه القصص فقط.</string>
     <string name="hide_explore_trends">إخفاء المواضيع الرائجة في «لك»</string>
     <string name="hide_explore_trends_summary">تحتفظ بها علامة التبويب «الرائج».</string>
+    <string name="hide_sports_scores">إخفاء نتائج المباريات</string>
+    <string name="hide_sports_scores_summary">صف المباريات أعلى «استكشاف».</string>
     <string name="hide_explore_posts">إخفاء «منشورات لك» في «لك»</string>
     <string name="hide_explore_posts_summary">المنشورات التي يعرضها X أسفل المواضيع الرائجة.</string>
     <string name="hide_trending_tab">إخفاء علامة التبويب «الرائج»</string>
@@ -227,6 +287,9 @@
     <string name="navigation_tab_messages">الرسائل</string>
     <string name="navigation_tab_communities">المجتمعات</string>
     <string name="navigation_tab_spaces">المساحات</string>
+    <string name="navigation_tab_bookmarks">العلامات المرجعية</string>
+    <string name="navigation_tab_profile">الملف الشخصيّ</string>
+    <string name="navigation_tab_settings">الإعدادات</string>
     <string name="navigation_tab_none">بلا</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">الإعلانات</string>
@@ -269,4 +332,18 @@
     <string name="section_links">الروابط</string>
     <string name="section_login">بيانات الدخول</string>
     <string name="section_theme">المظهر</string>
+    <string name="other_drawer_items">عناصر أخرى في القائمة الجانبية</string>
+    <string name="other_drawer_items_summary">عناصر ليس لها مفتاح أعلاه، مثل التي يضيفها X لاحقًا. افتح القائمة الجانبية مرة لإظهارها هنا.</string>
+    <string name="other_drawer_items_empty">لا توجد عناصر أخرى. تظهر هنا العناصر التي يضيفها X بلا مفتاح أعلاه بعد أن تعرضها القائمة الجانبية.</string>
+    <string name="hidden_drawer_items">عناصر القائمة الجانبية المخفية</string>
+    <string name="seen_drawer_items">عناصر القائمة الجانبية التي ظهرت</string>
+    <string name="deepl_key">مفتاح DeepL</string>
+    <string name="deepl_key_summary">مفتاح DeepL API الخاص بك، يُرسل إلى DeepL فقط. المفاتيح المجانية تعمل أيضًا. الإعدادات المصدّرة تتضمنه.</string>
+    <string name="libre_translate_address">عنوان LibreTranslate</string>
+    <string name="libre_translate_address_summary">خادم LibreTranslate، مثل خادمك الخاص.</string>
+    <string name="libre_translate_key">مفتاح LibreTranslate</string>
+    <string name="libre_translate_key_summary">فقط إذا طلبه الخادم. الإعدادات المصدّرة تتضمنه.</string>
+    <string name="translation_language">الترجمة إلى</string>
+    <string name="translation_language_summary">رمز لغة مثل bn أو pt-BR. اتركه فارغًا لاستخدام لغة X.</string>
+    <string name="translation_language_unknown">لا توجد لغة بهذا الرمز.</string>
 </resources>

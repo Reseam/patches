@@ -8,7 +8,7 @@ import app.reseam.patch.before
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
-import app.reseam.patch.point
+import app.reseam.patch.points
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.x.XPatchStrings
@@ -16,25 +16,26 @@ import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
 import app.reseam.x.postdetail.bindings.ReplySort
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.TimelineSettings
 import app.reseam.x.settings.XStrings
 
 val defaultReplySort = patch(XPatchStrings.defaultReplySort) {
     description(XPatchStrings.defaultReplySortDescription)
     compatibleWith(X)
-    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, XSettings.defaultReplySort, XSettings.rememberReplySort))
+    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, TimelineSettings.defaultReplySort, TimelineSettings.rememberReplySort))
 
     execute {
-        // Post detail starts the conversation prefetch, the timeline repository and the header's
-        // sort label each from their own Relevance read; a sort picked there updates the
-        // repository and the label.
+        // Post detail reads Relevance for its saved sort and its conversation prefetch, the timeline repository and
+        // the header's sort label each once more. All must agree, or the first page and the pages after it are
+        // ranked differently. A sort picked there updates the repository and the label.
         for (start in listOf(conversationPrefetch, timelineRepositoryDefaults, replySortLabel)) {
-            start.point { field { owner(replySort.descriptor); name("Relevance") } }
-                .captureAs("sort", replySort.descriptor)
-                .after { capture("sort").assign(ReplySort.initial(capture("sort")).cast(replySort.descriptor)) }
+            start.points { field { owner(replySort.descriptor); name("Relevance") } }.forEach {
+                captureAs("sort", replySort.descriptor)
+                    .after { capture("sort").assign(ReplySort.initial(capture("sort")).cast(replySort.descriptor)) }
+            }
         }
 
-        gate(XSettings.rememberReplySort) {
+        gate(TimelineSettings.rememberReplySort) {
             changeReplySorting.before { ReplySort.remember(param(0)) }
         }
     }

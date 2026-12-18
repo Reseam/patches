@@ -11,6 +11,8 @@
     <string name="hide_following_tab_summary">ہوم صرف “آپ کے لیے” دکھاتا ہے۔ “آپ کے لیے” ٹیب چھپانے کا اختیار آن ہو تو اس کا کوئی اثر نہیں ہوتا۔</string>
     <string name="hide_add_tab">“شامل کریں” ٹیب چھپائیں</string>
     <string name="hide_add_tab_summary">ہوم ٹیبز کے ساتھ والا + بٹن بھی چھپاتا ہے۔</string>
+    <string name="hide_home_tabs">ہوم ٹیبز چھپائیں</string>
+    <string name="hide_home_tabs_summary">آپ کے لیے، فالو کیے جانے والے اور پن کی گئی فہرستوں والی قطار چھپاتا ہے۔ ہوم اسی ٹیب پر رہتا ہے جس پر کھلتا ہے۔</string>
     <string name="hide_promotion_prompts">پروموشن کے پرامپٹس چھپائیں</string>
     <string name="hide_ads">اشتہارات چھپائیں</string>
     <string name="hide_premium_upsells">Premium کی پیشکشیں چھپائیں</string>
@@ -28,6 +30,11 @@
     <string name="save_all_media">پوچھیں کہ کون سا میڈیا محفوظ کرنا ہے</string>
     <string name="save_all_media_summary">جب پوسٹ میں کئی تصاویر، GIFs یا ویڈیوز ہوں تو پوچھتا ہے کہ کون سی محفوظ کرنی ہیں۔</string>
     <string name="download_button">پوسٹس پر ڈاؤن لوڈ بٹن</string>
+    <string name="photo_picker">تصویر چننے کا ٹول</string>
+    <string name="photo_picker_summary">پوسٹس اور چیٹس کے لیے تصاویر اور ویڈیوز چننے کی جگہ۔ X کی گیلری کو آپ کی تصاویر تک رسائی چاہیے۔</string>
+    <string name="photo_picker_x">X کو فیصلہ کرنے دیں</string>
+    <string name="photo_picker_gallery">X کی گیلری</string>
+    <string name="photo_picker_phone">فون کا تصویر چننے کا ٹول</string>
     <string name="show_sensitive_media">حساس میڈیا دکھائیں</string>
     <string name="show_sensitive_media_summary">حساس میڈیا کو دھندلاہٹ یا وارننگ کے بغیر دکھاتا ہے۔</string>
     <string name="download_post">ڈاؤن لوڈ کریں</string>
@@ -41,6 +48,8 @@
     <string name="save_media_photo">تصویر <xliff:g id="number">%1$d</xliff:g></string>
     <string name="save_media_video">ویڈیو <xliff:g id="number">%1$d</xliff:g></string>
     <string name="save_media_gif">GIF <xliff:g id="number">%1$d</xliff:g></string>
+    <string name="save_media_stitch_across">بائیں سے دائیں جوڑیں</string>
+    <string name="save_media_stitch_down">اوپر سے نیچے جوڑیں</string>
     <string name="download_started">ڈاؤن لوڈ شروع ہو گیا</string>
     <string name="login_exported">لاگ ان کلپ بورڈ پر کاپی ہو گیا</string>
     <string name="login_export_empty">ایکسپورٹ کرنے کے لیے کوئی اکاؤنٹ نہیں</string>
@@ -72,8 +81,25 @@
     <string name="hide_videos_for_you">“آپ کے لیے ویڈیوز” چھپائیں</string>
     <string name="hide_discover_more">“مزید دریافت کریں” چھپائیں</string>
     <string name="hide_discover_more_summary">کسی پوسٹ کے جوابات کے نیچے X کی تجویز کردہ پوسٹس۔</string>
+    <string name="hide_replies">جوابات چھپائیں</string>
+    <string name="hide_replies_summary">آپ کی کھولی پوسٹس پر جوابات نہیں دکھتے، صرف مصنف کا اپنا تھریڈ دکھتا ہے۔</string>
     <string name="hide_sensitive_posts">حساس پوسٹس چھپائیں</string>
     <string name="hide_sensitive_posts_summary">وہ پوسٹس جنہیں X حساس قرار دیتا ہے، جیسے بالغ مواد یا تشدد، ٹائم لائنز، جوابات اور تلاش میں۔</string>
+    <string name="hide_sensitive_accounts">حساس اکاؤنٹس چھپائیں</string>
+    <string name="hide_sensitive_accounts_summary">ان کی پوسٹس، اور تلاش و تجاویز میں خود وہ اکاؤنٹس۔ جن اکاؤنٹس کو آپ فالو کرتے ہیں وہ نظر آتے رہتے ہیں۔</string>
+    <string name="hide_ai_media_posts">AI میڈیا والی پوسٹس چھپائیں</string>
+    <string name="hide_ai_media_posts_summary">وہ پوسٹس جن کی تصاویر یا ویڈیوز پر “AI سے بنایا گیا” کا لیبل ہو۔</string>
+    <string name="hide_paid_check_mark_posts">Premium اکاؤنٹس کی پوسٹس چھپائیں</string>
+    <string name="hide_paid_check_mark_posts_summary">ہوم، ایکسپلور، تلاش اور جوابات میں۔ جن اکاؤنٹس کو آپ فالو کرتے ہیں وہ نظر آتے رہتے ہیں۔</string>
+    <string name="hide_muted_words">میوٹ کیے گئے الفاظ ہمیشہ چھپائیں</string>
+    <string name="hide_muted_words_summary">ہر وہ پوسٹ چھپاتا ہے جس میں X میں میوٹ کیا گیا لفظ ہو، تصویر کی تفصیل یا کوٹ کی گئی پوسٹ میں بھی۔</string>
+    <string name="show_account_location">اکاؤنٹ کا مقام دکھائیں</string>
+    <string name="show_account_location_summary">مصنف کے نام کے ساتھ اس ملک کا جھنڈا جہاں X کے مطابق اکاؤنٹ موجود ہے۔ نام دیکھنے کے لیے اس پر ٹیپ کریں۔ جھنڈے X-Posed کے مشترکہ کیش سے لوڈ ہوتے ہیں، جو آپ کا IP پتہ اور وہ اکاؤنٹس دیکھتا ہے جن کے پاس سے آپ اسکرول کرتے ہیں۔ جو اکاؤنٹ اس میں نہ ہو، اس کے لیے پن پر ٹیپ کر کے X سے پوچھیں۔ X کا جواب کیش کے ساتھ شیئر کیا جاتا ہے۔</string>
+    <string name="account_based_in">اکاؤنٹ کا ملک: <xliff:g id="place">%1$s</xliff:g></string>
+    <string name="account_based_in_uncertain">اکاؤنٹ کا ملک: <xliff:g id="place">%1$s</xliff:g>۔ X کے مطابق یہ VPN استعمال کر رہا ہو سکتا ہے۔</string>
+    <string name="account_location_ask">X سے پوچھیں کہ یہ اکاؤنٹ کہاں ہے</string>
+    <string name="account_location_unknown">X نہیں بتاتا کہ یہ اکاؤنٹ کہاں ہے۔</string>
+    <string name="account_location_unavailable">X جواب نہیں دے رہا۔ بعد میں دوبارہ کوشش کریں۔</string>
     <string name="show_withheld_posts">روکی گئی پوسٹس دکھائیں</string>
     <string name="show_withheld_posts_summary">روکی گئی پوسٹس اور پروفائلز FxTwitter سے لوڈ کرتا ہے، جو آپ کا IP پتہ اور آپ کی کھولی ہوئی چیزیں دیکھتا ہے۔</string>
     <string name="withheld_repost_refused">X روکی گئی پوسٹس کی ری پوسٹ بلاک کرتا ہے۔ اس کے بجائے کوٹ استعمال کریں۔</string>
@@ -99,12 +125,21 @@
     <string name="hide_repost_counts">ری پوسٹس کی تعداد چھپائیں</string>
     <string name="hide_like_counts">پسند کی تعداد چھپائیں</string>
     <string name="hide_bookmark_counts">بک مارکس کی تعداد چھپائیں</string>
+    <string name="show_opened_post_counts">کھولی گئی پوسٹس پر تعداد دکھائیں</string>
+    <string name="show_opened_post_counts_summary">منتخب کردہ تعداد صرف ٹائم لائنز میں چھپاتا ہے۔</string>
+    <string name="exact_view_counts">ویوز کی درست تعداد دکھائیں</string>
+    <string name="exact_view_counts_summary">12 ہزار کے بجائے 12,345۔</string>
+    <string name="hide_dislike">جوابات پر ناپسند چھپائیں</string>
+    <string name="hide_dislike_summary">جوابات اس کی جگہ ویوز دکھاتے ہیں۔</string>
     <string name="hide_drawer_premium">Premium چھپائیں</string>
+    <string name="hide_drawer_profile">پروفائل چھپائیں</string>
     <string name="hide_drawer_money">منی چھپائیں</string>
+    <string name="hide_drawer_calls">کالز چھپائیں</string>
     <string name="hide_drawer_communities">کمیونٹیز چھپائیں</string>
     <string name="hide_drawer_sports">کھیل چھپائیں</string>
     <string name="hide_drawer_bookmarks">بک مارکس چھپائیں</string>
     <string name="hide_drawer_bookmarks_summary">کچھ اکاؤنٹس پر ہسٹری کے نام سے دکھایا جاتا ہے۔</string>
+    <string name="hide_drawer_articles">مضامین چھپائیں</string>
     <string name="hide_drawer_community_notes">کمیونٹی نوٹس چھپائیں</string>
     <string name="hide_drawer_offline">آف لائن چھپائیں</string>
     <string name="hide_drawer_offline_summary">آف لائن محفوظ کردہ ویڈیوز کی قطار چھپاتا ہے۔</string>
@@ -116,6 +151,8 @@
     <string name="hide_drawer_analytics">تجزیات چھپائیں</string>
     <string name="hide_drawer_help_center">مدد مرکز چھپائیں</string>
     <string name="hide_drawer_feedback">تاثرات اور مسائل چھپائیں</string>
+    <string name="hide_drawer_accounts">اکاؤنٹس چھپائیں</string>
+    <string name="hide_drawer_follow_requests">فالو کی درخواستیں چھپائیں</string>
     <string name="hide_notification_prompts">اطلاعات کے پرامپٹس چھپائیں</string>
     <string name="block_installed_apps_scan">انسٹال شدہ ایپس کی اسکیننگ بلاک کریں</string>
     <string name="block_installed_apps_scan_summary">X کو اشتہاری ہدف بندی کے لیے آپ کی انسٹال شدہ ایپس کی رپورٹ بھیجنے سے روکتا ہے۔</string>
@@ -151,8 +188,18 @@
     <string name="hide_media_menu_offline_videos">آف لائن ویڈیوز کے اختیارات چھپائیں</string>
     <string name="hide_media_menu_grok">Grok کے اختیارات چھپائیں</string>
     <string name="hide_media_menu_grok_summary">Grok سے تصویر میں ترمیم کریں اور Grok سے ویڈیو بنائیں۔</string>
+    <string name="always_show_video_time">ویڈیو کا وقت ہمیشہ دکھائیں</string>
+    <string name="always_show_video_time_summary">ٹائم لائنز کی ویڈیوز پر باقی وقت۔</string>
+    <string name="disable_video_feed">ویڈیو فیڈ غیر فعال کریں</string>
+    <string name="disable_video_feed_summary">فل اسکرین پلیئر آپ کی کھولی ہوئی ویڈیو پر ہی رہتا ہے، سوائپ کیے یا دوسری ویڈیوز پر جائے بغیر۔</string>
+    <string name="play_videos_during_calls">کال کے دوران ویڈیوز چلائیں</string>
+    <string name="play_videos_during_calls_summary">آواز والی ویڈیوز کال کے دوران چلتی ہیں۔</string>
+    <string name="not_interested_button">ویڈیوز میں “دلچسپی نہیں” بٹن</string>
+    <string name="not_interested_button_summary">فل اسکرین پلیئر کے اختیارات کے بٹن کے ساتھ۔</string>
     <string name="phone_layout">بڑی اسکرینز پر فون لے آؤٹ</string>
     <string name="phone_layout_summary">ٹیبلیٹس اور کھلے ہوئے فولڈ ایبل فونز پر نیویگیشن بار کو نیچے رکھتا ہے۔</string>
+    <string name="filter_for_you_by_topic">“آپ کے لیے” کو موضوع کے لحاظ سے فلٹر کریں</string>
+    <string name="filter_for_you_by_topic_summary">“آپ کے لیے” مینو سے دکھائے جانے والے موضوعات منتخب ہوتے ہیں۔ یہ موضوعات کو اسنوز کرنے کی جگہ لیتا ہے۔</string>
     <string name="glass_navigation_bar">گلاس نیویگیشن بار</string>
     <string name="glass_navigation_bar_summary">X کا نیم شفاف گلاس نیویگیشن بار دکھاتا ہے۔</string>
     <string name="double_tap_seek">ڈبل ٹیپ سیک</string>
@@ -169,9 +216,16 @@
     <string name="topic_snooze_length_month">30 دن</string>
     <string name="topic_snooze_length_year">1 سال</string>
     <string name="post_translator">مترجم</string>
-    <string name="post_translator_summary">پوسٹس کا ترجمہ کون کرے۔ “کوئی نہیں” پوسٹس، بائیوز اور کمیونٹی نوٹس کے ترجمے بند کر دیتا ہے۔ Reseam Translate اور Google Translate وہ متن وصول کرتے ہیں جس کا وہ ترجمہ کرتے ہیں۔</string>
+    <string name="post_translator_summary">پوسٹس کا ترجمہ کون کرے۔ “کوئی نہیں” پوسٹس، بائیوز اور کمیونٹی نوٹس کے ترجمے بند کر دیتا ہے۔ آپ کی منتخب کردہ سروس وہ متن وصول کرتی ہے جس کا وہ ترجمہ کرتی ہے۔</string>
     <string name="post_translator_none">کوئی نہیں</string>
     <string name="post_translator_grok">Grok (X)</string>
+    <string name="post_translator_ai">آپ کی اپنی کلید والی AI</string>
+    <string name="ai_translator_model">AI ماڈل</string>
+    <string name="ai_translator_model_summary">AI سروس میں ماڈل کا نام۔ ترجمے کا خرچ آپ کی کلید سے لیا جاتا ہے۔</string>
+    <string name="ai_translator_key">AI کلید</string>
+    <string name="ai_translator_key_summary">AI سروس کے لیے آپ کی اپنی کلید، جو صرف آپ کے سیٹ کردہ پتے پر بھیجی جاتی ہے۔ ایکسپورٹ کی گئی ترتیبات میں یہ شامل ہوتی ہے۔</string>
+    <string name="ai_translator_address">AI کا پتہ</string>
+    <string name="ai_translator_address_summary">OpenAI سے مطابقت رکھنے والے API کی کوئی بھی سروس۔</string>
     <string name="dark_theme">گہری تھیم</string>
     <string name="dark_theme_summary">رات کے وقت X کا پس منظر۔</string>
     <string name="dark_theme_lights_out">لائٹس آؤٹ (سیاہ)</string>
@@ -202,12 +256,18 @@
     <string name="hide_subscriptions_tab_summary">تخلیق کاروں کے پروفائلز پر۔</string>
     <string name="hide_extra_follower_tabs">فالوورز کے اضافی ٹیبز چھپائیں</string>
     <string name="hide_extra_follower_tabs_summary">صرف فالوئنگ اور فالوورز رہتے ہیں۔</string>
+    <string name="all_posts_tab">پروفائلز پر “سبھی” منظر</string>
+    <string name="all_posts_tab_summary">پروفائل پر پوسٹس پر ٹیپ کریں اور پوسٹس، ری پوسٹس اور جوابات ایک ساتھ دیکھنے کے لیے “سبھی” منتخب کریں۔</string>
+    <string name="show_likes_count">اپنی لائکس کی تعداد دکھائیں</string>
+    <string name="show_likes_count_summary">ہسٹری میں لائکس کے ساتھ۔</string>
     <string name="hide_likes_tab">پسند ٹیب چھپائیں</string>
     <string name="hide_likes_tab_summary">آپ کے اپنے پروفائل پر۔</string>
     <string name="hide_grok_stories">Grok اسٹوریز چھپائیں</string>
     <string name="hide_grok_stories_summary">آج کی خبریں اور Grok کی لکھی ہوئی دیگر اسٹوری فہرستیں چھپاتا ہے۔ خبریں، کھیل اور تفریح ٹیبز میں صرف یہی ہوتی ہیں۔</string>
     <string name="hide_explore_trends">“آپ کے لیے” میں ٹرینڈز چھپائیں</string>
     <string name="hide_explore_trends_summary">ٹرینڈنگ ٹیب میں یہ برقرار رہتے ہیں۔</string>
+    <string name="hide_sports_scores">کھیلوں کے اسکور چھپائیں</string>
+    <string name="hide_sports_scores_summary">ایکسپلور میں سب سے اوپر میچوں کی قطار۔</string>
     <string name="hide_explore_posts">“آپ کے لیے” میں “آپ کے لیے پوسٹس” چھپائیں</string>
     <string name="hide_explore_posts_summary">ٹرینڈز کے نیچے X کی دکھائی گئی پوسٹس۔</string>
     <string name="hide_trending_tab">ٹرینڈنگ ٹیب چھپائیں</string>
@@ -226,6 +286,9 @@
     <string name="navigation_tab_messages">پیغامات</string>
     <string name="navigation_tab_communities">کمیونٹیز</string>
     <string name="navigation_tab_spaces">اسپیسز</string>
+    <string name="navigation_tab_bookmarks">بک مارکس</string>
+    <string name="navigation_tab_profile">پروفائل</string>
+    <string name="navigation_tab_settings">ترتیبات</string>
     <string name="navigation_tab_none">کوئی نہیں</string>
     <string name="section_premium">Premium</string>
     <string name="section_ads">اشتہارات</string>
@@ -268,4 +331,18 @@
     <string name="section_links">لنکس</string>
     <string name="section_login">لاگ ان</string>
     <string name="section_theme">تھیم</string>
+    <string name="other_drawer_items">ڈرائر کے دیگر آئٹمز</string>
+    <string name="other_drawer_items_summary">وہ آئٹمز جن کا اوپر کوئی سوئچ نہیں، جیسے جو X بعد میں شامل کرے۔ انہیں یہاں دکھانے کے لیے ڈرائر ایک بار کھولیں۔</string>
+    <string name="other_drawer_items_empty">کوئی اور آئٹم نہیں۔ X جو آئٹمز اوپر بغیر سوئچ کے شامل کرے، وہ ڈرائر میں دکھنے کے بعد یہاں آئیں گے۔</string>
+    <string name="hidden_drawer_items">ڈرائر کے چھپے آئٹمز</string>
+    <string name="seen_drawer_items">ڈرائر کے دیکھے گئے آئٹمز</string>
+    <string name="deepl_key">DeepL کلید</string>
+    <string name="deepl_key_summary">آپ کی DeepL API کلید، جو صرف DeepL کو بھیجی جاتی ہے۔ مفت کلیدیں بھی چلتی ہیں۔ ایکسپورٹ کی گئی سیٹنگز میں یہ شامل ہوتی ہے۔</string>
+    <string name="libre_translate_address">LibreTranslate پتہ</string>
+    <string name="libre_translate_address_summary">ایک LibreTranslate سرور، جیسے آپ کا اپنا۔</string>
+    <string name="libre_translate_key">LibreTranslate کلید</string>
+    <string name="libre_translate_key_summary">صرف اگر سرور مانگے۔ ایکسپورٹ کی گئی سیٹنگز میں یہ شامل ہوتی ہے۔</string>
+    <string name="translation_language">اس میں ترجمہ کریں</string>
+    <string name="translation_language_summary">bn یا pt-BR جیسا زبان کا کوڈ۔ X کی زبان کے لیے خالی چھوڑ دیں۔</string>
+    <string name="translation_language_unknown">اس کوڈ کی کوئی زبان نہیں۔</string>
 </resources>

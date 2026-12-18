@@ -6,20 +6,20 @@
 package app.reseam.x.profile
 
 import app.reseam.runtime.Export
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.ProfileSettings
 
 private val hideToggles =
     mapOf(
-        "Replies" to XSettings.hideRepliesTab,
-        "Highlights" to XSettings.hideHighlightsTab,
-        "Articles" to XSettings.hideArticlesTab,
-        "Media" to XSettings.hideMediaTab,
-        "Photos" to XSettings.hideMediaTab,
-        "Videos" to XSettings.hideMediaTab,
-        "Reposts" to XSettings.hideRepostsTab,
-        "AffiliatedUsers" to XSettings.hideAffiliatesTab,
-        "SuperFollowers" to XSettings.hideSubscriptionsTab,
-        "Favorites" to XSettings.hideLikesTab,
+        "Replies" to ProfileSettings.hideRepliesTab,
+        "Highlights" to ProfileSettings.hideHighlightsTab,
+        "Articles" to ProfileSettings.hideArticlesTab,
+        "Media" to ProfileSettings.hideMediaTab,
+        "Photos" to ProfileSettings.hideMediaTab,
+        "Videos" to ProfileSettings.hideMediaTab,
+        "Reposts" to ProfileSettings.hideRepostsTab,
+        "AffiliatedUsers" to ProfileSettings.hideAffiliatesTab,
+        "SuperFollowers" to ProfileSettings.hideSubscriptionsTab,
+        "Favorites" to ProfileSettings.hideLikesTab,
     )
 
 @Export external fun subTab(tab: Any): Enum<*>

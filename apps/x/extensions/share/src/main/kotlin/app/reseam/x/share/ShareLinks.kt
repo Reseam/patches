@@ -6,7 +6,7 @@
 package app.reseam.x.share
 
 import app.reseam.runtime.Export
-import app.reseam.x.settings.XSettings
+import app.reseam.x.settings.LinkSettings
 import java.net.URI
 import java.net.URISyntaxException
 import java.util.Locale
@@ -28,9 +28,9 @@ fun rewrite(link: String?): String? {
     val path = uri.rawPath ?: return link
     val isHttp = listOf("https", "http").any { scheme.equals(it, ignoreCase = true) }
     if (!isHttp || host.lowercase(Locale.ROOT) !in xHosts) return link
-    val provider = XSettings.shareLinkProvider.value.takeIf { it != "off" && "/status/" in path }
+    val provider = LinkSettings.shareLinkProvider.value.takeIf { it != "off" && "/status/" in path }
     // Shared trends are searches, whose query is the search itself.
-    val clean = XSettings.removeShareTracking.value && path != "/search"
+    val clean = LinkSettings.removeShareTracking.value && path != "/search"
     return buildString {
         append(if (provider != null) "https://$provider" else "${uri.scheme}://${uri.rawAuthority}")
         append(path)
