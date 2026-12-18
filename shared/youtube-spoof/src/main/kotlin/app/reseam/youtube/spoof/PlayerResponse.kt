@@ -19,6 +19,7 @@ internal data class PlayerResponse(
 }
 
 internal const val PLAYER_STATUS_OK = 0
+internal const val PLAYER_STATUS_LOGIN_REQUIRED = 3
 private const val RESPONSE_CONTEXT = 1
 private const val VISITOR_DATA = 2
 private const val PLAYABILITY_STATUS = 2
