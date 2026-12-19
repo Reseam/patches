@@ -5,10 +5,11 @@ package app.reseam.patches.x.core
 
 import app.reseam.patch.MethodTarget
 import app.reseam.patch.Type
-import app.reseam.patch.before
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.point
+import app.reseam.patch.settings.ToggleSetting
+import app.reseam.patch.settings.gate
 
 private val pagerState = klass("pagerState") { strings(" is not within the range -0.5 to 0.5") }
 
@@ -16,8 +17,8 @@ val horizontalPager = pager("Horizontal")
 
 val verticalPager = pager("Vertical")
 
-/** Stops swipes on the [pager] this method draws. X still scrolls it from code, as it does when a tab is tapped. */
-fun MethodTarget.disablePagerSwipes(pager: MethodTarget) {
+/** Stops swipes on the [pager] this method draws while [setting] is on. X still scrolls it from code, as it does when a tab is tapped. */
+fun MethodTarget.disablePagerSwipes(pager: MethodTarget, setting: ToggleSetting) = gate(setting) {
     point { calls(pager) }
         .captureArgumentAs("userScrollEnabled", pager.parameterTypes.indexOf(Type.Boolean))
         .before { capture("userScrollEnabled").assign(bool(false)) }

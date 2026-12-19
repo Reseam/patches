@@ -6,7 +6,6 @@ package app.reseam.patches.x.home
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
-import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
@@ -23,7 +22,7 @@ val disableHomeTabSwipe = patch(XPatchStrings.disableHomeTabSwipe) {
     settings(xSettings, section(XSettingsPages.Home, XStrings.sectionHome, HomeSettings.disableHomeTabSwipe))
 
     execute {
-        gate(HomeSettings.disableHomeTabSwipe) { homePager.disablePagerSwipes(horizontalPager) }
+        homePager.disablePagerSwipes(horizontalPager, HomeSettings.disableHomeTabSwipe)
     }
 }
 

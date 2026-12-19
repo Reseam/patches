@@ -34,8 +34,8 @@ val disableVideoFeed = patch(XPatchStrings.disableVideoFeed) {
             calls(verticalPager)
             calls(swipeHint)
         }
+        videoFeed.disablePagerSwipes(verticalPager, VideoSettings.disableVideoFeed)
         gate(VideoSettings.disableVideoFeed) {
-            videoFeed.disablePagerSwipes(verticalPager)
             swipeHint.alwaysReturn()
             // A finished video would otherwise scroll on by itself.
             playerSettings.point { string("persistent_video_settings_auto_advance_enabled") }
