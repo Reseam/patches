@@ -15,6 +15,6 @@ fun isVoice(contentType: Enum<*>?): Boolean = contentType?.name == "VOICE_MEDIA"
 @Export
 fun download(media: Any?, audioUrl: String?, context: Context?) {
     if (context == null) return
-    val started = media != null && !audioUrl.isNullOrEmpty() && enqueue(context, media, MediaUrl(audioUrl, MediaType.AUDIO), 0)
+    val started = media != null && !audioUrl.isNullOrEmpty() && enqueue(context, username(media), MediaUrl(audioUrl, MediaType.AUDIO), 0)
     showToast(context, if (started) InstagramStrings.downloadStarted else InstagramStrings.downloadMediaUrlMissing)
 }

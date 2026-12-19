@@ -39,6 +39,10 @@ internal class ProfileSettingsButton(context: Context) {
         holder.addView(button(template), holder.indexOfChild(row) + 1, layoutParams(row, template))
     }
 
+    fun removeFrom(view: View) {
+        if (view.getTag(BUTTON_TAG) != null) view.visibility = View.GONE
+    }
+
     private fun isOwnProfile(row: View): Boolean {
         val profile = generateSequence(row.parent) { it.parent }.filterIsInstance<View>().firstOrNull { it.id == profileId }
         return profile?.findViewById<View>(ownProfileMarkerId) != null

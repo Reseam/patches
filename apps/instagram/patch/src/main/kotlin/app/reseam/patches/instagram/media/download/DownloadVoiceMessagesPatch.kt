@@ -15,9 +15,10 @@ import app.reseam.patch.point
 import app.reseam.patch.reserveLocal
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
+import app.reseam.patches.instagram.core.mediaField
+import app.reseam.patches.instagram.core.mediaModel
 import app.reseam.patches.instagram.core.signatureCheck
 
-private const val MEDIA = "com.instagram.feed.media.Media"
 private const val ACTIVITY = "android.app.Activity"
 private const val AUDIO_INFO = "com.instagram.api.schemas.AudioInfoIntf"
 
@@ -46,7 +47,7 @@ val downloadVoiceMessages = patch(InstagramPatchStrings.downloadVoiceMessages) {
 
         // Instagram's save handles photos and videos and throws on any other message, so a voice
         // message's audio is downloaded before that check.
-        val voiceMedia = method("messageParser") { name("unsafeParseFromJson"); strings("voice_media", "direct_media_share") }
+        val voiceMedia = method("messageParser") { name("unsafeParseFromJson"); strings("voice_media", "direct_media_share", "thread_key") }
             .point { string("voice_media") }
             .next { opcode(Opcode.IPUT_OBJECT) }
             .field("voiceMedia")
@@ -54,8 +55,8 @@ val downloadVoiceMessages = patch(InstagramPatchStrings.downloadVoiceMessages) {
         saveMessageMedia.before {
             val request = paramOfType(messageContentType.owner)
             whenTrue(VoiceMessages.isVoice(request.field(messageContentType))) {
-                val audio = request.fieldOfType(voiceMedia.owner).field(voiceMedia).fieldOfType(MEDIA)
-                VoiceMessages.download(audio, audio.call(mediaAudio).call(audioSource), paramOfType(saveMessageMedia.owner).fieldOfType(ACTIVITY))
+                val audio = request.fieldOfType(voiceMedia.owner).field(voiceMedia).fieldOfType(mediaModel.descriptor)
+                VoiceMessages.download(audio, mediaField(audio, "audio").cast(AUDIO_INFO).call(audioSource), paramOfType(saveMessageMedia.owner).fieldOfType(ACTIVITY))
                 returnVoid()
             }
         }
@@ -76,8 +77,6 @@ private val showMessageActions = method("showMessageActions") {
 }
 
 private val contentTypeEnum = klass("messageContentType") { enumConstants("VOICE_MEDIA", "REEL_SHARE", "EXPIRING_MEDIA") }
-
-private val mediaAudio = method("mediaAudio") { inClass(klass(MEDIA)); paramCount(0); returns(AUDIO_INFO) }
 
 private val audioSource = method("audioInfoToMap") { strings("audio_src", "audio_src_expiration_timestamp_us"); returns(Type.Map) }
     .point { string("audio_src") }

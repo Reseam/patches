@@ -3,7 +3,6 @@
 
 package app.reseam.patches.instagram.stories
 
-import app.reseam.instagram.settings.InstagramStrings
 import app.reseam.instagram.settings.StorySettings
 import app.reseam.patch.method
 import app.reseam.patch.patch
@@ -12,6 +11,7 @@ import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
+import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.instagramSettings
 import app.reseam.patches.instagram.core.signatureCheck
 
@@ -22,7 +22,7 @@ val hideStoryTray = patch(InstagramPatchStrings.hideStoryTray) {
     description(InstagramPatchStrings.hideStoryTrayDescription)
     compatibleWith(INSTAGRAM)
     dependsOn(signatureCheck)
-    settings(instagramSettings, section(InstagramStrings.sectionStories, StorySettings.hideStoryTray))
+    settings(instagramSettings, section(InstagramSettingsPages.Stories, StorySettings.hideStoryTray))
 
     execute {
         val trayContainer = resources.id("id", "reels_tray_container")?.toLong() ?: error("id/reels_tray_container missing")

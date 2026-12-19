@@ -4,6 +4,7 @@
 package app.reseam.patches.instagram.media
 
 import app.reseam.instagram.settings.InstagramStrings
+import app.reseam.instagram.settings.MediaSettings
 import app.reseam.patch.Type
 import app.reseam.patch.klass
 import app.reseam.patch.method
@@ -12,22 +13,21 @@ import app.reseam.patch.point
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.instagram.InstagramPatchStrings
-import app.reseam.patches.instagram.core.EXTENDED_IMAGE_URL
 import app.reseam.patches.instagram.core.INSTAGRAM
-import app.reseam.instagram.settings.MediaSettings
+import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.instagramSettings
 
 val maxResolution = patch(InstagramPatchStrings.maxResolution) {
     description(InstagramPatchStrings.maxResolutionDescription)
     compatibleWith(INSTAGRAM)
-    settings(instagramSettings, section(InstagramStrings.sectionMedia, MediaSettings.maxResolution, MediaSettings.originalQuality))
+    settings(instagramSettings, section(InstagramSettingsPages.Media, InstagramStrings.sectionMedia, MediaSettings.maxResolution, MediaSettings.originalQuality))
 
     execute {
         gate(MediaSettings.maxResolution) {
             imageUrlSelector.before {
                 val candidates = paramOfType(Type.List)
                 whenFalse(candidates.callInterface(Type.List, "isEmpty", "()Z")) {
-                    returnValue(candidates[int(0)].cast(EXTENDED_IMAGE_URL))
+                    returnValue(candidates[int(0)])
                 }
             }
         }
@@ -49,11 +49,12 @@ val imageUrlSelectorClass = klass("imageUrlSelectorClass") {
     strings("_8.jpg", "_6.jpg")
 }
 
-val imageUrlSelector = method("imageUrlSelector") {
+private val sizedImageUrl = method("sizedImageUrl") {
     inClass(imageUrlSelectorClass)
-    returns(EXTENDED_IMAGE_URL)
     hasParam(Type.List)
 }
+
+val imageUrlSelector = sizedImageUrl.point { invokeVirtual { hasParam(Type.List); returns(Type.Object) } }.callee("imageUrlSelector")
 
 private const val CONFIGURATION = "android.content.res.Configuration"
 private const val POINT = "android.graphics.Point"

@@ -16,14 +16,16 @@ import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
+import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.instagramSettings
+import app.reseam.patches.instagram.core.mediaModel
 import app.reseam.patches.instagram.core.signatureCheck
 
 val disableDoubleTapLike = patch(InstagramPatchStrings.disableDoubleTapLike) {
     description(InstagramPatchStrings.disableDoubleTapLikeDescription)
     compatibleWith(INSTAGRAM)
     dependsOn(signatureCheck)
-    settings(instagramSettings, section(InstagramStrings.sectionSocial, InteractionSettings.disableDoubleTapLike))
+    settings(instagramSettings, section(InstagramSettingsPages.Social, InstagramStrings.sectionSocial, InteractionSettings.disableDoubleTapLike))
 
     execute {
         gate(InteractionSettings.disableDoubleTapLike) {
@@ -43,7 +45,7 @@ private const val MESSAGE_IDENTIFIER = "com.instagram.model.direct.messageid.Mes
 
 private val feedMediaDoubleTap = method("feedMediaDoubleTap") {
     name(ON_DOUBLE_TAP)
-    calls { hasParam("com.instagram.feed.media.Media"); paramCount(4); returns(Type.Void) }
+    calls { hasParam(mediaModel.descriptor); paramCount(4); returns(Type.Void) }
 }
 
 private val reelGestures = klass("reelGestures") {

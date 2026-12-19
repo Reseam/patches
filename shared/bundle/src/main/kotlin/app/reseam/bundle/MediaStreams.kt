@@ -16,23 +16,36 @@ import kotlin.concurrent.thread
 /**
  * Saves what [write] produces as [filename] on a background thread: into the SAF tree a
  * `content://` [folder] names, or the public [kind] folder with [folder] as a subdirectory, from
- * Android 10. [write] returns false when it has nothing to save, and the file is removed. Returns
+ * Android 10, and there in [subfolder] if given. [write] returns false when it has nothing to save, and the file is removed. Returns
  * false only when nothing could be started.
  */
-fun Context.saveMediaContent(folder: String, filename: String, mimeType: String, kind: MediaKind, write: (OutputStream) -> Boolean): Boolean {
+fun Context.saveMediaContent(
+    folder: String,
+    filename: String,
+    mimeType: String,
+    kind: MediaKind,
+    subfolder: String? = null,
+    write: (OutputStream) -> Boolean,
+): Boolean {
     val target = folder.trim()
     val resolver = applicationContext.contentResolver
     val save: () -> Unit = when {
-        target.startsWith("content://") -> { -> writeToTree(resolver, Uri.parse(target), filename, mimeType, write) }
-        Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q -> { -> writeToMediaStore(resolver, kind, target, filename, mimeType, write) }
+        target.startsWith("content://") -> { -> writeToTree(resolver, Uri.parse(target), subfolder, filename, mimeType, write) }
+        Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q -> { ->
+            writeToMediaStore(resolver, kind, listOfNotNull(target.ifEmpty { null }, subfolder).joinToString("/"), filename, mimeType, write)
+        }
         else -> return false
     }
     thread(name = "reseam-download") { runCatching(save).onFailure { Logger.error(it) { "Saving $filename failed" } } }
     return true
 }
 
-private fun writeToTree(resolver: ContentResolver, tree: Uri, filename: String, mimeType: String, write: (OutputStream) -> Boolean) {
-    val parent = DocumentsContract.buildDocumentUriUsingTree(tree, DocumentsContract.getTreeDocumentId(tree))
+private val subfolderLock = Any()
+
+private fun writeToTree(resolver: ContentResolver, tree: Uri, subfolder: String?, filename: String, mimeType: String, write: (OutputStream) -> Boolean) {
+    val root = DocumentsContract.buildDocumentUriUsingTree(tree, DocumentsContract.getTreeDocumentId(tree))
+    // Downloads that start together would each create the folder.
+    val parent = if (subfolder == null) root else synchronized(subfolderLock) { resolver.childFolder(tree, root, subfolder) }
     val file = checkNotNull(DocumentsContract.createDocument(resolver, parent, mimeType, filename)) { "createDocument returned null for $filename" }
     if (!resolver.fill(file, filename, write)) DocumentsContract.deleteDocument(resolver, file)
 }

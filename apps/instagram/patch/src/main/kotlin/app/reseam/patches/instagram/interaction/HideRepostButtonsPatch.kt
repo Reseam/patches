@@ -16,6 +16,7 @@ import app.reseam.patch.settings.section
 import app.reseam.instagram.settings.AppearanceSettings
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
+import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.instagramSettings
 import app.reseam.patches.instagram.core.signatureCheck
 
@@ -23,7 +24,7 @@ val hideRepostButtons = patch(InstagramPatchStrings.hideRepostButtons) {
     description(InstagramPatchStrings.hideRepostButtonsDescription)
     compatibleWith(INSTAGRAM)
     dependsOn(signatureCheck)
-    settings(instagramSettings, section(InstagramStrings.sectionAppearance, AppearanceSettings.hideRepostButtons))
+    settings(instagramSettings, section(InstagramSettingsPages.Appearance, InstagramStrings.sectionAppearance, AppearanceSettings.hideRepostButtons))
 
     execute {
         gate(AppearanceSettings.hideRepostButtons) {

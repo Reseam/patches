@@ -11,6 +11,7 @@ import app.reseam.patch.settings.section
 import app.reseam.instagram.settings.AppearanceSettings
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
+import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.instagramSettings
 import app.reseam.patches.instagram.core.signatureCheck
 
@@ -25,7 +26,7 @@ val hideEngagementCounts = patch(InstagramPatchStrings.hideEngagementCounts) {
     description(InstagramPatchStrings.hideEngagementCountsDescription)
     compatibleWith(INSTAGRAM)
     dependsOn(signatureCheck)
-    settings(instagramSettings, section(InstagramStrings.sectionAppearance, AppearanceSettings.hideEngagementCounts))
+    settings(instagramSettings, section(InstagramSettingsPages.Appearance, InstagramStrings.sectionAppearance, AppearanceSettings.hideEngagementCounts))
 
     execute {
         val toString = feedUfiConfig.method("toString")

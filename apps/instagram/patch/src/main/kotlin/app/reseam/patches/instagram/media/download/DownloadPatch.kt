@@ -19,19 +19,22 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.FRAGMENT_ACTIVITY
 import app.reseam.patches.instagram.core.INSTAGRAM
+import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.MEDIA_OPTION
 import app.reseam.patches.instagram.core.instagramSettings
 import app.reseam.patches.instagram.internal.InstagramMediaGraph
 import app.reseam.patches.instagram.refs.mediaRefs
 import app.reseam.patches.instagram.refs.userRefs
 
-private const val MEDIA = "com.instagram.feed.media.Media"
 val downloadMedia = patch(InstagramPatchStrings.downloadMedia) {
     description(InstagramPatchStrings.downloadMediaDescription)
     compatibleWith(INSTAGRAM)
     dependsOn(mediaRefs)
     dependsOn(userRefs)
-    settings(instagramSettings, section(InstagramStrings.sectionDownloads, DownloadSettings.folder, DownloadSettings.showToast))
+    settings(
+        instagramSettings,
+        section(InstagramSettingsPages.Media, InstagramStrings.sectionDownloads, DownloadSettings.folder, DownloadSettings.subfolderPerProfile, DownloadSettings.showToast),
+    )
 
     execute {
         installFeedMenuClick()
@@ -75,10 +78,11 @@ private fun PatchRuntime.installFeedMenuItem() {
         ?: error("Could not add download label")
     graph.feedMenuAppendRow.after {
         val option = enumValue(MEDIA_OPTION, "DOWNLOAD")
-        whenFalse(MediaDownloader.hasDownloadOption(param(4), option)) {
-            call(graph.feedMenuAddItem, option, param(2), param(4), int(label))
+        val rows = paramOfType(Type.ArrayList)
+        whenFalse(MediaDownloader.hasDownloadOption(rows, option)) {
+            call(graph.feedMenuAddItem, option, param(2), param(3), rows, int(label))
         }
-        MediaDownloader.labelDownloadOption(param(4), option)
+        MediaDownloader.labelDownloadOption(rows, option)
     }
 }
 
@@ -92,7 +96,7 @@ private fun PatchRuntime.installReelsMenuClick() {
     val graph = InstagramMediaGraph
     graph.reelsClickHandler.before {
         whenEqual(param(0), enumValue(MEDIA_OPTION, "DOWNLOAD")) {
-            val mediaValue = thisObject.fieldOfType(MEDIA)
+            val mediaValue = call(graph.reelsMediaGetter, thisObject)
             val contextValue = thisObject.fieldOfType(FRAGMENT_ACTIVITY)
             MediaDownloader.downloadMedia(mediaValue, contextValue)
             returnVoid()
@@ -102,10 +106,15 @@ private fun PatchRuntime.installReelsMenuClick() {
 
 private fun PatchRuntime.installReelsMenuItem() {
     val row = InstagramMediaGraph.reelsRowAdder
+    // Instagram adds its own Download to the menu of your reels, after the row this patch adds.
+    row.before {
+        whenEqual(param(1), enumValue(MEDIA_OPTION, "DOWNLOAD")) {
+            whenFalse(MediaDownloader.addReelsDownload(param(2))) { returnVoid() }
+        }
+    }
     row.after {
-        val menu = param(2)
-        whenTrue(MediaDownloader.claimReelsMenu(menu)) {
-            thisObject.call(row, param(0), enumValue(MEDIA_OPTION, "DOWNLOAD"), menu, param(3))
+        whenFalse(MediaDownloader.hasReelsDownload(param(2))) {
+            thisObject.call(row, param(0), enumValue(MEDIA_OPTION, "DOWNLOAD"), param(2), param(3))
         }
     }
 }

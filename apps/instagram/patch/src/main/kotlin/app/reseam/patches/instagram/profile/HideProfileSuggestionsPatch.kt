@@ -5,6 +5,7 @@ package app.reseam.patches.instagram.profile
 
 import app.reseam.instagram.settings.AppearanceSettings
 import app.reseam.instagram.settings.InstagramStrings
+import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.dex.Opcode
 import app.reseam.patch.method
@@ -14,6 +15,7 @@ import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
+import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.instagramSettings
 import app.reseam.patches.instagram.core.signatureCheck
 
@@ -23,7 +25,7 @@ val hideProfileSuggestions = patch(InstagramPatchStrings.hideProfileSuggestions)
     description(InstagramPatchStrings.hideProfileSuggestionsDescription)
     compatibleWith(INSTAGRAM)
     dependsOn(signatureCheck)
-    settings(instagramSettings, section(InstagramStrings.sectionAppearance, AppearanceSettings.hideProfileSuggestions))
+    settings(instagramSettings, section(InstagramSettingsPages.Appearance, InstagramStrings.sectionAppearance, AppearanceSettings.hideProfileSuggestions))
 
     execute {
         val containerId = resources.id("id", "similar_accounts_container")?.toLong() ?: error("id/similar_accounts_container missing")
@@ -44,6 +46,12 @@ val hideProfileSuggestions = patch(InstagramPatchStrings.hideProfileSuggestions)
             headerBinder.after {
                 paramOfType(container.owner).field(container).callVirtual("android.view.View", "setVisibility", "(I)V", int(VIEW_GONE))
             }
+            followListSuggestions.alwaysReturn()
         }
     }
+}
+
+private val followListSuggestions = method("followListSuggestions") {
+    strings("su_added_to_view")
+    returns(Type.Void)
 }

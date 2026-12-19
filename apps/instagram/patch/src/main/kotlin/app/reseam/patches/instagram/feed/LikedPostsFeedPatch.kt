@@ -5,7 +5,6 @@ package app.reseam.patches.instagram.feed
 
 import app.reseam.instagram.feed.bindings.LikedFeed
 import app.reseam.instagram.settings.FeedSettings
-import app.reseam.instagram.settings.InstagramStrings
 import app.reseam.patch.Type
 import app.reseam.patch.descriptor
 import app.reseam.patch.enumConstant
@@ -19,18 +18,21 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.FRAGMENT_ACTIVITY
 import app.reseam.patches.instagram.core.INSTAGRAM
+import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.USER_SESSION
 import app.reseam.patches.instagram.core.instagramSettings
 import app.reseam.patches.instagram.core.signatureCheck
 
 private const val FRAGMENT = "androidx.fragment.app.Fragment"
+private const val CALLBACK_ARGUMENT = 1
+private const val HIDE_BUTTONS = "ContextualFeedFragment.ARGUMENT_SHOULD_HIDE_UFI_BUTTONS"
 private const val EMPTY_FETCH_LOG = "openActivityCenterMediaReel got empty items for mediaId="
 
 val likedPostsFeed = patch(InstagramPatchStrings.likedPostsFeed) {
     description(InstagramPatchStrings.likedPostsFeedDescription)
     compatibleWith(INSTAGRAM)
     dependsOn(signatureCheck)
-    settings(instagramSettings, section(InstagramStrings.sectionFeed, FeedSettings.likedPostsFeed))
+    settings(instagramSettings, section(InstagramSettingsPages.Feed, FeedSettings.likedPostsFeed))
 
     execute {
         gate(FeedSettings.likedPostsFeed) {
@@ -39,7 +41,7 @@ val likedPostsFeed = patch(InstagramPatchStrings.likedPostsFeed) {
                 newInstance(mediaFetcher.owner).call(
                     mediaFetcher,
                     param(0),
-                    call(callbackOf, param(1)).cast(mediaFetcher.parameterTypes[1]),
+                    param(1).call(callbackOf, int(CALLBACK_ARGUMENT)),
                     staticField(likesScreen),
                     capture("mediaId"),
                     nullObject,
@@ -53,7 +55,10 @@ val likedPostsFeed = patch(InstagramPatchStrings.likedPostsFeed) {
                     val activity = call(activityOf, thisObject.field(bloksContextField))
                     val session = thisObject.field(sessionField)
                     val feed = newInstance(likedFeed.owner).call(likedFeed, LikedFeed.arguments(thisObject.field(mediaIdField)), activity, session)
-                    val navigator = newInstance(navigatorInit.owner, navigatorInit.proto, activity, session)
+                    // Instagram opens this feed without the like, comment and share row.
+                    feed.callVirtual(FRAGMENT, "requireArguments", "()Landroid/os/Bundle;")
+                        .callVirtual("android.os.BaseBundle", "putBoolean", "(Ljava/lang/String;Z)V", string(HIDE_BUTTONS), bool(false))
+                    val navigator = call(navigatorOf, activity, session)
                     navigator.call(navigatorPush, feed)
                     navigator.call(navigatorOpen)
                     returnVoid()
@@ -95,16 +100,16 @@ private val photoPage = method("photoPage") {
 private val likesPhotoPage = photoPage.point { checkCast(Type.String) }.captureAs("mediaId")
     .next { field { name(likesScreen.name); type(activityScreen.descriptor) } }
 
-private val callbackOf = photoPage.point { checkCast(mediaFetcher.parameterTypes[1]) }.previous { invokeStatic {} }.callee()
+private val callbackOf = photoPage.point { invokeVirtual { returns(mediaFetcher.parameterTypes[1]) } }.callee()
 
 private val mediaPage = method("mediaPage") {
     strings("video_thumbnail", "photo_thumbnail")
     returns(Type.Object)
 }
 
-private val navigatorInit = mediaPage.point { invokeDirect { hasParam(FRAGMENT_ACTIVITY) } }.callee()
-
 private val navigatorPush = mediaPage.point { invokeVirtual { params(FRAGMENT) } }.callee()
+
+private val navigatorOf = mediaPage.point { invokeStatic { hasParam(FRAGMENT_ACTIVITY); returns(navigatorPush.owner) } }.callee()
 
 private val navigatorOpen = mediaPage.point { invokeVirtual { paramCount(0); returns(Type.Void) } }.callee()
 

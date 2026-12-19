@@ -5,7 +5,6 @@ package app.reseam.patches.instagram.feed
 
 import app.reseam.instagram.feed.bindings.FeedUnits
 import app.reseam.instagram.settings.FeedSettings
-import app.reseam.instagram.settings.InstagramStrings
 import app.reseam.patch.Type
 import app.reseam.patch.appEntry
 import app.reseam.patch.method
@@ -16,6 +15,7 @@ import app.reseam.patch.settings.ToggleSetting
 import app.reseam.patch.settings.section
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
+import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.instagramSettings
 import app.reseam.patches.instagram.core.signatureCheck
 
@@ -43,9 +43,9 @@ private val UNIT_KEYS: Map<ToggleSetting, List<String>> = mapOf(
     FeedSettings.hideShoppingUnits to listOf(
         "suggested_shops",
         "shopping_recommendation_unit",
-        "product_pivots",
         "non_sponsored_product",
     ),
+    FeedSettings.hideMuseUnits to listOf("hatch_immersive_in_feed_unit", "threads_in_feed_unit_muse"),
     FeedSettings.hideSuggestedReels to listOf("clips_netego"),
 )
 
@@ -56,10 +56,11 @@ val hideFeedUnits = patch(InstagramPatchStrings.hideFeedUnits) {
     settings(
         instagramSettings,
         section(
-            InstagramStrings.sectionFeed,
+            InstagramSettingsPages.Feed,
             FeedSettings.hideSuggestedAccounts,
             FeedSettings.hideThreadsUnits,
             FeedSettings.hideShoppingUnits,
+            FeedSettings.hideMuseUnits,
             FeedSettings.hideSuggestedReels,
         ),
     )
@@ -70,16 +71,16 @@ val hideFeedUnits = patch(InstagramPatchStrings.hideFeedUnits) {
                 keys.forEach { FeedUnits.hide(string(it), string(setting.key), bool(setting.default)) }
             }
         }
-        UNIT_KEYS.values.flatten().forEach { unitKeyMatch(it).redirectTo(FeedUnits.matches) }
+        feedItemKeyHash.redirectTo(FeedUnits.keyHash)
     }
 }
 
-// A key that fails to match is skipped with its value, so the item parses as the unknown type.
-private val feedItemParser = method("feedItemParser") {
+private val feedItemBuilder = method("feedItemBuilder") {
     strings("Unknown FeedItem Type. PLEASE FIX ASAP BECAUSE YOU ARE SENDING UNKNOWN FEED ITEM JSON TO CLIENT.")
 }
 
-private fun unitKeyMatch(key: String) = feedItemParser.point {
-    string(key)
-    then { invokeVirtual { owner(Type.String); name("equals") } }
-}
+// The parser switches on the hash of each key; one without a case is skipped with its value.
+private val feedItemKeyHash = method("feedItemParser") {
+    name("unsafeParseFromJson")
+    calls(feedItemBuilder)
+}.point { invokeVirtual { owner(Type.String); name("hashCode") } }

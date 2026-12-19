@@ -5,7 +5,6 @@ package app.reseam.patches.instagram.feed
 
 import app.reseam.instagram.feed.bindings.FollowingFeed
 import app.reseam.instagram.settings.FeedSettings
-import app.reseam.instagram.settings.InstagramStrings
 import app.reseam.patch.Type
 import app.reseam.patch.klass
 import app.reseam.patch.method
@@ -15,6 +14,7 @@ import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
+import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.instagramSettings
 import app.reseam.patches.instagram.core.signatureCheck
 
@@ -22,7 +22,7 @@ val followingFeed = patch(InstagramPatchStrings.followingFeed) {
     description(InstagramPatchStrings.followingFeedDescription)
     compatibleWith(INSTAGRAM)
     dependsOn(signatureCheck)
-    settings(instagramSettings, section(InstagramStrings.sectionFeed, FeedSettings.followingOnly))
+    settings(instagramSettings, section(InstagramSettingsPages.Feed, FeedSettings.followingOnly))
 
     execute {
         gate(FeedSettings.followingOnly) {

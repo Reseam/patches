@@ -16,20 +16,21 @@ import app.reseam.patch.patch
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
 import app.reseam.patches.instagram.core.USER_SESSION
+import app.reseam.patches.instagram.core.mediaModel
+import app.reseam.patches.instagram.core.userModel
 import app.reseam.patches.instagram.refs.mediaRefs
 
 private const val INSTANTS_VIEWER_PLUGIN = "com.instagram.quicksnap.unified.QuickSnapViewerQPPlugin"
 private const val INSTANTS_CAMERA_MODEL = "com.instagram.quicksnap.camera.domain.QuickSnapCameraViewModel"
-private const val MEDIA = "com.instagram.feed.media.Media"
-private const val USER = "com.instagram.user.model.User"
+
 private val instantViewer = klass("instantViewer") {
     hasInstanceField(INSTANTS_VIEWER_PLUGIN)
     hasInstanceField(INSTANTS_CAMERA_MODEL)
 }
 
 private val instantItem = klass("instantItem") {
-    hasInstanceField(MEDIA)
-    hasInstanceField(USER)
+    hasInstanceField(mediaModel.descriptor)
+    hasInstanceField(userModel.descriptor)
     hasInstanceField(Type.List)
     // Items number themselves from a shared counter; Reels and live models with the same fields don't.
     custom {
@@ -39,6 +40,7 @@ private val instantItem = klass("instantItem") {
 }
 
 private val instantScreen = klass("instantScreen") {
+    implements("kotlin.jvm.functions.Function2")
     hasInstanceField(instantItem.descriptor)
     hasInstanceField(USER_SESSION)
     hasInstanceField("androidx.compose.runtime.MutableState")
@@ -83,7 +85,7 @@ val downloadInstants = patch(InstagramPatchStrings.downloadInstants) {
         }
         InstantMedia.media.implement {
             whenNotNull(param(0)) {
-                returnValue(param(0).cast(instantItem.descriptor).fieldOfType(MEDIA))
+                returnValue(param(0).cast(instantItem.descriptor).fieldOfType(mediaModel.descriptor))
             }
             returnNull()
         }

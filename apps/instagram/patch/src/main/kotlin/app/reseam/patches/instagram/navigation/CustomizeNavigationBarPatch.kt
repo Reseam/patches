@@ -14,6 +14,7 @@ import app.reseam.patch.patch
 import app.reseam.patch.settings.section
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
+import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.USER_SESSION
 import app.reseam.patches.instagram.core.instagramSettings
 import app.reseam.patches.instagram.core.signatureCheck
@@ -25,6 +26,7 @@ val customizeNavigationBar = patch(InstagramPatchStrings.customizeNavigationBar)
     settings(
         instagramSettings,
         section(
+            InstagramSettingsPages.Appearance,
             InstagramStrings.sectionNavigation,
             NavigationSettings.firstTab,
             NavigationSettings.secondTab,

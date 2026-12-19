@@ -16,6 +16,7 @@ import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
+import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.instagramSettings
 import app.reseam.patches.instagram.core.signatureCheck
 
@@ -23,7 +24,7 @@ val openLinksExternally = patch(InstagramPatchStrings.openLinksExternally) {
     description(InstagramPatchStrings.openLinksExternallyDescription)
     compatibleWith(INSTAGRAM)
     dependsOn(signatureCheck)
-    settings(instagramSettings, section(InstagramStrings.sectionLinks, LinkSettings.openExternally))
+    settings(instagramSettings, section(InstagramSettingsPages.Social, InstagramStrings.sectionLinks, LinkSettings.openExternally))
 
     execute {
         // The launcher reports where the link opened.

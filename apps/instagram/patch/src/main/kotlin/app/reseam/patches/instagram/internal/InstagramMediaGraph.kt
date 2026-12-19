@@ -16,12 +16,12 @@ import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.methods
 import app.reseam.patches.instagram.core.EXTENDED_IMAGE_URL
-import app.reseam.patches.instagram.core.FRAGMENT_ACTIVITY
+import app.reseam.patches.instagram.core.IMAGE_INFO
 import app.reseam.patches.instagram.core.MEDIA_OPTION
 import app.reseam.patches.instagram.core.REEL_ITEM
-import app.reseam.patches.instagram.core.VIDEO_VERSION_INTF
+import app.reseam.patches.instagram.core.mediaModel
 
-/** How Instagram's media value class, menus, and story sheets are found, shared by the media patches. */
+/** How Instagram's media menus and story sheets are found, shared by the media patches. */
 object InstagramMediaGraph {
     val feedMenuCreator = klass("feedMenuCreator") {
         strings("MediaOptionsOverflowMenuCreator")
@@ -41,18 +41,15 @@ object InstagramMediaGraph {
     val feedMenuAddItem = method("feedMenuAddItem") {
         inClass(feedMenuCreator)
         returns(Type.Void)
-        params(MEDIA_OPTION, feedMenuCreator.descriptor, Type.ArrayList, Type.Int)
+        hasParam(MEDIA_OPTION)
+        hasParam(Type.Int)
     }
 
     val feedMenuAppendRow = method("feedMenuAppendRow") {
         inClass(feedMenuCreator)
         returns(Type.Void)
-        paramCount(6)
         hasParam(MEDIA_OPTION)
-        hasParam(feedMenuCreator.descriptor)
         hasParam(Type.CharSequence)
-        hasParam(Type.ArrayList)
-        hasParam(Type.Boolean)
     }
 
     val feedClickHandler = method("feedClickHandler") {
@@ -63,8 +60,7 @@ object InstagramMediaGraph {
 
     val feedMediaGetter = method("feedMediaGetter") {
         inClass(klass(feedClickHandler.owner))
-        calledBy(feedClickHandler)
-        returns("com.instagram.feed.media.Media")
+        returns(mediaModel.descriptor)
         params(feedClickHandler.owner)
         opcode(Opcode.IGET_OBJECT)
     }
@@ -78,7 +74,7 @@ object InstagramMediaGraph {
     val feedSimplifiedMenu = method("feedSimplifiedMenu") {
         strings("SimplifiedMediaOverflowBottomSheet")
         returns(Type.Void)
-        hasParam("com.instagram.feed.media.Media")
+        hasParam(mediaModel.descriptor)
         hasParam(Type.View)
     }
 
@@ -96,8 +92,7 @@ object InstagramMediaGraph {
     }
 
     val reelsHelper = klass("reelsHelper") {
-        hasInstanceField("com.instagram.feed.media.Media")
-        hasInstanceField(FRAGMENT_ACTIVITY)
+        strings("ClipsOrganicMoreOptionsHelper")
         hasInstanceField("com.instagram.clips.intf.ClipsViewerConfig")
     }
 
@@ -111,9 +106,15 @@ object InstagramMediaGraph {
 
     val reelsClickHandler = method("reelsClickHandler") {
         inClass(reelsHelper)
-        strings("android_purge_26_q3_ClipsOrganicMoreOptionsHelper_handleOptionSelected")
+        strings("clips_action_sheet")
         returns(Type.Void)
-        params(MEDIA_OPTION)
+        param(0, MEDIA_OPTION)
+    }
+
+    val reelsMediaGetter = method("reelsMediaGetter") {
+        inClass(reelsHelper)
+        returns(mediaModel.descriptor)
+        params(reelsHelper.descriptor)
     }
 
     val storyActionSheet = klass("storyActionSheet") {
@@ -134,32 +135,8 @@ object InstagramMediaGraph {
         hasParam(Type.CharSequence)
     }
 
-    val media = bind("media") {
-        fromClass(klass("com.instagram.feed.media.Media"))
-        member("videoUrl") {
-            listGetter("video_versions") {
-                rankBy("callers followed by cast to VideoVersionIntf") { callSitesFollowedByCast(VIDEO_VERSION_INTF) }
-            }
-            first()
-            cast(VIDEO_VERSION_INTF)
-            callInterface(VIDEO_VERSION_INTF, "getUrl", "()Ljava/lang/String;")
-        }
-        member("carouselChildren") {
-            listGetter("carousel_media") {
-                rankBy("callers followed by cast to media type") { callSitesFollowedByCast(sourceType) }
-            }
-        }
-    }
-
-    val imageInfoGetter = method("imageInfoGetter") {
-        inClass(klass("com.instagram.feed.media.Media"))
-        strings("image_versions2")
-        returns("com.instagram.model.mediasize.ImageInfo")
-        paramCount(0)
-    }
-
     val imageInfo = bind("imageInfo") {
-        fromClass(klass("com.instagram.model.mediasize.ImageInfo"))
+        fromClass(klass(IMAGE_INFO))
         member("candidates") {
             listGetter("image_versions2 candidates") {
                 rankBy("extended image URLs") { callSitesFollowedByCast(EXTENDED_IMAGE_URL) }
@@ -170,11 +147,10 @@ object InstagramMediaGraph {
     val reelItemClass = klass(REEL_ITEM)
 
     val reelItemMediaField = fieldTarget("reelItemMediaField") {
-        val mediaType = "Lcom/instagram/feed/media/Media;"
+        val mediaType = mediaModel.descriptor
         val candidates = reelItemClass.classDef.instanceFields.filter { it.fieldType == mediaType && AccessFlags.FINAL.isSet(it.accessFlags) }
         val field = candidates.singleOrNull()
             ?: error("Expected exactly one final $mediaType field on $REEL_ITEM, found ${candidates.size} (${candidates.joinToString { it.name }})")
         field.ref
     }
-
 }

@@ -16,6 +16,7 @@ import app.reseam.patch.settings.section
 import app.reseam.instagram.settings.GhostSettings
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
+import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.USER_SESSION
 import app.reseam.patches.instagram.core.instagramSettings
 import app.reseam.patches.instagram.core.signatureCheck
@@ -27,6 +28,7 @@ val ghostMode = patch(InstagramPatchStrings.ghostMode) {
     settings(
         instagramSettings,
         section(
+            InstagramSettingsPages.GhostMode,
             InstagramStrings.sectionGhostMode,
             GhostSettings.hideTyping,
             GhostSettings.hideDmSeen,

@@ -98,25 +98,26 @@ private fun downloadSingle(metaMedia: Any, media: Any?, context: Context, index:
         Logger.warn { "Could not extract URL from ${media.javaClass.name}" }
         return false
     }
-    return enqueue(context, metaMedia, mediaUrl, index)
+    return enqueue(context, username(metaMedia), mediaUrl, index)
 }
 
-private fun buildFilename(media: Any, type: MediaType, index: Int): String {
-    val user = username(media)?.takeIf { it.isNotEmpty() } ?: "unknown"
+private fun buildFilename(user: String, type: MediaType, index: Int): String {
     val timestamp = SimpleDateFormat("yyyy_MM_dd_HH_mm_ss", Locale.US).format(Date())
     val uuid = UUID.randomUUID()
     val suffix = if (index > 1) "_$index" else ""
     return "${user}_${timestamp}_$uuid$suffix${type.extension}"
 }
 
-internal fun enqueue(context: Context, media: Any, source: MediaUrl, index: Int): Boolean {
+internal fun enqueue(context: Context, username: String?, source: MediaUrl, index: Int): Boolean {
+    val user = username?.takeIf { it.isNotEmpty() } ?: "unknown"
     val folder = DownloadSettings.folder.value.trim().ifEmpty { DownloadSettings.folder.default }
     return context.saveMedia(
         folder,
         source.url,
-        buildFilename(media, source.type, index),
+        buildFilename(user, source.type, index),
         source.type.mimeType,
         source.type.kind,
+        subfolder = user.takeIf { DownloadSettings.subfolderPerProfile.value },
         notificationDescription = InstagramStrings.downloadNotificationDescription,
     )
 }

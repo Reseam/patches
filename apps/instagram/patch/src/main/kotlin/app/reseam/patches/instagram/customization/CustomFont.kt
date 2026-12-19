@@ -8,6 +8,7 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.fonts.customFontFor
 import app.reseam.patches.fonts.fontSettings
 import app.reseam.patches.instagram.core.INSTAGRAM
+import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.instagramSettings
 
-val customFont = customFontFor(INSTAGRAM, instagramSettings, section(FontStrings.sectionText, *fontSettings))
+val customFont = customFontFor(INSTAGRAM, instagramSettings, section(InstagramSettingsPages.Appearance, FontStrings.sectionText, *fontSettings))

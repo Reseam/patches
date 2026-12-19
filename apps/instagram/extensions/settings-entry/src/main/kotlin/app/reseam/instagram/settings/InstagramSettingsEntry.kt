@@ -13,6 +13,7 @@ import android.view.View
 import android.view.ViewGroup
 import app.reseam.bundle.ReseamPatches
 import app.reseam.bundle.identifier
+import app.reseam.bundle.showToast
 import app.reseam.runtime.Export
 
 private const val RESEAM_VIEW_TAG = 0x7f5151cc
@@ -31,6 +32,7 @@ private var repostViewIds = intArrayOf()
 private var profileActionBarId = 0
 private var actionBarButtonsId = 0
 private var profileButton: ProfileSettingsButton? = null
+private var hidden = false
 
 @Export
 fun init(ctx: Context?) {
@@ -62,6 +64,13 @@ fun init(ctx: Context?) {
     )
 }
 
+@Export
+fun hideUntilRestart(activity: Activity) {
+    hidden = true
+    activity.window.decorView.requestLayout()
+    activity.showToast(InstagramStrings.reseamSettingsHidden)
+}
+
 private fun attachOnceLaidOut(activity: Activity) {
     val decor = activity.window?.decorView ?: return
     if (decor.getTag(RESEAM_DECOR_TAG) != null) return
@@ -84,7 +93,7 @@ private fun walk(view: View?, hideRepost: Boolean) {
         val buttons = view.findViewById<ViewGroup>(actionBarButtonsId)
         buttons?.getChildAt(buttons.childCount - 1)?.openSettingsOnLongClick()
     }
-    profileButton?.attachTo(view)
+    if (hidden) profileButton?.removeFrom(view) else profileButton?.attachTo(view)
     if (view is ViewGroup) {
         for (index in 0 until view.childCount) walk(view.getChildAt(index), hideRepost)
     }
@@ -95,8 +104,8 @@ private fun View.openSettingsOnLongClick() {
     setTag(RESEAM_VIEW_TAG, true)
     isLongClickable = true
     setOnLongClickListener {
-        ReseamPatches.bundle().openSettings()
-        true
+        if (!hidden) ReseamPatches.bundle().openSettings()
+        !hidden
     }
 }
 

@@ -14,6 +14,7 @@ import app.reseam.patch.redirectTo
 import app.reseam.patch.settings.section
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
+import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.instagramSettings
 import app.reseam.patches.instagram.core.signatureCheck
 
@@ -25,7 +26,7 @@ val cleanShareLinks = patch(InstagramPatchStrings.cleanShareLinks) {
     dependsOn(signatureCheck)
     settings(
         instagramSettings,
-        section(InstagramStrings.sectionLinks, LinkSettings.cleanShareLinks, LinkSettings.shareLinkProvider, LinkSettings.customShareLinkHost),
+        section(InstagramSettingsPages.Social, InstagramStrings.sectionLinks, LinkSettings.cleanShareLinks, LinkSettings.shareLinkProvider, LinkSettings.customShareLinkHost),
     )
 
     execute {

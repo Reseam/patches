@@ -32,8 +32,8 @@ typealias MediaCopy = (InputStream, OutputStream) -> Unit
 
 /**
  * Saves [url] as [filename] where the gallery indexes it: into the SAF tree the user picked (a
- * `content://` [folder]), or the public [kind] folder with [folder] as a subdirectory. A SAF write
- * streams on a background thread; the rest go through [DownloadManager] with a completion
+ * `content://` [folder]), or the public [kind] folder with [folder] as a subdirectory, and there in
+ * [subfolder] if given. A SAF write streams on a background thread; the rest go through [DownloadManager] with a completion
  * notification, unless a [copy] has to see the body, which streams into the media store instead.
  * Returns false only when nothing could be started.
  */
@@ -44,15 +44,16 @@ fun Context.saveMedia(
     mimeType: String,
     kind: MediaKind,
     headers: Map<String, String> = emptyMap(),
+    subfolder: String? = null,
     notificationDescription: String? = null,
     copy: MediaCopy? = null,
 ): Boolean {
     val target = folder.trim()
     if (target.startsWith("content://") || (copy != null && Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q)) {
-        return saveMediaContent(target, filename, mimeType, kind) { output -> download(url, headers, filename, output, copy ?: plainCopy) }
+        return saveMediaContent(target, filename, mimeType, kind, subfolder) { output -> download(url, headers, filename, output, copy ?: plainCopy) }
     }
     val manager = getSystemService(DownloadManager::class.java) ?: return false
-    val relative = if (target.isEmpty()) filename else "$target/$filename"
+    val relative = listOfNotNull(target.ifEmpty { null }, subfolder, filename).joinToString("/")
     val request =
         DownloadManager.Request(Uri.parse(url)).apply {
             setTitle(filename)

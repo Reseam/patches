@@ -13,10 +13,15 @@ fun photoUrl(media: Any): String? =
         imageCandidateUrl(candidate)?.takeIf { it.isNotEmpty() }
     }
 
+@Export
+fun videoUrl(media: Any): String? = videoVersions(media)?.firstOrNull()?.let(::videoVersionUrl)
+
 @Export external fun imageCandidates(media: Any): List<Any>?
 
 @Export external fun imageCandidateUrl(candidate: Any): String?
 
-@Export external fun videoUrl(media: Any): String?
+@Export external fun videoVersions(media: Any): List<Any>?
+
+@Export external fun videoVersionUrl(version: Any): String?
 
 @Export external fun children(media: Any): List<*>?

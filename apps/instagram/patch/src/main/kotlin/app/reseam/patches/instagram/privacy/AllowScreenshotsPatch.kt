@@ -12,6 +12,7 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
 import app.reseam.instagram.settings.PrivacySettings
+import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.instagramSettings
 import app.reseam.patches.instagram.core.signatureCheck
 
@@ -19,7 +20,7 @@ val allowScreenshots = patch(InstagramPatchStrings.allowScreenshots) {
     description(InstagramPatchStrings.allowScreenshotsDescription)
     compatibleWith(INSTAGRAM)
     dependsOn(signatureCheck)
-    settings(instagramSettings, section(InstagramStrings.sectionPrivacy, PrivacySettings.allowScreenshots))
+    settings(instagramSettings, section(InstagramSettingsPages.GhostMode, InstagramStrings.sectionPrivacy, PrivacySettings.allowScreenshots))
 
     execute {
         gate(PrivacySettings.allowScreenshots) {

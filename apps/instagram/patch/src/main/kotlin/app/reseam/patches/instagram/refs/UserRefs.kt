@@ -5,28 +5,11 @@ package app.reseam.patches.instagram.refs
 
 import app.reseam.instagram.refs.bindings.User
 import app.reseam.patch.Type
-import app.reseam.patch.klass
-import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patches.instagram.core.INSTAGRAM
+import app.reseam.patches.instagram.core.mediaField
 import app.reseam.patches.instagram.core.signatureCheck
-
-private const val MEDIA = "com.instagram.feed.media.Media"
-private const val USER = "com.instagram.user.model.User"
-
-private val mediaUser = method("mediaUser") {
-    inClass(klass(MEDIA))
-    strings("user")
-    returns(USER)
-    params()
-}
-
-private val userUsername = method("userUsername") {
-    inClass(klass(USER))
-    literals("username".hashCode().toLong())
-    returns(Type.String)
-    params()
-}
+import app.reseam.patches.instagram.core.userField
 
 val userRefs = patch {
     compatibleWith(INSTAGRAM)
@@ -35,13 +18,13 @@ val userRefs = patch {
     execute {
         User.fromMedia.implement {
             whenNotNull(param(0)) {
-                returnValue(param(0).cast(MEDIA).call(mediaUser))
+                returnValue(mediaField(param(0), "user"))
             }
             returnNull()
         }
         User.username.implement {
             whenNotNull(param(0)) {
-                returnValue(param(0).cast(USER).call(userUsername))
+                returnValue(userField(param(0), "username").cast(Type.String))
             }
             returnNull()
         }

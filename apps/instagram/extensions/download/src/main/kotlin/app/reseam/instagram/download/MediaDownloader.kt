@@ -8,9 +8,10 @@ package app.reseam.instagram.download
 import android.content.Context
 import app.reseam.instagram.settings.InstagramStrings
 import app.reseam.runtime.Export
+import java.util.Collections
 import java.util.WeakHashMap
 
-private val reelsMenus = WeakHashMap<Any, Boolean>()
+private val reelsMenus: MutableSet<Any> = Collections.synchronizedSet(Collections.newSetFromMap(WeakHashMap()))
 
 @Export
 fun isStoryDownload(option: CharSequence?): Boolean =
@@ -37,10 +38,10 @@ fun handleFeedMenuClick(media: Any?, option: Any?, context: Context?, currentInd
 @Export fun downloadStory(owner: Any?) = downloadStoryFromOwner(owner)
 
 @Export
-fun claimReelsMenu(menu: Any?): Boolean {
-    if (menu == null) return false
-    return synchronized(reelsMenus) { reelsMenus.put(menu, true) == null }
-}
+fun hasReelsDownload(menu: Any): Boolean = menu in reelsMenus
+
+@Export
+fun addReelsDownload(menu: Any): Boolean = reelsMenus.add(menu)
 
 @Export
 fun hasDownloadOption(options: List<*>?, option: Any?): Boolean {

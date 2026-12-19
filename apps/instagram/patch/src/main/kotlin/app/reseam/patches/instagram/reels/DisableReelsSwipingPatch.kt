@@ -4,7 +4,6 @@
 package app.reseam.patches.instagram.reels
 
 import app.reseam.instagram.reels.bindings.ReelsSwiping
-import app.reseam.instagram.settings.InstagramStrings
 import app.reseam.instagram.settings.PlaybackSettings
 import app.reseam.patch.CodeScope
 import app.reseam.patch.klass
@@ -14,6 +13,7 @@ import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
+import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.instagramSettings
 import app.reseam.patches.instagram.core.signatureCheck
 
@@ -21,7 +21,7 @@ val disableReelsSwiping = patch(InstagramPatchStrings.disableReelsSwiping) {
     description(InstagramPatchStrings.disableReelsSwipingDescription)
     compatibleWith(INSTAGRAM)
     dependsOn(signatureCheck)
-    settings(instagramSettings, section(InstagramStrings.sectionPlayback, PlaybackSettings.disableReelsSwiping, PlaybackSettings.swipeInReelsTab))
+    settings(instagramSettings, section(InstagramSettingsPages.Playback, PlaybackSettings.disableReelsSwiping, PlaybackSettings.swipeInReelsTab))
 
     execute {
         val reelsPager = resources.id("id", "clips_viewer_view_pager")?.toInt() ?: error("id/clips_viewer_view_pager missing")

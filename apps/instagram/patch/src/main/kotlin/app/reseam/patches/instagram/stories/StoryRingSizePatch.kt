@@ -3,7 +3,6 @@
 
 package app.reseam.patches.instagram.stories
 
-import app.reseam.instagram.settings.InstagramStrings
 import app.reseam.instagram.settings.StorySettings
 import app.reseam.instagram.stories.bindings.StoryRings
 import app.reseam.patch.Type
@@ -14,6 +13,7 @@ import app.reseam.patch.point
 import app.reseam.patch.settings.section
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
+import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.instagramSettings
 import app.reseam.patches.instagram.core.signatureCheck
 
@@ -24,7 +24,7 @@ val storyRingSize = patch(InstagramPatchStrings.storyRingSize) {
     description(InstagramPatchStrings.storyRingSizeDescription)
     compatibleWith(INSTAGRAM)
     dependsOn(signatureCheck)
-    settings(instagramSettings, section(InstagramStrings.sectionStories, StorySettings.ringSize))
+    settings(instagramSettings, section(InstagramSettingsPages.Stories, StorySettings.ringSize))
 
     execute {
         trayItemSize.before { capture("itemSize").assign(StoryRings.scaled(capture("itemSize"))) }
@@ -36,5 +36,5 @@ val storyRingSize = patch(InstagramPatchStrings.storyRingSize) {
 // follows the clamp on every branch.
 private val trayItemSize = method("storyTrayDimensions") { name("<init>"); literals(AVATAR_TO_ITEM) }
     .point { literal(TWO) }
-    .previous { invokeStatic { params(Type.Context, Type.Float); returns(Type.Float) } }
-    .captureArgumentAs("itemSize", 1, Type.Float)
+    .previous { invokeStatic { params(Type.Float, Type.Context); returns(Type.Float) } }
+    .captureArgumentAs("itemSize", 0, Type.Float)

@@ -7,6 +7,7 @@ import app.reseam.patch.settings.Choice
 import app.reseam.patch.settings.SettingsGroup
 import app.reseam.patch.settings.TakesEffect
 import app.reseam.patch.settings.Vector
+import app.reseam.patch.settings.action
 import app.reseam.patch.settings.choice
 import app.reseam.patch.settings.folder
 import app.reseam.patch.settings.text
@@ -23,12 +24,17 @@ object GhostSettings : SettingsGroup(InstagramStrings) {
 object MediaSettings : SettingsGroup(InstagramStrings) {
     val maxResolution by toggle(default = true, icon = Vector.lucide("image"))
     val originalQuality by toggle(default = false, icon = Vector.lucide("image-up"))
+    val bestUploadQuality by toggle(default = false, icon = Vector.lucide("upload"))
+    val disableHdr by toggle(default = false, icon = Vector.lucide("sun-dim"))
 }
 
 object PlaybackSettings : SettingsGroup(InstagramStrings) {
     val disableVideoAutoplay by toggle(default = false, icon = Vector.lucide("circle-pause"))
+    val muteCarouselMusic by toggle(default = false, icon = Vector.lucide("volume-x"))
     val disableReelsSwiping by toggle(default = false, icon = Vector.lucide("gallery-vertical-end"))
     val swipeInReelsTab by toggle(default = false, icon = Vector.lucide("clapperboard"))
+    val sortReelsByViews by toggle(default = false, icon = Vector.lucide("arrow-down-wide-narrow"))
+    val openReelsOnFollowing by toggle(default = false, icon = Vector.lucide("user-check"))
 }
 
 object StorySettings : SettingsGroup(InstagramStrings) {
@@ -54,6 +60,7 @@ object MetaAiSettings : SettingsGroup(InstagramStrings) {
     val hideInExploreSearch by toggle(default = true, icon = Vector.lucide("search-x"))
     val hideInDirect by toggle(default = true, icon = Vector.lucide("message-circle-off"))
     val hideInPosts by toggle(default = true, icon = Vector.lucide("bot-off"))
+    val hideMuse by toggle(default = false, icon = Vector.lucide("sparkles"))
 }
 
 object LinkSettings : SettingsGroup(InstagramStrings) {
@@ -79,6 +86,7 @@ object LinkSettings : SettingsGroup(InstagramStrings) {
 
 object PrivacySettings : SettingsGroup(InstagramStrings) {
     val allowScreenshots by toggle(default = false, icon = Vector.lucide("camera"))
+    val hideReseamSettings by action(icon = Vector.lucide("eye-off"))
 }
 
 object DeveloperSettings : SettingsGroup(InstagramStrings) {
@@ -95,6 +103,7 @@ object FollowSettings : SettingsGroup(InstagramStrings) {
 
 object InteractionSettings : SettingsGroup(InstagramStrings) {
     val disableDoubleTapLike by toggle(default = false, icon = Vector.lucide("heart-off"))
+    val keepChatPosition by toggle(default = false, icon = Vector.lucide("arrow-down-to-line"))
 }
 
 object AppearanceSettings : SettingsGroup(InstagramStrings) {
@@ -104,6 +113,9 @@ object AppearanceSettings : SettingsGroup(InstagramStrings) {
     val hideInstants by toggle(default = false, icon = Vector.lucide("layers"))
     val hideThreadsBadge by toggle(default = true, icon = Vector.lucide("at-sign"))
     val hideProfileSuggestions by toggle(default = false, icon = Vector.lucide("user-x"))
+    val hideFollowButton by toggle(default = false, icon = Vector.lucide("user-plus"))
+    val hideActivityBadge by toggle(default = false, icon = Vector.lucide("bell-dot"))
+    val hideNewGroupButton by toggle(default = false, icon = Vector.lucide("message-circle-plus"))
 }
 
 object NavigationSettings : SettingsGroup(InstagramStrings) {
@@ -112,6 +124,7 @@ object NavigationSettings : SettingsGroup(InstagramStrings) {
     val thirdTab by choice(default = "messages", choices = navigationTabs, icon = Vector.lucide("panel-bottom"))
     val fourthTab by choice(default = "search", choices = navigationTabs, icon = Vector.lucide("panel-bottom"))
     val fifthTab by choice(default = "profile", choices = navigationTabs, icon = Vector.lucide("panel-bottom"))
+    val removeSpaceBelow by toggle(default = false, icon = Vector.lucide("panel-bottom-close"))
 }
 
 private val navigationTabs =
@@ -132,8 +145,22 @@ object FeedSettings : SettingsGroup(InstagramStrings) {
     val hideSuggestedAccounts by toggle(default = true, icon = Vector.lucide("user-plus"))
     val hideThreadsUnits by toggle(default = true, icon = Vector.lucide("list-x"))
     val hideShoppingUnits by toggle(default = true, icon = Vector.lucide("shopping-bag"))
+    val hideMuseUnits by toggle(default = false, icon = Vector.lucide("sparkles"))
     val hideSuggestedReels by toggle(default = true, icon = Vector.lucide("clapperboard"))
     val likedPostsFeed by toggle(default = false, icon = Vector.lucide("heart"))
+
+    val homePostLimit by
+        choice(
+            default = "off",
+            choices =
+                listOf(
+                    Choice("off", InstagramStrings.homePostLimitOff),
+                    Choice("20", InstagramStrings.homePostLimit20),
+                    Choice("50", InstagramStrings.homePostLimit50),
+                    Choice("100", InstagramStrings.homePostLimit100),
+                ),
+            icon = Vector.lucide("list-end"),
+        )
 }
 
 object DownloadSettings : SettingsGroup(InstagramStrings) {
@@ -141,6 +168,12 @@ object DownloadSettings : SettingsGroup(InstagramStrings) {
         folder(
             default = "ReseamInsta",
             icon = Vector.lucide("folder-open"),
+            takesEffect = TakesEffect.IMMEDIATELY,
+        )
+    val subfolderPerProfile by
+        toggle(
+            default = false,
+            icon = Vector.lucide("folder-tree"),
             takesEffect = TakesEffect.IMMEDIATELY,
         )
     val showToast by

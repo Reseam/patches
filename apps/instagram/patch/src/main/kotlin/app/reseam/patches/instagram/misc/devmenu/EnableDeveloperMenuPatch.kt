@@ -5,7 +5,6 @@ package app.reseam.patches.instagram.misc.devmenu
 
 import app.reseam.instagram.settings.InstagramStrings
 import app.reseam.patch.Type
-import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.point
@@ -32,13 +31,8 @@ val enableDeveloperMenu = patch(InstagramPatchStrings.enableDeveloperMenu) {
     }
 }
 
-// ClearNotificationReceiver is registered in the manifest, so its name survives obfuscation.
-// The developer-menu gate is the static (UserSession)Z call nearest above the
-// "NOTIFICATION_DISMISSED" string in its onReceive; that signature is unique on the path.
-val clearNotificationReceiver = klass("com.instagram.notifications.push.ClearNotificationReceiver")
-
-val developerMenuGate = clearNotificationReceiver
-    .method("onReceive") { strings("NOTIFICATION_DISMISSED") }
-    .point { string("NOTIFICATION_DISMISSED") }
-    .previous { invokeStatic { params(USER_SESSION); returns(Type.Boolean) } }
+// Long-pressing Home checks the same gate before it opens the menu.
+private val developerMenuGate = method("internalSettings") {
+    strings("Internal Settings are only accessible to employees and test accounts.")
+}.point { invokeStatic { params(USER_SESSION); returns(Type.Boolean) } }
     .callee("developerMenuGate")

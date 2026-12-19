@@ -10,7 +10,7 @@ import app.reseam.runtime.Export
 import app.reseam.runtime.ToggleValue
 import java.util.concurrent.ConcurrentHashMap
 
-// Read on every match, so a changed toggle applies to the next feed load.
+// Read on every key, so a changed toggle applies to the next feed load.
 private val hidden = ConcurrentHashMap<String, ToggleValue>()
 
 @Export
@@ -19,5 +19,4 @@ fun hide(unitKey: String, toggleKey: String, toggleDefault: Boolean) {
 }
 
 @Export
-fun matches(field: String, unitKey: Any?): Boolean =
-    field == unitKey && hidden[field]?.value != true
+fun keyHash(key: String): Int = if (hidden[key]?.value == true) 0 else key.hashCode()
