@@ -21,6 +21,8 @@ fun hideMutedWords() {
 
 @Export fun hideReplies() = register(ReplyFilter)
 
+@Export fun orderReplyChains() = register(ReplyChains)
+
 @Export
 fun hidePaidCheckMarks() {
     register(OwnAccounts)

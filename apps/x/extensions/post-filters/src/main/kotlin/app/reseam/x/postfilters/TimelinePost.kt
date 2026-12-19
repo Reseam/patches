@@ -34,6 +34,9 @@ internal class TimelinePost(private val result: JSONObject) {
 
     val id: String get() = post.optString("rest_id")
 
+    val repliesTo: String?
+        get() = post.optJSONObject("reply_to_results")?.optString("rest_id")?.takeIf(String::isNotEmpty)
+
     val author: TimelineAccount?
         get() = post.optJSONObject("core")?.optJSONObject("user_results")?.optJSONObject("result")?.let(::TimelineAccount)
 

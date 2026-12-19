@@ -9,6 +9,7 @@ import org.json.JSONArray
 import org.json.JSONObject
 
 private val MODULE_LISTS = listOf("items", "module_items")
+private const val SORT_INDEX = "sort_index"
 
 /** One thing in a timeline response: a post, an account, a page cursor, or a module of these. */
 internal class TimelineEntry(private val json: JSONObject) {
@@ -52,4 +53,30 @@ private fun JSONArray.removeEntries(hidden: (TimelineEntry) -> Boolean): Boolean
     val dropped = (length() - 1 downTo 0).filter { index -> optJSONObject(index)?.let { hidden(TimelineEntry(it)) } == true }
     dropped.forEach(::remove)
     return dropped.isNotEmpty()
+}
+
+/** Puts every post in each timeline of this response after the post it answers, and returns whether any moved. */
+internal fun JSONObject.orderReplyChains(): Boolean {
+    val nodes = descendants().toList()
+    return (MODULE_LISTS + "entries").flatMap { key -> nodes.mapNotNull { it.optJSONArray(key) } }.map { it.orderReplyChain() }.any { it }
+}
+
+private fun JSONArray.orderReplyChain(): Boolean {
+    val posts = (0 until length()).mapNotNull { index ->
+        optJSONObject(index)?.let { entry -> TimelineEntry(entry).post?.let { IndexedValue(index, it to entry) } }
+    }
+    val ids = posts.mapTo(HashSet()) { it.value.first.id }
+    val answers = posts.groupBy { post -> post.value.first.repliesTo?.takeIf(ids::contains) }
+    val ordered = ArrayList<IndexedValue<Pair<TimelinePost, JSONObject>>>(posts.size)
+    fun follow(parent: String?) {
+        answers[parent].orEmpty().forEach { ordered += it; follow(it.value.first.id) }
+    }
+    follow(null)
+    if (ordered.size != posts.size || ordered == posts) return false
+    // Timelines show entries by their sort index, so each post takes the index of the place it moves to.
+    val sortIndexes = posts.map { it.value.second.opt(SORT_INDEX) }
+    posts.zip(ordered).forEachIndexed { i, (slot, post) ->
+        put(slot.index, post.value.second.apply { sortIndexes[i]?.let { put(SORT_INDEX, it) } })
+    }
+    return true
 }

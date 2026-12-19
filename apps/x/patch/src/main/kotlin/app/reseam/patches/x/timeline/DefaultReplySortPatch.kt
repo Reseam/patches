@@ -4,6 +4,7 @@
 package app.reseam.patches.x.timeline
 
 import app.reseam.patch.after
+import app.reseam.patch.appEntry
 import app.reseam.patch.before
 import app.reseam.patch.klass
 import app.reseam.patch.method
@@ -14,17 +15,21 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
+import app.reseam.patches.x.core.xApi
 import app.reseam.patches.x.core.xSettings
 import app.reseam.x.postdetail.bindings.ReplySort
+import app.reseam.x.postfilters.bindings.PostFilters
 import app.reseam.x.settings.TimelineSettings
 import app.reseam.x.settings.XStrings
 
 val defaultReplySort = patch(XPatchStrings.defaultReplySort) {
     description(XPatchStrings.defaultReplySortDescription)
     compatibleWith(X)
+    dependsOn(xApi)
     settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, TimelineSettings.defaultReplySort, TimelineSettings.rememberReplySort))
 
     execute {
+        appEntry { PostFilters.orderReplyChains() }
         // Post detail reads Relevance for its saved sort and its conversation prefetch, the timeline repository and
         // the header's sort label each once more. All must agree, or the first page and the pages after it are
         // ranked differently. A sort picked there updates the repository and the label.
