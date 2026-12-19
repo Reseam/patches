@@ -118,7 +118,7 @@ private fun PatchRuntime.addTwitterColors() {
             .after { whenTrue(XTheme.twitter()) { capture("tint").assign(XTheme.brandColor(local(composer))) } }
     }
     val composer = scrollingTabs.composerAtEntry()
-    scrollingTabs.point { invokeDirect { name("<init>"); paramCount(3); hasParam(Type.Long) } }
+    scrollingTabs.point { invokeDirect { name("<init>"); hasParam(Type.Long) } }
         .captureArgumentAs("color", 3)
         .before { whenTrue(XTheme.twitter()) { capture("color").assign(XTheme.brandColor(local(composer))) } }
 }

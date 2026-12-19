@@ -7,7 +7,9 @@ import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.appEntry
 import app.reseam.patch.before
+import app.reseam.patch.classTarget
 import app.reseam.patch.dex.ref
+import app.reseam.patch.fieldTarget
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
@@ -17,6 +19,7 @@ import app.reseam.patches.x.core.COMPOSER
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XColors
 import app.reseam.patches.x.core.XSettingsPages
+import app.reseam.patches.x.core.fieldsByLabel
 import app.reseam.patches.x.core.xSettings
 import app.reseam.patches.x.featureswitches.disableFeatureSwitches
 import app.reseam.patches.x.featureswitches.featureSwitchOverrides
@@ -44,11 +47,12 @@ val themes = patch(XPatchStrings.themes) {
         appEntry { XTheme.init(application) }
         addTwitterBranding(options[twitterAppIdentity])
         disableFeatureSwitches(AppearanceSettings.twitterBranding, "app_launch_animated_launch_screen_enabled")
-        // X has no Dim palette since 12.52, so its dark one takes Dim's shades as it is made.
-        for (palette in listOf(themeColors, XColors.colors)) {
-            val shades = palette.classDef.instanceFields.filter { it.fieldType == Type.Long }.map { it.ref }
-            palette.method("<init>") { hasParam(Type.Boolean) }.after {
-                whenFalse(paramOfType(Type.Boolean)) {
+        // X has no Dim palette since 12.52, so its dark ones take Dim's shades as they are made.
+        for ((palette, background) in listOf(themeColors to themeBackground, XColors.colors to XColors.backgroundPrimary)) {
+            val fields = palette.classDef.instanceFields
+            val shades = fields.filter { it.fieldType == Type.Long }.map { it.ref }
+            palette.method("<init>") { paramCount(fields.size) }.after {
+                whenTrue(XTheme.isDark(thisObject.field(background))) {
                     for (shade in shades) thisObject.set(shade, XTheme.dimmed(thisObject.field(shade)))
                 }
             }
@@ -63,7 +67,16 @@ val themes = patch(XPatchStrings.themes) {
     }
 }
 
-internal val themeColors = klass("themeColors") { strings("HorizonThemeColors(isLight=") }
+private val themeColorsToString = method("themeColorsToString") {
+    name("toString")
+    stringsStartingWith("HorizonThemeColors(")
+}
+
+internal val themeColors = classTarget("themeColors") { themeColorsToString.method.classDef }
+
+private val themeBackground = fieldTarget("themeColors.appBackground") {
+    fieldsByLabel(themeColorsToString)["appBackground"] ?: error("HorizonThemeColors has no appBackground")
+}
 
 // Takes the accent as a colors transform; the root theme and X's accent wrapper both pass through it.
 private val accentTheme = method("accentTheme") {

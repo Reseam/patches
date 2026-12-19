@@ -8,6 +8,7 @@ package app.reseam.x.theme
 import android.app.Activity
 import android.app.Application
 import android.content.res.Resources
+import android.graphics.Color
 import android.os.Build
 import app.reseam.bundle.parseColor
 import app.reseam.bundle.selectLauncherAlias
@@ -70,6 +71,8 @@ fun dimmed(color: Long): Long {
     val shade = dimShades[argb and RGB_MASK] ?: return color
     return composeColor(argb and RGB_MASK.inv() or shade)
 }
+
+@Export fun isDark(color: Long): Boolean = Color.luminance((color ushr 32).toInt()) < 0.5f
 
 @Export fun overridesAccent(): Boolean = accentArgb() != null
 

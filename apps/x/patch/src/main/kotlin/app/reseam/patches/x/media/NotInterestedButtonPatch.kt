@@ -5,6 +5,13 @@ package app.reseam.patches.x.media
 
 import app.reseam.patch.Type
 import app.reseam.patch.before
+import app.reseam.patch.dex.Opcode
+import app.reseam.patch.dex.fieldRef
+import app.reseam.patch.dex.opcode
+import app.reseam.patch.dex.regA
+import app.reseam.patch.dex.typeRef
+import app.reseam.patch.dex.writers
+import app.reseam.patch.fieldTarget
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
@@ -64,7 +71,7 @@ val notInterestedButton = patch(XPatchStrings.notInterestedButton) {
                     .toMutableList()
                 // The first Function0 shows the player's controls again; the second is the click.
                 arguments[drawButton.parameterTypes.lastIndexOf(FUNCTION0)] =
-                    newInstance(NotInterestedClick.descriptor, "(${Type.Object})V", thisObject.fieldOfType(FUNCTION1))
+                    newInstance(NotInterestedClick.descriptor, "(${Type.Object})V", thisObject.field(playerEvents))
                 call(drawButton, *arguments.toTypedArray())
             }
         }
@@ -76,6 +83,18 @@ private const val GAP_DP = 8f
 // The top bar of the portrait player: Download, Clip and the options button.
 private val playerTopBar = method("playerTopBar") {
     strings("top_bar_download", "top_bar_clip", "top_bar_end")
+}
+
+// R8 merged the top bar into a lambda class that keeps its captures as Objects. The player's event callback is the
+// one it casts to Function1.
+private val playerEvents = fieldTarget("playerEvents") {
+    val method = playerTopBar.method
+    method.instructions.withIndex().firstNotNullOf { (index, instruction) ->
+        instruction.takeIf { it.opcode == Opcode.CHECK_CAST && it.typeRef == FUNCTION1 }
+            ?.let { method.writers(index, it.regA!!)?.indices?.singleOrNull() }
+            ?.let { method.instructions[it].fieldRef }
+            ?.takeIf { it.definingClass == method.classDef.descriptor }
+    }
 }
 
 private val notInterested = klass("notInterested") { strings("VideoNotInterestedClicked") }.singleton("notInterested")

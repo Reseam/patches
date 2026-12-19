@@ -57,12 +57,18 @@ private val gif = klass("mediaGif") { strings("MediaContentGif(mediaId=") }
 private val video = klass("mediaVideo") { strings("MediaContentVideo(mediaId=") }
 private val variant = klass("mediaVariant") { strings("MediaVariant(url=") }
 
-private val bestVariantOf = method("bestMediaVariant") {
+private val isStreamVariant = method("isStreamVariant") {
     strings("x-mpegURL")
+    params(variant.descriptor)
+    returns(Type.Boolean)
+}
+
+private val bestVariantOf = method("bestMediaVariant") {
+    calls(isStreamVariant)
     returns(variant.descriptor)
     custom { parameterTypes.size == 1 && parameterTypes[0].startsWith("Lkotlinx/collections/immutable/") }
 }
-private val variantType = bestVariantOf.field("mediaVariantType") { owner(variant.descriptor); type(Type.String) }
+private val variantType = isStreamVariant.field("mediaVariantType") { owner(variant.descriptor); type(Type.String) }
 private val variantUrl = fieldTarget("mediaVariantUrl") {
     variant.classDef.instanceFields.single { it.fieldType == Type.String && it.name != variantType.name }.ref
 }
