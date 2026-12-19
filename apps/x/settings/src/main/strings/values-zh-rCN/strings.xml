@@ -191,6 +191,8 @@
     <string name="always_show_video_time_summary">在时间线的视频上显示剩余时间。</string>
     <string name="disable_video_feed">关闭视频流</string>
     <string name="disable_video_feed_summary">全屏播放器停留在你打开的视频上，不会滑动或跳到其他视频。</string>
+    <string name="fit_full_screen_videos">全屏视频适应屏幕</string>
+    <string name="fit_full_screen_videos_summary">全屏播放器显示完整视频，而不是为了填满屏幕裁掉两侧。</string>
     <string name="play_videos_during_calls">通话时播放视频</string>
     <string name="play_videos_during_calls_summary">带声音的视频会在通话时播放。</string>
     <string name="not_interested_button">视频中的“不感兴趣”按钮</string>

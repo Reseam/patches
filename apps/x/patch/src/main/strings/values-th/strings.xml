@@ -56,6 +56,8 @@
     <string name="always_show_video_time_description">แสดงเวลาที่เหลือบนทุกวิดีโอในไทม์ไลน์</string>
     <string name="disable_video_feed">ปิดฟีดวิดีโอ</string>
     <string name="disable_video_feed_description">ให้โปรแกรมเล่นแบบเต็มหน้าจออยู่ที่วิดีโอที่คุณเปิด</string>
+    <string name="fit_full_screen_videos">ปรับวิดีโอเต็มหน้าจอให้พอดี</string>
+    <string name="fit_full_screen_videos_description">แสดงวิดีโอทั้งหมดในโปรแกรมเล่นแบบเต็มหน้าจอ แทนการครอบตัดด้านข้าง</string>
     <string name="play_videos_during_calls">เล่นวิดีโอระหว่างการโทร</string>
     <string name="play_videos_during_calls_description">ให้วิดีโอเล่นได้ขณะที่คุณกำลังโทร</string>
     <string name="not_interested_button">ปุ่มไม่สนใจในวิดีโอ</string>

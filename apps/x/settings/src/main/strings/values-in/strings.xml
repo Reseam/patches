@@ -191,6 +191,8 @@
     <string name="always_show_video_time_summary">Sisa waktu di video pada timeline.</string>
     <string name="disable_video_feed">Nonaktifkan feed video</string>
     <string name="disable_video_feed_summary">Pemutar layar penuh tetap di video yang Anda buka, tanpa menggeser atau beralih ke video lain.</string>
+    <string name="fit_full_screen_videos">Paskan video layar penuh</string>
+    <string name="fit_full_screen_videos_summary">Pemutar layar penuh menampilkan seluruh video, bukan memotong sisinya untuk memenuhi layar.</string>
     <string name="play_videos_during_calls">Putar video selama panggilan</string>
     <string name="play_videos_during_calls_summary">Video bersuara tetap diputar selama panggilan.</string>
     <string name="not_interested_button">Tombol Tidak tertarik di video</string>

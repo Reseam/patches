@@ -194,6 +194,8 @@
     <string name="always_show_video_time_summary">Pozostały czas na filmach na osiach czasu.</string>
     <string name="disable_video_feed">Wyłącz kanał filmów</string>
     <string name="disable_video_feed_summary">Pełnoekranowy odtwarzacz pozostaje na otwartym filmie, bez przesuwania i przechodzenia do innych.</string>
+    <string name="fit_full_screen_videos">Dopasuj filmy pełnoekranowe</string>
+    <string name="fit_full_screen_videos_summary">Pełnoekranowy odtwarzacz pokazuje cały film zamiast przycinać boki, by wypełnić ekran.</string>
     <string name="play_videos_during_calls">Odtwarzaj filmy podczas połączeń</string>
     <string name="play_videos_during_calls_summary">Filmy z dźwiękiem są odtwarzane w trakcie połączenia.</string>
     <string name="not_interested_button">Przycisk Nie interesuje mnie to w filmach</string>

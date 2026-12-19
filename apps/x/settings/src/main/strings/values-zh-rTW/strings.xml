@@ -191,6 +191,8 @@
     <string name="always_show_video_time_summary">在時間軸的影片上顯示剩餘時間。</string>
     <string name="disable_video_feed">關閉影片動態</string>
     <string name="disable_video_feed_summary">全螢幕播放器會停留在你開啟的影片上，不會滑動或跳到其他影片。</string>
+    <string name="fit_full_screen_videos">全螢幕影片符合螢幕</string>
+    <string name="fit_full_screen_videos_summary">全螢幕播放器會顯示完整影片，而不是為了填滿螢幕裁掉兩側。</string>
     <string name="play_videos_during_calls">通話時播放影片</string>
     <string name="play_videos_during_calls_summary">有聲影片會在通話時播放。</string>
     <string name="not_interested_button">影片中的「不感興趣」按鈕</string>

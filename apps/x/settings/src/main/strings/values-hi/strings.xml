@@ -192,6 +192,8 @@
     <string name="always_show_video_time_summary">टाइमलाइन के वीडियो पर बचा हुआ समय।</string>
     <string name="disable_video_feed">वीडियो फ़ीड बंद करें</string>
     <string name="disable_video_feed_summary">फ़ुल-स्क्रीन प्लेयर आपके खोले हुए वीडियो पर ही रहता है, बिना स्वाइप किए या दूसरे वीडियो पर गए।</string>
+    <string name="fit_full_screen_videos">फ़ुल-स्क्रीन वीडियो फ़िट करें</string>
+    <string name="fit_full_screen_videos_summary">फ़ुल-स्क्रीन प्लेयर स्क्रीन भरने के लिए किनारे काटने के बजाय पूरा वीडियो दिखाता है।</string>
     <string name="play_videos_during_calls">कॉल के दौरान वीडियो चलाएँ</string>
     <string name="play_videos_during_calls_summary">आवाज़ वाले वीडियो कॉल के दौरान चलते हैं।</string>
     <string name="not_interested_button">वीडियो में Not interested बटन</string>

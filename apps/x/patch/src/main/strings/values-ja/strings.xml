@@ -56,6 +56,8 @@
     <string name="always_show_video_time_description">タイムラインのすべての動画に残り時間を表示します。</string>
     <string name="disable_video_feed">動画フィードをオフ</string>
     <string name="disable_video_feed_description">全画面プレーヤーは開いた動画のままになります。</string>
+    <string name="fit_full_screen_videos">全画面動画を画面に合わせる</string>
+    <string name="fit_full_screen_videos_description">全画面プレーヤーで、左右を切り取らずに動画全体を表示します。</string>
     <string name="play_videos_during_calls">通話中に動画を再生</string>
     <string name="play_videos_during_calls_description">通話中でも動画を再生できます。</string>
     <string name="not_interested_button">動画に「興味がない」ボタン</string>

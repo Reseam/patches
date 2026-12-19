@@ -56,6 +56,8 @@
     <string name="always_show_video_time_description">Mostra o tempo restante em todos os vídeos das timelines.</string>
     <string name="disable_video_feed">Desativar feed de vídeos</string>
     <string name="disable_video_feed_description">Mantém o player em tela cheia no vídeo que você abriu.</string>
+    <string name="fit_full_screen_videos">Ajustar vídeos em tela cheia</string>
+    <string name="fit_full_screen_videos_description">Mostra o vídeo inteiro no player em tela cheia em vez de cortar as laterais.</string>
     <string name="play_videos_during_calls">Reproduzir vídeos durante chamadas</string>
     <string name="play_videos_during_calls_description">Permite que os vídeos toquem enquanto você está em uma chamada.</string>
     <string name="not_interested_button">Botão Não tenho interesse nos vídeos</string>

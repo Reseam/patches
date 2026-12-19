@@ -56,6 +56,8 @@
     <string name="always_show_video_time_description">타임라인의 모든 동영상에 남은 시간을 표시합니다.</string>
     <string name="disable_video_feed">동영상 피드 끄기</string>
     <string name="disable_video_feed_description">전체 화면 플레이어가 연 동영상에 머무릅니다.</string>
+    <string name="fit_full_screen_videos">전체 화면 동영상 맞추기</string>
+    <string name="fit_full_screen_videos_description">전체 화면 플레이어에서 양옆을 자르지 않고 동영상 전체를 보여줍니다.</string>
     <string name="play_videos_during_calls">통화 중 동영상 재생</string>
     <string name="play_videos_during_calls_description">통화 중에도 동영상을 재생할 수 있습니다.</string>
     <string name="not_interested_button">동영상에 관심 없음 버튼</string>

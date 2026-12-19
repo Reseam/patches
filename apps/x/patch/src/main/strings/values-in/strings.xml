@@ -56,6 +56,8 @@
     <string name="always_show_video_time_description">Menampilkan sisa waktu di setiap video di timeline.</string>
     <string name="disable_video_feed">Nonaktifkan feed video</string>
     <string name="disable_video_feed_description">Pemutar layar penuh tetap di video yang Anda buka.</string>
+    <string name="fit_full_screen_videos">Paskan video layar penuh</string>
+    <string name="fit_full_screen_videos_description">Menampilkan seluruh video di pemutar layar penuh, bukan memotong sisinya.</string>
     <string name="play_videos_during_calls">Putar video selama panggilan</string>
     <string name="play_videos_during_calls_description">Memungkinkan video diputar saat Anda sedang dalam panggilan.</string>
     <string name="not_interested_button">Tombol Tidak tertarik di video</string>

@@ -56,6 +56,8 @@
     <string name="always_show_video_time_description">زمان باقی‌مانده را روی همهٔ ویدیوهای خط‌های زمانی نشان می‌دهد.</string>
     <string name="disable_video_feed">غیرفعال کردن فید ویدیو</string>
     <string name="disable_video_feed_description">پخش‌کنندهٔ تمام‌صفحه را روی ویدیویی که باز کرده‌اید نگه می‌دارد.</string>
+    <string name="fit_full_screen_videos">جا دادن ویدیوهای تمام‌صفحه</string>
+    <string name="fit_full_screen_videos_description">ویدیو را در پخش‌کنندهٔ تمام‌صفحه کامل نشان می‌دهد، به‌جای بریدن کناره‌ها.</string>
     <string name="play_videos_during_calls">پخش ویدیو هنگام تماس</string>
     <string name="play_videos_during_calls_description">امکان پخش ویدیو را هنگام تماس فراهم می‌کند.</string>
     <string name="not_interested_button">دکمهٔ «علاقه‌ای ندارم» در ویدیوها</string>

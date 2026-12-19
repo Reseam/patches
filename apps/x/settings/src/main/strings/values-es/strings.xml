@@ -192,6 +192,8 @@
     <string name="always_show_video_time_summary">El tiempo restante en los videos de las cronologías.</string>
     <string name="disable_video_feed">Desactivar feed de videos</string>
     <string name="disable_video_feed_summary">El reproductor a pantalla completa se queda en el video que abriste, sin deslizar ni pasar a otros.</string>
+    <string name="fit_full_screen_videos">Ajustar videos a pantalla completa</string>
+    <string name="fit_full_screen_videos_summary">El reproductor a pantalla completa muestra el video completo en lugar de recortar los lados para llenar la pantalla.</string>
     <string name="play_videos_during_calls">Reproducir videos durante llamadas</string>
     <string name="play_videos_during_calls_summary">Los videos con sonido se reproducen durante la llamada.</string>
     <string name="not_interested_button">Botón No me interesa en los videos</string>

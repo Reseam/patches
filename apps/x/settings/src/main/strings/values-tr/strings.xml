@@ -192,6 +192,8 @@
     <string name="always_show_video_time_summary">Zaman akışlarındaki videolarda kalan süre.</string>
     <string name="disable_video_feed">Video akışını devre dışı bırak</string>
     <string name="disable_video_feed_summary">Tam ekran oynatıcı açtığınız videoda kalır; kaydırmaz ve başka videolara geçmez.</string>
+    <string name="fit_full_screen_videos">Tam ekran videoları sığdır</string>
+    <string name="fit_full_screen_videos_summary">Tam ekran oynatıcı, ekranı doldurmak için kenarları kırpmak yerine videonun tamamını gösterir.</string>
     <string name="play_videos_during_calls">Aramalar sırasında video oynat</string>
     <string name="play_videos_during_calls_summary">Sesli videolar arama sırasında da oynar.</string>
     <string name="not_interested_button">Videolarda İlgimi çekmiyor düğmesi</string>

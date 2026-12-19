@@ -192,6 +192,8 @@
     <string name="always_show_video_time_summary">Die verbleibende Zeit bei Videos in Timelines.</string>
     <string name="disable_video_feed">Video-Feed deaktivieren</string>
     <string name="disable_video_feed_summary">Der Vollbild-Player bleibt bei dem geöffneten Video, ohne Wischen und ohne zum nächsten zu wechseln.</string>
+    <string name="fit_full_screen_videos">Vollbildvideos einpassen</string>
+    <string name="fit_full_screen_videos_summary">Der Vollbild-Player zeigt das ganze Video, statt die Seiten abzuschneiden, um den Bildschirm zu füllen.</string>
     <string name="play_videos_during_calls">Videos während Anrufen abspielen</string>
     <string name="play_videos_during_calls_summary">Videos mit Ton laufen während des Anrufs weiter.</string>
     <string name="not_interested_button">„Kein Interesse“-Schaltfläche in Videos</string>

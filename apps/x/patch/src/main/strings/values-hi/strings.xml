@@ -56,6 +56,8 @@
     <string name="always_show_video_time_description">टाइमलाइन के हर वीडियो पर बचा हुआ समय दिखाता है।</string>
     <string name="disable_video_feed">वीडियो फ़ीड बंद करें</string>
     <string name="disable_video_feed_description">फ़ुल-स्क्रीन प्लेयर को आपके खोले हुए वीडियो पर ही रखता है।</string>
+    <string name="fit_full_screen_videos">फ़ुल-स्क्रीन वीडियो फ़िट करें</string>
+    <string name="fit_full_screen_videos_description">फ़ुल-स्क्रीन प्लेयर में किनारे काटने के बजाय पूरा वीडियो दिखाता है।</string>
     <string name="play_videos_during_calls">कॉल के दौरान वीडियो चलाएँ</string>
     <string name="play_videos_during_calls_description">कॉल पर रहते हुए भी वीडियो चलने देता है।</string>
     <string name="not_interested_button">वीडियो में Not interested बटन</string>

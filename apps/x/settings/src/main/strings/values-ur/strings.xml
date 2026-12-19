@@ -192,6 +192,8 @@
     <string name="always_show_video_time_summary">ٹائم لائنز کی ویڈیوز پر باقی وقت۔</string>
     <string name="disable_video_feed">ویڈیو فیڈ غیر فعال کریں</string>
     <string name="disable_video_feed_summary">فل اسکرین پلیئر آپ کی کھولی ہوئی ویڈیو پر ہی رہتا ہے، سوائپ کیے یا دوسری ویڈیوز پر جائے بغیر۔</string>
+    <string name="fit_full_screen_videos">فل اسکرین ویڈیوز فٹ کریں</string>
+    <string name="fit_full_screen_videos_summary">فل اسکرین پلیئر اسکرین بھرنے کے لیے کنارے کاٹنے کے بجائے پوری ویڈیو دکھاتا ہے۔</string>
     <string name="play_videos_during_calls">کال کے دوران ویڈیوز چلائیں</string>
     <string name="play_videos_during_calls_summary">آواز والی ویڈیوز کال کے دوران چلتی ہیں۔</string>
     <string name="not_interested_button">ویڈیوز میں “دلچسپی نہیں” بٹن</string>

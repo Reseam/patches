@@ -191,6 +191,8 @@
     <string name="always_show_video_time_summary">Thời gian còn lại trên video trong dòng thời gian.</string>
     <string name="disable_video_feed">Tắt bảng tin video</string>
     <string name="disable_video_feed_summary">Trình phát toàn màn hình ở lại video bạn đã mở, không vuốt hay chuyển sang video khác.</string>
+    <string name="fit_full_screen_videos">Vừa khít video toàn màn hình</string>
+    <string name="fit_full_screen_videos_summary">Trình phát toàn màn hình hiển thị toàn bộ video thay vì cắt hai bên để lấp đầy màn hình.</string>
     <string name="play_videos_during_calls">Phát video khi đang gọi</string>
     <string name="play_videos_during_calls_summary">Video có âm thanh vẫn phát trong cuộc gọi.</string>
     <string name="not_interested_button">Nút Không quan tâm trong video</string>

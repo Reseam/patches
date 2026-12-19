@@ -194,6 +194,8 @@
     <string name="always_show_video_time_summary">Оставшееся время на видео в лентах.</string>
     <string name="disable_video_feed">Отключить ленту видео</string>
     <string name="disable_video_feed_summary">Полноэкранный плеер остаётся на открытом видео: без пролистывания и перехода к другим.</string>
+    <string name="fit_full_screen_videos">Вписывать полноэкранные видео</string>
+    <string name="fit_full_screen_videos_summary">Полноэкранный плеер показывает видео целиком, не обрезая края, чтобы заполнить экран.</string>
     <string name="play_videos_during_calls">Воспроизводить видео во время звонков</string>
     <string name="play_videos_during_calls_summary">Видео со звуком идут во время звонка.</string>
     <string name="not_interested_button">Кнопка «Неинтересно» в видео</string>

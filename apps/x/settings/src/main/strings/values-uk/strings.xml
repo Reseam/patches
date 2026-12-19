@@ -194,6 +194,8 @@
     <string name="always_show_video_time_summary">Час, що залишився, на відео у стрічках.</string>
     <string name="disable_video_feed">Вимкнути стрічку відео</string>
     <string name="disable_video_feed_summary">Повноекранний програвач залишається на відкритому відео: без гортання й переходу до інших.</string>
+    <string name="fit_full_screen_videos">Вписувати повноекранні відео</string>
+    <string name="fit_full_screen_videos_summary">Повноекранний програвач показує відео повністю, не обрізаючи краї, щоб заповнити екран.</string>
     <string name="play_videos_during_calls">Відтворювати відео під час дзвінків</string>
     <string name="play_videos_during_calls_summary">Відео зі звуком відтворюються під час дзвінка.</string>
     <string name="not_interested_button">Кнопка «Не цікавить» у відео</string>

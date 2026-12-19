@@ -56,6 +56,8 @@
     <string name="always_show_video_time_description">Mostra il tempo rimanente su ogni video nelle cronologie.</string>
     <string name="disable_video_feed">Disattiva il feed dei video</string>
     <string name="disable_video_feed_description">Mantiene il player a schermo intero sul video che hai aperto.</string>
+    <string name="fit_full_screen_videos">Adatta i video a schermo intero</string>
+    <string name="fit_full_screen_videos_description">Mostra il video intero nel player a schermo intero invece di tagliarne i lati.</string>
     <string name="play_videos_during_calls">Riproduci i video durante le chiamate</string>
     <string name="play_videos_during_calls_description">Permette di riprodurre i video mentre sei in chiamata.</string>
     <string name="not_interested_button">Pulsante Non mi interessa nei video</string>

@@ -192,6 +192,8 @@
     <string name="always_show_video_time_summary">Le temps restant sur les vidéos des fils.</string>
     <string name="disable_video_feed">Désactiver le fil de vidéos</string>
     <string name="disable_video_feed_summary">Le lecteur plein écran reste sur la vidéo ouverte, sans balayage ni passage à une autre.</string>
+    <string name="fit_full_screen_videos">Ajuster les vidéos en plein écran</string>
+    <string name="fit_full_screen_videos_summary">Le lecteur plein écran affiche la vidéo entière au lieu d\'en rogner les côtés pour remplir l\'écran.</string>
     <string name="play_videos_during_calls">Lire les vidéos pendant les appels</string>
     <string name="play_videos_during_calls_summary">Les vidéos avec du son sont lues pendant l’appel.</string>
     <string name="not_interested_button">Bouton Pas d’intérêt dans les vidéos</string>

@@ -56,6 +56,8 @@
     <string name="always_show_video_time_description">يُظهر الوقت المتبقي على كل فيديو في الخطوط الزمنية.</string>
     <string name="disable_video_feed">تعطيل خلاصة الفيديو</string>
     <string name="disable_video_feed_description">يُبقي المشغّل بملء الشاشة على الفيديو الذي فتحته.</string>
+    <string name="fit_full_screen_videos">ملاءمة الفيديوهات بملء الشاشة</string>
+    <string name="fit_full_screen_videos_description">يعرض الفيديو كاملًا في المشغّل بملء الشاشة بدلًا من قص جانبيه.</string>
     <string name="play_videos_during_calls">تشغيل الفيديو أثناء المكالمات</string>
     <string name="play_videos_during_calls_description">يتيح تشغيل مقاطع الفيديو وأنت في مكالمة.</string>
     <string name="not_interested_button">زر «لست مهتمًا» في الفيديو</string>

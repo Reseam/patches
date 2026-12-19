@@ -56,6 +56,8 @@
     <string name="always_show_video_time_description">Shows the time left on every video in timelines.</string>
     <string name="disable_video_feed">Disable video feed</string>
     <string name="disable_video_feed_description">Keeps the full-screen player on the video you opened.</string>
+    <string name="fit_full_screen_videos">Fit full-screen videos</string>
+    <string name="fit_full_screen_videos_description">Shows the whole video in the full-screen player instead of cropping its sides.</string>
     <string name="play_videos_during_calls">Play videos during calls</string>
     <string name="play_videos_during_calls_description">Lets videos play while you are on a call.</string>
     <string name="not_interested_button">Not interested button in videos</string>

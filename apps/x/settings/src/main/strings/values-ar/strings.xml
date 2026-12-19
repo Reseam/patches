@@ -193,6 +193,8 @@
     <string name="always_show_video_time_summary">الوقت المتبقي على مقاطع الفيديو في الخطوط الزمنية.</string>
     <string name="disable_video_feed">تعطيل خلاصة الفيديو</string>
     <string name="disable_video_feed_summary">يبقى المشغّل بملء الشاشة على الفيديو الذي فتحته، دون تمرير أو انتقال إلى غيره.</string>
+    <string name="fit_full_screen_videos">ملاءمة الفيديوهات بملء الشاشة</string>
+    <string name="fit_full_screen_videos_summary">يعرض المشغّل بملء الشاشة الفيديو كاملًا بدلًا من قص جانبيه لملء الشاشة.</string>
     <string name="play_videos_during_calls">تشغيل الفيديو أثناء المكالمات</string>
     <string name="play_videos_during_calls_summary">تعمل مقاطع الفيديو ذات الصوت أثناء المكالمة.</string>
     <string name="not_interested_button">زر «لست مهتمًا» في الفيديو</string>

@@ -56,6 +56,8 @@
     <string name="always_show_video_time_description">Affiche le temps restant sur toutes les vidéos des fils.</string>
     <string name="disable_video_feed">Désactiver le fil de vidéos</string>
     <string name="disable_video_feed_description">Garde le lecteur plein écran sur la vidéo que vous avez ouverte.</string>
+    <string name="fit_full_screen_videos">Ajuster les vidéos en plein écran</string>
+    <string name="fit_full_screen_videos_description">Affiche la vidéo entière dans le lecteur plein écran au lieu d\'en rogner les côtés.</string>
     <string name="play_videos_during_calls">Lire les vidéos pendant les appels</string>
     <string name="play_videos_during_calls_description">Permet de lire des vidéos pendant que vous êtes en appel.</string>
     <string name="not_interested_button">Bouton Pas d’intérêt dans les vidéos</string>
