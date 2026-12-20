@@ -84,6 +84,6 @@
     <string name="hide_region_popups_description">Приховує спливні вікна про те, що функція недоступна у вашому регіоні. Функція й далі недоступна.</string>
     <string name="disable_search_autoplay">Вимкнути автовідтворення в пошуку</string>
     <string name="disable_search_autoplay_description">Відео в результатах пошуку відтворюються лише після відкриття.</string>
-    <string name="hide_search_suggestions">Приховати підказки пошуку</string>
-    <string name="hide_search_suggestions_description">Приховує «Вам може сподобатися» на сторінці пошуку.</string>
+    <string name="hide_search_page_sections">Приховати розділи сторінки пошуку</string>
+    <string name="hide_search_page_sections_description">Додає налаштування, щоб приховати кожен розділ сторінки пошуку, як-от «Популярні LIVE-трансляції», і кнопки голосового та візуального пошуку.</string>
 </resources>

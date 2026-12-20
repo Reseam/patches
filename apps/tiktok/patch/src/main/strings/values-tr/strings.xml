@@ -84,6 +84,6 @@
     <string name="hide_region_popups_description">Bir özelliğin bölgenizde olmadığını söyleyen açılır pencereleri gizler. Özellik yine kullanılamaz.</string>
     <string name="disable_search_autoplay">Aramada otomatik oynatmayı kapat</string>
     <string name="disable_search_autoplay_description">Arama sonuçlarındaki videolar yalnızca açtığınızda oynar.</string>
-    <string name="hide_search_suggestions">Arama önerilerini gizle</string>
-    <string name="hide_search_suggestions_description">Arama sayfasındaki Hoşunuza gidebilir bölümünü gizler.</string>
+    <string name="hide_search_page_sections">Arama sayfası bölümlerini gizle</string>
+    <string name="hide_search_page_sections_description">Arama sayfasının Popüler LIVE gibi her bölümünü ve sesli ile görsel arama düğmelerini gizleyen ayarlar ekler.</string>
 </resources>

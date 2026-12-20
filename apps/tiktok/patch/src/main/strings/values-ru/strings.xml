@@ -84,6 +84,6 @@
     <string name="hide_region_popups_description">Скрывает окна о том, что функция недоступна в вашем регионе. Функция остаётся недоступной.</string>
     <string name="disable_search_autoplay">Отключить автовоспроизведение в поиске</string>
     <string name="disable_search_autoplay_description">Видео в результатах поиска воспроизводятся, только когда вы их открываете.</string>
-    <string name="hide_search_suggestions">Скрыть поисковые подсказки</string>
-    <string name="hide_search_suggestions_description">Скрывает «Вам может понравиться» на странице поиска.</string>
+    <string name="hide_search_page_sections">Скрыть разделы страницы поиска</string>
+    <string name="hide_search_page_sections_description">Добавляет настройки, чтобы скрыть каждый раздел страницы поиска, например «Популярные эфиры», и кнопки голосового и визуального поиска.</string>
 </resources>

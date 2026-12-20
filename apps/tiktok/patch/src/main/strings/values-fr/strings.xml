@@ -84,6 +84,6 @@
     <string name="hide_region_popups_description">Masque les pop-ups indiquant qu’une fonctionnalité n’existe pas dans votre région. La fonctionnalité reste indisponible.</string>
     <string name="disable_search_autoplay">Désactiver la lecture automatique dans la recherche</string>
     <string name="disable_search_autoplay_description">Ne lit les vidéos des résultats de recherche que lorsque vous les ouvrez.</string>
-    <string name="hide_search_suggestions">Masquer les suggestions de recherche</string>
-    <string name="hide_search_suggestions_description">Masque « Vous aimerez peut-être » sur la page de recherche.</string>
+    <string name="hide_search_page_sections">Masquer des sections de la page de recherche</string>
+    <string name="hide_search_page_sections_description">Ajoute des réglages pour masquer chaque section de la page de recherche, comme « LIVE populaires », ainsi que ses boutons de recherche vocale et visuelle.</string>
 </resources>

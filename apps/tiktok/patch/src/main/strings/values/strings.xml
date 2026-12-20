@@ -94,8 +94,8 @@
     <string name="hide_surveys_description">Hides the surveys that replace a post in the feed and the ones asking how you feel about the comments.</string>
     <string name="disable_search_autoplay">Disable search autoplay</string>
     <string name="disable_search_autoplay_description">Plays videos in search results only when you open them.</string>
-    <string name="hide_search_suggestions">Hide search suggestions</string>
-    <string name="hide_search_suggestions_description">Hides You may like on the search page.</string>
+    <string name="hide_search_page_sections">Hide search page sections</string>
+    <string name="hide_search_page_sections_description">Adds settings to hide each section of the search page, such as Popular LIVE, and its voice and visual search buttons.</string>
     <string name="sort_profiles_by_oldest">Sort profiles by oldest</string>
     <string name="sort_profiles_by_oldest_description">Adds Oldest to the sort menu on profiles, which shows a creator\'s first posts.</string>
 </resources>

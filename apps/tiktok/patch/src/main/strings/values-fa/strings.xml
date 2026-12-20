@@ -84,6 +84,6 @@
     <string name="hide_region_popups_description">پنجره‌هایی را که می‌گویند ویژگی‌ای در منطقهٔ شما در دسترس نیست پنهان می‌کند. آن ویژگی همچنان در دسترس نخواهد بود.</string>
     <string name="disable_search_autoplay">غیرفعال کردن پخش خودکار در جستجو</string>
     <string name="disable_search_autoplay_description">ویدیوهای نتایج جستجو را فقط وقتی بازشان کنید پخش می‌کند.</string>
-    <string name="hide_search_suggestions">پنهان کردن پیشنهادهای جستجو</string>
-    <string name="hide_search_suggestions_description">«شاید بپسندید» را در صفحهٔ جستجو پنهان می‌کند.</string>
+    <string name="hide_search_page_sections">پنهان کردن بخش‌های صفحهٔ جستجو</string>
+    <string name="hide_search_page_sections_description">تنظیماتی برای پنهان کردن هر بخش صفحهٔ جستجو، مانند «LIVE محبوب»، و دکمه‌های جستجوی صوتی و تصویری آن اضافه می‌کند.</string>
 </resources>

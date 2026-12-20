@@ -84,6 +84,6 @@
     <string name="hide_region_popups_description">Ẩn cửa sổ bật lên cho biết một tính năng không có ở khu vực của bạn. Tính năng đó vẫn không dùng được.</string>
     <string name="disable_search_autoplay">Tắt tự động phát trong tìm kiếm</string>
     <string name="disable_search_autoplay_description">Chỉ phát video trong kết quả tìm kiếm khi bạn mở.</string>
-    <string name="hide_search_suggestions">Ẩn gợi ý tìm kiếm</string>
-    <string name="hide_search_suggestions_description">Ẩn Có thể bạn thích trên trang tìm kiếm.</string>
+    <string name="hide_search_page_sections">Ẩn các mục trên trang tìm kiếm</string>
+    <string name="hide_search_page_sections_description">Thêm cài đặt để ẩn từng mục trên trang tìm kiếm, như LIVE thịnh hành, cùng các nút tìm kiếm bằng giọng nói và hình ảnh.</string>
 </resources>

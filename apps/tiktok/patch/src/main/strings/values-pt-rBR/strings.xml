@@ -84,6 +84,6 @@
     <string name="hide_region_popups_description">Oculta os pop-ups que dizem que um recurso não existe na sua região. O recurso continua indisponível.</string>
     <string name="disable_search_autoplay">Desativar reprodução automática na busca</string>
     <string name="disable_search_autoplay_description">Reproduz os vídeos dos resultados da busca só quando você os abre.</string>
-    <string name="hide_search_suggestions">Ocultar sugestões de busca</string>
-    <string name="hide_search_suggestions_description">Oculta Você pode gostar na página de busca.</string>
+    <string name="hide_search_page_sections">Ocultar seções da página de busca</string>
+    <string name="hide_search_page_sections_description">Adiciona configurações para ocultar cada seção da página de busca, como \"LIVE Popular\", e os botões de busca por voz e visual.</string>
 </resources>

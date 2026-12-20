@@ -3,6 +3,8 @@
 
 package app.reseam.patches.tiktok.search
 
+import app.reseam.patch.MethodTarget
+import app.reseam.patch.Type
 import app.reseam.patch.klass
 import app.reseam.patch.method
 
@@ -35,3 +37,29 @@ internal val suggestionsLoad =
 
 internal val searchPagePreload =
     klass("$MIDDLE_PAGE.core.utils.IntermediatePreload").method("enable")
+
+// Every Lynx page, the search page included, reads its experiment flags through this lookup.
+internal val lynxExperimentFlags =
+    method("lynxExperimentFlags") {
+        inClass(klass("com.ss.android.ugc.aweme.spark.SparkHostApiImpl"))
+        calls { owner("com.ss.android.ugc.aweme.settingsrequest.api.ISettingsRequestService") }
+    }
+
+// TikTok reads each of these flags through a lazy reader that its holder creates in its static
+// initializer. The holder's only Boolean method says whether the feature is on.
+private fun flagCheck(debugName: String, flag: String): MethodTarget {
+    val reader =
+        method("${debugName}Reader") {
+            name("invoke")
+            strings(flag)
+        }
+    val holder = method("${debugName}Holder") { calls(klass(reader.owner).method("<init>")) }
+    return method(debugName) {
+        inClass(klass(holder.owner))
+        returns(Type.Boolean)
+    }
+}
+
+internal val voiceSearchEnabled = flagCheck("voiceSearchEnabled", "voice_search_entrance_style")
+
+internal val visionSearchEnabled = flagCheck("visionSearchEnabled", "enable_vision_search")

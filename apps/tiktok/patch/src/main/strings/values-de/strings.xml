@@ -84,6 +84,6 @@
     <string name="hide_region_popups_description">Blendet Pop-ups aus, die sagen, dass eine Funktion in deiner Region nicht verfügbar ist. Die Funktion bleibt nicht verfügbar.</string>
     <string name="disable_search_autoplay">Automatische Wiedergabe in der Suche deaktivieren</string>
     <string name="disable_search_autoplay_description">Spielt Videos in den Suchergebnissen nur ab, wenn du sie öffnest.</string>
-    <string name="hide_search_suggestions">Suchvorschläge ausblenden</string>
-    <string name="hide_search_suggestions_description">Blendet „Das könnte dir gefallen“ auf der Suchseite aus.</string>
+    <string name="hide_search_page_sections">Abschnitte der Suchseite ausblenden</string>
+    <string name="hide_search_page_sections_description">Fügt Einstellungen hinzu, um jeden Abschnitt der Suchseite wie „Beliebte LIVEs“ sowie die Tasten für Sprach- und Bildersuche auszublenden.</string>
 </resources>

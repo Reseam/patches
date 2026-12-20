@@ -84,6 +84,6 @@
     <string name="hide_region_popups_description">Menyembunyikan pop-up yang menyatakan suatu fitur tidak tersedia di wilayah Anda. Fitur tersebut tetap tidak tersedia.</string>
     <string name="disable_search_autoplay">Nonaktifkan putar otomatis di pencarian</string>
     <string name="disable_search_autoplay_description">Video di hasil pencarian hanya diputar saat Anda membukanya.</string>
-    <string name="hide_search_suggestions">Sembunyikan saran pencarian</string>
-    <string name="hide_search_suggestions_description">Menyembunyikan Anda mungkin suka di halaman pencarian.</string>
+    <string name="hide_search_page_sections">Sembunyikan bagian halaman pencarian</string>
+    <string name="hide_search_page_sections_description">Menambahkan pengaturan untuk menyembunyikan setiap bagian halaman pencarian, seperti LIVE populer, serta tombol pencarian suara dan visualnya.</string>
 </resources>

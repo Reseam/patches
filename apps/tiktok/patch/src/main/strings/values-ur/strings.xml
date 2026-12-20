@@ -84,6 +84,6 @@
     <string name="hide_region_popups_description">وہ پاپ اپس چھپاتا ہے جو بتاتے ہیں کہ کوئی فیچر آپ کے علاقے میں دستیاب نہیں۔ فیچر پھر بھی دستیاب نہیں ہوتا۔</string>
     <string name="disable_search_autoplay">تلاش میں آٹو پلے غیر فعال کریں</string>
     <string name="disable_search_autoplay_description">تلاش کے نتائج میں ویڈیوز صرف کھولنے پر چلتی ہیں۔</string>
-    <string name="hide_search_suggestions">تلاش کی تجاویز چھپائیں</string>
-    <string name="hide_search_suggestions_description">تلاش کے صفحے پر “آپ کو پسند آ سکتا ہے” چھپاتا ہے۔</string>
+    <string name="hide_search_page_sections">تلاش کے صفحے کے حصے چھپائیں</string>
+    <string name="hide_search_page_sections_description">تلاش کے صفحے کا ہر حصہ، جیسے “مقبول LIVE”، اور اس کے صوتی اور تصویری تلاش کے بٹن چھپانے کی ترتیبات شامل کرتا ہے۔</string>
 </resources>

@@ -84,6 +84,6 @@
     <string name="hide_region_popups_description">वे पॉप-अप छिपाता है जो बताते हैं कि कोई फ़ीचर आपके क्षेत्र में नहीं है। फ़ीचर तब भी उपलब्ध नहीं होता।</string>
     <string name="disable_search_autoplay">खोज में अपने-आप चलना बंद करें</string>
     <string name="disable_search_autoplay_description">खोज के नतीजों में वीडियो सिर्फ़ खोलने पर चलते हैं।</string>
-    <string name="hide_search_suggestions">खोज के सुझाव छिपाएँ</string>
-    <string name="hide_search_suggestions_description">खोज पेज पर You may like छिपाता है।</string>
+    <string name="hide_search_page_sections">खोज पेज के सेक्शन छिपाएँ</string>
+    <string name="hide_search_page_sections_description">खोज पेज के हर सेक्शन, जैसे लोकप्रिय LIVE, और उसके वॉइस और विज़ुअल सर्च बटन छिपाने की सेटिंग जोड़ता है।</string>
 </resources>

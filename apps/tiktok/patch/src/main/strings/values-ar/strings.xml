@@ -84,6 +84,6 @@
     <string name="hide_region_popups_description">يُخفي النوافذ المنبثقة التي تقول إن ميزة ما غير متاحة في منطقتك. تبقى الميزة غير متاحة.</string>
     <string name="disable_search_autoplay">تعطيل التشغيل التلقائي في البحث</string>
     <string name="disable_search_autoplay_description">يشغّل الفيديوهات في نتائج البحث فقط عند فتحها.</string>
-    <string name="hide_search_suggestions">إخفاء اقتراحات البحث</string>
-    <string name="hide_search_suggestions_description">يُخفي «قد يعجبك» في صفحة البحث.</string>
+    <string name="hide_search_page_sections">إخفاء أقسام صفحة البحث</string>
+    <string name="hide_search_page_sections_description">يضيف إعدادات لإخفاء كل قسم في صفحة البحث، مثل «بث رائج»، وزرَّي البحث الصوتي والمرئي.</string>
 </resources>

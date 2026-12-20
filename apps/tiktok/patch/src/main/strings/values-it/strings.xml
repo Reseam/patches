@@ -84,6 +84,6 @@
     <string name="hide_region_popups_description">Nasconde i pop-up che dicono che una funzione non è disponibile nella tua regione. La funzione resta non disponibile.</string>
     <string name="disable_search_autoplay">Disattiva la riproduzione automatica nella ricerca</string>
     <string name="disable_search_autoplay_description">Riproduce i video nei risultati di ricerca solo quando li apri.</string>
-    <string name="hide_search_suggestions">Nascondi i suggerimenti di ricerca</string>
-    <string name="hide_search_suggestions_description">Nasconde «Potrebbe piacerti» nella pagina di ricerca.</string>
+    <string name="hide_search_page_sections">Nascondi sezioni della pagina di ricerca</string>
+    <string name="hide_search_page_sections_description">Aggiunge impostazioni per nascondere ogni sezione della pagina di ricerca, come «LIVE di tendenza», e i pulsanti di ricerca vocale e visiva.</string>
 </resources>

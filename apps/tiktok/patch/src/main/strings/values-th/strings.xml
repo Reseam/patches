@@ -84,6 +84,6 @@
     <string name="hide_region_popups_description">ซ่อนป๊อปอัปที่บอกว่าฟีเจอร์ไม่พร้อมใช้งานในภูมิภาคของคุณ ฟีเจอร์นั้นยังคงใช้ไม่ได้</string>
     <string name="disable_search_autoplay">ปิดการเล่นอัตโนมัติในการค้นหา</string>
     <string name="disable_search_autoplay_description">วิดีโอในผลการค้นหาจะเล่นเมื่อคุณเปิดเท่านั้น</string>
-    <string name="hide_search_suggestions">ซ่อนคำแนะนำในการค้นหา</string>
-    <string name="hide_search_suggestions_description">ซ่อน \"คุณอาจชอบ\" ในหน้าค้นหา</string>
+    <string name="hide_search_page_sections">ซ่อนส่วนต่างๆ ของหน้าค้นหา</string>
+    <string name="hide_search_page_sections_description">เพิ่มการตั้งค่าเพื่อซ่อนแต่ละส่วนของหน้าค้นหา เช่น \"LIVE ยอดนิยม\" และปุ่มค้นหาด้วยเสียงและภาพ</string>
 </resources>

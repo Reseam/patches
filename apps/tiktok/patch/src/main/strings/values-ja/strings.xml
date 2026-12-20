@@ -84,6 +84,6 @@
     <string name="hide_region_popups_description">機能がお住まいの地域にないことを知らせるポップアップを非表示にします。機能は使えないままです。</string>
     <string name="disable_search_autoplay">検索の自動再生を無効にする</string>
     <string name="disable_search_autoplay_description">検索結果の動画を、開いたときだけ再生します。</string>
-    <string name="hide_search_suggestions">検索の候補を非表示</string>
-    <string name="hide_search_suggestions_description">検索ページの「おすすめ」を非表示にします。</string>
+    <string name="hide_search_page_sections">検索ページのセクションを非表示</string>
+    <string name="hide_search_page_sections_description">検索ページの各セクション（「人気LIVE」など）と、音声検索・画像検索のボタンを非表示にする設定を追加します。</string>
 </resources>
