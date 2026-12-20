@@ -43,6 +43,8 @@
     <string name="hide_paid_partnerships_summary">Ẩn bài viết được gắn nhãn nội dung thương hiệu.</string>
     <string name="hide_series">Ẩn loạt nội dung</string>
     <string name="hide_series_summary">Ẩn các tập của loạt danh sách phát.</string>
+    <string name="hide_short_dramas">Ẩn phim ngắn</string>
+    <string name="hide_short_dramas_summary">Ẩn các tập phim ngắn của TikTok.</string>
     <string name="hide_subscriber_only">Ẩn bài viết chỉ dành cho người đăng ký</string>
     <string name="hide_stories">Ẩn tin</string>
     <string name="hide_suggested_accounts">Ẩn tài khoản và thẻ đề xuất</string>

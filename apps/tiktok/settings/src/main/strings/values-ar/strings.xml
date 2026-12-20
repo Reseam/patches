@@ -43,6 +43,8 @@
     <string name="hide_paid_partnerships_summary">يُخفي المنشورات المصنَّفة كمحتوى ترويجي لعلامة تجارية.</string>
     <string name="hide_series">إخفاء المسلسلات</string>
     <string name="hide_series_summary">يُخفي حلقات مسلسلات قوائم التشغيل.</string>
+    <string name="hide_short_dramas">إخفاء الدراما القصيرة</string>
+    <string name="hide_short_dramas_summary">يُخفي حلقات الدراما القصيرة على TikTok.</string>
     <string name="hide_subscriber_only">إخفاء المنشورات المخصصة للمشتركين</string>
     <string name="hide_stories">إخفاء القصص</string>
     <string name="hide_suggested_accounts">إخفاء الحسابات والبطاقات المقترحة</string>

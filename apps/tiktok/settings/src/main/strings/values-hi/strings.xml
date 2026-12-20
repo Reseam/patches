@@ -43,6 +43,8 @@
     <string name="hide_paid_partnerships_summary">ब्रांडेड कंटेंट के लेबल वाली पोस्ट छिपाता है।</string>
     <string name="hide_series">सीरीज़ छिपाएँ</string>
     <string name="hide_series_summary">प्लेलिस्ट सीरीज़ के एपिसोड छिपाता है।</string>
+    <string name="hide_short_dramas">छोटे ड्रामा छिपाएँ</string>
+    <string name="hide_short_dramas_summary">TikTok के छोटे ड्रामा के एपिसोड छिपाता है।</string>
     <string name="hide_subscriber_only">सिर्फ़ सब्सक्राइबर वाली पोस्ट छिपाएँ</string>
     <string name="hide_stories">स्टोरी छिपाएँ</string>
     <string name="hide_suggested_accounts">सुझाए गए अकाउंट और कार्ड छिपाएँ</string>

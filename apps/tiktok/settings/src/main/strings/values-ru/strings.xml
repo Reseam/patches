@@ -43,6 +43,8 @@
     <string name="hide_paid_partnerships_summary">Скрывает публикации с пометкой о брендированном контенте.</string>
     <string name="hide_series">Скрыть серии</string>
     <string name="hide_series_summary">Скрывает эпизоды серий из плейлистов.</string>
+    <string name="hide_short_dramas">Скрыть короткие драмы</string>
+    <string name="hide_short_dramas_summary">Скрывает эпизоды коротких драм TikTok.</string>
     <string name="hide_subscriber_only">Скрыть публикации только для подписчиков</string>
     <string name="hide_stories">Скрыть истории</string>
     <string name="hide_suggested_accounts">Скрыть рекомендуемые аккаунты и карточки</string>

@@ -43,6 +43,8 @@
     <string name="hide_paid_partnerships_summary">브랜드 콘텐츠로 표시된 게시물을 숨깁니다.</string>
     <string name="hide_series">시리즈 숨기기</string>
     <string name="hide_series_summary">재생목록 시리즈의 에피소드를 숨깁니다.</string>
+    <string name="hide_short_dramas">숏드라마 숨기기</string>
+    <string name="hide_short_dramas_summary">TikTok 숏드라마의 에피소드를 숨깁니다.</string>
     <string name="hide_subscriber_only">구독자 전용 게시물 숨기기</string>
     <string name="hide_stories">스토리 숨기기</string>
     <string name="hide_suggested_accounts">추천 계정 및 카드 숨기기</string>

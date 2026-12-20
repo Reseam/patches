@@ -43,6 +43,8 @@
     <string name="hide_paid_partnerships_summary">برانڈڈ مواد کے لیبل والی پوسٹس چھپاتا ہے۔</string>
     <string name="hide_series">سیریز چھپائیں</string>
     <string name="hide_series_summary">پلے لسٹ سیریز کی اقساط چھپاتا ہے۔</string>
+    <string name="hide_short_dramas">مختصر ڈرامے چھپائیں</string>
+    <string name="hide_short_dramas_summary">TikTok کے مختصر ڈراموں کی اقساط چھپاتا ہے۔</string>
     <string name="hide_subscriber_only">صرف سبسکرائبرز والی پوسٹس چھپائیں</string>
     <string name="hide_stories">اسٹوریز چھپائیں</string>
     <string name="hide_suggested_accounts">تجویز کردہ اکاؤنٹس اور کارڈز چھپائیں</string>

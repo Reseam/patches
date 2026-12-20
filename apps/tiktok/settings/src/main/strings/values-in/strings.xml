@@ -43,6 +43,8 @@
     <string name="hide_paid_partnerships_summary">Menyembunyikan postingan berlabel konten bermerek.</string>
     <string name="hide_series">Sembunyikan serial</string>
     <string name="hide_series_summary">Menyembunyikan episode serial playlist.</string>
+    <string name="hide_short_dramas">Sembunyikan drama pendek</string>
+    <string name="hide_short_dramas_summary">Menyembunyikan episode drama pendek TikTok.</string>
     <string name="hide_subscriber_only">Sembunyikan postingan khusus pelanggan</string>
     <string name="hide_stories">Sembunyikan cerita</string>
     <string name="hide_suggested_accounts">Sembunyikan akun dan kartu yang disarankan</string>

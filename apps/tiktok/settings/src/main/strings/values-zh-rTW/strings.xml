@@ -43,6 +43,8 @@
     <string name="hide_paid_partnerships_summary">隱藏標示為品牌內容的貼文。</string>
     <string name="hide_series">隱藏系列</string>
     <string name="hide_series_summary">隱藏播放清單系列中的集數。</string>
+    <string name="hide_short_dramas">隱藏短劇</string>
+    <string name="hide_short_dramas_summary">隱藏 TikTok 短劇的集數。</string>
     <string name="hide_subscriber_only">隱藏僅限訂閱者的貼文</string>
     <string name="hide_stories">隱藏限時動態</string>
     <string name="hide_suggested_accounts">隱藏推薦帳號和卡片</string>

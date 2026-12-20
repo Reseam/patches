@@ -43,6 +43,8 @@
     <string name="hide_paid_partnerships_summary">隐藏标为品牌内容的帖子。</string>
     <string name="hide_series">隐藏系列</string>
     <string name="hide_series_summary">隐藏播放列表系列中的剧集。</string>
+    <string name="hide_short_dramas">隐藏短剧</string>
+    <string name="hide_short_dramas_summary">隐藏 TikTok 短剧的剧集。</string>
     <string name="hide_subscriber_only">隐藏仅限订阅者的帖子</string>
     <string name="hide_stories">隐藏快拍</string>
     <string name="hide_suggested_accounts">隐藏推荐帐户和卡片</string>

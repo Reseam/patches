@@ -46,6 +46,13 @@ private enum class Rule(val matches: (Aweme) -> Boolean) {
     }),
     PAID_PARTNERSHIPS({ (it.commerceVideoAuthInfo?.brandedContentType ?: 0L) != 0L }),
     SERIES({ it.isPaidContent || !it.mixInfo?.mixId.isNullOrEmpty() }),
+    SHORT_DRAMAS({ aweme ->
+        aweme.mPaidContentInfo?.let {
+            it.isLimitedFreeShortDrama ||
+                !it.miniDramaInfo.isNullOrEmpty() ||
+                !it.episodeNumber.isNullOrEmpty()
+        } == true
+    }),
     SUBSCRIBER_ONLY({ it.isSubOnlyVideo }),
     STORIES({ it.isTikTokStory }),
     CARDS({ it.awemeType in TYPE_CARDS }),

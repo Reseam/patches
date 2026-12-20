@@ -22,6 +22,7 @@ public abstract class Aweme {
     public abstract AIGCInfo getAigcInfo();
     public abstract AwemeCommerceStruct getCommerceVideoAuthInfo();
     public abstract MixStruct getMixInfo();
+    public abstract PaidContentInfo getMPaidContentInfo();
     public abstract String getDesc();
     public abstract String getRegion();
     public abstract long getCreateTime();

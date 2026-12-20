@@ -23,6 +23,7 @@ private val RULES: Map<ToggleSetting, String> =
         FeedSettings.hideAiGenerated to "AI_GENERATED",
         FeedSettings.hidePaidPartnerships to "PAID_PARTNERSHIPS",
         FeedSettings.hideSeries to "SERIES",
+        FeedSettings.hideShortDramas to "SHORT_DRAMAS",
         FeedSettings.hideSubscriberOnly to "SUBSCRIBER_ONLY",
         FeedSettings.hideStories to "STORIES",
         FeedSettings.hideSuggestedAccounts to "CARDS",

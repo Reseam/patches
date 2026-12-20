@@ -43,6 +43,8 @@
     <string name="hide_paid_partnerships_summary">Oculta las publicaciones etiquetadas como contenido de marca.</string>
     <string name="hide_series">Ocultar series</string>
     <string name="hide_series_summary">Oculta los episodios de las series de listas de reproducción.</string>
+    <string name="hide_short_dramas">Ocultar dramas cortos</string>
+    <string name="hide_short_dramas_summary">Oculta los episodios de los dramas cortos de TikTok.</string>
     <string name="hide_subscriber_only">Ocultar publicaciones solo para suscriptores</string>
     <string name="hide_stories">Ocultar historias</string>
     <string name="hide_suggested_accounts">Ocultar cuentas y tarjetas sugeridas</string>

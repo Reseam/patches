@@ -43,6 +43,8 @@
     <string name="hide_paid_partnerships_summary">پست‌هایی را که برچسب محتوای برند دارند پنهان می‌کند.</string>
     <string name="hide_series">پنهان کردن مجموعه‌ها</string>
     <string name="hide_series_summary">قسمت‌های مجموعه‌های فهرست پخش را پنهان می‌کند.</string>
+    <string name="hide_short_dramas">پنهان کردن درام‌های کوتاه</string>
+    <string name="hide_short_dramas_summary">قسمت‌های درام‌های کوتاه TikTok را پنهان می‌کند.</string>
     <string name="hide_subscriber_only">پنهان کردن پست‌های ویژهٔ مشترکان</string>
     <string name="hide_stories">پنهان کردن استوری‌ها</string>
     <string name="hide_suggested_accounts">پنهان کردن حساب‌ها و کارت‌های پیشنهادی</string>

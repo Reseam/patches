@@ -45,6 +45,8 @@
     <string name="hide_paid_partnerships_summary">Hides posts labeled as branded content.</string>
     <string name="hide_series">Hide series</string>
     <string name="hide_series_summary">Hides episodes of playlist series.</string>
+    <string name="hide_short_dramas">Hide short dramas</string>
+    <string name="hide_short_dramas_summary">Hides episodes of TikTok\'s short dramas.</string>
     <string name="hide_subscriber_only">Hide subscriber-only posts</string>
     <string name="hide_stories">Hide stories</string>
     <string name="hide_suggested_accounts">Hide suggested accounts and cards</string>

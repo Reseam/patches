@@ -43,6 +43,8 @@
     <string name="hide_paid_partnerships_summary">ブランドコンテンツのラベルが付いた投稿を非表示にします。</string>
     <string name="hide_series">シリーズを非表示</string>
     <string name="hide_series_summary">プレイリストシリーズのエピソードを非表示にします。</string>
+    <string name="hide_short_dramas">ショートドラマを非表示</string>
+    <string name="hide_short_dramas_summary">TikTokのショートドラマのエピソードを非表示にします。</string>
     <string name="hide_subscriber_only">登録者限定の投稿を非表示</string>
     <string name="hide_stories">ストーリーズを非表示</string>
     <string name="hide_suggested_accounts">おすすめのアカウントとカードを非表示</string>

@@ -43,6 +43,8 @@
     <string name="hide_paid_partnerships_summary">Nasconde i post etichettati come contenuti brandizzati.</string>
     <string name="hide_series">Nascondi le serie</string>
     <string name="hide_series_summary">Nasconde gli episodi delle serie in playlist.</string>
+    <string name="hide_short_dramas">Nascondi i mini drama</string>
+    <string name="hide_short_dramas_summary">Nasconde gli episodi dei mini drama di TikTok.</string>
     <string name="hide_subscriber_only">Nascondi i post riservati agli abbonati</string>
     <string name="hide_stories">Nascondi le storie</string>
     <string name="hide_suggested_accounts">Nascondi account e schede suggeriti</string>

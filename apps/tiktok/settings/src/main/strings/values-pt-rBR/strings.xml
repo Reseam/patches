@@ -45,6 +45,8 @@
     <string name="hide_paid_partnerships_summary">Oculta os posts marcados como conteúdo de marca.</string>
     <string name="hide_series">Ocultar séries</string>
     <string name="hide_series_summary">Oculta os episódios de séries em playlists.</string>
+    <string name="hide_short_dramas">Ocultar minidramas</string>
+    <string name="hide_short_dramas_summary">Oculta os episódios dos minidramas do TikTok.</string>
     <string name="hide_subscriber_only">Ocultar posts só para assinantes</string>
     <string name="hide_stories">Ocultar stories</string>
     <string name="hide_suggested_accounts">Ocultar contas sugeridas e cartões</string>

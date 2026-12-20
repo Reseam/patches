@@ -43,6 +43,8 @@
     <string name="hide_paid_partnerships_summary">Приховує дописи з позначкою брендованого вмісту.</string>
     <string name="hide_series">Приховати серіали</string>
     <string name="hide_series_summary">Приховує епізоди серіалів зі списків відтворення.</string>
+    <string name="hide_short_dramas">Приховати короткі драми</string>
+    <string name="hide_short_dramas_summary">Приховує епізоди коротких драм TikTok.</string>
     <string name="hide_subscriber_only">Приховати дописи лише для підписників</string>
     <string name="hide_stories">Приховати історії</string>
     <string name="hide_suggested_accounts">Приховати рекомендовані акаунти й картки</string>

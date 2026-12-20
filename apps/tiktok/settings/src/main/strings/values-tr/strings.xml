@@ -43,6 +43,8 @@
     <string name="hide_paid_partnerships_summary">Markalı içerik olarak etiketlenen gönderileri gizler.</string>
     <string name="hide_series">Serileri gizle</string>
     <string name="hide_series_summary">Oynatma listesi serilerinin bölümlerini gizler.</string>
+    <string name="hide_short_dramas">Kısa dizileri gizle</string>
+    <string name="hide_short_dramas_summary">TikTok kısa dizilerinin bölümlerini gizler.</string>
     <string name="hide_subscriber_only">Yalnızca abonelere özel gönderileri gizle</string>
     <string name="hide_stories">Hikayeleri gizle</string>
     <string name="hide_suggested_accounts">Önerilen hesapları ve kartları gizle</string>

@@ -43,6 +43,8 @@
     <string name="hide_paid_partnerships_summary">Blendet Beiträge aus, die als Markeninhalt gekennzeichnet sind.</string>
     <string name="hide_series">Serien ausblenden</string>
     <string name="hide_series_summary">Blendet Folgen von Playlist-Serien aus.</string>
+    <string name="hide_short_dramas">Kurzdramen ausblenden</string>
+    <string name="hide_short_dramas_summary">Blendet Folgen der Kurzdramen von TikTok aus.</string>
     <string name="hide_subscriber_only">Beiträge nur für Abonnenten ausblenden</string>
     <string name="hide_stories">Stories ausblenden</string>
     <string name="hide_suggested_accounts">Vorgeschlagene Konten und Karten ausblenden</string>

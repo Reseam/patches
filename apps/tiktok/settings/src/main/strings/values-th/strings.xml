@@ -43,6 +43,8 @@
     <string name="hide_paid_partnerships_summary">ซ่อนโพสต์ที่ติดป้ายว่าเป็นเนื้อหาของแบรนด์</string>
     <string name="hide_series">ซ่อนซีรีส์</string>
     <string name="hide_series_summary">ซ่อนตอนของซีรีส์ในเพลย์ลิสต์</string>
+    <string name="hide_short_dramas">ซ่อนละครสั้น</string>
+    <string name="hide_short_dramas_summary">ซ่อนตอนของละครสั้นใน TikTok</string>
     <string name="hide_subscriber_only">ซ่อนโพสต์สำหรับผู้ติดตามแบบชำระเงินเท่านั้น</string>
     <string name="hide_stories">ซ่อนสตอรี่</string>
     <string name="hide_suggested_accounts">ซ่อนบัญชีและการ์ดแนะนำ</string>
