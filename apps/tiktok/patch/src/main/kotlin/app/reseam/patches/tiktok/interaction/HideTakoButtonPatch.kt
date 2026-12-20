@@ -35,11 +35,6 @@ val hideTakoButton =
                     "Tako button: ${takoSlotShown.descriptor} never loads the button above the author's picture."
                 )
 
-                takoRoofSlotShown.alwaysReturn(false)
-                log.info(
-                    "Tako button: ${takoRoofSlotShown.descriptor} never loads the button's other placement."
-                )
-
                 takoRightBottomEntrance.alwaysReturnNull()
                 log.info(
                     "Tako button: ${takoRightBottomEntrance.descriptor} never adds the bottom-right entrance."

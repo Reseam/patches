@@ -7,20 +7,14 @@ import app.reseam.patch.Type
 import app.reseam.patch.klass
 import app.reseam.patch.method
 
-// A Tako slot's trigger decides, for each video, whether the slot is loaded into the column of
-// buttons on the right; false leaves it out and the column closes up.
-private fun slotShown(trigger: String) =
-    method("${trigger}Shown") {
-        inClass(klass("com.ss.android.ugc.aweme.feed.assem.tikbot.$trigger"))
+// The Tako trigger decides, for each video, whether the button above the author's picture is
+// loaded into the column of buttons on the right; false leaves it out and the column closes up.
+internal val takoSlotShown =
+    method("TakoTriggerShown") {
+        inClass(klass("com.ss.android.ugc.aweme.feed.assem.tikbot.TakoTrigger"))
         params("com.ss.android.ugc.aweme.feed.model.VideoItemParams")
         returns(Type.Boolean)
     }
-
-// The button above the author's picture.
-internal val takoSlotShown = slotShown("TakoTrigger")
-
-// The experiment's other placement of that button.
-internal val takoRoofSlotShown = slotShown("TakoTriggerRoof")
 
 // Picks the Tako entrance at the bottom of the column, below the sound disc; a null result leaves
 // it out, as when the entrance is disabled.
