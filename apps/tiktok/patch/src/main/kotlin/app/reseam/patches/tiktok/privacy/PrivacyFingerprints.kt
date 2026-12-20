@@ -10,18 +10,13 @@ import app.reseam.patch.method
 import app.reseam.patch.methods
 
 private const val COROUTINE_CONTEXT = "Lkotlin/coroutines/CoroutineContext;"
-private val TELEMETRY_CALLS =
-    setOf("onEvent", "onEventV3", "onMiscEvent", "onInternalEventV3", "flush", "flushAsync")
 
-// The API has no query for a set of names, so the AppLog event and flush overloads are picked by
-// name within the class.
-internal val telemetry =
-    klass("com.bytedance.applog.AppLog").methods("telemetry") {
-        custom { name in TELEMETRY_CALLS }
-    }
+// Every AppLog event, TikTok's own included, reaches the log instance through this one method; the
+// static AppLog calls are only some of its callers.
+internal val telemetry = method("telemetry") { strings("receive data too big (>1MB)") }
 
 private val statsReport =
-    klass("com.ss.android.ugc.aweme.feed.api.AwemeStatsApi\$AwemeStatsService")
+    klass($$"com.ss.android.ugc.aweme.feed.api.AwemeStatsApi$AwemeStatsService")
         .method("awemeStatsReport")
 
 // Both watch reporters send the stats report request; the static initializer only creates the

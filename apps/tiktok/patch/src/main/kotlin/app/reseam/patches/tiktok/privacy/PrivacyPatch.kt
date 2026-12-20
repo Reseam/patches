@@ -33,12 +33,8 @@ val privacy =
 
         execute {
             gate(PrivacySettings.disableTelemetry) {
-                telemetry.all
-                    .also { check(it.isNotEmpty()) { "No AppLog event calls" } }
-                    .forEach { event ->
-                        event.alwaysReturn()
-                        log.info("Privacy: ${event.descriptor} sends no telemetry.")
-                    }
+                telemetry.alwaysReturn()
+                log.info("Privacy: ${telemetry.descriptor} takes in no telemetry events.")
             }
             gate(PrivacySettings.disableWatchHistory) {
                 watchReports.all
