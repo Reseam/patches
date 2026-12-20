@@ -29,7 +29,9 @@
     <string name="keyring_update_message">يأتي هذا التطبيق بإصدار أحدث. ستبقى حساباتك مسجّلة الدخول.</string>
     <string name="keyring_update_action">تحديث</string>
     <string name="keyring_blocked_title">Reseam Keyring محظور</string>
-    <string name="keyring_blocked_message">يحظر هاتفك التطبيق الذي يسجّل دخولك إلى Google.\n\n١. اضغط على \"فتح الإعدادات\"\n٢. فعِّل التشغيل التلقائي أو النشاط في الخلفية لتطبيق Reseam Keyring\n٣. عُد إلى هنا</string>
+    <string name="keyring_blocked_message">يحظر هاتفك Reseam Keyring، التطبيق الذي يسجّل دخولك إلى Google.\n\n١. اضغط على \"فتح الإعدادات\"\n٢. فعِّل التشغيل التلقائي أو النشاط في الخلفية\n٣. اضبط استخدام البطارية على \"بلا قيود\"\n٤. عُد إلى هنا</string>
+    <string name="keyring_blocked_allow_message">يحظر هاتفك Reseam Keyring، التطبيق الذي يسجّل دخولك إلى Google. اسمح له بالعمل في الخلفية.</string>
+    <string name="keyring_blocked_allow">سماح</string>
     <string name="keyring_blocked_open_settings">فتح الإعدادات</string>
     <string name="sign_in_again_title">سجّل الدخول إلى Google مجددًا</string>
     <string name="sign_in_again_message">انتقل تسجيل الدخول إلى Google إلى Reseam Keyring، الذي يُبقي بيانات دخولك بعيدة عن تطبيقاتك المعدَّلة. قد يطلب منك Android تثبيته.\n\nإلى أن تسجّل الدخول مجددًا، لن تعمل سوى تنزيلاتك. استخدم الحساب نفسه للاحتفاظ بها.</string>

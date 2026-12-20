@@ -29,7 +29,9 @@
     <string name="keyring_update_message">Este app traz uma versão mais recente. Suas contas continuam conectadas.</string>
     <string name="keyring_update_action">Atualizar</string>
     <string name="keyring_blocked_title">O Reseam Keyring está bloqueado</string>
-    <string name="keyring_blocked_message">Seu celular está bloqueando o app que faz seu login no Google.\n\n1. Toque em Abrir configurações\n2. Ative o Início automático ou a atividade em segundo plano para o Reseam Keyring\n3. Volte para cá</string>
+    <string name="keyring_blocked_message">Seu celular está bloqueando o Reseam Keyring, o app que faz seu login no Google.\n\n1. Toque em Abrir configurações\n2. Ative o Início automático ou a atividade em segundo plano\n3. Defina o uso da bateria como Sem restrições\n4. Volte para cá</string>
+    <string name="keyring_blocked_allow_message">Seu celular está bloqueando o Reseam Keyring, o app que faz seu login no Google. Permita que ele seja executado em segundo plano.</string>
+    <string name="keyring_blocked_allow">Permitir</string>
     <string name="keyring_blocked_open_settings">Abrir configurações</string>
     <string name="sign_in_again_title">Faça login no Google de novo</string>
     <string name="sign_in_again_message">O login do Google agora fica no Reseam Keyring, que mantém seus dados de login fora dos apps com patches. O Android pode pedir que você o instale.\n\nAté você fazer login de novo, só seus downloads funcionam. Use a mesma conta para mantê-los.</string>

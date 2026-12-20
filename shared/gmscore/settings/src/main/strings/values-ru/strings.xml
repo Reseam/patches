@@ -29,7 +29,9 @@
     <string name="keyring_update_message">В этом приложении есть более новая версия. Вы останетесь в своих аккаунтах.</string>
     <string name="keyring_update_action">Обновить</string>
     <string name="keyring_blocked_title">Reseam Keyring заблокирован</string>
-    <string name="keyring_blocked_message">Телефон блокирует приложение, через которое вы входите в Google.\n\n1. Нажмите «Открыть настройки»\n2. Включите «Автозапуск» или фоновую активность для Reseam Keyring\n3. Вернитесь сюда</string>
+    <string name="keyring_blocked_message">Телефон блокирует Reseam Keyring — приложение, через которое вы входите в Google.\n\n1. Нажмите «Открыть настройки»\n2. Включите «Автозапуск» или фоновую активность\n3. Выберите для батареи режим «Без ограничений»\n4. Вернитесь сюда</string>
+    <string name="keyring_blocked_allow_message">Телефон блокирует Reseam Keyring — приложение, через которое вы входите в Google. Разрешите ему работать в фоновом режиме.</string>
+    <string name="keyring_blocked_allow">Разрешить</string>
     <string name="keyring_blocked_open_settings">Открыть настройки</string>
     <string name="sign_in_again_title">Войдите в Google ещё раз</string>
     <string name="sign_in_again_message">Вход в Google теперь выполняется через Reseam Keyring: данные для входа не попадают в пропатченные приложения. Android может предложить установить его.\n\nПока вы не войдёте снова, будут работать только загрузки. Чтобы сохранить их, используйте тот же аккаунт.</string>

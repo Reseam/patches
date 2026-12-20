@@ -29,7 +29,9 @@
     <string name="keyring_update_message">แอปนี้มาพร้อมเวอร์ชันที่ใหม่กว่า บัญชีของคุณจะยังลงชื่อเข้าใช้อยู่</string>
     <string name="keyring_update_action">อัปเดต</string>
     <string name="keyring_blocked_title">Reseam Keyring ถูกบล็อก</string>
-    <string name="keyring_blocked_message">โทรศัพท์ของคุณบล็อกแอปที่ใช้ลงชื่อเข้าใช้ Google\n\n1. แตะเปิดการตั้งค่า\n2. เปิดการเริ่มอัตโนมัติหรือกิจกรรมในเบื้องหลังสำหรับ Reseam Keyring\n3. กลับมาที่นี่</string>
+    <string name="keyring_blocked_message">โทรศัพท์ของคุณบล็อก Reseam Keyring ซึ่งเป็นแอปที่ใช้ลงชื่อเข้าใช้ Google\n\n1. แตะเปิดการตั้งค่า\n2. เปิดการเริ่มอัตโนมัติหรือกิจกรรมในเบื้องหลัง\n3. ตั้งค่าการใช้แบตเตอรี่เป็นไม่จำกัด\n4. กลับมาที่นี่</string>
+    <string name="keyring_blocked_allow_message">โทรศัพท์ของคุณบล็อก Reseam Keyring ซึ่งเป็นแอปที่ใช้ลงชื่อเข้าใช้ Google อนุญาตให้แอปทำงานในเบื้องหลัง</string>
+    <string name="keyring_blocked_allow">อนุญาต</string>
     <string name="keyring_blocked_open_settings">เปิดการตั้งค่า</string>
     <string name="sign_in_again_title">ลงชื่อเข้าใช้ Google อีกครั้ง</string>
     <string name="sign_in_again_message">การลงชื่อเข้าใช้ Google ย้ายไปอยู่ที่ Reseam Keyring แล้ว ซึ่งเก็บข้อมูลการลงชื่อเข้าใช้ของคุณไว้นอกแอปที่แพตช์แล้ว Android อาจขอให้คุณติดตั้งแอปนี้\n\nจนกว่าคุณจะลงชื่อเข้าใช้อีกครั้ง จะใช้ได้เฉพาะรายการที่ดาวน์โหลดไว้ ใช้บัญชีเดิมเพื่อเก็บรายการเหล่านั้นไว้</string>

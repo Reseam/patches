@@ -37,7 +37,11 @@ internal class GoogleAccounts(private val context: Context) {
             context.withKeyringOnline { manager.getAuthToken(account, type, options, false, null, null).result }
         } catch (exception: AccountsException) {
             throw AuthException(exception.message, exception)
+        } catch (exception: IOException) {
+            context.keyringCouldNotConnect(KeyringRequest(account, type))
+            throw exception
         }
+        keyringConnected()
         return AppToken(
             token.getString(AccountManager.KEY_AUTHTOKEN)!!,
             if (token.containsKey(RESULT_EXPIRES_AT)) token.getLong(RESULT_EXPIRES_AT) else null,
