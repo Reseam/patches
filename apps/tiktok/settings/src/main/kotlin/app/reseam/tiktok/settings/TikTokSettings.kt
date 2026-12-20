@@ -104,6 +104,46 @@ object PrivacySettings : SettingsGroup(TikTokStrings) {
         )
 }
 
+private val keepTab = Choice("default", TikTokStrings.slotDefault)
+private val emptySlot = Choice("none", TikTokStrings.slotEmpty)
+
+private fun bottomTabChoice() =
+    choice(
+        default = keepTab.value,
+        choices =
+            listOf(
+                keepTab,
+                emptySlot,
+                Choice("home", TikTokStrings.tabHome),
+                Choice("friends", TikTokStrings.tabFriends),
+                Choice("discover", TikTokStrings.tabDiscover),
+                Choice("mall", TikTokStrings.tabShop),
+                Choice("shoot", TikTokStrings.tabCreate),
+                Choice("inbox", TikTokStrings.tabInbox),
+                Choice("my_profile", TikTokStrings.tabProfile),
+            ),
+        icon = Vector.lucide("panel-bottom"),
+    )
+
+private fun topTabChoice() =
+    choice(
+        default = keepTab.value,
+        choices =
+            listOf(
+                keepTab,
+                emptySlot,
+                Choice("hot", TikTokStrings.tabForYou),
+                Choice("following", TikTokStrings.tabFollowing),
+                Choice("explore", TikTokStrings.tabCommunity),
+                Choice("friends", TikTokStrings.tabFriends),
+                Choice("mall", TikTokStrings.tabShop),
+                Choice("nearby", TikTokStrings.tabLocal),
+                Choice("live", TikTokStrings.tabLive),
+                Choice("stem", TikTokStrings.tabStem),
+            ),
+        icon = Vector.lucide("panel-top"),
+    )
+
 object InterfaceSettings : SettingsGroup(TikTokStrings) {
     val hideLiveButton by toggle(default = false, icon = Vector.lucide("radio"))
     val disableTako by toggle(default = false, icon = Vector.lucide("message-square-off"))
@@ -129,15 +169,20 @@ object InterfaceSettings : SettingsGroup(TikTokStrings) {
     val removeAppShortcuts by toggle(default = false, icon = Vector.lucide("list-x"))
     val hideRegionPopups by toggle(default = true, icon = Vector.lucide("triangle-alert"))
     val hideSurveys by toggle(default = true, icon = Vector.lucide("clipboard-x"))
-    val hideShopTab by toggle(default = false, icon = Vector.lucide("shopping-bag"))
-    val hideFriendsTab by toggle(default = false, icon = Vector.lucide("users"))
-    val hideCreateButton by toggle(default = false, icon = Vector.lucide("square-plus"))
-    val hideForYouTab by toggle(default = false, icon = Vector.lucide("flame"))
-    val hideFollowingTab by toggle(default = false, icon = Vector.lucide("user-check"))
-    val hideCommunityTab by toggle(default = false, icon = Vector.lucide("users-round"))
-    val hideLocalTab by toggle(default = false, icon = Vector.lucide("map-pin"))
-    val hideLiveTab by toggle(default = false, icon = Vector.lucide("radio-tower"))
-    val hideStemTab by toggle(default = false, icon = Vector.lucide("flask-conical"))
+    // Each value is the key TikTok gives the tab.
+    val navigationBarSlot1 by bottomTabChoice()
+    val navigationBarSlot2 by bottomTabChoice()
+    val navigationBarSlot3 by bottomTabChoice()
+    val navigationBarSlot4 by bottomTabChoice()
+    val navigationBarSlot5 by bottomTabChoice()
+    val topBarSlot1 by topTabChoice()
+    val topBarSlot2 by topTabChoice()
+    val topBarSlot3 by topTabChoice()
+    val topBarSlot4 by topTabChoice()
+    val topBarSlot5 by topTabChoice()
+    val topBarSlot6 by topTabChoice()
+    val topBarSlot7 by topTabChoice()
+    val topBarSlot8 by topTabChoice()
     val hideSearchButton by toggle(default = false, icon = Vector.lucide("search-x"))
     val hideNavigationLabels by toggle(default = false, icon = Vector.lucide("type"))
     val sortProfilesByOldest by toggle(default = true, icon = Vector.lucide("arrow-up-narrow-wide"))

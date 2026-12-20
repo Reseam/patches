@@ -9,7 +9,6 @@ import app.reseam.patch.CodeScope
 import app.reseam.patch.ValueRef
 import app.reseam.patch.after
 import app.reseam.patch.patch
-import app.reseam.patch.settings.ToggleSetting
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.tiktok.TikTokPatchStrings
@@ -17,32 +16,32 @@ import app.reseam.patches.tiktok.core.TIKTOK
 import app.reseam.patches.tiktok.core.TikTokSettingsPages
 import app.reseam.patches.tiktok.core.tiktokSettings
 import app.reseam.tiktok.navigation.bindings.NavigationLabels
-import app.reseam.tiktok.navigation.bindings.TopTabs
+import app.reseam.tiktok.navigation.bindings.NavigationSlots
 import app.reseam.tiktok.settings.InterfaceSettings
 import app.reseam.tiktok.settings.TikTokStrings
 
 private const val GONE = 8
+private const val BOTTOM_SLOTS = 5
+private const val TOP_SLOTS = 8
 
-// Removing a bottom tab makes TikTok rebuild both bars from other layouts, so those only lose their
-// button.
-private val BOTTOM_TABS: Map<ToggleSetting, List<String>> =
-    mapOf(
-        InterfaceSettings.hideShopTab to listOf("ecommerce.mall.ShopBottomTabProtocol"),
-        InterfaceSettings.hideFriendsTab to
-            listOf("tab.FriendsTabProtocol", "friendstab.ui.tab.protocol.FriendsTabV3Protocol"),
-        InterfaceSettings.hideCreateButton to
-            listOf("homepage.ui.view.tab.bottom.publishtab.PublishTabProtocol"),
-    )
-
-private val TOP_TABS =
-    listOf(
-        InterfaceSettings.hideForYouTab,
-        InterfaceSettings.hideFollowingTab,
-        InterfaceSettings.hideCommunityTab,
-        InterfaceSettings.hideLocalTab,
-        InterfaceSettings.hideLiveTab,
-        InterfaceSettings.hideStemTab,
-    )
+private val SLOTS =
+    with(InterfaceSettings) {
+        listOf(
+            navigationBarSlot1,
+            navigationBarSlot2,
+            navigationBarSlot3,
+            navigationBarSlot4,
+            navigationBarSlot5,
+            topBarSlot1,
+            topBarSlot2,
+            topBarSlot3,
+            topBarSlot4,
+            topBarSlot5,
+            topBarSlot6,
+            topBarSlot7,
+            topBarSlot8,
+        )
+    }
 
 val navigationTabs =
     patch(TikTokPatchStrings.navigationTabs) {
@@ -53,46 +52,78 @@ val navigationTabs =
             section(
                 TikTokSettingsPages.SearchAndApp,
                 TikTokStrings.sectionNavigation,
-                *buildSet {
-                    addAll(BOTTOM_TABS.keys)
-                    addAll(TOP_TABS)
-                    add(InterfaceSettings.hideSearchButton)
-                    add(InterfaceSettings.hideNavigationLabels)
-                }
-                    .toTypedArray(),
+                *SLOTS.toTypedArray(),
+                InterfaceSettings.hideSearchButton,
+                InterfaceSettings.hideNavigationLabels,
             ),
         )
 
         execute {
+            // Only the tabs change: TikTok checks the keys of both bars for duplicates.
+            bottomTabLayout.after {
+                whenNotNull(result) {
+                    val tabs =
+                        result.callVirtual("kotlin.Pair", "getSecond", "()Ljava/lang/Object;")
+                    val original = NavigationSlots.snapshot(tabs)
+                    val registry = thisObject.call(tabManagerOfLayout).call(tabRegistryOfManager)
+
+                    repeat(BOTTOM_SLOTS) { slot ->
+                        val key = NavigationSlots.bottomTab(int(slot))
+                        whenNotNull(key) {
+                            val tab = registry.call(bottomTabByKey, key)
+                            NavigationSlots.place(tabs, int(slot), tab)
+                        }
+                    }
+
+                    NavigationSlots.settleBottomSlots(tabs, original)
+                }
+            }
+            log.info(
+                "Navigation: ${bottomTabLayout.descriptor} puts the chosen tab in each navigation bar slot."
+            )
+
+            topTabLayout.after {
+                whenNotNull(result) {
+                    val tabs =
+                        result.callVirtual("kotlin.Pair", "getSecond", "()Ljava/lang/Object;")
+                    val original = NavigationSlots.snapshot(tabs)
+                    val registry = thisObject.call(tabManagerOfLayout).call(tabRegistryOfManager)
+
+                    repeat(TOP_SLOTS) { slot ->
+                        val key = NavigationSlots.topTab(int(slot))
+                        whenNotNull(key) {
+                            val tab = registry.call(topTabByKey, key)
+                            NavigationSlots.place(tabs, int(slot), tab)
+                        }
+                    }
+
+                    NavigationSlots.settleTopSlots(tabs, original)
+                }
+            }
+            log.info(
+                "Navigation: ${topTabLayout.descriptor} puts the chosen tab in each top bar slot."
+            )
+
             topTabNodes.after {
                 whenNotNull(result) {
-                    TopTabs.removeHiddenTabs(
+                    NavigationSlots.removeEmptiedTopTabs(
                         result.callVirtual("kotlin.Pair", "getFirst", "()Ljava/lang/Object;"),
                         result.callVirtual("kotlin.Pair", "getSecond", "()Ljava/lang/Object;"),
                     )
                 }
             }
-            log.info("Navigation: ${topTabNodes.descriptor} leaves hidden tabs out of the top bar.")
+            log.info("Navigation: ${topTabNodes.descriptor} leaves emptied slots out of the top bar.")
 
-            BOTTOM_TABS.forEach { (toggle, knownTabs) ->
-                // Releases drop tab classes, such as the Friends tab's V3 protocol; checking a
-                // missing class would fail at runtime.
-                val tabs = knownTabs.filter { bytecode.findClass("$AWEME_PACKAGE.$it") != null }
-                check(tabs.isNotEmpty()) { "No tab class for ${toggle.key}" }
-
-                gate(toggle) {
-                    bottomTabViews.forEach { bottomTabView ->
-                        bottomTabView.after {
-                            val tab = thisObject.fieldOfType(BOTTOM_TAB_PROTOCOL)
-                            tabs.forEach {
-                                whenInstanceOf(tab, "$AWEME_PACKAGE.$it") { hide(result) }
-                            }
-                        }
-                        log.info(
-                            "Navigation: ${bottomTabView.descriptor} hides its tab button while ${toggle.key} is on."
-                        )
-                    }
+            // Removing a navigation bar tab makes TikTok rebuild both bars from other layouts, so
+            // an emptied slot only loses its button.
+            bottomTabViews.forEach { bottomTabView ->
+                bottomTabView.after {
+                    val tab = thisObject.fieldOfType(BOTTOM_TAB_PROTOCOL)
+                    whenTrue(NavigationSlots.inEmptiedBottomSlot(tab)) { hide(result) }
                 }
+                log.info(
+                    "Navigation: ${bottomTabView.descriptor} hides the button of an emptied slot."
+                )
             }
 
             gate(InterfaceSettings.hideSearchButton) {
@@ -101,6 +132,13 @@ val navigationTabs =
                     "Navigation: ${searchButtonEnabled.descriptor} returns false: no search button."
                 )
             }
+
+            searchButtonEnabled.after {
+                whenTrue(NavigationSlots.showsDiscover()) { returnValue(bool(false)) }
+            }
+            log.info(
+                "Navigation: ${searchButtonEnabled.descriptor} drops the search button while Discover is in the navigation bar."
+            )
 
             gate(InterfaceSettings.hideNavigationLabels) {
                 navigationLabel.after { NavigationLabels.hide(result) }

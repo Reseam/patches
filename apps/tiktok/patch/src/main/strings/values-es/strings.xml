@@ -23,7 +23,7 @@
     <string name="inbox">Bandeja de entrada</string>
     <string name="inbox_description">Oculta las secciones que elijas de la Bandeja de entrada, como historias y cuentas sugeridas.</string>
     <string name="navigation_tabs">Pestañas de navegación</string>
-    <string name="navigation_tabs_description">Oculta las pestañas que elijas, como Shop, Amigos y el botón de crear.</string>
+    <string name="navigation_tabs_description">Elige la pestaña de cada posición de la barra de navegación y de la barra superior, y oculta el botón de búsqueda y las etiquetas de la barra de navegación.</string>
     <string name="always_show_seek_bar">Mostrar siempre la barra de progreso</string>
     <string name="always_show_seek_bar_description">Muestra la barra de progreso en todos los videos, no solo en los largos.</string>
     <string name="disable_like_long_press">Desactivar pulsación larga de Me gusta</string>
