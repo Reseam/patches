@@ -31,18 +31,20 @@ val keepClearDisplay =
 
         execute {
             gate(PlaybackSettings.keepClearDisplay) {
-                clearDisplayPanelCreated.after { thisObject.call(keepClearDisplayOnSwipe) }
+                swipeResetsClearDisplay.alwaysReturn()
                 log.info(
-                    "Clear display: ${clearDisplayPanelCreated.descriptor} calls ${keepClearDisplayOnSwipe.descriptor} to keep it on across swipes."
+                    "Clear display: ${swipeResetsClearDisplay.descriptor} no longer turns it off when you swipe."
                 )
 
                 // TikTok only carries Clear display to the videos next to the one it was turned on
-                // in, so each video that comes on screen takes its feed's state.
+                // in, so each video that comes on screen, ads aside, takes its feed's state.
                 videoSelected.after {
+                    val video = thisObject.call(videoOfCell)
+                    whenNotNull(video) { whenTrue(video.call(videoIsAd)) { returnVoid() } }
                     val feed =
                         thisObject.callVirtual(VIDEO_CELL, "getEventType", "()Ljava/lang/String;")
                     val clear = call(clearDisplayStates).call(feedInClearDisplay, feed)
-                    call(setVideoClearDisplay, thisObject, clear, bool(false))
+                    thisObject.call(setVideoClearDisplay, clear, bool(false))
                 }
                 log.info(
                     "Clear display: ${videoSelected.descriptor} applies its feed's state through ${setVideoClearDisplay.descriptor}."

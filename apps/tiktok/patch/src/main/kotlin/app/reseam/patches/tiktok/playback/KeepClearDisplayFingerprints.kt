@@ -10,21 +10,28 @@ import app.reseam.patches.tiktok.core.AWEME
 
 internal const val VIDEO_CELL = "com.ss.android.ugc.aweme.feed.adapter.VideoViewCell"
 
-// Each feed's Clear display controller.
 private val clearDisplayPanel =
     klass("com.ss.android.ugc.feed.platform.panel.clearmode.ClearModePanelComponent")
 
-internal val clearDisplayPanelCreated = clearDisplayPanel.method("onCreate")
+private val resetClearDisplay =
+    method("resetClearDisplay") {
+        inClass(clearDisplayPanel)
+        strings("resetClearMode")
+    }
 
-// TikTok's own switch, which some feeds turn on, that keeps Clear display on across swipes.
-internal val keepClearDisplayOnSwipe =
-    method("keepClearDisplayOnSwipe") { strings("setSupportSwipeKeepImmersive: ") }
+// Swiping away from a video resets its Clear display, which also turns it off for the whole feed.
+// Besides the reset, the Clear display panel's swipe listener only logs the swipe.
+internal val swipeResetsClearDisplay =
+    method("swipeResetsClearDisplay") {
+        name("onPageUnSelected")
+        calls(resetClearDisplay)
+    }
 
-// Turns Clear display on or off for one video, leaving ads alone.
+// Turns Clear display on or off for one video.
 internal val setVideoClearDisplay =
     method("setVideoClearDisplay") {
-        inClass(clearDisplayPanel)
-        calls { owner(AWEME); name("isAd") }
+        inClass(klass(VIDEO_CELL))
+        strings("exit_clearmode")
     }
 
 private val clearDisplayRequest =
@@ -46,3 +53,7 @@ internal val clearDisplayStates =
     }
 
 internal val videoSelected = klass(VIDEO_CELL).method("onPageSelected")
+
+internal val videoOfCell = klass(VIDEO_CELL).method("getAweme")
+
+internal val videoIsAd = klass(AWEME).method("isAd")
