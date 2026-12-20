@@ -4,6 +4,7 @@
 package app.reseam.patches.tiktok.playback
 
 import app.reseam.patch.MethodTarget
+import app.reseam.patch.Type
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.point
@@ -17,14 +18,18 @@ private val playerRefreshRate =
 private val startupRefreshRate =
     method("startupRefreshRate") { strings("setRefreshRateIfNeeded preferredRefreshRate:") }
 
-// A call redirect needs the call site itself: the one Window.setAttributes call applying the rate.
-private fun MethodTarget.windowAttributesUpdate() = point {
-    invokeVirtual {
-        owner("android.view.Window")
-        name("setAttributes")
-    }
-}
+// The rate each method writes into the window attributes. A field-write point: the player's write
+// sits in its first-frame handler, and the rate comes from the video's frame rate, which other
+// checks read too. Not the Window.setAttributes call, which Allow screenshots rewrites.
+private fun MethodTarget.preferredRateWrite() =
+    point {
+            field {
+                owner($$"android.view.WindowManager$LayoutParams")
+                name("preferredRefreshRate")
+            }
+        }
+        .captureArgumentAs("rate", 1, Type.Float)
 
-internal val playerWindowAttributes = playerRefreshRate.windowAttributesUpdate()
+internal val playerRateWrite = playerRefreshRate.preferredRateWrite()
 
-internal val startupWindowAttributes = startupRefreshRate.windowAttributesUpdate()
+internal val startupRateWrite = startupRefreshRate.preferredRateWrite()

@@ -5,8 +5,8 @@
 
 package app.reseam.patches.tiktok.playback
 
+import app.reseam.patch.before
 import app.reseam.patch.patch
-import app.reseam.patch.redirectTo
 import app.reseam.patch.settings.section
 import app.reseam.patches.tiktok.TikTokPatchStrings
 import app.reseam.patches.tiktok.core.TIKTOK
@@ -30,10 +30,10 @@ val keepRefreshRate =
         )
 
         execute {
-            listOf(playerWindowAttributes, startupWindowAttributes).forEach {
-                it.redirectTo(RefreshRate.setAttributes)
+            listOf(playerRateWrite, startupRateWrite).forEach {
+                it.before { capture("rate").assign(call(RefreshRate.preferredRate, capture("rate"))) }
                 log.info(
-                    "Keep refresh rate: ${it.method.descriptor} applies window attributes through RefreshRate.setAttributes."
+                    "Keep refresh rate: ${it.method.descriptor} asks for the rate RefreshRate.preferredRate allows."
                 )
             }
         }

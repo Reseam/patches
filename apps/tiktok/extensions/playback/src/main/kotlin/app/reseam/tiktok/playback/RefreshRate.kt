@@ -5,14 +5,9 @@
 
 package app.reseam.tiktok.playback
 
-import android.view.Window
-import android.view.WindowManager
 import app.reseam.runtime.Export
 import app.reseam.tiktok.settings.PlaybackSettings
 
-/** TikTok's refresh rate change, with the rate left to the system while the setting is on. */
+/** The refresh rate TikTok asks for, or none (0) to leave the rate to the system while the setting is on. */
 @Export
-fun setAttributes(window: Window, attributes: WindowManager.LayoutParams) {
-    if (PlaybackSettings.keepRefreshRate.value) attributes.preferredRefreshRate = 0f
-    window.attributes = attributes
-}
+fun preferredRate(rate: Float): Float = if (PlaybackSettings.keepRefreshRate.value) 0f else rate
