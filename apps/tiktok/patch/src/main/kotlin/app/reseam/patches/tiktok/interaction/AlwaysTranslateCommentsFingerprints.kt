@@ -3,45 +3,30 @@
 
 package app.reseam.patches.tiktok.interaction
 
-import app.reseam.patch.dex.AccessFlags
 import app.reseam.patch.klass
 import app.reseam.patch.method
 
 internal const val COMMENT = "com.ss.android.ugc.aweme.comment.model.Comment"
 
-private val commentCell =
-    klass("com.ss.android.ugc.aweme.commentv2.commentlist.powercell.BaseCommentCell")
-
-// The bridge without payloads forwards to the cell's full bind, which every comment and reply cell
-// runs through super.
-private val commentBindBridge =
-    method("commentBindBridge") {
-        inClass(commentCell)
-        name("onBindItemView")
-        paramCount(1)
+private val translationStateMachine =
+    method("translationStateMachineTag") {
+        name("getTag")
+        stringsContaining("CommentTranslationStateMachine")
     }
 
-internal val commentBind =
-    method("commentBind") {
-        inClass(commentCell)
-        calledBy(commentBindBridge)
+// One of the coroutines through which a comment's translation state machine follows its state.
+private val translationSubscription =
+    method("translationSubscription") {
+        stringsContaining("CommentTranslationStateMachine", ".subscribe$1")
     }
 
-// What the Translate button and the long-press Translate action call.
-private val commentTranslator =
-    klass(
-        method("commentTranslatorReset") {
-                name("resetTranslate")
-                flags(AccessFlags.ABSTRACT)
-            }
-            .owner
-    )
-
-internal val translateComment = commentTranslator.method("translate")
-
-// The cell's comment body, holding the bound comment and its translator.
-internal val commentBody =
-    klass("commentBody") {
-        hasInstanceField(commentTranslator.descriptor)
-        hasInstanceField(COMMENT)
+// Starts a bound comment's translation state machine. Until it runs, the machine ignores its
+// Translate action, which the Translate button and the long-press Translate action call.
+internal val translationStarted =
+    method("translationStarted") {
+        inClass(klass(translationStateMachine.owner))
+        calls {
+            owner(translationSubscription.owner)
+            name("<init>")
+        }
     }

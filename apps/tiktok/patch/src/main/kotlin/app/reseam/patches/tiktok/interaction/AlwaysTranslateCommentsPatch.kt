@@ -31,17 +31,16 @@ val alwaysTranslateComments =
         )
 
         execute {
-            // Runs TikTok's own Translate action as each comment and reply appears.
-            commentBind.after {
+            // Runs TikTok's own Translate action once each comment's and reply's machine starts.
+            translationStarted.after {
                 whenEnabled(InterfaceSettings.alwaysTranslateComments) {
-                    val body = thisObject.fieldOfType(commentBody.descriptor)
-                    whenTrue(CommentTranslation.shouldTranslate(body.fieldOfType(COMMENT))) {
-                        body.fieldOfType(translateComment.owner).call(translateComment)
+                    whenTrue(CommentTranslation.shouldTranslate(thisObject.fieldOfType(COMMENT))) {
+                        thisObject.callVirtual(translationStarted.owner, "translate", "()V")
                     }
                 }
             }
             log.info(
-                "Translate comments: ${commentBind.descriptor} translates each translatable comment through ${translateComment.descriptor}."
+                "Translate comments: ${translationStarted.descriptor} translates each translatable comment as its translation starts."
             )
         }
     }
