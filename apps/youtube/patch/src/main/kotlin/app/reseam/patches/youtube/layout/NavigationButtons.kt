@@ -29,6 +29,7 @@ import app.reseam.patches.youtube.internal.hookNavigationTabCreated
 import app.reseam.patches.youtube.internal.navigationBarHook
 import app.reseam.patches.youtube.internal.overrideBooleanFeature
 import app.reseam.patches.youtube.internal.overrideClientContextOsName
+import app.reseam.patches.youtube.internal.overrideOptionalBooleanFeature
 import app.reseam.patches.youtube.internal.toolbarButtonIdentified
 import app.reseam.youtube.navbuttons.bindings.NavigationButtons
 import app.reseam.youtube.navigation.bindings.NavigationBar
@@ -42,6 +43,8 @@ private const val NAVIGATION_BUTTON =
 
 private const val ANIMATED_NAVIGATION_TABS = 45680008L
 private const val TRANSLUCENT_STATUS_BAR = 45400535L
+private const val STATUS_BAR_FOLLOWS_HEADER = 45428748L
+private const val STATUS_BAR_FOLLOWS_PLAYER = 45830993L
 private const val TRANSLUCENT_NAVIGATION_BUTTONS = 45630927L
 private const val TRANSLUCENT_SYSTEM_BUTTONS = 45632194L
 private const val SCROLL_HIDES_HEADER = 45649805L
@@ -124,7 +127,11 @@ val navigationButtons = patch(YouTubePatchStrings.navigationButtons) {
         }
 
         overrideBooleanFeature(ANIMATED_NAVIGATION_TABS, NavigationButtons.useAnimatedNavigationButtons)
+        // YouTube turns these on only along with the main flag; the status bar scrim reads them and crashes
+        // when one is on without it.
         overrideBooleanFeature(TRANSLUCENT_STATUS_BAR, NavigationButtons.useTranslucentNavigationStatusBar)
+        overrideBooleanFeature(STATUS_BAR_FOLLOWS_HEADER, NavigationButtons.useTranslucentNavigationStatusBar)
+        overrideOptionalBooleanFeature(STATUS_BAR_FOLLOWS_PLAYER, NavigationButtons.useTranslucentNavigationStatusBar)
         overrideBooleanFeature(TRANSLUCENT_NAVIGATION_BUTTONS, NavigationButtons.useTranslucentNavigationButtons)
         overrideBooleanFeature(TRANSLUCENT_SYSTEM_BUTTONS, NavigationButtons.useTranslucentNavigationButtons)
 
