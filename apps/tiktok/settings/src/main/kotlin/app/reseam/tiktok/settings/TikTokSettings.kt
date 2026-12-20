@@ -32,8 +32,11 @@ object FeedFilterSettings : SettingsGroup(TikTokStrings) {
     val onlyRegions by text(default = "", icon = Vector.lucide("funnel"))
     val hiddenRegions by text(default = "", icon = Vector.lucide("funnel"))
     val minimumViews by text(default = "", icon = Vector.lucide("eye"))
+    val maximumViews by text(default = "", icon = Vector.lucide("eye-off"))
     val minimumLikes by text(default = "", icon = Vector.lucide("trending-up"))
+    val maximumLikes by text(default = "", icon = Vector.lucide("trending-down"))
     val maximumAgeDays by text(default = "", icon = Vector.lucide("clock"))
+    val minimumLengthSeconds by text(default = "", icon = Vector.lucide("film"))
     val maximumLengthSeconds by text(default = "", icon = Vector.lucide("film"))
 }
 

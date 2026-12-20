@@ -60,10 +60,16 @@
     <string name="hidden_regions_summary">ملک کے کوڈز جیسے US یا GB۔</string>
     <string name="minimum_views">کم از کم ویوز</string>
     <string name="minimum_views_summary">اس سے کم ویوز والی پوسٹس چھپاتا ہے۔</string>
+    <string name="maximum_views">زیادہ سے زیادہ ویوز</string>
+    <string name="maximum_views_summary">اس سے زیادہ ویوز والی پوسٹس چھپاتا ہے۔</string>
     <string name="minimum_likes">کم از کم پسند</string>
     <string name="minimum_likes_summary">اس سے کم پسند والی پوسٹس چھپاتا ہے۔</string>
+    <string name="maximum_likes">زیادہ سے زیادہ پسند</string>
+    <string name="maximum_likes_summary">اس سے زیادہ پسند والی پوسٹس چھپاتا ہے۔</string>
     <string name="maximum_age_days">زیادہ سے زیادہ عمر (دن)</string>
     <string name="maximum_age_days_summary">اس سے پرانی پوسٹس چھپاتا ہے۔</string>
+    <string name="minimum_length_seconds">کم از کم دورانیہ (سیکنڈ)</string>
+    <string name="minimum_length_seconds_summary">اس سے چھوٹی ویڈیوز چھپاتا ہے۔</string>
     <string name="maximum_length_seconds">زیادہ سے زیادہ دورانیہ (سیکنڈ)</string>
     <string name="maximum_length_seconds_summary">اس سے لمبی ویڈیوز چھپاتا ہے۔</string>
     <string name="remove_watermark">واٹر مارک ہٹائیں</string>

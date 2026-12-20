@@ -60,10 +60,16 @@
     <string name="hidden_regions_summary">國家/地區代碼，例如 US 或 GB。</string>
     <string name="minimum_views">最低觀看次數</string>
     <string name="minimum_views_summary">隱藏觀看次數低於此值的貼文。</string>
+    <string name="maximum_views">最高觀看次數</string>
+    <string name="maximum_views_summary">隱藏觀看次數高於此值的貼文。</string>
     <string name="minimum_likes">最低按讚數</string>
     <string name="minimum_likes_summary">隱藏按讚數低於此值的貼文。</string>
+    <string name="maximum_likes">最高按讚數</string>
+    <string name="maximum_likes_summary">隱藏按讚數高於此值的貼文。</string>
     <string name="maximum_age_days">最長發布時間 (天)</string>
     <string name="maximum_age_days_summary">隱藏比這更舊的貼文。</string>
+    <string name="minimum_length_seconds">最短長度 (秒)</string>
+    <string name="minimum_length_seconds_summary">隱藏比這更短的影片。</string>
     <string name="maximum_length_seconds">最長長度 (秒)</string>
     <string name="maximum_length_seconds_summary">隱藏比這更長的影片。</string>
     <string name="remove_watermark">移除浮水印</string>

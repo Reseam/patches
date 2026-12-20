@@ -60,10 +60,16 @@
     <string name="hidden_regions_summary">Mã quốc gia như US hoặc GB.</string>
     <string name="minimum_views">Lượt xem tối thiểu</string>
     <string name="minimum_views_summary">Ẩn bài viết có ít lượt xem hơn.</string>
+    <string name="maximum_views">Lượt xem tối đa</string>
+    <string name="maximum_views_summary">Ẩn bài viết có nhiều lượt xem hơn.</string>
     <string name="minimum_likes">Lượt thích tối thiểu</string>
     <string name="minimum_likes_summary">Ẩn bài viết có ít lượt thích hơn.</string>
+    <string name="maximum_likes">Lượt thích tối đa</string>
+    <string name="maximum_likes_summary">Ẩn bài viết có nhiều lượt thích hơn.</string>
     <string name="maximum_age_days">Thời gian đăng tối đa (ngày)</string>
     <string name="maximum_age_days_summary">Ẩn bài viết cũ hơn mức này.</string>
+    <string name="minimum_length_seconds">Độ dài tối thiểu (giây)</string>
+    <string name="minimum_length_seconds_summary">Ẩn video ngắn hơn mức này.</string>
     <string name="maximum_length_seconds">Độ dài tối đa (giây)</string>
     <string name="maximum_length_seconds_summary">Ẩn video dài hơn mức này.</string>
     <string name="remove_watermark">Xóa hình mờ</string>

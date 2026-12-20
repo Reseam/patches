@@ -60,10 +60,16 @@
     <string name="hidden_regions_summary">Kody krajów, np. US lub GB.</string>
     <string name="minimum_views">Minimalna liczba wyświetleń</string>
     <string name="minimum_views_summary">Ukrywa posty z mniejszą liczbą wyświetleń.</string>
+    <string name="maximum_views">Maksymalna liczba wyświetleń</string>
+    <string name="maximum_views_summary">Ukrywa posty z większą liczbą wyświetleń.</string>
     <string name="minimum_likes">Minimalna liczba polubień</string>
     <string name="minimum_likes_summary">Ukrywa posty z mniejszą liczbą polubień.</string>
+    <string name="maximum_likes">Maksymalna liczba polubień</string>
+    <string name="maximum_likes_summary">Ukrywa posty z większą liczbą polubień.</string>
     <string name="maximum_age_days">Maksymalny wiek (dni)</string>
     <string name="maximum_age_days_summary">Ukrywa posty starsze niż ta wartość.</string>
+    <string name="minimum_length_seconds">Minimalna długość (sekundy)</string>
+    <string name="minimum_length_seconds_summary">Ukrywa filmy krótsze niż ta wartość.</string>
     <string name="maximum_length_seconds">Maksymalna długość (sekundy)</string>
     <string name="maximum_length_seconds_summary">Ukrywa filmy dłuższe niż ta wartość.</string>
     <string name="remove_watermark">Usuń znak wodny</string>

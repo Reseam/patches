@@ -60,10 +60,16 @@
     <string name="hidden_regions_summary">Коды стран, например US или GB.</string>
     <string name="minimum_views">Минимум просмотров</string>
     <string name="minimum_views_summary">Скрывает публикации с меньшим числом просмотров.</string>
+    <string name="maximum_views">Максимум просмотров</string>
+    <string name="maximum_views_summary">Скрывает публикации с большим числом просмотров.</string>
     <string name="minimum_likes">Минимум лайков</string>
     <string name="minimum_likes_summary">Скрывает публикации с меньшим числом лайков.</string>
+    <string name="maximum_likes">Максимум лайков</string>
+    <string name="maximum_likes_summary">Скрывает публикации с большим числом лайков.</string>
     <string name="maximum_age_days">Максимальная давность (дни)</string>
     <string name="maximum_age_days_summary">Скрывает более старые публикации.</string>
+    <string name="minimum_length_seconds">Минимальная длительность (секунды)</string>
+    <string name="minimum_length_seconds_summary">Скрывает более короткие видео.</string>
     <string name="maximum_length_seconds">Максимальная длительность (секунды)</string>
     <string name="maximum_length_seconds_summary">Скрывает более длинные видео.</string>
     <string name="remove_watermark">Убрать водяной знак</string>

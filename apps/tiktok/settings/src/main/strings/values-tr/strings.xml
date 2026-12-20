@@ -60,10 +60,16 @@
     <string name="hidden_regions_summary">US veya GB gibi ülke kodları.</string>
     <string name="minimum_views">En az görüntülenme</string>
     <string name="minimum_views_summary">Daha az görüntülenen gönderileri gizler.</string>
+    <string name="maximum_views">En fazla görüntülenme</string>
+    <string name="maximum_views_summary">Daha çok görüntülenen gönderileri gizler.</string>
     <string name="minimum_likes">En az beğeni</string>
     <string name="minimum_likes_summary">Daha az beğenilen gönderileri gizler.</string>
+    <string name="maximum_likes">En fazla beğeni</string>
+    <string name="maximum_likes_summary">Daha çok beğenilen gönderileri gizler.</string>
     <string name="maximum_age_days">En fazla yaş (gün)</string>
     <string name="maximum_age_days_summary">Bundan eski gönderileri gizler.</string>
+    <string name="minimum_length_seconds">En az uzunluk (saniye)</string>
+    <string name="minimum_length_seconds_summary">Bundan kısa videoları gizler.</string>
     <string name="maximum_length_seconds">En fazla uzunluk (saniye)</string>
     <string name="maximum_length_seconds_summary">Bundan uzun videoları gizler.</string>
     <string name="remove_watermark">Filigranı kaldır</string>

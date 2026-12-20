@@ -60,10 +60,16 @@
     <string name="hidden_regions_summary">Ländercodes wie US oder GB.</string>
     <string name="minimum_views">Mindestaufrufe</string>
     <string name="minimum_views_summary">Blendet Beiträge mit weniger Aufrufen aus.</string>
+    <string name="maximum_views">Höchstaufrufe</string>
+    <string name="maximum_views_summary">Blendet Beiträge mit mehr Aufrufen aus.</string>
     <string name="minimum_likes">Mindest-Likes</string>
     <string name="minimum_likes_summary">Blendet Beiträge mit weniger Likes aus.</string>
+    <string name="maximum_likes">Höchst-Likes</string>
+    <string name="maximum_likes_summary">Blendet Beiträge mit mehr Likes aus.</string>
     <string name="maximum_age_days">Höchstalter (Tage)</string>
     <string name="maximum_age_days_summary">Blendet ältere Beiträge aus.</string>
+    <string name="minimum_length_seconds">Mindestlänge (Sekunden)</string>
+    <string name="minimum_length_seconds_summary">Blendet kürzere Videos aus.</string>
     <string name="maximum_length_seconds">Höchstlänge (Sekunden)</string>
     <string name="maximum_length_seconds_summary">Blendet längere Videos aus.</string>
     <string name="remove_watermark">Wasserzeichen entfernen</string>

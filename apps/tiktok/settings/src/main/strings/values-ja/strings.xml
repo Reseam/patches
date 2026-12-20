@@ -60,10 +60,16 @@
     <string name="hidden_regions_summary">US や GB などの国コード。</string>
     <string name="minimum_views">最小視聴数</string>
     <string name="minimum_views_summary">視聴数がこれより少ない投稿を非表示にします。</string>
+    <string name="maximum_views">最大視聴数</string>
+    <string name="maximum_views_summary">視聴数がこれより多い投稿を非表示にします。</string>
     <string name="minimum_likes">最小いいね数</string>
     <string name="minimum_likes_summary">いいねがこれより少ない投稿を非表示にします。</string>
+    <string name="maximum_likes">最大いいね数</string>
+    <string name="maximum_likes_summary">いいねがこれより多い投稿を非表示にします。</string>
     <string name="maximum_age_days">最大経過日数</string>
     <string name="maximum_age_days_summary">これより古い投稿を非表示にします。</string>
+    <string name="minimum_length_seconds">最小の長さ (秒)</string>
+    <string name="minimum_length_seconds_summary">これより短い動画を非表示にします。</string>
     <string name="maximum_length_seconds">最大の長さ (秒)</string>
     <string name="maximum_length_seconds_summary">これより長い動画を非表示にします。</string>
     <string name="remove_watermark">透かしを削除</string>

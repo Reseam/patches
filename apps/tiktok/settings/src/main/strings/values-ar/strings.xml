@@ -60,10 +60,16 @@
     <string name="hidden_regions_summary">رموز البلدان مثل US أو GB.</string>
     <string name="minimum_views">الحد الأدنى للمشاهدات</string>
     <string name="minimum_views_summary">يُخفي المنشورات ذات المشاهدات الأقل.</string>
+    <string name="maximum_views">الحد الأقصى للمشاهدات</string>
+    <string name="maximum_views_summary">يُخفي المنشورات ذات المشاهدات الأكثر.</string>
     <string name="minimum_likes">الحد الأدنى للإعجابات</string>
     <string name="minimum_likes_summary">يُخفي المنشورات ذات الإعجابات الأقل.</string>
+    <string name="maximum_likes">الحد الأقصى للإعجابات</string>
+    <string name="maximum_likes_summary">يُخفي المنشورات ذات الإعجابات الأكثر.</string>
     <string name="maximum_age_days">العمر الأقصى (بالأيام)</string>
     <string name="maximum_age_days_summary">يُخفي المنشورات الأقدم من ذلك.</string>
+    <string name="minimum_length_seconds">المدة الدنيا (بالثواني)</string>
+    <string name="minimum_length_seconds_summary">يُخفي الفيديوهات الأقصر من ذلك.</string>
     <string name="maximum_length_seconds">المدة القصوى (بالثواني)</string>
     <string name="maximum_length_seconds_summary">يُخفي الفيديوهات الأطول من ذلك.</string>
     <string name="remove_watermark">إزالة العلامة المائية</string>

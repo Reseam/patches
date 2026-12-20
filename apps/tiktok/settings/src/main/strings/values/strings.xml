@@ -63,10 +63,16 @@
     <string name="hidden_regions_summary">Country codes such as US or GB.</string>
     <string name="minimum_views">Minimum views</string>
     <string name="minimum_views_summary">Hides posts with fewer views.</string>
+    <string name="maximum_views">Maximum views</string>
+    <string name="maximum_views_summary">Hides posts with more views.</string>
     <string name="minimum_likes">Minimum likes</string>
     <string name="minimum_likes_summary">Hides posts with fewer likes.</string>
+    <string name="maximum_likes">Maximum likes</string>
+    <string name="maximum_likes_summary">Hides posts with more likes.</string>
     <string name="maximum_age_days">Maximum age (days)</string>
     <string name="maximum_age_days_summary">Hides posts older than this.</string>
+    <string name="minimum_length_seconds">Minimum length (seconds)</string>
+    <string name="minimum_length_seconds_summary">Hides videos shorter than this.</string>
     <string name="maximum_length_seconds">Maximum length (seconds)</string>
     <string name="maximum_length_seconds_summary">Hides videos longer than this.</string>
 

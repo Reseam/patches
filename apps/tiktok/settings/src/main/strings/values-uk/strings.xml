@@ -60,10 +60,16 @@
     <string name="hidden_regions_summary">Коди країн, як-от US або GB.</string>
     <string name="minimum_views">Мінімум переглядів</string>
     <string name="minimum_views_summary">Приховує дописи з меншою кількістю переглядів.</string>
+    <string name="maximum_views">Максимум переглядів</string>
+    <string name="maximum_views_summary">Приховує дописи з більшою кількістю переглядів.</string>
     <string name="minimum_likes">Мінімум вподобань</string>
     <string name="minimum_likes_summary">Приховує дописи з меншою кількістю вподобань.</string>
+    <string name="maximum_likes">Максимум вподобань</string>
+    <string name="maximum_likes_summary">Приховує дописи з більшою кількістю вподобань.</string>
     <string name="maximum_age_days">Максимальний вік (дні)</string>
     <string name="maximum_age_days_summary">Приховує дописи, старші за це значення.</string>
+    <string name="minimum_length_seconds">Мінімальна тривалість (секунди)</string>
+    <string name="minimum_length_seconds_summary">Приховує відео, коротші за це значення.</string>
     <string name="maximum_length_seconds">Максимальна тривалість (секунди)</string>
     <string name="maximum_length_seconds_summary">Приховує відео, довші за це значення.</string>
     <string name="remove_watermark">Прибрати водяний знак</string>

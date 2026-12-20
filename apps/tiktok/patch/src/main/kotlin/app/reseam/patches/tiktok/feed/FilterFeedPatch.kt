@@ -23,8 +23,11 @@ private val LIMITS: Map<TextSetting, String> =
         FeedFilterSettings.onlyRegions to "ONLY_REGIONS",
         FeedFilterSettings.hiddenRegions to "HIDDEN_REGIONS",
         FeedFilterSettings.minimumViews to "MINIMUM_VIEWS",
+        FeedFilterSettings.maximumViews to "MAXIMUM_VIEWS",
         FeedFilterSettings.minimumLikes to "MINIMUM_LIKES",
+        FeedFilterSettings.maximumLikes to "MAXIMUM_LIKES",
         FeedFilterSettings.maximumAgeDays to "MAXIMUM_AGE_DAYS",
+        FeedFilterSettings.minimumLengthSeconds to "MINIMUM_LENGTH_SECONDS",
         FeedFilterSettings.maximumLengthSeconds to "MAXIMUM_LENGTH_SECONDS",
     )
 

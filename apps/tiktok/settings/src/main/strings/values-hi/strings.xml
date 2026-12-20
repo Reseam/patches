@@ -60,10 +60,16 @@
     <string name="hidden_regions_summary">देश के कोड, जैसे US या GB।</string>
     <string name="minimum_views">कम से कम व्यू</string>
     <string name="minimum_views_summary">इससे कम व्यू वाली पोस्ट छिपाता है।</string>
+    <string name="maximum_views">ज़्यादा से ज़्यादा व्यू</string>
+    <string name="maximum_views_summary">इससे ज़्यादा व्यू वाली पोस्ट छिपाता है।</string>
     <string name="minimum_likes">कम से कम लाइक</string>
     <string name="minimum_likes_summary">इससे कम लाइक वाली पोस्ट छिपाता है।</string>
+    <string name="maximum_likes">ज़्यादा से ज़्यादा लाइक</string>
+    <string name="maximum_likes_summary">इससे ज़्यादा लाइक वाली पोस्ट छिपाता है।</string>
     <string name="maximum_age_days">ज़्यादा से ज़्यादा पुरानी (दिन)</string>
     <string name="maximum_age_days_summary">इससे पुरानी पोस्ट छिपाता है।</string>
+    <string name="minimum_length_seconds">कम से कम लंबाई (सेकंड)</string>
+    <string name="minimum_length_seconds_summary">इससे छोटे वीडियो छिपाता है।</string>
     <string name="maximum_length_seconds">ज़्यादा से ज़्यादा लंबाई (सेकंड)</string>
     <string name="maximum_length_seconds_summary">इससे लंबे वीडियो छिपाता है।</string>
     <string name="remove_watermark">वॉटरमार्क हटाएँ</string>

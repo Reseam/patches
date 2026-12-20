@@ -60,10 +60,16 @@
     <string name="hidden_regions_summary">Codici paese come US o GB.</string>
     <string name="minimum_views">Visualizzazioni minime</string>
     <string name="minimum_views_summary">Nasconde i post con meno visualizzazioni.</string>
+    <string name="maximum_views">Visualizzazioni massime</string>
+    <string name="maximum_views_summary">Nasconde i post con più visualizzazioni.</string>
     <string name="minimum_likes">Mi piace minimi</string>
     <string name="minimum_likes_summary">Nasconde i post con meno Mi piace.</string>
+    <string name="maximum_likes">Mi piace massimi</string>
+    <string name="maximum_likes_summary">Nasconde i post con più Mi piace.</string>
     <string name="maximum_age_days">Età massima (giorni)</string>
     <string name="maximum_age_days_summary">Nasconde i post più vecchi.</string>
+    <string name="minimum_length_seconds">Durata minima (secondi)</string>
+    <string name="minimum_length_seconds_summary">Nasconde i video più corti.</string>
     <string name="maximum_length_seconds">Durata massima (secondi)</string>
     <string name="maximum_length_seconds_summary">Nasconde i video più lunghi.</string>
     <string name="remove_watermark">Rimuovi la filigrana</string>

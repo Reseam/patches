@@ -60,10 +60,16 @@
     <string name="hidden_regions_summary">Kode negara seperti US atau GB.</string>
     <string name="minimum_views">Tontonan minimum</string>
     <string name="minimum_views_summary">Menyembunyikan postingan dengan tontonan lebih sedikit.</string>
+    <string name="maximum_views">Tontonan maksimum</string>
+    <string name="maximum_views_summary">Menyembunyikan postingan dengan tontonan lebih banyak.</string>
     <string name="minimum_likes">Suka minimum</string>
     <string name="minimum_likes_summary">Menyembunyikan postingan dengan suka lebih sedikit.</string>
+    <string name="maximum_likes">Suka maksimum</string>
+    <string name="maximum_likes_summary">Menyembunyikan postingan dengan suka lebih banyak.</string>
     <string name="maximum_age_days">Usia maksimum (hari)</string>
     <string name="maximum_age_days_summary">Menyembunyikan postingan yang lebih lama dari ini.</string>
+    <string name="minimum_length_seconds">Durasi minimum (detik)</string>
+    <string name="minimum_length_seconds_summary">Menyembunyikan video yang lebih pendek dari ini.</string>
     <string name="maximum_length_seconds">Durasi maksimum (detik)</string>
     <string name="maximum_length_seconds_summary">Menyembunyikan video yang lebih panjang dari ini.</string>
     <string name="remove_watermark">Hapus watermark</string>

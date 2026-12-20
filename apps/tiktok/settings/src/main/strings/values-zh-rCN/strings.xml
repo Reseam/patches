@@ -60,10 +60,16 @@
     <string name="hidden_regions_summary">国家/地区代码，例如 US 或 GB。</string>
     <string name="minimum_views">最少播放量</string>
     <string name="minimum_views_summary">隐藏播放量低于此值的帖子。</string>
+    <string name="maximum_views">最多播放量</string>
+    <string name="maximum_views_summary">隐藏播放量高于此值的帖子。</string>
     <string name="minimum_likes">最少点赞数</string>
     <string name="minimum_likes_summary">隐藏点赞数低于此值的帖子。</string>
+    <string name="maximum_likes">最多点赞数</string>
+    <string name="maximum_likes_summary">隐藏点赞数高于此值的帖子。</string>
     <string name="maximum_age_days">最长发布时间 (天)</string>
     <string name="maximum_age_days_summary">隐藏早于此时间的帖子。</string>
+    <string name="minimum_length_seconds">最短时长 (秒)</string>
+    <string name="minimum_length_seconds_summary">隐藏短于此时长的视频。</string>
     <string name="maximum_length_seconds">最长时长 (秒)</string>
     <string name="maximum_length_seconds_summary">隐藏长于此时长的视频。</string>
     <string name="remove_watermark">移除水印</string>

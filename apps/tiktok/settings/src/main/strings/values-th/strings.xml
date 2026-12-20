@@ -60,10 +60,16 @@
     <string name="hidden_regions_summary">รหัสประเทศ เช่น US หรือ GB</string>
     <string name="minimum_views">ยอดดูขั้นต่ำ</string>
     <string name="minimum_views_summary">ซ่อนโพสต์ที่มียอดดูน้อยกว่านี้</string>
+    <string name="maximum_views">ยอดดูสูงสุด</string>
+    <string name="maximum_views_summary">ซ่อนโพสต์ที่มียอดดูมากกว่านี้</string>
     <string name="minimum_likes">ยอดถูกใจขั้นต่ำ</string>
     <string name="minimum_likes_summary">ซ่อนโพสต์ที่มียอดถูกใจน้อยกว่านี้</string>
+    <string name="maximum_likes">ยอดถูกใจสูงสุด</string>
+    <string name="maximum_likes_summary">ซ่อนโพสต์ที่มียอดถูกใจมากกว่านี้</string>
     <string name="maximum_age_days">อายุโพสต์สูงสุด (วัน)</string>
     <string name="maximum_age_days_summary">ซ่อนโพสต์ที่เก่ากว่านี้</string>
+    <string name="minimum_length_seconds">ความยาวขั้นต่ำ (วินาที)</string>
+    <string name="minimum_length_seconds_summary">ซ่อนวิดีโอที่สั้นกว่านี้</string>
     <string name="maximum_length_seconds">ความยาวสูงสุด (วินาที)</string>
     <string name="maximum_length_seconds_summary">ซ่อนวิดีโอที่ยาวกว่านี้</string>
     <string name="remove_watermark">นำลายน้ำออก</string>

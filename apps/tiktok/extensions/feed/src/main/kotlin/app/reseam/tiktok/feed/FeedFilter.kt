@@ -74,13 +74,21 @@ private enum class Limit(val matches: (Aweme, String) -> Boolean) {
     }),
     HIDDEN_REGIONS({ aweme, value -> aweme.region?.uppercase() in regions(value) }),
     MINIMUM_VIEWS({ aweme, value -> below(aweme.statistics?.playCount, value) }),
+    MAXIMUM_VIEWS({ aweme, value -> above(aweme.statistics?.playCount, value) }),
     MINIMUM_LIKES({ aweme, value -> below(aweme.statistics?.diggCount, value) }),
+    MAXIMUM_LIKES({ aweme, value -> above(aweme.statistics?.diggCount, value) }),
     MAXIMUM_AGE_DAYS({ aweme, value ->
         val days = value.trim().toLongOrNull()
         days != null &&
             aweme.createTime > 0 &&
             System.currentTimeMillis() - TimeUnit.SECONDS.toMillis(aweme.createTime) >
                 TimeUnit.DAYS.toMillis(days)
+    }),
+    // Posts without a video length, such as photos and LIVE, are left alone.
+    MINIMUM_LENGTH_SECONDS({ aweme, value ->
+        val seconds = value.trim().toLongOrNull()
+        val duration = aweme.video?.duration ?: 0
+        seconds != null && duration > 0 && duration < TimeUnit.SECONDS.toMillis(seconds)
     }),
     MAXIMUM_LENGTH_SECONDS({ aweme, value ->
         val seconds = value.trim().toLongOrNull()
@@ -151,4 +159,9 @@ private fun regions(value: String) =
 private fun below(count: Long?, value: String): Boolean {
     val minimum = value.trim().toLongOrNull() ?: return false
     return count != null && count < minimum
+}
+
+private fun above(count: Long?, value: String): Boolean {
+    val maximum = value.trim().toLongOrNull() ?: return false
+    return count != null && count > maximum
 }

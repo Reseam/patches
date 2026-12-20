@@ -63,10 +63,16 @@
     <string name="hidden_regions_summary">Códigos de país, como US ou GB.</string>
     <string name="minimum_views">Mínimo de visualizações</string>
     <string name="minimum_views_summary">Oculta os posts com menos visualizações.</string>
+    <string name="maximum_views">Máximo de visualizações</string>
+    <string name="maximum_views_summary">Oculta os posts com mais visualizações.</string>
     <string name="minimum_likes">Mínimo de curtidas</string>
     <string name="minimum_likes_summary">Oculta os posts com menos curtidas.</string>
+    <string name="maximum_likes">Máximo de curtidas</string>
+    <string name="maximum_likes_summary">Oculta os posts com mais curtidas.</string>
     <string name="maximum_age_days">Idade máxima (dias)</string>
     <string name="maximum_age_days_summary">Oculta os posts mais antigos que isso.</string>
+    <string name="minimum_length_seconds">Duração mínima (segundos)</string>
+    <string name="minimum_length_seconds_summary">Oculta os vídeos mais curtos que isso.</string>
     <string name="maximum_length_seconds">Duração máxima (segundos)</string>
     <string name="maximum_length_seconds_summary">Oculta os vídeos mais longos que isso.</string>
 

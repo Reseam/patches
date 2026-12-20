@@ -60,10 +60,16 @@
     <string name="hidden_regions_summary">US, GB 같은 국가 코드입니다.</string>
     <string name="minimum_views">최소 조회수</string>
     <string name="minimum_views_summary">조회수가 이보다 적은 게시물을 숨깁니다.</string>
+    <string name="maximum_views">최대 조회수</string>
+    <string name="maximum_views_summary">조회수가 이보다 많은 게시물을 숨깁니다.</string>
     <string name="minimum_likes">최소 좋아요 수</string>
     <string name="minimum_likes_summary">좋아요 수가 이보다 적은 게시물을 숨깁니다.</string>
+    <string name="maximum_likes">최대 좋아요 수</string>
+    <string name="maximum_likes_summary">좋아요 수가 이보다 많은 게시물을 숨깁니다.</string>
     <string name="maximum_age_days">최대 게시 기간 (일)</string>
     <string name="maximum_age_days_summary">이보다 오래된 게시물을 숨깁니다.</string>
+    <string name="minimum_length_seconds">최소 길이 (초)</string>
+    <string name="minimum_length_seconds_summary">이보다 짧은 동영상을 숨깁니다.</string>
     <string name="maximum_length_seconds">최대 길이 (초)</string>
     <string name="maximum_length_seconds_summary">이보다 긴 동영상을 숨깁니다.</string>
     <string name="remove_watermark">워터마크 제거</string>

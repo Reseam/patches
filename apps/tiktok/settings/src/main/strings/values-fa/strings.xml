@@ -60,10 +60,16 @@
     <string name="hidden_regions_summary">کدهای کشور مثل US یا GB.</string>
     <string name="minimum_views">حداقل بازدید</string>
     <string name="minimum_views_summary">پست‌های با بازدید کمتر را پنهان می‌کند.</string>
+    <string name="maximum_views">حداکثر بازدید</string>
+    <string name="maximum_views_summary">پست‌های با بازدید بیشتر را پنهان می‌کند.</string>
     <string name="minimum_likes">حداقل پسند</string>
     <string name="minimum_likes_summary">پست‌های با پسند کمتر را پنهان می‌کند.</string>
+    <string name="maximum_likes">حداکثر پسند</string>
+    <string name="maximum_likes_summary">پست‌های با پسند بیشتر را پنهان می‌کند.</string>
     <string name="maximum_age_days">حداکثر قدمت (روز)</string>
     <string name="maximum_age_days_summary">پست‌های قدیمی‌تر از این را پنهان می‌کند.</string>
+    <string name="minimum_length_seconds">حداقل مدت (ثانیه)</string>
+    <string name="minimum_length_seconds_summary">ویدیوهای کوتاه‌تر از این را پنهان می‌کند.</string>
     <string name="maximum_length_seconds">حداکثر مدت (ثانیه)</string>
     <string name="maximum_length_seconds_summary">ویدیوهای طولانی‌تر از این را پنهان می‌کند.</string>
     <string name="remove_watermark">حذف واترمارک</string>
