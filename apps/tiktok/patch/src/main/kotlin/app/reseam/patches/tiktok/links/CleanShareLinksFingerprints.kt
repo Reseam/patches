@@ -41,9 +41,9 @@ internal val shareLinkTask =
         custom { returnType != Type.String }
     }
 
-// The task is a static default-arguments bridge: its receiver comes first, then the tracking
-// builder's arguments in their order, the link second.
-internal const val SHARE_LINK_TASK_LINK = 2
+// The task passes its first parameters to the tracking builder in their order: the link second,
+// then the share channel.
+internal const val SHARE_LINK_TASK_LINK = 1
 
 // The task's first check delivers the link as given, before parameters and shortening. Its plain
 // path wraps the link in an obfuscated app task that nothing else creates, so this call's result is
