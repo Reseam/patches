@@ -30,9 +30,9 @@ val hideSearchSuggestions =
 
         execute {
             gate(InterfaceSettings.hideSearchSuggestions) {
-                suggestionsRequest.alwaysReturn()
+                suggestionsLoad.alwaysReturn()
                 log.info(
-                    "Hide search suggestions: ${suggestionsRequest.descriptor} skips the suggestion request."
+                    "Hide search suggestions: ${suggestionsLoad.descriptor} loads no suggestions, cached or new."
                 )
 
                 searchPagePreload.alwaysReturn(false)
