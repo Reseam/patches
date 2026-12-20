@@ -5,24 +5,16 @@ package app.reseam.patches.tiktok.playback
 
 import app.reseam.patch.klass
 import app.reseam.patch.method
-import app.reseam.patch.methods
-import app.reseam.patch.points
 
 private val engineSetLooping = klass("com.ss.ttvideoengine.TTVideoEngine").method("setLooping")
 
-// Another class reads is_play_loop too; only the feed player's options method loops the engine.
-private val playOptions =
+// Applies a video's play options to the feed player's engine, looping it by default or on the
+// options' request. Another class reads is_play_loop too, but does not loop the engine.
+internal val playOptions =
     method("playOptions") {
         strings("is_play_loop")
         calls(engineSetLooping)
     }
 
-// The feed player loops by default and on every player type's request, always through these engine
-// calls. They stay call-site points: the engine method is shared with other features, and the
-// options method starts playback before it returns, so a hook after it would set the flag too late.
-internal val engineLoops =
-    methods("feedPlayerLoops") {
-            inClass(klass(playOptions.owner))
-            calls(engineSetLooping)
-        }
-        .points("engineLoop") { calls(engineSetLooping) }
+// The feed player's own loop switch, which the engine applies to the playing video too.
+internal val feedPlayerSetLooping = klass(playOptions.owner).method("setLooping")

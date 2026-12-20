@@ -16,8 +16,6 @@ import app.reseam.patches.tiktok.core.tiktokSettings
 import app.reseam.tiktok.settings.PlaybackSettings
 import app.reseam.tiktok.settings.TikTokStrings
 
-private const val EXPECTED_LOOP_CALLS = 3
-
 val disableLooping =
     patch(TikTokPatchStrings.disableLooping) {
         description(TikTokPatchStrings.disableLoopingDescription)
@@ -32,19 +30,14 @@ val disableLooping =
         )
 
         execute {
-            val loopCalls = engineLoops.all
-            check(loopCalls.size == EXPECTED_LOOP_CALLS) {
-                "Expected $EXPECTED_LOOP_CALLS feed loop calls, found ${loopCalls.size}"
-            }
             gate(PlaybackSettings.disableLooping) {
-                loopCalls.forEach {
-                    it.captureArgumentAs("loop", 1, Type.Boolean).before {
-                        capture("loop").assign(bool(false))
-                    }
-                    log.info(
-                        "Disable looping: ${it.method.descriptor} stops the feed player's engine from looping."
-                    )
-                }
+                feedPlayerSetLooping.before { paramOfType(Type.Boolean).assign(bool(false)) }
+                log.info("Disable looping: ${feedPlayerSetLooping.descriptor} never turns looping on.")
+
+                playOptions.after { thisObject.call(feedPlayerSetLooping, bool(false)) }
+                log.info(
+                    "Disable looping: ${playOptions.descriptor} turns looping off after applying the play options."
+                )
             }
         }
     }
