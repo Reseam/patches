@@ -71,6 +71,18 @@ val inbox =
                 }
             }
 
+            gate(InboxSettings.hideInboxBanners) {
+                contactsCard.alwaysReturnNull()
+                log.info("Inbox: ${contactsCard.descriptor} never lists the contacts permission card.")
+
+                postInboxRows.before {
+                    thisObject.field(followerGuideHelper).set(followerGuide, nullObject)
+                }
+                log.info(
+                    "Inbox: ${postInboxRows.descriptor} posts the rows without the follower guide in ${followerGuide.owner}->${followerGuide.name}."
+                )
+            }
+
             gate(InboxSettings.hideInboxCamera) {
                 chatCameraIconConstructor.after { thisObject.set(showChatCameraIcon, bool(false)) }
                 chatCameraIconSetter.before { paramOfType(Type.Boolean).assign(bool(false)) }

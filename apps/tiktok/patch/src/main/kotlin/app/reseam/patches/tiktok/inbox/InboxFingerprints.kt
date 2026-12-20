@@ -22,3 +22,34 @@ internal val chatCameraIconConstructor =
     }
 
 internal val showChatCameraIcon = chatCameraIconConstructor.field { name("showCameraIcon") }
+
+private val inboxRows = klass("$AWEME.inbox.widget.multi.MultiViewModel")
+
+// The contacts permission card ("Chat with contacts") Inbox lists, or null when it is not shown.
+internal val contactsCard =
+    method("contactsCard") {
+        inClass(inboxRows)
+        accesses { name("CONTACTS") }
+    }
+
+// Posts Inbox's rows; it adds the follower guide ("New followers has moved") when one is set.
+internal val postInboxRows =
+    method("postInboxRows") {
+        inClass(inboxRows)
+        strings("postCombinedData before filter size = ")
+    }
+
+// Closing the follower guide clears it from its helper.
+private val followerGuideClosed =
+    method("followerGuideClosed") {
+        inClass(inboxRows)
+        strings("permanentOfflineGuide")
+    }
+
+private val followerGuideRow = klass("followerGuideRow") { strings("follower_guide") }
+
+internal val followerGuide =
+    followerGuideClosed.field("followerGuide") { type(followerGuideRow.descriptor) }
+
+internal val followerGuideHelper =
+    postInboxRows.field("followerGuideHelper") { type(followerGuide.owner) }
