@@ -140,7 +140,6 @@
     <string name="hide_inbox_suggestions_summary">新しいフォロワーにも適用します。</string>
     <string name="hide_inbox_banners">バナーを非表示</string>
     <string name="hide_inbox_banners_summary">受信箱上部の通知の案内を含みます。</string>
-    <string name="hide_inbox_shop">Shop を非表示</string>
     <string name="remove_forward_limit">転送の上限を解除</string>
     <string name="remove_forward_limit_summary">一度により多くのチャットへ投稿を共有できるようにします。</string>
     <string name="disable_hdr">HDR を無効にする</string>

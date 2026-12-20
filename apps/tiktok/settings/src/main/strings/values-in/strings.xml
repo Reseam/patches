@@ -140,7 +140,6 @@
     <string name="hide_inbox_suggestions_summary">Juga di Pengikut baru.</string>
     <string name="hide_inbox_banners">Sembunyikan banner</string>
     <string name="hide_inbox_banners_summary">Termasuk ajakan notifikasi di bagian atas Kotak Masuk.</string>
-    <string name="hide_inbox_shop">Sembunyikan Shop</string>
     <string name="remove_forward_limit">Hapus batas penerusan</string>
     <string name="remove_forward_limit_summary">Memungkinkan Anda membagikan postingan ke lebih banyak chat sekaligus.</string>
     <string name="disable_hdr">Nonaktifkan HDR</string>

@@ -140,7 +140,6 @@
     <string name="hide_inbox_suggestions_summary">Także w sekcji Nowi obserwujący.</string>
     <string name="hide_inbox_banners">Ukryj banery</string>
     <string name="hide_inbox_banners_summary">Obejmuje prośby o powiadomienia u góry skrzynki odbiorczej.</string>
-    <string name="hide_inbox_shop">Ukryj Shop</string>
     <string name="remove_forward_limit">Usuń limit przekazywania</string>
     <string name="remove_forward_limit_summary">Pozwala udostępnić post w większej liczbie czatów naraz.</string>
     <string name="disable_hdr">Wyłącz HDR</string>

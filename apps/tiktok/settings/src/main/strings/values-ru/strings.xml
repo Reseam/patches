@@ -140,7 +140,6 @@
     <string name="hide_inbox_suggestions_summary">В том числе в разделе новых подписчиков.</string>
     <string name="hide_inbox_banners">Скрыть баннеры</string>
     <string name="hide_inbox_banners_summary">Включая предложения включить уведомления вверху входящих.</string>
-    <string name="hide_inbox_shop">Скрыть Shop</string>
     <string name="remove_forward_limit">Убрать лимит пересылки</string>
     <string name="remove_forward_limit_summary">Позволяет отправить публикацию в большее число чатов за раз.</string>
     <string name="disable_hdr">Отключить HDR</string>

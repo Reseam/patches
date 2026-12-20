@@ -140,7 +140,6 @@
     <string name="hide_inbox_suggestions_summary">Auch unter Neue Follower.</string>
     <string name="hide_inbox_banners">Banner ausblenden</string>
     <string name="hide_inbox_banners_summary">Umfasst die Benachrichtigungshinweise oben im Postfach.</string>
-    <string name="hide_inbox_shop">Shop ausblenden</string>
     <string name="remove_forward_limit">Weiterleitungslimit entfernen</string>
     <string name="remove_forward_limit_summary">Lässt dich einen Beitrag an mehr Chats gleichzeitig teilen.</string>
     <string name="disable_hdr">HDR deaktivieren</string>

@@ -143,7 +143,6 @@ object InboxSettings : SettingsGroup(TikTokStrings) {
     val hideInboxStories by toggle(default = false, icon = Vector.lucide("circle-dot"))
     val hideInboxSuggestions by toggle(default = true, icon = Vector.lucide("user-plus"))
     val hideInboxBanners by toggle(default = false, icon = Vector.lucide("bell-off"))
-    val hideInboxShop by toggle(default = false, icon = Vector.lucide("shopping-bag"))
     val hideInboxCamera by toggle(default = false, icon = Vector.lucide("camera-off"))
 }
 

@@ -166,7 +166,6 @@
     <string name="hide_inbox_suggestions_summary">Also in New followers.</string>
     <string name="hide_inbox_banners">Hide banners</string>
     <string name="hide_inbox_banners_summary">Includes the notification prompts at the top of Inbox.</string>
-    <string name="hide_inbox_shop">Hide Shop</string>
     <string name="hide_inbox_camera">Hide camera buttons</string>
     <string name="hide_inbox_camera_summary">Removes the camera from chats without new messages.</string>
 

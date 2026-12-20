@@ -140,7 +140,6 @@
     <string name="hide_inbox_suggestions_summary">새 팔로워에도 적용됩니다.</string>
     <string name="hide_inbox_banners">배너 숨기기</string>
     <string name="hide_inbox_banners_summary">받은편지함 상단의 알림 안내를 포함합니다.</string>
-    <string name="hide_inbox_shop">Shop 숨기기</string>
     <string name="remove_forward_limit">전달 제한 해제</string>
     <string name="remove_forward_limit_summary">게시물을 한 번에 더 많은 채팅에 공유할 수 있습니다.</string>
     <string name="disable_hdr">HDR 사용 중지</string>

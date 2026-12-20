@@ -140,7 +140,6 @@
     <string name="hide_inbox_suggestions_summary">Áp dụng cả trong Người theo dõi mới.</string>
     <string name="hide_inbox_banners">Ẩn biểu ngữ</string>
     <string name="hide_inbox_banners_summary">Bao gồm lời nhắc thông báo ở đầu Hộp thư.</string>
-    <string name="hide_inbox_shop">Ẩn Shop</string>
     <string name="remove_forward_limit">Bỏ giới hạn chuyển tiếp</string>
     <string name="remove_forward_limit_summary">Cho phép bạn chia sẻ một bài viết đến nhiều cuộc trò chuyện hơn cùng lúc.</string>
     <string name="disable_hdr">Tắt HDR</string>

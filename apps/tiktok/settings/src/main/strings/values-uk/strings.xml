@@ -140,7 +140,6 @@
     <string name="hide_inbox_suggestions_summary">Також у «Нових підписниках».</string>
     <string name="hide_inbox_banners">Приховати банери</string>
     <string name="hide_inbox_banners_summary">Зокрема запити сповіщень угорі «Вхідних».</string>
-    <string name="hide_inbox_shop">Приховати Shop</string>
     <string name="remove_forward_limit">Прибрати ліміт пересилання</string>
     <string name="remove_forward_limit_summary">Дає змогу поширити допис у більше чатів одночасно.</string>
     <string name="disable_hdr">Вимкнути HDR</string>

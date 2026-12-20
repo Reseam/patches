@@ -140,7 +140,6 @@
     <string name="hide_inbox_suggestions_summary">في «متابعون جدد» أيضًا.</string>
     <string name="hide_inbox_banners">إخفاء اللافتات</string>
     <string name="hide_inbox_banners_summary">يشمل دعوات الإشعارات في أعلى البريد الوارد.</string>
-    <string name="hide_inbox_shop">إخفاء Shop</string>
     <string name="remove_forward_limit">إزالة حد إعادة التوجيه</string>
     <string name="remove_forward_limit_summary">يتيح لك مشاركة منشور مع عدد أكبر من الدردشات دفعة واحدة.</string>
     <string name="disable_hdr">تعطيل HDR</string>

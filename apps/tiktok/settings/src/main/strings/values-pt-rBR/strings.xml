@@ -147,7 +147,6 @@
     <string name="hide_inbox_suggestions_summary">Também em Novos seguidores.</string>
     <string name="hide_inbox_banners">Ocultar banners</string>
     <string name="hide_inbox_banners_summary">Inclui os pedidos de notificação no topo da Caixa de entrada.</string>
-    <string name="hide_inbox_shop">Ocultar Shop</string>
 
     <string name="remove_forward_limit">Remover limite de encaminhamento</string>
     <string name="remove_forward_limit_summary">Permite compartilhar um post com mais conversas de uma vez.</string>

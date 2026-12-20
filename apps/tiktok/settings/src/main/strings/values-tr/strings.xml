@@ -140,7 +140,6 @@
     <string name="hide_inbox_suggestions_summary">Yeni takipçiler\'de de.</string>
     <string name="hide_inbox_banners">Banner\'ları gizle</string>
     <string name="hide_inbox_banners_summary">Gelen Kutusu\'nun üstündeki bildirim istemleri dahil.</string>
-    <string name="hide_inbox_shop">Mağazayı gizle</string>
     <string name="remove_forward_limit">İletme sınırını kaldır</string>
     <string name="remove_forward_limit_summary">Bir gönderiyi aynı anda daha fazla sohbete paylaşmanızı sağlar.</string>
     <string name="disable_hdr">HDR\'yi kapat</string>

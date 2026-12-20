@@ -140,7 +140,6 @@
     <string name="hide_inbox_suggestions_summary">در «دنبال‌کنندگان جدید» هم.</string>
     <string name="hide_inbox_banners">پنهان کردن بنرها</string>
     <string name="hide_inbox_banners_summary">شامل درخواست‌های اعلان در بالای صندوق پیام.</string>
-    <string name="hide_inbox_shop">پنهان کردن فروشگاه</string>
     <string name="remove_forward_limit">حذف محدودیت ارسال</string>
     <string name="remove_forward_limit_summary">به شما امکان می‌دهد پستی را هم‌زمان به گفتگوهای بیشتری بفرستید.</string>
     <string name="disable_hdr">غیرفعال کردن HDR</string>

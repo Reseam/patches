@@ -140,7 +140,6 @@
     <string name="hide_inbox_suggestions_summary">También en Nuevos seguidores.</string>
     <string name="hide_inbox_banners">Ocultar banners</string>
     <string name="hide_inbox_banners_summary">Incluye los avisos de notificaciones de la parte superior de la Bandeja de entrada.</string>
-    <string name="hide_inbox_shop">Ocultar Shop</string>
     <string name="remove_forward_limit">Quitar límite de reenvío</string>
     <string name="remove_forward_limit_summary">Te permite compartir una publicación con más chats a la vez.</string>
     <string name="disable_hdr">Desactivar HDR</string>

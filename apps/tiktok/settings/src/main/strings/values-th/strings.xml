@@ -140,7 +140,6 @@
     <string name="hide_inbox_suggestions_summary">ใช้ในผู้ติดตามใหม่ด้วย</string>
     <string name="hide_inbox_banners">ซ่อนแบนเนอร์</string>
     <string name="hide_inbox_banners_summary">รวมถึงข้อความชวนเปิดการแจ้งเตือนที่ด้านบนของกล่องข้อความ</string>
-    <string name="hide_inbox_shop">ซ่อน Shop</string>
     <string name="remove_forward_limit">นำขีดจำกัดการส่งต่อออก</string>
     <string name="remove_forward_limit_summary">แชร์โพสต์ไปยังแชทได้มากขึ้นในคราวเดียว</string>
     <string name="disable_hdr">ปิด HDR</string>

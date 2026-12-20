@@ -140,7 +140,6 @@
     <string name="hide_inbox_suggestions_summary">Aussi dans Nouveaux followers.</string>
     <string name="hide_inbox_banners">Masquer les bannières</string>
     <string name="hide_inbox_banners_summary">Inclut les invites de notifications en haut de la Boîte de réception.</string>
-    <string name="hide_inbox_shop">Masquer Shop</string>
     <string name="remove_forward_limit">Retirer la limite de transfert</string>
     <string name="remove_forward_limit_summary">Permet de partager une publication dans plus de discussions à la fois.</string>
     <string name="disable_hdr">Désactiver le HDR</string>

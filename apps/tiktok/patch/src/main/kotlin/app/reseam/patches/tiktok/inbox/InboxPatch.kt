@@ -42,7 +42,6 @@ private val SECTIONS: Map<ToggleSetting, List<String>> =
                 "inbox.v2.container.TopBannerWidgetContainerInjector",
                 "notification.view.guidepush.BulletBoardGuideWidgetInjector",
             ),
-        InboxSettings.hideInboxShop to listOf("inbox.shop.ShopEntranceMigrationWidgetInjector"),
     )
 
 val inbox =
