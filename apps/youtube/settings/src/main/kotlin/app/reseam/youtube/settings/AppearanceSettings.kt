@@ -79,6 +79,15 @@ object AppearanceSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
                     Choice("OLD", YouTubeStrings.homeTabsOld),
                 ),
         )
+    val bottomBar by
+        choice(
+            default = "",
+            choices =
+                listOf(
+                    Choice("", YouTubeStrings.bottomBarDefault),
+                    Choice("GLASS", YouTubeStrings.bottomBarGlass),
+                ),
+        )
     val videoCards by
         choice(
             default = "",

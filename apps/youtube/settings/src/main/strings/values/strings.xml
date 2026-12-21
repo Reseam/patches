@@ -157,6 +157,9 @@
     <string name="home_tabs_new">New (at the top)</string>
     <string name="home_tabs_old">Old (at the bottom)</string>
     <string name="tab_podcasts">Podcasts</string>
+    <string name="bottom_bar">Bottom bar</string>
+    <string name="bottom_bar_default">Default</string>
+    <string name="bottom_bar_glass">Glass (floating, icons only)</string>
     <string name="video_cards">Video cards</string>
     <string name="video_cards_default">Default</string>
     <string name="video_cards_new">New (with like, comment and save buttons)</string>

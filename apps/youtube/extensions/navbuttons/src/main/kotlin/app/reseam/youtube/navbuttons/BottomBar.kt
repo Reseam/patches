@@ -14,10 +14,15 @@ import app.reseam.youtube.settings.AppearanceSettings
 
 private const val BUTTONS = 1
 
+private val glass
+    get() = AppearanceSettings.bottomBar.value == "GLASS"
+
 /** Whether YouTube gives this account Subscriptions as a button, not as a tab of Home. */
 @Volatile
 internal var sentWithSubscriptions = true
     private set
+
+@Export fun useGlass(original: Boolean): Boolean = glass || original
 
 /** The bar with its buttons in one format, and Subscriptions among them unless it is a tab. */
 @Export
@@ -32,7 +37,9 @@ fun arrange(bar: ByteArray): ByteArray {
             "OLD" -> sent.withSubscriptions() to ButtonFormat.LABELLED
             else -> sent to if (sent.any { it.format == ButtonFormat.ICON_ONLY }) ButtonFormat.ICON_ONLY else ButtonFormat.LABELLED
         }
-    return Proto.Writer().apply { buttons.forEach { bytes(BUTTONS, it.encodeAs(format)) } }.toByteArray() +
+    // The glass bar draws buttons of its own, out of reach of the hook that hides the regular ones.
+    val shown = buttons.filterNot { glass && it.button?.isHidden == true }
+    return Proto.Writer().apply { shown.forEach { bytes(BUTTONS, it.encodeAs(format)) } }.toByteArray() +
         Proto.replace(bar, mapOf(BUTTONS to null))
 }
 
