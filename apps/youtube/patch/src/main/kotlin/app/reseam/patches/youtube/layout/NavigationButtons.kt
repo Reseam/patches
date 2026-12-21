@@ -24,6 +24,7 @@ import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.patches.youtube.core.YouTubeSettingsPages
 import app.reseam.patches.youtube.core.youTubeSettings
 import app.reseam.patches.youtube.internal.ClientContextEndpoint
+import app.reseam.patches.youtube.internal.bottomBarHook
 import app.reseam.patches.youtube.internal.clientContextHook
 import app.reseam.patches.youtube.internal.hookNavigationTabCreated
 import app.reseam.patches.youtube.internal.navigationBarHook
@@ -62,7 +63,7 @@ private val tabIcons = methods("navigation tab icon") {
 val navigationButtons = patch(YouTubePatchStrings.navigationButtons) {
     description(YouTubePatchStrings.navigationButtonsDescription)
     compatibleWith(YOUTUBE)
-    dependsOn(navigationBarHook, clientContextHook, youTubeSettings)
+    dependsOn(navigationBarHook, bottomBarHook, clientContextHook, youTubeSettings)
     settings(
         youTubeSettings,
         section(

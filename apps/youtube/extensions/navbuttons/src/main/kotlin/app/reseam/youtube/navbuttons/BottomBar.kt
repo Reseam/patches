@@ -19,7 +19,7 @@ private const val BUTTONS = 1
 internal var sentWithSubscriptions = true
     private set
 
-/** The bar with Subscriptions where the chosen tabs have it. */
+/** The bar with its buttons in one format, and Subscriptions among them unless it is a tab. */
 @Export
 fun arrange(bar: ByteArray): ByteArray {
     val sent = Proto.fields(bar).filter { it.number == BUTTONS }.map { BottomBarButton(checkNotNull(it.bytes)) }
@@ -30,7 +30,7 @@ fun arrange(bar: ByteArray): ByteArray {
         when (AppearanceSettings.homeTabs.value) {
             "NEW" -> sent.filterNot { it.button == NavigationButton.SUBSCRIPTIONS } to ButtonFormat.ICON_ONLY
             "OLD" -> sent.withSubscriptions() to ButtonFormat.LABELLED
-            else -> return bar
+            else -> sent to if (sent.any { it.format == ButtonFormat.ICON_ONLY }) ButtonFormat.ICON_ONLY else ButtonFormat.LABELLED
         }
     return Proto.Writer().apply { buttons.forEach { bytes(BUTTONS, it.encodeAs(format)) } }.toByteArray() +
         Proto.replace(bar, mapOf(BUTTONS to null))
