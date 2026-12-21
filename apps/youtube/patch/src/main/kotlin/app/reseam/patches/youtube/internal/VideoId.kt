@@ -58,12 +58,13 @@ val videoIdHook = patch {
     }
 }
 
-// The background path calls the same video-ID getter as the foreground callback, and storing the ID
-// is the last thing it does.
+// The background path calls the same video-ID getter as the foreground callback and stores the ID
+// once the video stage is one of a list it builds.
 val backgroundPlayVideoIdMethod = method("backgroundPlayVideoIdMethod") {
     calls(videoIdGetter)
     flags(AccessFlags.DECLARED_SYNCHRONIZED)
     returns(Type.Void)
     paramCount(1)
-    opcodeSequence(Opcode.MOVE_RESULT_OBJECT, Opcode.IPUT_OBJECT, Opcode.MONITOR_EXIT, Opcode.RETURN_VOID)
+    accesses { type(Type.String) }
+    opcode(Opcode.NEW_ARRAY)
 }

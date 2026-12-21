@@ -42,7 +42,6 @@ private val activeDevicesRequest = method("active devices request") {
 private val activeDevicesSender = method("active devices sender") {
     calls(activeDevicesRequest)
     hasParam(Type.String)
-    returns(LISTENABLE_FUTURE)
 }
 
 private val activeDevicesResponse = activeDevicesSender

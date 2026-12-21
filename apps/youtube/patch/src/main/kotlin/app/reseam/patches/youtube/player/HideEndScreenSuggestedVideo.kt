@@ -4,12 +4,16 @@
 package app.reseam.patches.youtube.player
 
 import app.reseam.patch.Type
+import app.reseam.patch.addMethod
 import app.reseam.patch.after
+import app.reseam.patch.classTarget
 import app.reseam.patch.dex.AccessFlags
 import app.reseam.patch.dex.Opcode
 import app.reseam.patch.dex.opcode
+import app.reseam.patch.dex.parameterTypes
 import app.reseam.patch.method
 import app.reseam.patch.patch
+import app.reseam.patch.point
 import app.reseam.patch.settings.section
 import app.reseam.patches.youtube.YouTubePatchStrings
 import app.reseam.patches.youtube.core.YOUTUBE
@@ -31,7 +35,7 @@ val hideEndScreenSuggestedVideo = patch(YouTubePatchStrings.hideEndScreenSuggest
             returns(Type.Void)
             strings("main_app_autonav")
         }
-        val autoNavClass = app.reseam.patch.classTarget("autoplay class") {
+        val autoNavClass = classTarget("autoplay class") {
             bytecode.findClass(autoNavConstructor.owner)
                 ?: error("The autoplay class is missing")
         }
@@ -52,7 +56,7 @@ val hideEndScreenSuggestedVideo = patch(YouTubePatchStrings.hideEndScreenSuggest
             strings("player_overlay_player_autonav_endscreen")
             opcode(Opcode.CONST_STRING, Opcode.RETURN_OBJECT)
         }
-        val endScreenClass = app.reseam.patch.classTarget("autonav end-screen overlay") {
+        val endScreenClass = classTarget("autonav end-screen overlay") {
             bytecode.findClass(endScreenName.owner)
                 ?: error("The autonav end-screen overlay is missing")
         }
@@ -65,16 +69,31 @@ val hideEndScreenSuggestedVideo = patch(YouTubePatchStrings.hideEndScreenSuggest
         }.after {
             HideEndScreenSuggestedVideo.suggestionSet(thisObject, param(0))
         }
-        // Close tells every listener the overlay was dismissed; Play now passes them a flag instead.
-        val close = method("autonav end-screen close") {
+        val addListener = method("autonav end-screen listener") {
             inClass(endScreenClass)
-            params()
+            paramCount(1)
             returns(Type.Void)
             accesses { type("Ljava/util/Set;") }
-            calls { params(); returns(Type.Void) }
+            custom { name != "<init>" }
         }
-        HideEndScreenSuggestedVideo.close.implement {
-            param(0).cast(endScreenClass.descriptor).call(close)
+        val listeners = addListener.point { field { type("Ljava/util/Set;") } }.field("autonav end-screen listeners")
+        val listener = classTarget("autonav end-screen listener class") {
+            bytecode.findClass(addListener.parameterTypes.single()) ?: error("The autonav end-screen listener is missing")
+        }
+        // The listener's other callback takes a flag and plays the suggestion.
+        val dismissed = method("autonav end-screen dismissed") {
+            inClass(listener)
+            params()
+            returns(Type.Void)
+        }
+        val listenersAccessor = endScreenClass.addMethod("patch_listeners", "()Ljava/util/Set;", AccessFlags.PUBLIC or AccessFlags.FINAL) {
+            returnValue(thisObject.field(listeners))
+        }
+        HideEndScreenSuggestedVideo.listeners.implement {
+            returnValue(param(0).cast(endScreenClass.descriptor).call(listenersAccessor))
+        }
+        HideEndScreenSuggestedVideo.dismiss.implement {
+            param(0).cast(listener.descriptor).call(dismissed)
             returnVoid()
         }
     }

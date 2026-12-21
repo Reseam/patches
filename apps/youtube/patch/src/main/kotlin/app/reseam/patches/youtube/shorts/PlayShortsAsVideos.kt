@@ -5,7 +5,7 @@ package app.reseam.patches.youtube.shorts
 
 import app.reseam.patch.Type
 import app.reseam.patch.before
-import app.reseam.patch.klass
+import app.reseam.patch.classTarget
 import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.point
@@ -47,12 +47,17 @@ private val openShort = method("openShort") {
     returns(Type.Void)
 }
 
-private val playbackStartDescriptor = klass("playbackStartDescriptor") {
-    strings("PlaybackStartDescriptor:\n  VideoId:%s\n  PlaylistId:%s\n  Index:%d\n  VideoIds:%s")
+private val descriptorDescription = method("playbackStartDescriptorDescription") {
+    name("toString")
+    stringsStartingWith("PlaybackStartDescriptor:\n  VideoId:%s\n  PlaylistId:%s\n  Index:%d\n  VideoIds:%s")
+}
+
+private val playbackStartDescriptor = classTarget("playbackStartDescriptor") {
+    bytecode.findClass(descriptorDescription.owner) ?: error("The playback start descriptor class is missing")
 }
 
 // The description lists the video id first, so its getter is the first text the description reads.
-private val descriptorVideoId = playbackStartDescriptor.method("toString")
+private val descriptorVideoId = descriptorDescription
     .point("descriptorVideoId") {
         invokeVirtual { owner(playbackStartDescriptor.descriptor); returns(Type.String); paramCount(0) }
     }

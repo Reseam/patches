@@ -129,7 +129,7 @@ val navigationButtons = patch(YouTubePatchStrings.navigationButtons) {
         overrideBooleanFeature(ANIMATED_NAVIGATION_TABS, NavigationButtons.useAnimatedNavigationButtons)
         // YouTube turns these on only along with the main flag; the status bar scrim reads them and crashes
         // when one is on without it.
-        overrideBooleanFeature(TRANSLUCENT_STATUS_BAR, NavigationButtons.useTranslucentNavigationStatusBar)
+        overrideOptionalBooleanFeature(TRANSLUCENT_STATUS_BAR, NavigationButtons.useTranslucentNavigationStatusBar)
         overrideBooleanFeature(STATUS_BAR_FOLLOWS_HEADER, NavigationButtons.useTranslucentNavigationStatusBar)
         overrideOptionalBooleanFeature(STATUS_BAR_FOLLOWS_PLAYER, NavigationButtons.useTranslucentNavigationStatusBar)
         overrideBooleanFeature(TRANSLUCENT_NAVIGATION_BUTTONS, NavigationButtons.useTranslucentNavigationButtons)

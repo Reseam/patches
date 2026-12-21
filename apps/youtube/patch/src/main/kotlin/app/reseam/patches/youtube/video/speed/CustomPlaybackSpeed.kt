@@ -86,17 +86,6 @@ private val tapAndHoldSpeedLiteral = tapAndHoldSpeed.point("tap and hold speed l
     literal((2.0f.toRawBits()).toLong())
 }.captureAs("tapSpeed", Type.Float)
 
-// The quality menu can already have inserted its listener immediately before this call. Anchor
-// the stable framework call itself so both filters can share the binder without re-matching the
-// now-edited four-instruction sequence.
-private val playbackSpeedRecyclerViewAttached = lithoRecyclerViewBinder.point("playback speed recycler view attached") {
-    invokeVirtual {
-        owner("android.support.v7.widget.RecyclerView")
-        paramCount(1)
-        returns(Type.Void)
-    }
-}
-
 val customPlaybackSpeed = patch(YouTubePatchStrings.customPlaybackSpeed) {
     description(YouTubePatchStrings.customPlaybackSpeedDescription)
     compatibleWith(YOUTUBE)
@@ -167,7 +156,7 @@ val customPlaybackSpeed = patch(YouTubePatchStrings.customPlaybackSpeed) {
         }
         hookLithoText(CustomPlaybackSpeed.onLithoTextLoaded)
 
-        playbackSpeedRecyclerViewAttached.before {
+        lithoRecyclerViewBinder.before {
             CustomPlaybackSpeed.onFlyoutMenuCreate(param(1))
         }
         registerLithoFilter(PlaybackSpeedMenuFilter)

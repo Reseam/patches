@@ -6,22 +6,21 @@ package app.reseam.patches.youtube.layout
 
 import app.reseam.patch.Type
 import app.reseam.patch.after
-import app.reseam.patch.dex.AccessFlags
 import app.reseam.patch.dex.literal
-import app.reseam.patch.klass
 import app.reseam.patch.method
+import app.reseam.patch.methodTarget
 import app.reseam.patch.methods
 import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patch.points
 import app.reseam.patch.settings.section
 import app.reseam.patches.youtube.YouTubePatchStrings
-import app.reseam.patches.youtube.core.MAIN_ACTIVITY
 import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.patches.youtube.core.YouTubeSettingsPages
 import app.reseam.patches.youtube.core.youTubeSettings
 import app.reseam.patches.youtubecommon.lithoColorHook
 import app.reseam.patches.youtubecommon.registerLithoColorHook
+import app.reseam.patches.youtubecommon.registerLithoGradientHook
 import app.reseam.youtube.settings.AppearanceSettings
 import app.reseam.youtube.settings.YouTubeStrings
 import app.reseam.youtube.theme.bindings.ThemePatch
@@ -30,6 +29,7 @@ private const val DARK_DEFAULT = "#FF000000"
 private const val LIGHT_DEFAULT = "#FFFFFFFF"
 private const val SPLASH_COLOR = "reseam_splash_background_color"
 private const val NAVIGATION_BAR_COLOR = "reseam_navigation_bar_color"
+private val LAUNCH_SCREENS = listOf("quantum_launchscreen_youtube", "quantum_launchscreen_youtube_2024_q4")
 
 val theme = patch(YouTubePatchStrings.theme) {
     description(YouTubePatchStrings.themeDescription)
@@ -84,7 +84,7 @@ val theme = patch(YouTubePatchStrings.theme) {
 
         // Both launchscreen configurations are file-backed even though the release APK has no
         // res/drawable path with the resource name.
-        resources.paths("drawable", "quantum_launchscreen_youtube").forEach { path ->
+        LAUNCH_SCREENS.filter { resources.exists("drawable", it) }.flatMap { resources.paths("drawable", it) }.forEach { path ->
             files.editXml(path) {
                 root.children
                     .asSequence()
@@ -105,6 +105,7 @@ val theme = patch(YouTubePatchStrings.theme) {
         }
 
         registerLithoColorHook(ThemePatch.getValue)
+        registerLithoGradientHook(ThemePatch.getGradient)
         useGradientLoadingScreen
             .point {
                 literal(GRADIENT_LOADING_SCREEN)
@@ -184,13 +185,15 @@ private val useGradientLoadingScreen = method("useGradientLoadingScreen") {
     literals(GRADIENT_LOADING_SCREEN)
 }
 
-private val splashScreenStyle = method("splashScreenStyle") {
-    inClass(klass(MAIN_ACTIVITY))
-    name("onCreate")
-    flags(AccessFlags.PROTECTED or AccessFlags.FINAL)
-    params("android.os.Bundle")
-    returns(Type.Void)
+// The splash setup reads its style where it configures the Lottie animation.
+private val splashSetups = SPLASH_STYLE_RESOURCES.map { style ->
+    methods("splashSetup $style") {
+        literals(style)
+        calls { owner("com.airbnb.lottie.LottieAnimationView") }
+    }
 }
+
+private val splashScreenStyle = methodTarget("splashScreenStyle") { splashSetups.flatMap { it.all }.single().method }
 
 // The flag holding the app's copy of the Dark theme switch.
 private const val DARK_THEME_COPY = 269735L

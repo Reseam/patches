@@ -99,10 +99,12 @@ val hideShortsComponents = patch(YouTubePatchStrings.hideShortsComponents) {
     execute {
         registerLithoFilter(ShortsFilter)
 
-        resources.editXml("xml", "main_shortcuts") {
-            val item = findByAttribute("android:shortcutId", "shorts-shortcut").singleOrNull()
-                ?: error("the Shorts launcher shortcut is missing")
-            if (options[hideShortsAppShortcut]) item.remove()
+        resources.names("xml").filter { it.endsWith("main_shortcuts") }.forEach { shortcuts ->
+            resources.editXml("xml", shortcuts) {
+                val item = root.children.singleOrNull { it["android:shortcutId"]?.startsWith("shorts-shortcut") == true }
+                    ?: error("the Shorts launcher shortcut is missing from $shortcuts")
+                if (options[hideShortsAppShortcut]) item.remove()
+            }
         }
 
         resources.editXml("layout", "appwidget_two_rows") {

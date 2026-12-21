@@ -14,22 +14,21 @@ import app.reseam.youtube.hidelayout.bindings.LayoutViews
 import app.reseam.youtube.settings.FeedSettings
 
 internal fun PatchRuntime.hideFeedCards() {
-    val crowdfundingBox = requireNotNull(resources.id("layout", "donation_companion")) {
-        "layout/donation_companion is missing"
-    }.toLong()
-    val crowdfunding = method("crowdfundingBox") {
-        flags(AccessFlags.PUBLIC or AccessFlags.CONSTRUCTOR)
-        literals(crowdfundingBox)
-    }
-    gate(FeedSettings.hideCrowdfundingBox) {
-        crowdfunding.points("crowdfundingView") {
-            invokeVirtual { name("inflate"); returns(Type.View) }
-        }.single()
-            .next { resultOf(Type.View) }
-            .captureAs("view", Type.View)
-            .after {
-                LayoutViews.hideCrowdfundingBox(capture("view"))
-            }
+    resources.id("layout", "donation_companion")?.let { crowdfundingBox ->
+        val crowdfunding = method("crowdfundingBox") {
+            flags(AccessFlags.PUBLIC or AccessFlags.CONSTRUCTOR)
+            literals(crowdfundingBox.toLong())
+        }
+        gate(FeedSettings.hideCrowdfundingBox) {
+            crowdfunding.points("crowdfundingView") {
+                invokeVirtual { name("inflate"); returns(Type.View) }
+            }.single()
+                .next { resultOf(Type.View) }
+                .captureAs("view", Type.View)
+                .after {
+                    LayoutViews.hideCrowdfundingBox(capture("view"))
+                }
+        }
     }
 
     val albumCard = requireNotNull(resources.id("layout", "album_card")) {

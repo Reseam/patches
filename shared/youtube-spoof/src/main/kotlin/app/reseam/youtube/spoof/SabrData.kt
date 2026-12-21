@@ -8,11 +8,14 @@ import app.reseam.youtube.core.Proto
 import app.reseam.youtube.web.WebPlayer
 import java.io.IOException
 
+internal const val REQUEST_CONFIG = 2
+internal const val USTREAMER_CONFIG = 4
+
 internal data class SabrData(
     val videoId: String,
     val client: ClientType,
     val streams: ByteArray,
-    val nativeCommonConfig: Any,
+    val ustreamerConfig: ByteArray,
     val uri: Uri,
     val attestation: WebPlayer.Attestation,
 )
@@ -24,12 +27,11 @@ internal fun resolveSabrData(
     web: WebPlayer.Session,
     attestation: WebPlayer.Attestation,
 ): SabrData {
-    // StreamingData.serverAbrStreamingUrl (15); common.requestConfig (2).ustreamerConfig (4).
+    // StreamingData.serverAbrStreamingUrl (15).
     val streamingData =
         checkNotNull(response.streamingData) { "Playable responses have streaming data" }
     val encodedUrl = Proto.bytes(streamingData, 15)
-    val common = response.mediaCommonConfig
-    val ustreamer = common?.let { Proto.bytes(it, 2) }?.let { Proto.bytes(it, 4) }
+    val ustreamer = response.mediaCommonConfig?.let { Proto.bytes(it, REQUEST_CONFIG) }?.let { Proto.bytes(it, USTREAMER_CONFIG) }
     if (encodedUrl == null || ustreamer == null || ustreamer.isEmpty()) {
         throw IOException("$client response has no complete SABR configuration")
     }
@@ -59,7 +61,7 @@ internal fun resolveSabrData(
         videoId,
         client,
         streams,
-        parseCommonConfig(checkNotNull(common)),
+        ustreamer,
         uri,
         attestation,
     )

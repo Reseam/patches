@@ -7,6 +7,7 @@ import app.reseam.patch.Type
 import app.reseam.patch.before
 import app.reseam.patch.classTarget
 import app.reseam.patch.method
+import app.reseam.patch.methods
 import app.reseam.patch.patch
 import app.reseam.patch.settings.section
 import app.reseam.patches.youtube.YouTubePatchStrings
@@ -22,15 +23,14 @@ import app.reseam.youtube.downloads.bindings.PostImagesFilter
 import app.reseam.youtube.settings.DownloadSettings
 import app.reseam.youtube.settings.YouTubeStrings
 
-// YouTube's save-image command fetches the image and adds it to the gallery.
-private val saveImageFetch = method("save image fetch") {
-    strings("SaveImageToDeviceCommandResolver.java")
-    returns("android.graphics.Bitmap")
-}
+// The command resolver, and any lambda it posts, names the resolver's source file when it logs.
+private val saveImageLogs = methods("save image logs") { strings("SaveImageToDeviceCommandResolver.java") }
 
 private val saveImageCommand = method("save image command") {
     inClass(classTarget("save image resolver") {
-        requireNotNull(bytecode.findClass(saveImageFetch.owner)) { "The save image resolver class is missing" }
+        saveImageLogs.all.map { it.owner }.distinct().mapNotNull(bytecode::findClass)
+            .singleOrNull { resolver -> resolver.methods.any { it.parameterTypes == listOf(commandClass.descriptor, Type.Map) } }
+            ?: error("The save image resolver class is missing")
     })
     params(commandClass.descriptor, Type.Map)
     returns(Type.Void)

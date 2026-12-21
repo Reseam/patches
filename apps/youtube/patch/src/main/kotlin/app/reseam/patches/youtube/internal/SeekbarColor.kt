@@ -22,6 +22,7 @@ import app.reseam.patch.replace
 import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.patches.youtubecommon.lithoColorHook
 import app.reseam.patches.youtubecommon.registerLithoColorHook
+import app.reseam.patches.youtubecommon.registerLithoGradientHook
 import app.reseam.youtube.theme.bindings.SeekbarColor
 
 private const val LOTTIE = "com.airbnb.lottie.LottieAnimationView"
@@ -34,6 +35,7 @@ val seekbarColor = patch {
 
     execute {
         registerLithoColorHook(SeekbarColor.getLithoColor)
+        registerLithoGradientHook(SeekbarColor.getLithoLinearGradient)
 
         val inlinePlayed = resources.id("color", "inline_time_bar_played_not_highlighted_color")
             ?.toLong() ?: error("color/inline_time_bar_played_not_highlighted_color is missing")
@@ -108,15 +110,6 @@ val seekbarColor = patch {
             .previous { opcode(Opcode.MOVE_RESULT) }
             .captureAs("progress", Type.Boolean)
             .after { capture("progress").assign(SeekbarColor.showWatchHistoryProgressDrawable(capture("progress"))) }
-
-        val lithoGradient = method("lithoLinearGradient") {
-            flags(AccessFlags.STATIC)
-            returns("android.graphics.LinearGradient")
-            params(Type.Float, Type.Float, Type.Float, Type.Float, "[I", "[F")
-        }
-        lithoGradient.before {
-            param(4).assign(SeekbarColor.getLithoLinearGradient(param(4), param(5)))
-        }
 
         val playerGradient = method("playerLinearGradient") {
             flags(AccessFlags.PUBLIC or AccessFlags.STATIC)

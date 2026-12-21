@@ -43,6 +43,16 @@ fun getValue(originalValue: Int): Int =
     ThemeColor.entries.firstOrNull { originalValue in it.originals }?.resolve(originalValue)
         ?: originalValue
 
+private const val ALPHA = 0xFF000000.toInt()
+
+// Feed cards draw the row under the title as a surface that fades out. Each stop keeps its opacity.
+@Export
+fun getGradient(colors: IntArray, positions: FloatArray?): IntArray {
+    if (colors.none { it and ALPHA == ALPHA }) return colors
+    val theme = ThemeColor.entries.firstOrNull { theme -> colors.all { it or ALPHA in theme.originals } } ?: return colors
+    return IntArray(colors.size) { theme.resolve(colors[it]) and ALPHA.inv() or (colors[it] and ALPHA) }
+}
+
 @Export
 fun gradientLoadingScreenEnabled(): Boolean = AppearanceSettings.gradientLoadingScreen.value
 

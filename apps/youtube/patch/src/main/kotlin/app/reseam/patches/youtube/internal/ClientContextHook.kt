@@ -81,8 +81,13 @@ val clientContextHook = patch {
                     params()
                     returns(Type.Void)
                 }
+                // A reel endpoint has a body builder of the same shape, so only its base class is searched.
+                val requestBase = classTarget("$endpoint request base class") {
+                    bytecode.findClass(source.owner)?.superclass?.let(bytecode::findClass)
+                        ?: error("The ${source.owner} request base class is missing")
+                }
                 val contextBuilder = method("$endpoint client-context builder") {
-                    inClass(endpointClass, inherited = true)
+                    inClass(requestBase, inherited = true)
                     params()
                     returns(builderField.owner)
                 }

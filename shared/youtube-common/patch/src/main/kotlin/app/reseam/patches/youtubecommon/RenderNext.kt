@@ -10,6 +10,7 @@ import app.reseam.patch.alwaysReturn
 import app.reseam.patch.dex.Opcode
 import app.reseam.patch.method
 import app.reseam.patch.methods
+import app.reseam.patch.point
 import app.reseam.patch.points
 
 /**
@@ -38,12 +39,37 @@ internal fun PatchRuntime.keepElementsOnLitho() {
             read.captureAs("renderNextConfig", Type.Boolean).after { capture("renderNextConfig").assign(bool(false)) }
         }
 
+    keepHomeOffElementsPage()
+
+    if (renderNextTemplateListReaders.all.isEmpty()) return
     renderNextTemplateListReaders
         .points { literal(RENDER_NEXT_TEMPLATE_LIST_FLAG); then(within = 4) { resultOf(Type.String) } }.all
         .also { check(it.isNotEmpty()) { "No reads of the RenderNext template list" } }
         .forEach { read ->
             read.captureAs("renderNextTemplates", Type.String).after { capture("renderNextTemplates").assign(string("")) }
         }
+}
+
+/**
+ * A server flag can open Home in a fragment that hands the whole page to RenderNext
+ * without reading either mark. With the flag read as off, Home opens in the browse fragment.
+ */
+private fun PatchRuntime.keepHomeOffElementsPage() {
+    if (elementsPageHost.all.isEmpty()) return
+    browsePaneFactory
+        .point("elementsPageFlag") { invokeInterface { params(Type.Int); returns(Type.Boolean) } }
+        .next { resultOf(Type.Boolean) }
+        .captureAs("elementsPage", Type.Boolean)
+        .after { capture("elementsPage").assign(bool(false)) }
+}
+
+private val elementsPageHost = methods("elementsPageHost") {
+    strings("ElementsPageHost.kt", "createElementsView")
+}
+
+private val browsePaneFactory = method("browsePaneFactory") {
+    strings("top_level_browse_pane", "detail_pane", "selection_panel_selection_changed")
+    paramCount(4)
 }
 
 // Comma separated templates to rebuild with RenderNext, each "template" or "parentTemplate:template".

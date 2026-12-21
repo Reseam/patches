@@ -46,10 +46,17 @@ private val primePackages = method("primePackages") {
     returns(Type.Boolean)
 }
 
-private val gnpPackageName = method("gnpRegistration") { strings("Exception reading GServices key.") }
-    .points("notificationPackageName") {
-        invokeVirtual { owner(Type.Context); name("getPackageName"); params(); returns(Type.String) }
-    }.single()
+// Notification registration creates the app's delivery address as this config asks.
+private val deliveryAddressConfig = method("deliveryAddressConfig") {
+    strings("DeliveryAddressCreationConfig(withRegistrationId=")
+}
+
+private val gnpPackageName = method("gnpRegistration") {
+    accesses { owner(deliveryAddressConfig.owner) }
+    calls { owner(Type.Context); name("getPackageName"); params(); returns(Type.String) }
+}.points("notificationPackageName") {
+    invokeVirtual { owner(Type.Context); name("getPackageName"); params(); returns(Type.String) }
+}.single()
     .next { resultOf(Type.String) }
     .captureAs("packageName", Type.String)
 

@@ -50,6 +50,13 @@ fun PatchRuntime.addLauncherAliases(
 
         // Remove MAIN from the original entry so Android exposes one launcher entry.
         original.children.firstOrNull { it.isLauncherFilter() }?.remove()
+
+        // The app's own alternate icons are launcher aliases it enables at runtime, which would add a second entry.
+        findByAttribute("android:targetActivity", activity)
+            .filter { alias -> alias.tag == "activity-alias" && aliases.none { it.name == alias["android:name"] } }
+            .flatMap { it.children }
+            .filter { it.isLauncherFilter() }
+            .forEach { it.remove() }
     }
 }
 

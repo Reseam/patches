@@ -30,7 +30,6 @@ val customBranding = customBrandingFor(
     Launcher(
         activity = MAIN_ACTIVITY,
         entry = "com.google.android.youtube.app.honeycomb.Shell\$HomeActivity",
-        originalIcon = "@mipmap/ringo2_ic_launcher",
     ),
     mainActivityOnCreate,
 ) {

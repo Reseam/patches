@@ -15,14 +15,22 @@ import app.reseam.patch.point
 private const val PAINT = "android.graphics.Paint"
 
 private val colorHooks = RunList<ExtMethod>()
+private val gradientHooks = RunList<ExtMethod>()
 
 /** Lets theme patches share the one Paint.setColor seam used by Litho components. */
 fun registerLithoColorHook(hook: ExtMethod) {
     colorHooks.add(hook)
 }
 
+/** The same for the gradients Litho paints. The hook is `(int[] colors, float[] positions) -> int[]`. */
+fun registerLithoGradientHook(hook: ExtMethod) {
+    gradientHooks.add(hook)
+}
+
 val lithoColorHook = patch {
     afterDependents {
+        gradientHooks.values.forEach { hook -> lithoLinearGradient.before { param(4).assign(call(hook, param(4), param(5))) } }
+
         val hooks = colorHooks.values
         if (hooks.isEmpty()) return@afterDependents
 
@@ -40,6 +48,12 @@ val lithoColorHook = patch {
                 capture("color").assign(hooks.fold(capture("color")) { color, hook -> call(hook, color) })
             }
     }
+}
+
+private val lithoLinearGradient = method("lithoLinearGradient") {
+    flags(AccessFlags.STATIC)
+    returns("android.graphics.LinearGradient")
+    params(Type.Float, Type.Float, Type.Float, Type.Float, "[I", "[F")
 }
 
 private val lithoOnBoundsChange = method("lithoOnBoundsChange") {

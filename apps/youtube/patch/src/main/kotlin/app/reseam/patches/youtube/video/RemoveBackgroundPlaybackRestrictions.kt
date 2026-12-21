@@ -9,6 +9,8 @@ import app.reseam.patch.after
 import app.reseam.patch.dex.AccessFlags
 import app.reseam.patch.dex.Opcode
 import app.reseam.patch.method
+import app.reseam.patch.methodTarget
+import app.reseam.patch.methods
 import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patch.settings.gate
@@ -26,6 +28,7 @@ import app.reseam.youtube.settings.YouTubeStrings
 
 private val backgroundPlaybackManagerShorts = method("Shorts background playback policy") {
     literals(151635310L)
+    paramCount(1)
     returns(Type.Boolean)
     opcode(Opcode.IGET_BOOLEAN)
 }
@@ -58,17 +61,19 @@ val removeBackgroundPlaybackRestrictions = patch(YouTubePatchStrings.removeBackg
     execute {
         val categoryId = resources.id("string", "pref_background_and_offline_category")?.toLong()
             ?: error("string/pref_background_and_offline_category is missing")
-        val settingsMethod = method("background playback settings category") {
-            flags(AccessFlags.PUBLIC or AccessFlags.FINAL)
-            returns(Type.String)
-            params()
-            literals(categoryId)
-        }
+        val categoryTitles = methods("background playback settings category") { literals(categoryId) }
         // The category is titled from two checks, downloads and then background play; only the
         // second decides whether the Downloads page offers the background play setting.
-        val settingsBoolean = settingsMethod.point("downloads setting boolean") {
-            invokeVirtual { returns(Type.Boolean) }
-        }.next { invokeVirtual { returns(Type.Boolean) } }.callee("background setting boolean method")
+        val settingsBoolean = methodTarget("background setting boolean method") {
+            categoryTitles.all.flatMap { title ->
+                methods("background setting check in ${title.descriptor}") {
+                    calledBy(title)
+                    params()
+                    returns(Type.Boolean)
+                    calls { params(Type.List, "java.lang.Class"); returns(Type.Boolean) }
+                }.all
+            }.map { it.method }.distinct().single()
+        }
 
         gate(VideoSettings.removeBackgroundPlaybackRestrictions) {
             playableInBackground.after { result.assign(BackgroundPlayback.isAllowed()) }
@@ -81,7 +86,7 @@ val removeBackgroundPlaybackRestrictions = patch(YouTubePatchStrings.removeBackg
             settingsBoolean.alwaysReturn(true)
         }
         // ReVanced also forces feature 45698813 off here, for background playback of some video
-        // types. On 21.37.42 that flag selects the player-type enum the control overlay is built
+        // types. Up to 21.40 that flag selects the player-type enum the control overlay is built
         // from, so forcing it off leaves the player with no controls and no seekbar at all.
         booleanFeatureReads(45415425L).forEach { site ->
             gate(VideoSettings.removeBackgroundPlaybackRestrictions) {

@@ -12,7 +12,10 @@ import app.reseam.runtime.Export
 import app.reseam.youtube.core.Proto
 import app.reseam.youtube.core.debug
 import app.reseam.youtube.web.WebPlayer
+import java.io.ByteArrayOutputStream
 import java.nio.ByteBuffer
+import java.util.zip.GZIPInputStream
+import java.util.zip.GZIPOutputStream
 import org.json.JSONObject
 
 // Native protobuf, transport and token-manager owners are associated by weak identity.
@@ -37,7 +40,7 @@ fun prepare(streams: Any?, config: Any?, transport: Any?, tokens: Any?): Any? {
         return config
     }
     try {
-        val replacement = replaceConfig(config, data.nativeCommonConfig)
+        val replacement = replaceConfig(config, parseCommonConfig(withUstreamerConfig(commonConfig(config), data.ustreamerConfig)))
         val session = SabrSession(data)
         transports.put(transport, session)
         sabrTokens.put(tokens, session)
@@ -83,8 +86,10 @@ fun request(transport: Any?, callback: Any?, original: ByteArray?): ByteArray? {
     val session = transports[transport]
     if (session == null || original == null) return original
     try {
+        val gzipped = original.isGzip()
+        val request = if (gzipped) original.gunzip() else original
         // VideoPlaybackAbrRequest.streamerContext (19): clientInfo (1), poToken (2).
-        val context = Proto.bytes(original, 19) ?: return original
+        val context = Proto.bytes(request, 19) ?: return original
         val attestation = session.attestation
         if (attestation.expiresAt - SystemClock.elapsedRealtime() < REFRESH_MARGIN_MILLISECONDS) {
             session.refresh(attestation.sessionId)
@@ -97,12 +102,12 @@ fun request(transport: Any?, callback: Any?, original: ByteArray?): ByteArray? {
                     2 to decodeToken(attestation),
                 ),
             )
-        val body = Proto.replace(original, mapOf(19 to session.contexts.append(rewritten)))
+        val body = Proto.replace(request, mapOf(19 to session.contexts.append(rewritten)))
         responses.put(
             callback,
             SabrResponse { type, message -> session.control(type, message, attestation.sessionId) },
         )
-        return body
+        return if (gzipped) body.gzip() else body
     } catch (exception: Exception) {
         Logger.error(exception) { "Could not adapt SABR request" }
         return original
@@ -127,6 +132,13 @@ fun completed(callback: Any?) {
     responses.remove(callback)
 }
 
+// No protobuf message starts with these: 0x1f would be a field of the unused wire type 7.
+private fun ByteArray.isGzip() = size >= 2 && this[0] == 0x1f.toByte() && this[1] == 0x8b.toByte()
+
+private fun ByteArray.gunzip(): ByteArray = GZIPInputStream(inputStream()).use { it.readBytes() }
+
+private fun ByteArray.gzip(): ByteArray = ByteArrayOutputStream().also { out -> GZIPOutputStream(out).use { it.write(this) } }.toByteArray()
+
 private fun decodeToken(attestation: WebPlayer.Attestation): ByteArray =
     Base64.decode(attestation.poToken, Base64.URL_SAFE)
 
@@ -138,6 +150,14 @@ private fun clientInfo(type: ClientType, client: JSONObject): ByteArray =
         .string(21, client.optString("hl", "en"))
         .string(22, client.optString("gl", "US"))
         .toByteArray()
+
+// Only the stream session is the client's. Without the player's own settings a fresh install never starts a video.
+private fun withUstreamerConfig(common: ByteArray, ustreamer: ByteArray): ByteArray {
+    val request = Proto.bytes(common, REQUEST_CONFIG) ?: ByteArray(0)
+    return Proto.replace(common, mapOf(REQUEST_CONFIG to Proto.replace(request, mapOf(USTREAMER_CONFIG to ustreamer))))
+}
+
+@Export external fun commonConfig(config: Any?): ByteArray
 
 // The SABR patch supplies the app's retained configuration and protobuf types.
 @Export external fun replaceConfig(original: Any?, common: Any?): Any

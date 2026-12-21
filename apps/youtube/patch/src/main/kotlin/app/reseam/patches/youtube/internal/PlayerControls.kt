@@ -31,6 +31,8 @@ private val CONSTRAINT_LAYOUTS = listOf(
     "android.support.constraint.ConstraintLayout",
 )
 
+private const val BOTTOM_CONTROLS_STUB = "video_exploder_bottom_ui_container_stub"
+
 // Inflates youtube_video_exploder_controls_bottom_ui_container in place of youtube_controls_bottom_ui_container.
 private const val BOLD_BOTTOM_CONTROLS = 45643739L
 private const val BUTTON_STROKE = 45713296L
@@ -114,7 +116,7 @@ val playerControls = patch {
         // from this YouTube APK rather than from a copied resource table.
         val heatseeker = resources.id("heatseeker_viewstub")
         val fullscreen = resources.id("fullscreen_button")
-        val bottomControlsInflate = bottomControlsInflate(resources.id("bottom_ui_container_stub"))
+        val bottomControlsInflate = bottomControlsInflate(resources.id(BOTTOM_CONTROLS_STUB))
         val overlayInflate = method("player controls overlay inflate") {
             flags(AccessFlags.PUBLIC or AccessFlags.FINAL)
             hasParam(Type.View)
@@ -157,7 +159,7 @@ val playerControls = patch {
         val initializers = bottomInitializers.values
         val layouts = bottomLayouts.values.sortedBy { it.position }
         if (initializers.isNotEmpty()) {
-            bottomControlsInflate(resources.id("bottom_ui_container_stub"))
+            bottomControlsInflate(resources.id(BOTTOM_CONTROLS_STUB))
                 .point("bottom controls inflate result") {
                     invoke { params(); returns(Type.View) }
                 }
