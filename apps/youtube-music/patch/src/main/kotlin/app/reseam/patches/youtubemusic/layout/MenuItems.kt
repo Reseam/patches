@@ -43,10 +43,10 @@ val hideMenuItems = patch(YouTubeMusicPatchStrings.hideMenuItems) {
 
     execute {
         registerLithoFilter(MenuTilesFilter)
-        val icon = bindMenuRow.reserveLocal("menuIcon", Type.Object)
-        bindMenuRow.point("rowIcon") { invokeStatic { owner(menuIcon.descriptor); params(Type.Int) } }
+        val icon = bindMenuIcon.reserveLocal("menuIcon", Type.Object)
+        bindMenuIcon.point("rowIcon") { invokeStatic { owner(menuIcon.descriptor); params(Type.Int) } }
             .next { resultOf() }.captureAs("icon").after { local(icon).assign(capture("icon")) }
-        bindMenuRow.after {
+        bindMenuIcon.after {
             whenNotNull(local(icon)) {
                 MenuItems.bind(thisObject.call(menuRowView), local(icon).cast("java.lang.Enum"))
             }
@@ -61,16 +61,23 @@ private val menuIcon = klass("menuIcon") {
 }
 
 // Binds one menu row. Toggle rows read their state from these context keys.
-internal val bindMenuRow = method("bindMenuRow") {
+private val bindMenuRow = method("bindMenuRow") {
     strings("toggleMenuItemMutations", "sharedToggleMenuItemMutations")
     params()
     returns(Type.Void)
 }
 
+internal val menuRow = classTarget("menuRow") { bytecode.findClass(bindMenuRow.owner) ?: error("The menu row class is missing") }
+
+private val bindMenuIcon = method("bindMenuIcon") {
+    inClass(menuRow)
+    calls { owner(menuIcon.descriptor); params(Type.Int) }
+}
+
 // The container the menu lists; the private getter returns the row inside it.
 private val menuRowView = method("menuRowView") {
     flags(AccessFlags.PUBLIC)
-    inClass(classTarget("menuRow") { bytecode.findClass(bindMenuRow.owner) ?: error("The menu row class is missing") })
+    inClass(menuRow)
     params()
     returns(Type.View)
 }

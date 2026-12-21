@@ -25,7 +25,6 @@ val customBranding = customBrandingFor(
     Launcher(
         activity = MUSIC_ACTIVITY,
         entry = MUSIC_ACTIVITY,
-        originalIcon = "@mipmap/ic_launcher_release",
         // The activity also handles every music.youtube.com link; only the launcher filter moves.
         movesFilter = XmlElement::isLauncherFilter,
     ),

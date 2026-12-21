@@ -22,7 +22,7 @@ import app.reseam.patches.youtubemusic.core.YOUTUBE_MUSIC
 import app.reseam.patches.youtubemusic.core.YouTubeMusicSettingsPages
 import app.reseam.patches.youtubemusic.core.musicActivityOnCreate
 import app.reseam.patches.youtubemusic.core.youTubeMusicSettings
-import app.reseam.patches.youtubemusic.layout.bindMenuRow
+import app.reseam.patches.youtubemusic.layout.menuRow
 import app.reseam.patches.youtubesavetodevice.saveNewDownloads
 import app.reseam.patches.youtubesavetodevice.useOneTransferExecutor
 import app.reseam.savetodevice.settings.SaveToDeviceSettings
@@ -128,7 +128,7 @@ internal val menuItems = method("menu items") {
 }
 
 private val menuRowClick = method("menu row click") {
-    inClass(classTarget("menu row") { bytecode.findClass(bindMenuRow.owner) ?: error("The menu row class is missing") })
+    inClass(menuRow)
     name("onClick")
     params(Type.View)
 }
