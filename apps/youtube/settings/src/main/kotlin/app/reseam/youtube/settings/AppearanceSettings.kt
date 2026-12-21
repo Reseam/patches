@@ -79,6 +79,16 @@ object AppearanceSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
                     Choice("OLD", YouTubeStrings.homeTabsOld),
                 ),
         )
+    val videoCards by
+        choice(
+            default = "",
+            choices =
+                listOf(
+                    Choice("", YouTubeStrings.videoCardsDefault),
+                    Choice("NEW", YouTubeStrings.videoCardsNew),
+                    Choice("OLD", YouTubeStrings.videoCardsOld),
+                ),
+        )
     val changeFormFactor by
         choice(
             default = "",

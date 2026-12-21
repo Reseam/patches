@@ -14,7 +14,8 @@ fun arrange(tabs: Collection<Any>): Collection<Any> =
     when (AppearanceSettings.homeTabs.value) {
         "NEW" -> withFeedTabs(tabs)
         "OLD" -> withoutFeedTabs(tabs)
-        else -> tabs
+        // YouTube sends the old cards without tabs, which would leave no way to Subscriptions.
+        else -> if (AppearanceSettings.videoCards.value == "OLD" && !sentWithSubscriptions) withFeedTabs(tabs) else tabs
     }
 
 private fun withFeedTabs(tabs: Collection<Any>): Collection<Any> {

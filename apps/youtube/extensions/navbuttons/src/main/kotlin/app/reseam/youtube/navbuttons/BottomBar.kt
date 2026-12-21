@@ -14,12 +14,18 @@ import app.reseam.youtube.settings.AppearanceSettings
 
 private const val BUTTONS = 1
 
+/** Whether YouTube gives this account Subscriptions as a button, not as a tab of Home. */
+@Volatile
+internal var sentWithSubscriptions = true
+    private set
+
 /** The bar with Subscriptions where the chosen tabs have it. */
 @Export
 fun arrange(bar: ByteArray): ByteArray {
     val sent = Proto.fields(bar).filter { it.number == BUTTONS }.map { BottomBarButton(checkNotNull(it.bytes)) }
     // The app reads a bar from every section of the guide, and only one has it.
     if (sent.isEmpty()) return bar
+    sentWithSubscriptions = sent.haveSubscriptions()
     val (buttons, format) =
         when (AppearanceSettings.homeTabs.value) {
             "NEW" -> sent.filterNot { it.button == NavigationButton.SUBSCRIPTIONS } to ButtonFormat.ICON_ONLY
