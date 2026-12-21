@@ -152,6 +152,11 @@
     <string name="change_start_page_summary">The page YouTube opens instead of Home.</string>
     <string name="change_start_page_always">Always use the start page</string>
     <string name="change_start_page_always_summary">Opens the start page whenever Home loads, not only at launch.</string>
+    <string name="home_tabs">Tabs</string>
+    <string name="home_tabs_default">Default</string>
+    <string name="home_tabs_new">New (at the top)</string>
+    <string name="home_tabs_old">Old (at the bottom)</string>
+    <string name="tab_podcasts">Podcasts</string>
     <string name="change_form_factor">Form factor</string>
     <string name="change_form_factor_summary">The device type YouTube serves its layout for.</string>
     <string name="disable_layout_experiments">Disable layout experiments</string>

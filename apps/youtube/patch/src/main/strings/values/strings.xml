@@ -92,6 +92,8 @@
     <string name="return_you_tube_dislike_description">Shows dislike counts from Return YouTube Dislike, which sees the videos you open.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Skips sponsors and other segments marked by the SponsorBlock community, which sees the videos you open.</string>
+    <string name="change_tabs">Change tabs</string>
+    <string name="change_tabs_description">Shows Subscriptions as a tab at the top of Home or as a button at the bottom.</string>
     <string name="disable_layout_experiments">Disable layout experiments</string>
     <string name="disable_layout_experiments_description">Stops YouTube from rolling out new layouts to this app.</string>
     <string name="hide_status_bar">Hide status bar</string>

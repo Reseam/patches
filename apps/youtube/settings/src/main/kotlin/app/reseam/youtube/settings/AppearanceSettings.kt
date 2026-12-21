@@ -69,6 +69,16 @@ object AppearanceSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
                 ),
         )
     val changeStartPageAlways by toggle(default = false)
+    val homeTabs by
+        choice(
+            default = "",
+            choices =
+                listOf(
+                    Choice("", YouTubeStrings.homeTabsDefault),
+                    Choice("NEW", YouTubeStrings.homeTabsNew),
+                    Choice("OLD", YouTubeStrings.homeTabsOld),
+                ),
+        )
     val changeFormFactor by
         choice(
             default = "",

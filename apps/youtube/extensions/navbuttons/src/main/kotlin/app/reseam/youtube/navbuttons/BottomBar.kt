@@ -1,0 +1,39 @@
+// SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
+// SPDX-License-Identifier: AGPL-3.0-or-later
+
+@file:JvmName("BottomBar")
+
+package app.reseam.youtube.navbuttons
+
+import app.reseam.bundle.appString
+import app.reseam.runtime.Export
+import app.reseam.youtube.core.Proto
+import app.reseam.youtube.core.YouTubeContext
+import app.reseam.youtube.navigation.NavigationBar.NavigationButton
+import app.reseam.youtube.settings.AppearanceSettings
+
+private const val BUTTONS = 1
+
+/** The bar with Subscriptions where the chosen tabs have it. */
+@Export
+fun arrange(bar: ByteArray): ByteArray {
+    val sent = Proto.fields(bar).filter { it.number == BUTTONS }.map { BottomBarButton(checkNotNull(it.bytes)) }
+    // The app reads a bar from every section of the guide, and only one has it.
+    if (sent.isEmpty()) return bar
+    val (buttons, format) =
+        when (AppearanceSettings.homeTabs.value) {
+            "NEW" -> sent.filterNot { it.button == NavigationButton.SUBSCRIPTIONS } to ButtonFormat.ICON_ONLY
+            "OLD" -> sent.withSubscriptions() to ButtonFormat.LABELLED
+            else -> return bar
+        }
+    return Proto.Writer().apply { buttons.forEach { bytes(BUTTONS, it.encodeAs(format)) } }.toByteArray() +
+        Proto.replace(bar, mapOf(BUTTONS to null))
+}
+
+private fun List<BottomBarButton>.haveSubscriptions() = any { it.button == NavigationButton.SUBSCRIPTIONS }
+
+private fun List<BottomBarButton>.withSubscriptions(): List<BottomBarButton> {
+    if (haveSubscriptions()) return this
+    val (others, library) = partition { it.button != NavigationButton.LIBRARY }
+    return others + subscriptionsButton(YouTubeContext.applicationContext.appString("subscriptions")) + library
+}

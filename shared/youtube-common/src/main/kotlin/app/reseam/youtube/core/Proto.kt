@@ -125,6 +125,8 @@ object Proto {
 
         fun message(number: Int, message: Writer): Writer = bytes(number, message.toByteArray())
 
+        fun message(number: Int, fields: Writer.() -> Unit): Writer = message(number, Writer().apply(fields))
+
         fun toByteArray(): ByteArray = output.toByteArray()
     }
 }
