@@ -35,8 +35,8 @@ val xPosts = patch {
         XPosts.authorId.implement {
             val author = param(0).cast(post).field(authorField)
             whenNotNull(author) {
-                val id = author.callInterface(authorField.type, "getId", "()$authorIdType")
-                whenNotNull(id) { returnValue(id.cast(authorIdType).field(authorIdValue)) }
+                val id = author.callInterface(authorField.type, "getId", "()$userIdType")
+                whenNotNull(id) { returnValue(id.cast(userIdType).field(userId)) }
             }
             returnValue(long(0))
         }
@@ -89,8 +89,8 @@ private val notePostText = fieldAfter(notePostToString, "NotePostState(text=")
 // the only long field of their class.
 private val idValue = onlyLongField("postIdValue") { idField.type }
 private val timeSeconds = onlyLongField("timestampSeconds") { timeField.type }
-private val authorIdType get() = klass(authorField.type).classDef.method("getId")?.returnType ?: error("author getId missing")
-private val authorIdValue = onlyLongField("authorIdValue") { authorIdType }
+internal val userIdType get() = klass(authorField.type).classDef.method("getId")?.returnType ?: error("author getId missing")
+internal val userId = onlyLongField("userId") { userIdType }
 
 // The author is an interface whose getters R8 renames; MinimalUser implements it, and its toString
 // passes the screen name to an outlined append right after the label.

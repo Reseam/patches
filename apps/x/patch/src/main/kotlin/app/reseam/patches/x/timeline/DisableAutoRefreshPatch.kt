@@ -76,22 +76,4 @@ private val resumeRefresh = method("timelineResumeRefresh") {
     calls(shouldRefresh)
 }
 
-private val timeline = klass("timeline") { strings("paginationSessionId", "paginationStarted") }
-
-private val loadedTimeline = klass("loadedTimeline") { strings("Success(timelineType=") }
-
-private val loadedTimelineType = loadedTimeline.method("toString")
-    .point { string("Success(timelineType=") }
-    .next { field { owner(loadedTimeline.descriptor) } }
-    .field()
-
 private val timelineType = klass("timelineType") { enumConstants(*HOME_TIMELINES.toTypedArray()) }
-
-private val timelineRefreshEvent = klass("timelineRefreshEvent") { strings("RefreshTimeline") }
-
-private val timelineState = method("timelineEvents") {
-    inClass(timeline)
-    params(timelineRefreshEvent.classDef.interfaces.single())
-}.point { checkCast(loadedTimeline.classDef.interfaces.single()) }
-    .previous { field { owner(timeline.descriptor) } }
-    .field()
