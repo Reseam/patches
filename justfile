@@ -22,3 +22,10 @@ release tag: cli
     git push "https://x-access-token:$MIRROR_RELEASE_TOKEN@github.com/Reseam/patches.git" refs/tags/{{ tag }}
     GITHUB_SERVER_URL=https://github.com GITHUB_API_URL=https://api.github.com RELEASE_TOKEN="$MIRROR_RELEASE_TOKEN" \
         "$RESEAM_BIN" release files build/reseam --tag {{ tag }}
+    "{{ just_executable() }}" rebuild-website {{ trim_start_match(tag, "v") }}
+
+# The website reads the release when it is built, so the rebuild waits until the API lists it.
+rebuild-website version:
+    timeout 600 sh -c 'until curl -fsS --compressed https://api.reseam.app/patches.json | grep -F "\"version\":\"{{ version }}\"" > /dev/null; do sleep 15; done'
+    curl -fsS -X POST -H "Content-Type: application/json" -H "X-Gitea-Event: push" \
+        -d '{"ref": "refs/heads/main", "after": "'"$GITHUB_SHA"'"}' "$DOKPLOY_WEBHOOK"
