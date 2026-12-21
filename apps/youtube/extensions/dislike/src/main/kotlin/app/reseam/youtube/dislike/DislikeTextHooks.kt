@@ -29,7 +29,8 @@ internal fun replaceLithoText(
         if (path == null || !VideoSettings.rydEnabled.value) return original
         if (mode == LithoTextMode.ROLLING && "video_action_bar.e" !in path) return original
         if ("segmented_like_dislike_button.e" in path) {
-            val data = currentVideoData ?: return original
+            val data = votedVideo(path) ?: return original
+            updateWithVotes(data)
             return data.getDislikesSpanForRegularVideo(
                 original as? Spanned ?: SpannableString(original),
                 true,

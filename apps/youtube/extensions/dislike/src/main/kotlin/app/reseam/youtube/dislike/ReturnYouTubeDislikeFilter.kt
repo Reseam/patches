@@ -29,6 +29,7 @@ class ReturnYouTubeDislikeFilter : Filter() {
         }
 
     init {
+        addTreeRewrite(ACTION_BAR, ::rememberActionBarVideo)
         addPathCallbacks(StringFilterGroup(null, "|like_button.e"))
         addPathCallbacks(
             StringFilterGroup(
@@ -44,7 +45,7 @@ class ReturnYouTubeDislikeFilter : Filter() {
     }
 
     override fun isFiltered(component: LithoComponent, group: StringFilterGroup): Boolean {
-        if (component.path.startsWith("compactify_video_action_bar.e")) {
+        if (isInActionBar(component.path)) {
             observeNativeLikes(component.path, component.accessibility)
             return false
         }

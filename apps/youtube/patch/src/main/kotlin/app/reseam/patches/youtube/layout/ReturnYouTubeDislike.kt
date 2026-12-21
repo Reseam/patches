@@ -5,6 +5,7 @@
 package app.reseam.patches.youtube.layout
 
 import app.reseam.patch.*
+import app.reseam.patch.dex.AccessFlags
 import app.reseam.patch.dex.Opcode
 import app.reseam.patch.dex.literal
 import app.reseam.patch.dex.opcode
@@ -17,6 +18,7 @@ import app.reseam.youtube.dislike.bindings.DislikeLabel
 import app.reseam.youtube.dislike.bindings.ReturnYouTubeDislikeFilter
 import app.reseam.youtube.dislike.bindings.DislikeRollingNumbers
 import app.reseam.youtube.dislike.bindings.DislikeTextHooks
+import app.reseam.youtube.dislike.bindings.DislikeUpdates
 import app.reseam.youtube.dislike.bindings.DislikeVideoHooks
 import app.reseam.youtube.dislike.bindings.FeedLikesFilter
 import app.reseam.youtube.settings.VideoSettings
@@ -75,6 +77,20 @@ val returnYouTubeDislike = patch(YouTubePatchStrings.returnYouTubeDislike) {
 
         hookLithoText(DislikeTextHooks.onLithoTextLoaded)
 
+        elementObservers.all.map { it.owner }.distinct().forEach { observer ->
+            val update = method("element update in $observer") {
+                inClass(klass(observer))
+                params()
+                returns(STATUS)
+            }
+            update.before { DislikeUpdates.enterUpdate(thisObject) }
+            update.after { DislikeUpdates.exitUpdate() }
+        }
+        DislikeUpdates.updateAgain.implement {
+            param(0).cast(ELEMENT_OBSERVER).call(elementUpdated)
+            returnVoid()
+        }
+
         val rollingContext = rollingSetter.reserveLocal("rollingPath", "java.lang.StringBuilder")
         rollingSetter.before {
             local(rollingContext).assign(nullObject)
@@ -109,6 +125,22 @@ val returnYouTubeDislike = patch(YouTubePatchStrings.returnYouTubeDislike) {
                 }
         }
     }
+}
+
+private const val ELEMENT_OBSERVER = "com.google.android.libraries.elements.interfaces.ComponentObserver"
+private const val STATUS = "io.grpc.Status"
+
+private val elementUpdated = method("element updated") {
+    inClass(klass(ELEMENT_OBSERVER))
+    flags(AccessFlags.ABSTRACT)
+    params()
+    returns(STATUS)
+}
+
+// Each builds an element with live data, at first and every time the data changes. The app picks one of them.
+private val elementObservers = methods("element observers") {
+    name("<init>")
+    calls { owner(ELEMENT_OBSERVER); name("<init>") }
 }
 
 private val rollingSetter = method("rolling number model builder") {
