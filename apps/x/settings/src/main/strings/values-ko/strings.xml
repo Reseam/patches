@@ -156,7 +156,7 @@
     <string name="block_installed_apps_scan">설치된 앱 검사 차단</string>
     <string name="block_installed_apps_scan_summary">X가 광고 타기팅을 위해 설치된 앱을 보고하지 못하게 합니다.</string>
     <string name="disable_ad_tracking">광고 추적 사용 중지</string>
-    <string name="disable_ad_tracking_summary">광고 ID와 자동 분석 보고를 끕니다.</string>
+    <string name="disable_ad_tracking_summary">광고 ID를 끕니다.</string>
     <string name="feature_switch_overrides">기능 플래그 재정의</string>
     <string name="feature_switches">기능 플래그</string>
     <string name="feature_switches_summary">X의 기능 플래그를 켜거나 끄고 값을 변경합니다.</string>

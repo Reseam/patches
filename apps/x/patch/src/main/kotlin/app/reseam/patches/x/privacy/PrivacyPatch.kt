@@ -3,6 +3,8 @@
 
 package app.reseam.patches.x.privacy
 
+import app.reseam.patch.Type
+import app.reseam.patch.classTarget
 import app.reseam.patch.dex.methodRef
 import app.reseam.patch.klass
 import app.reseam.patch.method
@@ -14,15 +16,12 @@ import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xSettings
-import app.reseam.patches.x.featureswitches.disableFeatureSwitches
-import app.reseam.patches.x.featureswitches.featureSwitchOverrides
 import app.reseam.x.settings.AdvancedSettings
 import app.reseam.x.settings.XStrings
 
 val privacy = patch(XPatchStrings.privacy) {
     description(XPatchStrings.privacyDescription)
     compatibleWith(X)
-    dependsOn(featureSwitchOverrides)
     settings(xSettings, section(XSettingsPages.Advanced, XStrings.sectionPrivacy, AdvancedSettings.blockInstalledAppsScan, AdvancedSettings.disableAdTracking))
 
     execute {
@@ -30,12 +29,13 @@ val privacy = patch(XPatchStrings.privacy) {
             installedAppsWork.before { returnValue(call(workerSuccess)) }
         }
 
-        disableFeatureSwitches(
-            AdvancedSettings.disableAdTracking,
-            "ad_tracking_enabled",
-            "adid_reporting_enabled",
-            "google_analytics_automatic_screen_reporting_enabled",
-        )
+        // X, its ads and its analytics all read the advertising ID from this object.
+        gate(AdvancedSettings.disableAdTracking) {
+            advertisingIdInfo.method("<init>").before {
+                param(0).assign(string(DELETED_ADVERTISING_ID))
+                param(1).assign(bool(true))
+            }
+        }
     }
 }
 
@@ -47,3 +47,12 @@ val installedAppsWork = installedAppsWorker.method("doWork") { paramCount(1) }
 val workerSuccess = installedAppsWork
     .point { invokeStatic { paramCount(0) }; where { methodRef?.definingClass?.startsWith("Landroidx/work/") == true } }
     .callee("workerSuccess")
+
+// What Android gives apps once the user has deleted the ID.
+private const val DELETED_ADVERTISING_ID = "00000000-0000-0000-0000-000000000000"
+
+// Holds the ID and whether the user opted out of ad personalization.
+private val advertisingIdInfo = classTarget("advertisingIdInfo") {
+    val client = klass("com.google.android.gms.ads.identifier.AdvertisingIdClient").classDef
+    bytecode.findClass(client.directMethods.single { it.parameterTypes == listOf(Type.Context) && it.returnType != Type.Void }.returnType)!!
+}

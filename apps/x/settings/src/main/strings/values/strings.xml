@@ -161,7 +161,7 @@
     <string name="block_installed_apps_scan">Block installed-apps scan</string>
     <string name="block_installed_apps_scan_summary">Stops X from reporting your installed apps for ad targeting.</string>
     <string name="disable_ad_tracking">Disable ad tracking</string>
-    <string name="disable_ad_tracking_summary">Turns off the advertising ID and automatic analytics reporting.</string>
+    <string name="disable_ad_tracking_summary">Turns off the advertising ID.</string>
     <string name="feature_switch_overrides">Feature flag overrides</string>
     <string name="feature_switches">Feature flags</string>
     <string name="feature_switches_summary">Turn X\'s feature flags on or off, or change their values.</string>

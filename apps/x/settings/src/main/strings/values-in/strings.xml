@@ -156,7 +156,7 @@
     <string name="block_installed_apps_scan">Blokir pemindaian aplikasi terpasang</string>
     <string name="block_installed_apps_scan_summary">Mencegah X melaporkan aplikasi terpasang Anda untuk penargetan iklan.</string>
     <string name="disable_ad_tracking">Nonaktifkan pelacakan iklan</string>
-    <string name="disable_ad_tracking_summary">Menonaktifkan ID iklan dan pelaporan analitik otomatis.</string>
+    <string name="disable_ad_tracking_summary">Menonaktifkan ID iklan.</string>
     <string name="feature_switch_overrides">Penggantian feature flag</string>
     <string name="feature_switches">Feature flag</string>
     <string name="feature_switches_summary">Aktifkan atau nonaktifkan feature flag X, atau ubah nilainya.</string>

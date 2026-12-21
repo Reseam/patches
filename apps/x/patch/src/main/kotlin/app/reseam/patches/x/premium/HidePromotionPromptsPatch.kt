@@ -27,7 +27,6 @@ val hidePromotionPrompts = patch(XPatchStrings.hidePromotionPrompts) {
             "android_tweet_promote_button_boost_cta_creation_enabled",
             "android_tweet_promote_button_boost_cta_render_enabled",
             "android_tweet_promote_button_booster_status_label_enabled",
-            "android_tweet_promote_button_social_context_label_enabled",
         )
     }
 }

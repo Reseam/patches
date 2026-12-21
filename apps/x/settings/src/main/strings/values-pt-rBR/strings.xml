@@ -157,7 +157,7 @@
     <string name="block_installed_apps_scan">Bloquear verificação de apps instalados</string>
     <string name="block_installed_apps_scan_summary">Impede que o X informe seus apps instalados para a segmentação de anúncios.</string>
     <string name="disable_ad_tracking">Desativar rastreamento de anúncios</string>
-    <string name="disable_ad_tracking_summary">Desativa o ID de publicidade e o envio automático de dados de análise.</string>
+    <string name="disable_ad_tracking_summary">Desativa o ID de publicidade.</string>
     <string name="feature_switch_overrides">Substituições de flags de recursos</string>
     <string name="feature_switches">Flags de recursos</string>
     <string name="feature_switches_summary">Ative ou desative as flags de recursos do X, ou altere os valores delas.</string>

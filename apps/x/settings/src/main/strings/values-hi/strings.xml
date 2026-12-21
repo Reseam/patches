@@ -157,7 +157,7 @@
     <string name="block_installed_apps_scan">इंस्टॉल किए गए ऐप की जाँच ब्लॉक करें</string>
     <string name="block_installed_apps_scan_summary">X को विज्ञापन दिखाने के लिए आपके इंस्टॉल किए गए ऐप की जानकारी भेजने से रोकता है।</string>
     <string name="disable_ad_tracking">विज्ञापन ट्रैकिंग बंद करें</string>
-    <string name="disable_ad_tracking_summary">विज्ञापन ID और अपने-आप होने वाली एनालिटिक्स रिपोर्टिंग बंद करता है।</string>
+    <string name="disable_ad_tracking_summary">विज्ञापन ID बंद करता है।</string>
     <string name="feature_switch_overrides">फ़ीचर फ़्लैग बदलें</string>
     <string name="feature_switches">फ़ीचर फ़्लैग</string>
     <string name="feature_switches_summary">X के फ़ीचर फ़्लैग चालू या बंद करें, या उनकी वैल्यू बदलें।</string>

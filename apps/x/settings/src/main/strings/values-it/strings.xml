@@ -157,7 +157,7 @@
     <string name="block_installed_apps_scan">Blocca la scansione delle app installate</string>
     <string name="block_installed_apps_scan_summary">Impedisce a X di comunicare le tue app installate per il targeting degli annunci.</string>
     <string name="disable_ad_tracking">Disattiva il tracciamento pubblicitario</string>
-    <string name="disable_ad_tracking_summary">Disattiva l’ID pubblicità e l’invio automatico delle statistiche.</string>
+    <string name="disable_ad_tracking_summary">Disattiva l’ID pubblicità.</string>
     <string name="feature_switch_overrides">Sostituzione dei flag delle funzioni</string>
     <string name="feature_switches">Flag delle funzioni</string>
     <string name="feature_switches_summary">Attiva o disattiva i flag delle funzioni di X, o cambiane i valori.</string>

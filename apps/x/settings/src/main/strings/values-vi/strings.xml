@@ -156,7 +156,7 @@
     <string name="block_installed_apps_scan">Chặn quét ứng dụng đã cài</string>
     <string name="block_installed_apps_scan_summary">Ngăn X báo cáo các ứng dụng bạn đã cài để nhắm mục tiêu quảng cáo.</string>
     <string name="disable_ad_tracking">Tắt theo dõi quảng cáo</string>
-    <string name="disable_ad_tracking_summary">Tắt mã nhận dạng quảng cáo và tính năng tự động báo cáo số liệu phân tích.</string>
+    <string name="disable_ad_tracking_summary">Tắt mã nhận dạng quảng cáo.</string>
     <string name="feature_switch_overrides">Ghi đè cờ tính năng</string>
     <string name="feature_switches">Cờ tính năng</string>
     <string name="feature_switches_summary">Bật hoặc tắt cờ tính năng của X, hoặc đổi giá trị của chúng.</string>

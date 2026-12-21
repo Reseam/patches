@@ -157,7 +157,7 @@
     <string name="block_installed_apps_scan">Yüklü uygulama taramasını engelle</string>
     <string name="block_installed_apps_scan_summary">X\'in reklam hedeflemesi için yüklü uygulamalarınızı bildirmesini engeller.</string>
     <string name="disable_ad_tracking">Reklam izlemeyi kapat</string>
-    <string name="disable_ad_tracking_summary">Reklam kimliğini ve otomatik analiz raporlamasını kapatır.</string>
+    <string name="disable_ad_tracking_summary">Reklam kimliğini kapatır.</string>
     <string name="feature_switch_overrides">Özellik bayrağı geçersiz kılmaları</string>
     <string name="feature_switches">Özellik bayrakları</string>
     <string name="feature_switches_summary">X\'in özellik bayraklarını açın veya kapatın ya da değerlerini değiştirin.</string>

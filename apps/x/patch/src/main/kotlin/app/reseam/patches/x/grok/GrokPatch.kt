@@ -46,7 +46,7 @@ val grok = patch(XPatchStrings.grok) {
 
     execute {
         // The tab list keeps GROK only while this switch is on.
-        disableFeatureSwitches(GrokSettings.hideGrokTab, "android_webview_grok_tab_enabled", "grok_android_tab_badge_enabled")
+        disableFeatureSwitches(GrokSettings.hideGrokTab, "android_webview_grok_tab_enabled")
 
         // The header button is built only while this switch is on, before any per-post flag.
         // Some accounts get a Grok button where the view count goes.
@@ -66,7 +66,6 @@ val grok = patch(XPatchStrings.grok) {
         gate(GrokSettings.hideGrokDrawerEntry) {
             drawerItems.after { returnValue(Drawer.withoutGrok(result)) }
         }
-        disableFeatureSwitches(GrokSettings.hideGrokDrawerEntry, "android_grok_bot_sidebar_enabled")
 
         disableFeatureSwitches(
             GrokSettings.hideGrokPrompts,

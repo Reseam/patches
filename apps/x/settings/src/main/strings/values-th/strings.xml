@@ -156,7 +156,7 @@
     <string name="block_installed_apps_scan">บล็อกการสแกนแอปที่ติดตั้ง</string>
     <string name="block_installed_apps_scan_summary">ไม่ให้ X รายงานแอปที่คุณติดตั้งเพื่อกำหนดเป้าหมายโฆษณา</string>
     <string name="disable_ad_tracking">ปิดการติดตามโฆษณา</string>
-    <string name="disable_ad_tracking_summary">ปิดรหัสโฆษณาและการรายงานข้อมูลวิเคราะห์อัตโนมัติ</string>
+    <string name="disable_ad_tracking_summary">ปิดรหัสโฆษณา</string>
     <string name="feature_switch_overrides">การแทนที่แฟล็กฟีเจอร์</string>
     <string name="feature_switches">แฟล็กฟีเจอร์</string>
     <string name="feature_switches_summary">เปิดหรือปิดแฟล็กฟีเจอร์ของ X หรือเปลี่ยนค่า</string>

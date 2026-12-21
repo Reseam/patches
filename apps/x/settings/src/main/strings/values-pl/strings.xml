@@ -159,7 +159,7 @@
     <string name="block_installed_apps_scan">Blokuj skanowanie zainstalowanych aplikacji</string>
     <string name="block_installed_apps_scan_summary">X nie zgłasza już zainstalowanych aplikacji na potrzeby kierowania reklam.</string>
     <string name="disable_ad_tracking">Wyłącz śledzenie reklamowe</string>
-    <string name="disable_ad_tracking_summary">Wyłącza identyfikator reklamowy i automatyczne raporty analityczne.</string>
+    <string name="disable_ad_tracking_summary">Wyłącza identyfikator reklamowy.</string>
     <string name="feature_switch_overrides">Nadpisywanie flag funkcji</string>
     <string name="feature_switches">Flagi funkcji</string>
     <string name="feature_switches_summary">Włączaj i wyłączaj flagi funkcji X lub zmieniaj ich wartości.</string>

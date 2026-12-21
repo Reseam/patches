@@ -157,7 +157,7 @@
     <string name="block_installed_apps_scan">مسدود کردن بررسی برنامه‌های نصب‌شده</string>
     <string name="block_installed_apps_scan_summary">نمی‌گذارد X برنامه‌های نصب‌شدهٔ شما را برای هدف‌گیری تبلیغات گزارش کند.</string>
     <string name="disable_ad_tracking">غیرفعال کردن ردیابی تبلیغاتی</string>
-    <string name="disable_ad_tracking_summary">شناسهٔ تبلیغاتی و ارسال خودکار گزارش‌های تحلیلی را خاموش می‌کند.</string>
+    <string name="disable_ad_tracking_summary">شناسهٔ تبلیغاتی را خاموش می‌کند.</string>
     <string name="feature_switch_overrides">بازنویسی پرچم‌های ویژگی</string>
     <string name="feature_switches">پرچم‌های ویژگی</string>
     <string name="feature_switches_summary">پرچم‌های ویژگی X را روشن یا خاموش کنید یا مقدارشان را تغییر دهید.</string>

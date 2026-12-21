@@ -159,7 +159,7 @@
     <string name="block_installed_apps_scan">Блокувати сканування встановлених застосунків</string>
     <string name="block_installed_apps_scan_summary">X більше не повідомляє про ваші встановлені застосунки для таргетування реклами.</string>
     <string name="disable_ad_tracking">Вимкнути рекламне відстеження</string>
-    <string name="disable_ad_tracking_summary">Вимикає рекламний ідентифікатор і автоматичні аналітичні звіти.</string>
+    <string name="disable_ad_tracking_summary">Вимикає рекламний ідентифікатор.</string>
     <string name="feature_switch_overrides">Перевизначення прапорців функцій</string>
     <string name="feature_switches">Прапорці функцій</string>
     <string name="feature_switches_summary">Вмикайте й вимикайте прапорці функцій X або змінюйте їхні значення.</string>

@@ -159,7 +159,7 @@
     <string name="block_installed_apps_scan">Блокировать проверку установленных приложений</string>
     <string name="block_installed_apps_scan_summary">Не даёт X сообщать о ваших установленных приложениях для подбора рекламы.</string>
     <string name="disable_ad_tracking">Отключить рекламное отслеживание</string>
-    <string name="disable_ad_tracking_summary">Отключает рекламный идентификатор и автоматическую отправку аналитики.</string>
+    <string name="disable_ad_tracking_summary">Отключает рекламный идентификатор.</string>
     <string name="feature_switch_overrides">Переопределение флагов функций</string>
     <string name="feature_switches">Флаги функций</string>
     <string name="feature_switches_summary">Включайте и отключайте флаги функций X или меняйте их значения.</string>

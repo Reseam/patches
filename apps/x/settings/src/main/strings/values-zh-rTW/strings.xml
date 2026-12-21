@@ -156,7 +156,7 @@
     <string name="block_installed_apps_scan">封鎖已安裝應用程式掃描</string>
     <string name="block_installed_apps_scan_summary">阻止 X 為了投放廣告而回報你已安裝的應用程式。</string>
     <string name="disable_ad_tracking">停用廣告追蹤</string>
-    <string name="disable_ad_tracking_summary">關閉廣告 ID 和自動分析回報。</string>
+    <string name="disable_ad_tracking_summary">關閉廣告 ID。</string>
     <string name="feature_switch_overrides">功能旗標覆寫</string>
     <string name="feature_switches">功能旗標</string>
     <string name="feature_switches_summary">開啟或關閉 X 的功能旗標，或變更它們的值。</string>

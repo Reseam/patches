@@ -156,7 +156,7 @@
     <string name="block_installed_apps_scan">阻止扫描已安装的应用</string>
     <string name="block_installed_apps_scan_summary">阻止 X 报告你已安装的应用以投放定向广告。</string>
     <string name="disable_ad_tracking">停用广告跟踪</string>
-    <string name="disable_ad_tracking_summary">关闭广告 ID 和自动分析报告。</string>
+    <string name="disable_ad_tracking_summary">关闭广告 ID。</string>
     <string name="feature_switch_overrides">功能开关覆盖</string>
     <string name="feature_switches">功能开关</string>
     <string name="feature_switches_summary">开启或关闭 X 的功能开关，或更改它们的值。</string>

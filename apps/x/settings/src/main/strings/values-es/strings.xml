@@ -157,7 +157,7 @@
     <string name="block_installed_apps_scan">Bloquear análisis de apps instaladas</string>
     <string name="block_installed_apps_scan_summary">Evita que X informe de tus apps instaladas para segmentar anuncios.</string>
     <string name="disable_ad_tracking">Desactivar rastreo publicitario</string>
-    <string name="disable_ad_tracking_summary">Desactiva el ID de publicidad y el envío automático de analíticas.</string>
+    <string name="disable_ad_tracking_summary">Desactiva el ID de publicidad.</string>
     <string name="feature_switch_overrides">Cambiar indicadores de funciones</string>
     <string name="feature_switches">Indicadores de funciones</string>
     <string name="feature_switches_summary">Activa o desactiva los indicadores de funciones de X, o cambia sus valores.</string>

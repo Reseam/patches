@@ -158,7 +158,7 @@
     <string name="block_installed_apps_scan">حظر فحص التطبيقات المثبَّتة</string>
     <string name="block_installed_apps_scan_summary">يمنع X من إرسال قائمة تطبيقاتك المثبَّتة لاستهداف الإعلانات.</string>
     <string name="disable_ad_tracking">تعطيل تتبع الإعلانات</string>
-    <string name="disable_ad_tracking_summary">يوقف المعرّف الإعلاني والإرسال التلقائي لبيانات التحليلات.</string>
+    <string name="disable_ad_tracking_summary">يوقف المعرّف الإعلاني.</string>
     <string name="feature_switch_overrides">تجاوزات علامات الميزات</string>
     <string name="feature_switches">علامات الميزات</string>
     <string name="feature_switches_summary">شغّل علامات الميزات في X أو أوقفها، أو غيّر قيمها.</string>
