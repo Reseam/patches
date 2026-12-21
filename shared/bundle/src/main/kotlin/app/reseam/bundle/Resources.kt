@@ -19,6 +19,9 @@ fun Resources.isNightMode(): Boolean =
 fun Context.identifier(name: String, type: String): Int =
     resources.getIdentifier(name, type, resourcePackage)
 
+/** The app's own text [name], in the user's language. */
+fun Context.appString(name: String): String = getString(identifier(name, "string"))
+
 // A renamed app keeps the package name its resources were compiled under.
 private val Context.resourcePackage: String
     get() = applicationInfo.icon.takeIf { it != 0 }?.let(resources::getResourcePackageName) ?: packageName

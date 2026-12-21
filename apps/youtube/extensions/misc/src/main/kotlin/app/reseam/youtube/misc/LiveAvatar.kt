@@ -5,12 +5,11 @@
 
 package app.reseam.youtube.misc
 
-import android.net.Uri
-import android.util.Base64
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.Endpoints
 import app.reseam.youtube.core.InnerTube
 import app.reseam.youtube.core.Proto
+import app.reseam.youtube.core.decodeUrlToken
 import app.reseam.youtube.navigation.Commands
 
 // Taps on a channel's live ring carry this in their watch params; other taps on the same video do not.
@@ -24,7 +23,7 @@ fun openChannel(endpoint: ByteArray): Boolean {
     val params = Proto.string(watch, Endpoints.WATCH_PARAMS) ?: return false
     val source =
         try {
-            Proto.number(Base64.decode(Uri.decode(params), Base64.URL_SAFE), PARAMS_SOURCE, 0)
+            Proto.number(params.decodeUrlToken(), PARAMS_SOURCE, 0)
         } catch (_: IllegalArgumentException) {
             return false
         }

@@ -3,6 +3,8 @@
 
 package app.reseam.patches.youtubemusic.layout
 
+import app.reseam.patch.XmlElement
+import app.reseam.patches.bundle.isLauncherFilter
 import app.reseam.patches.youtubecommon.Launcher
 import app.reseam.patches.youtubecommon.customBrandingFor
 import app.reseam.patches.youtubemusic.core.MUSIC_ACTIVITY
@@ -25,7 +27,7 @@ val customBranding = customBrandingFor(
         entry = MUSIC_ACTIVITY,
         originalIcon = "@mipmap/ic_launcher_release",
         // The activity also handles every music.youtube.com link; only the launcher filter moves.
-        movesFilter = { filter -> filter.children.any { it.tag == "action" && it["android:name"] == "android.intent.action.MAIN" } },
+        movesFilter = XmlElement::isLauncherFilter,
     ),
     musicActivityOnCreate,
 )

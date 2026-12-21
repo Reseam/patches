@@ -18,6 +18,7 @@ import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
 import app.reseam.bundle.Logger
+import app.reseam.bundle.appString
 import app.reseam.bundle.identifier
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.debug
@@ -103,7 +104,7 @@ private class SearchBarView(context: Context, private val logo: View?) : LinearL
         val ripple = context.obtainStyledAttributes(intArrayOf(android.R.attr.selectableItemBackground))
         foreground = ripple.getDrawable(0)
         ripple.recycle()
-        val hint = context.getString(context.identifier("search_hint", "string"))
+        val hint = context.appString("search_hint")
         contentDescription = hint
         isClickable = true
         isFocusable = true

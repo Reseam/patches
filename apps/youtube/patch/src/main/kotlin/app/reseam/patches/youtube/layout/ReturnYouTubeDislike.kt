@@ -114,7 +114,7 @@ val returnYouTubeDislike = patch(YouTubePatchStrings.returnYouTubeDislike) {
 private val rollingSetter = method("rolling number model builder") {
     stringsStartingWith("RollingNumberType required properties missing!")
     // Older releases pass fewer context parameters to the builder.
-    hasParam("com.google.protobuf.MessageLite")
+    hasParam(MESSAGE_LITE)
 }
 
 private val rollingFontProperties = method("rolling number font properties") {

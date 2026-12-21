@@ -17,6 +17,7 @@ import app.reseam.patches.youtube.internal.menuSheetMenu
 import app.reseam.patches.youtube.internal.menuSheetRenderer
 import app.reseam.patches.youtube.internal.menuSheetRows
 import app.reseam.patches.youtube.internal.videoInformationHook
+import app.reseam.patches.youtubecommon.MESSAGE_LITE
 import app.reseam.patches.youtubecommon.parseProtobuf
 import app.reseam.patches.youtubecommon.protobufBytes
 import app.reseam.patches.youtubespoof.afterPlayerResponse
@@ -24,7 +25,6 @@ import app.reseam.youtube.downloads.bindings.ShortsDownloads
 import app.reseam.youtube.settings.DownloadSettings
 import app.reseam.youtube.settings.YouTubeStrings
 
-private const val MESSAGE_LITE = "com.google.protobuf.MessageLite"
 
 val downloadShorts = patch(YouTubePatchStrings.downloadShorts) {
     description(YouTubePatchStrings.downloadShortsDescription)

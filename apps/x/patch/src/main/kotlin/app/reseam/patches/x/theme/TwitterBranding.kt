@@ -5,6 +5,7 @@ package app.reseam.patches.x.theme
 
 import app.reseam.patch.PatchRuntime
 import app.reseam.patch.Type
+import app.reseam.patch.XmlElement
 import app.reseam.patch.after
 import app.reseam.patch.before
 import app.reseam.patch.field
@@ -15,6 +16,7 @@ import app.reseam.patch.point
 import app.reseam.patch.points
 import app.reseam.patches.bundle.LauncherAlias
 import app.reseam.patches.bundle.addLauncherAliases
+import app.reseam.patches.bundle.isLauncherFilter
 import app.reseam.patches.x.core.COMPOSER
 import app.reseam.patches.x.core.MAIN_ACTIVITY
 import app.reseam.patches.x.core.XColors
@@ -92,7 +94,8 @@ internal fun PatchRuntime.addTwitterBranding(appIdentity: Boolean) {
             LauncherAlias(".reseam_x", label = "@string/APP_NAME", icon = "@mipmap/ic_launcher", enabled = true),
             LauncherAlias(".reseam_twitter", label = "@string/$TWITTER_NAME", icon = "@mipmap/$LAUNCHER_ICON", enabled = false),
         ),
-    ) { filter -> filter.children.any { it.tag == "category" && it["android:name"] == "android.intent.category.LAUNCHER" } }
+        movesFilter = XmlElement::isLauncherFilter,
+    )
 
     resources.addFile("drawable", SPLASH_ICON, "res/drawable/$SPLASH_ICON.xml", birdVector(108f, 0.45f, TWITTER_BLUE).toByteArray())
     val splashTheme = resources.style(SPLASH_THEME, parent = "@style/Theme.X.SplashScreen") {

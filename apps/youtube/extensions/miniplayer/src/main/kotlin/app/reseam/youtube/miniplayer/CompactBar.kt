@@ -11,6 +11,7 @@ import android.view.ViewGroup
 import android.widget.ImageView
 import android.widget.TextView
 import app.reseam.bundle.Logger
+import app.reseam.bundle.appString
 import app.reseam.bundle.identifier
 import kotlin.math.abs
 
@@ -91,7 +92,7 @@ internal class CompactBar(val layout: ViewGroup) {
         shownPlaying = playing
         val context = layout.context
         playPause.setImageResource(context.identifier(if (playing) "yt_fill_pause_vd_theme_24" else "yt_fill_play_arrow_vd_theme_24", "drawable"))
-        playPause.contentDescription = context.getString(context.identifier(if (playing) "accessibility_pause" else "accessibility_play", "string"))
+        playPause.contentDescription = context.appString(if (playing) "accessibility_pause" else "accessibility_play")
     }
 
     fun ownsTouch(event: MotionEvent): Boolean {
