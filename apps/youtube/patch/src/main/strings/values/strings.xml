@@ -78,6 +78,8 @@
     <string name="change_start_page_description">Opens a page of your choice instead of Home.</string>
     <string name="compact_miniplayer">Compact miniplayer</string>
     <string name="compact_miniplayer_description">Shows the minimized video as a bar above the navigation bar.</string>
+    <string name="continue_watching">Continue watching</string>
+    <string name="continue_watching_description">Shows or hides the miniplayer with your last unfinished video when YouTube starts.</string>
     <string name="disable_ambient_mode">Disable ambient mode</string>
     <string name="disable_ambient_mode_description">Stops the glow behind the player.</string>
     <string name="disable_fullscreen_ambient_mode">Disable fullscreen ambient mode</string>

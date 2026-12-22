@@ -223,7 +223,7 @@ private val videoDetailsRead = responseVideoId.point("video details read") {
     field { owner(playerResponseClass.descriptor) }
 }
 
-private val videoDetailsField = videoDetailsRead.field("video details field")
+internal val videoDetailsField = videoDetailsRead.field("video details field")
 private val videoIdField = videoDetailsRead.next {
     opcode(Opcode.IGET_OBJECT)
     field { owner(videoDetailsField.type); type(Type.String) }

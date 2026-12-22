@@ -15,6 +15,9 @@ import app.reseam.bundle.appString
 import app.reseam.bundle.identifier
 import kotlin.math.abs
 
+// What the floating miniplayer draws over the video: its controls, before and after the video loads, and the watch time.
+private val FLOATING_VIEWS = listOf("player_overlays", "playerless_miniplayer_controls_view", "watch_while_time_bar_view")
+
 internal class CompactBar(val layout: ViewGroup) {
     private val container = layout.find("floaty_bar_controls_view")
     private val player = layout.find("watch_player")
@@ -26,7 +29,6 @@ internal class CompactBar(val layout: ViewGroup) {
     private val loading = container.find("progress_bar")
     private val timeBar = layout.find("floaty_bar_time_bar_view") as ViewGroup
     private val timeBarLine = timeBar.getChildAt(0) ?: error("Missing miniplayer view: time bar line")
-    private val floatingViews = listOf(player.find("player_overlays"), layout.find("watch_while_time_bar_view"))
     private val overriddenVisibility = mutableMapOf<View, Int>()
     private val barHeightId = layout.context.identifier("floaty_bar_height", "dimen")
     private val timeLineId = layout.context.identifier("floaty_inline_time_bar_size", "dimen")
@@ -44,6 +46,7 @@ internal class CompactBar(val layout: ViewGroup) {
         playPause.setOnClickListener { clickMiniplayer("modern_miniplayer_overlay_action_button") }
         close.setOnClickListener { clickMiniplayer("modern_miniplayer_close") }
         layout.rootView.findByName("bottom_bar_container")?.addOnLayoutChangeListener { _, _, top, _, _, _, oldTop, _, _ ->
+            // YouTube sizes the miniplayer while a full-screen page still holds the bar's old place, and not again once it settles.
             if (active && top != oldTop) layout.post(::placeAgain)
         }
     }
@@ -60,7 +63,7 @@ internal class CompactBar(val layout: ViewGroup) {
             overriddenVisibility.clear()
             return
         }
-        floatingViews.forEach { override(it, View.INVISIBLE) }
+        FLOATING_VIEWS.mapNotNull(layout::findByName).forEach { override(it, View.INVISIBLE) }
         override(controls, View.VISIBLE)
         loading.visibility = View.GONE
         val top = player.top
@@ -79,8 +82,10 @@ internal class CompactBar(val layout: ViewGroup) {
         bind()
     }
 
+    // YouTube may change a view while the bar shows; its latest choice is the one to return to.
     private fun override(view: View, visibility: Int) {
-        overriddenVisibility.getOrPut(view) { view.visibility }
+        if (view.visibility == visibility) return
+        overriddenVisibility[view] = view.visibility
         view.visibility = visibility
     }
 

@@ -57,6 +57,16 @@ object PlayerSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val miniplayerWidthDip by text(default = "192")
     val compactMiniplayer by toggle(default = false)
     val disableMiniplayer by toggle(default = false)
+    val continueWatching by
+        choice(
+            default = "DEFAULT",
+            choices =
+                listOf(
+                    Choice("DEFAULT", YouTubeStrings.continueWatchingDefault),
+                    Choice("ALWAYS", YouTubeStrings.continueWatchingAlways),
+                    Choice("OFF", YouTubeStrings.continueWatchingOff),
+                ),
+        )
     val loopVideo by toggle(default = false)
     val loopVideoButton by toggle(default = false)
 }

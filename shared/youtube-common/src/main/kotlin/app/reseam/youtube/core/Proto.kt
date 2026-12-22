@@ -117,6 +117,8 @@ object Proto {
 
         fun number(number: Int, value: Long): Writer = apply { output.writeNumber(number, value) }
 
+        fun float(number: Int, value: Float): Writer = apply { output.writeFloat(number, value) }
+
         fun bytes(number: Int, value: ByteArray): Writer = apply {
             output.writeBytes(number, value)
         }

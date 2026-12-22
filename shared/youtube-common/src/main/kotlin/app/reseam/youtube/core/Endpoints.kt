@@ -10,6 +10,8 @@ object Endpoints {
     const val WATCH = 48687757
     const val WATCH_VIDEO_ID = 1
     const val WATCH_PLAYLIST_ID = 2
+    const val WATCH_START_SECONDS = 7
+    const val WATCH_END_SECONDS = 8
     const val WATCH_PARAMS = 9
     const val REEL_WATCH = 139608561
     const val LIKE = 63158558

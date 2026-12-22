@@ -14,9 +14,13 @@ import app.reseam.bundle.Logger
 import app.reseam.bundle.isMainThread
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.YouTubeContext
+import app.reseam.youtube.player.PlayerType
 import app.reseam.youtube.settings.PlayerSettings
 import java.util.Collections
 import java.util.WeakHashMap
+
+// The floating miniplayer's button pauses, plays or replays.
+private const val BUTTON_PAUSES = 1
 
 // A bar lives as long as its views, whose click listeners hold it.
 private val bars = Collections.newSetFromMap(WeakHashMap<CompactBar, Boolean>())
@@ -31,7 +35,11 @@ private var inset = 0
 
 /** Every video that loads, which includes the ones a feed plays in its cards. */
 @Export
-fun setMetadata(videoTitle: String?, channel: String?) {
+fun onVideoMetadata(videoTitle: String?, channel: String?) {
+    if (PlayerType.current != PlayerType.INLINE_MINIMAL) setMetadata(videoTitle, channel)
+}
+
+internal fun setMetadata(videoTitle: String?, channel: String?) {
     title = videoTitle
     author = channel
     bindAll()
@@ -43,8 +51,8 @@ fun setInset(value: Int) {
 }
 
 @Export
-fun setVideoState(state: Enum<*>?) {
-    val isPlaying = state?.name == "PLAYING"
+fun setPlayButtonState(state: Int) {
+    val isPlaying = state == BUTTON_PAUSES
     if (isPlaying == playing) return
     playing = isPlaying
     bindAll()
@@ -86,7 +94,7 @@ private fun existingBar(watchLayout: View): CompactBar? = bars.firstOrNull { it.
 private fun bar(watchLayout: View): CompactBar? {
     existingBar(watchLayout)?.let { return it }
     if (watchLayout in failedLayouts) return null
-    if (watchLayout.findByName("floaty_bar_controls_view") == null || watchLayout.findByName("player_overlays") == null) return null
+    if (watchLayout.findByName("floaty_bar_controls_view") == null) return null
     return runCatching { CompactBar(watchLayout as ViewGroup) }
         .onSuccess { bars += it }
         .onFailure {
