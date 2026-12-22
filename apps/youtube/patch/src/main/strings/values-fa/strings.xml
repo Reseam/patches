@@ -66,6 +66,8 @@
     <string name="change_form_factor_description">چیدمان تلفن، رایانهٔ لوحی یا ساعت را روی هر دستگاهی نشان می‌دهد.</string>
     <string name="change_header">تغییر سرصفحه</string>
     <string name="change_header_description">لوگوی گوشهٔ بالای صفحه را تغییر می‌دهد.</string>
+    <string name="keep_post_images_zoomed">بزرگ نگه داشتن تصویر پست‌ها</string>
+    <string name="keep_post_images_zoomed_description">تصویر پست را پس از برداشتن انگشت‌ها بزرگ نگه می‌دارد تا بتوانید در آن جابه‌جا شوید.</string>
     <string name="long_press_to_select_text">فشار طولانی برای انتخاب متن</string>
     <string name="long_press_to_select_text_description">متن عنوان، نظر، توضیحات یا پست را برای انتخاب یا کپی باز می‌کند.</string>
     <string name="change_app_animations">تغییر پویانمایی‌های برنامه</string>
@@ -76,6 +78,8 @@
     <string name="change_start_page_description">به‌جای «صفحهٔ اصلی»، صفحهٔ دلخواه شما را باز می‌کند.</string>
     <string name="compact_miniplayer">پخش‌کنندهٔ کوچک فشرده</string>
     <string name="compact_miniplayer_description">ویدیوی کوچک‌شده را به‌صورت نواری بالای نوار پیمایش نشان می‌دهد.</string>
+    <string name="continue_watching">ادامهٔ تماشا</string>
+    <string name="continue_watching_description">پخش‌کنندهٔ کوچک را با آخرین ویدیوی ناتمام شما هنگام شروع YouTube نشان می‌دهد یا پنهان می‌کند.</string>
     <string name="disable_ambient_mode">غیرفعال کردن حالت محیطی</string>
     <string name="disable_ambient_mode_description">نور پشت پخش‌کننده را حذف می‌کند.</string>
     <string name="disable_fullscreen_ambient_mode">غیرفعال کردن حالت محیطی در تمام‌صفحه</string>
@@ -83,7 +87,7 @@
     <string name="disable_sign_in_to_tv_popup">پنهان کردن درخواست ورود به تلویزیون</string>
     <string name="disable_sign_in_to_tv_popup_description">درخواست ورود به تلویزیون موجود در شبکهٔ شما را پنهان می‌کند.</string>
     <string name="miniplayer">پخش‌کنندهٔ کوچک</string>
-    <string name="miniplayer_description">اندازه، دکمه‌ها و متن پخش‌کنندهٔ کوچک را تغییر می‌دهد.</string>
+    <string name="miniplayer_description">اندازه، دکمه‌ها و متن پخش‌کنندهٔ کوچک را تغییر می‌دهد یا آن را خاموش می‌کند.</string>
     <string name="navigation_buttons">نوار پیمایش</string>
     <string name="navigation_buttons_description">دکمه‌های نوار پیمایش و نوار بالا را پنهان یا تغییر می‌دهد.</string>
     <string name="open_videos_fullscreen">باز کردن ویدیوها در تمام‌صفحه</string>
@@ -92,6 +96,16 @@
     <string name="return_you_tube_dislike_description">تعداد نپسندیدن‌ها را از Return YouTube Dislike نشان می‌دهد که ویدیوهایی را که باز می‌کنید می‌بیند.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">تبلیغات حامیان مالی و بخش‌های دیگری را که انجمن SponsorBlock علامت زده است رد می‌کند. SponsorBlock ویدیوهایی را که باز می‌کنید می‌بیند.</string>
+    <string name="change_tabs">تغییر برگه‌ها</string>
+    <string name="change_tabs_description">اشتراک‌ها را به‌صورت برگه‌ای در بالای صفحهٔ اصلی یا دکمه‌ای در پایین نشان می‌دهد.</string>
+    <string name="glass_bottom_bar">نوار پایین شیشه‌ای</string>
+    <string name="glass_bottom_bar_description">نوار پایین منتشرنشدهٔ YouTube را اضافه می‌کند که روی صفحه شناور است و صفحه از پشت آن دیده می‌شود.</string>
+    <string name="change_video_cards">تغییر کارت‌های ویدیو</string>
+    <string name="change_video_cards_description">ویدیوهای فیدها را با کارت‌های جدید، همراه با دکمه‌های پسندیدن، نظر و ذخیره، یا با کارت‌های قدیمی نشان می‌دهد.</string>
+    <string name="restore_old_you_tab">بازگرداندن برگهٔ «شما»ی قدیمی</string>
+    <string name="restore_old_you_tab_description">فهرست‌های پخش شما را در برگهٔ «شما» دوباره کنار هم نشان می‌دهد، نه به‌صورت فهرست.</string>
+    <string name="show_upload_dates">نمایش تاریخ بارگذاری</string>
+    <string name="show_upload_dates_description">به‌جای زمان سپری‌شده، تاریخ یا ماه بارگذاری ویدیو را نشان می‌دهد. YouTube می‌بیند کدام ویدیوها نمایش داده می‌شوند، بدون حساب شما.</string>
     <string name="disable_layout_experiments">غیرفعال کردن آزمایش‌های چیدمان</string>
     <string name="disable_layout_experiments_description">از عرضهٔ چیدمان‌های جدید YouTube در این برنامه جلوگیری می‌کند.</string>
     <string name="hide_status_bar">پنهان کردن نوار وضعیت</string>
@@ -150,6 +164,8 @@
     <string name="disable_inactivity_pause_description">وقتی YouTube می‌خواهد مکث کند تا بپرسد هنوز تماشا می‌کنید، پخش را ادامه می‌دهد.</string>
     <string name="disable_auto_captions">غیرفعال کردن زیرنویس خودکار</string>
     <string name="disable_auto_captions_description">جلوی روشن شدن خودکار زیرنویس‌ها را می‌گیرد.</string>
+    <string name="disable_auto_chapters">غیرفعال کردن فصل‌های خودکار</string>
+    <string name="disable_auto_chapters_description">فصل‌هایی را که YouTube خودش می‌سازد حذف می‌کند و فصل‌های بارگذار را نگه می‌دارد.</string>
     <string name="caption_language">زبان زیرنویس</string>
     <string name="caption_language_description">زیرنویس را به زبان دلخواه شما روشن می‌کند و اگر ویدیو زیرنویسی به آن زبان نداشته باشد، آن را ترجمه می‌کند.</string>
     <string name="disable_player_popup_panels">غیرفعال کردن پانل‌های بازشوی پخش‌کننده</string>

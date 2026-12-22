@@ -66,6 +66,8 @@
     <string name="change_form_factor_description">어떤 기기에서든 휴대전화, 태블릿, 시계 레이아웃을 표시합니다.</string>
     <string name="change_header">헤더 변경</string>
     <string name="change_header_description">왼쪽 상단의 로고를 변경합니다.</string>
+    <string name="keep_post_images_zoomed">게시물 이미지 확대 유지</string>
+    <string name="keep_post_images_zoomed_description">손을 떼도 게시물 이미지를 확대된 상태로 유지해 이미지 안을 이동할 수 있습니다.</string>
     <string name="long_press_to_select_text">길게 눌러 텍스트 선택</string>
     <string name="long_press_to_select_text_description">제목, 댓글, 설명 또는 게시물의 텍스트를 열어 선택하거나 복사할 수 있게 합니다.</string>
     <string name="change_app_animations">앱 애니메이션 변경</string>
@@ -76,6 +78,8 @@
     <string name="change_start_page_description">홈 대신 선택한 페이지를 엽니다.</string>
     <string name="compact_miniplayer">컴팩트 미니 플레이어</string>
     <string name="compact_miniplayer_description">최소화한 동영상을 내비게이션 바 위의 막대로 표시합니다.</string>
+    <string name="continue_watching">이어보기</string>
+    <string name="continue_watching_description">YouTube를 시작할 때 다 보지 않은 마지막 동영상의 미니 플레이어를 표시하거나 숨깁니다.</string>
     <string name="disable_ambient_mode">앰비언트 모드 사용 중지</string>
     <string name="disable_ambient_mode_description">플레이어 뒤의 빛 효과를 없앱니다.</string>
     <string name="disable_fullscreen_ambient_mode">전체 화면 앰비언트 모드 사용 중지</string>
@@ -83,7 +87,7 @@
     <string name="disable_sign_in_to_tv_popup">TV 로그인 안내 숨기기</string>
     <string name="disable_sign_in_to_tv_popup_description">네트워크의 TV에 로그인하라는 안내를 숨깁니다.</string>
     <string name="miniplayer">미니 플레이어</string>
-    <string name="miniplayer_description">미니 플레이어의 크기, 버튼, 텍스트를 변경합니다.</string>
+    <string name="miniplayer_description">미니 플레이어의 크기, 버튼, 텍스트를 변경하거나 미니 플레이어를 끕니다.</string>
     <string name="navigation_buttons">내비게이션 바</string>
     <string name="navigation_buttons_description">내비게이션 바와 상단 바의 버튼을 숨기거나 변경합니다.</string>
     <string name="open_videos_fullscreen">동영상을 전체 화면으로 열기</string>
@@ -92,6 +96,16 @@
     <string name="return_you_tube_dislike_description">Return YouTube Dislike의 싫어요 수를 표시합니다. 이 서비스는 내가 여는 동영상을 볼 수 있습니다.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">SponsorBlock 커뮤니티가 표시한 스폰서 등 구간을 건너뜁니다. 이 서비스는 내가 여는 동영상을 볼 수 있습니다.</string>
+    <string name="change_tabs">탭 변경</string>
+    <string name="change_tabs_description">구독을 홈 상단의 탭이나 하단의 버튼으로 표시합니다.</string>
+    <string name="glass_bottom_bar">글래스 하단 바</string>
+    <string name="glass_bottom_bar_description">아직 출시되지 않은 YouTube의 하단 바를 추가합니다. 페이지 위에 떠 있고 뒤의 페이지가 비쳐 보입니다.</string>
+    <string name="change_video_cards">동영상 카드 변경</string>
+    <string name="change_video_cards_description">피드의 동영상을 좋아요, 댓글, 저장 버튼이 있는 새 카드나 이전 카드로 표시합니다.</string>
+    <string name="restore_old_you_tab">이전 내 페이지 탭 복원</string>
+    <string name="restore_old_you_tab_description">내 페이지 탭의 재생목록을 목록 대신 예전처럼 나란히 표시합니다.</string>
+    <string name="show_upload_dates">업로드 날짜 표시</string>
+    <string name="show_upload_dates_description">얼마나 지났는지 대신 동영상이 업로드된 날짜나 월을 표시합니다. YouTube는 계정 없이 어떤 동영상이 표시되는지 알 수 있습니다.</string>
     <string name="disable_layout_experiments">레이아웃 실험 사용 중지</string>
     <string name="disable_layout_experiments_description">YouTube가 이 앱에 새 레이아웃을 배포하지 못하게 합니다.</string>
     <string name="hide_status_bar">상태 표시줄 숨기기</string>
@@ -150,6 +164,8 @@
     <string name="disable_inactivity_pause_description">YouTube가 계속 시청 중인지 묻기 위해 일시중지하려 할 때도 재생을 계속합니다.</string>
     <string name="disable_auto_captions">자동 자막 사용 중지</string>
     <string name="disable_auto_captions_description">자막이 저절로 켜지지 않게 합니다.</string>
+    <string name="disable_auto_chapters">자동 챕터 사용 중지</string>
+    <string name="disable_auto_chapters_description">YouTube가 자동으로 만든 챕터를 제거하고 업로더의 챕터는 유지합니다.</string>
     <string name="caption_language">자막 언어</string>
     <string name="caption_language_description">선택한 언어로 자막을 켜고, 그 언어 자막이 없는 동영상은 번역합니다.</string>
     <string name="disable_player_popup_panels">플레이어 팝업 패널 사용 중지</string>

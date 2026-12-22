@@ -66,6 +66,8 @@
     <string name="change_form_factor_description">Telefon, tablet veya saat düzenini her cihazda gösterir.</string>
     <string name="change_header">Üst logoyu değiştir</string>
     <string name="change_header_description">Sol üstteki logoyu değiştirir.</string>
+    <string name="keep_post_images_zoomed">Gönderi resimlerini yakınlaştırılmış tut</string>
+    <string name="keep_post_images_zoomed_description">Bıraktığınızda gönderideki resmi yakınlaştırılmış tutar, böylece üzerinde gezinebilirsiniz.</string>
     <string name="long_press_to_select_text">Metni seçmek için uzun basın</string>
     <string name="long_press_to_select_text_description">Bir başlığın, yorumun, açıklamanın veya gönderinin metnini seçmek ya da kopyalamak için açar.</string>
     <string name="change_app_animations">Uygulama animasyonlarını değiştir</string>
@@ -76,6 +78,8 @@
     <string name="change_start_page_description">Ana Sayfa yerine seçtiğiniz bir sayfayı açar.</string>
     <string name="compact_miniplayer">Kompakt mini oynatıcı</string>
     <string name="compact_miniplayer_description">Küçültülen videoyu gezinme çubuğunun üstünde bir şerit olarak gösterir.</string>
+    <string name="continue_watching">İzlemeye devam et</string>
+    <string name="continue_watching_description">YouTube açıldığında bitirmediğiniz son videonun mini oynatıcısını gösterir veya gizler.</string>
     <string name="disable_ambient_mode">Ambiyans modunu kapat</string>
     <string name="disable_ambient_mode_description">Oynatıcının arkasındaki parıltıyı kaldırır.</string>
     <string name="disable_fullscreen_ambient_mode">Tam ekran ambiyans modunu kapat</string>
@@ -83,7 +87,7 @@
     <string name="disable_sign_in_to_tv_popup">TV\'de oturum açma istemini gizle</string>
     <string name="disable_sign_in_to_tv_popup_description">Ağınızdaki bir TV\'de oturum açma istemini gizler.</string>
     <string name="miniplayer">Mini oynatıcı</string>
-    <string name="miniplayer_description">Mini oynatıcının boyutunu, düğmelerini ve metnini değiştirir.</string>
+    <string name="miniplayer_description">Mini oynatıcının boyutunu, düğmelerini ve metnini değiştirir veya onu kapatır.</string>
     <string name="navigation_buttons">Gezinme çubuğu</string>
     <string name="navigation_buttons_description">Gezinme çubuğunun ve üst çubuğun düğmelerini gizler veya değiştirir.</string>
     <string name="open_videos_fullscreen">Videoları tam ekran aç</string>
@@ -92,6 +96,16 @@
     <string name="return_you_tube_dislike_description">Açtığınız videoları gören Return YouTube Dislike\'tan beğenmeme sayılarını gösterir.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">SponsorBlock topluluğunun işaretlediği sponsorları ve diğer bölümleri atlar; bu hizmet açtığınız videoları görür.</string>
+    <string name="change_tabs">Sekmeleri değiştir</string>
+    <string name="change_tabs_description">Abonelikler\'i Ana Sayfa\'nın üstünde sekme veya altta düğme olarak gösterir.</string>
+    <string name="glass_bottom_bar">Cam alt çubuk</string>
+    <string name="glass_bottom_bar_description">YouTube\'un henüz yayınlamadığı, sayfanın üzerinde yüzen ve arkasını gösteren alt çubuğu ekler.</string>
+    <string name="change_video_cards">Video kartlarını değiştir</string>
+    <string name="change_video_cards_description">Akışlardaki videoları beğen, yorum yap ve kaydet düğmeleri olan yeni kartlarla veya eski kartlarla gösterir.</string>
+    <string name="restore_old_you_tab">Eski Siz sekmesini geri getir</string>
+    <string name="restore_old_you_tab_description">Siz sekmesindeki oynatma listelerinizi liste yerine yeniden yan yana gösterir.</string>
+    <string name="show_upload_dates">Yükleme tarihlerini göster</string>
+    <string name="show_upload_dates_description">Videonun ne kadar önce yüklendiği yerine yüklendiği tarihi veya ayı gösterir. YouTube hangi videoların gösterildiğini hesabınız olmadan görür.</string>
     <string name="disable_layout_experiments">Düzen deneylerini devre dışı bırak</string>
     <string name="disable_layout_experiments_description">YouTube\'un bu uygulamaya yeni düzenler sunmasını engeller.</string>
     <string name="hide_status_bar">Durum çubuğunu gizle</string>
@@ -150,6 +164,8 @@
     <string name="disable_inactivity_pause_description">YouTube hâlâ izleyip izlemediğinizi sormak için duraklatacağında videoları oynatmaya devam eder.</string>
     <string name="disable_auto_captions">Otomatik altyazıları kapat</string>
     <string name="disable_auto_captions_description">Altyazıların kendiliğinden açılmasını durdurur.</string>
+    <string name="disable_auto_chapters">Otomatik video bölümlerini kapat</string>
+    <string name="disable_auto_chapters_description">YouTube\'un kendi oluşturduğu video bölümlerini kaldırır, yükleyenin bölümlerini korur.</string>
     <string name="caption_language">Altyazı dili</string>
     <string name="caption_language_description">Altyazıyı seçtiğiniz dilde açar ve videoda o dilde altyazı yoksa çevirir.</string>
     <string name="disable_player_popup_panels">Oynatıcı açılır panellerini kapat</string>

@@ -66,6 +66,8 @@
     <string name="change_form_factor_description">在任何裝置上顯示手機、平板電腦或手錶的版面配置。</string>
     <string name="change_header">變更頂端標誌</string>
     <string name="change_header_description">變更左上角的標誌。</string>
+    <string name="keep_post_images_zoomed">保持貼文圖片放大</string>
+    <string name="keep_post_images_zoomed_description">放開手指後保持貼文中的圖片放大，方便你移動檢視。</string>
     <string name="long_press_to_select_text">長按選取文字</string>
     <string name="long_press_to_select_text_description">開啟標題、留言、說明或貼文的文字，以便選取或複製。</string>
     <string name="change_app_animations">變更應用程式動畫</string>
@@ -76,6 +78,8 @@
     <string name="change_start_page_description">開啟你選擇的頁面，而不是首頁。</string>
     <string name="compact_miniplayer">精簡迷你播放器</string>
     <string name="compact_miniplayer_description">將最小化的影片以橫條顯示在導覽列上方。</string>
+    <string name="continue_watching">繼續觀看</string>
+    <string name="continue_watching_description">在 YouTube 啟動時顯示或隱藏含有你上次未看完影片的迷你播放器。</string>
     <string name="disable_ambient_mode">停用環境模式</string>
     <string name="disable_ambient_mode_description">移除播放器後方的光暈。</string>
     <string name="disable_fullscreen_ambient_mode">停用全螢幕環境模式</string>
@@ -83,7 +87,7 @@
     <string name="disable_sign_in_to_tv_popup">隱藏電視登入提示</string>
     <string name="disable_sign_in_to_tv_popup_description">隱藏登入你網路中電視的提示。</string>
     <string name="miniplayer">迷你播放器</string>
-    <string name="miniplayer_description">變更迷你播放器的大小、按鈕和文字。</string>
+    <string name="miniplayer_description">變更迷你播放器的大小、按鈕和文字，或將其關閉。</string>
     <string name="navigation_buttons">導覽列</string>
     <string name="navigation_buttons_description">隱藏或變更導覽列和頂端列中的按鈕。</string>
     <string name="open_videos_fullscreen">以全螢幕開啟影片</string>
@@ -92,6 +96,16 @@
     <string name="return_you_tube_dislike_description">顯示來自 Return YouTube Dislike 的不喜歡數，這項服務看得到你開啟的影片。</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">略過由 SponsorBlock 社群標示的贊助內容和其他片段，這項服務看得到你開啟的影片。</string>
+    <string name="change_tabs">變更分頁</string>
+    <string name="change_tabs_description">將訂閱內容顯示為首頁頂端的分頁或底部的按鈕。</string>
+    <string name="glass_bottom_bar">玻璃質感底部列</string>
+    <string name="glass_bottom_bar_description">新增 YouTube 尚未推出的底部列，它浮動在頁面上方並透出頁面內容。</string>
+    <string name="change_video_cards">變更影片卡片</string>
+    <string name="change_video_cards_description">將動態中的影片顯示為附有喜歡、留言和儲存按鈕的新版卡片，或顯示為舊版卡片。</string>
+    <string name="restore_old_you_tab">還原舊版「個人中心」分頁</string>
+    <string name="restore_old_you_tab_description">在「個人中心」分頁上重新並排顯示你的播放清單，而非以清單顯示。</string>
+    <string name="show_upload_dates">顯示上傳日期</string>
+    <string name="show_upload_dates_description">顯示影片上傳的日期或月份，而非多久以前。YouTube 會知道顯示了哪些影片，但不會連結你的帳戶。</string>
     <string name="disable_layout_experiments">停用版面配置實驗</string>
     <string name="disable_layout_experiments_description">阻止 YouTube 對這個應用程式推出新的版面配置。</string>
     <string name="hide_status_bar">隱藏狀態列</string>
@@ -150,6 +164,8 @@
     <string name="disable_inactivity_pause_description">在 YouTube 會暫停並詢問你是否還在觀看時繼續播放影片。</string>
     <string name="disable_auto_captions">停用自動字幕</string>
     <string name="disable_auto_captions_description">不讓字幕自動開啟。</string>
+    <string name="disable_auto_chapters">停用自動章節</string>
+    <string name="disable_auto_chapters_description">移除 YouTube 自動產生的章節，保留上傳者的章節。</string>
     <string name="caption_language">字幕語言</string>
     <string name="caption_language_description">以你選擇的語言開啟字幕，影片沒有該語言字幕時自動翻譯。</string>
     <string name="disable_player_popup_panels">停用播放器彈出面板</string>

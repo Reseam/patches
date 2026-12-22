@@ -66,6 +66,8 @@
     <string name="change_form_factor_description">Menampilkan tata letak ponsel, tablet, atau jam tangan di perangkat apa pun.</string>
     <string name="change_header">Ubah header</string>
     <string name="change_header_description">Mengubah logo di kiri atas.</string>
+    <string name="keep_post_images_zoomed">Pertahankan zoom gambar postingan</string>
+    <string name="keep_post_images_zoomed_description">Mempertahankan zoom gambar postingan setelah jari dilepas agar Anda bisa menjelajahinya.</string>
     <string name="long_press_to_select_text">Tekan lama untuk memilih teks</string>
     <string name="long_press_to_select_text_description">Membuka teks judul, komentar, deskripsi, atau postingan untuk dipilih atau disalin.</string>
     <string name="change_app_animations">Ubah animasi aplikasi</string>
@@ -76,6 +78,8 @@
     <string name="change_start_page_description">Membuka halaman pilihan Anda, bukan Beranda.</string>
     <string name="compact_miniplayer">Miniplayer ringkas</string>
     <string name="compact_miniplayer_description">Menampilkan video yang diperkecil sebagai bilah di atas bilah navigasi.</string>
+    <string name="continue_watching">Lanjutkan menonton</string>
+    <string name="continue_watching_description">Menampilkan atau menyembunyikan miniplayer dengan video terakhir yang belum selesai saat YouTube dibuka.</string>
     <string name="disable_ambient_mode">Nonaktifkan mode ambien</string>
     <string name="disable_ambient_mode_description">Menghilangkan cahaya di belakang pemutar.</string>
     <string name="disable_fullscreen_ambient_mode">Nonaktifkan mode ambien layar penuh</string>
@@ -83,7 +87,7 @@
     <string name="disable_sign_in_to_tv_popup">Sembunyikan ajakan login TV</string>
     <string name="disable_sign_in_to_tv_popup_description">Menyembunyikan ajakan login ke TV di jaringan Anda.</string>
     <string name="miniplayer">Miniplayer</string>
-    <string name="miniplayer_description">Mengubah ukuran, tombol, dan teks miniplayer.</string>
+    <string name="miniplayer_description">Mengubah ukuran, tombol, dan teks miniplayer, atau menonaktifkannya.</string>
     <string name="navigation_buttons">Bilah navigasi</string>
     <string name="navigation_buttons_description">Menyembunyikan atau mengubah tombol bilah navigasi dan bilah atas.</string>
     <string name="open_videos_fullscreen">Buka video dalam layar penuh</string>
@@ -92,6 +96,16 @@
     <string name="return_you_tube_dislike_description">Menampilkan jumlah tidak suka dari Return YouTube Dislike, yang dapat melihat video yang Anda buka.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Melewati sponsor dan segmen lain yang ditandai komunitas SponsorBlock, yang dapat melihat video yang Anda buka.</string>
+    <string name="change_tabs">Ubah tab</string>
+    <string name="change_tabs_description">Menampilkan Langganan sebagai tab di bagian atas Beranda atau sebagai tombol di bawah.</string>
+    <string name="glass_bottom_bar">Bilah bawah kaca</string>
+    <string name="glass_bottom_bar_description">Menambahkan bilah bawah YouTube yang belum dirilis, yang mengambang di atas halaman dan tembus pandang.</string>
+    <string name="change_video_cards">Ubah kartu video</string>
+    <string name="change_video_cards_description">Menampilkan video di feed sebagai kartu baru, dengan tombol suka, komentar, dan simpan, atau sebagai kartu lama.</string>
+    <string name="restore_old_you_tab">Pulihkan tab Anda yang lama</string>
+    <string name="restore_old_you_tab_description">Menampilkan playlist di tab Anda secara berdampingan lagi, bukan dalam daftar.</string>
+    <string name="show_upload_dates">Tampilkan tanggal upload</string>
+    <string name="show_upload_dates_description">Menampilkan tanggal atau bulan video diupload, bukan berapa lama yang lalu. YouTube melihat video yang ditampilkan, tanpa akun Anda.</string>
     <string name="disable_layout_experiments">Nonaktifkan eksperimen tata letak</string>
     <string name="disable_layout_experiments_description">Mencegah YouTube meluncurkan tata letak baru ke aplikasi ini.</string>
     <string name="hide_status_bar">Sembunyikan status bar</string>
@@ -150,6 +164,8 @@
     <string name="disable_inactivity_pause_description">Tetap memutar video saat YouTube akan menjeda untuk menanyakan apakah Anda masih menonton.</string>
     <string name="disable_auto_captions">Nonaktifkan teks otomatis</string>
     <string name="disable_auto_captions_description">Mencegah teks aktif dengan sendirinya.</string>
+    <string name="disable_auto_chapters">Nonaktifkan bab otomatis</string>
+    <string name="disable_auto_chapters_description">Menghapus bab yang dibuat sendiri oleh YouTube dan mempertahankan bab dari pengupload.</string>
     <string name="caption_language">Bahasa teks</string>
     <string name="caption_language_description">Mengaktifkan teks dalam bahasa pilihan Anda, dan menerjemahkannya jika video tidak memilikinya dalam bahasa itu.</string>
     <string name="disable_player_popup_panels">Nonaktifkan panel pop-up pemutar</string>

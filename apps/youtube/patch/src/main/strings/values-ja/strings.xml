@@ -66,6 +66,8 @@
     <string name="change_form_factor_description">どのデバイスでも、スマートフォン、タブレット、時計のレイアウトを表示できます。</string>
     <string name="change_header">ヘッダーを変更</string>
     <string name="change_header_description">左上のロゴを変更します。</string>
+    <string name="keep_post_images_zoomed">投稿の画像を拡大したままにする</string>
+    <string name="keep_post_images_zoomed_description">指を離しても投稿の画像を拡大したままにし、画像内を移動できるようにします。</string>
     <string name="long_press_to_select_text">長押しでテキストを選択</string>
     <string name="long_press_to_select_text_description">タイトル、コメント、説明、投稿のテキストを開いて選択やコピーができるようにします。</string>
     <string name="change_app_animations">アプリのアニメーションを変更</string>
@@ -76,6 +78,8 @@
     <string name="change_start_page_description">ホームの代わりに、選んだページを開きます。</string>
     <string name="compact_miniplayer">コンパクトなミニプレーヤー</string>
     <string name="compact_miniplayer_description">最小化した動画を、ナビゲーションバーの上のバーとして表示します。</string>
+    <string name="continue_watching">続きを見る</string>
+    <string name="continue_watching_description">YouTube の起動時に、見終わっていない最後の動画のミニプレーヤーを表示または非表示にします。</string>
     <string name="disable_ambient_mode">アンビエントモードを無効にする</string>
     <string name="disable_ambient_mode_description">プレーヤーの背後の光を止めます。</string>
     <string name="disable_fullscreen_ambient_mode">全画面のアンビエントモードを無効にする</string>
@@ -83,7 +87,7 @@
     <string name="disable_sign_in_to_tv_popup">テレビへのログインの案内を非表示</string>
     <string name="disable_sign_in_to_tv_popup_description">ネットワーク上のテレビへのログインを促す案内を非表示にします。</string>
     <string name="miniplayer">ミニプレーヤー</string>
-    <string name="miniplayer_description">ミニプレーヤーのサイズ、ボタン、テキストを変更します。</string>
+    <string name="miniplayer_description">ミニプレーヤーのサイズ、ボタン、テキストを変更したり、オフにしたりします。</string>
     <string name="navigation_buttons">ナビゲーションバー</string>
     <string name="navigation_buttons_description">ナビゲーションバーと上部バーのボタンを非表示にするか変更します。</string>
     <string name="open_videos_fullscreen">動画を全画面で開く</string>
@@ -92,6 +96,16 @@
     <string name="return_you_tube_dislike_description">Return YouTube Dislike の低評価数を表示します。Return YouTube Dislike にはあなたが開いた動画が見えます。</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">SponsorBlock コミュニティが指定したスポンサーなどのセグメントをスキップします。SponsorBlock にはあなたが開いた動画が見えます。</string>
+    <string name="change_tabs">タブを変更</string>
+    <string name="change_tabs_description">登録チャンネルを、ホーム上部のタブまたは下部のボタンとして表示します。</string>
+    <string name="glass_bottom_bar">ガラス風の下部バー</string>
+    <string name="glass_bottom_bar_description">YouTube の未公開の下部バーを追加します。ページの上に浮かび、背後のページが透けて見えます。</string>
+    <string name="change_video_cards">動画カードを変更</string>
+    <string name="change_video_cards_description">フィードの動画を、高評価、コメント、保存ボタン付きの新しいカード、または以前のカードで表示します。</string>
+    <string name="restore_old_you_tab">以前のマイページタブに戻す</string>
+    <string name="restore_old_you_tab_description">マイページタブの再生リストを、一覧ではなく以前のように横に並べて表示します。</string>
+    <string name="show_upload_dates">アップロード日を表示</string>
+    <string name="show_upload_dates_description">動画の経過時間の代わりに、アップロードされた日付または月を表示します。表示された動画は、アカウントなしで YouTube に送られます。</string>
     <string name="disable_layout_experiments">レイアウトの実験を無効化</string>
     <string name="disable_layout_experiments_description">YouTube がこのアプリに新しいレイアウトを配信するのを止めます。</string>
     <string name="hide_status_bar">ステータスバーを非表示</string>
@@ -150,6 +164,8 @@
     <string name="disable_inactivity_pause_description">まだ視聴中か確認するために YouTube が一時停止する場面でも再生を続けます。</string>
     <string name="disable_auto_captions">自動字幕を無効にする</string>
     <string name="disable_auto_captions_description">字幕が自動でオンにならないようにします。</string>
+    <string name="disable_auto_chapters">自動チャプターを無効にする</string>
+    <string name="disable_auto_chapters_description">YouTube が自動で作成したチャプターを削除し、投稿者のチャプターを残します。</string>
     <string name="caption_language">字幕の言語</string>
     <string name="caption_language_description">選んだ言語で字幕をオンにし、その言語の字幕がない動画では翻訳します。</string>
     <string name="disable_player_popup_panels">プレーヤーのポップアップパネルを無効にする</string>

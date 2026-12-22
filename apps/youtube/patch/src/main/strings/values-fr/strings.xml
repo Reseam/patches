@@ -66,6 +66,8 @@
     <string name="change_form_factor_description">Affiche la mise en page téléphone, tablette ou montre sur n’importe quel appareil.</string>
     <string name="change_header">Changer l’en-tête</string>
     <string name="change_header_description">Change le logo en haut à gauche.</string>
+    <string name="keep_post_images_zoomed">Garder les images des posts agrandies</string>
+    <string name="keep_post_images_zoomed_description">Garde l’image d’un post agrandie quand vous la relâchez, pour pouvoir vous y déplacer.</string>
     <string name="long_press_to_select_text">Appui long pour sélectionner le texte</string>
     <string name="long_press_to_select_text_description">Ouvre le texte d’un titre, d’un commentaire, d’une description ou d’un post pour le sélectionner ou le copier.</string>
     <string name="change_app_animations">Modifier les animations de l’app</string>
@@ -76,6 +78,8 @@
     <string name="change_start_page_description">Ouvre la page de votre choix à la place de l’Accueil.</string>
     <string name="compact_miniplayer">Mini-lecteur compact</string>
     <string name="compact_miniplayer_description">Affiche la vidéo réduite sous forme de barre au-dessus de la barre de navigation.</string>
+    <string name="continue_watching">Reprendre la lecture</string>
+    <string name="continue_watching_description">Affiche ou masque le mini-lecteur avec votre dernière vidéo inachevée au démarrage de YouTube.</string>
     <string name="disable_ambient_mode">Désactiver l’éclairage de cinéma</string>
     <string name="disable_ambient_mode_description">Arrête le halo derrière le lecteur.</string>
     <string name="disable_fullscreen_ambient_mode">Désactiver l’éclairage de cinéma en plein écran</string>
@@ -83,7 +87,7 @@
     <string name="disable_sign_in_to_tv_popup">Masquer l’invite de connexion à la TV</string>
     <string name="disable_sign_in_to_tv_popup_description">Masque l’invite à se connecter à une TV de votre réseau.</string>
     <string name="miniplayer">Mini-lecteur</string>
-    <string name="miniplayer_description">Change la taille, les boutons et le texte du mini-lecteur.</string>
+    <string name="miniplayer_description">Change la taille, les boutons et le texte du mini-lecteur, ou le désactive.</string>
     <string name="navigation_buttons">Barre de navigation</string>
     <string name="navigation_buttons_description">Masque ou change les boutons de la barre de navigation et de la barre du haut.</string>
     <string name="open_videos_fullscreen">Ouvrir les vidéos en plein écran</string>
@@ -92,6 +96,16 @@
     <string name="return_you_tube_dislike_description">Affiche le nombre de « Je n’aime pas » fourni par Return YouTube Dislike, qui voit les vidéos que vous ouvrez.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Passe les sponsors et autres segments signalés par la communauté SponsorBlock, qui voit les vidéos que vous ouvrez.</string>
+    <string name="change_tabs">Changer les onglets</string>
+    <string name="change_tabs_description">Affiche Abonnements sous forme d’onglet en haut de l’Accueil ou de bouton en bas.</string>
+    <string name="glass_bottom_bar">Barre du bas en verre</string>
+    <string name="glass_bottom_bar_description">Ajoute la barre du bas que YouTube n’a pas encore lancée, qui flotte au-dessus de la page et la laisse transparaître.</string>
+    <string name="change_video_cards">Changer les fiches des vidéos</string>
+    <string name="change_video_cards_description">Affiche les vidéos des flux avec les nouvelles fiches, dotées de boutons J’aime, commenter et enregistrer, ou avec les anciennes.</string>
+    <string name="restore_old_you_tab">Restaurer l’ancien onglet Vous</string>
+    <string name="restore_old_you_tab_description">Affiche à nouveau vos playlists côte à côte dans l’onglet Vous au lieu d’une liste.</string>
+    <string name="show_upload_dates">Afficher les dates de mise en ligne</string>
+    <string name="show_upload_dates_description">Affiche la date ou le mois de mise en ligne d’une vidéo au lieu de son ancienneté. YouTube voit quelles vidéos sont affichées, sans votre compte.</string>
     <string name="disable_layout_experiments">Désactiver les expériences de mise en page</string>
     <string name="disable_layout_experiments_description">Empêche YouTube de déployer de nouvelles mises en page dans cette app.</string>
     <string name="hide_status_bar">Masquer la barre d’état</string>
@@ -150,6 +164,8 @@
     <string name="disable_inactivity_pause_description">Continue la lecture quand YouTube se mettrait en pause pour demander si vous regardez toujours.</string>
     <string name="disable_auto_captions">Désactiver les sous-titres automatiques</string>
     <string name="disable_auto_captions_description">Empêche les sous-titres de s’activer tout seuls.</string>
+    <string name="disable_auto_chapters">Désactiver les chapitres automatiques</string>
+    <string name="disable_auto_chapters_description">Supprime les chapitres que YouTube crée lui-même et garde ceux de l’auteur.</string>
     <string name="caption_language">Langue des sous-titres</string>
     <string name="caption_language_description">Active les sous-titres dans la langue de votre choix et les traduit quand une vidéo n’en a pas dans cette langue.</string>
     <string name="disable_player_popup_panels">Désactiver les panneaux contextuels du lecteur</string>

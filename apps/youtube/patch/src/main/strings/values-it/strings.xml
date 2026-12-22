@@ -66,6 +66,8 @@
     <string name="change_form_factor_description">Mostra il layout per telefono, tablet o orologio su qualsiasi dispositivo.</string>
     <string name="change_header">Cambia l’intestazione</string>
     <string name="change_header_description">Cambia il logo in alto a sinistra.</string>
+    <string name="keep_post_images_zoomed">Mantieni ingrandite le immagini dei post</string>
+    <string name="keep_post_images_zoomed_description">Mantiene ingrandita l’immagine di un post quando la rilasci, così puoi spostarti al suo interno.</string>
     <string name="long_press_to_select_text">Tieni premuto per selezionare il testo</string>
     <string name="long_press_to_select_text_description">Apre il testo di un titolo, commento, descrizione o post per selezionarlo o copiarlo.</string>
     <string name="change_app_animations">Cambia le animazioni dell’app</string>
@@ -76,6 +78,8 @@
     <string name="change_start_page_description">Apre una pagina a tua scelta al posto della Home.</string>
     <string name="compact_miniplayer">Miniplayer compatto</string>
     <string name="compact_miniplayer_description">Mostra il video ridotto come una barra sopra la barra di navigazione.</string>
+    <string name="continue_watching">Continua a guardare</string>
+    <string name="continue_watching_description">Mostra o nasconde il miniplayer con l’ultimo video non finito all’avvio di YouTube.</string>
     <string name="disable_ambient_mode">Disattiva la modalità Ambiente</string>
     <string name="disable_ambient_mode_description">Toglie il bagliore dietro il player.</string>
     <string name="disable_fullscreen_ambient_mode">Disattiva la modalità Ambiente a schermo intero</string>
@@ -83,7 +87,7 @@
     <string name="disable_sign_in_to_tv_popup">Nascondi l’invito ad accedere sulla TV</string>
     <string name="disable_sign_in_to_tv_popup_description">Nasconde l’invito ad accedere su una TV della tua rete.</string>
     <string name="miniplayer">Miniplayer</string>
-    <string name="miniplayer_description">Cambia dimensione, pulsanti e testo del miniplayer.</string>
+    <string name="miniplayer_description">Cambia dimensione, pulsanti e testo del miniplayer, o lo disattiva.</string>
     <string name="navigation_buttons">Barra di navigazione</string>
     <string name="navigation_buttons_description">Nasconde o cambia i pulsanti della barra di navigazione e della barra superiore.</string>
     <string name="open_videos_fullscreen">Apri i video a schermo intero</string>
@@ -92,6 +96,16 @@
     <string name="return_you_tube_dislike_description">Mostra il numero di Non mi piace da Return YouTube Dislike, che vede i video che apri.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Salta gli sponsor e gli altri segmenti segnalati dalla community di SponsorBlock, che vede i video che apri.</string>
+    <string name="change_tabs">Cambia le schede</string>
+    <string name="change_tabs_description">Mostra Iscrizioni come scheda in cima alla Home o come pulsante in basso.</string>
+    <string name="glass_bottom_bar">Barra inferiore in vetro</string>
+    <string name="glass_bottom_bar_description">Aggiunge la barra inferiore di YouTube non ancora rilasciata, che fluttua sopra la pagina e la lascia intravedere.</string>
+    <string name="change_video_cards">Cambia le schede dei video</string>
+    <string name="change_video_cards_description">Mostra i video nei feed con le nuove schede, con i pulsanti Mi piace, commenta e salva, o con quelle vecchie.</string>
+    <string name="restore_old_you_tab">Ripristina la vecchia scheda Tu</string>
+    <string name="restore_old_you_tab_description">Mostra di nuovo le tue playlist affiancate nella scheda Tu invece che in un elenco.</string>
+    <string name="show_upload_dates">Mostra le date di caricamento</string>
+    <string name="show_upload_dates_description">Mostra la data o il mese di caricamento di un video invece del tempo trascorso. YouTube vede quali video vengono mostrati, senza il tuo account.</string>
     <string name="disable_layout_experiments">Disattiva gli esperimenti di layout</string>
     <string name="disable_layout_experiments_description">Impedisce a YouTube di distribuire nuovi layout a questa app.</string>
     <string name="hide_status_bar">Nascondi la barra di stato</string>
@@ -150,6 +164,8 @@
     <string name="disable_inactivity_pause_description">Continua la riproduzione quando YouTube metterebbe in pausa per chiedere se stai ancora guardando.</string>
     <string name="disable_auto_captions">Disattiva i sottotitoli automatici</string>
     <string name="disable_auto_captions_description">Impedisce ai sottotitoli di attivarsi da soli.</string>
+    <string name="disable_auto_chapters">Disattiva i capitoli automatici</string>
+    <string name="disable_auto_chapters_description">Rimuove i capitoli creati da YouTube e mantiene quelli dell’autore.</string>
     <string name="caption_language">Lingua dei sottotitoli</string>
     <string name="caption_language_description">Attiva i sottotitoli nella lingua che scegli e li traduce quando un video non li ha in quella lingua.</string>
     <string name="disable_player_popup_panels">Disattiva i pannelli a comparsa del player</string>

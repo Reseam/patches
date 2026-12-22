@@ -66,6 +66,8 @@
     <string name="change_form_factor_description">Hiện bố cục điện thoại, máy tính bảng hoặc đồng hồ trên mọi thiết bị.</string>
     <string name="change_header">Đổi biểu trưng đầu trang</string>
     <string name="change_header_description">Đổi biểu trưng ở góc trên bên trái.</string>
+    <string name="keep_post_images_zoomed">Giữ ảnh bài đăng ở mức thu phóng</string>
+    <string name="keep_post_images_zoomed_description">Giữ ảnh trong bài đăng ở mức phóng to sau khi bạn thả tay để bạn có thể di chuyển trong ảnh.</string>
     <string name="long_press_to_select_text">Nhấn giữ để chọn văn bản</string>
     <string name="long_press_to_select_text_description">Mở văn bản của tiêu đề, bình luận, mô tả hoặc bài đăng để chọn hoặc sao chép.</string>
     <string name="change_app_animations">Thay đổi hiệu ứng động của ứng dụng</string>
@@ -76,6 +78,8 @@
     <string name="change_start_page_description">Mở trang bạn chọn thay vì Trang chủ.</string>
     <string name="compact_miniplayer">Trình phát thu nhỏ gọn</string>
     <string name="compact_miniplayer_description">Hiện video thu nhỏ dưới dạng thanh phía trên thanh điều hướng.</string>
+    <string name="continue_watching">Tiếp tục xem</string>
+    <string name="continue_watching_description">Hiện hoặc ẩn trình phát thu nhỏ có video gần nhất bạn chưa xem hết khi mở YouTube.</string>
     <string name="disable_ambient_mode">Tắt chế độ môi trường</string>
     <string name="disable_ambient_mode_description">Bỏ hiệu ứng phát sáng phía sau trình phát.</string>
     <string name="disable_fullscreen_ambient_mode">Tắt chế độ môi trường khi toàn màn hình</string>
@@ -83,7 +87,7 @@
     <string name="disable_sign_in_to_tv_popup">Ẩn lời nhắc đăng nhập trên TV</string>
     <string name="disable_sign_in_to_tv_popup_description">Ẩn lời nhắc đăng nhập vào TV trong mạng của bạn.</string>
     <string name="miniplayer">Trình phát thu nhỏ</string>
-    <string name="miniplayer_description">Thay đổi kích thước, nút và văn bản của trình phát thu nhỏ.</string>
+    <string name="miniplayer_description">Thay đổi kích thước, nút và văn bản của trình phát thu nhỏ hoặc tắt trình phát này.</string>
     <string name="navigation_buttons">Thanh điều hướng</string>
     <string name="navigation_buttons_description">Ẩn hoặc thay đổi các nút trên thanh điều hướng và thanh trên cùng.</string>
     <string name="open_videos_fullscreen">Mở video ở chế độ toàn màn hình</string>
@@ -92,6 +96,16 @@
     <string name="return_you_tube_dislike_description">Hiển thị số lượt không thích từ Return YouTube Dislike, dịch vụ này thấy những video bạn mở.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Bỏ qua phần tài trợ và các đoạn khác do cộng đồng SponsorBlock đánh dấu, dịch vụ này thấy những video bạn mở.</string>
+    <string name="change_tabs">Thay đổi tab</string>
+    <string name="change_tabs_description">Hiện Kênh đăng ký dưới dạng tab ở đầu Trang chủ hoặc dưới dạng nút ở dưới cùng.</string>
+    <string name="glass_bottom_bar">Thanh kính dưới cùng</string>
+    <string name="glass_bottom_bar_description">Thêm thanh dưới cùng mà YouTube chưa phát hành, nổi trên trang và nhìn xuyên qua được.</string>
+    <string name="change_video_cards">Thay đổi thẻ video</string>
+    <string name="change_video_cards_description">Hiện video trong bảng feed bằng thẻ mới, có nút thích, bình luận và lưu, hoặc bằng thẻ cũ.</string>
+    <string name="restore_old_you_tab">Khôi phục tab Bạn cũ</string>
+    <string name="restore_old_you_tab_description">Hiện lại danh sách phát trên tab Bạn cạnh nhau thay vì theo danh sách.</string>
+    <string name="show_upload_dates">Hiện ngày tải lên</string>
+    <string name="show_upload_dates_description">Hiện ngày hoặc tháng video được tải lên thay vì đã bao lâu. YouTube thấy những video nào được hiện, không kèm tài khoản của bạn.</string>
     <string name="disable_layout_experiments">Tắt thử nghiệm bố cục</string>
     <string name="disable_layout_experiments_description">Ngăn YouTube triển khai bố cục mới cho ứng dụng này.</string>
     <string name="hide_status_bar">Ẩn thanh trạng thái</string>
@@ -150,6 +164,8 @@
     <string name="disable_inactivity_pause_description">Tiếp tục phát khi YouTube định tạm dừng để hỏi bạn có còn xem không.</string>
     <string name="disable_auto_captions">Tắt phụ đề tự động</string>
     <string name="disable_auto_captions_description">Ngăn phụ đề tự bật.</string>
+    <string name="disable_auto_chapters">Tắt chương tự động</string>
+    <string name="disable_auto_chapters_description">Xóa các chương do YouTube tự tạo và giữ lại chương của người đăng.</string>
     <string name="caption_language">Ngôn ngữ phụ đề</string>
     <string name="caption_language_description">Bật phụ đề bằng ngôn ngữ bạn chọn và dịch khi video không có phụ đề bằng ngôn ngữ đó.</string>
     <string name="disable_player_popup_panels">Tắt bảng bật lên trên trình phát</string>

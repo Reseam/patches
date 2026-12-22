@@ -66,6 +66,8 @@
     <string name="change_form_factor_description">Pokazuje układ telefonu, tabletu lub zegarka na dowolnym urządzeniu.</string>
     <string name="change_header">Zmień nagłówek</string>
     <string name="change_header_description">Zmienia logo w lewym górnym rogu.</string>
+    <string name="keep_post_images_zoomed">Pozostaw obrazy w postach powiększone</string>
+    <string name="keep_post_images_zoomed_description">Pozostawia obraz w poście powiększony po puszczeniu, aby można było się po nim przesuwać.</string>
     <string name="long_press_to_select_text">Przytrzymaj, aby zaznaczyć tekst</string>
     <string name="long_press_to_select_text_description">Otwiera tekst tytułu, komentarza, opisu lub posta do zaznaczenia lub skopiowania.</string>
     <string name="change_app_animations">Zmień animacje aplikacji</string>
@@ -76,6 +78,8 @@
     <string name="change_start_page_description">Otwiera wybraną stronę zamiast strony głównej.</string>
     <string name="compact_miniplayer">Kompaktowy miniodtwarzacz</string>
     <string name="compact_miniplayer_description">Pokazuje zminimalizowany film jako pasek nad paskiem nawigacji.</string>
+    <string name="continue_watching">Kontynuuj oglądanie</string>
+    <string name="continue_watching_description">Pokazuje lub ukrywa miniodtwarzacz z ostatnim niedokończonym filmem po uruchomieniu YouTube.</string>
     <string name="disable_ambient_mode">Wyłącz tryb kinowy</string>
     <string name="disable_ambient_mode_description">Usuwa poświatę za odtwarzaczem.</string>
     <string name="disable_fullscreen_ambient_mode">Wyłącz tryb kinowy na pełnym ekranie</string>
@@ -83,7 +87,7 @@
     <string name="disable_sign_in_to_tv_popup">Ukryj prośbę o zalogowanie na telewizorze</string>
     <string name="disable_sign_in_to_tv_popup_description">Ukrywa prośbę o zalogowanie się na telewizorze w twojej sieci.</string>
     <string name="miniplayer">Miniodtwarzacz</string>
-    <string name="miniplayer_description">Zmienia rozmiar, przyciski i tekst miniodtwarzacza.</string>
+    <string name="miniplayer_description">Zmienia rozmiar, przyciski i tekst miniodtwarzacza albo go wyłącza.</string>
     <string name="navigation_buttons">Pasek nawigacji</string>
     <string name="navigation_buttons_description">Ukrywa lub zmienia przyciski paska nawigacji i górnego paska.</string>
     <string name="open_videos_fullscreen">Otwieraj filmy na pełnym ekranie</string>
@@ -92,6 +96,16 @@
     <string name="return_you_tube_dislike_description">Pokazuje liczbę łapek w dół z Return YouTube Dislike, który widzi otwierane filmy.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Pomija sponsorów i inne fragmenty oznaczone przez społeczność SponsorBlock, która widzi otwierane filmy.</string>
+    <string name="change_tabs">Zmień karty</string>
+    <string name="change_tabs_description">Pokazuje Subskrypcje jako kartę u góry strony głównej lub jako przycisk na dole.</string>
+    <string name="glass_bottom_bar">Szklany dolny pasek</string>
+    <string name="glass_bottom_bar_description">Dodaje niewydany jeszcze dolny pasek YouTube, półprzezroczysty i unoszący się nad stroną.</string>
+    <string name="change_video_cards">Zmień karty filmów</string>
+    <string name="change_video_cards_description">Pokazuje filmy w kanałach jako nowe karty z przyciskami łapki w górę, komentarza i zapisu albo jako stare.</string>
+    <string name="restore_old_you_tab">Przywróć starą kartę Ty</string>
+    <string name="restore_old_you_tab_description">Znów pokazuje playlisty na karcie Ty obok siebie zamiast na liście.</string>
+    <string name="show_upload_dates">Pokaż daty przesłania</string>
+    <string name="show_upload_dates_description">Pokazuje datę lub miesiąc przesłania filmu zamiast czasu, który minął. YouTube widzi, które filmy są wyświetlane, bez Twojego konta.</string>
     <string name="disable_layout_experiments">Wyłącz eksperymenty z układem</string>
     <string name="disable_layout_experiments_description">Nie pozwala YouTube wprowadzać nowych układów w tej aplikacji.</string>
     <string name="hide_status_bar">Ukryj pasek stanu</string>
@@ -150,6 +164,8 @@
     <string name="disable_inactivity_pause_description">Odtwarza dalej, gdy YouTube zatrzymałby film, aby zapytać, czy nadal oglądasz.</string>
     <string name="disable_auto_captions">Wyłącz automatyczne napisy</string>
     <string name="disable_auto_captions_description">Napisy nie włączają się już same.</string>
+    <string name="disable_auto_chapters">Wyłącz automatyczne rozdziały</string>
+    <string name="disable_auto_chapters_description">Usuwa rozdziały tworzone przez YouTube i zostawia rozdziały autora.</string>
     <string name="caption_language">Język napisów</string>
     <string name="caption_language_description">Włącza napisy w wybranym języku i tłumaczy je, gdy film nie ma ich w tym języku.</string>
     <string name="disable_player_popup_panels">Wyłącz wyskakujące panele odtwarzacza</string>

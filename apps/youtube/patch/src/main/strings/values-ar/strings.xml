@@ -66,6 +66,8 @@
     <string name="change_form_factor_description">يعرض تخطيط الهاتف أو الجهاز اللوحي أو الساعة على أي جهاز.</string>
     <string name="change_header">تغيير الشعار العلوي</string>
     <string name="change_header_description">يغيّر الشعار في أعلى اليسار.</string>
+    <string name="keep_post_images_zoomed">إبقاء صور المنشورات مكبّرة</string>
+    <string name="keep_post_images_zoomed_description">يُبقي الصورة في المنشور مكبّرة بعد رفع أصابعك حتى تتمكن من التنقل فيها.</string>
     <string name="long_press_to_select_text">الضغط مطولًا لتحديد النص</string>
     <string name="long_press_to_select_text_description">يفتح نص العنوان أو التعليق أو الوصف أو المنشور لتحديده أو نسخه.</string>
     <string name="change_app_animations">تغيير الرسوم المتحركة في التطبيق</string>
@@ -76,6 +78,8 @@
     <string name="change_start_page_description">يفتح صفحة تختارها بدلًا من الصفحة الرئيسية.</string>
     <string name="compact_miniplayer">مشغّل مصغّر مضغوط</string>
     <string name="compact_miniplayer_description">يعرض الفيديو المصغّر كشريط فوق شريط التنقل.</string>
+    <string name="continue_watching">متابعة المشاهدة</string>
+    <string name="continue_watching_description">يُظهر أو يُخفي المشغّل المصغّر مع آخر فيديو لم تُكمله عند بدء YouTube.</string>
     <string name="disable_ambient_mode">تعطيل الوضع المحيطي</string>
     <string name="disable_ambient_mode_description">يوقف التوهج خلف المشغّل.</string>
     <string name="disable_fullscreen_ambient_mode">تعطيل الوضع المحيطي في ملء الشاشة</string>
@@ -83,7 +87,7 @@
     <string name="disable_sign_in_to_tv_popup">إخفاء دعوة تسجيل الدخول على التلفزيون</string>
     <string name="disable_sign_in_to_tv_popup_description">يُخفي دعوة تسجيل الدخول إلى تلفزيون على شبكتك.</string>
     <string name="miniplayer">المشغّل المصغّر</string>
-    <string name="miniplayer_description">يغيّر حجم المشغّل المصغّر وأزراره ونصّه.</string>
+    <string name="miniplayer_description">يغيّر حجم المشغّل المصغّر وأزراره ونصّه، أو يوقفه.</string>
     <string name="navigation_buttons">شريط التنقل</string>
     <string name="navigation_buttons_description">يُخفي أزرار شريط التنقل والشريط العلوي أو يغيّرها.</string>
     <string name="open_videos_fullscreen">فتح الفيديوهات بملء الشاشة</string>
@@ -92,6 +96,16 @@
     <string name="return_you_tube_dislike_description">يعرض عدد مرات عدم الإعجاب من Return YouTube Dislike، الذي يرى الفيديوهات التي تفتحها.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">يتخطى فقرات الرعاية والمقاطع الأخرى التي حدّدها مجتمع SponsorBlock، الذي يرى الفيديوهات التي تفتحها.</string>
+    <string name="change_tabs">تغيير علامات التبويب</string>
+    <string name="change_tabs_description">يعرض الاشتراكات كعلامة تبويب في أعلى الصفحة الرئيسية أو كزر في الأسفل.</string>
+    <string name="glass_bottom_bar">الشريط السفلي الزجاجي</string>
+    <string name="glass_bottom_bar_description">يضيف الشريط السفلي الذي لم يُصدره YouTube بعد، وهو يطفو فوق الصفحة وتظهر من خلاله.</string>
+    <string name="change_video_cards">تغيير بطاقات الفيديو</string>
+    <string name="change_video_cards_description">يعرض الفيديوهات في الخلاصات بالبطاقات الجديدة، مع أزرار الإعجاب والتعليق والحفظ، أو بالبطاقات القديمة.</string>
+    <string name="restore_old_you_tab">استعادة علامة التبويب «أنت» القديمة</string>
+    <string name="restore_old_you_tab_description">يعرض قوائم التشغيل في علامة التبويب «أنت» جنبًا إلى جنب من جديد بدلًا من قائمة.</string>
+    <string name="show_upload_dates">إظهار تواريخ التحميل</string>
+    <string name="show_upload_dates_description">يعرض تاريخ أو شهر تحميل الفيديو بدلًا من المدة المنقضية. يرى YouTube الفيديوهات المعروضة دون حسابك.</string>
     <string name="disable_layout_experiments">إيقاف تجارب التصميم</string>
     <string name="disable_layout_experiments_description">يمنع YouTube من طرح تصاميم جديدة في هذا التطبيق.</string>
     <string name="hide_status_bar">إخفاء شريط الحالة</string>
@@ -150,6 +164,8 @@
     <string name="disable_inactivity_pause_description">يواصل تشغيل الفيديو عندما يوشك YouTube على إيقافه مؤقتًا ليسألك إن كنت لا تزال تشاهد.</string>
     <string name="disable_auto_captions">تعطيل الترجمة التلقائية</string>
     <string name="disable_auto_captions_description">يمنع الترجمة من التفعيل تلقائيًا.</string>
+    <string name="disable_auto_chapters">تعطيل الفصول التلقائية</string>
+    <string name="disable_auto_chapters_description">يزيل الفصول التي ينشئها YouTube تلقائيًا ويُبقي فصول صاحب الفيديو.</string>
     <string name="caption_language">لغة الترجمة</string>
     <string name="caption_language_description">يشغّل الترجمة بلغة تختارها، ويترجمها تلقائيًا عندما لا تتوفر في الفيديو بهذه اللغة.</string>
     <string name="disable_player_popup_panels">تعطيل اللوحات المنبثقة في المشغّل</string>

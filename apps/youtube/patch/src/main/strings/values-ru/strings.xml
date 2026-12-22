@@ -66,6 +66,8 @@
     <string name="change_form_factor_description">Показывает интерфейс для телефона, планшета или часов на любом устройстве.</string>
     <string name="change_header">Изменить заголовок</string>
     <string name="change_header_description">Меняет логотип вверху слева.</string>
+    <string name="keep_post_images_zoomed">Не сбрасывать масштаб изображений в записях</string>
+    <string name="keep_post_images_zoomed_description">Оставляет изображение в записи увеличенным, когда вы отпускаете его, чтобы можно было перемещаться по нему.</string>
     <string name="long_press_to_select_text">Долгое нажатие для выделения текста</string>
     <string name="long_press_to_select_text_description">Открывает текст названия, комментария, описания или записи, чтобы выделить или скопировать его.</string>
     <string name="change_app_animations">Изменить анимации приложения</string>
@@ -76,6 +78,8 @@
     <string name="change_start_page_description">Открывает выбранную вами страницу вместо главной.</string>
     <string name="compact_miniplayer">Компактный мини-плеер</string>
     <string name="compact_miniplayer_description">Показывает свёрнутое видео в виде полосы над панелью навигации.</string>
+    <string name="continue_watching">Продолжить просмотр</string>
+    <string name="continue_watching_description">Показывает или скрывает мини-плеер с последним недосмотренным видео при запуске YouTube.</string>
     <string name="disable_ambient_mode">Отключить режим подсветки</string>
     <string name="disable_ambient_mode_description">Убирает свечение за плеером.</string>
     <string name="disable_fullscreen_ambient_mode">Отключить режим подсветки в полноэкранном режиме</string>
@@ -83,7 +87,7 @@
     <string name="disable_sign_in_to_tv_popup">Скрыть предложение войти на телевизоре</string>
     <string name="disable_sign_in_to_tv_popup_description">Скрывает предложение войти на телевизоре в вашей сети.</string>
     <string name="miniplayer">Мини-плеер</string>
-    <string name="miniplayer_description">Меняет размер, кнопки и текст мини-плеера.</string>
+    <string name="miniplayer_description">Меняет размер, кнопки и текст мини-плеера или отключает его.</string>
     <string name="navigation_buttons">Панель навигации</string>
     <string name="navigation_buttons_description">Скрывает или меняет кнопки панели навигации и верхней панели.</string>
     <string name="open_videos_fullscreen">Открывать видео на весь экран</string>
@@ -92,6 +96,16 @@
     <string name="return_you_tube_dislike_description">Показывает число отметок «Не нравится» из Return YouTube Dislike, который видит видео, которые вы открываете.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Пропускает спонсорские и другие сегменты, отмеченные сообществом SponsorBlock, которое видит видео, которые вы открываете.</string>
+    <string name="change_tabs">Изменить вкладки</string>
+    <string name="change_tabs_description">Показывает «Подписки» вкладкой вверху главной или кнопкой внизу.</string>
+    <string name="glass_bottom_bar">Стеклянная нижняя панель</string>
+    <string name="glass_bottom_bar_description">Добавляет ещё не выпущенную нижнюю панель YouTube, которая парит над страницей и просвечивает.</string>
+    <string name="change_video_cards">Изменить карточки видео</string>
+    <string name="change_video_cards_description">Показывает видео в лентах в виде новых карточек с кнопками «Нравится», комментариев и сохранения или в виде старых.</string>
+    <string name="restore_old_you_tab">Вернуть старую вкладку «Вы»</string>
+    <string name="restore_old_you_tab_description">Снова показывает плейлисты на вкладке «Вы» рядом друг с другом, а не списком.</string>
+    <string name="show_upload_dates">Показывать даты загрузки</string>
+    <string name="show_upload_dates_description">Показывает дату или месяц загрузки видео вместо прошедшего времени. YouTube видит, какие видео показаны, но без вашего аккаунта.</string>
     <string name="disable_layout_experiments">Отключить эксперименты с интерфейсом</string>
     <string name="disable_layout_experiments_description">Не даёт YouTube внедрять новые варианты интерфейса в это приложение.</string>
     <string name="hide_status_bar">Скрыть строку состояния</string>
@@ -150,6 +164,8 @@
     <string name="disable_inactivity_pause_description">Продолжает воспроизведение, когда YouTube остановил бы видео, чтобы спросить, смотрите ли вы ещё.</string>
     <string name="disable_auto_captions">Отключить автоматические субтитры</string>
     <string name="disable_auto_captions_description">Не даёт субтитрам включаться самостоятельно.</string>
+    <string name="disable_auto_chapters">Отключить автоматические главы</string>
+    <string name="disable_auto_chapters_description">Убирает главы, которые YouTube создаёт сам, и оставляет главы автора.</string>
     <string name="caption_language">Язык субтитров</string>
     <string name="caption_language_description">Включает субтитры на выбранном языке и переводит их, если в видео их нет на этом языке.</string>
     <string name="disable_player_popup_panels">Отключить всплывающие панели плеера</string>

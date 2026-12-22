@@ -66,6 +66,8 @@
     <string name="change_form_factor_description">แสดงเลย์เอาต์ของโทรศัพท์ แท็บเล็ต หรือนาฬิกาบนอุปกรณ์ใดก็ได้</string>
     <string name="change_header">เปลี่ยนส่วนหัว</string>
     <string name="change_header_description">เปลี่ยนโลโก้ที่มุมซ้ายบน</string>
+    <string name="keep_post_images_zoomed">คงการซูมรูปภาพในโพสต์</string>
+    <string name="keep_post_images_zoomed_description">คงการซูมรูปภาพในโพสต์ไว้หลังจากปล่อยนิ้ว เพื่อให้คุณเลื่อนดูในรูปได้</string>
     <string name="long_press_to_select_text">กดค้างเพื่อเลือกข้อความ</string>
     <string name="long_press_to_select_text_description">เปิดข้อความของชื่อ ความคิดเห็น คำอธิบาย หรือโพสต์เพื่อเลือกหรือคัดลอก</string>
     <string name="change_app_animations">เปลี่ยนภาพเคลื่อนไหวของแอป</string>
@@ -76,6 +78,8 @@
     <string name="change_start_page_description">เปิดหน้าที่คุณเลือกแทนหน้าแรก</string>
     <string name="compact_miniplayer">มินิเพลเยอร์แบบกะทัดรัด</string>
     <string name="compact_miniplayer_description">แสดงวิดีโอที่ย่อเป็นแถบเหนือแถบนำทาง</string>
+    <string name="continue_watching">ดูต่อ</string>
+    <string name="continue_watching_description">แสดงหรือซ่อนมินิเพลเยอร์ที่มีวิดีโอล่าสุดที่คุณยังดูไม่จบเมื่อเปิด YouTube</string>
     <string name="disable_ambient_mode">ปิดโหมดแสงแวดล้อม</string>
     <string name="disable_ambient_mode_description">หยุดแสงเรืองด้านหลังโปรแกรมเล่น</string>
     <string name="disable_fullscreen_ambient_mode">ปิดโหมดแสงแวดล้อมแบบเต็มหน้าจอ</string>
@@ -83,7 +87,7 @@
     <string name="disable_sign_in_to_tv_popup">ซ่อนข้อความชวนลงชื่อเข้าใช้ทีวี</string>
     <string name="disable_sign_in_to_tv_popup_description">ซ่อนข้อความชวนลงชื่อเข้าใช้ทีวีในเครือข่ายของคุณ</string>
     <string name="miniplayer">มินิเพลเยอร์</string>
-    <string name="miniplayer_description">เปลี่ยนขนาด ปุ่ม และข้อความของมินิเพลเยอร์</string>
+    <string name="miniplayer_description">เปลี่ยนขนาด ปุ่ม และข้อความของมินิเพลเยอร์ หรือปิดมินิเพลเยอร์</string>
     <string name="navigation_buttons">แถบนำทาง</string>
     <string name="navigation_buttons_description">ซ่อนหรือเปลี่ยนปุ่มของแถบนำทางและแถบด้านบน</string>
     <string name="open_videos_fullscreen">เปิดวิดีโอแบบเต็มหน้าจอ</string>
@@ -92,6 +96,16 @@
     <string name="return_you_tube_dislike_description">แสดงจำนวนไม่ชอบจาก Return YouTube Dislike ซึ่งจะเห็นวิดีโอที่คุณเปิด</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">ข้ามสปอนเซอร์และช่วงอื่นๆ ที่ชุมชน SponsorBlock ทำเครื่องหมายไว้ ซึ่งจะเห็นวิดีโอที่คุณเปิด</string>
+    <string name="change_tabs">เปลี่ยนแท็บ</string>
+    <string name="change_tabs_description">แสดงการติดตามเป็นแท็บที่ด้านบนของหน้าแรกหรือเป็นปุ่มที่ด้านล่าง</string>
+    <string name="glass_bottom_bar">แถบด้านล่างแบบกระจก</string>
+    <string name="glass_bottom_bar_description">เพิ่มแถบด้านล่างที่ YouTube ยังไม่เปิดตัว ซึ่งลอยอยู่เหนือหน้าและมองทะลุเห็นหน้าได้</string>
+    <string name="change_video_cards">เปลี่ยนการ์ดวิดีโอ</string>
+    <string name="change_video_cards_description">แสดงวิดีโอในฟีดเป็นการ์ดแบบใหม่ที่มีปุ่มชอบ ความคิดเห็น และบันทึก หรือเป็นการ์ดแบบเก่า</string>
+    <string name="restore_old_you_tab">นำแท็บ \"คุณ\" แบบเก่ากลับมา</string>
+    <string name="restore_old_you_tab_description">แสดงเพลย์ลิสต์ในแท็บ \"คุณ\" แบบเรียงข้างกันอีกครั้งแทนที่จะเป็นรายการ</string>
+    <string name="show_upload_dates">แสดงวันที่อัปโหลด</string>
+    <string name="show_upload_dates_description">แสดงวันที่หรือเดือนที่อัปโหลดวิดีโอแทนระยะเวลาที่ผ่านมา YouTube จะเห็นว่ามีการแสดงวิดีโอใด โดยไม่มีบัญชีของคุณ</string>
     <string name="disable_layout_experiments">ปิดการทดลองเลย์เอาต์</string>
     <string name="disable_layout_experiments_description">ไม่ให้ YouTube ปล่อยเลย์เอาต์ใหม่ให้แอปนี้</string>
     <string name="hide_status_bar">ซ่อนแถบสถานะ</string>
@@ -150,6 +164,8 @@
     <string name="disable_inactivity_pause_description">เล่นวิดีโอต่อเมื่อ YouTube จะหยุดชั่วคราวเพื่อถามว่าคุณยังดูอยู่หรือไม่</string>
     <string name="disable_auto_captions">ปิดคำบรรยายอัตโนมัติ</string>
     <string name="disable_auto_captions_description">หยุดคำบรรยายไม่ให้เปิดเอง</string>
+    <string name="disable_auto_chapters">ปิดบทอัตโนมัติ</string>
+    <string name="disable_auto_chapters_description">ลบบทที่ YouTube สร้างเองและคงบทของผู้อัปโหลดไว้</string>
     <string name="caption_language">ภาษาคำบรรยาย</string>
     <string name="caption_language_description">เปิดคำบรรยายในภาษาที่คุณเลือก และแปลให้เมื่อวิดีโอไม่มีคำบรรยายภาษานั้น</string>
     <string name="disable_player_popup_panels">ปิดแผงป๊อปอัปของโปรแกรมเล่น</string>

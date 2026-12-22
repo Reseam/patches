@@ -66,6 +66,8 @@
     <string name="change_form_factor_description">کسی بھی آلے پر فون، ٹیبلیٹ یا واچ کا لے آؤٹ دکھاتا ہے۔</string>
     <string name="change_header">ہیڈر تبدیل کریں</string>
     <string name="change_header_description">اوپر کونے میں موجود لوگو بدلتا ہے۔</string>
+    <string name="keep_post_images_zoomed">پوسٹ کی تصاویر زوم رکھیں</string>
+    <string name="keep_post_images_zoomed_description">انگلیاں ہٹانے کے بعد بھی پوسٹ کی تصویر کو زوم رکھتا ہے تاکہ آپ اس میں ادھر ادھر دیکھ سکیں۔</string>
     <string name="long_press_to_select_text">متن منتخب کرنے کے لیے دیر تک دبائیں</string>
     <string name="long_press_to_select_text_description">عنوان، تبصرے، تفصیل یا پوسٹ کا متن منتخب یا کاپی کرنے کے لیے کھولتا ہے۔</string>
     <string name="change_app_animations">ایپ کی اینیمیشنز بدلیں</string>
@@ -76,6 +78,8 @@
     <string name="change_start_page_description">ہوم کے بجائے آپ کی پسند کا صفحہ کھولتا ہے۔</string>
     <string name="compact_miniplayer">کمپیکٹ منی پلیئر</string>
     <string name="compact_miniplayer_description">چھوٹی کی گئی ویڈیو کو نیویگیشن بار کے اوپر ایک پٹی کی شکل میں دکھاتا ہے۔</string>
+    <string name="continue_watching">دیکھنا جاری رکھیں</string>
+    <string name="continue_watching_description">YouTube شروع ہونے پر آپ کی آخری ادھوری ویڈیو والا منی پلیئر دکھاتا یا چھپاتا ہے۔</string>
     <string name="disable_ambient_mode">ایمبیئنٹ موڈ غیر فعال کریں</string>
     <string name="disable_ambient_mode_description">پلیئر کے پیچھے روشنی کا اثر روکتا ہے۔</string>
     <string name="disable_fullscreen_ambient_mode">فل اسکرین ایمبیئنٹ موڈ غیر فعال کریں</string>
@@ -83,7 +87,7 @@
     <string name="disable_sign_in_to_tv_popup">ٹی وی پر سائن ان کا پرامپٹ چھپائیں</string>
     <string name="disable_sign_in_to_tv_popup_description">آپ کے نیٹ ورک پر موجود ٹی وی میں سائن ان کرنے کا پرامپٹ چھپاتا ہے۔</string>
     <string name="miniplayer">منی پلیئر</string>
-    <string name="miniplayer_description">منی پلیئر کا سائز، بٹنز اور متن بدلتا ہے۔</string>
+    <string name="miniplayer_description">منی پلیئر کا سائز، بٹنز اور متن بدلتا ہے یا اسے بند کرتا ہے۔</string>
     <string name="navigation_buttons">نیویگیشن بار</string>
     <string name="navigation_buttons_description">نیویگیشن بار اور اوپری بار کے بٹنز چھپاتا یا بدلتا ہے۔</string>
     <string name="open_videos_fullscreen">ویڈیوز فل اسکرین میں کھولیں</string>
@@ -92,6 +96,16 @@
     <string name="return_you_tube_dislike_description">Return YouTube Dislike سے ناپسند کی تعداد دکھاتا ہے، جو آپ کی کھولی ہوئی ویڈیوز دیکھتا ہے۔</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">اسپانسرز اور SponsorBlock کمیونٹی کے نشان زد کردہ دیگر حصے چھوڑ دیتا ہے، جو آپ کی کھولی ہوئی ویڈیوز دیکھتی ہے۔</string>
+    <string name="change_tabs">ٹیبز بدلیں</string>
+    <string name="change_tabs_description">سبسکرپشنز کو ہوم کے اوپر ٹیب کے طور پر یا نیچے بٹن کے طور پر دکھاتا ہے۔</string>
+    <string name="glass_bottom_bar">نچلا گلاس بار</string>
+    <string name="glass_bottom_bar_description">YouTube کا وہ نچلا بار شامل کرتا ہے جو ابھی جاری نہیں ہوا۔ یہ صفحے کے اوپر تیرتا ہے اور صفحہ اس کے پار دکھائی دیتا ہے۔</string>
+    <string name="change_video_cards">ویڈیو کارڈز بدلیں</string>
+    <string name="change_video_cards_description">فیڈز کی ویڈیوز کو پسند، تبصرہ اور محفوظ کریں بٹنز والے نئے کارڈز یا پرانے کارڈز کی شکل میں دکھاتا ہے۔</string>
+    <string name="restore_old_you_tab">پرانا “آپ” ٹیب واپس لائیں</string>
+    <string name="restore_old_you_tab_description">“آپ” ٹیب پر آپ کی پلے لسٹس کو فہرست کے بجائے دوبارہ ساتھ ساتھ دکھاتا ہے۔</string>
+    <string name="show_upload_dates">اپ لوڈ کی تاریخیں دکھائیں</string>
+    <string name="show_upload_dates_description">کتنی دیر پہلے کے بجائے ویڈیو اپ لوڈ ہونے کی تاریخ یا مہینہ دکھاتا ہے۔ YouTube آپ کے اکاؤنٹ کے بغیر دیکھتا ہے کہ کون سی ویڈیوز دکھائی گئیں۔</string>
     <string name="disable_layout_experiments">لے آؤٹ کے تجربات بند کریں</string>
     <string name="disable_layout_experiments_description">YouTube کو اس ایپ میں نئے لے آؤٹ لانے سے روکتا ہے۔</string>
     <string name="hide_status_bar">اسٹیٹس بار چھپائیں</string>
@@ -150,6 +164,8 @@
     <string name="disable_inactivity_pause_description">جب YouTube یہ پوچھنے کے لیے روکتا کہ کیا آپ ابھی بھی دیکھ رہے ہیں، تب بھی ویڈیو چلتی رہتی ہے۔</string>
     <string name="disable_auto_captions">خودکار کیپشنز غیر فعال کریں</string>
     <string name="disable_auto_captions_description">کیپشنز کو خود سے آن ہونے سے روکتا ہے۔</string>
+    <string name="disable_auto_chapters">خودکار چیپٹرز غیر فعال کریں</string>
+    <string name="disable_auto_chapters_description">YouTube کے خود بنائے ہوئے چیپٹرز ہٹاتا ہے اور اپ لوڈ کرنے والے کے چیپٹرز رکھتا ہے۔</string>
     <string name="caption_language">کیپشنز کی زبان</string>
     <string name="caption_language_description">آپ کی چنی ہوئی زبان میں کیپشنز آن کرتا ہے، اور اگر ویڈیو میں اس زبان کے کیپشنز نہ ہوں تو ان کا ترجمہ کرتا ہے۔</string>
     <string name="disable_player_popup_panels">پلیئر کے پاپ اپ پینلز غیر فعال کریں</string>
