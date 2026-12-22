@@ -17,8 +17,10 @@ import app.reseam.patch.dex.parameterTypes
 import app.reseam.patch.dex.returnType
 import app.reseam.patch.field
 import app.reseam.patch.method
+import app.reseam.patch.methods
 import app.reseam.patch.patch
 import app.reseam.patch.point
+import app.reseam.patch.points
 import app.reseam.patch.settings.section
 import app.reseam.patch.types.MethodRef
 import app.reseam.patch.types.NewField
@@ -85,6 +87,10 @@ private val tapAndHoldSpeedLiteral = tapAndHoldSpeed.point("tap and hold speed l
     opcode(Opcode.CONST_HIGH16)
     literal((2.0f.toRawBits()).toLong())
 }.captureAs("tapSpeed", Type.Float)
+
+private val tapAndHoldComparisons = tapAndHoldSpeed.points("tap and hold speed comparison") {
+    opcode(Opcode.CMPL_FLOAT)
+}
 
 val customPlaybackSpeed = patch(YouTubePatchStrings.customPlaybackSpeed) {
     description(YouTubePatchStrings.customPlaybackSpeedDescription)
@@ -154,7 +160,24 @@ val customPlaybackSpeed = patch(YouTubePatchStrings.customPlaybackSpeed) {
         tapAndHoldSpeedLiteral.after {
             capture("tapSpeed").assign(CustomPlaybackSpeed.getTapAndHoldSpeed())
         }
+        tapAndHoldComparisons.forEach {
+            captureAs("comparison", Type.Int).after {
+                capture("comparison").assign(CustomPlaybackSpeed.compareToTapAndHoldSpeed(capture("comparison")))
+            }
+        }
+        // The server draws the label over the player; the one on the seekbar is the app's own.
         hookLithoText(CustomPlaybackSpeed.onLithoTextLoaded)
+        val tapAndHoldLabel = requireNotNull(resources.id("string", "speedmaster_edu_text")) {
+            "string/speedmaster_edu_text is missing"
+        }.toLong()
+        methods("tap and hold speed labels") { literals(tapAndHoldLabel) }.points("tap and hold speed label") {
+            invokeVirtual { name("getString"); params(Type.Int); returns(Type.String) }
+            argument(1) { literal(tapAndHoldLabel) }
+        }.forEach {
+            next { resultOf(Type.String) }.captureAs("label").after {
+                capture("label").assign(CustomPlaybackSpeed.tapAndHoldLabel(capture("label")))
+            }
+        }
 
         lithoRecyclerViewBinder.before {
             CustomPlaybackSpeed.onFlyoutMenuCreate(param(1))

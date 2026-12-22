@@ -30,13 +30,23 @@ private val configuredTapAndHoldSpeed = loadTapAndHoldSpeed()
 private val multiplierFormat = speedFormat(minimumFractionDigits = 2)
 private val labelFormat = speedFormat(minimumFractionDigits = 0)
 private val buttonFormat = speedFormat(minimumFractionDigits = 1)
+private const val YOUTUBE_TAP_AND_HOLD_SPEED = 2f
 private const val TAP_AND_HOLD_CHIP = "seek_edu_overlay"
+private val speedInLabel = Regex("\\d+")
 private val speedLabel = Regex("\\s*(\\d+(?:\\.\\d+)?)\\s*[x×]\\s*")
 @Volatile private var lastOldMenuTime = 0L
 
 @Export fun customPlaybackSpeedCount(): Int = customPlaybackSpeeds.size
 
 @Export fun getTapAndHoldSpeed(): Float = configuredTapAndHoldSpeed
+
+/** YouTube only speeds up: it keeps a video that already plays at the hold speed or faster as it is. */
+@Export
+fun compareToTapAndHoldSpeed(original: Int): Int =
+    if (configuredTapAndHoldSpeed == YOUTUBE_TAP_AND_HOLD_SPEED) original else -1
+
+@Export fun tapAndHoldLabel(original: String): String =
+    original.replace(speedInLabel, labelFormat.format(configuredTapAndHoldSpeed))
 
 @Export
 fun onLithoTextLoaded(path: StringBuilder?, text: CharSequence?): CharSequence? {
