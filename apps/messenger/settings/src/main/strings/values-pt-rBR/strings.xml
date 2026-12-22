@@ -278,14 +278,14 @@
     <string name="accent_color_material_you">Material You (Android 12 ou mais recente)</string>
     <string name="accent_color_custom">Personalizado</string>
     <string name="custom_accent_color">Cor de destaque personalizada</string>
-    <string name="custom_accent_color_summary">Uma cor hexadecimal, como #0866FF, usada quando Cor de destaque está em Personalizada.</string>
+    <string name="custom_accent_color_summary">Usada quando Cor de destaque está em Personalizada.</string>
     <string name="dark_background">Fundo do modo escuro</string>
     <string name="dark_background_messenger">Cinza do Messenger</string>
     <string name="dark_background_black">Preto puro</string>
     <string name="dark_background_material_you">Material You (Android 12 ou mais recente)</string>
     <string name="dark_background_custom">Personalizado</string>
     <string name="custom_dark_background">Fundo escuro personalizado</string>
-    <string name="custom_dark_background_summary">Uma cor hexadecimal, como #101418, usada quando Fundo do modo escuro está em Personalizada.</string>
+    <string name="custom_dark_background_summary">Usada quando Fundo do modo escuro está em Personalizada.</string>
     <string name="header_words">Palavras do cabeçalho</string>
     <string name="header_words_summary">Aparecem no lugar do logo do Messenger. Deixe vazio para o logo.</string>
     <string name="header_folder">Pasta de arquivos do cabeçalho</string>
@@ -295,7 +295,7 @@
     <string name="header_color_white">Branco</string>
     <string name="header_color_custom">Personalizado</string>
     <string name="custom_header_color">Cor do cabeçalho personalizada</string>
-    <string name="custom_header_color_summary">Uma cor hexadecimal, como #0866FF, usada quando Cor do cabeçalho está em Personalizada.</string>
+    <string name="custom_header_color_summary">Usada quando Cor do cabeçalho está em Personalizada.</string>
     <string name="center_header">Centralizar o cabeçalho</string>
     <string name="square_avatars">Fotos do perfil quadradas</string>
     <string name="round_avatar_corners">Arredondar os cantos</string>

@@ -8,7 +8,6 @@ package app.reseam.youtube.theme
 
 import android.graphics.Color
 import app.reseam.bundle.Logger
-import app.reseam.bundle.color
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.debug
 import app.reseam.youtube.settings.PlayerControlsSettings
@@ -24,8 +23,8 @@ private val hideThumbnail = PlayerControlsSettings.hideSeekbarThumbnail.value
 private val customGradient =
     if (customEnabled)
         intArrayOf(
-            PlayerControlsSettings.seekbarCustomColorPrimary.color,
-            PlayerControlsSettings.seekbarCustomColorAccent.color,
+            PlayerControlsSettings.seekbarCustomColorPrimary.value,
+            PlayerControlsSettings.seekbarCustomColorAccent.value,
         )
     else intArrayOf(originalColor, 0xFFFF2791.toInt())
 private val customColor = customGradient[0]

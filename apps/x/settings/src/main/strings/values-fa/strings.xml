@@ -238,7 +238,7 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">سفارشی</string>
     <string name="custom_accent_color">رنگ تأکیدی سفارشی</string>
-    <string name="custom_accent_color_summary">رنگ هگز مانند #1D9BF0، برای وقتی که «رنگ تأکیدی» روی «سفارشی» است.</string>
+    <string name="custom_accent_color_summary">برای وقتی که «رنگ تأکیدی» روی «سفارشی» است.</string>
     <string name="twitter_branding">نشان تجاری Twitter</string>
     <string name="twitter_branding_summary">نام و پرندهٔ Twitter، «توییت» و «بازتوییت»، نماد و صفحهٔ آغازین آبی، و آبی Twitter به‌عنوان رنگ تأکیدی.</string>
     <string name="default_media_tab">برگهٔ رسانهٔ پیش‌فرض</string>

@@ -544,9 +544,9 @@
     <string name="seekbar_custom_color">Cor personalizada da barra de progresso</string>
     <string name="seekbar_custom_color_summary">Substitui a barra de progresso vermelha por uma cor à sua escolha.</string>
     <string name="seekbar_custom_color_primary">Cor principal da barra de progresso</string>
-    <string name="seekbar_custom_color_primary_summary">Uma cor, como #FF0000, para a parte já reproduzida.</string>
+    <string name="seekbar_custom_color_primary_summary">Cor da parte já reproduzida.</string>
     <string name="seekbar_custom_color_accent">Cor de destaque da barra de progresso</string>
-    <string name="seekbar_custom_color_accent_summary">Uma cor, como #FF2791, para o gradiente da barra de progresso.</string>
+    <string name="seekbar_custom_color_accent_summary">Cor do gradiente da barra de progresso.</string>
     <string name="hide_seekbar">Ocultar barra de progresso</string>
     <string name="hide_seekbar_thumbnail">Ocultar barras de progresso nas miniaturas</string>
     <string name="hide_seekbar_thumbnail_summary">Oculta as barras de progresso nas miniaturas dos vídeos.</string>

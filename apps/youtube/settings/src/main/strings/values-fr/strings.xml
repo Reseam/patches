@@ -544,9 +544,9 @@
     <string name="seekbar_custom_color">Couleur personnalisée de la barre de progression</string>
     <string name="seekbar_custom_color_summary">Remplace la barre de progression rouge par la couleur de votre choix.</string>
     <string name="seekbar_custom_color_primary">Couleur principale de la barre de progression</string>
-    <string name="seekbar_custom_color_primary_summary">Une couleur comme #FF0000 pour la partie lue.</string>
+    <string name="seekbar_custom_color_primary_summary">Couleur de la partie lue.</string>
     <string name="seekbar_custom_color_accent">Couleur d’accent de la barre de progression</string>
-    <string name="seekbar_custom_color_accent_summary">Une couleur comme #FF2791 pour le dégradé de la barre de progression.</string>
+    <string name="seekbar_custom_color_accent_summary">Couleur du dégradé de la barre de progression.</string>
     <string name="hide_seekbar">Masquer la barre de progression</string>
     <string name="hide_seekbar_thumbnail">Masquer les barres de progression des miniatures</string>
     <string name="hide_seekbar_thumbnail_summary">Masque les barres de progression sur les miniatures des vidéos.</string>

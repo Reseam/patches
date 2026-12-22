@@ -276,14 +276,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">سفارشی</string>
     <string name="custom_accent_color">رنگ تأکیدی سفارشی</string>
-    <string name="custom_accent_color_summary">رنگ هگز مانند #0866FF، برای وقتی که «رنگ تأکیدی» روی «سفارشی» است.</string>
+    <string name="custom_accent_color_summary">برای وقتی که «رنگ تأکیدی» روی «سفارشی» است.</string>
     <string name="dark_background">پس‌زمینهٔ حالت تاریک</string>
     <string name="dark_background_messenger">خاکستری Messenger</string>
     <string name="dark_background_black">سیاه کامل</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">سفارشی</string>
     <string name="custom_dark_background">پس‌زمینهٔ تاریک سفارشی</string>
-    <string name="custom_dark_background_summary">رنگ هگز مانند #101418، برای وقتی که «پس‌زمینهٔ حالت تاریک» روی «سفارشی» است.</string>
+    <string name="custom_dark_background_summary">برای وقتی که «پس‌زمینهٔ حالت تاریک» روی «سفارشی» است.</string>
     <string name="header_words">واژه‌های سرصفحه</string>
     <string name="header_words_summary">به‌جای نشان Messenger نمایش داده می‌شوند. برای نشان، خالی بگذارید.</string>
     <string name="header_folder">پوشهٔ فایل‌های سرصفحه</string>
@@ -293,7 +293,7 @@
     <string name="header_color_white">سفید</string>
     <string name="header_color_custom">سفارشی</string>
     <string name="custom_header_color">رنگ سفارشی سرصفحه</string>
-    <string name="custom_header_color_summary">رنگ هگز مانند #0866FF، برای وقتی که «رنگ سرصفحه» روی «سفارشی» است.</string>
+    <string name="custom_header_color_summary">برای وقتی که «رنگ سرصفحه» روی «سفارشی» است.</string>
     <string name="center_header">وسط‌چین کردن سرصفحه</string>
     <string name="square_avatars">عکس‌های نمایهٔ مربعی</string>
     <string name="round_avatar_corners">گرد کردن گوشه‌ها</string>

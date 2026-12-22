@@ -237,7 +237,7 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">カスタム</string>
     <string name="custom_accent_color">カスタムアクセントカラー</string>
-    <string name="custom_accent_color_summary">#1D9BF0 のような 16 進カラー。アクセントカラーがカスタムのときに使われます。</string>
+    <string name="custom_accent_color_summary">アクセントカラーがカスタムのときに使われます。</string>
     <string name="twitter_branding">Twitter ブランド</string>
     <string name="twitter_branding_summary">Twitter の名前と鳥、ツイートとリツイート、青いアイコンとスプラッシュ画面、アクセントのツイッターブルー。</string>
     <string name="default_media_tab">デフォルトのメディアタブ</string>

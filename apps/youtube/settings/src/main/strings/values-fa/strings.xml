@@ -544,9 +544,9 @@
     <string name="seekbar_custom_color">رنگ سفارشی نوار پیشرفت</string>
     <string name="seekbar_custom_color_summary">نوار پیشرفت قرمز را با رنگ دلخواه شما جایگزین می‌کند.</string>
     <string name="seekbar_custom_color_primary">رنگ اصلی نوار پیشرفت</string>
-    <string name="seekbar_custom_color_primary_summary">رنگی مثل #FF0000 برای بخش پخش‌شده.</string>
+    <string name="seekbar_custom_color_primary_summary">رنگ بخش پخش‌شده.</string>
     <string name="seekbar_custom_color_accent">رنگ تأکیدی نوار پیشرفت</string>
-    <string name="seekbar_custom_color_accent_summary">رنگی مثل #FF2791 برای گرادیان نوار پیشرفت.</string>
+    <string name="seekbar_custom_color_accent_summary">رنگ گرادیان نوار پیشرفت.</string>
     <string name="hide_seekbar">پنهان کردن نوار پیشرفت</string>
     <string name="hide_seekbar_thumbnail">پنهان کردن نوار پیشرفت تصاویر کوچک</string>
     <string name="hide_seekbar_thumbnail_summary">نوارهای پیشرفت روی تصاویر کوچک ویدیوها را پنهان می‌کند.</string>

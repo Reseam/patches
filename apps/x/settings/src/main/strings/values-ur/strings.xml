@@ -238,7 +238,7 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">حسب ضرورت</string>
     <string name="custom_accent_color">حسب ضرورت ایکسنٹ رنگ</string>
-    <string name="custom_accent_color_summary">ہیکس رنگ، جیسے #1D9BF0، جو ایکسنٹ رنگ “حسب ضرورت” ہونے پر استعمال ہوتا ہے۔</string>
+    <string name="custom_accent_color_summary">ایکسنٹ رنگ “حسب ضرورت” ہونے پر استعمال ہوتا ہے۔</string>
     <string name="twitter_branding">Twitter برانڈنگ</string>
     <string name="twitter_branding_summary">Twitter کا نام اور پرندہ، ٹویٹ اور ری ٹویٹ، نیلا آئیکن اور اسپلیش اسکرین، اور ایکسنٹ کے طور پر Twitter نیلا۔</string>
     <string name="default_media_tab">ڈیفالٹ میڈیا ٹیب</string>

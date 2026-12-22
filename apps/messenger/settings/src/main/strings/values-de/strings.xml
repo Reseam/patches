@@ -276,14 +276,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">Benutzerdefiniert</string>
     <string name="custom_accent_color">Eigene Akzentfarbe</string>
-    <string name="custom_accent_color_summary">Eine Hex-Farbe wie #0866FF. Wird verwendet, wenn die Akzentfarbe auf Benutzerdefiniert steht.</string>
+    <string name="custom_accent_color_summary">Wird verwendet, wenn die Akzentfarbe auf Benutzerdefiniert steht.</string>
     <string name="dark_background">Hintergrund im Dunkelmodus</string>
     <string name="dark_background_messenger">Messenger-Grau</string>
     <string name="dark_background_black">Reines Schwarz</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">Benutzerdefiniert</string>
     <string name="custom_dark_background">Eigener dunkler Hintergrund</string>
-    <string name="custom_dark_background_summary">Eine Hex-Farbe wie #101418. Wird verwendet, wenn der Hintergrund im Dunkelmodus auf Benutzerdefiniert steht.</string>
+    <string name="custom_dark_background_summary">Wird verwendet, wenn der Hintergrund im Dunkelmodus auf Benutzerdefiniert steht.</string>
     <string name="header_words">Kopfzeilentext</string>
     <string name="header_words_summary">Wird statt des Messenger-Logos angezeigt. Leer lassen für das Logo.</string>
     <string name="header_folder">Ordner für Kopfzeilendateien</string>
@@ -293,7 +293,7 @@
     <string name="header_color_white">Weiß</string>
     <string name="header_color_custom">Benutzerdefiniert</string>
     <string name="custom_header_color">Eigene Kopfzeilenfarbe</string>
-    <string name="custom_header_color_summary">Eine Hex-Farbe wie #0866FF. Wird verwendet, wenn die Kopfzeilenfarbe auf Benutzerdefiniert steht.</string>
+    <string name="custom_header_color_summary">Wird verwendet, wenn die Kopfzeilenfarbe auf Benutzerdefiniert steht.</string>
     <string name="center_header">Kopfzeile zentrieren</string>
     <string name="square_avatars">Eckige Profilbilder</string>
     <string name="round_avatar_corners">Ecken abrunden</string>

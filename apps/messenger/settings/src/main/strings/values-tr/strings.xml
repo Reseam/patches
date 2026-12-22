@@ -276,14 +276,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">Özel</string>
     <string name="custom_accent_color">Özel vurgu rengi</string>
-    <string name="custom_accent_color_summary">Vurgu rengi Özel olduğunda kullanılan, #0866FF gibi bir onaltılık renk.</string>
+    <string name="custom_accent_color_summary">Vurgu rengi Özel olduğunda kullanılır.</string>
     <string name="dark_background">Karanlık mod arka planı</string>
     <string name="dark_background_messenger">Messenger grisi</string>
     <string name="dark_background_black">Tam siyah</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">Özel</string>
     <string name="custom_dark_background">Özel karanlık arka plan</string>
-    <string name="custom_dark_background_summary">Karanlık mod arka planı Özel olduğunda kullanılan, #101418 gibi bir onaltılık renk.</string>
+    <string name="custom_dark_background_summary">Karanlık mod arka planı Özel olduğunda kullanılır.</string>
     <string name="header_words">Başlık sözcükleri</string>
     <string name="header_words_summary">Messenger logosu yerine gösterilir. Logo için boş bırakın.</string>
     <string name="header_folder">Başlık dosyaları klasörü</string>
@@ -293,7 +293,7 @@
     <string name="header_color_white">Beyaz</string>
     <string name="header_color_custom">Özel</string>
     <string name="custom_header_color">Özel başlık rengi</string>
-    <string name="custom_header_color_summary">Başlık rengi Özel olduğunda kullanılan, #0866FF gibi bir onaltılık renk.</string>
+    <string name="custom_header_color_summary">Başlık rengi Özel olduğunda kullanılır.</string>
     <string name="center_header">Başlığı ortala</string>
     <string name="square_avatars">Kare profil resimleri</string>
     <string name="round_avatar_corners">Köşeleri yuvarla</string>

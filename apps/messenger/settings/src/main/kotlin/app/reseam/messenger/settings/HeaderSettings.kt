@@ -7,6 +7,7 @@ import app.reseam.patch.settings.Choice
 import app.reseam.patch.settings.SettingsGroup
 import app.reseam.patch.settings.Vector
 import app.reseam.patch.settings.choice
+import app.reseam.patch.settings.color
 import app.reseam.patch.settings.folder
 import app.reseam.patch.settings.text
 import app.reseam.patch.settings.toggle
@@ -23,6 +24,6 @@ object HeaderSettings : SettingsGroup(MessengerStrings) {
         ),
         icon = Vector.lucide("palette"),
     )
-    val customHeaderColor by text(default = "#0866FF", icon = Vector.lucide("pipette"))
+    val customHeaderColor by color(default = 0xFF0866FF, icon = Vector.lucide("pipette"))
     val centerHeader by toggle(default = false, icon = Vector.lucide("align-center-horizontal"))
 }

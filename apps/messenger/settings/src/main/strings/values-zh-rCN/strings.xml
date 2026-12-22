@@ -274,14 +274,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">自定义</string>
     <string name="custom_accent_color">自定义强调色</string>
-    <string name="custom_accent_color_summary">十六进制颜色，例如 #0866FF，在“强调色”设为“自定义”时使用。</string>
+    <string name="custom_accent_color_summary">在“强调色”设为“自定义”时使用。</string>
     <string name="dark_background">深色模式背景</string>
     <string name="dark_background_messenger">Messenger 灰</string>
     <string name="dark_background_black">纯黑</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">自定义</string>
     <string name="custom_dark_background">自定义深色背景</string>
-    <string name="custom_dark_background_summary">十六进制颜色，例如 #101418，在“深色模式背景”设为“自定义”时使用。</string>
+    <string name="custom_dark_background_summary">在“深色模式背景”设为“自定义”时使用。</string>
     <string name="header_words">页眉文字</string>
     <string name="header_words_summary">代替 Messenger 标志显示。留空则显示标志。</string>
     <string name="header_folder">页眉文件夹</string>
@@ -291,7 +291,7 @@
     <string name="header_color_white">白色</string>
     <string name="header_color_custom">自定义</string>
     <string name="custom_header_color">自定义页眉颜色</string>
-    <string name="custom_header_color_summary">十六进制颜色，例如 #0866FF，在“页眉颜色”设为“自定义”时使用。</string>
+    <string name="custom_header_color_summary">在“页眉颜色”设为“自定义”时使用。</string>
     <string name="center_header">页眉居中</string>
     <string name="square_avatars">方形头像</string>
     <string name="round_avatar_corners">圆角</string>

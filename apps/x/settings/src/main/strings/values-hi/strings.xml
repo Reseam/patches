@@ -238,7 +238,7 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">कस्टम</string>
     <string name="custom_accent_color">कस्टम एक्सेंट रंग</string>
-    <string name="custom_accent_color_summary">कोई hex रंग, जैसे #1D9BF0, जो तब इस्तेमाल होता है जब एक्सेंट रंग कस्टम पर हो।</string>
+    <string name="custom_accent_color_summary">तब इस्तेमाल होता है जब एक्सेंट रंग कस्टम पर हो।</string>
     <string name="twitter_branding">Twitter ब्रांडिंग</string>
     <string name="twitter_branding_summary">Twitter नाम और चिड़िया, Tweet और Retweet, नीला आइकन और स्प्लैश स्क्रीन, और एक्सेंट के रूप में Twitter वाला नीला।</string>
     <string name="default_media_tab">डिफ़ॉल्ट मीडिया टैब</string>

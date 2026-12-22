@@ -280,14 +280,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">Свой</string>
     <string name="custom_accent_color">Свой акцентный цвет</string>
-    <string name="custom_accent_color_summary">Цвет в формате hex, например #0866FF. Используется, когда для акцентного цвета выбрано «Свой».</string>
+    <string name="custom_accent_color_summary">Используется, когда для акцентного цвета выбрано «Свой».</string>
     <string name="dark_background">Фон тёмной темы</string>
     <string name="dark_background_messenger">Серый Messenger</string>
     <string name="dark_background_black">Чисто чёрный</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">Свой</string>
     <string name="custom_dark_background">Свой тёмный фон</string>
-    <string name="custom_dark_background_summary">Цвет в формате hex, например #101418. Используется, когда для фона тёмной темы выбрано «Свой».</string>
+    <string name="custom_dark_background_summary">Используется, когда для фона тёмной темы выбрано «Свой».</string>
     <string name="header_words">Слова заголовка</string>
     <string name="header_words_summary">Показываются вместо логотипа Messenger. Оставьте пустым для логотипа.</string>
     <string name="header_folder">Папка файлов заголовка</string>
@@ -297,7 +297,7 @@
     <string name="header_color_white">Белый</string>
     <string name="header_color_custom">Свой</string>
     <string name="custom_header_color">Свой цвет заголовка</string>
-    <string name="custom_header_color_summary">Цвет в формате hex, например #0866FF. Используется, когда для цвета заголовка выбрано «Свой».</string>
+    <string name="custom_header_color_summary">Используется, когда для цвета заголовка выбрано «Свой».</string>
     <string name="center_header">Заголовок по центру</string>
     <string name="square_avatars">Квадратные фото профиля</string>
     <string name="round_avatar_corners">Скруглить углы</string>

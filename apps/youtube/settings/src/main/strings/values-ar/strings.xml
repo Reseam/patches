@@ -544,9 +544,9 @@
     <string name="seekbar_custom_color">لون مخصص لشريط التقدم</string>
     <string name="seekbar_custom_color_summary">يستبدل شريط التقدم الأحمر بلون من اختيارك.</string>
     <string name="seekbar_custom_color_primary">اللون الأساسي لشريط التقدم</string>
-    <string name="seekbar_custom_color_primary_summary">لون مثل #FF0000 للجزء الذي تم تشغيله.</string>
+    <string name="seekbar_custom_color_primary_summary">لون الجزء الذي تم تشغيله.</string>
     <string name="seekbar_custom_color_accent">لون التمييز لشريط التقدم</string>
-    <string name="seekbar_custom_color_accent_summary">لون مثل #FF2791 لتدرّج شريط التقدم.</string>
+    <string name="seekbar_custom_color_accent_summary">لون تدرّج شريط التقدم.</string>
     <string name="hide_seekbar">إخفاء شريط التقدم</string>
     <string name="hide_seekbar_thumbnail">إخفاء أشرطة التقدم في الصور المصغّرة</string>
     <string name="hide_seekbar_thumbnail_summary">يُخفي أشرطة التقدم على الصور المصغّرة للفيديوهات.</string>

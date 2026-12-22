@@ -551,9 +551,9 @@
     <string name="seekbar_custom_color">Custom seekbar color</string>
     <string name="seekbar_custom_color_summary">Replaces the red seekbar with a color of your choice.</string>
     <string name="seekbar_custom_color_primary">Primary seekbar color</string>
-    <string name="seekbar_custom_color_primary_summary">A color such as #FF0000 for the played part.</string>
+    <string name="seekbar_custom_color_primary_summary">Color of the played part.</string>
     <string name="seekbar_custom_color_accent">Seekbar accent color</string>
-    <string name="seekbar_custom_color_accent_summary">A color such as #FF2791 for the seekbar gradient.</string>
+    <string name="seekbar_custom_color_accent_summary">Color of the seekbar gradient.</string>
     <string name="hide_seekbar">Hide seekbar</string>
     <string name="hide_seekbar_thumbnail">Hide thumbnail progress bars</string>
     <string name="hide_seekbar_thumbnail_summary">Hides the progress bars on video thumbnails.</string>

@@ -544,9 +544,9 @@
     <string name="seekbar_custom_color">สีแถบเลื่อนที่กำหนดเอง</string>
     <string name="seekbar_custom_color_summary">แทนที่แถบเลื่อนสีแดงด้วยสีที่คุณเลือก</string>
     <string name="seekbar_custom_color_primary">สีหลักของแถบเลื่อน</string>
-    <string name="seekbar_custom_color_primary_summary">สีสำหรับส่วนที่เล่นแล้ว เช่น #FF0000</string>
+    <string name="seekbar_custom_color_primary_summary">สีสำหรับส่วนที่เล่นแล้ว</string>
     <string name="seekbar_custom_color_accent">สีเน้นของแถบเลื่อน</string>
-    <string name="seekbar_custom_color_accent_summary">สีสำหรับการไล่สีของแถบเลื่อน เช่น #FF2791</string>
+    <string name="seekbar_custom_color_accent_summary">สีสำหรับการไล่สีของแถบเลื่อน</string>
     <string name="hide_seekbar">ซ่อนแถบเลื่อน</string>
     <string name="hide_seekbar_thumbnail">ซ่อนแถบความคืบหน้าบนภาพขนาดย่อ</string>
     <string name="hide_seekbar_thumbnail_summary">ซ่อนแถบความคืบหน้าบนภาพขนาดย่อของวิดีโอ</string>

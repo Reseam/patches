@@ -544,9 +544,9 @@
     <string name="seekbar_custom_color">प्रोग्रेस बार का कस्टम रंग</string>
     <string name="seekbar_custom_color_summary">लाल प्रोग्रेस बार की जगह आपकी पसंद का रंग लगाता है।</string>
     <string name="seekbar_custom_color_primary">प्रोग्रेस बार का मुख्य रंग</string>
-    <string name="seekbar_custom_color_primary_summary">चल चुके हिस्से के लिए कोई रंग, जैसे #FF0000।</string>
+    <string name="seekbar_custom_color_primary_summary">चल चुके हिस्से का रंग।</string>
     <string name="seekbar_custom_color_accent">प्रोग्रेस बार का एक्सेंट रंग</string>
-    <string name="seekbar_custom_color_accent_summary">प्रोग्रेस बार के ग्रेडिएंट के लिए कोई रंग, जैसे #FF2791।</string>
+    <string name="seekbar_custom_color_accent_summary">प्रोग्रेस बार के ग्रेडिएंट का रंग।</string>
     <string name="hide_seekbar">प्रोग्रेस बार छिपाएँ</string>
     <string name="hide_seekbar_thumbnail">थंबनेल के प्रोग्रेस बार छिपाएँ</string>
     <string name="hide_seekbar_thumbnail_summary">वीडियो के थंबनेल पर प्रोग्रेस बार छिपाता है।</string>

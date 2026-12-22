@@ -544,9 +544,9 @@
     <string name="seekbar_custom_color">Màu thanh tiến trình tùy chỉnh</string>
     <string name="seekbar_custom_color_summary">Thay thanh tiến trình màu đỏ bằng màu bạn chọn.</string>
     <string name="seekbar_custom_color_primary">Màu chính của thanh tiến trình</string>
-    <string name="seekbar_custom_color_primary_summary">Màu như #FF0000 cho phần đã phát.</string>
+    <string name="seekbar_custom_color_primary_summary">Màu cho phần đã phát.</string>
     <string name="seekbar_custom_color_accent">Màu nhấn của thanh tiến trình</string>
-    <string name="seekbar_custom_color_accent_summary">Màu như #FF2791 cho hiệu ứng chuyển màu của thanh tiến trình.</string>
+    <string name="seekbar_custom_color_accent_summary">Màu cho hiệu ứng chuyển màu của thanh tiến trình.</string>
     <string name="hide_seekbar">Ẩn thanh tiến trình</string>
     <string name="hide_seekbar_thumbnail">Ẩn thanh tiến trình trên hình thu nhỏ</string>
     <string name="hide_seekbar_thumbnail_summary">Ẩn thanh tiến trình trên hình thu nhỏ video.</string>

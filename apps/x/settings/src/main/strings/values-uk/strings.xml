@@ -240,7 +240,7 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">Власний</string>
     <string name="custom_accent_color">Власний акцентний колір</string>
-    <string name="custom_accent_color_summary">Шістнадцятковий колір, як-от #1D9BF0, що використовується, коли «Акцентний колір» має значення «Власний».</string>
+    <string name="custom_accent_color_summary">Використовується, коли «Акцентний колір» має значення «Власний».</string>
     <string name="twitter_branding">Бренд Twitter</string>
     <string name="twitter_branding_summary">Назва й пташка Twitter, «Твіт» і «Ретвіт», синій значок і заставка, а також синій Twitter як акцент.</string>
     <string name="default_media_tab">Вкладка медіа за замовчуванням</string>

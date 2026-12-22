@@ -237,7 +237,7 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">Kustom</string>
     <string name="custom_accent_color">Warna aksen kustom</string>
-    <string name="custom_accent_color_summary">Warna heksadesimal seperti #1D9BF0, digunakan saat Warna aksen diatur ke Kustom.</string>
+    <string name="custom_accent_color_summary">Digunakan saat Warna aksen diatur ke Kustom.</string>
     <string name="twitter_branding">Branding Twitter</string>
     <string name="twitter_branding_summary">Nama dan burung Twitter, Tweet dan Retweet, ikon dan layar pembuka biru, serta biru Twitter sebagai aksen.</string>
     <string name="default_media_tab">Tab media default</string>

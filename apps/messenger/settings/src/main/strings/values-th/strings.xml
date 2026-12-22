@@ -274,14 +274,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">กำหนดเอง</string>
     <string name="custom_accent_color">สีเน้นที่กำหนดเอง</string>
-    <string name="custom_accent_color_summary">สีฐานสิบหก เช่น #0866FF ใช้เมื่อสีเน้นเป็น \"กำหนดเอง\"</string>
+    <string name="custom_accent_color_summary">ใช้เมื่อสีเน้นเป็น \"กำหนดเอง\"</string>
     <string name="dark_background">พื้นหลังโหมดมืด</string>
     <string name="dark_background_messenger">สีเทา Messenger</string>
     <string name="dark_background_black">ดำสนิท</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">กำหนดเอง</string>
     <string name="custom_dark_background">พื้นหลังมืดที่กำหนดเอง</string>
-    <string name="custom_dark_background_summary">สีฐานสิบหก เช่น #101418 ใช้เมื่อพื้นหลังโหมดมืดเป็น \"กำหนดเอง\"</string>
+    <string name="custom_dark_background_summary">ใช้เมื่อพื้นหลังโหมดมืดเป็น \"กำหนดเอง\"</string>
     <string name="header_words">คำในส่วนหัว</string>
     <string name="header_words_summary">แสดงแทนโลโก้ Messenger เว้นว่างไว้เพื่อแสดงโลโก้</string>
     <string name="header_folder">โฟลเดอร์ไฟล์ส่วนหัว</string>
@@ -291,7 +291,7 @@
     <string name="header_color_white">ขาว</string>
     <string name="header_color_custom">กำหนดเอง</string>
     <string name="custom_header_color">สีส่วนหัวที่กำหนดเอง</string>
-    <string name="custom_header_color_summary">สีฐานสิบหก เช่น #0866FF ใช้เมื่อสีส่วนหัวเป็น \"กำหนดเอง\"</string>
+    <string name="custom_header_color_summary">ใช้เมื่อสีส่วนหัวเป็น \"กำหนดเอง\"</string>
     <string name="center_header">จัดส่วนหัวไว้ตรงกลาง</string>
     <string name="square_avatars">รูปโปรไฟล์ทรงสี่เหลี่ยม</string>
     <string name="round_avatar_corners">มุมโค้งมน</string>

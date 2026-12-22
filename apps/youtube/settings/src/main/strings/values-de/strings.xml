@@ -544,9 +544,9 @@
     <string name="seekbar_custom_color">Eigene Farbe der Fortschrittsleiste</string>
     <string name="seekbar_custom_color_summary">Ersetzt die rote Fortschrittsleiste durch eine Farbe deiner Wahl.</string>
     <string name="seekbar_custom_color_primary">Hauptfarbe der Fortschrittsleiste</string>
-    <string name="seekbar_custom_color_primary_summary">Eine Farbe wie #FF0000 für den abgespielten Teil.</string>
+    <string name="seekbar_custom_color_primary_summary">Farbe für den abgespielten Teil.</string>
     <string name="seekbar_custom_color_accent">Akzentfarbe der Fortschrittsleiste</string>
-    <string name="seekbar_custom_color_accent_summary">Eine Farbe wie #FF2791 für den Verlauf der Fortschrittsleiste.</string>
+    <string name="seekbar_custom_color_accent_summary">Farbe für den Verlauf der Fortschrittsleiste.</string>
     <string name="hide_seekbar">Fortschrittsleiste ausblenden</string>
     <string name="hide_seekbar_thumbnail">Fortschrittsbalken an Thumbnails ausblenden</string>
     <string name="hide_seekbar_thumbnail_summary">Blendet die Fortschrittsbalken an Video-Thumbnails aus.</string>

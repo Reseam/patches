@@ -237,7 +237,7 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">กำหนดเอง</string>
     <string name="custom_accent_color">สีเน้นที่กำหนดเอง</string>
-    <string name="custom_accent_color_summary">สีฐานสิบหก เช่น #1D9BF0 ใช้เมื่อสีเน้นเป็น \"กำหนดเอง\"</string>
+    <string name="custom_accent_color_summary">ใช้เมื่อสีเน้นเป็น \"กำหนดเอง\"</string>
     <string name="twitter_branding">แบรนด์ Twitter</string>
     <string name="twitter_branding_summary">ชื่อและนก Twitter ทวีตและรีทวีต ไอคอนและหน้าจอเริ่มต้นสีน้ำเงิน และใช้น้ำเงิน Twitter เป็นสีเน้น</string>
     <string name="default_media_tab">แท็บสื่อเริ่มต้น</string>

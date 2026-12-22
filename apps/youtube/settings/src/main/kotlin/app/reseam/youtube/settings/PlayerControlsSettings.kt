@@ -6,6 +6,7 @@ package app.reseam.youtube.settings
 import app.reseam.patch.settings.Choice
 import app.reseam.patch.settings.SettingsGroup
 import app.reseam.patch.settings.choice
+import app.reseam.patch.settings.color
 import app.reseam.patch.settings.text
 import app.reseam.patch.settings.toggle
 
@@ -55,8 +56,8 @@ object PlayerControlsSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
                 ),
         )
     val swipeOverlayBackgroundOpacity by text(default = "70")
-    val swipeOverlayProgressBrightnessColor by text(default = "#FFFFFFFF")
-    val swipeOverlayProgressVolumeColor by text(default = "#FFFFFFFF")
+    val swipeOverlayProgressBrightnessColor by color(default = 0xFFFFFFFF, opacity = true)
+    val swipeOverlayProgressVolumeColor by color(default = 0xFFFFFFFF, opacity = true)
     val swipeTextOverlaySize by text(default = "22")
     val swipeOverlayTimeout by text(default = "1000")
     val swipeThreshold by text(default = "30")
@@ -71,8 +72,8 @@ object PlayerControlsSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val hapticsSeekUndo by toggle(default = false)
     val hapticsZoom by toggle(default = false)
     val seekbarCustomColor by toggle(default = false)
-    val seekbarCustomColorPrimary by text(default = "#FFFF0033")
-    val seekbarCustomColorAccent by text(default = "#FFFF2791")
+    val seekbarCustomColorPrimary by color(default = 0xFFFF0033, opacity = true)
+    val seekbarCustomColorAccent by color(default = 0xFFFF2791, opacity = true)
     val hideSeekbar by toggle(default = false)
     val hideSeekbarThumbnail by toggle(default = false)
     val slideToSeek by toggle(default = false)

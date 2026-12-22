@@ -276,14 +276,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">حسب ضرورت</string>
     <string name="custom_accent_color">حسب ضرورت ایکسنٹ رنگ</string>
-    <string name="custom_accent_color_summary">ہیکس رنگ، جیسے #0866FF، جو ایکسنٹ رنگ “حسب ضرورت” ہونے پر استعمال ہوتا ہے۔</string>
+    <string name="custom_accent_color_summary">ایکسنٹ رنگ “حسب ضرورت” ہونے پر استعمال ہوتا ہے۔</string>
     <string name="dark_background">ڈارک موڈ کا پس منظر</string>
     <string name="dark_background_messenger">Messenger گرے</string>
     <string name="dark_background_black">بالکل سیاہ</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">حسب ضرورت</string>
     <string name="custom_dark_background">حسب ضرورت ڈارک پس منظر</string>
-    <string name="custom_dark_background_summary">ہیکس رنگ، جیسے #101418، جو ڈارک موڈ کا پس منظر “حسب ضرورت” ہونے پر استعمال ہوتا ہے۔</string>
+    <string name="custom_dark_background_summary">ڈارک موڈ کا پس منظر “حسب ضرورت” ہونے پر استعمال ہوتا ہے۔</string>
     <string name="header_words">ہیڈر کے الفاظ</string>
     <string name="header_words_summary">Messenger لوگو کی جگہ دکھتے ہیں۔ لوگو کے لیے خالی چھوڑیں۔</string>
     <string name="header_folder">ہیڈر فائلز کا فولڈر</string>
@@ -293,7 +293,7 @@
     <string name="header_color_white">سفید</string>
     <string name="header_color_custom">حسب ضرورت</string>
     <string name="custom_header_color">ہیڈر کا حسب ضرورت رنگ</string>
-    <string name="custom_header_color_summary">ہیکس رنگ، جیسے #0866FF، جو ہیڈر کا رنگ “حسب ضرورت” ہونے پر استعمال ہوتا ہے۔</string>
+    <string name="custom_header_color_summary">ہیڈر کا رنگ “حسب ضرورت” ہونے پر استعمال ہوتا ہے۔</string>
     <string name="center_header">ہیڈر درمیان میں رکھیں</string>
     <string name="square_avatars">مربع پروفائل تصاویر</string>
     <string name="round_avatar_corners">کونے گول کریں</string>

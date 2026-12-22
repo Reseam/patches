@@ -544,9 +544,9 @@
     <string name="seekbar_custom_color">Colore personalizzato della barra di avanzamento</string>
     <string name="seekbar_custom_color_summary">Sostituisce la barra di avanzamento rossa con un colore a tua scelta.</string>
     <string name="seekbar_custom_color_primary">Colore principale della barra di avanzamento</string>
-    <string name="seekbar_custom_color_primary_summary">Un colore come #FF0000 per la parte riprodotta.</string>
+    <string name="seekbar_custom_color_primary_summary">Colore della parte riprodotta.</string>
     <string name="seekbar_custom_color_accent">Colore di accento della barra di avanzamento</string>
-    <string name="seekbar_custom_color_accent_summary">Un colore come #FF2791 per la sfumatura della barra di avanzamento.</string>
+    <string name="seekbar_custom_color_accent_summary">Colore della sfumatura della barra di avanzamento.</string>
     <string name="hide_seekbar">Nascondi la barra di avanzamento</string>
     <string name="hide_seekbar_thumbnail">Nascondi le barre di avanzamento delle miniature</string>
     <string name="hide_seekbar_thumbnail_summary">Nasconde le barre di avanzamento sulle miniature dei video.</string>

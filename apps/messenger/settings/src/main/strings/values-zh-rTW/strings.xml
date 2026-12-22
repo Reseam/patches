@@ -274,14 +274,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">自訂</string>
     <string name="custom_accent_color">自訂強調色</string>
-    <string name="custom_accent_color_summary">十六進位顏色，例如 #0866FF，在「強調色」設為「自訂」時使用。</string>
+    <string name="custom_accent_color_summary">在「強調色」設為「自訂」時使用。</string>
     <string name="dark_background">深色模式背景</string>
     <string name="dark_background_messenger">Messenger 灰</string>
     <string name="dark_background_black">純黑</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">自訂</string>
     <string name="custom_dark_background">自訂深色背景</string>
-    <string name="custom_dark_background_summary">十六進位顏色，例如 #101418，在「深色模式背景」設為「自訂」時使用。</string>
+    <string name="custom_dark_background_summary">在「深色模式背景」設為「自訂」時使用。</string>
     <string name="header_words">頁首文字</string>
     <string name="header_words_summary">取代 Messenger 標誌顯示。留空則顯示標誌。</string>
     <string name="header_folder">頁首檔案資料夾</string>
@@ -291,7 +291,7 @@
     <string name="header_color_white">白色</string>
     <string name="header_color_custom">自訂</string>
     <string name="custom_header_color">自訂頁首顏色</string>
-    <string name="custom_header_color_summary">十六進位顏色，例如 #0866FF，在「頁首顏色」設為「自訂」時使用。</string>
+    <string name="custom_header_color_summary">在「頁首顏色」設為「自訂」時使用。</string>
     <string name="center_header">頁首置中</string>
     <string name="square_avatars">方形大頭貼照</string>
     <string name="round_avatar_corners">圓角</string>

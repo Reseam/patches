@@ -544,9 +544,9 @@
     <string name="seekbar_custom_color">Własny kolor paska przewijania</string>
     <string name="seekbar_custom_color_summary">Zastępuje czerwony pasek przewijania wybranym kolorem.</string>
     <string name="seekbar_custom_color_primary">Główny kolor paska przewijania</string>
-    <string name="seekbar_custom_color_primary_summary">Kolor, np. #FF0000, dla odtworzonej części.</string>
+    <string name="seekbar_custom_color_primary_summary">Kolor odtworzonej części.</string>
     <string name="seekbar_custom_color_accent">Kolor akcentu paska przewijania</string>
-    <string name="seekbar_custom_color_accent_summary">Kolor, np. #FF2791, dla gradientu paska przewijania.</string>
+    <string name="seekbar_custom_color_accent_summary">Kolor gradientu paska przewijania.</string>
     <string name="hide_seekbar">Ukryj pasek przewijania</string>
     <string name="hide_seekbar_thumbnail">Ukryj paski postępu na miniaturach</string>
     <string name="hide_seekbar_thumbnail_summary">Ukrywa paski postępu na miniaturach filmów.</string>

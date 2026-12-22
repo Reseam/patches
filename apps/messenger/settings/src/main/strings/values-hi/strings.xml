@@ -276,14 +276,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">कस्टम</string>
     <string name="custom_accent_color">कस्टम एक्सेंट रंग</string>
-    <string name="custom_accent_color_summary">कोई hex रंग, जैसे #0866FF, जो तब इस्तेमाल होता है जब एक्सेंट रंग कस्टम पर हो।</string>
+    <string name="custom_accent_color_summary">तब इस्तेमाल होता है जब एक्सेंट रंग कस्टम पर हो।</string>
     <string name="dark_background">डार्क मोड का बैकग्राउंड</string>
     <string name="dark_background_messenger">Messenger ग्रे</string>
     <string name="dark_background_black">पूरी तरह काला</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">कस्टम</string>
     <string name="custom_dark_background">कस्टम डार्क बैकग्राउंड</string>
-    <string name="custom_dark_background_summary">कोई hex रंग, जैसे #101418, जो तब इस्तेमाल होता है जब डार्क मोड का बैकग्राउंड कस्टम पर हो।</string>
+    <string name="custom_dark_background_summary">तब इस्तेमाल होता है जब डार्क मोड का बैकग्राउंड कस्टम पर हो।</string>
     <string name="header_words">हेडर के शब्द</string>
     <string name="header_words_summary">Messenger लोगो की जगह दिखते हैं। लोगो के लिए खाली छोड़ें।</string>
     <string name="header_folder">हेडर फ़ाइलों का फ़ोल्डर</string>
@@ -293,7 +293,7 @@
     <string name="header_color_white">सफ़ेद</string>
     <string name="header_color_custom">कस्टम</string>
     <string name="custom_header_color">हेडर का कस्टम रंग</string>
-    <string name="custom_header_color_summary">कोई hex रंग, जैसे #0866FF, जो तब इस्तेमाल होता है जब हेडर का रंग कस्टम पर हो।</string>
+    <string name="custom_header_color_summary">तब इस्तेमाल होता है जब हेडर का रंग कस्टम पर हो।</string>
     <string name="center_header">हेडर बीच में रखें</string>
     <string name="square_avatars">चौकोर प्रोफ़ाइल फ़ोटो</string>
     <string name="round_avatar_corners">कोने गोल करें</string>

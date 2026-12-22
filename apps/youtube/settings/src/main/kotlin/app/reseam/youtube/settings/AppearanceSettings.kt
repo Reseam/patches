@@ -7,20 +7,21 @@ import app.reseam.patch.settings.Choice
 import app.reseam.patch.settings.SettingsGroup
 import app.reseam.patch.settings.Verbatim
 import app.reseam.patch.settings.choice
+import app.reseam.patch.settings.color
 import app.reseam.patch.settings.text
 import app.reseam.patch.settings.toggle
 
 object AppearanceSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
-    val sbSponsorColor by text(default = "#CC00D400")
-    val sbSelfpromoColor by text(default = "#CCFFFF00")
-    val sbInteractionColor by text(default = "#CCCC00FF")
-    val sbPoiHighlightColor by text(default = "#CCFF1684")
-    val sbIntroColor by text(default = "#CC00FFFF")
-    val sbOutroColor by text(default = "#CC0202ED")
-    val sbPreviewColor by text(default = "#CC008FD6")
-    val sbHookColor by text(default = "#CC395699")
-    val sbFillerColor by text(default = "#CC7300FF")
-    val sbMusicOfftopicColor by text(default = "#CCFF9900")
+    val sbSponsorColor by color(default = 0xCC00D400, opacity = true)
+    val sbSelfpromoColor by color(default = 0xCCFFFF00, opacity = true)
+    val sbInteractionColor by color(default = 0xCCCC00FF, opacity = true)
+    val sbPoiHighlightColor by color(default = 0xCCFF1684, opacity = true)
+    val sbIntroColor by color(default = 0xCC00FFFF, opacity = true)
+    val sbOutroColor by color(default = 0xCC0202ED, opacity = true)
+    val sbPreviewColor by color(default = 0xCC008FD6, opacity = true)
+    val sbHookColor by color(default = 0xCC395699, opacity = true)
+    val sbFillerColor by color(default = 0xCC7300FF, opacity = true)
+    val sbMusicOfftopicColor by color(default = 0xCCFF9900, opacity = true)
     val altThumbnailHome by choice(default = "ORIGINAL", choices = thumbnailChoices)
     val altThumbnailSubscriptions by choice(default = "ORIGINAL", choices = thumbnailChoices)
     val altThumbnailLibrary by choice(default = "ORIGINAL", choices = thumbnailChoices)

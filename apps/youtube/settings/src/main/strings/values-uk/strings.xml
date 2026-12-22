@@ -544,9 +544,9 @@
     <string name="seekbar_custom_color">Власний колір повзунка</string>
     <string name="seekbar_custom_color_summary">Замінює червоний повзунок вибраним кольором.</string>
     <string name="seekbar_custom_color_primary">Основний колір повзунка</string>
-    <string name="seekbar_custom_color_primary_summary">Колір, як-от #FF0000, для відтвореної частини.</string>
+    <string name="seekbar_custom_color_primary_summary">Колір для відтвореної частини.</string>
     <string name="seekbar_custom_color_accent">Акцентний колір повзунка</string>
-    <string name="seekbar_custom_color_accent_summary">Колір, як-от #FF2791, для градієнта повзунка.</string>
+    <string name="seekbar_custom_color_accent_summary">Колір для градієнта повзунка.</string>
     <string name="hide_seekbar">Приховати повзунок</string>
     <string name="hide_seekbar_thumbnail">Приховати індикатори прогресу на мініатюрах</string>
     <string name="hide_seekbar_thumbnail_summary">Приховує індикатори прогресу на мініатюрах відео.</string>

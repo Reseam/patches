@@ -238,7 +238,7 @@
     <string name="accent_color_material_you">Material You (Android 12 ou mais recente)</string>
     <string name="accent_color_custom">Personalizada</string>
     <string name="custom_accent_color">Cor de destaque personalizada</string>
-    <string name="custom_accent_color_summary">Uma cor hexadecimal, como #1D9BF0, usada quando Cor de destaque está em Personalizada.</string>
+    <string name="custom_accent_color_summary">Usada quando Cor de destaque está em Personalizada.</string>
     <string name="twitter_branding">Marca Twitter</string>
     <string name="twitter_branding_summary">O nome Twitter e o pássaro, Tweet e Retweet, ícone e tela de abertura azuis, e o azul do Twitter como cor de destaque.</string>
     <string name="default_media_tab">Aba de mídia padrão</string>

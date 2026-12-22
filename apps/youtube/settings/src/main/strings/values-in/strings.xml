@@ -544,9 +544,9 @@
     <string name="seekbar_custom_color">Warna bilah putar kustom</string>
     <string name="seekbar_custom_color_summary">Mengganti bilah putar merah dengan warna pilihan Anda.</string>
     <string name="seekbar_custom_color_primary">Warna utama bilah putar</string>
-    <string name="seekbar_custom_color_primary_summary">Warna seperti #FF0000 untuk bagian yang sudah diputar.</string>
+    <string name="seekbar_custom_color_primary_summary">Warna untuk bagian yang sudah diputar.</string>
     <string name="seekbar_custom_color_accent">Warna aksen bilah putar</string>
-    <string name="seekbar_custom_color_accent_summary">Warna seperti #FF2791 untuk gradien bilah putar.</string>
+    <string name="seekbar_custom_color_accent_summary">Warna untuk gradien bilah putar.</string>
     <string name="hide_seekbar">Sembunyikan bilah putar</string>
     <string name="hide_seekbar_thumbnail">Sembunyikan bilah progres thumbnail</string>
     <string name="hide_seekbar_thumbnail_summary">Menyembunyikan bilah progres di thumbnail video.</string>

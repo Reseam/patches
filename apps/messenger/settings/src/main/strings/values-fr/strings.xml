@@ -278,14 +278,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">Personnalisé</string>
     <string name="custom_accent_color">Couleur d’accent personnalisée</string>
-    <string name="custom_accent_color_summary">Une couleur hexadécimale comme #0866FF, utilisée quand Couleur d’accent est sur Personnalisé.</string>
+    <string name="custom_accent_color_summary">Utilisée quand Couleur d’accent est sur Personnalisé.</string>
     <string name="dark_background">Arrière-plan du mode sombre</string>
     <string name="dark_background_messenger">Gris Messenger</string>
     <string name="dark_background_black">Noir pur</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">Personnalisé</string>
     <string name="custom_dark_background">Arrière-plan sombre personnalisé</string>
-    <string name="custom_dark_background_summary">Une couleur hexadécimale comme #101418, utilisée quand Arrière-plan du mode sombre est sur Personnalisé.</string>
+    <string name="custom_dark_background_summary">Utilisée quand Arrière-plan du mode sombre est sur Personnalisé.</string>
     <string name="header_words">Mots de l’en-tête</string>
     <string name="header_words_summary">Affichés au lieu du logo Messenger. Laissez vide pour le logo.</string>
     <string name="header_folder">Dossier des fichiers d’en-tête</string>
@@ -295,7 +295,7 @@
     <string name="header_color_white">Blanc</string>
     <string name="header_color_custom">Personnalisé</string>
     <string name="custom_header_color">Couleur de l’en-tête personnalisée</string>
-    <string name="custom_header_color_summary">Une couleur hexadécimale comme #0866FF, utilisée quand Couleur de l’en-tête est sur Personnalisé.</string>
+    <string name="custom_header_color_summary">Utilisée quand Couleur de l’en-tête est sur Personnalisé.</string>
     <string name="center_header">Centrer l’en-tête</string>
     <string name="square_avatars">Photos de profil carrées</string>
     <string name="round_avatar_corners">Arrondir les coins</string>

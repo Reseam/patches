@@ -274,14 +274,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">Kustom</string>
     <string name="custom_accent_color">Warna aksen kustom</string>
-    <string name="custom_accent_color_summary">Warna heksadesimal seperti #0866FF, digunakan saat Warna aksen diatur ke Kustom.</string>
+    <string name="custom_accent_color_summary">Digunakan saat Warna aksen diatur ke Kustom.</string>
     <string name="dark_background">Latar mode gelap</string>
     <string name="dark_background_messenger">Abu-abu Messenger</string>
     <string name="dark_background_black">Hitam pekat</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">Kustom</string>
     <string name="custom_dark_background">Latar gelap kustom</string>
-    <string name="custom_dark_background_summary">Warna heksadesimal seperti #101418, digunakan saat Latar mode gelap diatur ke Kustom.</string>
+    <string name="custom_dark_background_summary">Digunakan saat Latar mode gelap diatur ke Kustom.</string>
     <string name="header_words">Kata header</string>
     <string name="header_words_summary">Ditampilkan sebagai ganti logo Messenger. Biarkan kosong untuk logo.</string>
     <string name="header_folder">Folder file header</string>
@@ -291,7 +291,7 @@
     <string name="header_color_white">Putih</string>
     <string name="header_color_custom">Kustom</string>
     <string name="custom_header_color">Warna header kustom</string>
-    <string name="custom_header_color_summary">Warna heksadesimal seperti #0866FF, digunakan saat Warna header diatur ke Kustom.</string>
+    <string name="custom_header_color_summary">Digunakan saat Warna header diatur ke Kustom.</string>
     <string name="center_header">Tengahkan header</string>
     <string name="square_avatars">Foto profil persegi</string>
     <string name="round_avatar_corners">Bulatkan sudut</string>

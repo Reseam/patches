@@ -544,9 +544,9 @@
     <string name="seekbar_custom_color">Özel ilerleme çubuğu rengi</string>
     <string name="seekbar_custom_color_summary">Kırmızı ilerleme çubuğunu seçtiğiniz bir renkle değiştirir.</string>
     <string name="seekbar_custom_color_primary">Birincil ilerleme çubuğu rengi</string>
-    <string name="seekbar_custom_color_primary_summary">Oynatılan kısım için #FF0000 gibi bir renk.</string>
+    <string name="seekbar_custom_color_primary_summary">Oynatılan kısmın rengi.</string>
     <string name="seekbar_custom_color_accent">İlerleme çubuğu vurgu rengi</string>
-    <string name="seekbar_custom_color_accent_summary">İlerleme çubuğu renk geçişi için #FF2791 gibi bir renk.</string>
+    <string name="seekbar_custom_color_accent_summary">İlerleme çubuğundaki renk geçişinin rengi.</string>
     <string name="hide_seekbar">İlerleme çubuğunu gizle</string>
     <string name="hide_seekbar_thumbnail">Küçük resim ilerleme çubuklarını gizle</string>
     <string name="hide_seekbar_thumbnail_summary">Video küçük resimlerindeki ilerleme çubuklarını gizler.</string>

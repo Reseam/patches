@@ -544,9 +544,9 @@
     <string name="seekbar_custom_color">自訂進度列顏色</string>
     <string name="seekbar_custom_color_summary">將紅色進度列換成你選擇的顏色。</string>
     <string name="seekbar_custom_color_primary">進度列主要顏色</string>
-    <string name="seekbar_custom_color_primary_summary">已播放部分的顏色，例如 #FF0000。</string>
+    <string name="seekbar_custom_color_primary_summary">已播放部分的顏色。</string>
     <string name="seekbar_custom_color_accent">進度列強調色</string>
-    <string name="seekbar_custom_color_accent_summary">進度列漸層的顏色，例如 #FF2791。</string>
+    <string name="seekbar_custom_color_accent_summary">進度列漸層的顏色。</string>
     <string name="hide_seekbar">隱藏進度列</string>
     <string name="hide_seekbar_thumbnail">隱藏縮圖進度列</string>
     <string name="hide_seekbar_thumbnail_summary">隱藏影片縮圖上的進度列。</string>

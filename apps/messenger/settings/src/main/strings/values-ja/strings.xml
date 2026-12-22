@@ -274,14 +274,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">カスタム</string>
     <string name="custom_accent_color">カスタムアクセントカラー</string>
-    <string name="custom_accent_color_summary">#0866FF のような 16 進カラー。アクセントカラーがカスタムのときに使われます。</string>
+    <string name="custom_accent_color_summary">アクセントカラーがカスタムのときに使われます。</string>
     <string name="dark_background">ダークモードの背景</string>
     <string name="dark_background_messenger">Messenger グレー</string>
     <string name="dark_background_black">真っ黒</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">カスタム</string>
     <string name="custom_dark_background">ダークモードのカスタム背景</string>
-    <string name="custom_dark_background_summary">#101418 のような 16 進カラー。ダークモードの背景がカスタムのときに使われます。</string>
+    <string name="custom_dark_background_summary">ダークモードの背景がカスタムのときに使われます。</string>
     <string name="header_words">ヘッダーの言葉</string>
     <string name="header_words_summary">Messenger ロゴの代わりに表示されます。空欄にするとロゴになります。</string>
     <string name="header_folder">ヘッダーのファイルのフォルダ</string>
@@ -291,7 +291,7 @@
     <string name="header_color_white">白</string>
     <string name="header_color_custom">カスタム</string>
     <string name="custom_header_color">ヘッダーのカスタムカラー</string>
-    <string name="custom_header_color_summary">#0866FF のような 16 進カラー。ヘッダーの色がカスタムのときに使われます。</string>
+    <string name="custom_header_color_summary">ヘッダーの色がカスタムのときに使われます。</string>
     <string name="center_header">ヘッダーを中央に配置</string>
     <string name="square_avatars">四角いプロフィール写真</string>
     <string name="round_avatar_corners">角を丸くする</string>

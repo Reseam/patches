@@ -8,7 +8,7 @@ import app.reseam.patch.settings.SettingsGroup
 import app.reseam.patch.settings.Vector
 import app.reseam.patch.settings.Verbatim
 import app.reseam.patch.settings.choice
-import app.reseam.patch.settings.text
+import app.reseam.patch.settings.color
 import app.reseam.patch.settings.toggle
 
 object ThemeSettings : SettingsGroup(MessengerStrings) {
@@ -21,7 +21,7 @@ object ThemeSettings : SettingsGroup(MessengerStrings) {
         ),
         icon = Vector.lucide("palette"),
     )
-    val customAccentColor by text(default = "#0866FF", icon = Vector.lucide("pipette"))
+    val customAccentColor by color(default = 0xFF0866FF, icon = Vector.lucide("pipette"))
     val lightModeAccent by toggle(default = false, icon = Vector.lucide("sun"))
     val paletteStyle by choice(
         default = "tonal_spot",
@@ -46,7 +46,7 @@ object ThemeSettings : SettingsGroup(MessengerStrings) {
         ),
         icon = Vector.lucide("moon-star"),
     )
-    val customDarkBackground by text(default = "#101418", icon = Vector.lucide("pipette"))
+    val customDarkBackground by color(default = 0xFF101418, icon = Vector.lucide("pipette"))
     val lightModeGrays by toggle(default = false, icon = Vector.lucide("sun-dim"))
     val squareAvatars by toggle(default = false, icon = Vector.lucide("square-user"))
     val roundAvatarCorners by toggle(default = true, icon = Vector.lucide("square-dashed"))

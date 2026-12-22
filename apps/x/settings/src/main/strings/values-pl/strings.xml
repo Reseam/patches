@@ -240,7 +240,7 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">Własne</string>
     <string name="custom_accent_color">Własny kolor akcentu</string>
-    <string name="custom_accent_color_summary">Kolor szesnastkowy, np. #1D9BF0, używany, gdy Kolor akcentu ma wartość Własny.</string>
+    <string name="custom_accent_color_summary">Używany, gdy Kolor akcentu ma wartość Własny.</string>
     <string name="twitter_branding">Marka Twittera</string>
     <string name="twitter_branding_summary">Nazwa i ptak Twittera, Tweet i Retweet, niebieska ikona i ekran powitalny oraz niebieski Twittera jako akcent.</string>
     <string name="default_media_tab">Domyślna karta multimediów</string>

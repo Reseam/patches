@@ -274,14 +274,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">Tùy chỉnh</string>
     <string name="custom_accent_color">Màu nhấn tùy chỉnh</string>
-    <string name="custom_accent_color_summary">Màu hex như #0866FF, dùng khi Màu nhấn là Tùy chỉnh.</string>
+    <string name="custom_accent_color_summary">Dùng khi Màu nhấn là Tùy chỉnh.</string>
     <string name="dark_background">Nền chế độ tối</string>
     <string name="dark_background_messenger">Xám Messenger</string>
     <string name="dark_background_black">Đen tuyền</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">Tùy chỉnh</string>
     <string name="custom_dark_background">Nền tối tùy chỉnh</string>
-    <string name="custom_dark_background_summary">Màu hex như #101418, dùng khi Nền chế độ tối là Tùy chỉnh.</string>
+    <string name="custom_dark_background_summary">Dùng khi Nền chế độ tối là Tùy chỉnh.</string>
     <string name="header_words">Chữ tiêu đề</string>
     <string name="header_words_summary">Hiện thay cho logo Messenger. Để trống để hiện logo.</string>
     <string name="header_folder">Thư mục tệp tiêu đề</string>
@@ -291,7 +291,7 @@
     <string name="header_color_white">Trắng</string>
     <string name="header_color_custom">Tùy chỉnh</string>
     <string name="custom_header_color">Màu tiêu đề tùy chỉnh</string>
-    <string name="custom_header_color_summary">Màu hex như #0866FF, dùng khi Màu tiêu đề là Tùy chỉnh.</string>
+    <string name="custom_header_color_summary">Dùng khi Màu tiêu đề là Tùy chỉnh.</string>
     <string name="center_header">Căn giữa tiêu đề</string>
     <string name="square_avatars">Ảnh đại diện vuông</string>
     <string name="round_avatar_corners">Bo tròn góc</string>

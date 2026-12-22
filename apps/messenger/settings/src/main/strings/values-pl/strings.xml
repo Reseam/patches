@@ -280,14 +280,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">Własny</string>
     <string name="custom_accent_color">Własny kolor akcentu</string>
-    <string name="custom_accent_color_summary">Kolor szesnastkowy, np. #0866FF, używany, gdy Kolor akcentu ma wartość Własny.</string>
+    <string name="custom_accent_color_summary">Używany, gdy Kolor akcentu ma wartość Własny.</string>
     <string name="dark_background">Tło trybu ciemnego</string>
     <string name="dark_background_messenger">Szary Messengera</string>
     <string name="dark_background_black">Czysta czerń</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">Własny</string>
     <string name="custom_dark_background">Własne ciemne tło</string>
-    <string name="custom_dark_background_summary">Kolor szesnastkowy, np. #101418, używany, gdy Tło trybu ciemnego ma wartość Własny.</string>
+    <string name="custom_dark_background_summary">Używany, gdy Tło trybu ciemnego ma wartość Własny.</string>
     <string name="header_words">Słowa nagłówka</string>
     <string name="header_words_summary">Wyświetlane zamiast logo Messengera. Zostaw puste dla logo.</string>
     <string name="header_folder">Folder plików nagłówka</string>
@@ -297,7 +297,7 @@
     <string name="header_color_white">Biały</string>
     <string name="header_color_custom">Własny</string>
     <string name="custom_header_color">Własny kolor nagłówka</string>
-    <string name="custom_header_color_summary">Kolor szesnastkowy, np. #0866FF, używany, gdy Kolor nagłówka ma wartość Własny.</string>
+    <string name="custom_header_color_summary">Używany, gdy Kolor nagłówka ma wartość Własny.</string>
     <string name="center_header">Wyśrodkuj nagłówek</string>
     <string name="square_avatars">Kwadratowe zdjęcia profilowe</string>
     <string name="round_avatar_corners">Zaokrąglij rogi</string>

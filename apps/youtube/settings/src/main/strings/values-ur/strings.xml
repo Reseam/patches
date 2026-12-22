@@ -544,9 +544,9 @@
     <string name="seekbar_custom_color">حسب ضرورت سیک بار کا رنگ</string>
     <string name="seekbar_custom_color_summary">سرخ سیک بار کو آپ کی پسند کے رنگ سے بدلتا ہے۔</string>
     <string name="seekbar_custom_color_primary">سیک بار کا بنیادی رنگ</string>
-    <string name="seekbar_custom_color_primary_summary">چلائے گئے حصے کے لیے کوئی رنگ، جیسے #FF0000۔</string>
+    <string name="seekbar_custom_color_primary_summary">چلائے گئے حصے کا رنگ۔</string>
     <string name="seekbar_custom_color_accent">سیک بار کا ایکسنٹ رنگ</string>
-    <string name="seekbar_custom_color_accent_summary">سیک بار کے گریڈیئنٹ کے لیے کوئی رنگ، جیسے #FF2791۔</string>
+    <string name="seekbar_custom_color_accent_summary">سیک بار کے گریڈیئنٹ کا رنگ۔</string>
     <string name="hide_seekbar">سیک بار چھپائیں</string>
     <string name="hide_seekbar_thumbnail">تھمب نیل کی پیشرفت بارز چھپائیں</string>
     <string name="hide_seekbar_thumbnail_summary">ویڈیو تھمب نیلز پر پیشرفت بارز چھپاتا ہے۔</string>

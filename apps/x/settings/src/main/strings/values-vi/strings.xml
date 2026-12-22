@@ -237,7 +237,7 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">Tùy chỉnh</string>
     <string name="custom_accent_color">Màu nhấn tùy chỉnh</string>
-    <string name="custom_accent_color_summary">Màu hex như #1D9BF0, dùng khi Màu nhấn là Tùy chỉnh.</string>
+    <string name="custom_accent_color_summary">Dùng khi Màu nhấn là Tùy chỉnh.</string>
     <string name="twitter_branding">Thương hiệu Twitter</string>
     <string name="twitter_branding_summary">Tên và con chim Twitter, Tweet và Retweet, biểu tượng và màn hình chờ màu xanh, cùng màu xanh Twitter làm màu nhấn.</string>
     <string name="default_media_tab">Tab nội dung mặc định</string>

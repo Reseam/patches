@@ -240,7 +240,7 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">Свой</string>
     <string name="custom_accent_color">Свой акцентный цвет</string>
-    <string name="custom_accent_color_summary">Цвет в формате hex, например #1D9BF0. Используется, когда для акцентного цвета выбрано «Свой».</string>
+    <string name="custom_accent_color_summary">Используется, когда для акцентного цвета выбрано «Свой».</string>
     <string name="twitter_branding">Оформление Twitter</string>
     <string name="twitter_branding_summary">Название Twitter и птица, «Твит» и «Ретвит», синий значок и экран запуска, а также синий Twitter в качестве акцента.</string>
     <string name="default_media_tab">Вкладка медиа по умолчанию</string>

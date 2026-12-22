@@ -280,14 +280,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">Власний</string>
     <string name="custom_accent_color">Власний акцентний колір</string>
-    <string name="custom_accent_color_summary">Шістнадцятковий колір, як-от #0866FF, що використовується, коли «Акцентний колір» має значення «Власний».</string>
+    <string name="custom_accent_color_summary">Використовується, коли «Акцентний колір» має значення «Власний».</string>
     <string name="dark_background">Фон темної теми</string>
     <string name="dark_background_messenger">Сірий Messenger</string>
     <string name="dark_background_black">Чисто чорний</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">Власний</string>
     <string name="custom_dark_background">Власний темний фон</string>
-    <string name="custom_dark_background_summary">Шістнадцятковий колір, як-от #101418, що використовується, коли «Фон темної теми» має значення «Власний».</string>
+    <string name="custom_dark_background_summary">Використовується, коли «Фон темної теми» має значення «Власний».</string>
     <string name="header_words">Слова заголовка</string>
     <string name="header_words_summary">Показуються замість логотипа Messenger. Залиште порожнім для логотипа.</string>
     <string name="header_folder">Папка файлів заголовка</string>
@@ -297,7 +297,7 @@
     <string name="header_color_white">Білий</string>
     <string name="header_color_custom">Власний</string>
     <string name="custom_header_color">Власний колір заголовка</string>
-    <string name="custom_header_color_summary">Шістнадцятковий колір, як-от #0866FF, що використовується, коли «Колір заголовка» має значення «Власний».</string>
+    <string name="custom_header_color_summary">Використовується, коли «Колір заголовка» має значення «Власний».</string>
     <string name="center_header">Заголовок по центру</string>
     <string name="square_avatars">Квадратні фото профілю</string>
     <string name="round_avatar_corners">Заокруглити кути</string>

@@ -239,7 +239,7 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">مخصص</string>
     <string name="custom_accent_color">لون مميِّز مخصص</string>
-    <string name="custom_accent_color_summary">لون سداسي عشري مثل #1D9BF0، يُستخدم عندما يكون اللون المميِّز «مخصص».</string>
+    <string name="custom_accent_color_summary">يُستخدم عندما يكون اللون المميِّز «مخصص».</string>
     <string name="twitter_branding">هوية Twitter</string>
     <string name="twitter_branding_summary">اسم Twitter والطائر، و«تغريدة» و«إعادة تغريد»، وأيقونة وشاشة بدء زرقاوان، وأزرق Twitter لونًا مميِّزًا.</string>
     <string name="default_media_tab">علامة تبويب الوسائط الافتراضية</string>

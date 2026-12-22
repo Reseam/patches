@@ -7,6 +7,7 @@ import app.reseam.patch.settings.Choice
 import app.reseam.patch.settings.SettingsGroup
 import app.reseam.patch.settings.Vector
 import app.reseam.patch.settings.choice
+import app.reseam.patch.settings.color
 import app.reseam.patch.settings.text
 import app.reseam.patch.settings.toggle
 
@@ -23,7 +24,7 @@ object ThemeSettings : SettingsGroup(FacebookStrings) {
             ),
             icon = Vector.lucide("palette"),
         )
-    val customAccentColor by text(default = "#0866FF", icon = Vector.lucide("pipette"))
+    val customAccentColor by color(default = 0xFF0866FF, icon = Vector.lucide("pipette"))
     val badgeColor by
         choice(
             default = "facebook",
@@ -33,7 +34,7 @@ object ThemeSettings : SettingsGroup(FacebookStrings) {
             ),
             icon = Vector.lucide("badge"),
         )
-    val customBadgeColor by text(default = "#E41E3F", icon = Vector.lucide("pipette"))
+    val customBadgeColor by color(default = 0xFFE41E3F, icon = Vector.lucide("pipette"))
     val logoColor by
         choice(
             default = "facebook",
@@ -43,7 +44,7 @@ object ThemeSettings : SettingsGroup(FacebookStrings) {
             ),
             icon = Vector.lucide("type"),
         )
-    val customLogoColor by text(default = "#0866FF", icon = Vector.lucide("pipette"))
+    val customLogoColor by color(default = 0xFF0866FF, icon = Vector.lucide("pipette"))
     val headerText by text(default = "", icon = Vector.lucide("text-cursor-input"))
     val appIcon by
         choice(

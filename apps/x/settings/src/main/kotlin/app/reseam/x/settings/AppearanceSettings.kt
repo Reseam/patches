@@ -7,7 +7,7 @@ import app.reseam.patch.settings.Choice
 import app.reseam.patch.settings.SettingsGroup
 import app.reseam.patch.settings.Vector
 import app.reseam.patch.settings.choice
-import app.reseam.patch.settings.text
+import app.reseam.patch.settings.color
 import app.reseam.patch.settings.toggle
 
 object AppearanceSettings : SettingsGroup(XStrings, X_KEYS) {
@@ -33,6 +33,6 @@ object AppearanceSettings : SettingsGroup(XStrings, X_KEYS) {
                 ),
             icon = Vector.lucide("palette"),
         )
-    val customAccentColor by text(default = "#1D9BF0", icon = Vector.lucide("pipette"))
+    val customAccentColor by color(default = 0xFF1D9BF0, icon = Vector.lucide("pipette"))
     val twitterBranding by toggle(default = false, icon = Vector.lucide("bird"))
 }

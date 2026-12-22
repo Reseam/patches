@@ -544,9 +544,9 @@
     <string name="seekbar_custom_color">Свой цвет полосы перемотки</string>
     <string name="seekbar_custom_color_summary">Заменяет красную полосу перемотки выбранным вами цветом.</string>
     <string name="seekbar_custom_color_primary">Основной цвет полосы перемотки</string>
-    <string name="seekbar_custom_color_primary_summary">Цвет для просмотренной части, например #FF0000.</string>
+    <string name="seekbar_custom_color_primary_summary">Цвет для просмотренной части.</string>
     <string name="seekbar_custom_color_accent">Акцентный цвет полосы перемотки</string>
-    <string name="seekbar_custom_color_accent_summary">Цвет для градиента полосы перемотки, например #FF2791.</string>
+    <string name="seekbar_custom_color_accent_summary">Цвет для градиента полосы перемотки.</string>
     <string name="hide_seekbar">Скрыть полосу перемотки</string>
     <string name="hide_seekbar_thumbnail">Скрыть полосы прогресса на значках видео</string>
     <string name="hide_seekbar_thumbnail_summary">Скрывает полосы прогресса на значках видео.</string>

@@ -284,14 +284,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">مخصص</string>
     <string name="custom_accent_color">لون مميِّز مخصص</string>
-    <string name="custom_accent_color_summary">لون سداسي عشري مثل #0866FF، يُستخدم عندما يكون اللون المميِّز «مخصص».</string>
+    <string name="custom_accent_color_summary">يُستخدم عندما يكون اللون المميِّز «مخصص».</string>
     <string name="dark_background">خلفية الوضع الداكن</string>
     <string name="dark_background_messenger">رمادي Messenger</string>
     <string name="dark_background_black">أسود تمامًا</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">مخصص</string>
     <string name="custom_dark_background">خلفية داكنة مخصصة</string>
-    <string name="custom_dark_background_summary">لون سداسي عشري مثل #101418، يُستخدم عندما تكون خلفية الوضع الداكن «مخصص».</string>
+    <string name="custom_dark_background_summary">يُستخدم عندما تكون خلفية الوضع الداكن «مخصص».</string>
     <string name="header_words">كلمات الترويسة</string>
     <string name="header_words_summary">تظهر بدلًا من شعار Messenger. اتركها فارغة للشعار.</string>
     <string name="header_folder">مجلد ملفات الترويسة</string>
@@ -301,7 +301,7 @@
     <string name="header_color_white">أبيض</string>
     <string name="header_color_custom">مخصص</string>
     <string name="custom_header_color">لون ترويسة مخصص</string>
-    <string name="custom_header_color_summary">لون سداسي عشري مثل #0866FF، يُستخدم عندما يكون لون الترويسة «مخصص».</string>
+    <string name="custom_header_color_summary">يُستخدم عندما يكون لون الترويسة «مخصص».</string>
     <string name="center_header">توسيط الترويسة</string>
     <string name="square_avatars">صور ملف شخصي مربعة</string>
     <string name="round_avatar_corners">تدوير الزوايا</string>

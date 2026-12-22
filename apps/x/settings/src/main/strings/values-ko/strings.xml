@@ -237,7 +237,7 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">사용자 지정</string>
     <string name="custom_accent_color">맞춤 강조 색상</string>
-    <string name="custom_accent_color_summary">#1D9BF0 같은 16진수 색상으로, 강조 색상이 \'사용자 지정\'일 때 사용합니다.</string>
+    <string name="custom_accent_color_summary">강조 색상이 \'사용자 지정\'일 때 사용합니다.</string>
     <string name="twitter_branding">Twitter 브랜드</string>
     <string name="twitter_branding_summary">Twitter 이름과 파랑새, 트윗과 리트윗, 파란색 아이콘과 시작 화면, 강조 색상으로 Twitter 파란색을 사용합니다.</string>
     <string name="default_media_tab">기본 미디어 탭</string>

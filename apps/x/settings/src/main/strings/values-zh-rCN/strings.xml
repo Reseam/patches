@@ -237,7 +237,7 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">自定义</string>
     <string name="custom_accent_color">自定义强调色</string>
-    <string name="custom_accent_color_summary">十六进制颜色，例如 #1D9BF0，在“强调色”设为“自定义”时使用。</string>
+    <string name="custom_accent_color_summary">在“强调色”设为“自定义”时使用。</string>
     <string name="twitter_branding">Twitter 品牌</string>
     <string name="twitter_branding_summary">Twitter 名称和小鸟、“推文”和“转推”、蓝色图标和启动画面，并以 Twitter 蓝作为强调色。</string>
     <string name="default_media_tab">默认媒体标签页</string>

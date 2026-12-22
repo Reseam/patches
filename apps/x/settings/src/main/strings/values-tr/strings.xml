@@ -238,7 +238,7 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">Özel</string>
     <string name="custom_accent_color">Özel vurgu rengi</string>
-    <string name="custom_accent_color_summary">Vurgu rengi Özel olduğunda kullanılan, #1D9BF0 gibi bir onaltılık renk.</string>
+    <string name="custom_accent_color_summary">Vurgu rengi Özel olduğunda kullanılır.</string>
     <string name="twitter_branding">Twitter markası</string>
     <string name="twitter_branding_summary">Twitter adı ve kuşu, Tweet ve Retweet, mavi simge ve açılış ekranı ve vurgu rengi olarak Twitter mavisi.</string>
     <string name="default_media_tab">Varsayılan medya sekmesi</string>

@@ -8,7 +8,7 @@ import app.reseam.patch.settings.SettingsGroup
 import app.reseam.patch.settings.TakesEffect
 import app.reseam.patch.settings.Vector
 import app.reseam.patch.settings.choice
-import app.reseam.patch.settings.text
+import app.reseam.patch.settings.color
 import app.reseam.patch.settings.toggle
 
 object ChatSettings : SettingsGroup(FacebookStrings) {
@@ -27,5 +27,5 @@ object ChatSettings : SettingsGroup(FacebookStrings) {
             ),
             icon = Vector.lucide("paint-bucket"),
         )
-    val customChatBackground by text(default = "#101418", icon = Vector.lucide("pipette"))
+    val customChatBackground by color(default = 0xFF101418, icon = Vector.lucide("pipette"))
 }

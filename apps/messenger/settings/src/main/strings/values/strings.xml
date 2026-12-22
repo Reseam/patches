@@ -290,14 +290,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">Custom</string>
     <string name="custom_accent_color">Custom accent color</string>
-    <string name="custom_accent_color_summary">A hex color such as #0866FF, used when Accent color is Custom.</string>
+    <string name="custom_accent_color_summary">Used when Accent color is Custom.</string>
     <string name="dark_background">Dark mode background</string>
     <string name="dark_background_messenger">Messenger gray</string>
     <string name="dark_background_black">Pure black</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">Custom</string>
     <string name="custom_dark_background">Custom dark background</string>
-    <string name="custom_dark_background_summary">A hex color such as #101418, used when Dark mode background is Custom.</string>
+    <string name="custom_dark_background_summary">Used when Dark mode background is Custom.</string>
     <string name="header_words">Header words</string>
     <string name="header_words_summary">Shown instead of the Messenger logo. Leave it empty for the logo.</string>
     <string name="header_folder">Header files folder</string>
@@ -307,7 +307,7 @@
     <string name="header_color_white">White</string>
     <string name="header_color_custom">Custom</string>
     <string name="custom_header_color">Custom header color</string>
-    <string name="custom_header_color_summary">A hex color such as #0866FF, used when Header color is Custom.</string>
+    <string name="custom_header_color_summary">Used when Header color is Custom.</string>
     <string name="center_header">Center the header</string>
     <string name="square_avatars">Square profile pictures</string>
     <string name="round_avatar_corners">Round the corners</string>

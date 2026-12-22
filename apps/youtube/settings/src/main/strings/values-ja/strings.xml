@@ -544,9 +544,9 @@
     <string name="seekbar_custom_color">シークバーのカスタムカラー</string>
     <string name="seekbar_custom_color_summary">赤いシークバーを選んだ色に置き換えます。</string>
     <string name="seekbar_custom_color_primary">シークバーのメインカラー</string>
-    <string name="seekbar_custom_color_primary_summary">再生済みの部分の色。#FF0000 のように指定します。</string>
+    <string name="seekbar_custom_color_primary_summary">再生済みの部分の色。</string>
     <string name="seekbar_custom_color_accent">シークバーのアクセントカラー</string>
-    <string name="seekbar_custom_color_accent_summary">シークバーのグラデーションの色。#FF2791 のように指定します。</string>
+    <string name="seekbar_custom_color_accent_summary">シークバーのグラデーションの色。</string>
     <string name="hide_seekbar">シークバーを非表示</string>
     <string name="hide_seekbar_thumbnail">サムネイルのプログレスバーを非表示</string>
     <string name="hide_seekbar_thumbnail_summary">動画のサムネイルのプログレスバーを非表示にします。</string>

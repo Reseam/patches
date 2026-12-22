@@ -7,7 +7,6 @@ package app.reseam.messenger.display
 
 import android.graphics.Color
 import android.os.Build
-import app.reseam.bundle.color
 import app.reseam.messenger.settings.ThemeSettings
 import app.reseam.runtime.Export
 
@@ -33,7 +32,7 @@ private val materialYou get() = Build.VERSION.SDK_INT >= Build.VERSION_CODES.S
 
 private fun accent(dark: Boolean): Int? = when (ThemeSettings.accentColor.value) {
     "material_you" -> if (materialYou) wallpaperAccent(dark) else null
-    "custom" -> ThemeSettings.customAccentColor.color
+    "custom" -> ThemeSettings.customAccentColor.value
     else -> null
 }
 
@@ -60,7 +59,7 @@ private fun wallpaperAccent(dark: Boolean): Int {
 // Keeps Messenger's steps between surfaces: the darkest stays darkest.
 private fun surface(value: Float): Int? = when (ThemeSettings.darkBackground.value) {
     "black" -> if (value < DARKEST) Color.BLACK else null
-    "custom" -> ThemeSettings.customDarkBackground.color.let { if (value < DARKEST) it else lighter(it) }
+    "custom" -> ThemeSettings.customDarkBackground.value.let { if (value < DARKEST) it else lighter(it) }
     "material_you" -> if (materialYou) app.getColor(if (value < DARKEST) android.R.color.system_neutral1_900 else android.R.color.system_neutral1_800) else null
     else -> null
 }

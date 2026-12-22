@@ -544,9 +544,9 @@
     <string name="seekbar_custom_color">맞춤 탐색 바 색상</string>
     <string name="seekbar_custom_color_summary">빨간색 탐색 바를 선택한 색상으로 바꿉니다.</string>
     <string name="seekbar_custom_color_primary">탐색 바 기본 색상</string>
-    <string name="seekbar_custom_color_primary_summary">재생된 부분의 색상입니다(예: #FF0000).</string>
+    <string name="seekbar_custom_color_primary_summary">재생된 부분의 색상입니다.</string>
     <string name="seekbar_custom_color_accent">탐색 바 강조 색상</string>
-    <string name="seekbar_custom_color_accent_summary">탐색 바 그라데이션의 색상입니다(예: #FF2791).</string>
+    <string name="seekbar_custom_color_accent_summary">탐색 바 그라데이션의 색상입니다.</string>
     <string name="hide_seekbar">탐색 바 숨기기</string>
     <string name="hide_seekbar_thumbnail">썸네일 진행률 표시줄 숨기기</string>
     <string name="hide_seekbar_thumbnail_summary">동영상 썸네일의 진행률 표시줄을 숨깁니다.</string>

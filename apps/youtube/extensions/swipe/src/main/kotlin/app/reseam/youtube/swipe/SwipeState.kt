@@ -10,7 +10,6 @@ import android.os.Build
 import android.view.KeyEvent
 import android.view.MotionEvent
 import android.view.View
-import app.reseam.bundle.color
 import app.reseam.bundle.identifier
 import app.reseam.youtube.player.PlayerType
 import app.reseam.youtube.settings.PlayerControlsSettings
@@ -103,7 +102,7 @@ internal class SwipeState(val activity: Activity) {
                 YouTubeStrings.swipeOverlayVolume,
                 YouTubeStrings.swipeOverlayPercentage((volume * 100).roundToInt()),
                 volume / (1 + boostLimit),
-                PlayerControlsSettings.swipeOverlayProgressVolumeColor.color,
+                PlayerControlsSettings.swipeOverlayProgressVolumeColor.value,
                 if (volume == 0f) mutedIcon else volumeIcon,
             )
         )
@@ -125,7 +124,7 @@ internal class SwipeState(val activity: Activity) {
                 if (brightness < 0) YouTubeStrings.swipeOverlayAuto
                 else YouTubeStrings.swipeOverlayPercentage((brightness * 100).roundToInt()),
                 brightness.coerceAtLeast(0f),
-                PlayerControlsSettings.swipeOverlayProgressBrightnessColor.color,
+                PlayerControlsSettings.swipeOverlayProgressBrightnessColor.value,
                 brightnessIcon,
             )
         )

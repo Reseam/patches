@@ -278,14 +278,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">Personalizzato</string>
     <string name="custom_accent_color">Colore di accento personalizzato</string>
-    <string name="custom_accent_color_summary">Un colore esadecimale come #0866FF, usato quando Colore di accento è su Personalizzato.</string>
+    <string name="custom_accent_color_summary">Usato quando Colore di accento è su Personalizzato.</string>
     <string name="dark_background">Sfondo della modalità scura</string>
     <string name="dark_background_messenger">Grigio di Messenger</string>
     <string name="dark_background_black">Nero puro</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">Personalizzato</string>
     <string name="custom_dark_background">Sfondo scuro personalizzato</string>
-    <string name="custom_dark_background_summary">Un colore esadecimale come #101418, usato quando Sfondo della modalità scura è su Personalizzato.</string>
+    <string name="custom_dark_background_summary">Usato quando Sfondo della modalità scura è su Personalizzato.</string>
     <string name="header_words">Parole dell’intestazione</string>
     <string name="header_words_summary">Mostrate al posto del logo di Messenger. Lascia vuoto per il logo.</string>
     <string name="header_folder">Cartella dei file dell’intestazione</string>
@@ -295,7 +295,7 @@
     <string name="header_color_white">Bianco</string>
     <string name="header_color_custom">Personalizzato</string>
     <string name="custom_header_color">Colore dell’intestazione personalizzato</string>
-    <string name="custom_header_color_summary">Un colore esadecimale come #0866FF, usato quando Colore dell’intestazione è su Personalizzato.</string>
+    <string name="custom_header_color_summary">Usato quando Colore dell’intestazione è su Personalizzato.</string>
     <string name="center_header">Centra l’intestazione</string>
     <string name="square_avatars">Immagini del profilo quadrate</string>
     <string name="round_avatar_corners">Arrotonda gli angoli</string>

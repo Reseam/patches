@@ -238,7 +238,7 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">Personnalisé</string>
     <string name="custom_accent_color">Couleur d’accent personnalisée</string>
-    <string name="custom_accent_color_summary">Une couleur hexadécimale comme #1D9BF0, utilisée quand Couleur d’accent est sur Personnalisé.</string>
+    <string name="custom_accent_color_summary">Utilisée quand Couleur d’accent est sur Personnalisé.</string>
     <string name="twitter_branding">Image de marque Twitter</string>
     <string name="twitter_branding_summary">Le nom Twitter et l’oiseau, Tweet et Retweet, une icône et un écran de démarrage bleus, et le bleu Twitter comme accent.</string>
     <string name="default_media_tab">Onglet Médias par défaut</string>
