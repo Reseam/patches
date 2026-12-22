@@ -26,6 +26,7 @@ object PlayerOverlaySettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val playPauseButtonSize by text(default = "56")
     val playerOverlayOpacity by text(default = "100")
     val disableAutoCaptions by toggle(default = false)
+    val disableAutoChapters by toggle(default = false)
     val captionLanguage by choice(default = CAPTION_LANGUAGE_OFF, choices = captionLanguageChoices)
     val secondCaptionLanguage by choice(default = CAPTION_LANGUAGE_OFF, choices = captionLanguageChoices)
     val disableLikeSubscribeGlow by toggle(default = false)

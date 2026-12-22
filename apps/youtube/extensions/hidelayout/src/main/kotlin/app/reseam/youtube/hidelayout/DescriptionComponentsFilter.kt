@@ -14,6 +14,7 @@ import app.reseam.youtube.litho.LithoComponent
 import app.reseam.youtube.player.EngagementPanel
 import app.reseam.youtube.player.PlayerType
 import app.reseam.youtube.settings.DescriptionSettings
+import app.reseam.youtube.settings.PlayerOverlaySettings
 
 @Export
 class DescriptionComponentsFilter : Filter() {
@@ -40,6 +41,7 @@ class DescriptionComponentsFilter : Filter() {
                     "auto-chapters",
                     "description-chapters",
                 ),
+                ByteArrayFilterGroup(PlayerOverlaySettings.disableAutoChapters, "auto-chapters"),
                 ByteArrayFilterGroup(
                     DescriptionSettings.hideKeyConceptsSection,
                     "learning_concept_macro_markers_carousel_shelf",

@@ -454,6 +454,8 @@
     <string name="player_overlay_opacity_summary">From 0 to 100.</string>
     <string name="disable_auto_captions">Disable auto captions</string>
     <string name="disable_auto_captions_summary">Stops captions from turning on by themselves.</string>
+    <string name="disable_auto_chapters">Disable auto chapters</string>
+    <string name="disable_auto_chapters_summary">Shows only the chapters the uploader made.</string>
     <string name="caption_language">Captions language</string>
     <string name="caption_language_summary">Turns captions on in this language for every video, and translates them when a video has none in it.</string>
     <string name="caption_language_off">Off</string>

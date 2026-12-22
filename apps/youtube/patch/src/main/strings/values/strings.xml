@@ -162,6 +162,8 @@
     <string name="disable_inactivity_pause_description">Keeps videos playing when YouTube would pause to ask if you are still watching.</string>
     <string name="disable_auto_captions">Disable auto captions</string>
     <string name="disable_auto_captions_description">Stops captions from turning on by themselves.</string>
+    <string name="disable_auto_chapters">Disable auto chapters</string>
+    <string name="disable_auto_chapters_description">Removes the chapters YouTube makes by itself and keeps the uploader\'s.</string>
     <string name="caption_language">Captions language</string>
     <string name="caption_language_description">Turns captions on in a language you choose, and translates them when a video has none in it.</string>
     <string name="disable_player_popup_panels">Disable player popup panels</string>
