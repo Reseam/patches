@@ -35,7 +35,11 @@ fun arrange(bar: ByteArray): ByteArray {
         when (AppearanceSettings.homeTabs.value) {
             "NEW" -> sent.filterNot { it.button == NavigationButton.SUBSCRIPTIONS } to ButtonFormat.ICON_ONLY
             "OLD" -> sent.withSubscriptions() to ButtonFormat.LABELLED
-            else -> sent to if (sent.any { it.format == ButtonFormat.ICON_ONLY }) ButtonFormat.ICON_ONLY else ButtonFormat.LABELLED
+            else -> {
+                // Without a Home button, nothing leads to a Subscriptions tab in Home.
+                val reachable = if (AppearanceSettings.hideHomeButton.value) sent.withSubscriptions() else sent
+                reachable to if (sent.any { it.format == ButtonFormat.ICON_ONLY }) ButtonFormat.ICON_ONLY else ButtonFormat.LABELLED
+            }
         }
     // The glass bar draws buttons of its own, out of reach of the hook that hides the regular ones.
     val shown = buttons.filterNot { glass && it.button?.isHidden == true }
