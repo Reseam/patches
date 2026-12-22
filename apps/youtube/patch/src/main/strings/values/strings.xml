@@ -100,6 +100,8 @@
     <string name="glass_bottom_bar_description">Adds YouTube\'s unreleased bottom bar, which floats over the page and shows it through.</string>
     <string name="change_video_cards">Change video cards</string>
     <string name="change_video_cards_description">Shows the videos in feeds as the new cards, with like, comment and save buttons, or as the old ones.</string>
+    <string name="restore_old_you_tab">Restore old You tab</string>
+    <string name="restore_old_you_tab_description">Shows your playlists on the You tab side by side again instead of in a list.</string>
     <string name="show_upload_dates">Show upload dates</string>
     <string name="show_upload_dates_description">Shows the date or month a video was uploaded instead of how long ago. YouTube sees which videos are shown, without your account.</string>
     <string name="disable_layout_experiments">Disable layout experiments</string>

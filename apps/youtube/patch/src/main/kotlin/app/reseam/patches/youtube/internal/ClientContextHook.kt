@@ -49,6 +49,13 @@ fun hookClientContextOsName(endpoint: ClientContextEndpoint, hook: ExtMethod) = 
 /** Like [hookClientContextOsName], for the app version. */
 fun hookClientContextAppVersion(endpoint: ClientContextEndpoint, hook: ExtMethod) = hookClientInfo(endpoint, appVersionField, hook)
 
+/** Like [hookClientContextAppVersion] for browse requests, with the page that is asked for: `(version, browse id) -> version`. */
+fun hookBrowseAppVersion(hook: ExtMethod) {
+    clientInfoHooks.add(ClientInfoHook(ClientContextEndpoint.BROWSE) { clientInfo ->
+        clientInfo.set(appVersionField, call(hook, clientInfo.field(appVersionField), thisObject.field(browseIdField)))
+    })
+}
+
 private fun hookClientInfo(endpoint: ClientContextEndpoint, field: FieldTarget, hook: ExtMethod) {
     clientInfoHooks.add(ClientInfoHook(endpoint) { clientInfo -> clientInfo.set(field, call(hook, clientInfo.field(field))) })
 }
@@ -158,6 +165,11 @@ val browseEndpointParent = method("browseEndpointParent") {
     params()
     returns(Type.String)
 }
+
+private val browseIdField = browseEndpointParent.point("browse id label") { string("browseId") }
+    .next { invokeVirtual { params(Type.String, Type.String) } }
+    .writer(2)
+    .field("browse id field")
 
 val searchEndpointParent = method("searchEndpointParent") {
     strings("searchFormData")

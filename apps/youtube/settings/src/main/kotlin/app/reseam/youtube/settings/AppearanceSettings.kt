@@ -98,6 +98,7 @@ object AppearanceSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
                     Choice("OLD", YouTubeStrings.videoCardsOld),
                 ),
         )
+    val oldYouTab by toggle(default = false)
     val changeFormFactor by
         choice(
             default = "",
