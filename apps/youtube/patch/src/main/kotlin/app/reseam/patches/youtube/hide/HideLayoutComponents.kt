@@ -109,6 +109,7 @@ val hideLayoutComponents = patch(YouTubePatchStrings.hideLayoutComponents) {
             CommentsSettings.hideCommentsSection,
             CommentsSettings.hideCommentsSectionInHomeFeed,
             CommentsSettings.hideCommentsThanksButton,
+            CommentsSettings.removeCommentsSearchLinks,
         ),
         section(
             YouTubeSettingsPages.Description,
@@ -181,5 +182,6 @@ val hideLayoutComponents = patch(YouTubePatchStrings.hideLayoutComponents) {
         hideFeedFlyoutMenu()
         hideChannelTabs()
         hideIncognitoBar()
+        removeCommentSearchLinks()
     }
 }
