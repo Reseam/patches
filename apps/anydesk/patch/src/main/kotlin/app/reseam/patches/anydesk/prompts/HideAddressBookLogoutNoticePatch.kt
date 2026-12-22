@@ -12,7 +12,6 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.anydesk.AnyDeskPatchStrings
 import app.reseam.patches.anydesk.core.ANYDESK
 import app.reseam.patches.anydesk.core.anyDeskSettings
-import app.reseam.patches.anydesk.core.mainActivity
 
 val hideAddressBookLogoutNotice = patch(AnyDeskPatchStrings.hideAddressBookLogoutNotice) {
     description(AnyDeskPatchStrings.hideAddressBookLogoutNoticeDescription)
@@ -27,6 +26,5 @@ val hideAddressBookLogoutNotice = patch(AnyDeskPatchStrings.hideAddressBookLogou
 }
 
 private val addressBookLogoutNotice = method("addressBookLogoutNotice") {
-    inClass(mainActivity)
-    strings("ad.abook.free_user_limit.logout.title.needs_review_by_legal.android")
+    stringsStartingWith("ad.abook.free_user_limit.logout.title")
 }

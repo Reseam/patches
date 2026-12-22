@@ -12,6 +12,7 @@ import app.reseam.patch.reserveLocal
 import app.reseam.patch.settings.settingsHost
 import app.reseam.patches.bundle.reseamAbout
 import app.reseam.patches.bundle.reseamBrand
+import app.reseam.patches.bundle.reseamLogo
 import app.reseam.telegram.settings.bindings.TelegramSettingsEntry
 
 private const val ARRAY_LIST = "java.util.ArrayList"
@@ -23,9 +24,7 @@ val telegramSettings = settingsHost("telegram") {
     about(reseamAbout)
 
     install {
-        val logo = Resources::class.java.getResourceAsStream("/reseam-logo.png")?.use { it.readBytes() }
-            ?: error("reseam-logo.png missing from patch jar resources")
-        files.write("assets/reseam-patches/logo.png", logo)
+        files.write("assets/reseam-patches/logo.png", reseamLogo)
 
         // R8 renames TextCell and UItem, so the row is built here from the resolved classes.
         TelegramSettingsEntry.reseamItem.implement {
@@ -48,8 +47,6 @@ val telegramSettings = settingsHost("telegram") {
             }
     }
 }
-
-private object Resources
 
 // The suggestion keys appear together only in the settings list builder, which R8 made static.
 val settingsFillItems = method("settingsFillItems") {

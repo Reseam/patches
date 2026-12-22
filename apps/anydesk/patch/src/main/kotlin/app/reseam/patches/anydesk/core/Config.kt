@@ -3,16 +3,22 @@
 
 package app.reseam.patches.anydesk.core
 
-import app.reseam.patch.FieldTarget
-import app.reseam.patch.MethodTarget
-import app.reseam.patch.enumConstant
-import app.reseam.patch.klass
-import app.reseam.patch.point
+import app.reseam.patch.CodeScope
+import app.reseam.patch.Type
+import app.reseam.patch.field
+import app.reseam.patch.method
+import app.reseam.patch.settings.GateScope
 
-fun configKey(name: String) = klass("configKey") { enumConstants(name) }.enumConstant(name)
-
-fun MethodTarget.configValue(key: FieldTarget, type: String) = point {
-    invokeStatic { owner("com.anydesk.jni.JniAdExt"); returns(type) }
-    argument(0) { field { owner(key.owner); name(key.name) } }
+fun GateScope.overrideConfig(key: String, enabled: Boolean) {
+    readInt.before { whenKey(key) { returnValue(int(if (enabled) 1 else 0)) } }
+    readBoolean.before { whenKey(key) { returnValue(bool(enabled)) } }
 }
-    .next { resultOf(type) }
+
+private fun CodeScope.whenKey(key: String, block: CodeScope.() -> Unit) =
+    whenTrue(param(0).field(keyName).callVirtual(Type.String, "equals", "(Ljava/lang/Object;)Z", string(key)), block)
+
+private val readInt = method("readInt") { calls { name("jniGetConfigInt") } }
+
+private val readBoolean = method("readBoolean") { calls { name("jniGetConfigBool") } }
+
+private val keyName = readInt.field("keyName") { type(Type.String) }

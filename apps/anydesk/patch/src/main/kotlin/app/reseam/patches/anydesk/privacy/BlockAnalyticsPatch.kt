@@ -1,32 +1,26 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-package app.reseam.patches.anydesk.ads
+package app.reseam.patches.anydesk.privacy
 
 import app.reseam.anydesk.settings.AnyDeskSettings
 import app.reseam.anydesk.settings.AnyDeskStrings
-import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.anydesk.AnyDeskPatchStrings
 import app.reseam.patches.anydesk.core.ANYDESK
 import app.reseam.patches.anydesk.core.anyDeskSettings
-import app.reseam.patches.anydesk.core.mainActivity
+import app.reseam.patches.anydesk.core.overrideConfig
 
-val hidePromoPopups = patch(AnyDeskPatchStrings.hidePromoPopups) {
-    description(AnyDeskPatchStrings.hidePromoPopupsDescription)
+val blockAnalytics = patch(AnyDeskPatchStrings.blockAnalytics) {
+    description(AnyDeskPatchStrings.blockAnalyticsDescription)
     compatibleWith(ANYDESK)
-    settings(anyDeskSettings, section(AnyDeskStrings.sectionAds, AnyDeskSettings.hidePromoPopups))
+    settings(anyDeskSettings, section(AnyDeskStrings.sectionPrivacy, AnyDeskSettings.blockAnalytics))
 
     execute {
-        gate(AnyDeskSettings.hidePromoPopups) {
-            promoPopup.alwaysReturn()
+        gate(AnyDeskSettings.blockAnalytics) {
+            overrideConfig("ad.features.telemetry", false)
         }
     }
-}
-
-private val promoPopup = method("promoPopup") {
-    inClass(mainActivity)
-    strings("AnyMessageDialog")
 }

@@ -5,6 +5,7 @@ package app.reseam.patches.x.core
 
 import app.reseam.patch.patch
 import app.reseam.patch.settings.openSettings
+import app.reseam.patches.bundle.reseamLogoId
 import app.reseam.patches.x.XPatchStrings
 import app.reseam.x.settings.bindings.OpenReseamSettings
 import app.reseam.x.settings.bindings.SettingsRows

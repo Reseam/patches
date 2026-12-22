@@ -5,14 +5,13 @@ package app.reseam.patches.anydesk.prompts
 
 import app.reseam.anydesk.settings.AnyDeskSettings
 import app.reseam.anydesk.settings.AnyDeskStrings
-import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.anydesk.AnyDeskPatchStrings
 import app.reseam.patches.anydesk.core.ANYDESK
 import app.reseam.patches.anydesk.core.anyDeskSettings
-import app.reseam.patches.anydesk.core.mainActivity
+import app.reseam.patches.anydesk.core.overrideConfig
 
 val hideSetupPrompts = patch(AnyDeskPatchStrings.hideSetupPrompts) {
     description(AnyDeskPatchStrings.hideSetupPromptsDescription)
@@ -21,18 +20,9 @@ val hideSetupPrompts = patch(AnyDeskPatchStrings.hideSetupPrompts) {
 
     execute {
         gate(AnyDeskSettings.hideSetupPrompts) {
-            setupPrompt.alwaysReturn()
-            overlayPermissionPrompt.alwaysReturn()
+            overrideConfig("ad.ui.enable.dialog.privacy_policy", false)
+            overrideConfig("ad.ui.enable.dialog.setup_prompt", false)
+            overrideConfig("ad.ui.enable.dialog.overlay_permission", false)
         }
     }
-}
-
-private val setupPrompt = method("setupPrompt") {
-    inClass(mainActivity)
-    strings("ad.setup.dlg.title.prompt")
-}
-
-private val overlayPermissionPrompt = method("overlayPermissionPrompt") {
-    inClass(mainActivity)
-    strings("ad.dlg.overlay.title", "ad.dlg.overlay.msg")
 }

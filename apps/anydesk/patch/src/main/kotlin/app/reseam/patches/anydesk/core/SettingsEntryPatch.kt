@@ -3,7 +3,6 @@
 
 package app.reseam.patches.anydesk.core
 
-import app.reseam.anydesk.settings.bindings.SettingsRow
 import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.before
@@ -14,10 +13,10 @@ import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patch.settings.openSettings
 import app.reseam.patches.anydesk.AnyDeskPatchStrings
+import app.reseam.patches.bundle.addSettingsIcon
 
 private const val TITLE = "Reseam Settings"
-private const val ICON = "reseam_settings_icon"
-private const val ICON_PATH = "res/drawable/$ICON.xml"
+private const val ROW_POSITION = 0
 
 val settingsEntry = patch(AnyDeskPatchStrings.settingsEntry) {
     description(AnyDeskPatchStrings.settingsEntryDescription)
@@ -25,20 +24,17 @@ val settingsEntry = patch(AnyDeskPatchStrings.settingsEntry) {
     dependsOn(anyDeskSettings)
 
     execute {
-        val icon = Resources::class.java.getResourceAsStream("/reseam-settings/$ICON.xml")?.use { it.readBytes() }
-            ?: error("reseam-settings/$ICON.xml missing from patch jar resources")
-        val iconId = resources.addFile("drawable", ICON, ICON_PATH, icon).toInt()
+        val iconId = addSettingsIcon()
         settingsItems.after {
             val row = newInstance(
                 categoryRow.owner, categoryRow.proto,
                 int(iconId), int(0), nullObject, string("s_reseam"), string(TITLE),
             )
-            SettingsRow.remember(row)
             capture("items").callVirtual(Type.ArrayList, "add", "(Ljava/lang/Object;)Z", row)
         }
-        categorySelected.before { param(1).assign(SettingsRow.skipReseamRows(param(0), param(1))) }
+        categorySelected.before { whenEqual(param(1), int(ROW_POSITION)) { param(1).assign(int(ROW_POSITION + 1)) } }
         categoryClicked.before {
-            whenTrue(SettingsRow.isReseamRow(param(0), param(1))) {
+            whenEqual(param(1), int(ROW_POSITION)) {
                 param(0).callVirtual("android.widget.AbsListView", "setItemChecked", "(IZ)V", thisObject.field(selectedCategory), bool(true))
                 openSettings()
                 returnVoid()
@@ -73,5 +69,3 @@ private val categorySelected = method("categorySelected") {
     inClass(settingsCategories)
     params("android.widget.ListView", Type.Int, Type.Boolean)
 }
-
-private object Resources

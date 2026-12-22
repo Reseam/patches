@@ -10,6 +10,7 @@ import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patch.reserveLocal
+import app.reseam.patches.bundle.reseamLogoId
 import app.reseam.patches.x.XPatchStrings
 import app.reseam.x.settings.bindings.OpenReseamSettings
 

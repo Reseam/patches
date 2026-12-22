@@ -5,8 +5,6 @@ package app.reseam.patches.anydesk.ads
 
 import app.reseam.anydesk.settings.AnyDeskSettings
 import app.reseam.anydesk.settings.AnyDeskStrings
-import app.reseam.patch.Type
-import app.reseam.patch.before
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
@@ -16,19 +14,16 @@ import app.reseam.patches.anydesk.AnyDeskPatchStrings
 import app.reseam.patches.anydesk.core.ANYDESK
 import app.reseam.patches.anydesk.core.anyDeskSettings
 
-val hidePromoTiles = patch(AnyDeskPatchStrings.hidePromoTiles) {
-    description(AnyDeskPatchStrings.hidePromoTilesDescription)
+val hidePromotions = patch(AnyDeskPatchStrings.hidePromotions) {
+    description(AnyDeskPatchStrings.hidePromotionsDescription)
     compatibleWith(ANYDESK)
-    settings(anyDeskSettings, section(AnyDeskStrings.sectionAds, AnyDeskSettings.hidePromoTiles))
+    settings(anyDeskSettings, section(AnyDeskStrings.sectionAds, AnyDeskSettings.hidePromotions))
 
     execute {
-        gate(AnyDeskSettings.hidePromoTiles) {
-            promoTiles.before { returnValue(newInstance(Type.ArrayList)) }
+        gate(AnyDeskSettings.hidePromotions) {
+            promotionReceived.forEach { it.alwaysReturn() }
         }
     }
 }
 
-private val promoTiles = method("promoTiles") {
-    inClass(klass("com.anydesk.jni.JniAdExt"))
-    calls { owner("java.util.Collections"); name("reverse") }
-}
+private val promotionReceived = listOf("onMotdText", "onMotdImage", "onMotdCombined").map { klass("com.anydesk.jni.JniAdExt").method(it) }

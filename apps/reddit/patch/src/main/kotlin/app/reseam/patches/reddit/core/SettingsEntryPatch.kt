@@ -14,6 +14,7 @@ import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patch.settings.openSettings
+import app.reseam.patches.bundle.reseamLogoId
 import app.reseam.patches.reddit.RedditPatchStrings
 import app.reseam.reddit.settings.bindings.OpenReseamSettings
 import app.reseam.reddit.settings.bindings.ReseamSettingsIcon
@@ -22,8 +23,6 @@ import app.reseam.reddit.settings.bindings.ReseamSettingsItem
 private const val FUNCTION0 = "kotlin.jvm.functions.Function0"
 private const val SETTINGS_SECTION = "com.reddit.settings.usersettings.UserSettingsSection"
 private const val CONTRIBUTION_EXCEPTION = "com.reddit.settings.usersettings.UserSettingsContributionException"
-
-private const val LOGO_PATH = "res/drawable/reseam_logo.png"
 
 // Account settings has order 0 in General.
 private const val GENERAL_ORDER = -1
@@ -43,9 +42,7 @@ val settingsEntry = patch(RedditPatchStrings.settingsEntry) {
     dependsOn(redditSettings)
 
     execute {
-        val logo = Resources::class.java.getResourceAsStream("/reseam-logo.png")?.use { it.readBytes() }
-            ?: error("reseam-logo.png missing from patch jar resources")
-        val logoId = resources.addFile("drawable", "reseam_logo", LOGO_PATH, logo)
+        val logoId = reseamLogoId()
 
         // R8 renames kotlin.Unit.INSTANCE, so the Function0 body is emitted here.
         OpenReseamSettings.invoke.implement {
@@ -57,7 +54,7 @@ val settingsEntry = patch(RedditPatchStrings.settingsEntry) {
         ReseamSettingsIcon.draw.target.before {
             call(
                 icon,
-                newInstance(icon.parameterTypes[0], "(JIZ)V", long(ICON_SIZE), int(logoId.toInt()), bool(false)),
+                newInstance(icon.parameterTypes[0], "(JIZ)V", long(ICON_SIZE), int(logoId), bool(false)),
                 string("Reseam"), nullObject, long(0), bool(false),
                 param(0).cast(icon.parameterTypes[5]), int(0), int(ICON_DEFAULTS),
             )
@@ -112,5 +109,3 @@ val settingsRow = privacyPolicyItemContent.point { invokeStatic { hasParam(FUNCT
 val icon = method("postOverflowItem") { strings("post_overflow_item_icon", "post_overflow_item_label") }
     .point { invokeStatic { returns(Type.Void); paramCount(8); hasParam(Type.String); hasParam(Type.Long) } }
     .callee("icon")
-
-private object Resources

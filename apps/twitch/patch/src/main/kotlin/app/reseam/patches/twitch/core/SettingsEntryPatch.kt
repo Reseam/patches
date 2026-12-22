@@ -12,12 +12,11 @@ import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patch.settings.openSettings
+import app.reseam.patches.bundle.addSettingsIcon
 import app.reseam.patches.twitch.TwitchPatchStrings
 import app.reseam.twitch.settings.bindings.OpenReseamSettings
 
 private const val TITLE = "Reseam Settings"
-private const val ICON = "reseam_settings_icon"
-private const val ICON_PATH = "res/drawable/$ICON.xml"
 
 // Compose defaults mask: the subtitle and the badge.
 private const val ROW_DEFAULTS = 0b10010
@@ -28,9 +27,7 @@ val settingsEntry = patch(TwitchPatchStrings.settingsEntry) {
     dependsOn(twitchSettings)
 
     execute {
-        val icon = Resources::class.java.getResourceAsStream("/reseam-settings/$ICON.xml")?.use { it.readBytes() }
-            ?: error("reseam-settings/$ICON.xml missing from patch jar resources")
-        val iconId = resources.addFile("drawable", ICON, ICON_PATH, icon).toInt()
+        val iconId = addSettingsIcon()
 
         val accountRow = accountRow()
         val settingsRow = accountRow.callee("settingsRow")
@@ -64,5 +61,3 @@ private fun PatchRuntime.accountRow(): PointTarget {
         .point("accountIcon") { literal(accountIcon) }
         .settingsRowCall()
 }
-
-private object Resources

@@ -2,8 +2,7 @@
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="hide_license_banner">Hide license banner</string>
     <string name="show_any_desk_one_toggle">Show AnyDesk One toggle</string>
-    <string name="hide_promo_tiles">Hide promo tiles</string>
-    <string name="hide_promo_popups">Hide promo popups</string>
+    <string name="hide_promotions">Hide promotions</string>
     <string name="hide_setup_prompts">Hide setup prompts</string>
     <string name="hide_address_book_logout_notice">Hide address book logout notice</string>
     <string name="hide_address_book_logout_notice_summary">AnyDesk still logs you out.</string>
@@ -13,7 +12,7 @@
     <string name="disable_tutorials_summary">You can still start the tutorial from the navigation drawer.</string>
     <string name="hide_language_change_prompt">Hide language change prompt</string>
     <string name="hide_language_change_prompt_summary">AnyDesk uses the new language after you restart it.</string>
-    <string name="disable_telemetry">Disable telemetry</string>
+    <string name="block_analytics">Block analytics</string>
     <string name="section_layout">Layout</string>
     <string name="section_ads">Ads</string>
     <string name="section_prompts">Prompts</string>

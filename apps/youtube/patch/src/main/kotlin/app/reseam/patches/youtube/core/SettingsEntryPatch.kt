@@ -7,6 +7,8 @@ import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.patch
 import app.reseam.patch.settings.opensSettings
+import app.reseam.patches.bundle.SETTINGS_ICON
+import app.reseam.patches.bundle.addSettingsIcon
 import app.reseam.patches.youtube.YouTubePatchStrings
 import app.reseam.patches.youtube.internal.booleanFeatureReads
 import app.reseam.patches.youtubecommon.exportFlagsFromSettingsRow
@@ -14,8 +16,6 @@ import app.reseam.patches.youtubecommon.openSettingsFromPreferenceIntents
 
 private const val ROW_KEY = "reseam_settings"
 private const val ROW_TITLE = "Reseam Settings"
-private const val ICON = "reseam_settings_icon"
-private const val ICON_PATH = "res/drawable/$ICON.xml"
 
 /**
  * The row is an ordinary `<Preference>` in YouTube's own preference XML, so it gets the app's
@@ -39,10 +39,7 @@ val settingsEntry = patch(YouTubePatchStrings.settingsEntry) {
         openSettingsFromPreferenceIntents()
         exportFlagsFromSettingsRow()
 
-        val icon = SettingsEntryResources::class.java.getResourceAsStream("/reseam-settings/$ICON.xml")
-            ?.use { it.readBytes() }
-            ?: error("reseam-settings/$ICON.xml is missing from the patch jar")
-        resources.addFile("drawable", ICON, ICON_PATH, icon)
+        addSettingsIcon()
         resources.editXml("xml", "settings_fragment_cairo") {
             // Reuse the current screen's row layout. The group's own tag differs between releases.
             val iconRow = root.children.flatMap { it.children }.firstOrNull { it.tag == "Preference" && it["android:icon"] != null }
@@ -52,7 +49,7 @@ val settingsEntry = patch(YouTubePatchStrings.settingsEntry) {
                 this["android:title"] = ROW_TITLE
                 this["android:order"] = "-1"
                 if (iconRow != null) {
-                    this["android:icon"] = "@drawable/$ICON"
+                    this["android:icon"] = "@drawable/$SETTINGS_ICON"
                     this["android:layout"] = iconRow["android:layout"] ?: error("Settings icon row has no layout")
                     this["app:iconSpaceReserved"] = "true"
                 }
@@ -65,5 +62,3 @@ val settingsEntry = patch(YouTubePatchStrings.settingsEntry) {
         }
     }
 }
-
-private object SettingsEntryResources

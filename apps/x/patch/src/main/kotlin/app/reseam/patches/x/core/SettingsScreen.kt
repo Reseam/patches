@@ -21,15 +21,7 @@ import app.reseam.x.settings.bindings.SettingsRows
 
 const val RESEAM_SETTINGS = "Reseam Settings"
 
-private const val LOGO_PATH = "res/drawable/reseam_logo.png"
 private const val SECTION_DEFAULTS_HEADER_AND_SUBTITLE = 0b11
-
-fun PatchRuntime.reseamLogoId(): Int {
-    resources.id("drawable", "reseam_logo")?.let { return it.toInt() }
-    val logo = Resources::class.java.getResourceAsStream("/reseam-logo.png")?.use { it.readBytes() }
-        ?: error("reseam-logo.png missing from patch jar resources")
-    return resources.addFile("drawable", "reseam_logo", LOGO_PATH, logo).toInt()
-}
 
 /** [section] is built per settings design; [tag] keeps it from being added again when the screen copies its state. */
 fun PatchRuntime.addSettingsSection(tag: String, section: CodeScope.(SettingsDesign) -> ValueRef) {
@@ -110,8 +102,6 @@ private val settingsListItems = methods("settingsListItem.toString") {
     name("toString")
     strings("SettingsListItem(title=")
 }
-
-private object Resources
 
 val unitInstance = fieldTarget("unitInstance") {
     val unit = bytecode.findClass("kotlin.Unit") ?: error("kotlin.Unit missing")

@@ -5,14 +5,13 @@ package app.reseam.patches.anydesk.prompts
 
 import app.reseam.anydesk.settings.AnyDeskSettings
 import app.reseam.anydesk.settings.AnyDeskStrings
-import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.anydesk.AnyDeskPatchStrings
 import app.reseam.patches.anydesk.core.ANYDESK
 import app.reseam.patches.anydesk.core.anyDeskSettings
-import app.reseam.patches.anydesk.core.mainActivity
+import app.reseam.patches.anydesk.core.overrideConfig
 
 val hideLanguageChangePrompt = patch(AnyDeskPatchStrings.hideLanguageChangePrompt) {
     description(AnyDeskPatchStrings.hideLanguageChangePromptDescription)
@@ -21,12 +20,7 @@ val hideLanguageChangePrompt = patch(AnyDeskPatchStrings.hideLanguageChangePromp
 
     execute {
         gate(AnyDeskSettings.hideLanguageChangePrompt) {
-            languageChangePrompt.alwaysReturn()
+            overrideConfig("ad.ui.enable.dialog.language_changed", false)
         }
     }
-}
-
-private val languageChangePrompt = method("languageChangePrompt") {
-    inClass(mainActivity)
-    strings("ad.dlg.language_change.title")
 }

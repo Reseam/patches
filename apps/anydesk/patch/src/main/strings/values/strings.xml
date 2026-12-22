@@ -6,12 +6,10 @@
     <string name="hide_license_banner_description">Hides the license banner at the top of the screen, including its disconnect countdown.</string>
     <string name="show_any_desk_one_toggle">Show AnyDesk One toggle</string>
     <string name="show_any_desk_one_toggle_description">Shows the experimental AnyDesk One toggle in the navigation drawer header.</string>
-    <string name="hide_promo_tiles">Hide promo tiles</string>
-    <string name="hide_promo_tiles_description">Hides the promo tiles that AnyDesk\'s servers add to the home screen.</string>
-    <string name="hide_promo_popups">Hide promo popups</string>
-    <string name="hide_promo_popups_description">Stops the promo popups that AnyDesk\'s servers show when the app opens.</string>
+    <string name="hide_promotions">Hide promotions</string>
+    <string name="hide_promotions_description">Hides the messages AnyDesk\'s servers send: tiles on the home screen, and popups at startup, before connecting and during a session.</string>
     <string name="hide_setup_prompts">Hide setup prompts</string>
-    <string name="hide_setup_prompts_description">Stops the setup prompt and the screen overlay permission prompt.</string>
+    <string name="hide_setup_prompts_description">Stops the privacy statement at startup, the setup prompt and the screen overlay permission prompt.</string>
     <string name="hide_address_book_logout_notice">Hide address book logout notice</string>
     <string name="hide_address_book_logout_notice_description">Hides the notice shown when the free plan logs you out of the address book.</string>
     <string name="skip_scam_warning_countdown">Skip scam warning countdown</string>
@@ -20,6 +18,6 @@
     <string name="disable_tutorials_description">Stops AnyDesk from starting its tutorials and new feature tips on its own.</string>
     <string name="hide_language_change_prompt">Hide language change prompt</string>
     <string name="hide_language_change_prompt_description">Stops the restart prompt that AnyDesk shows when the phone\'s language changes.</string>
-    <string name="disable_telemetry">Disable telemetry</string>
-    <string name="disable_telemetry_description">Hides the privacy statement at startup and the Help Us Improve card, and blocks turning on data collection.</string>
+    <string name="block_analytics">Block analytics</string>
+    <string name="block_analytics_description">Hides the Help Us Improve card and the data collection setting, so it can\'t be turned on.</string>
 </resources>
