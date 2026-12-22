@@ -11,6 +11,7 @@ import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patches.youtube.core.YOUTUBE
+import app.reseam.patches.youtube.core.mainActivityOnCreate
 import app.reseam.patches.youtube.core.youTubeSettings
 import app.reseam.youtube.player.bindings.WatchPage
 
@@ -18,7 +19,10 @@ val watchPageHook = patch {
     compatibleWith(YOUTUBE)
     dependsOn(youTubeSettings)
 
-    execute { watchPageChange().before { WatchPage.set(param(0)) } }
+    execute {
+        mainActivityOnCreate.before { WatchPage.reset() }
+        watchPageChange().before { WatchPage.set(param(0)) }
+    }
 }
 
 /** Told each time the watch page opened, was minimized or closed. */

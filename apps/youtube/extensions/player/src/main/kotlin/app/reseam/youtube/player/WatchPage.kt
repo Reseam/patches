@@ -30,5 +30,13 @@ enum class WatchPage {
             current = entries[state]
             onChange.fire(current)
         }
+
+        /** A new main activity has no watch page yet, and the one before can go without closing its own. */
+        @Export
+        @JvmStatic
+        fun reset() {
+            previous = CLOSED
+            current = CLOSED
+        }
     }
 }
