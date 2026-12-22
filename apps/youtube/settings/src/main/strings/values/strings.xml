@@ -274,6 +274,8 @@
     <string name="hide_home_playlists">Hide playlists in the home feed</string>
     <string name="hide_home_playlists_summary">Also hides courses and podcasts. Mixes have their own setting.</string>
     <string name="hide_image_shelf">Hide image shelves</string>
+    <string name="hide_incognito_bar">Hide incognito bar</string>
+    <string name="hide_incognito_bar_summary">Hides You\'re incognito at the bottom of the screen, which covers search suggestions.</string>
     <string name="hide_info_panels">Hide information panels</string>
     <string name="hide_join_button">Hide Join buttons</string>
     <string name="hide_join_membership_button">Hide membership buttons</string>

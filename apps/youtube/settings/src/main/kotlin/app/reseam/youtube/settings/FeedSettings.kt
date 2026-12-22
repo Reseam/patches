@@ -32,6 +32,7 @@ object FeedSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val hideHomePlaylists by toggle(default = false)
     val hideHorizontalShelves by toggle(default = true)
     val hideImageShelf by toggle(default = true)
+    val hideIncognitoBar by toggle(default = false)
     val hideLatestPosts by toggle(default = true)
     val hideLatestVideosButton by toggle(default = false)
     val hideLiveChatReplayButton by toggle(default = false)
