@@ -48,11 +48,13 @@ private fun fullscreenOrigin(owner: SwipeState, event: MotionEvent, density: Flo
             event.y > 40 * density &&
             event.y < decor.height - 80 * density
     if (!inside) return null
+    val onSide = event.x < width * .375f || event.x > width * .625f
+    val onVolumeSide = (event.x > width / 2) != PlayerControlsSettings.swipeSwapSides.value
     val vertical =
         when {
-            event.x > width * .625f ->
+            onSide && onVolumeSide ->
                 if (PlayerControlsSettings.swipeVolume.value) SwipeAdjustment.Volume(owner.volumeLevel) else null
-            event.x < width * .375f ->
+            onSide ->
                 if (PlayerControlsSettings.swipeBrightness.value) SwipeAdjustment.Brightness(owner.brightness)
                 else null
             PlayerControlsSettings.swipeSpeed.value -> SwipeAdjustment.Speed(VideoInformation.playbackSpeed)

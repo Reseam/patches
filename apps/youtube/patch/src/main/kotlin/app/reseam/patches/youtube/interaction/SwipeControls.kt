@@ -24,6 +24,7 @@ val swipeControls = patch(YouTubePatchStrings.swipeControls) {
     dependsOn(playerTypeHook, playerControls, engagementPanelHook, videoInformationHook, mainActivityInputHook)
     settings(youTubeSettings, section(YouTubeSettingsPages.Controls, YouTubeStrings.sectionSwipeControls,
         PlayerControlsSettings.swipeBrightness, PlayerControlsSettings.swipeVolume,
+        PlayerControlsSettings.swipeSwapSides,
         PlayerControlsSettings.swipeVolumeBoost, PlayerControlsSettings.swipeSpeed,
         PlayerControlsSettings.swipeSeek, PlayerControlsSettings.swipeNextPrevious,
         PlayerControlsSettings.swipePressToEngage, PlayerControlsSettings.swipeHapticFeedback,

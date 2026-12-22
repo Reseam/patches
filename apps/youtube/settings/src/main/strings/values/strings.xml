@@ -99,6 +99,8 @@
     <string name="ryd_toast_on_connection_error">Show dislike service connection errors</string>
     <string name="swipe_brightness">Swipe for brightness</string>
     <string name="swipe_volume">Swipe for volume</string>
+    <string name="swipe_swap_sides">Swap brightness and volume sides</string>
+    <string name="swipe_swap_sides_summary">Puts volume on the left and brightness on the right.</string>
     <string name="swipe_speed">Swipe for playback speed</string>
     <string name="swipe_speed_summary">Swipe up or down in the middle of the screen.</string>
     <string name="swipe_seek">Swipe sideways to seek</string>
