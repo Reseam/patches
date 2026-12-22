@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Пункт налаштувань Reseam</string>
+    <string name="settings_entry_description">Додає «Налаштування Reseam» до налаштувань AnyDesk.</string>
+    <string name="hide_license_banner">Приховати банер ліцензії</string>
+    <string name="hide_license_banner_description">Приховує банер ліцензії вгорі екрана разом зі зворотним відліком до відключення.</string>
+    <string name="show_any_desk_one_toggle">Показати перемикач AnyDesk One</string>
+    <string name="show_any_desk_one_toggle_description">Показує експериментальний перемикач AnyDesk One вгорі бічної панелі.</string>
+    <string name="hide_promotions">Приховати рекламні повідомлення</string>
+    <string name="hide_promotions_description">Приховує повідомлення, які надсилають сервери AnyDesk: плитки на головному екрані та спливні вікна під час запуску, перед підключенням і під час сеансу.</string>
+    <string name="hide_setup_prompts">Приховати запити налаштування</string>
+    <string name="hide_setup_prompts_description">Прибирає заяву про конфіденційність під час запуску, запит налаштування й запит дозволу на показ поверх інших застосунків.</string>
+    <string name="hide_address_book_logout_notice">Приховати сповіщення про вихід з адресної книги</string>
+    <string name="hide_address_book_logout_notice_description">Приховує сповіщення, яке з’являється, коли безкоштовний план відключає вас від адресної книги.</string>
+    <string name="skip_scam_warning_countdown">Пропускати відлік у попередженнях про шахрайство</string>
+    <string name="skip_scam_warning_countdown_description">Прибирає 10-секундне очікування з попереджень AnyDesk про шахрайство.</string>
+    <string name="disable_tutorials">Вимкнути посібники</string>
+    <string name="disable_tutorials_description">Не дає AnyDesk самостійно запускати посібники й поради щодо нових функцій.</string>
+    <string name="hide_language_change_prompt">Приховати запит зміни мови</string>
+    <string name="hide_language_change_prompt_description">Прибирає запит перезапуску, який AnyDesk показує, коли змінюється мова телефона.</string>
+    <string name="block_analytics">Блокувати аналітику</string>
+    <string name="block_analytics_description">Приховує картку «Допоможіть нам покращити» і налаштування збору даних, щоб його не можна було ввімкнути.</string>
+</resources>

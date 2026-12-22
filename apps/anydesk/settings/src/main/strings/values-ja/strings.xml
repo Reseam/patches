@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="hide_license_banner">ライセンスのバナーを非表示</string>
+    <string name="show_any_desk_one_toggle">AnyDesk One の切り替えを表示</string>
+    <string name="hide_promotions">宣伝を非表示</string>
+    <string name="hide_setup_prompts">セットアップの案内を非表示</string>
+    <string name="hide_address_book_logout_notice">アドレス帳のログアウト通知を非表示</string>
+    <string name="hide_address_book_logout_notice_summary">AnyDesk からは引き続きログアウトされます。</string>
+    <string name="skip_scam_warning_countdown">詐欺警告のカウントダウンをスキップ</string>
+    <string name="skip_scam_warning_countdown_summary">警告は引き続き表示されます。</string>
+    <string name="disable_tutorials">チュートリアルを無効にする</string>
+    <string name="disable_tutorials_summary">チュートリアルは引き続きドロワーから始められます。</string>
+    <string name="hide_language_change_prompt">言語変更の案内を非表示</string>
+    <string name="hide_language_change_prompt_summary">AnyDesk は再起動後に新しい言語を使います。</string>
+    <string name="block_analytics">アナリティクスをブロック</string>
+    <string name="section_layout">レイアウト</string>
+    <string name="section_ads">広告</string>
+    <string name="section_prompts">案内</string>
+    <string name="section_privacy">プライバシー</string>
+</resources>

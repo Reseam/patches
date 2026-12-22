@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">รายการการตั้งค่า Reseam</string>
+    <string name="settings_entry_description">เพิ่มการตั้งค่า Reseam ในการตั้งค่าของ AnyDesk</string>
+    <string name="hide_license_banner">ซ่อนแบนเนอร์ใบอนุญาต</string>
+    <string name="hide_license_banner_description">ซ่อนแบนเนอร์ใบอนุญาตที่ด้านบนของหน้าจอ รวมถึงการนับถอยหลังก่อนตัดการเชื่อมต่อ</string>
+    <string name="show_any_desk_one_toggle">แสดงสวิตช์ AnyDesk One</string>
+    <string name="show_any_desk_one_toggle_description">แสดงสวิตช์ AnyDesk One ที่อยู่ระหว่างทดลองที่ด้านบนของลิ้นชัก</string>
+    <string name="hide_promotions">ซ่อนการโปรโมต</string>
+    <string name="hide_promotions_description">ซ่อนข้อความที่เซิร์ฟเวอร์ของ AnyDesk ส่งมา ได้แก่ การ์ดบนหน้าจอหลัก และป๊อปอัปเมื่อเปิดแอป ก่อนเชื่อมต่อ และระหว่างเซสชัน</string>
+    <string name="hide_setup_prompts">ซ่อนข้อความชวนตั้งค่า</string>
+    <string name="hide_setup_prompts_description">หยุดคำชี้แจงสิทธิ์ส่วนบุคคลเมื่อเปิดแอป ข้อความชวนตั้งค่า และข้อความชวนให้สิทธิ์แสดงทับแอปอื่น</string>
+    <string name="hide_address_book_logout_notice">ซ่อนการแจ้งออกจากระบบสมุดที่อยู่</string>
+    <string name="hide_address_book_logout_notice_description">ซ่อนการแจ้งที่แสดงเมื่อแพ็กเกจฟรีนำคุณออกจากระบบสมุดที่อยู่</string>
+    <string name="skip_scam_warning_countdown">ข้ามการนับถอยหลังของคำเตือนการหลอกลวง</string>
+    <string name="skip_scam_warning_countdown_description">ตัดเวลารอ 10 วินาทีออกจากคำเตือนการหลอกลวงของ AnyDesk</string>
+    <string name="disable_tutorials">ปิดบทแนะนำ</string>
+    <string name="disable_tutorials_description">ไม่ให้ AnyDesk เริ่มบทแนะนำและเคล็ดลับฟีเจอร์ใหม่เอง</string>
+    <string name="hide_language_change_prompt">ซ่อนข้อความชวนเมื่อเปลี่ยนภาษา</string>
+    <string name="hide_language_change_prompt_description">หยุดข้อความชวนเริ่มใหม่ที่ AnyDesk แสดงเมื่อภาษาของโทรศัพท์เปลี่ยน</string>
+    <string name="block_analytics">บล็อกการวิเคราะห์</string>
+    <string name="block_analytics_description">ซ่อนการ์ด “Help Us Improve” และการตั้งค่าการเก็บข้อมูล เพื่อไม่ให้เปิดได้</string>
+</resources>

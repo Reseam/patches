@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Entrée Paramètres Reseam</string>
+    <string name="settings_entry_description">Ajoute Paramètres Reseam aux paramètres de AnyDesk.</string>
+    <string name="hide_license_banner">Masquer la bannière de licence</string>
+    <string name="hide_license_banner_description">Masque la bannière de licence en haut de l’écran, y compris le compte à rebours avant déconnexion.</string>
+    <string name="show_any_desk_one_toggle">Afficher le bouton AnyDesk One</string>
+    <string name="show_any_desk_one_toggle_description">Affiche le bouton expérimental AnyDesk One en haut du menu latéral.</string>
+    <string name="hide_promotions">Masquer les promotions</string>
+    <string name="hide_promotions_description">Masque les messages envoyés par les serveurs d’AnyDesk : les vignettes de l’écran d’accueil et les pop-ups au démarrage, avant la connexion et pendant une session.</string>
+    <string name="hide_setup_prompts">Masquer les invites de configuration</string>
+    <string name="hide_setup_prompts_description">Bloque la déclaration de confidentialité au démarrage, l’invite de configuration et celle de l’autorisation de superposition à l’écran.</string>
+    <string name="hide_address_book_logout_notice">Masquer l’avis de déconnexion du carnet d’adresses</string>
+    <string name="hide_address_book_logout_notice_description">Masque l’avis affiché quand l’offre gratuite vous déconnecte du carnet d’adresses.</string>
+    <string name="skip_scam_warning_countdown">Ignorer le compte à rebours des alertes d’arnaque</string>
+    <string name="skip_scam_warning_countdown_description">Supprime l’attente de 10 secondes des alertes d’arnaque d’AnyDesk.</string>
+    <string name="disable_tutorials">Désactiver les tutoriels</string>
+    <string name="disable_tutorials_description">Empêche AnyDesk de lancer de lui-même ses tutoriels et ses conseils sur les nouveautés.</string>
+    <string name="hide_language_change_prompt">Masquer l’invite de changement de langue</string>
+    <string name="hide_language_change_prompt_description">Bloque l’invite de redémarrage qu’AnyDesk affiche quand la langue du téléphone change.</string>
+    <string name="block_analytics">Bloquer les statistiques</string>
+    <string name="block_analytics_description">Masque la carte « Aidez-nous à faire mieux » et le réglage de collecte de données, qui ne peut donc plus être activé.</string>
+</resources>

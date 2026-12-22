@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">مدخل إعدادات Reseam</string>
+    <string name="settings_entry_description">يضيف «إعدادات Reseam» إلى إعدادات AnyDesk.</string>
+    <string name="hide_license_banner">إخفاء لافتة الترخيص</string>
+    <string name="hide_license_banner_description">يُخفي لافتة الترخيص أعلى الشاشة، بما في ذلك العد التنازلي لقطع الاتصال.</string>
+    <string name="show_any_desk_one_toggle">إظهار مفتاح AnyDesk One</string>
+    <string name="show_any_desk_one_toggle_description">يُظهر مفتاح AnyDesk One التجريبي أعلى القائمة الجانبية.</string>
+    <string name="hide_promotions">إخفاء العروض الترويجية</string>
+    <string name="hide_promotions_description">يُخفي الرسائل التي ترسلها خوادم AnyDesk: البطاقات في الشاشة الرئيسية، والنوافذ المنبثقة عند بدء التشغيل وقبل الاتصال وأثناء الجلسة.</string>
+    <string name="hide_setup_prompts">إخفاء دعوات الإعداد</string>
+    <string name="hide_setup_prompts_description">يوقف بيان الخصوصية عند بدء التشغيل، ودعوة الإعداد، ودعوة إذن الظهور فوق التطبيقات.</string>
+    <string name="hide_address_book_logout_notice">إخفاء إشعار الخروج من دفتر العناوين</string>
+    <string name="hide_address_book_logout_notice_description">يُخفي الإشعار الذي يظهر عندما تُخرجك الخطة المجانية من دفتر العناوين.</string>
+    <string name="skip_scam_warning_countdown">تخطّي العد التنازلي لتحذير الاحتيال</string>
+    <string name="skip_scam_warning_countdown_description">يزيل الانتظار لمدة ١٠ ثوانٍ من تحذيرات الاحتيال في AnyDesk.</string>
+    <string name="disable_tutorials">تعطيل الشروحات</string>
+    <string name="disable_tutorials_description">يمنع AnyDesk من بدء الشروحات ونصائح الميزات الجديدة تلقائيًا.</string>
+    <string name="hide_language_change_prompt">إخفاء دعوة تغيير اللغة</string>
+    <string name="hide_language_change_prompt_description">يوقف دعوة إعادة التشغيل التي يعرضها AnyDesk عند تغيير لغة الهاتف.</string>
+    <string name="block_analytics">حظر التحليلات</string>
+    <string name="block_analytics_description">يُخفي بطاقة «Help Us Improve» وإعداد جمع البيانات، فلا يمكن تفعيله.</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Reseam 設定の項目</string>
+    <string name="settings_entry_description">AnyDesk の設定に Reseam 設定を追加します。</string>
+    <string name="hide_license_banner">ライセンスのバナーを非表示</string>
+    <string name="hide_license_banner_description">画面上部のライセンスのバナーを、切断までのカウントダウンも含めて非表示にします。</string>
+    <string name="show_any_desk_one_toggle">AnyDesk One の切り替えを表示</string>
+    <string name="show_any_desk_one_toggle_description">試験運用中の AnyDesk One の切り替えをドロワーの上部に表示します。</string>
+    <string name="hide_promotions">宣伝を非表示</string>
+    <string name="hide_promotions_description">AnyDesk のサーバーから届くメッセージを非表示にします。対象はホーム画面のタイルと、起動時、接続前、セッション中のポップアップです。</string>
+    <string name="hide_setup_prompts">セットアップの案内を非表示</string>
+    <string name="hide_setup_prompts_description">起動時のプライバシーに関する声明、セットアップの案内、他のアプリの上に重ねて表示する権限の案内を表示しないようにします。</string>
+    <string name="hide_address_book_logout_notice">アドレス帳のログアウト通知を非表示</string>
+    <string name="hide_address_book_logout_notice_description">無料プランでアドレス帳からログアウトされたときの通知を非表示にします。</string>
+    <string name="skip_scam_warning_countdown">詐欺警告のカウントダウンをスキップ</string>
+    <string name="skip_scam_warning_countdown_description">AnyDesk の詐欺警告から 10 秒の待ち時間をなくします。</string>
+    <string name="disable_tutorials">チュートリアルを無効にする</string>
+    <string name="disable_tutorials_description">AnyDesk がチュートリアルや新機能のヒントを自動で始めないようにします。</string>
+    <string name="hide_language_change_prompt">言語変更の案内を非表示</string>
+    <string name="hide_language_change_prompt_description">スマートフォンの言語が変わったときに AnyDesk が出す再起動の案内を表示しないようにします。</string>
+    <string name="block_analytics">アナリティクスをブロック</string>
+    <string name="block_analytics_description">「改善にご協力ください」のカードとデータ収集の設定を非表示にし、オンにできないようにします。</string>
+</resources>

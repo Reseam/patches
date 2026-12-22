@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="hide_license_banner">Lizenzbanner ausblenden</string>
+    <string name="show_any_desk_one_toggle">Schalter für AnyDesk One anzeigen</string>
+    <string name="hide_promotions">Werbung ausblenden</string>
+    <string name="hide_setup_prompts">Einrichtungshinweise ausblenden</string>
+    <string name="hide_address_book_logout_notice">Hinweis zur Abmeldung vom Adressbuch ausblenden</string>
+    <string name="hide_address_book_logout_notice_summary">AnyDesk meldet dich trotzdem ab.</string>
+    <string name="skip_scam_warning_countdown">Countdown der Betrugswarnung überspringen</string>
+    <string name="skip_scam_warning_countdown_summary">Die Warnung erscheint weiterhin.</string>
+    <string name="disable_tutorials">Tutorials deaktivieren</string>
+    <string name="disable_tutorials_summary">Du kannst das Tutorial weiterhin über das Seitenmenü starten.</string>
+    <string name="hide_language_change_prompt">Hinweis zur Sprachänderung ausblenden</string>
+    <string name="hide_language_change_prompt_summary">AnyDesk verwendet die neue Sprache nach einem Neustart der App.</string>
+    <string name="block_analytics">Analysedaten blockieren</string>
+    <string name="section_layout">Layout</string>
+    <string name="section_ads">Werbung</string>
+    <string name="section_prompts">Hinweise</string>
+    <string name="section_privacy">Datenschutz</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Reseam ترتیبات کا اندراج</string>
+    <string name="settings_entry_description">AnyDesk کی ترتیبات میں Reseam ترتیبات شامل کرتا ہے۔</string>
+    <string name="hide_license_banner">لائسنس بینر چھپائیں</string>
+    <string name="hide_license_banner_description">اسکرین کے اوپر لائسنس بینر چھپاتا ہے، کنکشن منقطع ہونے کی الٹی گنتی سمیت۔</string>
+    <string name="show_any_desk_one_toggle">AnyDesk One کا ٹوگل دکھائیں</string>
+    <string name="show_any_desk_one_toggle_description">سائیڈ مینو کے اوپر AnyDesk One کا تجرباتی ٹوگل دکھاتا ہے۔</string>
+    <string name="hide_promotions">پروموشنز چھپائیں</string>
+    <string name="hide_promotions_description">AnyDesk کے سرورز کے بھیجے ہوئے پیغامات چھپاتا ہے: ہوم اسکرین کی ٹائلز، اور شروع ہونے پر، کنیکٹ کرنے سے پہلے اور سیشن کے دوران آنے والے پاپ اپس۔</string>
+    <string name="hide_setup_prompts">سیٹ اپ کے پرامپٹس چھپائیں</string>
+    <string name="hide_setup_prompts_description">شروع ہونے پر رازداری کا بیان، سیٹ اپ کا پرامپٹ اور دوسری ایپس کے اوپر دکھانے کی اجازت کا پرامپٹ روکتا ہے۔</string>
+    <string name="hide_address_book_logout_notice">ایڈریس بک سے لاگ آؤٹ کی اطلاع چھپائیں</string>
+    <string name="hide_address_book_logout_notice_description">وہ اطلاع چھپاتا ہے جو مفت پلان کے آپ کو ایڈریس بک سے لاگ آؤٹ کرنے پر آتی ہے۔</string>
+    <string name="skip_scam_warning_countdown">فراڈ کی وارننگ کی الٹی گنتی چھوڑیں</string>
+    <string name="skip_scam_warning_countdown_description">AnyDesk کی فراڈ کی وارننگز سے 10 سیکنڈ کا انتظار ہٹاتا ہے۔</string>
+    <string name="disable_tutorials">ٹیوٹوریلز غیر فعال کریں</string>
+    <string name="disable_tutorials_description">AnyDesk کو ٹیوٹوریلز اور نئے فیچرز کی تجاویز خود سے شروع کرنے سے روکتا ہے۔</string>
+    <string name="hide_language_change_prompt">زبان کی تبدیلی کا پرامپٹ چھپائیں</string>
+    <string name="hide_language_change_prompt_description">ری اسٹارٹ کا وہ پرامپٹ روکتا ہے جو AnyDesk فون کی زبان بدلنے پر دکھاتا ہے۔</string>
+    <string name="block_analytics">اینالیٹکس بلاک کریں</string>
+    <string name="block_analytics_description">“Help Us Improve” کارڈ اور ڈیٹا جمع کرنے کی ترتیب چھپاتا ہے، تاکہ اسے آن نہ کیا جا سکے۔</string>
+</resources>

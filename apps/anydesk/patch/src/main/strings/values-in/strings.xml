@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Entri setelan Reseam</string>
+    <string name="settings_entry_description">Menambahkan Setelan Reseam ke setelan AnyDesk.</string>
+    <string name="hide_license_banner">Sembunyikan banner lisensi</string>
+    <string name="hide_license_banner_description">Menyembunyikan banner lisensi di bagian atas layar, termasuk hitung mundur pemutusan koneksinya.</string>
+    <string name="show_any_desk_one_toggle">Tampilkan tombol AnyDesk One</string>
+    <string name="show_any_desk_one_toggle_description">Menampilkan tombol eksperimental AnyDesk One di bagian atas laci.</string>
+    <string name="hide_promotions">Sembunyikan promosi</string>
+    <string name="hide_promotions_description">Menyembunyikan pesan yang dikirim server AnyDesk: kartu di layar utama, serta pop-up saat dibuka, sebelum terhubung, dan selama sesi.</string>
+    <string name="hide_setup_prompts">Sembunyikan ajakan penyiapan</string>
+    <string name="hide_setup_prompts_description">Menghentikan pernyataan privasi saat dibuka, ajakan penyiapan, dan ajakan izin tampil di atas aplikasi lain.</string>
+    <string name="hide_address_book_logout_notice">Sembunyikan pemberitahuan logout buku alamat</string>
+    <string name="hide_address_book_logout_notice_description">Menyembunyikan pemberitahuan yang muncul saat paket gratis mengeluarkan Anda dari buku alamat.</string>
+    <string name="skip_scam_warning_countdown">Lewati hitung mundur peringatan penipuan</string>
+    <string name="skip_scam_warning_countdown_description">Menghapus waktu tunggu 10 detik dari peringatan penipuan AnyDesk.</string>
+    <string name="disable_tutorials">Nonaktifkan tutorial</string>
+    <string name="disable_tutorials_description">Mencegah AnyDesk memulai sendiri tutorial dan tips fitur baru.</string>
+    <string name="hide_language_change_prompt">Sembunyikan ajakan perubahan bahasa</string>
+    <string name="hide_language_change_prompt_description">Menghentikan ajakan mulai ulang yang ditampilkan AnyDesk saat bahasa ponsel berubah.</string>
+    <string name="block_analytics">Blokir analitik</string>
+    <string name="block_analytics_description">Menyembunyikan kartu “Help Us Improve” dan setelan pengumpulan data, sehingga tidak bisa diaktifkan.</string>
+</resources>

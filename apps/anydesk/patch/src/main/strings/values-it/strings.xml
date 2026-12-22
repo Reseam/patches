@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Voce Impostazioni di Reseam</string>
+    <string name="settings_entry_description">Aggiunge Impostazioni di Reseam alle impostazioni di AnyDesk.</string>
+    <string name="hide_license_banner">Nascondi il banner della licenza</string>
+    <string name="hide_license_banner_description">Nasconde il banner della licenza nella parte alta dello schermo, compreso il conto alla rovescia della disconnessione.</string>
+    <string name="show_any_desk_one_toggle">Mostra l\'interruttore di AnyDesk One</string>
+    <string name="show_any_desk_one_toggle_description">Mostra l\'interruttore sperimentale di AnyDesk One in cima al menu laterale.</string>
+    <string name="hide_promotions">Nascondi le promozioni</string>
+    <string name="hide_promotions_description">Nasconde i messaggi inviati dai server di AnyDesk: i riquadri nella schermata iniziale e i pop-up all’avvio, prima della connessione e durante una sessione.</string>
+    <string name="hide_setup_prompts">Nascondi le richieste di configurazione</string>
+    <string name="hide_setup_prompts_description">Blocca l’informativa sulla privacy all’avvio, la richiesta di configurazione e quella del permesso di mostrarsi sopra altre app.</string>
+    <string name="hide_address_book_logout_notice">Nascondi l’avviso di uscita dalla rubrica</string>
+    <string name="hide_address_book_logout_notice_description">Nasconde l’avviso che appare quando il piano gratuito ti disconnette dalla rubrica.</string>
+    <string name="skip_scam_warning_countdown">Salta il conto alla rovescia degli avvisi di truffa</string>
+    <string name="skip_scam_warning_countdown_description">Toglie l’attesa di 10 secondi dagli avvisi di truffa di AnyDesk.</string>
+    <string name="disable_tutorials">Disattiva i tutorial</string>
+    <string name="disable_tutorials_description">Impedisce ad AnyDesk di avviare da solo i tutorial e i suggerimenti sulle nuove funzioni.</string>
+    <string name="hide_language_change_prompt">Nascondi la richiesta di cambio lingua</string>
+    <string name="hide_language_change_prompt_description">Blocca la richiesta di riavvio che AnyDesk mostra quando cambia la lingua del telefono.</string>
+    <string name="block_analytics">Blocca le statistiche d’uso</string>
+    <string name="block_analytics_description">Nasconde la scheda «Aiutaci a migliorare» e l’impostazione per la raccolta dei dati, che così non può essere attivata.</string>
+</resources>

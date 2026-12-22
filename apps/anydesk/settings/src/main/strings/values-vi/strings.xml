@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="hide_license_banner">Ẩn biểu ngữ giấy phép</string>
+    <string name="show_any_desk_one_toggle">Hiện nút AnyDesk One</string>
+    <string name="hide_promotions">Ẩn quảng bá</string>
+    <string name="hide_setup_prompts">Ẩn lời nhắc thiết lập</string>
+    <string name="hide_address_book_logout_notice">Ẩn thông báo đăng xuất sổ địa chỉ</string>
+    <string name="hide_address_book_logout_notice_summary">AnyDesk vẫn đăng xuất bạn.</string>
+    <string name="skip_scam_warning_countdown">Bỏ qua đếm ngược của cảnh báo lừa đảo</string>
+    <string name="skip_scam_warning_countdown_summary">Cảnh báo vẫn hiện.</string>
+    <string name="disable_tutorials">Tắt hướng dẫn</string>
+    <string name="disable_tutorials_summary">Bạn vẫn có thể bắt đầu hướng dẫn từ ngăn.</string>
+    <string name="hide_language_change_prompt">Ẩn lời nhắc đổi ngôn ngữ</string>
+    <string name="hide_language_change_prompt_summary">AnyDesk dùng ngôn ngữ mới sau khi khởi động lại.</string>
+    <string name="block_analytics">Chặn phân tích</string>
+    <string name="section_layout">Bố cục</string>
+    <string name="section_ads">Quảng cáo</string>
+    <string name="section_prompts">Lời nhắc</string>
+    <string name="section_privacy">Quyền riêng tư</string>
+</resources>

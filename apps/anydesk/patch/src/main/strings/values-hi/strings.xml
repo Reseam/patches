@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Reseam सेटिंग का विकल्प</string>
+    <string name="settings_entry_description">AnyDesk की सेटिंग में Reseam सेटिंग जोड़ता है।</string>
+    <string name="hide_license_banner">लाइसेंस बैनर छिपाएँ</string>
+    <string name="hide_license_banner_description">स्क्रीन के ऊपर का लाइसेंस बैनर छिपाता है, डिस्कनेक्ट होने का काउंटडाउन भी।</string>
+    <string name="show_any_desk_one_toggle">AnyDesk One टॉगल दिखाएँ</string>
+    <string name="show_any_desk_one_toggle_description">ड्रॉअर में सबसे ऊपर AnyDesk One का प्रायोगिक टॉगल दिखाता है।</string>
+    <string name="hide_promotions">प्रचार छिपाएँ</string>
+    <string name="hide_promotions_description">AnyDesk के सर्वर से आने वाले संदेश छिपाता है: होम स्क्रीन की टाइलें, और शुरू होने पर, कनेक्ट करने से पहले और सेशन के दौरान दिखने वाले पॉप-अप।</string>
+    <string name="hide_setup_prompts">सेटअप के सुझाव छिपाएँ</string>
+    <string name="hide_setup_prompts_description">शुरू होने पर दिखने वाला निजता कथन, सेटअप का सुझाव और दूसरे ऐप के ऊपर दिखने की अनुमति का सुझाव रोकता है।</string>
+    <string name="hide_address_book_logout_notice">पता पुस्तिका से लॉग आउट की सूचना छिपाएँ</string>
+    <string name="hide_address_book_logout_notice_description">वह सूचना छिपाता है जो मुफ़्त प्लान के आपको पता पुस्तिका से लॉग आउट करने पर दिखती है।</string>
+    <string name="skip_scam_warning_countdown">धोखाधड़ी की चेतावनी का काउंटडाउन छोड़ें</string>
+    <string name="skip_scam_warning_countdown_description">AnyDesk की धोखाधड़ी की चेतावनियों से 10 सेकंड का इंतज़ार हटाता है।</string>
+    <string name="disable_tutorials">ट्यूटोरियल बंद करें</string>
+    <string name="disable_tutorials_description">AnyDesk को ट्यूटोरियल और नए फ़ीचर के टिप्स अपने आप शुरू करने से रोकता है।</string>
+    <string name="hide_language_change_prompt">भाषा बदलने का सुझाव छिपाएँ</string>
+    <string name="hide_language_change_prompt_description">फ़ोन की भाषा बदलने पर AnyDesk जो दोबारा शुरू करने का सुझाव दिखाता है, उसे रोकता है।</string>
+    <string name="block_analytics">एनालिटिक्स ब्लॉक करें</string>
+    <string name="block_analytics_description">“Help Us Improve” कार्ड और डेटा इकट्ठा करने की सेटिंग छिपाता है, ताकि इसे चालू न किया जा सके।</string>
+</resources>

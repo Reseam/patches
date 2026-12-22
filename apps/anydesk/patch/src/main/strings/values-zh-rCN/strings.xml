@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Reseam 设置入口</string>
+    <string name="settings_entry_description">在 AnyDesk 的设置中添加 Reseam 设置。</string>
+    <string name="hide_license_banner">隐藏许可证横幅</string>
+    <string name="hide_license_banner_description">隐藏屏幕顶部的许可证横幅，包括断开连接的倒计时。</string>
+    <string name="show_any_desk_one_toggle">显示 AnyDesk One 开关</string>
+    <string name="show_any_desk_one_toggle_description">在抽屉顶部显示实验性的 AnyDesk One 开关。</string>
+    <string name="hide_promotions">隐藏推广</string>
+    <string name="hide_promotions_description">隐藏 AnyDesk 服务器发送的消息：主屏幕上的卡片，以及启动时、连接前和会话期间的弹窗。</string>
+    <string name="hide_setup_prompts">隐藏设置提示</string>
+    <string name="hide_setup_prompts_description">不再显示启动时的隐私声明、设置提示和悬浮窗权限提示。</string>
+    <string name="hide_address_book_logout_notice">隐藏通讯录退出通知</string>
+    <string name="hide_address_book_logout_notice_description">隐藏免费版让你退出通讯录时显示的通知。</string>
+    <string name="skip_scam_warning_countdown">跳过诈骗警告倒计时</string>
+    <string name="skip_scam_warning_countdown_description">去掉 AnyDesk 诈骗警告中的 10 秒等待。</string>
+    <string name="disable_tutorials">停用教程</string>
+    <string name="disable_tutorials_description">阻止 AnyDesk 自行启动教程和新功能提示。</string>
+    <string name="hide_language_change_prompt">隐藏语言更改提示</string>
+    <string name="hide_language_change_prompt_description">不再显示手机语言更改时 AnyDesk 弹出的重新启动提示。</string>
+    <string name="block_analytics">阻止分析</string>
+    <string name="block_analytics_description">隐藏“帮助我们改进”卡片和数据收集设置，使其无法开启。</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="hide_license_banner">Скрыть баннер лицензии</string>
+    <string name="show_any_desk_one_toggle">Показать переключатель AnyDesk One</string>
+    <string name="hide_promotions">Скрыть рекламные сообщения</string>
+    <string name="hide_setup_prompts">Скрыть предложения настройки</string>
+    <string name="hide_address_book_logout_notice">Скрыть уведомление о выходе из адресной книги</string>
+    <string name="hide_address_book_logout_notice_summary">AnyDesk всё равно выполняет выход.</string>
+    <string name="skip_scam_warning_countdown">Пропускать отсчёт в предупреждениях о мошенничестве</string>
+    <string name="skip_scam_warning_countdown_summary">Предупреждение по-прежнему показывается.</string>
+    <string name="disable_tutorials">Отключить обучение</string>
+    <string name="disable_tutorials_summary">Обучение по-прежнему можно запустить из бокового меню.</string>
+    <string name="hide_language_change_prompt">Скрыть предложение при смене языка</string>
+    <string name="hide_language_change_prompt_summary">AnyDesk использует новый язык после перезапуска.</string>
+    <string name="block_analytics">Блокировать аналитику</string>
+    <string name="section_layout">Интерфейс</string>
+    <string name="section_ads">Реклама</string>
+    <string name="section_prompts">Подсказки</string>
+    <string name="section_privacy">Конфиденциальность</string>
+</resources>

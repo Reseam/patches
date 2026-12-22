@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="hide_license_banner">إخفاء لافتة الترخيص</string>
+    <string name="show_any_desk_one_toggle">إظهار مفتاح AnyDesk One</string>
+    <string name="hide_promotions">إخفاء العروض الترويجية</string>
+    <string name="hide_setup_prompts">إخفاء دعوات الإعداد</string>
+    <string name="hide_address_book_logout_notice">إخفاء إشعار الخروج من دفتر العناوين</string>
+    <string name="hide_address_book_logout_notice_summary">سيظل AnyDesk يُخرجك من الحساب.</string>
+    <string name="skip_scam_warning_countdown">تخطّي العد التنازلي لتحذير الاحتيال</string>
+    <string name="skip_scam_warning_countdown_summary">سيظل التحذير يظهر.</string>
+    <string name="disable_tutorials">تعطيل الشروحات</string>
+    <string name="disable_tutorials_summary">لا يزال بإمكانك بدء الشرح من القائمة الجانبية.</string>
+    <string name="hide_language_change_prompt">إخفاء دعوة تغيير اللغة</string>
+    <string name="hide_language_change_prompt_summary">يستخدم AnyDesk اللغة الجديدة بعد إعادة تشغيله.</string>
+    <string name="block_analytics">حظر التحليلات</string>
+    <string name="section_layout">التخطيط</string>
+    <string name="section_ads">الإعلانات</string>
+    <string name="section_prompts">الدعوات</string>
+    <string name="section_privacy">الخصوصية</string>
+</resources>

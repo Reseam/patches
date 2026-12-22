@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Reseam 설정 항목</string>
+    <string name="settings_entry_description">AnyDesk 설정에 Reseam 설정을 추가합니다.</string>
+    <string name="hide_license_banner">라이선스 배너 숨기기</string>
+    <string name="hide_license_banner_description">화면 상단의 라이선스 배너를 연결 해제 카운트다운까지 숨깁니다.</string>
+    <string name="show_any_desk_one_toggle">AnyDesk One 전환 버튼 표시</string>
+    <string name="show_any_desk_one_toggle_description">실험 기능인 AnyDesk One 전환 버튼을 서랍 상단에 표시합니다.</string>
+    <string name="hide_promotions">홍보 숨기기</string>
+    <string name="hide_promotions_description">AnyDesk 서버가 보내는 메시지를 숨깁니다. 홈 화면의 타일과 시작할 때, 연결하기 전, 세션 중에 뜨는 팝업이 해당됩니다.</string>
+    <string name="hide_setup_prompts">설정 안내 숨기기</string>
+    <string name="hide_setup_prompts_description">시작할 때 나오는 개인정보 보호정책, 설정 안내, 다른 앱 위에 표시 권한 안내를 표시하지 않습니다.</string>
+    <string name="hide_address_book_logout_notice">주소록 로그아웃 알림 숨기기</string>
+    <string name="hide_address_book_logout_notice_description">무료 요금제에서 주소록이 로그아웃될 때 나오는 알림을 숨깁니다.</string>
+    <string name="skip_scam_warning_countdown">사기 경고 카운트다운 건너뛰기</string>
+    <string name="skip_scam_warning_countdown_description">AnyDesk의 사기 경고에서 10초 대기 시간을 없앱니다.</string>
+    <string name="disable_tutorials">튜토리얼 사용 중지</string>
+    <string name="disable_tutorials_description">AnyDesk가 튜토리얼과 새 기능 도움말을 저절로 시작하지 않게 합니다.</string>
+    <string name="hide_language_change_prompt">언어 변경 안내 숨기기</string>
+    <string name="hide_language_change_prompt_description">휴대전화 언어가 바뀔 때 AnyDesk가 표시하는 다시 시작 안내를 표시하지 않습니다.</string>
+    <string name="block_analytics">분석 차단</string>
+    <string name="block_analytics_description">‘저희가 개선할 수 있도록 도와주세요’ 카드와 데이터 수집 설정을 숨겨 켤 수 없게 합니다.</string>
+</resources>

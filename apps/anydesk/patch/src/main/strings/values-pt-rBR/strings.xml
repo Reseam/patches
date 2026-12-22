@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Entrada das configurações do Reseam</string>
+    <string name="settings_entry_description">Adiciona as Configurações do Reseam às configurações do AnyDesk.</string>
+    <string name="hide_license_banner">Ocultar banner de licença</string>
+    <string name="hide_license_banner_description">Oculta o banner de licença no topo da tela, incluindo a contagem regressiva para desconectar.</string>
+    <string name="show_any_desk_one_toggle">Mostrar o botão do AnyDesk One</string>
+    <string name="show_any_desk_one_toggle_description">Mostra o botão experimental do AnyDesk One no topo do menu lateral.</string>
+    <string name="hide_promotions">Ocultar promoções</string>
+    <string name="hide_promotions_description">Oculta as mensagens enviadas pelos servidores do AnyDesk: blocos na tela inicial e pop-ups ao iniciar, antes de conectar e durante uma sessão.</string>
+    <string name="hide_setup_prompts">Ocultar avisos de configuração</string>
+    <string name="hide_setup_prompts_description">Impede a declaração de privacidade ao iniciar, o aviso de configuração e o aviso da permissão de sobreposição de tela.</string>
+    <string name="hide_address_book_logout_notice">Ocultar aviso de saída do catálogo de endereços</string>
+    <string name="hide_address_book_logout_notice_description">Oculta o aviso exibido quando o plano gratuito desconecta você do catálogo de endereços.</string>
+    <string name="skip_scam_warning_countdown">Pular a contagem regressiva dos avisos de golpe</string>
+    <string name="skip_scam_warning_countdown_description">Remove a espera de 10 segundos dos avisos de golpe do AnyDesk.</string>
+    <string name="disable_tutorials">Desativar tutoriais</string>
+    <string name="disable_tutorials_description">Impede que o AnyDesk inicie sozinho os tutoriais e as dicas de novos recursos.</string>
+    <string name="hide_language_change_prompt">Ocultar aviso de mudança de idioma</string>
+    <string name="hide_language_change_prompt_description">Impede o aviso de reinício que o AnyDesk mostra quando o idioma do celular muda.</string>
+    <string name="block_analytics">Bloquear analytics</string>
+    <string name="block_analytics_description">Oculta o cartão “Ajude-nos a melhorar” e a configuração de coleta de dados, para que ela não possa ser ativada.</string>
+</resources>

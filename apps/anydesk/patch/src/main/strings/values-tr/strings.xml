@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Reseam ayarları girişi</string>
+    <string name="settings_entry_description">AnyDesk\'in ayarlarına Reseam Ayarları\'nı ekler.</string>
+    <string name="hide_license_banner">Lisans bannerını gizle</string>
+    <string name="hide_license_banner_description">Ekranın üstündeki lisans bannerını, bağlantının kesilmesine kalan geri sayımla birlikte gizler.</string>
+    <string name="show_any_desk_one_toggle">AnyDesk One düğmesini göster</string>
+    <string name="show_any_desk_one_toggle_description">Deneysel AnyDesk One düğmesini çekmecenin üstünde gösterir.</string>
+    <string name="hide_promotions">Tanıtımları gizle</string>
+    <string name="hide_promotions_description">AnyDesk sunucularının gönderdiği mesajları gizler: ana ekrandaki kutucuklar ile açılışta, bağlanmadan önce ve oturum sırasında çıkan açılır pencereler.</string>
+    <string name="hide_setup_prompts">Kurulum istemlerini gizle</string>
+    <string name="hide_setup_prompts_description">Açılıştaki gizlilik bildirimini, kurulum istemini ve diğer uygulamaların üzerinde görüntüleme izni istemini durdurur.</string>
+    <string name="hide_address_book_logout_notice">Adres defteri çıkış bildirimini gizle</string>
+    <string name="hide_address_book_logout_notice_description">Ücretsiz plan adres defteri oturumunuzu kapattığında çıkan bildirimi gizler.</string>
+    <string name="skip_scam_warning_countdown">Dolandırıcılık uyarısı geri sayımını atla</string>
+    <string name="skip_scam_warning_countdown_description">AnyDesk\'in dolandırıcılık uyarılarındaki 10 saniyelik beklemeyi kaldırır.</string>
+    <string name="disable_tutorials">Öğreticileri kapat</string>
+    <string name="disable_tutorials_description">AnyDesk\'in öğreticileri ve yeni özellik ipuçlarını kendiliğinden başlatmasını önler.</string>
+    <string name="hide_language_change_prompt">Dil değişikliği istemini gizle</string>
+    <string name="hide_language_change_prompt_description">Telefonun dili değiştiğinde AnyDesk\'in gösterdiği yeniden başlatma istemini durdurur.</string>
+    <string name="block_analytics">Analizleri engelle</string>
+    <string name="block_analytics_description">“Geliştirmemize Yardım Edin” kartını ve veri toplama ayarını gizler, böylece bu ayar açılamaz.</string>
+</resources>

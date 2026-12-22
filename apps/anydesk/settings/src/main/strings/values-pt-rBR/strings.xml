@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="hide_license_banner">Ocultar banner de licença</string>
+    <string name="show_any_desk_one_toggle">Mostrar o botão do AnyDesk One</string>
+    <string name="hide_promotions">Ocultar promoções</string>
+    <string name="hide_setup_prompts">Ocultar avisos de configuração</string>
+    <string name="hide_address_book_logout_notice">Ocultar aviso de saída do catálogo de endereços</string>
+    <string name="hide_address_book_logout_notice_summary">O AnyDesk ainda desconecta você.</string>
+    <string name="skip_scam_warning_countdown">Pular a contagem regressiva dos avisos de golpe</string>
+    <string name="skip_scam_warning_countdown_summary">O aviso continua aparecendo.</string>
+    <string name="disable_tutorials">Desativar tutoriais</string>
+    <string name="disable_tutorials_summary">Você ainda pode iniciar o tutorial pelo menu lateral.</string>
+    <string name="hide_language_change_prompt">Ocultar aviso de mudança de idioma</string>
+    <string name="hide_language_change_prompt_summary">O AnyDesk usa o novo idioma depois de reiniciar.</string>
+    <string name="block_analytics">Bloquear analytics</string>
+    <string name="section_layout">Layout</string>
+    <string name="section_ads">Anúncios</string>
+    <string name="section_prompts">Avisos</string>
+    <string name="section_privacy">Privacidade</string>
+</resources>

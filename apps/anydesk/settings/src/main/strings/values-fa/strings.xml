@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="hide_license_banner">پنهان کردن بنر مجوز</string>
+    <string name="show_any_desk_one_toggle">نمایش کلید AnyDesk One</string>
+    <string name="hide_promotions">پنهان کردن تبلیغات</string>
+    <string name="hide_setup_prompts">پنهان کردن درخواست‌های راه‌اندازی</string>
+    <string name="hide_address_book_logout_notice">پنهان کردن اعلان خروج از دفترچهٔ نشانی</string>
+    <string name="hide_address_book_logout_notice_summary">AnyDesk همچنان شما را خارج می‌کند.</string>
+    <string name="skip_scam_warning_countdown">رد کردن شمارش معکوس هشدار کلاهبرداری</string>
+    <string name="skip_scam_warning_countdown_summary">هشدار همچنان نمایش داده می‌شود.</string>
+    <string name="disable_tutorials">غیرفعال کردن آموزش‌ها</string>
+    <string name="disable_tutorials_summary">همچنان می‌توانید آموزش را از منوی کناری شروع کنید.</string>
+    <string name="hide_language_change_prompt">پنهان کردن درخواست تغییر زبان</string>
+    <string name="hide_language_change_prompt_summary">AnyDesk پس از راه‌اندازی دوباره از زبان جدید استفاده می‌کند.</string>
+    <string name="block_analytics">مسدود کردن آمارگیری</string>
+    <string name="section_layout">چیدمان</string>
+    <string name="section_ads">تبلیغات</string>
+    <string name="section_prompts">درخواست‌ها</string>
+    <string name="section_privacy">حریم خصوصی</string>
+</resources>

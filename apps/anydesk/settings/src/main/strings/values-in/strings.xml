@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="hide_license_banner">Sembunyikan banner lisensi</string>
+    <string name="show_any_desk_one_toggle">Tampilkan tombol AnyDesk One</string>
+    <string name="hide_promotions">Sembunyikan promosi</string>
+    <string name="hide_setup_prompts">Sembunyikan ajakan penyiapan</string>
+    <string name="hide_address_book_logout_notice">Sembunyikan pemberitahuan logout buku alamat</string>
+    <string name="hide_address_book_logout_notice_summary">AnyDesk tetap mengeluarkan Anda.</string>
+    <string name="skip_scam_warning_countdown">Lewati hitung mundur peringatan penipuan</string>
+    <string name="skip_scam_warning_countdown_summary">Peringatan tetap muncul.</string>
+    <string name="disable_tutorials">Nonaktifkan tutorial</string>
+    <string name="disable_tutorials_summary">Anda tetap bisa memulai tutorial dari laci.</string>
+    <string name="hide_language_change_prompt">Sembunyikan ajakan perubahan bahasa</string>
+    <string name="hide_language_change_prompt_summary">AnyDesk menggunakan bahasa baru setelah dimulai ulang.</string>
+    <string name="block_analytics">Blokir analitik</string>
+    <string name="section_layout">Tata letak</string>
+    <string name="section_ads">Iklan</string>
+    <string name="section_prompts">Ajakan</string>
+    <string name="section_privacy">Privasi</string>
+</resources>

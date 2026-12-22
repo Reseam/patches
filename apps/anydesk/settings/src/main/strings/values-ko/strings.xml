@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="hide_license_banner">라이선스 배너 숨기기</string>
+    <string name="show_any_desk_one_toggle">AnyDesk One 전환 버튼 표시</string>
+    <string name="hide_promotions">홍보 숨기기</string>
+    <string name="hide_setup_prompts">설정 안내 숨기기</string>
+    <string name="hide_address_book_logout_notice">주소록 로그아웃 알림 숨기기</string>
+    <string name="hide_address_book_logout_notice_summary">AnyDesk에서는 그대로 로그아웃됩니다.</string>
+    <string name="skip_scam_warning_countdown">사기 경고 카운트다운 건너뛰기</string>
+    <string name="skip_scam_warning_countdown_summary">경고는 계속 표시됩니다.</string>
+    <string name="disable_tutorials">튜토리얼 사용 중지</string>
+    <string name="disable_tutorials_summary">서랍에서 튜토리얼을 계속 시작할 수 있습니다.</string>
+    <string name="hide_language_change_prompt">언어 변경 안내 숨기기</string>
+    <string name="hide_language_change_prompt_summary">AnyDesk를 다시 시작하면 새 언어가 적용됩니다.</string>
+    <string name="block_analytics">분석 차단</string>
+    <string name="section_layout">레이아웃</string>
+    <string name="section_ads">광고</string>
+    <string name="section_prompts">안내</string>
+    <string name="section_privacy">개인정보 보호</string>
+</resources>

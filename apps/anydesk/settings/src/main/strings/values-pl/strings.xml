@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="hide_license_banner">Ukryj baner licencji</string>
+    <string name="show_any_desk_one_toggle">Pokaż przełącznik AnyDesk One</string>
+    <string name="hide_promotions">Ukryj promocje</string>
+    <string name="hide_setup_prompts">Ukryj prośby o konfigurację</string>
+    <string name="hide_address_book_logout_notice">Ukryj powiadomienie o wylogowaniu z książki adresowej</string>
+    <string name="hide_address_book_logout_notice_summary">AnyDesk i tak cię wylogowuje.</string>
+    <string name="skip_scam_warning_countdown">Pomijaj odliczanie w ostrzeżeniach o oszustwie</string>
+    <string name="skip_scam_warning_countdown_summary">Ostrzeżenie nadal się pojawia.</string>
+    <string name="disable_tutorials">Wyłącz samouczki</string>
+    <string name="disable_tutorials_summary">Samouczek nadal można uruchomić z panelu bocznego.</string>
+    <string name="hide_language_change_prompt">Ukryj prośbę po zmianie języka</string>
+    <string name="hide_language_change_prompt_summary">AnyDesk używa nowego języka po ponownym uruchomieniu.</string>
+    <string name="block_analytics">Blokuj analitykę</string>
+    <string name="section_layout">Układ</string>
+    <string name="section_ads">Reklamy</string>
+    <string name="section_prompts">Prośby</string>
+    <string name="section_privacy">Prywatność</string>
+</resources>

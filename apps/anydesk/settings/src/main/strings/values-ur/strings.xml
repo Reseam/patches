@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="hide_license_banner">لائسنس بینر چھپائیں</string>
+    <string name="show_any_desk_one_toggle">AnyDesk One کا ٹوگل دکھائیں</string>
+    <string name="hide_promotions">پروموشنز چھپائیں</string>
+    <string name="hide_setup_prompts">سیٹ اپ کے پرامپٹس چھپائیں</string>
+    <string name="hide_address_book_logout_notice">ایڈریس بک سے لاگ آؤٹ کی اطلاع چھپائیں</string>
+    <string name="hide_address_book_logout_notice_summary">AnyDesk پھر بھی آپ کو لاگ آؤٹ کرتا ہے۔</string>
+    <string name="skip_scam_warning_countdown">فراڈ کی وارننگ کی الٹی گنتی چھوڑیں</string>
+    <string name="skip_scam_warning_countdown_summary">وارننگ پھر بھی دکھائی دیتی ہے۔</string>
+    <string name="disable_tutorials">ٹیوٹوریلز غیر فعال کریں</string>
+    <string name="disable_tutorials_summary">آپ اب بھی سائیڈ مینو سے ٹیوٹوریل شروع کر سکتے ہیں۔</string>
+    <string name="hide_language_change_prompt">زبان کی تبدیلی کا پرامپٹ چھپائیں</string>
+    <string name="hide_language_change_prompt_summary">AnyDesk ری اسٹارٹ ہونے کے بعد نئی زبان استعمال کرتا ہے۔</string>
+    <string name="block_analytics">اینالیٹکس بلاک کریں</string>
+    <string name="section_layout">لے آؤٹ</string>
+    <string name="section_ads">اشتہارات</string>
+    <string name="section_prompts">پرامپٹس</string>
+    <string name="section_privacy">رازداری</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Wpis ustawień Reseam</string>
+    <string name="settings_entry_description">Dodaje Ustawienia Reseam do ustawień AnyDesk.</string>
+    <string name="hide_license_banner">Ukryj baner licencji</string>
+    <string name="hide_license_banner_description">Ukrywa baner licencji u góry ekranu, razem z odliczaniem do rozłączenia.</string>
+    <string name="show_any_desk_one_toggle">Pokaż przełącznik AnyDesk One</string>
+    <string name="show_any_desk_one_toggle_description">Pokazuje eksperymentalny przełącznik AnyDesk One u góry panelu bocznego.</string>
+    <string name="hide_promotions">Ukryj promocje</string>
+    <string name="hide_promotions_description">Ukrywa wiadomości wysyłane przez serwery AnyDesk: kafelki na ekranie głównym oraz okna przy uruchomieniu, przed połączeniem i w trakcie sesji.</string>
+    <string name="hide_setup_prompts">Ukryj prośby o konfigurację</string>
+    <string name="hide_setup_prompts_description">Blokuje oświadczenie o ochronie prywatności przy uruchomieniu, prośbę o konfigurację i prośbę o uprawnienie do wyświetlania nad innymi aplikacjami.</string>
+    <string name="hide_address_book_logout_notice">Ukryj powiadomienie o wylogowaniu z książki adresowej</string>
+    <string name="hide_address_book_logout_notice_description">Ukrywa powiadomienie wyświetlane, gdy darmowy plan wylogowuje cię z książki adresowej.</string>
+    <string name="skip_scam_warning_countdown">Pomijaj odliczanie w ostrzeżeniach o oszustwie</string>
+    <string name="skip_scam_warning_countdown_description">Usuwa 10 sekund oczekiwania z ostrzeżeń AnyDesk o oszustwie.</string>
+    <string name="disable_tutorials">Wyłącz samouczki</string>
+    <string name="disable_tutorials_description">Nie pozwala AnyDesk samoczynnie uruchamiać samouczków i wskazówek o nowych funkcjach.</string>
+    <string name="hide_language_change_prompt">Ukryj prośbę po zmianie języka</string>
+    <string name="hide_language_change_prompt_description">Blokuje prośbę o ponowne uruchomienie, którą AnyDesk wyświetla po zmianie języka telefonu.</string>
+    <string name="block_analytics">Blokuj analitykę</string>
+    <string name="block_analytics_description">Ukrywa kartę „Pomóż nam działać lepiej” i ustawienie zbierania danych, więc nie można go włączyć.</string>
+</resources>

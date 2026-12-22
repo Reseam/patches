@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">ورودی تنظیمات Reseam</string>
+    <string name="settings_entry_description">گزینهٔ «تنظیمات Reseam» را به تنظیمات AnyDesk اضافه می‌کند.</string>
+    <string name="hide_license_banner">پنهان کردن بنر مجوز</string>
+    <string name="hide_license_banner_description">بنر مجوز بالای صفحه را، همراه با شمارش معکوس قطع اتصال، پنهان می‌کند.</string>
+    <string name="show_any_desk_one_toggle">نمایش کلید AnyDesk One</string>
+    <string name="show_any_desk_one_toggle_description">کلید آزمایشی AnyDesk One را بالای منوی کناری نمایش می‌دهد.</string>
+    <string name="hide_promotions">پنهان کردن تبلیغات</string>
+    <string name="hide_promotions_description">پیام‌هایی را که سرورهای AnyDesk می‌فرستند پنهان می‌کند: کارت‌های صفحهٔ اصلی و پنجره‌های هنگام شروع، پیش از اتصال و در طول جلسه.</string>
+    <string name="hide_setup_prompts">پنهان کردن درخواست‌های راه‌اندازی</string>
+    <string name="hide_setup_prompts_description">جلوی بیانیهٔ حریم خصوصی هنگام شروع، درخواست راه‌اندازی و درخواست مجوز نمایش روی برنامه‌های دیگر را می‌گیرد.</string>
+    <string name="hide_address_book_logout_notice">پنهان کردن اعلان خروج از دفترچهٔ نشانی</string>
+    <string name="hide_address_book_logout_notice_description">اعلانی را پنهان می‌کند که وقتی طرح رایگان شما را از دفترچهٔ نشانی خارج می‌کند نمایش داده می‌شود.</string>
+    <string name="skip_scam_warning_countdown">رد کردن شمارش معکوس هشدار کلاهبرداری</string>
+    <string name="skip_scam_warning_countdown_description">انتظار ۱۰ ثانیه‌ای را از هشدارهای کلاهبرداری AnyDesk حذف می‌کند.</string>
+    <string name="disable_tutorials">غیرفعال کردن آموزش‌ها</string>
+    <string name="disable_tutorials_description">نمی‌گذارد AnyDesk آموزش‌ها و نکته‌های ویژگی‌های جدید را خودبه‌خود شروع کند.</string>
+    <string name="hide_language_change_prompt">پنهان کردن درخواست تغییر زبان</string>
+    <string name="hide_language_change_prompt_description">جلوی درخواست راه‌اندازی دوباره‌ای را می‌گیرد که AnyDesk هنگام تغییر زبان تلفن نمایش می‌دهد.</string>
+    <string name="block_analytics">مسدود کردن آمارگیری</string>
+    <string name="block_analytics_description">کارت «Help Us Improve» و تنظیم جمع‌آوری داده‌ها را پنهان می‌کند تا نتوان آن را روشن کرد.</string>
+</resources>

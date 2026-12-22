@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Reseam 設定入口</string>
+    <string name="settings_entry_description">在 AnyDesk 的設定中新增 Reseam 設定。</string>
+    <string name="hide_license_banner">隱藏授權橫幅</string>
+    <string name="hide_license_banner_description">隱藏螢幕頂端的授權橫幅，包括中斷連線的倒數計時。</string>
+    <string name="show_any_desk_one_toggle">顯示 AnyDesk One 開關</string>
+    <string name="show_any_desk_one_toggle_description">在側邊選單頂端顯示實驗性的 AnyDesk One 開關。</string>
+    <string name="hide_promotions">隱藏推廣</string>
+    <string name="hide_promotions_description">隱藏 AnyDesk 伺服器傳送的訊息：主畫面上的卡片，以及啟動時、連線前和工作階段期間的彈出視窗。</string>
+    <string name="hide_setup_prompts">隱藏設定提示</string>
+    <string name="hide_setup_prompts_description">不再顯示啟動時的隱私權聲明、設定提示和顯示在其他應用程式上層的權限提示。</string>
+    <string name="hide_address_book_logout_notice">隱藏通訊錄登出通知</string>
+    <string name="hide_address_book_logout_notice_description">隱藏免費方案將你登出通訊錄時顯示的通知。</string>
+    <string name="skip_scam_warning_countdown">略過詐騙警告倒數計時</string>
+    <string name="skip_scam_warning_countdown_description">移除 AnyDesk 詐騙警告中的 10 秒等待。</string>
+    <string name="disable_tutorials">停用教學</string>
+    <string name="disable_tutorials_description">防止 AnyDesk 自行啟動教學和新功能提示。</string>
+    <string name="hide_language_change_prompt">隱藏語言變更提示</string>
+    <string name="hide_language_change_prompt_description">不再顯示手機語言變更時 AnyDesk 出現的重新啟動提示。</string>
+    <string name="block_analytics">封鎖分析</string>
+    <string name="block_analytics_description">隱藏「幫助我們改進」卡片和資料收集設定，使其無法開啟。</string>
+</resources>

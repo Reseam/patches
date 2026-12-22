@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="hide_license_banner">隱藏授權橫幅</string>
+    <string name="show_any_desk_one_toggle">顯示 AnyDesk One 開關</string>
+    <string name="hide_promotions">隱藏推廣</string>
+    <string name="hide_setup_prompts">隱藏設定提示</string>
+    <string name="hide_address_book_logout_notice">隱藏通訊錄登出通知</string>
+    <string name="hide_address_book_logout_notice_summary">AnyDesk 仍會將你登出。</string>
+    <string name="skip_scam_warning_countdown">略過詐騙警告倒數計時</string>
+    <string name="skip_scam_warning_countdown_summary">警告仍會顯示。</string>
+    <string name="disable_tutorials">停用教學</string>
+    <string name="disable_tutorials_summary">你仍可從側邊選單啟動教學。</string>
+    <string name="hide_language_change_prompt">隱藏語言變更提示</string>
+    <string name="hide_language_change_prompt_summary">AnyDesk 重新啟動後會使用新語言。</string>
+    <string name="block_analytics">封鎖分析</string>
+    <string name="section_layout">版面配置</string>
+    <string name="section_ads">廣告</string>
+    <string name="section_prompts">提示</string>
+    <string name="section_privacy">隱私權</string>
+</resources>

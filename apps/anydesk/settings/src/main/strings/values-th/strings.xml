@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="hide_license_banner">ซ่อนแบนเนอร์ใบอนุญาต</string>
+    <string name="show_any_desk_one_toggle">แสดงสวิตช์ AnyDesk One</string>
+    <string name="hide_promotions">ซ่อนการโปรโมต</string>
+    <string name="hide_setup_prompts">ซ่อนข้อความชวนตั้งค่า</string>
+    <string name="hide_address_book_logout_notice">ซ่อนการแจ้งออกจากระบบสมุดที่อยู่</string>
+    <string name="hide_address_book_logout_notice_summary">AnyDesk ยังคงนำคุณออกจากระบบ</string>
+    <string name="skip_scam_warning_countdown">ข้ามการนับถอยหลังของคำเตือนการหลอกลวง</string>
+    <string name="skip_scam_warning_countdown_summary">คำเตือนยังคงแสดงอยู่</string>
+    <string name="disable_tutorials">ปิดบทแนะนำ</string>
+    <string name="disable_tutorials_summary">คุณยังเริ่มบทแนะนำจากลิ้นชักได้</string>
+    <string name="hide_language_change_prompt">ซ่อนข้อความชวนเมื่อเปลี่ยนภาษา</string>
+    <string name="hide_language_change_prompt_summary">AnyDesk จะใช้ภาษาใหม่หลังจากเริ่มใหม่</string>
+    <string name="block_analytics">บล็อกการวิเคราะห์</string>
+    <string name="section_layout">เลย์เอาต์</string>
+    <string name="section_ads">โฆษณา</string>
+    <string name="section_prompts">ข้อความชวน</string>
+    <string name="section_privacy">ความเป็นส่วนตัว</string>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="hide_license_banner">Lisans bannerını gizle</string>
+    <string name="show_any_desk_one_toggle">AnyDesk One düğmesini göster</string>
+    <string name="hide_promotions">Tanıtımları gizle</string>
+    <string name="hide_setup_prompts">Kurulum istemlerini gizle</string>
+    <string name="hide_address_book_logout_notice">Adres defteri çıkış bildirimini gizle</string>
+    <string name="hide_address_book_logout_notice_summary">AnyDesk yine de oturumunuzu kapatır.</string>
+    <string name="skip_scam_warning_countdown">Dolandırıcılık uyarısı geri sayımını atla</string>
+    <string name="skip_scam_warning_countdown_summary">Uyarı yine de gösterilir.</string>
+    <string name="disable_tutorials">Öğreticileri kapat</string>
+    <string name="disable_tutorials_summary">Öğreticiyi çekmeceden yine de başlatabilirsiniz.</string>
+    <string name="hide_language_change_prompt">Dil değişikliği istemini gizle</string>
+    <string name="hide_language_change_prompt_summary">AnyDesk, yeniden başlatıldıktan sonra yeni dili kullanır.</string>
+    <string name="block_analytics">Analizleri engelle</string>
+    <string name="section_layout">Düzen</string>
+    <string name="section_ads">Reklamlar</string>
+    <string name="section_prompts">İstemler</string>
+    <string name="section_privacy">Gizlilik</string>
+</resources>
