@@ -3,7 +3,9 @@
 
 package app.reseam.youtube.settings
 
+import app.reseam.patch.settings.Choice
 import app.reseam.patch.settings.SettingsGroup
+import app.reseam.patch.settings.choice
 import app.reseam.patch.settings.text
 import app.reseam.patch.settings.toggle
 
@@ -50,4 +52,14 @@ object FeedSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val liveRingsOpenChannel by toggle(default = false)
     val removeFeedScrollSpeedLimit by toggle(default = true)
     val stopAutomaticFeedRefresh by toggle(default = false)
+    val uploadDates by
+        choice(
+            default = "",
+            choices =
+                listOf(
+                    Choice("", YouTubeStrings.uploadDatesDefault),
+                    Choice("DATE", YouTubeStrings.uploadDatesDate),
+                    Choice("MONTH", YouTubeStrings.uploadDatesMonth),
+                ),
+        )
 }

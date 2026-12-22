@@ -41,11 +41,13 @@ internal fun PatchRuntime.installLithoHooks() {
     val outerLayout = componentTreeLayout.reserveLocal("outerLayout", Type.Object)
     componentTreeLayout.before { local(outerLayout).assign(LithoRenders.enterLayout(thisObject)) }
     componentTreeLayout.after { LithoRenders.exitLayout(local(outerLayout)) }
-    val outerElement = elementRender.reserveLocal("outerElement", Type.Object)
-    elementRender.point("elementRenderCache") { checkCast(component.descriptor) }
-        .previous { invokeVirtual { owner("java.util.concurrent.atomic.AtomicReference"); name("get") } }
-        .captureArgumentAs("cache", 0).before { local(outerElement).assign(LithoRenders.enterElement(capture("cache"))) }
-    elementRender.after { LithoRenders.exitElement(local(outerElement)) }
+    elementRenders.forEach {
+        val outerElement = reserveLocal("outerElement", Type.Object)
+        point("elementRenderCache") { checkCast(component.descriptor) }
+            .previous { invokeVirtual { owner("java.util.concurrent.atomic.AtomicReference"); name("get") } }
+            .captureArgumentAs("cache", 0).before { local(outerElement).assign(LithoRenders.enterElement(capture("cache"))) }
+        after { LithoRenders.exitElement(local(outerElement)) }
+    }
     LithoRenders.renderAgain.implement {
         val tree = param(0).cast(componentTree.descriptor)
         val root = tree.call(componentTreeRoot)

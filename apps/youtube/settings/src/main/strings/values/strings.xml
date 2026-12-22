@@ -239,6 +239,11 @@
     <string name="remove_feed_scroll_speed_limit_summary">Lets feeds scroll as fast as other lists on your phone.</string>
     <string name="stop_automatic_feed_refresh">Stop automatic feed refresh</string>
     <string name="stop_automatic_feed_refresh_summary">Feeds keep what they show until you pull to refresh, even after the app was in the background.</string>
+    <string name="upload_dates">Upload dates</string>
+    <string name="upload_dates_summary">Shows when a video was uploaded instead of how long ago. YouTube is asked for the date of each video shown, without your account.</string>
+    <string name="upload_dates_default">Default (how long ago)</string>
+    <string name="upload_dates_date">Exact date</string>
+    <string name="upload_dates_month">Month and year</string>
     <string name="hide_compact_banner">Hide compact banners</string>
     <string name="hide_compact_banner_summary">Hides small promotional banners.</string>
     <string name="hide_get_premium_button">Hide Get Premium button</string>

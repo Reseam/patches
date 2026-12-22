@@ -183,9 +183,10 @@ val componentWithNewId = method("componentWithNewId") {
     calls { owner("java.util.concurrent.atomic.AtomicInteger") }
 }
 
-// An element renders its component once and keeps it in its state until its builder changes.
-val elementRender = method("elementRender") {
-    paramCount(1)
+// An element renders its component once and keeps it in its state until its builder changes. Elements that depend on
+// the space they get, as on a channel's Videos tab, have a class of their own.
+val elementRenders = methods("elementRenders") {
+    returns(component.descriptor)
     flags(AccessFlags.PROTECTED or AccessFlags.FINAL)
     calls { owner("java.lang.ref.WeakReference"); name("<init>") }
     calls { owner("java.util.concurrent.atomic.AtomicReference"); name("set") }
