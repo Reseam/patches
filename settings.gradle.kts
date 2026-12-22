@@ -15,7 +15,7 @@ pluginManagement {
 }
 
 plugins {
-    id("app.reseam.workspace") version "1.6.1"
+    id("app.reseam.workspace") version "1.6.2"
 }
 
 rootProject.name = "reseam-patches"
