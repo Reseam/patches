@@ -4,8 +4,11 @@
 package app.reseam.patches.youtube.video
 
 import app.reseam.patch.Type
+import app.reseam.patch.after
 import app.reseam.patch.method
+import app.reseam.patch.methods
 import app.reseam.patch.patch
+import app.reseam.patch.points
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.youtube.YouTubePatchStrings
@@ -33,8 +36,12 @@ val disableVolumeNormalization = patch(YouTubePatchStrings.disableVolumeNormaliz
             stableVolumeSetter.before { param(0).assign(bool(false)) }
         }
         gate(VideoSettings.playLoudVideosAtFullVolume) {
-            loudnessGain.before { returnValue(float(1f)) }
-            responseLoudnessGain.before { returnValue(param(1)) }
+            loudnessGains.points("capped loudness gain") {
+                invokeStatic { owner("java.lang.Math"); name("min"); params(Type.Float, Type.Float) }
+                argument(0) { literal(1f.toRawBits().toLong()) }
+            }.forEach {
+                next { resultOf(Type.Float) }.captureAs("gain", Type.Float).after { capture("gain").assign(float(1f)) }
+            }
         }
     }
 }
@@ -46,19 +53,10 @@ private val stableVolumeSetter = method("stable volume setter") {
     returns(Type.Void)
 }
 
-// A loudness in decibels as a volume factor, 10^(dB/20) capped at 1, so it only ever turns a video down.
-private val loudnessGain = method("loudness gain") {
+// Turn a loudness in decibels into a volume factor, 10^(dB/20) capped at 1, so it only ever turns a video down.
+// An uncapped factor, which 21.51 has too, makes quiet videos louder and is left alone.
+private val loudnessGains = methods("loudness gains") {
     literals(20f.toRawBits().toLong())
-    params(Type.Float)
-    returns(Type.Float)
     calls { owner("java.lang.Math"); name("pow") }
-}
-
-// The same factor taken from a player response and applied to a volume, the second parameter.
-private val responseLoudnessGain = method("player response loudness gain") {
-    literals(20f.toRawBits().toLong())
-    paramCount(2)
-    param(1, Type.Float)
-    returns(Type.Float)
-    calls { owner("java.lang.Math"); name("pow") }
+    calls { owner("java.lang.Math"); name("min"); params(Type.Float, Type.Float) }
 }
