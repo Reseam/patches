@@ -29,6 +29,7 @@ object FeedSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val hideFloatingMicrophoneButton by toggle(default = true)
     val hideForYouShelf by toggle(default = false)
     val hideGetPremiumButton by toggle(default = true)
+    val hideHomePlaylists by toggle(default = false)
     val hideHorizontalShelves by toggle(default = true)
     val hideImageShelf by toggle(default = true)
     val hideLatestPosts by toggle(default = true)

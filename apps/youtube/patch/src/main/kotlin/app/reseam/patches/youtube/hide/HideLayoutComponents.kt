@@ -55,6 +55,7 @@ val hideLayoutComponents = patch(YouTubePatchStrings.hideLayoutComponents) {
             FeedSettings.hideFloatingMicrophoneButton,
             FeedSettings.hideForYouShelf,
             FeedSettings.hideGetPremiumButton,
+            FeedSettings.hideHomePlaylists,
             FeedSettings.hideHorizontalShelves,
             FeedSettings.hideImageShelf,
             FeedSettings.hideLatestPosts,
@@ -168,7 +169,7 @@ val hideLayoutComponents = patch(YouTubePatchStrings.hideLayoutComponents) {
 
         hideShowMoreButton()
         hideSubscribedChannelsBar()
-        hideMixPlaylists()
+        hidePlaylists()
         hideChannelWatermark()
         hideFeedCards()
         hideFeedButtons()
