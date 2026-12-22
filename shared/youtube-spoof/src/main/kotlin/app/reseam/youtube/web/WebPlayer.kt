@@ -7,6 +7,7 @@ import android.os.SystemClock
 import android.util.Base64
 import app.reseam.bundle.Logger
 import app.reseam.bundle.isMainThread
+import java.io.IOException
 import java.util.UUID
 import java.util.concurrent.CompletableFuture
 import java.util.concurrent.TimeUnit
@@ -32,6 +33,7 @@ object WebPlayer {
         val poToken: String,
         val expiresAt: Long,
         val sessionId: String,
+        val fromServer: Boolean = false,
     )
 
     @Synchronized
@@ -110,12 +112,20 @@ object WebPlayer {
                     else -> throw IllegalStateException("Unknown PoToken binding")
                 }
             return mintServerToken(binding, deadline).let {
-                Attestation(client, it.poToken, it.expiresAt, sessionId)
+                Attestation(client, it.poToken, it.expiresAt, sessionId, fromServer = true)
             }
         }
 
-        fun invalidateAttestation(sessionId: String?) {
-            call("web.invalidateAttestation", JSONArray().put(sessionId))
+        /** Replaces a token that expired or, with [rejected], that YouTube turned down; it can turn down all this device mints. */
+        fun replaceAttestation(videoId: String, previous: Attestation, rejected: Boolean): Attestation {
+            call("web.invalidateAttestation", JSONArray().put(previous.sessionId))
+            if (!rejected || previous.fromServer) return attest(videoId)
+            return try {
+                attestOnServer(videoId)
+            } catch (exception: IOException) {
+                Logger.info(exception) { "The Reseam server minted no token; minting on the device again" }
+                attest(videoId)
+            }
         }
 
         fun player(body: String, client: JSONObject): ByteArray =
