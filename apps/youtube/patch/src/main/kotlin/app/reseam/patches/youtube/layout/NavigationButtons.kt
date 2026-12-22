@@ -26,6 +26,7 @@ import app.reseam.patches.youtube.core.youTubeSettings
 import app.reseam.patches.youtube.internal.ClientContextEndpoint
 import app.reseam.patches.youtube.internal.bottomBarHook
 import app.reseam.patches.youtube.internal.clientContextHook
+import app.reseam.patches.youtube.internal.disableBooleanFeature
 import app.reseam.patches.youtube.internal.hookNavigationTabCreated
 import app.reseam.patches.youtube.internal.navigationBarHook
 import app.reseam.patches.youtube.internal.overrideBooleanFeature
@@ -48,6 +49,7 @@ private const val STATUS_BAR_FOLLOWS_HEADER = 45428748L
 private const val STATUS_BAR_FOLLOWS_PLAYER = 45830993L
 private const val TRANSLUCENT_NAVIGATION_BUTTONS = 45630927L
 private const val TRANSLUCENT_SYSTEM_BUTTONS = 45632194L
+private const val LOW_ICONS_WITHOUT_LABELS = 45845634L
 private const val SCROLL_HIDES_HEADER = 45649805L
 private const val SCROLL_HIDES_PIVOT_BAR = 45677535L
 private const val RECYCLER_VIEW = "android.support.v7.widget.RecyclerView"
@@ -135,6 +137,8 @@ val navigationButtons = patch(YouTubePatchStrings.navigationButtons) {
         overrideOptionalBooleanFeature(STATUS_BAR_FOLLOWS_PLAYER, NavigationButtons.useTranslucentNavigationStatusBar)
         overrideBooleanFeature(TRANSLUCENT_NAVIGATION_BUTTONS, NavigationButtons.useTranslucentNavigationButtons)
         overrideBooleanFeature(TRANSLUCENT_SYSTEM_BUTTONS, NavigationButtons.useTranslucentNavigationButtons)
+        // Pads buttons without labels for a taller bar than the one YouTube shows, so they sit at its bottom edge.
+        disableBooleanFeature(LOW_ICONS_WITHOUT_LABELS)
 
         // The feed scroll listeners hide the bar through (show, animate) calls: the pivot bar controller's,
         // and with experiment 45649805 on, the bottom bar container's as well. Older releases read that
