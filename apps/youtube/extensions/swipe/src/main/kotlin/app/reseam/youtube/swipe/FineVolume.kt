@@ -7,6 +7,7 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
+import android.media.AudioDeviceCallback
 import android.media.AudioDeviceInfo
 import android.media.AudioManager
 import android.media.AudioTrack
@@ -61,6 +62,14 @@ internal object FineVolume {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU)
             context.registerReceiver(receiver, filter, Context.RECEIVER_EXPORTED)
         else context.registerReceiver(receiver, filter)
+        context.getSystemService(AudioManager::class.java).registerAudioDeviceCallback(deviceChange, null)
+    }
+
+    // Each output has its own stream volume, so a gain chosen on one would only make the next one quieter.
+    private val deviceChange = object : AudioDeviceCallback() {
+        override fun onAudioDevicesAdded(added: Array<out AudioDeviceInfo>) = reset()
+
+        override fun onAudioDevicesRemoved(removed: Array<out AudioDeviceInfo>) = reset()
     }
 
     fun attach(track: AudioTrack) {
