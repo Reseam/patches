@@ -261,8 +261,10 @@ internal fun shouldHideShortsFeedItems(): Boolean {
     }
     if (NavigationBar.isSearchBarActive) return hideSearch
     if (!hideHome && !hideSubscriptions) return false
-    val subscriptions =
-        NavigationBar.NavigationButton.selectedNavigationButton ==
-            NavigationBar.NavigationButton.SUBSCRIPTIONS
-    return if (subscriptions) hideSubscriptions else hideHome
+    return when (NavigationBar.NavigationButton.selectedNavigationButton) {
+        NavigationBar.NavigationButton.SUBSCRIPTIONS -> hideSubscriptions
+        // The watch history and playlists are the user's own lists.
+        NavigationBar.NavigationButton.LIBRARY -> false
+        else -> hideHome
+    }
 }
