@@ -111,6 +111,7 @@ object AppearanceSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
                 ),
         )
     val longPressToSelectText by toggle(default = false)
+    val keepPostImagesZoomed by toggle(default = false)
     val hideStatusBar by toggle(default = false)
     val appAnimations by
         choice(
