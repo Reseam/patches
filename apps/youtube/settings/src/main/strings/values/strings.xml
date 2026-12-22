@@ -4,6 +4,8 @@
     <string name="swipe_overlay_style_progress">Progress bar</string>
     <string name="swipe_overlay_style_text">Text</string>
     <string name="swipe_overlay_style_none">Hidden</string>
+    <string name="swipe_overlay_position_center">Center</string>
+    <string name="swipe_overlay_position_top">Top (small)</string>
     <string name="thumbnail_choices_original">Original</string>
     <string name="thumbnail_choices_dearrow">DeArrow</string>
     <string name="thumbnail_choices_dearrow_still_images">DeArrow, then video stills</string>
@@ -109,6 +111,7 @@
     <string name="swipe_save_and_restore_brightness">Restore brightness outside fullscreen</string>
     <string name="swipe_lowest_value_enable_auto_brightness">Use automatic brightness at minimum</string>
     <string name="swipe_overlay_style">Swipe overlay</string>
+    <string name="swipe_overlay_position">Swipe overlay position</string>
     <string name="swipe_overlay_background_opacity">Swipe overlay opacity (%)</string>
     <string name="swipe_overlay_progress_brightness_color">Brightness indicator color</string>
     <string name="swipe_overlay_progress_volume_color">Volume indicator color</string>

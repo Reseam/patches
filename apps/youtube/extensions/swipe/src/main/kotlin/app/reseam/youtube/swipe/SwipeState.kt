@@ -11,6 +11,7 @@ import android.view.KeyEvent
 import android.view.MotionEvent
 import android.view.View
 import app.reseam.bundle.color
+import app.reseam.bundle.identifier
 import app.reseam.youtube.player.PlayerType
 import app.reseam.youtube.settings.PlayerControlsSettings
 import app.reseam.youtube.settings.YouTubeStrings
@@ -27,6 +28,9 @@ internal class SwipeState(val activity: Activity) {
             importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO
             isClickable = false
         }
+    private val brightnessIcon by lazy { icon("yt_outline_brightness_vd_theme_24") }
+    private val volumeIcon by lazy { icon("yt_outline_volume_on_white_24") }
+    private val mutedIcon by lazy { icon("yt_outline_volume_off_white_24") }
     private val gesture = SwipeGesture(this)
     val forwarding
         get() = gesture.forwarding
@@ -100,6 +104,7 @@ internal class SwipeState(val activity: Activity) {
                 YouTubeStrings.swipeOverlayPercentage((volume * 100).roundToInt()),
                 volume / (1 + boostLimit),
                 PlayerControlsSettings.swipeOverlayProgressVolumeColor.color,
+                if (volume == 0f) mutedIcon else volumeIcon,
             )
         )
     }
@@ -121,9 +126,12 @@ internal class SwipeState(val activity: Activity) {
                 else YouTubeStrings.swipeOverlayPercentage((brightness * 100).roundToInt()),
                 brightness.coerceAtLeast(0f),
                 PlayerControlsSettings.swipeOverlayProgressBrightnessColor.color,
+                brightnessIcon,
             )
         )
     }
+
+    private fun icon(name: String) = checkNotNull(activity.getDrawable(activity.identifier(name, "drawable"))).mutate()
 
     private fun setBrightness(value: Float) {
         val attributes = activity.window.attributes

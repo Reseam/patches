@@ -35,13 +35,22 @@ object PlayerControlsSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val swipeLowestValueEnableAutoBrightness by toggle(default = false)
     val swipeOverlayStyle by
         choice(
-            default = "CIRCULAR",
+            default = "PROGRESS",
             choices =
                 listOf(
                     Choice("CIRCULAR", YouTubeStrings.swipeOverlayStyleCircular),
                     Choice("PROGRESS", YouTubeStrings.swipeOverlayStyleProgress),
                     Choice("TEXT", YouTubeStrings.swipeOverlayStyleText),
                     Choice("NONE", YouTubeStrings.swipeOverlayStyleNone),
+                ),
+        )
+    val swipeOverlayPosition by
+        choice(
+            default = "TOP",
+            choices =
+                listOf(
+                    Choice("CENTER", YouTubeStrings.swipeOverlayPositionCenter),
+                    Choice("TOP", YouTubeStrings.swipeOverlayPositionTop),
                 ),
         )
     val swipeOverlayBackgroundOpacity by text(default = "70")
