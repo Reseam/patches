@@ -50,7 +50,7 @@ fun touch(activity: Activity, event: MotionEvent?): Boolean {
     return try {
         state.touch(event)
     } catch (ex: RuntimeException) {
-        state.abortGesture()
+        state.cancelGesture()
         Logger.error(ex) { "Swipe controls" }
         false
     }

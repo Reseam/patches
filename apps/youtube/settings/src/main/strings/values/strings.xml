@@ -109,6 +109,7 @@
     <string name="swipe_volume_boost">Volume boost (%)</string>
     <string name="swipe_volume_boost_summary">How far swiping past full volume makes videos louder, or 0 for no boost.</string>
     <string name="swipe_press_to_engage">Press before swiping</string>
+    <string name="swipe_press_to_engage_summary">Swipes start after a long press. Holding still keeps the tap-and-hold speed.</string>
     <string name="swipe_haptic_feedback">Swipe haptic feedback</string>
     <string name="swipe_save_and_restore_brightness">Restore brightness outside fullscreen</string>
     <string name="swipe_lowest_value_enable_auto_brightness">Use automatic brightness at minimum</string>

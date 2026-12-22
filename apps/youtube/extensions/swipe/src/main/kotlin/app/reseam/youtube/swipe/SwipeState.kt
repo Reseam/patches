@@ -74,7 +74,7 @@ internal class SwipeState(val activity: Activity) {
 
     fun touch(event: MotionEvent): Boolean = gesture.touch(event)
 
-    fun abortGesture() = gesture.abort()
+    fun cancelGesture() = gesture.cancel()
 
     fun verticalFraction(distance: Float): Float = distance / (activity.window.decorView.height * .6f).coerceAtLeast(1f)
 

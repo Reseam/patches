@@ -3,7 +3,6 @@
 
 package app.reseam.youtube.swipe
 
-import android.os.SystemClock
 import android.view.HapticFeedbackConstants
 import android.view.MotionEvent
 import android.view.ViewConfiguration
@@ -40,28 +39,12 @@ internal class SwipeGesture(private val owner: SwipeState) {
     private val samePlayer
         get() = PlayerType.current == origin.playerType && !EngagementPanel.isShowing
 
-    private val engagePress = Runnable {
-        if (eligible && samePlayer) {
-            MotionEvent.obtain(
-                    origin.time,
-                    SystemClock.uptimeMillis(),
-                    MotionEvent.ACTION_CANCEL,
-                    origin.x,
-                    origin.y,
-                    0,
-                )
-                .useReleasing(MotionEvent::recycle, ::captureGesture)
-        }
-    }
-
-    fun abort() {
-        phase = Phase.IDLE
-        adjustment = null
-    }
+    private val threshold
+        get() = swipeNumber(PlayerControlsSettings.swipeThreshold, 30f, 5f, 200f) * density
 
     fun cancel() {
-        abort()
-        swipeMain.removeCallbacks(engagePress)
+        phase = Phase.IDLE
+        adjustment = null
     }
 
     fun touch(event: MotionEvent): Boolean {
@@ -73,28 +56,40 @@ internal class SwipeGesture(private val owner: SwipeState) {
         if (!samePlayer || event.pointerCount > 1) {
             // A cancelled downstream gesture must not receive an orphan UP.
             phase = if (captured) Phase.DRAINING else Phase.IDLE
-            swipeMain.removeCallbacks(engagePress)
             return captured
         }
         return if (event.actionMasked == MotionEvent.ACTION_MOVE) move(event) else captured
     }
 
     private fun endGesture(event: MotionEvent): Boolean {
-        swipeMain.removeCallbacks(engagePress)
         val adjusted = adjustment
         if (event.actionMasked == MotionEvent.ACTION_UP && phase == Phase.ADJUSTING && adjusted != null) {
             adjusted.finish(owner, distance(adjusted, event))
         }
-        return captured.also { abort() }
+        return captured.also { cancel() }
     }
 
     private fun move(event: MotionEvent): Boolean {
         val dx = event.x - origin.x
         val dy = origin.y - event.y
-        if (!captured && !claimMovement(event, dx, dy)) return false
-        val current = adjustment ?: chooseAdjustment(dx, dy) ?: return true
+        if (!captured) {
+            val moved = max(abs(dx), abs(dy))
+            // Claim movement before YouTube opens recommendations; the settings control adjustment.
+            if (moved < touchSlop) return false
+            val held = event.eventTime - origin.time >= ViewConfiguration.getLongPressTimeout()
+            // YouTube plays a held video faster, and seeks when the held finger slides sideways.
+            val chosen = if (abs(dx) > abs(dy)) origin.horizontal?.takeUnless { held } else origin.vertical
+            if (chosen == null || held != PlayerControlsSettings.swipePressToEngage.value) {
+                cancel()
+                return false
+            }
+            // YouTube would take a wavering finger for a drag that opens recommendations.
+            if (held && moved < threshold) return true
+            adjustment = chosen
+            captureGesture(event)
+        }
+        val current = checkNotNull(adjustment) { "A claimed swipe adjusts something" }
         if (phase != Phase.ADJUSTING) {
-            val threshold = swipeNumber(PlayerControlsSettings.swipeThreshold, 30f, 5f, 200f) * density
             if (abs(if (current.horizontal) dx else dy) < threshold) return true
             // Measure from where the threshold was crossed so the dead zone is not applied as a jump.
             phase = Phase.ADJUSTING
@@ -112,40 +107,9 @@ internal class SwipeGesture(private val owner: SwipeState) {
         val start = captureSwipeOrigin(owner, event, density) ?: return
         origin = start
         phase = Phase.PENDING
-        if (PlayerControlsSettings.swipePressToEngage.value) {
-            swipeMain.postDelayed(engagePress, ViewConfiguration.getLongPressTimeout().toLong())
-        }
-    }
-
-    private fun movedPastSlop(dx: Float, dy: Float) = max(abs(dx), abs(dy)) >= touchSlop
-
-    private fun requested(dx: Float, dy: Float) = if (abs(dx) > abs(dy)) origin.horizontal else origin.vertical
-
-    // Null until the finger has moved past the slop; a gesture held before it moved was engaged on purpose.
-    private fun chooseAdjustment(dx: Float, dy: Float): SwipeAdjustment? {
-        if (!movedPastSlop(dx, dy)) return null
-        val chosen = requested(dx, dy)
-        if (chosen == null) phase = Phase.DRAINING
-        return chosen?.also { adjustment = it }
-    }
-
-    private fun claimMovement(event: MotionEvent, dx: Float, dy: Float): Boolean {
-        // Claim movement before YouTube opens recommendations; the settings control adjustment.
-        if (!movedPastSlop(dx, dy)) return false
-        val held = event.eventTime - origin.time >= ViewConfiguration.getLongPressTimeout()
-        // A held finger sliding sideways is YouTube's own slide to seek.
-        val chosen = requested(dx, dy)?.takeUnless { it.horizontal && held }
-        if (chosen == null || (PlayerControlsSettings.swipePressToEngage.value && !held)) {
-            cancel()
-            return false
-        }
-        adjustment = chosen
-        captureGesture(event)
-        return true
     }
 
     private fun captureGesture(event: MotionEvent) {
-        if (captured) return
         phase = Phase.CAPTURED
         MotionEvent.obtain(event)
             .apply { action = MotionEvent.ACTION_CANCEL }
