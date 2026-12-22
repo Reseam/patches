@@ -24,6 +24,13 @@ internal var sentWithSubscriptions = true
 
 @Export fun useGlass(original: Boolean): Boolean = glass || original
 
+/**
+ * Whether a page keeps clear of the glass bar. [shortSpace] is what a Short that runs behind the bar keeps clear itself,
+ * unless something else is open over it, [openPage].
+ */
+@Export
+fun keepsClear(original: Boolean, shortSpace: Int, openPage: Int): Boolean = original && (shortSpace == 0 || openPage != 0)
+
 /** The bar with its buttons in one format, and Subscriptions among them unless it is a tab. */
 @Export
 fun arrange(bar: ByteArray): ByteArray {
