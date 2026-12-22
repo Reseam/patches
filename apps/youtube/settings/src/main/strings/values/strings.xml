@@ -80,6 +80,8 @@
     <string name="sb_music_offtopic_color">Non-music color</string>
     <string name="sb_voting_button">SponsorBlock voting button</string>
     <string name="sb_create_new_segment">Create SponsorBlock segments</string>
+    <string name="sb_private_user_id">SponsorBlock private user ID</string>
+    <string name="sb_private_user_id_summary">Your segments and votes belong to this ID. Paste the one from another app or browser to keep using it, and never share it.</string>
     <string name="sb_compact_skip_button">Compact skip button</string>
     <string name="sb_square_layout">Square skip button</string>
     <string name="sb_auto_hide_skip_button">Auto-hide skip button</string>

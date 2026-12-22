@@ -4,19 +4,15 @@
 
 package app.reseam.youtube.sponsorblock
 
-import app.reseam.bundle.ReseamPatches
+import app.reseam.youtube.settings.VideoSettings
 import java.util.UUID
 
-// Persisted feature data with no declaration in the settings DSL.
-private const val USER_ID_KEY = "you_tube_settings.sb_private_user_id"
 private val userIdLock = Any()
 
+/** The user's own ID, or one made on first use. */
 internal fun sponsorBlockUserId(): String =
     synchronized(userIdLock) {
-        val settings = ReseamPatches.bundle().settings
-        settings.getString(USER_ID_KEY, "").ifEmpty {
-            "${UUID.randomUUID()}${UUID.randomUUID()}".replace("-", "").also {
-                settings.setString(USER_ID_KEY, it)
-            }
+        VideoSettings.sbPrivateUserId.value.trim().ifEmpty {
+            "${UUID.randomUUID()}${UUID.randomUUID()}".replace("-", "").also { VideoSettings.sbPrivateUserId.value = it }
         }
     }

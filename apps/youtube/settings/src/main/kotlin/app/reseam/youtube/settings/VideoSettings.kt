@@ -5,6 +5,7 @@ package app.reseam.youtube.settings
 
 import app.reseam.patch.settings.Choice
 import app.reseam.patch.settings.SettingsGroup
+import app.reseam.patch.settings.TakesEffect
 import app.reseam.patch.settings.choice
 import app.reseam.patch.settings.text
 import app.reseam.patch.settings.toggle
@@ -27,6 +28,7 @@ private val videoQualityChoices =
 object VideoSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val sbVotingButton by toggle(default = false)
     val sbCreateNewSegment by toggle(default = false)
+    val sbPrivateUserId by text(default = "", takesEffect = TakesEffect.IMMEDIATELY)
     val sbCompactSkipButton by toggle(default = false)
     val sbSquareLayout by toggle(default = false)
     val sbAutoHideSkipButton by toggle(default = true)
