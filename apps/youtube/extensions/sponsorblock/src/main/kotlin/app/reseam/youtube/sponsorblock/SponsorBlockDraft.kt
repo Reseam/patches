@@ -23,27 +23,32 @@ internal class SponsorBlockDraft(private val overlay: SponsorBlockOverlay) {
     private data class Draft(val videoId: String = "", val start: Long = -1, val end: Long = -1)
 
     private var draft = Draft()
+        get() = field.takeIf { it.videoId == SponsorBlockSession.videoId } ?: Draft(SponsorBlockSession.videoId)
 
-    fun createSegment() {
-        val id = SponsorBlockSession.videoId
-        if (id != draft.videoId) draft = Draft(id)
-        val actions =
-            listOf(
-                SponsorBlockAction(YouTubeStrings.sponsorblockMarkStart) {
-                    draft = draft.copy(start = VideoInformation.videoTime)
-                    showToast(YouTubeStrings.sponsorblockStartMarked)
-                },
-                SponsorBlockAction(YouTubeStrings.sponsorblockMarkEnd) {
-                    draft = draft.copy(end = VideoInformation.videoTime)
-                    showToast(YouTubeStrings.sponsorblockEndMarked)
-                },
-                SponsorBlockAction(YouTubeStrings.sponsorblockEditPreviewSubmit, ::editDraft),
-                SponsorBlockAction(YouTubeStrings.sponsorblockDiscard, ::discard),
-            )
-        AlertDialog.Builder(context)
-            .setTitle(YouTubeStrings.sponsorblockCreateSegment)
-            .setActions(actions)
-            .show()
+    private val started
+        get() = draft.start >= 0
+
+    fun actions(): List<SponsorBlockAction> = buildList {
+        if (started) add(SponsorBlockAction(YouTubeStrings.sponsorblockMarkEnd, ::markEnd))
+        add(SponsorBlockAction(YouTubeStrings.sponsorblockMarkStart, ::markStart))
+        if (started) {
+            add(SponsorBlockAction(YouTubeStrings.sponsorblockEditPreviewSubmit, ::editDraft))
+            add(SponsorBlockAction(YouTubeStrings.sponsorblockDiscard, ::discard))
+        }
+    }
+
+    /** The start of a segment, and its end once it has a start. */
+    fun mark() = if (started) markEnd() else markStart()
+
+    private fun markStart() {
+        draft = draft.copy(start = VideoInformation.videoTime, end = -1)
+        showToast(YouTubeStrings.sponsorblockStartMarked)
+    }
+
+    private fun markEnd() {
+        val now = VideoInformation.videoTime
+        draft = draft.copy(start = minOf(draft.start, now), end = maxOf(draft.start, now))
+        chooseSponsorBlockCategory(context, ::confirmSubmission)
     }
 
     private fun discard() {
@@ -85,7 +90,7 @@ internal class SponsorBlockDraft(private val overlay: SponsorBlockOverlay) {
         val end = if (category == Segment.Category.HIGHLIGHT) draft.start else draft.end
         val id = draft.videoId
         val duration = VideoInformation.videoLength
-        if (id != SponsorBlockSession.videoId) return
+        if (!started) return
         if (end == start && category != Segment.Category.HIGHLIGHT) {
             showToast(YouTubeStrings.sponsorblockIdenticalTimes)
             return
@@ -99,6 +104,7 @@ internal class SponsorBlockDraft(private val overlay: SponsorBlockOverlay) {
                 )
             )
             .setNegativeButton(YouTubeStrings.sponsorblockCancel, null)
+            .setNeutralButton(YouTubeStrings.sponsorblockEditTimes) { _, _ -> editDraft() }
             .setPositiveButton(YouTubeStrings.sponsorblockSubmit) { _, _ ->
                 executeSponsorBlockRequest {
                     try {
@@ -144,7 +150,6 @@ internal class SponsorBlockDraft(private val overlay: SponsorBlockOverlay) {
             !start.isFinite() || !end.isFinite() -> false
             start < 0 || end < start -> false
             end * 1000 > VideoInformation.videoLength -> false
-            draft.videoId != SponsorBlockSession.videoId -> false
             else -> {
                 draft = draft.copy(start = Math.round(start * 1000), end = Math.round(end * 1000))
                 true

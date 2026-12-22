@@ -69,7 +69,9 @@ internal class SponsorBlockOverlay(activity: Activity) : FrameLayout(activity) {
         )
     }
 
-    fun showMenu() = showSponsorBlockMenu(this, draft::createSegment)
+    fun showMenu() = showSponsorBlockMenu(this, draft)
+
+    fun markSegment() = if (VideoSettings.sbCreateNewSegment.value) draft.mark() else showMenu()
 
     fun alignTo(player: View) {
         val parentView = parent as? View ?: return

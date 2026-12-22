@@ -80,6 +80,7 @@
     <string name="sb_music_offtopic_color">Non-music color</string>
     <string name="sb_voting_button">SponsorBlock voting button</string>
     <string name="sb_create_new_segment">Create SponsorBlock segments</string>
+    <string name="sb_create_new_segment_summary">Hold the SponsorBlock player button at the start of a segment, and again at its end.</string>
     <string name="sb_private_user_id">SponsorBlock private user ID</string>
     <string name="sb_private_user_id_summary">Your segments and votes belong to this ID. Paste the one from another app or browser to keep using it, and never share it.</string>
     <string name="sb_compact_skip_button">Compact skip button</string>
@@ -779,7 +780,6 @@
     <string name="sponsorblock_jump_to_highlight">Jump to highlight</string>
     <string name="sponsorblock_undo_skip">Undo skip</string>
     <string name="sponsorblock_segments_and_voting">Segments and voting</string>
-    <string name="sponsorblock_create_segment">Create a segment</string>
     <string name="sponsorblock_statistics">Statistics</string>
     <string name="sponsorblock_about">About SponsorBlock</string>
     <string name="sponsorblock_title">SponsorBlock</string>
@@ -795,10 +795,10 @@
     <string name="sponsorblock_category">Category</string>
     <string name="sponsorblock_mark_start">Mark start here</string>
     <string name="sponsorblock_mark_end">Mark end here</string>
+    <string name="sponsorblock_edit_times">Edit times</string>
     <string name="sponsorblock_edit_preview_submit">Edit, preview and submit</string>
     <string name="sponsorblock_discard">Discard</string>
     <string name="sponsorblock_start_marked">Start marked</string>
-    <string name="sponsorblock_end_marked">End marked</string>
     <string name="sponsorblock_start_seconds">Start (seconds)</string>
     <string name="sponsorblock_end_seconds">End (seconds)</string>
     <string name="sponsorblock_segment_times">Segment times</string>
