@@ -3,12 +3,9 @@
 
 package app.reseam.patches.youtube.layout
 
-import app.reseam.patch.MethodTarget
-import app.reseam.patch.PatchRuntime
 import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.before
-import app.reseam.patch.dex.AccessFlags
 import app.reseam.patch.dex.Opcode
 import app.reseam.patch.dex.literal
 import app.reseam.patch.klass
@@ -22,6 +19,10 @@ import app.reseam.patches.youtube.YouTubePatchStrings
 import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.patches.youtube.core.YouTubeSettingsPages
 import app.reseam.patches.youtube.core.youTubeSettings
+import app.reseam.patches.youtube.internal.miniplayerRectHook
+import app.reseam.patches.youtube.internal.miniplayerSizing
+import app.reseam.patches.youtube.internal.watchPageChange
+import app.reseam.patches.youtube.internal.watchPageHook
 import app.reseam.youtube.miniplayer.bindings.Miniplayer
 import app.reseam.youtube.settings.PlayerSettings
 import app.reseam.youtube.settings.YouTubeStrings
@@ -29,7 +30,9 @@ import app.reseam.youtube.settings.YouTubeStrings
 val miniplayer = patch(YouTubePatchStrings.miniplayer) {
     description(YouTubePatchStrings.miniplayerDescription)
     compatibleWith(YOUTUBE)
+    dependsOn(miniplayerRectHook, watchPageHook)
     settings(youTubeSettings, section(YouTubeSettingsPages.Player, YouTubeStrings.sectionMiniplayer,
+        PlayerSettings.disableMiniplayer,
         PlayerSettings.hideMiniplayerOverlayButtons,
         PlayerSettings.hideMiniplayerSubtext,
         PlayerSettings.miniplayerWidthDip,
@@ -68,16 +71,17 @@ val miniplayer = patch(YouTubePatchStrings.miniplayer) {
             .captureAs("width", Type.Int).before {
                 capture("width").assign(Miniplayer.width(capture("width")))
             }
-    }
-}
 
-// Sizes and places the floating miniplayer.
-internal fun PatchRuntime.miniplayerSizing(): MethodTarget {
-    val maxSize = resources.id("dimen", "miniplayer_max_size")?.toLong()
-        ?: error("dimen/miniplayer_max_size is missing")
-    return method("miniplayerSizing") {
-        flags(AccessFlags.CONSTRUCTOR)
-        literals(maxSize)
+        // The app has a case of its own that closes a minimized video, while the cast panel is open.
+        val pageChange = watchPageChange()
+        val close = pageChange.point("close on minimize") {
+            invokeVirtual { owner(pageChange.owner); params(Type.Boolean); returns(Type.Void) }
+        }.callee()
+        pageChange.after { Miniplayer.watchPageChanged(thisObject) }
+        Miniplayer.closeWatchPage.implement {
+            param(0).cast(pageChange.owner).call(close, bool(true))
+            returnVoid()
+        }
     }
 }
 

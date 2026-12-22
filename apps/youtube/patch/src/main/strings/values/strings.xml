@@ -85,7 +85,7 @@
     <string name="disable_sign_in_to_tv_popup">Hide TV sign-in prompt</string>
     <string name="disable_sign_in_to_tv_popup_description">Hides the prompt to sign in to a TV on your network.</string>
     <string name="miniplayer">Miniplayer</string>
-    <string name="miniplayer_description">Changes the miniplayer\'s size, buttons and text.</string>
+    <string name="miniplayer_description">Changes the miniplayer\'s size, buttons and text, or turns it off.</string>
     <string name="navigation_buttons">Navigation bar</string>
     <string name="navigation_buttons_description">Hides or changes the buttons of the navigation bar and the top bar.</string>
     <string name="open_videos_fullscreen">Open videos fullscreen</string>
