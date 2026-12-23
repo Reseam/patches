@@ -96,6 +96,8 @@
     <string name="loop_part_description">Повторяет выбранную часть трека. Включается в меню играющего трека.</string>
     <string name="exit_fullscreen_at_end">Выходить из полноэкранного режима в конце видео</string>
     <string name="exit_fullscreen_at_end_description">Выходит из полноэкранного режима, когда клип заканчивается, как кнопка выхода.</string>
+    <string name="cast_to_speakers">Трансляция на колонки</string>
+    <string name="cast_to_speakers_description">Подключается к колонкам и другим устройствам без экрана без Premium.</string>
     <string name="network_proxy">Прокси</string>
     <string name="network_proxy_description">Направляет трафик приложения через выбранный вами HTTP-прокси.</string>
     <string name="kids_miniplayer">Воспроизводить видео для детей в мини-плеере</string>

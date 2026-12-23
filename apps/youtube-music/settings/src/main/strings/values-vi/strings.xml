@@ -187,6 +187,9 @@
     <string name="loop_part_stop">Dừng lặp lại</string>
     <string name="loop_part_invalid">Chọn điểm kết thúc sau điểm bắt đầu ít nhất một giây.</string>
     <string name="exit_fullscreen_at_end">Thoát toàn màn hình khi video kết thúc</string>
+    <string name="cast_to_speakers">Truyền đến loa</string>
+    <string name="cast_to_speakers_summary">Dành cho tính năng truyền của chính ứng dụng, cần GmsCore. Truyền không quảng cáo cũng dùng được với loa.</string>
+    <string name="section_casting">Truyền</string>
     <string name="network_proxy">Proxy</string>
     <string name="network_proxy_summary">Proxy HTTP không có mật khẩu, chẳng hạn 192.168.1.10:8080. Để trống nghĩa là không dùng.</string>
     <string name="network_proxy_invalid">Proxy cần có địa chỉ và cổng, chẳng hạn 192.168.1.10:8080</string>

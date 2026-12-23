@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cast_without_ads">Трансляція без реклами</string>
+    <string name="cast_without_ads_description">Транслює на телевізор або колонку без реклами, зокрема без GmsCore.</string>
+</resources>

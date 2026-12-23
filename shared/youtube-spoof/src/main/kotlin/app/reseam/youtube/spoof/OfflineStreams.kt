@@ -68,6 +68,13 @@ fun allowRefusedState(state: ByteArray): ByteArray? =
 fun requestLength(uri: Uri?, length: Long): Long =
     if (length > REQUEST_BYTES && uri != null && issuedDirectUrl(uri)) REQUEST_BYTES else length
 
+/** The player response of a client with direct streams, null when none answers. Blocks until it arrives. */
+fun directPlayerResponse(videoId: String): ByteArray? {
+    val streams = fetchOfflineStreams(videoId) ?: return null
+    val response = streams.playerResponse ?: return null
+    return Proto.replace(response, mapOf(STREAMING_DATA to checkNotNull(Proto.bytes(streams.response, STREAMING_DATA))))
+}
+
 private fun answer(videoId: String, refusal: ByteArray): Answer {
     val streams = fetchOfflineStreams(videoId)
     if (streams == null || streams.playerResponse == null || streams.sabr != null) {

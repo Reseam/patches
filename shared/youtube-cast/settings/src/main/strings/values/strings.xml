@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="cast_without_ads">Cast without ads</string>
+    <string name="cast_without_ads_summary">Plays through your phone, which has to stay on the same Wi-Fi.</string>
+    <string name="cast_to">Cast to</string>
+    <string name="cast_searching">Looking for devices</string>
+    <string name="cast_nothing_found">No devices found</string>
+    <string name="cast_nothing_found_summary">Connect your phone to the same Wi-Fi as your TV or speaker.</string>
+    <string name="cast_allow">Allow access to your network</string>
+    <string name="cast_allow_summary">Your phone needs it to find your TV or speaker.</string>
+    <string name="cast_app_casting">The app\'s own casting</string>
+    <string name="cast_app_casting_summary">Shows ads</string>
+    <string name="cast_casting">Casting</string>
+    <string name="cast_empty">Connected. Play something to start.</string>
+    <string name="cast_loading">Loading</string>
+    <string name="cast_playing">Playing</string>
+    <string name="cast_paused">Paused</string>
+    <string name="cast_on_phone">This one plays on your phone</string>
+    <string name="cast_volume">Volume</string>
+    <string name="cast_stop">Stop casting</string>
+    <string name="cast_not_possible">This can\'t be cast without ads, so it plays on your phone.</string>
+    <string name="cast_lost">Lost the connection to <xliff:g id="device">%1$s</xliff:g></string>
+</resources>

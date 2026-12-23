@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="cast_without_ads">Трансляция без рекламы</string>
+    <string name="cast_without_ads_summary">Воспроизведение идёт через телефон, который должен оставаться в той же сети Wi-Fi.</string>
+    <string name="cast_to">Транслировать на</string>
+    <string name="cast_searching">Поиск устройств</string>
+    <string name="cast_nothing_found">Устройства не найдены</string>
+    <string name="cast_nothing_found_summary">Подключите телефон к той же сети Wi-Fi, что и телевизор или колонка.</string>
+    <string name="cast_allow">Разрешить доступ к вашей сети</string>
+    <string name="cast_allow_summary">Он нужен телефону, чтобы найти телевизор или колонку.</string>
+    <string name="cast_app_casting">Трансляция самого приложения</string>
+    <string name="cast_app_casting_summary">Показывает рекламу</string>
+    <string name="cast_casting">Трансляция</string>
+    <string name="cast_empty">Подключено. Включите что-нибудь, чтобы начать.</string>
+    <string name="cast_loading">Загрузка</string>
+    <string name="cast_playing">Воспроизводится</string>
+    <string name="cast_paused">Пауза</string>
+    <string name="cast_on_phone">Это играет на телефоне</string>
+    <string name="cast_volume">Громкость</string>
+    <string name="cast_stop">Остановить трансляцию</string>
+    <string name="cast_not_possible">Это нельзя транслировать без рекламы, поэтому оно играет на телефоне.</string>
+    <string name="cast_lost">Потеряна связь с <xliff:g id="device">%1$s</xliff:g></string>
+</resources>

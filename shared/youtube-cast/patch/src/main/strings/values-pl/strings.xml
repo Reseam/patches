@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cast_without_ads">Przesyłanie bez reklam</string>
+    <string name="cast_without_ads_description">Przesyła na telewizor lub głośnik bez reklam, także bez GmsCore.</string>
+</resources>

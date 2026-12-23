@@ -96,6 +96,8 @@
     <string name="loop_part_description">Mengulangi bagian lagu yang Anda pilih, dari menu lagu yang sedang diputar.</string>
     <string name="exit_fullscreen_at_end">Keluar dari layar penuh saat video selesai</string>
     <string name="exit_fullscreen_at_end_description">Keluar dari layar penuh saat video musik berakhir, seperti tombol keluar.</string>
+    <string name="cast_to_speakers">Cast ke speaker</string>
+    <string name="cast_to_speakers_description">Terhubung ke speaker dan perangkat lain tanpa layar, tanpa Premium.</string>
     <string name="network_proxy">Proxy</string>
     <string name="network_proxy_description">Mengirim lalu lintas aplikasi melalui proxy HTTP pilihan Anda.</string>
     <string name="kids_miniplayer">Putar video anak-anak di miniplayer</string>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="cast_without_ads">Diffuser sans publicité</string>
+    <string name="cast_without_ads_summary">La lecture passe par votre téléphone, qui doit rester sur le même Wi-Fi.</string>
+    <string name="cast_to">Diffuser sur</string>
+    <string name="cast_searching">Recherche d’appareils</string>
+    <string name="cast_nothing_found">Aucun appareil trouvé</string>
+    <string name="cast_nothing_found_summary">Connectez votre téléphone au même Wi-Fi que votre téléviseur ou votre enceinte.</string>
+    <string name="cast_allow">Autoriser l’accès à votre réseau</string>
+    <string name="cast_allow_summary">Votre téléphone en a besoin pour trouver votre téléviseur ou votre enceinte.</string>
+    <string name="cast_app_casting">La diffusion de l’application</string>
+    <string name="cast_app_casting_summary">Affiche des publicités</string>
+    <string name="cast_casting">Diffusion</string>
+    <string name="cast_empty">Connecté. Lancez une lecture pour commencer.</string>
+    <string name="cast_loading">Chargement</string>
+    <string name="cast_playing">Lecture en cours</string>
+    <string name="cast_paused">En pause</string>
+    <string name="cast_on_phone">Ce titre est lu sur votre téléphone</string>
+    <string name="cast_volume">Volume</string>
+    <string name="cast_stop">Arrêter la diffusion</string>
+    <string name="cast_not_possible">Impossible de diffuser ce contenu sans publicité, il est donc lu sur votre téléphone.</string>
+    <string name="cast_lost">Connexion à <xliff:g id="device">%1$s</xliff:g> perdue</string>
+</resources>

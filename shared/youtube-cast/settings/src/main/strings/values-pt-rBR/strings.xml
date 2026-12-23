@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="cast_without_ads">Transmitir sem anúncios</string>
+    <string name="cast_without_ads_summary">A reprodução passa pelo celular, que precisa continuar no mesmo Wi-Fi.</string>
+    <string name="cast_to">Transmitir para</string>
+    <string name="cast_searching">Procurando dispositivos</string>
+    <string name="cast_nothing_found">Nenhum dispositivo encontrado</string>
+    <string name="cast_nothing_found_summary">Conecte o celular ao mesmo Wi-Fi da TV ou do alto-falante.</string>
+    <string name="cast_allow">Permitir acesso à sua rede</string>
+    <string name="cast_allow_summary">O celular precisa disso para encontrar sua TV ou alto-falante.</string>
+    <string name="cast_app_casting">Transmissão do próprio app</string>
+    <string name="cast_app_casting_summary">Mostra anúncios</string>
+    <string name="cast_casting">Transmissão</string>
+    <string name="cast_empty">Conectado. Reproduza algo para começar.</string>
+    <string name="cast_loading">Carregando</string>
+    <string name="cast_playing">Reproduzindo</string>
+    <string name="cast_paused">Pausado</string>
+    <string name="cast_on_phone">Este está tocando no celular</string>
+    <string name="cast_volume">Volume</string>
+    <string name="cast_stop">Parar de transmitir</string>
+    <string name="cast_not_possible">Não é possível transmitir isto sem anúncios, então está tocando no celular.</string>
+    <string name="cast_lost">Conexão com <xliff:g id="device">%1$s</xliff:g> perdida</string>
+</resources>

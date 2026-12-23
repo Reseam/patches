@@ -96,6 +96,8 @@
     <string name="loop_part_description">گانے کا وہ حصہ دہراتا ہے جو آپ چنیں، چلتے ہوئے گانے کے مینیو سے۔</string>
     <string name="exit_fullscreen_at_end">ویڈیو ختم ہونے پر فل اسکرین سے نکلیں</string>
     <string name="exit_fullscreen_at_end_description">میوزک ویڈیو ختم ہونے پر باہر نکلنے کے بٹن کی طرح فل اسکرین بند کرتا ہے۔</string>
+    <string name="cast_to_speakers">اسپیکرز پر کاسٹ کریں</string>
+    <string name="cast_to_speakers_description">Premium کے بغیر اسپیکرز اور بغیر اسکرین والے دوسرے آلات سے جڑتا ہے۔</string>
     <string name="network_proxy">پراکسی</string>
     <string name="network_proxy_description">ایپ کا ٹریفک آپ کی چنی ہوئی HTTP پراکسی کے ذریعے بھیجتا ہے۔</string>
     <string name="kids_miniplayer">بچوں کی ویڈیوز منی پلیئر میں چلائیں</string>

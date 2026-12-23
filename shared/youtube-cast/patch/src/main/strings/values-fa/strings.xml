@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cast_without_ads">ارسال محتوا بدون تبلیغ</string>
+    <string name="cast_without_ads_description">بدون تبلیغ و حتی بدون GmsCore به تلویزیون یا بلندگوی شما می‌فرستد.</string>
+</resources>

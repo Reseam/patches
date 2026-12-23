@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="cast_without_ads">Трансляція без реклами</string>
+    <string name="cast_without_ads_summary">Відтворення йде через телефон, який має залишатися в тій самій мережі Wi-Fi.</string>
+    <string name="cast_to">Транслювати на</string>
+    <string name="cast_searching">Пошук пристроїв</string>
+    <string name="cast_nothing_found">Пристроїв не знайдено</string>
+    <string name="cast_nothing_found_summary">Підключіть телефон до тієї самої мережі Wi-Fi, що й телевізор або колонка.</string>
+    <string name="cast_allow">Дозволити доступ до вашої мережі</string>
+    <string name="cast_allow_summary">Він потрібен телефону, щоб знайти телевізор або колонку.</string>
+    <string name="cast_app_casting">Трансляція самого застосунку</string>
+    <string name="cast_app_casting_summary">Показує рекламу</string>
+    <string name="cast_casting">Трансляція</string>
+    <string name="cast_empty">Підключено. Увімкніть щось, щоб почати.</string>
+    <string name="cast_loading">Завантаження</string>
+    <string name="cast_playing">Відтворюється</string>
+    <string name="cast_paused">Пауза</string>
+    <string name="cast_on_phone">Це грає на телефоні</string>
+    <string name="cast_volume">Гучність</string>
+    <string name="cast_stop">Зупинити трансляцію</string>
+    <string name="cast_not_possible">Це не можна транслювати без реклами, тому воно грає на телефоні.</string>
+    <string name="cast_lost">Втрачено зв\'язок із <xliff:g id="device">%1$s</xliff:g></string>
+</resources>

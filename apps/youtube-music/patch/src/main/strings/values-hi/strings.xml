@@ -96,6 +96,8 @@
     <string name="loop_part_description">गाने का वह हिस्सा दोहराता है जो आप चुनते हैं, चल रहे गाने के मेन्यू से।</string>
     <string name="exit_fullscreen_at_end">वीडियो खत्म होने पर फ़ुल स्क्रीन से निकलें</string>
     <string name="exit_fullscreen_at_end_description">म्यूज़िक वीडियो ख़त्म होने पर, बाहर निकलने वाले बटन की तरह फ़ुल स्क्रीन बंद करता है।</string>
+    <string name="cast_to_speakers">स्पीकर पर कास्ट करें</string>
+    <string name="cast_to_speakers_description">स्पीकर और बिना स्क्रीन वाले दूसरे डिवाइस से बिना Premium के कनेक्ट करता है।</string>
     <string name="network_proxy">प्रॉक्सी</string>
     <string name="network_proxy_description">ऐप का ट्रैफ़िक आपके चुने हुए HTTP प्रॉक्सी से भेजता है।</string>
     <string name="kids_miniplayer">बच्चों के वीडियो मिनीप्लेयर में चलाएँ</string>

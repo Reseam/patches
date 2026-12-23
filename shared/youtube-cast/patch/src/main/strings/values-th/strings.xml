@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cast_without_ads">แคสต์แบบไม่มีโฆษณา</string>
+    <string name="cast_without_ads_description">แคสต์ไปยังทีวีหรือลำโพงของคุณโดยไม่มีโฆษณา แม้ไม่มี GmsCore</string>
+</resources>

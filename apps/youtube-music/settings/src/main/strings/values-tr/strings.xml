@@ -187,6 +187,9 @@
     <string name="loop_part_stop">Tekrarı durdur</string>
     <string name="loop_part_invalid">Başlangıçtan en az bir saniye sonrasını bitiş olarak seçin.</string>
     <string name="exit_fullscreen_at_end">Video bitince tam ekrandan çık</string>
+    <string name="cast_to_speakers">Hoparlörlere yayınla</string>
+    <string name="cast_to_speakers_summary">Uygulamanın GmsCore gerektiren kendi yayını içindir. Reklamsız yayınlama da hoparlörlere ulaşır.</string>
+    <string name="section_casting">Yayınlama</string>
     <string name="network_proxy">Proxy</string>
     <string name="network_proxy_summary">192.168.1.10:8080 gibi, şifresiz bir HTTP proxy. Boş bırakırsanız kullanılmaz.</string>
     <string name="network_proxy_invalid">Proxy için 192.168.1.10:8080 gibi bir adres ve bağlantı noktası gerekir</string>

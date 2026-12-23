@@ -187,6 +187,9 @@
     <string name="loop_part_stop">Arrêter de répéter</string>
     <string name="loop_part_invalid">Choisissez une fin au moins une seconde après le début.</string>
     <string name="exit_fullscreen_at_end">Quitter le plein écran à la fin d’une vidéo</string>
+    <string name="cast_to_speakers">Diffuser sur des enceintes</string>
+    <string name="cast_to_speakers_summary">Pour la diffusion de l’application elle-même, qui nécessite GmsCore. Diffuser sans publicité fonctionne aussi avec les enceintes.</string>
+    <string name="section_casting">Diffusion</string>
     <string name="network_proxy">Proxy</string>
     <string name="network_proxy_summary">Un proxy HTTP sans mot de passe, comme 192.168.1.10:8080. Vide pour aucun.</string>
     <string name="network_proxy_invalid">Le proxy a besoin d’une adresse et d’un port, comme 192.168.1.10:8080</string>

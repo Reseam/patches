@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="cast_without_ads">اشتہارات کے بغیر کاسٹ کریں</string>
+    <string name="cast_without_ads_summary">آپ کے فون کے ذریعے چلتا ہے، جسے اسی Wi-Fi پر رہنا ہوگا۔</string>
+    <string name="cast_to">یہاں کاسٹ کریں</string>
+    <string name="cast_searching">آلات تلاش ہو رہے ہیں</string>
+    <string name="cast_nothing_found">کوئی آلہ نہیں ملا</string>
+    <string name="cast_nothing_found_summary">اپنے فون کو اسی Wi-Fi سے جوڑیں جس پر آپ کا TV یا اسپیکر ہے۔</string>
+    <string name="cast_allow">اپنے نیٹ ورک تک رسائی کی اجازت دیں</string>
+    <string name="cast_allow_summary">آپ کے فون کو آپ کا TV یا اسپیکر ڈھونڈنے کے لیے اس کی ضرورت ہے۔</string>
+    <string name="cast_app_casting">ایپ کی اپنی کاسٹنگ</string>
+    <string name="cast_app_casting_summary">اشتہارات دکھاتی ہے</string>
+    <string name="cast_casting">کاسٹنگ</string>
+    <string name="cast_empty">جڑ گیا۔ شروع کرنے کے لیے کچھ چلائیں۔</string>
+    <string name="cast_loading">لوڈ ہو رہا ہے</string>
+    <string name="cast_playing">چل رہا ہے</string>
+    <string name="cast_paused">رکا ہوا ہے</string>
+    <string name="cast_on_phone">یہ آپ کے فون پر چل رہا ہے</string>
+    <string name="cast_volume">والیوم</string>
+    <string name="cast_stop">کاسٹ کرنا بند کریں</string>
+    <string name="cast_not_possible">اسے اشتہارات کے بغیر کاسٹ نہیں کیا جا سکتا، اس لیے یہ آپ کے فون پر چل رہا ہے۔</string>
+    <string name="cast_lost"><xliff:g id="device">%1$s</xliff:g> سے رابطہ ٹوٹ گیا</string>
+</resources>

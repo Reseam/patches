@@ -96,6 +96,8 @@
     <string name="loop_part_description">Wiederholt den Teil eines Songs, den du auswählst, über das Menü des laufenden Songs.</string>
     <string name="exit_fullscreen_at_end">Vollbild am Ende eines Videos verlassen</string>
     <string name="exit_fullscreen_at_end_description">Verlässt den Vollbildmodus, wenn ein Musikvideo endet, wie die Schaltfläche zum Beenden.</string>
+    <string name="cast_to_speakers">Auf Lautsprecher streamen</string>
+    <string name="cast_to_speakers_description">Verbindet sich ohne Premium mit Lautsprechern und anderen Geräten ohne Bildschirm.</string>
     <string name="network_proxy">Proxy</string>
     <string name="network_proxy_description">Leitet die Daten der App über einen HTTP-Proxy deiner Wahl.</string>
     <string name="kids_miniplayer">Videos für Kinder im Miniplayer abspielen</string>

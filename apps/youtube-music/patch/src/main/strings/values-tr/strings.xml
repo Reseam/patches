@@ -96,6 +96,8 @@
     <string name="loop_part_description">Şarkının seçtiğiniz bölümünü tekrarlar. Çalan şarkının menüsünden açılır.</string>
     <string name="exit_fullscreen_at_end">Video bitince tam ekrandan çık</string>
     <string name="exit_fullscreen_at_end_description">Müzik videosu bitince, çıkış düğmesi gibi tam ekrandan çıkar.</string>
+    <string name="cast_to_speakers">Hoparlörlere yayınla</string>
+    <string name="cast_to_speakers_description">Hoparlörlere ve ekranı olmayan diğer cihazlara Premium olmadan bağlanır.</string>
     <string name="network_proxy">Proxy</string>
     <string name="network_proxy_description">Uygulamanın trafiğini seçtiğiniz bir HTTP proxy üzerinden gönderir.</string>
     <string name="kids_miniplayer">Çocuk videolarını mini oynatıcıda oynat</string>

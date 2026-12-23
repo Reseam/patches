@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cast_without_ads">Diffuser sans publicité</string>
+    <string name="cast_without_ads_description">Diffuse sur votre téléviseur ou votre enceinte sans publicité, même sans GmsCore.</string>
+</resources>

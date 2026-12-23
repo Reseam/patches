@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="cast_without_ads">Cast tanpa iklan</string>
+    <string name="cast_without_ads_summary">Diputar melalui ponsel Anda, yang harus tetap berada di Wi-Fi yang sama.</string>
+    <string name="cast_to">Cast ke</string>
+    <string name="cast_searching">Mencari perangkat</string>
+    <string name="cast_nothing_found">Perangkat tidak ditemukan</string>
+    <string name="cast_nothing_found_summary">Hubungkan ponsel Anda ke Wi-Fi yang sama dengan TV atau speaker.</string>
+    <string name="cast_allow">Izinkan akses ke jaringan Anda</string>
+    <string name="cast_allow_summary">Ponsel Anda memerlukannya untuk menemukan TV atau speaker.</string>
+    <string name="cast_app_casting">Cast bawaan aplikasi</string>
+    <string name="cast_app_casting_summary">Menampilkan iklan</string>
+    <string name="cast_casting">Cast</string>
+    <string name="cast_empty">Terhubung. Putar sesuatu untuk memulai.</string>
+    <string name="cast_loading">Memuat</string>
+    <string name="cast_playing">Memutar</string>
+    <string name="cast_paused">Dijeda</string>
+    <string name="cast_on_phone">Yang ini diputar di ponsel Anda</string>
+    <string name="cast_volume">Volume</string>
+    <string name="cast_stop">Hentikan cast</string>
+    <string name="cast_not_possible">Ini tidak bisa di-cast tanpa iklan, jadi diputar di ponsel Anda.</string>
+    <string name="cast_lost">Koneksi ke <xliff:g id="device">%1$s</xliff:g> terputus</string>
+</resources>

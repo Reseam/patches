@@ -96,6 +96,8 @@
     <string name="loop_part_description">يكرّر الجزء الذي تختاره من الأغنية، من قائمة الأغنية قيد التشغيل.</string>
     <string name="exit_fullscreen_at_end">الخروج من ملء الشاشة عند انتهاء الفيديو</string>
     <string name="exit_fullscreen_at_end_description">يخرج من وضع ملء الشاشة عند انتهاء الفيديو الموسيقي، كما يفعل زر الخروج.</string>
+    <string name="cast_to_speakers">البث إلى مكبرات الصوت</string>
+    <string name="cast_to_speakers_description">يتصل بمكبرات الصوت والأجهزة الأخرى التي ليس لها شاشة، بدون Premium.</string>
     <string name="network_proxy">خادم وكيل</string>
     <string name="network_proxy_description">يرسل بيانات التطبيق عبر خادم وكيل HTTP تختاره.</string>
     <string name="kids_miniplayer">تشغيل فيديوهات الأطفال في المشغّل المصغّر</string>

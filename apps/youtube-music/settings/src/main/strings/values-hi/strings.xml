@@ -187,6 +187,9 @@
     <string name="loop_part_stop">दोहराना बंद करें</string>
     <string name="loop_part_invalid">अंत को शुरुआत से कम से कम एक सेकंड बाद चुनें।</string>
     <string name="exit_fullscreen_at_end">वीडियो खत्म होने पर फ़ुल स्क्रीन से निकलें</string>
+    <string name="cast_to_speakers">स्पीकर पर कास्ट करें</string>
+    <string name="cast_to_speakers_summary">ऐप की अपनी कास्टिंग के लिए, जिसे GmsCore चाहिए। बिना विज्ञापन कास्ट करें भी स्पीकर पर काम करता है।</string>
+    <string name="section_casting">कास्टिंग</string>
     <string name="network_proxy">प्रॉक्सी</string>
     <string name="network_proxy_summary">बिना पासवर्ड वाला HTTP प्रॉक्सी, जैसे 192.168.1.10:8080। ख़ाली का मतलब कोई नहीं।</string>
     <string name="network_proxy_invalid">प्रॉक्सी के लिए पता और पोर्ट चाहिए, जैसे 192.168.1.10:8080</string>

@@ -38,6 +38,8 @@ object YouTubeMusicSettings : SettingsGroup(YouTubeMusicStrings) {
     val skipAiSongs by toggle(default = false)
     val loopPart by toggle(default = false)
 
+    val castToSpeakers by toggle(default = false)
+
     val networkProxy by text(default = "")
 
     val disableInactivityPause by toggle(default = true)

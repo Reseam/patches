@@ -187,6 +187,9 @@
     <string name="loop_part_stop">停止循环</string>
     <string name="loop_part_invalid">结束时间至少要比开始时间晚一秒。</string>
     <string name="exit_fullscreen_at_end">视频结束时退出全屏</string>
+    <string name="cast_to_speakers">投放到音箱</string>
+    <string name="cast_to_speakers_summary">用于应用自带的投放功能，需要 GmsCore。“无广告投放”也支持音箱。</string>
+    <string name="section_casting">投放</string>
     <string name="network_proxy">代理</string>
     <string name="network_proxy_summary">不带密码的 HTTP 代理，例如 192.168.1.10:8080。留空表示不使用。</string>
     <string name="network_proxy_invalid">代理需要地址和端口，例如 192.168.1.10:8080</string>

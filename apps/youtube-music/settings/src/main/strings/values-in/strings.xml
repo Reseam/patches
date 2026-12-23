@@ -187,6 +187,9 @@
     <string name="loop_part_stop">Berhenti mengulangi</string>
     <string name="loop_part_invalid">Pilih akhir setidaknya satu detik setelah awal.</string>
     <string name="exit_fullscreen_at_end">Keluar dari layar penuh saat video selesai</string>
+    <string name="cast_to_speakers">Cast ke speaker</string>
+    <string name="cast_to_speakers_summary">Untuk cast bawaan aplikasi, yang memerlukan GmsCore. Cast tanpa iklan juga bisa ke speaker.</string>
+    <string name="section_casting">Cast</string>
     <string name="network_proxy">Proxy</string>
     <string name="network_proxy_summary">Proxy HTTP tanpa sandi, seperti 192.168.1.10:8080. Kosong berarti tidak ada.</string>
     <string name="network_proxy_invalid">Proxy memerlukan alamat dan port, seperti 192.168.1.10:8080</string>

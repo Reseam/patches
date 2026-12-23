@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cast_without_ads">Truyền không quảng cáo</string>
+    <string name="cast_without_ads_description">Truyền đến TV hoặc loa của bạn mà không có quảng cáo, kể cả khi không có GmsCore.</string>
+</resources>

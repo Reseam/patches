@@ -96,6 +96,8 @@
     <string name="loop_part_description">선택한 부분을 반복합니다. 재생 중인 노래의 메뉴에서 사용할 수 있습니다.</string>
     <string name="exit_fullscreen_at_end">동영상이 끝나면 전체 화면 종료</string>
     <string name="exit_fullscreen_at_end_description">뮤직비디오가 끝나면 종료 버튼처럼 전체 화면을 종료합니다.</string>
+    <string name="cast_to_speakers">스피커로 전송</string>
+    <string name="cast_to_speakers_description">Premium 없이 스피커 등 화면이 없는 기기에 연결합니다.</string>
     <string name="network_proxy">프록시</string>
     <string name="network_proxy_description">선택한 HTTP 프록시를 통해 앱의 트래픽을 보냅니다.</string>
     <string name="kids_miniplayer">미니 플레이어에서 아동용 동영상 재생</string>

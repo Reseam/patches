@@ -187,6 +187,9 @@
     <string name="loop_part_stop">توقف تکرار</string>
     <string name="loop_part_invalid">پایانی را انتخاب کنید که دست‌کم یک ثانیه پس از آغاز باشد.</string>
     <string name="exit_fullscreen_at_end">خروج از تمام‌صفحه پس از پایان ویدیو</string>
+    <string name="cast_to_speakers">ارسال به بلندگو</string>
+    <string name="cast_to_speakers_summary">برای ارسال محتوای خود برنامه که به GmsCore نیاز دارد. «ارسال محتوا بدون تبلیغ» هم با بلندگوها کار می‌کند.</string>
+    <string name="section_casting">ارسال محتوا</string>
     <string name="network_proxy">پراکسی</string>
     <string name="network_proxy_summary">یک پروکسی HTTP بدون گذرواژه، مانند 192.168.1.10:8080. خالی یعنی هیچ‌کدام.</string>
     <string name="network_proxy_invalid">پروکسی به نشانی و درگاه نیاز دارد، مانند 192.168.1.10:8080</string>

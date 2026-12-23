@@ -187,6 +187,9 @@
     <string name="loop_part_stop">リピートを停止</string>
     <string name="loop_part_invalid">終了は開始の 1 秒以上後にしてください。</string>
     <string name="exit_fullscreen_at_end">動画の終了時に全画面を終了</string>
+    <string name="cast_to_speakers">スピーカーにキャスト</string>
+    <string name="cast_to_speakers_summary">GmsCore が必要な、アプリ本来のキャスト用です。「広告なしでキャスト」もスピーカーで使えます。</string>
+    <string name="section_casting">キャスト</string>
     <string name="network_proxy">プロキシ</string>
     <string name="network_proxy_summary">パスワードなしの HTTP プロキシ（例: 192.168.1.10:8080）。空欄の場合は使いません。</string>
     <string name="network_proxy_invalid">プロキシにはアドレスとポートが必要です（例: 192.168.1.10:8080）</string>

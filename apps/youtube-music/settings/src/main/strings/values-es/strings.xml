@@ -187,6 +187,9 @@
     <string name="loop_part_stop">Dejar de repetir</string>
     <string name="loop_part_invalid">Elige un final al menos un segundo después del inicio.</string>
     <string name="exit_fullscreen_at_end">Salir de pantalla completa cuando termina un vídeo</string>
+    <string name="cast_to_speakers">Transmitir a altavoces</string>
+    <string name="cast_to_speakers_summary">Para la transmisión propia de la app, que necesita GmsCore. Transmitir sin anuncios también llega a los altavoces.</string>
+    <string name="section_casting">Transmisión</string>
     <string name="network_proxy">Proxy</string>
     <string name="network_proxy_summary">Un proxy HTTP sin contraseña, como 192.168.1.10:8080. Vacío significa ninguno.</string>
     <string name="network_proxy_invalid">El proxy necesita una dirección y un puerto, como 192.168.1.10:8080</string>

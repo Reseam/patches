@@ -191,6 +191,9 @@
     <string name="loop_part_stop">Stop looping</string>
     <string name="loop_part_invalid">Choose an end at least a second after the start.</string>
     <string name="exit_fullscreen_at_end">Exit fullscreen when a video ends</string>
+    <string name="cast_to_speakers">Cast to speakers</string>
+    <string name="cast_to_speakers_summary">For the app\'s own casting, which needs GmsCore. Cast without ads reaches speakers too.</string>
+    <string name="section_casting">Casting</string>
     <string name="network_proxy">Proxy</string>
     <string name="network_proxy_summary">An HTTP proxy without a password, such as 192.168.1.10:8080. Empty means none.</string>
     <string name="network_proxy_invalid">The proxy needs an address and a port, such as 192.168.1.10:8080</string>

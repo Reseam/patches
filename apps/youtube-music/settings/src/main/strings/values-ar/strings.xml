@@ -187,6 +187,9 @@
     <string name="loop_part_stop">إيقاف التكرار</string>
     <string name="loop_part_invalid">اختر نهاية بعد البداية بثانية واحدة على الأقل.</string>
     <string name="exit_fullscreen_at_end">الخروج من ملء الشاشة عند انتهاء الفيديو</string>
+    <string name="cast_to_speakers">البث إلى مكبرات الصوت</string>
+    <string name="cast_to_speakers_summary">للبث الخاص بالتطبيق نفسه، الذي يحتاج إلى GmsCore. يصل «البث بدون إعلانات» إلى مكبرات الصوت أيضًا.</string>
+    <string name="section_casting">البث</string>
     <string name="network_proxy">خادم وكيل</string>
     <string name="network_proxy_summary">خادم وكيل HTTP بدون كلمة مرور، مثل 192.168.1.10:8080. يعني الحقل الفارغ عدم استخدام أي خادم.</string>
     <string name="network_proxy_invalid">يحتاج الخادم الوكيل إلى عنوان ومنفذ، مثل 192.168.1.10:8080</string>

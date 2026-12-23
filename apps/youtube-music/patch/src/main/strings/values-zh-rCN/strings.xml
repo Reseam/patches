@@ -96,6 +96,8 @@
     <string name="loop_part_description">重复播放你选择的片段，可在正在播放的歌曲的菜单中使用。</string>
     <string name="exit_fullscreen_at_end">视频结束时退出全屏</string>
     <string name="exit_fullscreen_at_end_description">音乐视频结束时退出全屏，效果与退出按钮相同。</string>
+    <string name="cast_to_speakers">投放到音箱</string>
+    <string name="cast_to_speakers_description">无需 Premium 即可连接音箱和其他没有屏幕的设备。</string>
     <string name="network_proxy">代理</string>
     <string name="network_proxy_description">通过你选择的 HTTP 代理传输应用的流量。</string>
     <string name="kids_miniplayer">在迷你播放器中播放儿童视频</string>

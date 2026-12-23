@@ -187,6 +187,9 @@
     <string name="loop_part_stop">Zatrzymaj zapętlanie</string>
     <string name="loop_part_invalid">Wybierz koniec co najmniej sekundę po początku.</string>
     <string name="exit_fullscreen_at_end">Wychodź z pełnego ekranu po zakończeniu filmu</string>
+    <string name="cast_to_speakers">Przesyłanie na głośniki</string>
+    <string name="cast_to_speakers_summary">Dotyczy przesyłania samej aplikacji, które wymaga GmsCore. Przesyłanie bez reklam też działa z głośnikami.</string>
+    <string name="section_casting">Przesyłanie</string>
     <string name="network_proxy">Proxy</string>
     <string name="network_proxy_summary">Serwer proxy HTTP bez hasła, na przykład 192.168.1.10:8080. Puste pole oznacza brak.</string>
     <string name="network_proxy_invalid">Serwer proxy wymaga adresu i portu, na przykład 192.168.1.10:8080</string>

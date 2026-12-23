@@ -96,6 +96,8 @@
     <string name="loop_part_description">Repete a parte da música que você escolher, pelo menu da música que está tocando.</string>
     <string name="exit_fullscreen_at_end">Sair da tela cheia quando um vídeo termina</string>
     <string name="exit_fullscreen_at_end_description">Sai da tela cheia quando um videoclipe termina, como o botão de sair.</string>
+    <string name="cast_to_speakers">Transmitir para alto-falantes</string>
+    <string name="cast_to_speakers_description">Conecta a alto-falantes e outros dispositivos sem tela, sem o Premium.</string>
     <string name="network_proxy">Proxy</string>
     <string name="network_proxy_description">Envia o tráfego do app por um proxy HTTP escolhido por você.</string>
     <string name="kids_miniplayer">Reproduzir vídeos infantis no miniplayer</string>

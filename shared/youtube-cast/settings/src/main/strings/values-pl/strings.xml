@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="cast_without_ads">Przesyłanie bez reklam</string>
+    <string name="cast_without_ads_summary">Odtwarzanie przechodzi przez telefon, który musi pozostać w tej samej sieci Wi-Fi.</string>
+    <string name="cast_to">Przesyłaj na</string>
+    <string name="cast_searching">Szukanie urządzeń</string>
+    <string name="cast_nothing_found">Nie znaleziono urządzeń</string>
+    <string name="cast_nothing_found_summary">Połącz telefon z tą samą siecią Wi-Fi co telewizor lub głośnik.</string>
+    <string name="cast_allow">Zezwól na dostęp do sieci</string>
+    <string name="cast_allow_summary">Telefon potrzebuje go, aby znaleźć telewizor lub głośnik.</string>
+    <string name="cast_app_casting">Przesyłanie aplikacji</string>
+    <string name="cast_app_casting_summary">Wyświetla reklamy</string>
+    <string name="cast_casting">Przesyłanie</string>
+    <string name="cast_empty">Połączono. Włącz coś, aby zacząć.</string>
+    <string name="cast_loading">Wczytywanie</string>
+    <string name="cast_playing">Odtwarzanie</string>
+    <string name="cast_paused">Wstrzymano</string>
+    <string name="cast_on_phone">To jest odtwarzane na telefonie</string>
+    <string name="cast_volume">Głośność</string>
+    <string name="cast_stop">Zakończ przesyłanie</string>
+    <string name="cast_not_possible">Tego nie można przesłać bez reklam, więc jest odtwarzane na telefonie.</string>
+    <string name="cast_lost">Utracono połączenie z urządzeniem <xliff:g id="device">%1$s</xliff:g></string>
+</resources>

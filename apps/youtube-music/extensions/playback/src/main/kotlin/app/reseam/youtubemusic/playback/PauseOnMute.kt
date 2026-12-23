@@ -12,6 +12,7 @@ import android.content.IntentFilter
 import android.media.AudioManager
 import app.reseam.bundle.Logger
 import app.reseam.runtime.Export
+import app.reseam.youtube.audio.AudioTracks
 import app.reseam.youtube.core.YouTubeContext
 import app.reseam.youtube.core.debug
 
@@ -33,6 +34,8 @@ fun watch(listener: AudioManager.OnAudioFocusChangeListener) {
 
 private class VolumeReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
+        // The sound comes from another device.
+        if (AudioTracks.silent) return
         val audio = context.getSystemService(AudioManager::class.java)
         val nowMuted =
             audio.isStreamMute(AudioManager.STREAM_MUSIC) || audio.getStreamVolume(AudioManager.STREAM_MUSIC) == 0

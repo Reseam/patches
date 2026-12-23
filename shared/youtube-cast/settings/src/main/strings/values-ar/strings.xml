@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="cast_without_ads">البث بدون إعلانات</string>
+    <string name="cast_without_ads_summary">يتم التشغيل عبر هاتفك، الذي يجب أن يبقى على شبكة Wi-Fi نفسها.</string>
+    <string name="cast_to">البث إلى</string>
+    <string name="cast_searching">جارٍ البحث عن أجهزة</string>
+    <string name="cast_nothing_found">لم يُعثر على أجهزة</string>
+    <string name="cast_nothing_found_summary">صِل هاتفك بشبكة Wi-Fi نفسها المتصل بها التلفزيون أو مكبر الصوت.</string>
+    <string name="cast_allow">السماح بالوصول إلى شبكتك</string>
+    <string name="cast_allow_summary">يحتاج هاتفك إليه للعثور على التلفزيون أو مكبر الصوت.</string>
+    <string name="cast_app_casting">البث الخاص بالتطبيق</string>
+    <string name="cast_app_casting_summary">يعرض إعلانات</string>
+    <string name="cast_casting">البث</string>
+    <string name="cast_empty">تم الاتصال. شغّل شيئًا للبدء.</string>
+    <string name="cast_loading">جارٍ التحميل</string>
+    <string name="cast_playing">قيد التشغيل</string>
+    <string name="cast_paused">متوقف مؤقتًا</string>
+    <string name="cast_on_phone">يُشغَّل هذا على هاتفك</string>
+    <string name="cast_volume">مستوى الصوت</string>
+    <string name="cast_stop">إيقاف البث</string>
+    <string name="cast_not_possible">لا يمكن بث هذا بدون إعلانات، لذلك يُشغَّل على هاتفك.</string>
+    <string name="cast_lost">انقطع الاتصال بـ <xliff:g id="device">%1$s</xliff:g></string>
+</resources>

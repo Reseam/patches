@@ -8,6 +8,7 @@ dependencies {
     compileOnly(project(":shared:fonts:patch"))
     compileOnly(project(":shared:gmscore:patch"))
     compileOnly(project(":shared:save-to-device:patch"))
+    compileOnly(project(":shared:youtube-cast:patch"))
     compileOnly(project(":shared:youtube-common:patch"))
     compileOnly(project(":shared:youtube-save-to-device:patch"))
     compileOnly(project(":shared:youtube-spoof:patch"))

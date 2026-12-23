@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="cast_without_ads">広告なしでキャスト</string>
+    <string name="cast_without_ads_summary">スマートフォンを経由して再生します。同じ Wi-Fi に接続したままにしてください。</string>
+    <string name="cast_to">キャスト先</string>
+    <string name="cast_searching">デバイスを探しています</string>
+    <string name="cast_nothing_found">デバイスが見つかりません</string>
+    <string name="cast_nothing_found_summary">スマートフォンをテレビやスピーカーと同じ Wi-Fi に接続してください。</string>
+    <string name="cast_allow">ネットワークへのアクセスを許可</string>
+    <string name="cast_allow_summary">テレビやスピーカーを見つけるために必要です。</string>
+    <string name="cast_app_casting">アプリ本来のキャスト</string>
+    <string name="cast_app_casting_summary">広告が表示されます</string>
+    <string name="cast_casting">キャスト</string>
+    <string name="cast_empty">接続しました。何か再生すると始まります。</string>
+    <string name="cast_loading">読み込み中</string>
+    <string name="cast_playing">再生中</string>
+    <string name="cast_paused">一時停止中</string>
+    <string name="cast_on_phone">これはスマートフォンで再生しています</string>
+    <string name="cast_volume">音量</string>
+    <string name="cast_stop">キャストを停止</string>
+    <string name="cast_not_possible">広告なしでキャストできないため、スマートフォンで再生します。</string>
+    <string name="cast_lost"><xliff:g id="device">%1$s</xliff:g> との接続が切れました</string>
+</resources>

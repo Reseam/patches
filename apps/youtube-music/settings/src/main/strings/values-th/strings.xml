@@ -187,6 +187,9 @@
     <string name="loop_part_stop">หยุดวนซ้ำ</string>
     <string name="loop_part_invalid">เลือกจุดจบหลังจุดเริ่มต้นอย่างน้อยหนึ่งวินาที</string>
     <string name="exit_fullscreen_at_end">ออกจากโหมดเต็มหน้าจอเมื่อวิดีโอจบ</string>
+    <string name="cast_to_speakers">แคสต์ไปยังลำโพง</string>
+    <string name="cast_to_speakers_summary">สำหรับการแคสต์ของแอปเองซึ่งต้องใช้ GmsCore การแคสต์แบบไม่มีโฆษณาก็ใช้กับลำโพงได้เช่นกัน</string>
+    <string name="section_casting">การแคสต์</string>
     <string name="network_proxy">พร็อกซี</string>
     <string name="network_proxy_summary">พร็อกซี HTTP ที่ไม่มีรหัสผ่าน เช่น 192.168.1.10:8080 เว้นว่างไว้หากไม่ใช้</string>
     <string name="network_proxy_invalid">พร็อกซีต้องมีที่อยู่และพอร์ต เช่น 192.168.1.10:8080</string>

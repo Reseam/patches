@@ -96,6 +96,8 @@
     <string name="loop_part_description">Repeats the part of a song you choose, from the menu of the song that plays.</string>
     <string name="exit_fullscreen_at_end">Exit fullscreen when a video ends</string>
     <string name="exit_fullscreen_at_end_description">Leaves fullscreen when a music video ends, as the exit button does.</string>
+    <string name="cast_to_speakers">Cast to speakers</string>
+    <string name="cast_to_speakers_description">Connects to speakers and other devices without a screen, without Premium.</string>
     <string name="network_proxy">Proxy</string>
     <string name="network_proxy_description">Sends the app\'s traffic through an HTTP proxy you choose.</string>
     <string name="kids_miniplayer">Play kids videos in the miniplayer</string>

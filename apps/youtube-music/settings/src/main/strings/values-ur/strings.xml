@@ -187,6 +187,9 @@
     <string name="loop_part_stop">دہرانا بند کریں</string>
     <string name="loop_part_invalid">اختتام آغاز سے کم از کم ایک سیکنڈ بعد چنیں۔</string>
     <string name="exit_fullscreen_at_end">ویڈیو ختم ہونے پر فل اسکرین سے نکلیں</string>
+    <string name="cast_to_speakers">اسپیکرز پر کاسٹ کریں</string>
+    <string name="cast_to_speakers_summary">ایپ کی اپنی کاسٹنگ کے لیے، جسے GmsCore درکار ہے۔ “اشتہارات کے بغیر کاسٹ کریں” بھی اسپیکرز پر کام کرتا ہے۔</string>
+    <string name="section_casting">کاسٹنگ</string>
     <string name="network_proxy">پراکسی</string>
     <string name="network_proxy_summary">بغیر پاس ورڈ کی HTTP پراکسی، جیسے 192.168.1.10:8080۔ خالی کا مطلب ہے کوئی نہیں۔</string>
     <string name="network_proxy_invalid">پراکسی کو پتا اور پورٹ درکار ہے، جیسے 192.168.1.10:8080</string>

@@ -187,6 +187,9 @@
     <string name="loop_part_stop">Wiederholung beenden</string>
     <string name="loop_part_invalid">Wähle ein Ende, das mindestens eine Sekunde nach dem Anfang liegt.</string>
     <string name="exit_fullscreen_at_end">Vollbild am Ende eines Videos verlassen</string>
+    <string name="cast_to_speakers">Auf Lautsprecher streamen</string>
+    <string name="cast_to_speakers_summary">Für das Streamen der App selbst, das GmsCore benötigt. „Ohne Werbung streamen“ erreicht auch Lautsprecher.</string>
+    <string name="section_casting">Streamen</string>
     <string name="network_proxy">Proxy</string>
     <string name="network_proxy_summary">Ein HTTP-Proxy ohne Passwort, z. B. 192.168.1.10:8080. Leer bedeutet keiner.</string>
     <string name="network_proxy_invalid">Der Proxy braucht eine Adresse und einen Port, z. B. 192.168.1.10:8080</string>

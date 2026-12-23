@@ -96,6 +96,8 @@
     <string name="loop_part_description">เล่นซ้ำส่วนของเพลงที่คุณเลือก จากเมนูของเพลงที่กำลังเล่น</string>
     <string name="exit_fullscreen_at_end">ออกจากโหมดเต็มหน้าจอเมื่อวิดีโอจบ</string>
     <string name="exit_fullscreen_at_end_description">ออกจากโหมดเต็มหน้าจอเมื่อมิวสิกวิดีโอจบ เหมือนปุ่มออก</string>
+    <string name="cast_to_speakers">แคสต์ไปยังลำโพง</string>
+    <string name="cast_to_speakers_description">เชื่อมต่อกับลำโพงและอุปกรณ์อื่นที่ไม่มีหน้าจอได้โดยไม่ต้องมี Premium</string>
     <string name="network_proxy">พร็อกซี</string>
     <string name="network_proxy_description">ส่งข้อมูลของแอปผ่านพร็อกซี HTTP ที่คุณเลือก</string>
     <string name="kids_miniplayer">เล่นวิดีโอสำหรับเด็กในมินิเพลเยอร์</string>

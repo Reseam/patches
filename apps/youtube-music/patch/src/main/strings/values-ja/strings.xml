@@ -96,6 +96,8 @@
     <string name="loop_part_description">選んだ部分を繰り返します。再生中の曲のメニューから使えます。</string>
     <string name="exit_fullscreen_at_end">動画の終了時に全画面を終了</string>
     <string name="exit_fullscreen_at_end_description">ミュージックビデオが終わると、終了ボタンと同じように全画面表示を終了します。</string>
+    <string name="cast_to_speakers">スピーカーにキャスト</string>
+    <string name="cast_to_speakers_description">Premium なしでスピーカーなど画面のないデバイスに接続します。</string>
     <string name="network_proxy">プロキシ</string>
     <string name="network_proxy_description">選んだ HTTP プロキシを通してアプリの通信を送ります。</string>
     <string name="kids_miniplayer">子ども向け動画をミニプレーヤーで再生</string>

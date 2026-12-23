@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cast_without_ads">Cast tanpa iklan</string>
+    <string name="cast_without_ads_description">Melakukan cast ke TV atau speaker Anda tanpa iklan, juga tanpa GmsCore.</string>
+</resources>

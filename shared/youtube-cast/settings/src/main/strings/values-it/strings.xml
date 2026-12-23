@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="cast_without_ads">Trasmetti senza annunci</string>
+    <string name="cast_without_ads_summary">La riproduzione passa dal telefono, che deve restare sulla stessa rete Wi-Fi.</string>
+    <string name="cast_to">Trasmetti a</string>
+    <string name="cast_searching">Ricerca dei dispositivi</string>
+    <string name="cast_nothing_found">Nessun dispositivo trovato</string>
+    <string name="cast_nothing_found_summary">Collega il telefono alla stessa rete Wi-Fi della TV o dell’altoparlante.</string>
+    <string name="cast_allow">Consenti l’accesso alla tua rete</string>
+    <string name="cast_allow_summary">Il telefono ne ha bisogno per trovare la TV o l’altoparlante.</string>
+    <string name="cast_app_casting">Trasmissione dell’app</string>
+    <string name="cast_app_casting_summary">Mostra annunci</string>
+    <string name="cast_casting">Trasmissione</string>
+    <string name="cast_empty">Connesso. Riproduci qualcosa per iniziare.</string>
+    <string name="cast_loading">Caricamento</string>
+    <string name="cast_playing">In riproduzione</string>
+    <string name="cast_paused">In pausa</string>
+    <string name="cast_on_phone">Questo viene riprodotto sul telefono</string>
+    <string name="cast_volume">Volume</string>
+    <string name="cast_stop">Interrompi la trasmissione</string>
+    <string name="cast_not_possible">Non si può trasmettere senza annunci, quindi viene riprodotto sul telefono.</string>
+    <string name="cast_lost">Connessione a <xliff:g id="device">%1$s</xliff:g> persa</string>
+</resources>

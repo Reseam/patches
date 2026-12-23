@@ -187,6 +187,9 @@
     <string name="loop_part_stop">停止循環</string>
     <string name="loop_part_invalid">結束時間至少要比開始時間晚一秒。</string>
     <string name="exit_fullscreen_at_end">影片結束時結束全螢幕</string>
+    <string name="cast_to_speakers">投放到喇叭</string>
+    <string name="cast_to_speakers_summary">用於應用程式內建的投放功能，需要 GmsCore。「無廣告投放」也支援喇叭。</string>
+    <string name="section_casting">投放</string>
     <string name="network_proxy">代理</string>
     <string name="network_proxy_summary">不含密碼的 HTTP Proxy，例如 192.168.1.10:8080。留空表示不使用。</string>
     <string name="network_proxy_invalid">Proxy 需要位址和連接埠，例如 192.168.1.10:8080</string>

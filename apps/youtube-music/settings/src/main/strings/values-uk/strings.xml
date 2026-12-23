@@ -187,6 +187,9 @@
     <string name="loop_part_stop">Зупинити повтор</string>
     <string name="loop_part_invalid">Кінець має бути щонайменше на секунду пізніше за початок.</string>
     <string name="exit_fullscreen_at_end">Виходити з повноекранного режиму наприкінці відео</string>
+    <string name="cast_to_speakers">Трансляція на колонки</string>
+    <string name="cast_to_speakers_summary">Для власної трансляції застосунку, якій потрібен GmsCore. «Трансляція без реклами» теж працює з колонками.</string>
+    <string name="section_casting">Трансляція</string>
     <string name="network_proxy">Проксі</string>
     <string name="network_proxy_summary">HTTP-проксі без пароля, наприклад 192.168.1.10:8080. Порожнє поле: без проксі.</string>
     <string name="network_proxy_invalid">Для проксі потрібні адреса й порт, наприклад 192.168.1.10:8080</string>
