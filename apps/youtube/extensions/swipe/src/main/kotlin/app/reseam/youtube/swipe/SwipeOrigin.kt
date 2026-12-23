@@ -10,6 +10,7 @@ import app.reseam.bundle.identifier
 import app.reseam.youtube.controls.PlayerControls
 import app.reseam.youtube.core.debug
 import app.reseam.youtube.player.EngagementPanel
+import app.reseam.youtube.player.LockMode
 import app.reseam.youtube.player.PlayerType
 import app.reseam.youtube.settings.PlayerControlsSettings
 import app.reseam.youtube.video.VideoInformation
@@ -29,6 +30,7 @@ internal fun captureSwipeOrigin(owner: SwipeState, event: MotionEvent, density: 
     val eligible =
         event.pointerCount == 1 &&
             !EngagementPanel.isShowing &&
+            !LockMode.isLocked &&
             (PlayerControlsSettings.swipePressToEngage.value || !PlayerControls.isVisible)
     Logger.debug { "Swipe gesture: $type, eligible=$eligible, controls=${PlayerControls.isVisible}" }
     if (!eligible) return null

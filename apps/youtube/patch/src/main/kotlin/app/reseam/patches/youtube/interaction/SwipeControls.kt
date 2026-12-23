@@ -10,6 +10,7 @@ import app.reseam.patches.youtube.core.*
 import app.reseam.patches.youtube.internal.engagementPanelHook
 import app.reseam.patches.youtube.internal.hookMainActivityKey
 import app.reseam.patches.youtube.internal.hookMainActivityTouch
+import app.reseam.patches.youtube.internal.lockModeHook
 import app.reseam.patches.youtube.internal.mainActivityInputHook
 import app.reseam.patches.youtube.internal.playerControls
 import app.reseam.patches.youtube.internal.playerTypeHook
@@ -21,7 +22,7 @@ import app.reseam.youtube.swipe.bindings.SwipeControls
 val swipeControls = patch(YouTubePatchStrings.swipeControls) {
     description(YouTubePatchStrings.swipeControlsDescription)
     compatibleWith(YOUTUBE)
-    dependsOn(playerTypeHook, playerControls, engagementPanelHook, videoInformationHook, mainActivityInputHook)
+    dependsOn(playerTypeHook, playerControls, engagementPanelHook, lockModeHook, videoInformationHook, mainActivityInputHook)
     settings(youTubeSettings, section(YouTubeSettingsPages.Controls, YouTubeStrings.sectionSwipeControls,
         PlayerControlsSettings.swipeBrightness, PlayerControlsSettings.swipeVolume,
         PlayerControlsSettings.swipeSwapSides,
