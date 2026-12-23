@@ -624,6 +624,8 @@
     <string name="disable_pinch_to_zoom">Disable pinch to zoom</string>
     <string name="play_playlists_in_reverse">Play playlists in reverse</string>
     <string name="play_playlists_in_reverse_summary">Autoplay goes from the last video of a playlist to the first.</string>
+    <string name="skip_members_only_videos">Skip members-only videos in playlists</string>
+    <string name="skip_members_only_videos_summary">Also skips paid videos and others you can\'t play.</string>
     <string name="play_playlists_in_reverse_button">Play in reverse button</string>
     <string name="play_playlists_in_reverse_button_summary">Switches the playlist\'s direction in the player.</string>
     <string name="disable_inactivity_pause">Disable inactivity pause</string>

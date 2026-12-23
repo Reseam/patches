@@ -17,6 +17,7 @@ object PlayerSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val disableInactivityPause by toggle(default = false)
     val playPlaylistsInReverse by toggle(default = false)
     val playPlaylistsInReverseButton by toggle(default = false)
+    val skipMembersOnlyVideos by toggle(default = false)
     val disableFullscreenAmbientMode by toggle(default = true)
     val hideChannelBar by toggle(default = false)
     val hideChannelWatermark by toggle(default = true)
