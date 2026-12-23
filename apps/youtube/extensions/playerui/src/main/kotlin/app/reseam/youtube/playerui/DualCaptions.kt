@@ -19,8 +19,8 @@ import java.util.concurrent.TimeUnit
 import org.chromium.net.UrlResponseInfo
 import org.xmlpull.v1.XmlPullParser
 
-private const val TIMEDTEXT = "/api/timedtext"
-private const val WAIT_SECONDS = 5L
+internal const val TIMEDTEXT = "/api/timedtext"
+internal const val WAIT_SECONDS = 5L
 private const val TRACKED_REQUESTS = 8
 
 private val downloads = Executors.newCachedThreadPool { Thread(it, "Reseam-DualCaptions").apply { isDaemon = true } }
@@ -29,7 +29,7 @@ private val downloads = Executors.newCachedThreadPool { Thread(it, "Reseam-DualC
 private val secondCues = tracked<CompletableFuture<List<Cue>?>>()
 private val translations = tracked<CompletableFuture<List<Cue>?>>()
 
-private fun <T> tracked() =
+internal fun <T> tracked() =
     object : LinkedHashMap<String, T>() {
         override fun removeEldestEntry(eldest: MutableMap.MutableEntry<String, T>) = size > TRACKED_REQUESTS
     }

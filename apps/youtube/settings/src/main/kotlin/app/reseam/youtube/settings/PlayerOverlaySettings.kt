@@ -29,6 +29,7 @@ object PlayerOverlaySettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val disableAutoChapters by toggle(default = false)
     val captionLanguage by choice(default = CAPTION_LANGUAGE_OFF, choices = captionLanguageChoices)
     val secondCaptionLanguage by choice(default = CAPTION_LANGUAGE_OFF, choices = captionLanguageChoices)
+    val wordCaptions by toggle(default = false)
     val disableLikeSubscribeGlow by toggle(default = false)
     val hideLikeDislikeButton by toggle(default = false)
     val hideDownloadButton by toggle(default = false)

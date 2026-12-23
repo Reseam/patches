@@ -20,6 +20,10 @@ private const val TIMEOUT_MILLISECONDS = 5_000
 // and old ones keep working for years.
 private const val CLIENT = """{"client":{"clientName":"WEB","clientVersion":"2.20250101.00.00"}}"""
 
+// The server times auto-generated captions by the line for later app versions, and by the word for this one.
+private const val WORD_CAPTIONS_CLIENT = """{"client":{"clientName":"ANDROID","clientVersion":"20.26.46","androidSdkVersion":34}}"""
+private const val CAPTION_TRACKS = "captions.playerCaptionsTracklistRenderer.captionTracks"
+
 private const val PLAYLIST_ITEMS =
     "contents.twoColumnBrowseResultsRenderer.tabs.tabRenderer.content.sectionListRenderer.contents.itemSectionRenderer.contents"
 private val CONTENT_ID = Regex(""""contentId":"([^"]+)"""")
@@ -47,6 +51,17 @@ object InnerTube {
             ?.optJSONObject("playerMicroformatRenderer")
             ?.optString("publishDate")
             ?.ifEmpty { null }
+
+    /** Where to download the video's auto-generated captions with the time of each word. Blocks until it arrives. */
+    fun wordCaptionsUrl(videoId: String, language: String): String? = readOrNull {
+        request("player", CAPTION_TRACKS, JSONObject().put("videoId", videoId), WORD_CAPTIONS_CLIENT)
+            .optJSONObject("captions")
+            ?.optJSONObject("playerCaptionsTracklistRenderer")
+            ?.optJSONArray("captionTracks")
+            ?.let { tracks -> (0 until tracks.length()).map(tracks::getJSONObject) }
+            ?.find { it.optString("kind") == "asr" && it.getString("languageCode") == language }
+            ?.getString("baseUrl")
+    }
 
     /** The channel's handle with its @. */
     fun channelHandle(channelId: String, result: (String?) -> Unit) =
@@ -87,13 +102,13 @@ object InnerTube {
             null
         }
 
-    private fun request(endpoint: String, fields: String, body: JSONObject): JSONObject =
+    private fun request(endpoint: String, fields: String, body: JSONObject, client: String = CLIENT): JSONObject =
         openHttp("$API/$endpoint?prettyPrint=false&fields=$fields") {
             requestMethod = "POST"
             connectTimeout = TIMEOUT_MILLISECONDS
             readTimeout = TIMEOUT_MILLISECONDS
             setRequestProperty("Content-Type", "application/json")
-            send(body.put("context", JSONObject(CLIENT)).toString().toByteArray())
+            send(body.put("context", JSONObject(client)).toString().toByteArray())
             if (responseCode != HttpURLConnection.HTTP_OK) throw IOException("HTTP $responseCode")
             JSONObject(inputStream.bufferedReader().use { it.readText() })
         }
