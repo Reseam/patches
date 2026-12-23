@@ -12,6 +12,7 @@ import android.os.SystemClock
 import android.text.SpannableStringBuilder
 import android.view.View
 import android.view.ViewGroup
+import android.widget.TextView
 import app.reseam.bundle.Logger
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.debug
@@ -47,6 +48,11 @@ fun compareToTapAndHoldSpeed(original: Int): Int =
 
 @Export fun tapAndHoldLabel(original: String): String =
     original.replace(speedInLabel, labelFormat.format(configuredTapAndHoldSpeed))
+
+@Export
+fun onShortsHoldHint(hint: TextView) {
+    hint.text = tapAndHoldLabel(hint.text.toString())
+}
 
 @Export
 fun onLithoTextLoaded(path: StringBuilder?, text: CharSequence?): CharSequence? {

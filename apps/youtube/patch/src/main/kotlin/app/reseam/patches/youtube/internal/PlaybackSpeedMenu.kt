@@ -64,6 +64,11 @@ val setPlaybackSpeedMethod = legacySpeedSelectionPoint
     .next { invokeVirtual { params(Type.Float); returns(Type.Void) } }
     .callee("setPlaybackSpeedMethod")
 
+/** Reads the speed of whichever player is active, on the same object. */
+internal val getPlaybackSpeedMethod = legacySpeedSelectionPoint
+    .next { invokeVirtual { params(); returns(Type.Float) } }
+    .callee("getPlaybackSpeedMethod")
+
 private val speedChangedMethod = method("speedChangedMethod") {
     calls(setPlaybackSpeedMethod)
     paramCount(1)

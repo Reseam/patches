@@ -4,6 +4,7 @@
 
 package app.reseam.patches.youtube.video.speed
 
+import app.reseam.patch.PatchRuntime
 import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.before
@@ -170,14 +171,8 @@ val customPlaybackSpeed = patch(YouTubePatchStrings.customPlaybackSpeed) {
         val tapAndHoldLabel = requireNotNull(resources.id("string", "speedmaster_edu_text")) {
             "string/speedmaster_edu_text is missing"
         }.toLong()
-        methods("tap and hold speed labels") { literals(tapAndHoldLabel) }.points("tap and hold speed label") {
-            invokeVirtual { name("getString"); params(Type.Int); returns(Type.String) }
-            argument(1) { literal(tapAndHoldLabel) }
-        }.forEach {
-            next { resultOf(Type.String) }.captureAs("label").after {
-                capture("label").assign(CustomPlaybackSpeed.tapAndHoldLabel(capture("label")))
-            }
-        }
+        replaceTapAndHoldLabel(tapAndHoldLabel)
+        speedUpShorts()
 
         lithoRecyclerViewBinder.before {
             CustomPlaybackSpeed.onFlyoutMenuCreate(param(1))
@@ -185,3 +180,31 @@ val customPlaybackSpeed = patch(YouTubePatchStrings.customPlaybackSpeed) {
         registerLithoFilter(PlaybackSpeedMenuFilter)
     }
 }
+
+private fun replaceTapAndHoldLabel(label: Long) {
+    methods("tap and hold speed labels") { literals(label) }.points("tap and hold speed label") {
+        invokeVirtual { name("getString"); params(Type.Int); returns(Type.String) }
+        argument(1) { literal(label) }
+    }.forEach {
+        next { resultOf(Type.String) }.captureAs("label").after {
+            capture("label").assign(CustomPlaybackSpeed.tapAndHoldLabel(capture("label")))
+        }
+    }
+}
+
+// Holding a Short has its own speed and labels. Older releases only open the Short's menu.
+private fun PatchRuntime.speedUpShorts() {
+    val chip = resources.id("string", "reel_speedmaster_indicator_text")?.toLong() ?: return
+    val hint = resources.id("string", "shorts_speedmaster_edu_lock_text")?.toLong() ?: error("string/shorts_speedmaster_edu_lock_text is missing")
+    replaceTapAndHoldLabel(chip)
+    method("Shorts hold hint") { literals(hint) }.point("Shorts hold hint text") {
+        invokeVirtual { owner(TEXT_VIEW); name("setText"); params(Type.Int) }
+    }.captureArgumentAs("hint", 0, TEXT_VIEW).after { CustomPlaybackSpeed.onShortsHoldHint(capture("hint")) }
+    method("Shorts hold speed") { literals(SHORTS_HOLD_LOG_ID, 2.0f.toRawBits().toLong()) }.point("Shorts hold speed literal") {
+        opcode(Opcode.CONST_HIGH16)
+        literal(2.0f.toRawBits().toLong())
+    }.captureAs("holdSpeed", Type.Float).after { capture("holdSpeed").assign(CustomPlaybackSpeed.getTapAndHoldSpeed()) }
+}
+
+private const val TEXT_VIEW = "android.widget.TextView"
+private const val SHORTS_HOLD_LOG_ID = 307700L

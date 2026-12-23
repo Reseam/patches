@@ -431,6 +431,8 @@
     <string name="disable_resuming_shorts_on_startup_summary">Opens Home at launch instead of the last Short.</string>
     <string name="play_shorts_as_videos">Play Shorts as regular videos</string>
     <string name="play_shorts_as_videos_summary">The Shorts tab still uses the Shorts player.</string>
+    <string name="hold_to_speed_up_shorts">Hold to speed up Shorts</string>
+    <string name="hold_to_speed_up_shorts_summary">Holding anywhere plays the Short at the tap-and-hold speed. Its menu stays in the ⋮ button.</string>
     <string name="turn_off_shorts">Turn off Shorts</string>
     <string name="turn_off_shorts_summary">Hides Shorts in feeds, search and the navigation bar, and opens Shorts links in the regular player.</string>
     <string name="open_videos_fullscreen">Open videos fullscreen</string>

@@ -214,6 +214,8 @@
     <string name="disable_resuming_shorts_on_startup_description">Opens Home at startup instead of the last Short.</string>
     <string name="play_shorts_as_videos">Play Shorts as regular videos</string>
     <string name="play_shorts_as_videos_description">Opens Shorts in the regular player.</string>
+    <string name="hold_to_speed_up_shorts">Hold to speed up Shorts</string>
+    <string name="hold_to_speed_up_shorts_description">Plays a Short faster while you hold it.</string>
     <string name="shorts_autoplay">Shorts autoplay</string>
     <string name="shorts_autoplay_description">Plays the next Short when one ends.</string>
     <string name="disable_resuming_playback_on_return">Stay paused</string>
