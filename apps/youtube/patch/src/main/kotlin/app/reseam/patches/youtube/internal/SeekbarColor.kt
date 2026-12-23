@@ -4,6 +4,8 @@
 
 package app.reseam.patches.youtube.internal
 
+import app.reseam.patch.ExtMethod
+import app.reseam.patch.MethodTarget
 import app.reseam.patch.Type
 import app.reseam.patch.addMethod
 import app.reseam.patch.after
@@ -37,18 +39,21 @@ val seekbarColor = patch {
         registerLithoColorHook(SeekbarColor.getLithoColor)
         registerLithoGradientHook(SeekbarColor.getLithoLinearGradient)
 
-        val inlinePlayed = resources.id("color", "inline_time_bar_played_not_highlighted_color")
-            ?.toLong() ?: error("color/inline_time_bar_played_not_highlighted_color is missing")
-        val inlineDark = resources.id("color", "inline_time_bar_colorized_bar_played_color_dark")
-            ?.toLong() ?: error("color/inline_time_bar_colorized_bar_played_color_dark is missing")
-        val reelPlayed = resources.id("color", "reel_time_bar_played_color")
-            ?.toLong() ?: error("color/reel_time_bar_played_color is missing")
-        val liveRange = resources.id("color", "inline_time_bar_live_seekable_range")
-            ?.toLong() ?: error("color/inline_time_bar_live_seekable_range is missing")
-        val magenta = resources.id("color", "yt_youtube_magenta")
-            ?.toLong() ?: error("color/yt_youtube_magenta is missing")
+        fun color(name: String) = resources.id("color", name)?.toLong() ?: error("color/$name is missing")
 
-        fun hookResourceColor(method: app.reseam.patch.MethodTarget, resourceId: Long) {
+        val inlinePlayed = color("inline_time_bar_played_not_highlighted_color")
+        val inlineDark = color("inline_time_bar_colorized_bar_played_color_dark")
+        val inlineBuffered = listOf(
+            color("inline_time_bar_buffered_color"),
+            color("inline_time_bar_buffered_highlighted_color"),
+            color("inline_time_bar_colorized_bar_buffered_color_dark"),
+        )
+        val reelPlayed = color("reel_time_bar_played_color")
+        val reelUnplayed = color("reel_time_bar_empty_color")
+        val liveRange = color("inline_time_bar_live_seekable_range")
+        val magenta = color("yt_youtube_magenta")
+
+        fun hookResourceColor(method: MethodTarget, resourceId: Long, replacement: ExtMethod = SeekbarColor.getVideoPlayerSeekbarColor) {
             method.points("color $resourceId") {
                 invoke { name("getColor"); returns(Type.Int) }
                 where { methodRef?.parameterTypes?.let { it == listOf(Type.Int) || it == listOf(Type.Context, Type.Int) } == true }
@@ -56,7 +61,7 @@ val seekbarColor = patch {
             }.all.also { check(it.isNotEmpty()) { "No color lookup for $resourceId" } }.forEach { site ->
                 site.next { resultOf(Type.Int) }
                 .captureAs("color", Type.Int)
-                .after { capture("color").assign(SeekbarColor.getVideoPlayerSeekbarColor(capture("color"))) }
+                .after { capture("color").assign(call(replacement, capture("color"))) }
             }
         }
 
@@ -66,14 +71,27 @@ val seekbarColor = patch {
         }
         hookResourceColor(playerColor, inlinePlayed)
         hookResourceColor(playerColor, inlineDark)
+        inlineBuffered.forEach { hookResourceColor(playerColor, it, SeekbarColor.getVideoPlayerUnplayedColor) }
 
-        hookResourceColor(
-            method("shortsSeekbarColor") {
-                flags(AccessFlags.PUBLIC or AccessFlags.CONSTRUCTOR)
-                literals(reelPlayed)
-            },
-            reelPlayed,
-        )
+        // The video's time bar and the colorized one.
+        val unplayed = longArrayOf(0x33FFFFFFL, -0x668E8E8FL)
+        val timeBarColors = method("timeBarColors") {
+            flags(AccessFlags.PUBLIC or AccessFlags.CONSTRUCTOR)
+            params()
+            literals(*unplayed)
+        }
+        unplayed.forEach { color ->
+            timeBarColors.point("unplayed color") { literal(color) }
+                .captureAs("color", Type.Int)
+                .after { capture("color").assign(SeekbarColor.getVideoPlayerUnplayedColor(capture("color"))) }
+        }
+
+        val shortsColor = method("shortsSeekbarColor") {
+            flags(AccessFlags.PUBLIC or AccessFlags.CONSTRUCTOR)
+            literals(reelPlayed)
+        }
+        hookResourceColor(shortsColor, reelPlayed)
+        hookResourceColor(shortsColor, reelUnplayed, SeekbarColor.getVideoPlayerUnplayedColor)
 
         val clickedColor = method("seekbarClickedColor") {
             strings("AD_LARGE_CONTROLS")

@@ -555,6 +555,8 @@
     <string name="seekbar_custom_color_primary_summary">Color of the played part.</string>
     <string name="seekbar_custom_color_accent">Seekbar accent color</string>
     <string name="seekbar_custom_color_accent_summary">Color of the seekbar gradient.</string>
+    <string name="seekbar_custom_color_unplayed">Unplayed seekbar color</string>
+    <string name="seekbar_custom_color_unplayed_summary">Color of the part you haven\'t watched yet.</string>
     <string name="hide_seekbar">Hide seekbar</string>
     <string name="hide_seekbar_thumbnail">Hide thumbnail progress bars</string>
     <string name="hide_seekbar_thumbnail_summary">Hides the progress bars on video thumbnails.</string>

@@ -74,6 +74,7 @@ object PlayerControlsSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val seekbarCustomColor by toggle(default = false)
     val seekbarCustomColorPrimary by color(default = 0xFFFF0033, opacity = true)
     val seekbarCustomColorAccent by color(default = 0xFFFF2791, opacity = true)
+    val seekbarCustomColorUnplayed by color(default = 0x33FFFFFF, opacity = true)
     val hideSeekbar by toggle(default = false)
     val hideSeekbarThumbnail by toggle(default = false)
     val slideToSeek by toggle(default = false)

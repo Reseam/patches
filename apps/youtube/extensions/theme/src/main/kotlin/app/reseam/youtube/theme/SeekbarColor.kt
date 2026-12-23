@@ -14,10 +14,10 @@ import app.reseam.youtube.settings.PlayerControlsSettings
 import com.airbnb.lottie.LottieAnimationView
 
 private val originalColor = 0xFFFF0000.toInt()
+private const val UNPLAYED_COLOR = 0x33FFFFFF
 private val feedColors = intArrayOf(0xFFFF0033.toInt(), 0xFFFF2791.toInt())
 private val feedPositions = floatArrayOf(0.8f, 1.0f)
 private val hiddenGradient = intArrayOf(0, 0)
-private val originalBrightness = hsv(originalColor)[2]
 private val customEnabled = PlayerControlsSettings.seekbarCustomColor.value
 private val hideThumbnail = PlayerControlsSettings.hideSeekbarThumbnail.value
 private val customGradient =
@@ -28,7 +28,6 @@ private val customGradient =
         )
     else intArrayOf(originalColor, 0xFFFF2791.toInt())
 private val customColor = customGradient[0]
-private val customHsv = hsv(customColor)
 private val splashColors = SplashColors(customColor, customGradient)
 
 @Export
@@ -75,21 +74,22 @@ fun getVideoPlayerSeekbarClickedColor(color: Int): Int =
 
 @Export
 fun getVideoPlayerSeekbarColor(original: Int): Int =
-    if (customEnabled) transformedColor(original) else original
+    if (customEnabled) transformedColor(original, originalColor, customColor) else original
+
+@Export
+fun getVideoPlayerUnplayedColor(original: Int): Int =
+    if (customEnabled)
+        transformedColor(original, UNPLAYED_COLOR, PlayerControlsSettings.seekbarCustomColorUnplayed.value)
+    else original
 
 private fun hsv(color: Int): FloatArray = FloatArray(3).also { Color.colorToHSV(color, it) }
 
-private fun transformedColor(original: Int): Int = runCatching {
-    val alphaDifference = Color.alpha(original) - Color.alpha(originalColor)
-    val hsv =
-        hsv(original).apply {
-            val brightnessDifference = this[2] - originalBrightness
-            this[0] = customHsv[0]
-            this[1] = customHsv[1]
-            this[2] = (customHsv[2] + brightnessDifference).coerceIn(0f, 1f)
-        }
-    val alpha = (Color.alpha(customColor) + alphaDifference).coerceIn(0, 255)
-    Color.HSVToColor(alpha, hsv).also { replacement ->
+/** Moves [original] by the difference between [from] and [to], so shades of [from] become the same shades of [to]. */
+private fun transformedColor(original: Int, from: Int, to: Int): Int = runCatching {
+    val target = hsv(to)
+    val brightness = (target[2] + hsv(original)[2] - hsv(from)[2]).coerceIn(0f, 1f)
+    val alpha = (Color.alpha(to) + Color.alpha(original) - Color.alpha(from)).coerceIn(0, 255)
+    Color.HSVToColor(alpha, floatArrayOf(target[0], target[1], brightness)).also { replacement ->
         Logger.debug { "Seekbar color: ${original.hexColor()} -> ${replacement.hexColor()}" }
     }
 }

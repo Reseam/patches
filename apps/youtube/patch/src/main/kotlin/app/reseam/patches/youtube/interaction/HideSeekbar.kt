@@ -29,6 +29,7 @@ val hideSeekbar = patch {
             PlayerControlsSettings.seekbarCustomColor,
             PlayerControlsSettings.seekbarCustomColorPrimary,
             PlayerControlsSettings.seekbarCustomColorAccent,
+            PlayerControlsSettings.seekbarCustomColorUnplayed,
         ),
     )
 
