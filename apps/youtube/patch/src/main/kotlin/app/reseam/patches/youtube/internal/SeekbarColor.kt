@@ -128,6 +128,8 @@ val seekbarColor = patch {
             .previous { opcode(Opcode.MOVE_RESULT) }
             .captureAs("progress", Type.Boolean)
             .after { capture("progress").assign(SeekbarColor.showWatchHistoryProgressDrawable(capture("progress"))) }
+        // YouTube hides the bar of a video without progress.
+        watchHistory.before { whenTrue(SeekbarColor.hidesThumbnailProgress()) { param(0).assign(nullObject) } }
 
         val playerGradient = method("playerLinearGradient") {
             flags(AccessFlags.PUBLIC or AccessFlags.STATIC)

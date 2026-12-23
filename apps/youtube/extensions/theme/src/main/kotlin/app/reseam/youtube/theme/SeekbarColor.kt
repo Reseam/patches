@@ -15,7 +15,8 @@ import com.airbnb.lottie.LottieAnimationView
 
 private val originalColor = 0xFFFF0000.toInt()
 private const val UNPLAYED_COLOR = 0x33FFFFFF
-private val feedColors = intArrayOf(0xFFFF0033.toInt(), 0xFFFF2791.toInt())
+private val feedColor = 0xFFFF0033.toInt()
+private val feedColors = intArrayOf(feedColor, 0xFFFF2791.toInt())
 private val feedPositions = floatArrayOf(0.8f, 1.0f)
 private val hiddenGradient = intArrayOf(0, 0)
 private val customEnabled = PlayerControlsSettings.seekbarCustomColor.value
@@ -34,15 +35,19 @@ private val splashColors = SplashColors(customColor, customGradient)
 fun setSplashAnimationLottie(view: LottieAnimationView, resourceId: Int) =
     setSeekbarSplashAnimation(view, resourceId, splashColors.takeIf { customEnabled })
 
+@Export fun hidesThumbnailProgress(): Boolean = hideThumbnail
+
+/** Whether the bar is drawn with the gradient, whose colors can be changed, or with YouTube's red drawable. */
 @Export
-fun showWatchHistoryProgressDrawable(original: Boolean): Boolean = !hideThumbnail && original
+fun showWatchHistoryProgressDrawable(original: Boolean): Boolean = customEnabled || original
 
 @Export
 fun getLithoColor(color: Int): Int =
     when {
-        color != originalColor -> color
+        color != originalColor && color != feedColor -> color
         hideThumbnail -> 0
-        else -> customColor
+        customEnabled -> customColor
+        else -> color
     }
 
 @Export
