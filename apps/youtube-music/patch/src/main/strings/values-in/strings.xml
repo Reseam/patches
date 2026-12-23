@@ -86,6 +86,10 @@
     <string name="search_button_description">Mengembalikan tombol pencarian yang pindah ke bilah navigasi.</string>
     <string name="show_dislikes">Tampilkan jumlah tidak suka</string>
     <string name="show_dislikes_description">Menampilkan jumlah orang yang tidak menyukai lagu, dari Return YouTube Dislike.</string>
+    <string name="lyrics_from_lrc_lib">Lirik dari LRCLIB</string>
+    <string name="lyrics_from_lrc_lib_description">Menampilkan lirik dari LRCLIB untuk lagu yang tidak memiliki lirik di YouTube Music.</string>
+    <string name="translate_lyrics">Terjemahkan lirik</string>
+    <string name="translate_lyrics_description">Menampilkan terjemahan dan pelafalan di bawah setiap baris lirik.</string>
     <string name="crossfade">Crossfade</string>
     <string name="crossfade_description">Memadukan akhir sebuah lagu dengan awal lagu berikutnya.</string>
     <string name="loop_part">Ulangi bagian lagu</string>

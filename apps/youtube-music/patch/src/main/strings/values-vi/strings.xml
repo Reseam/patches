@@ -86,6 +86,10 @@
     <string name="search_button_description">Khôi phục nút tìm kiếm đã chuyển xuống thanh điều hướng.</string>
     <string name="show_dislikes">Hiển thị lượt không thích</string>
     <string name="show_dislikes_description">Hiển thị số người không thích một bài hát, theo Return YouTube Dislike.</string>
+    <string name="lyrics_from_lrc_lib">Lời bài hát từ LRCLIB</string>
+    <string name="lyrics_from_lrc_lib_description">Hiển thị lời từ LRCLIB cho những bài hát không có lời trên YouTube Music.</string>
+    <string name="translate_lyrics">Dịch lời bài hát</string>
+    <string name="translate_lyrics_description">Hiển thị bản dịch và cách phát âm bên dưới mỗi dòng lời.</string>
     <string name="crossfade">Chuyển bài mượt</string>
     <string name="crossfade_description">Hòa phần cuối của một bài hát vào phần đầu của bài tiếp theo.</string>
     <string name="loop_part">Lặp lại một đoạn của bài hát</string>

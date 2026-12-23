@@ -86,6 +86,10 @@
     <string name="search_button_description">Przywraca przycisk wyszukiwania przeniesiony na pasek nawigacyjny.</string>
     <string name="show_dislikes">Pokaż łapki w dół</string>
     <string name="show_dislikes_description">Pokazuje, ilu osobom utwór się nie podoba, według Return YouTube Dislike.</string>
+    <string name="lyrics_from_lrc_lib">Teksty z LRCLIB</string>
+    <string name="lyrics_from_lrc_lib_description">Pokazuje teksty z LRCLIB dla utworów, które nie mają ich w YouTube Music.</string>
+    <string name="translate_lyrics">Tłumacz teksty utworów</string>
+    <string name="translate_lyrics_description">Pokazuje tłumaczenie i wymowę pod każdym wersem tekstu.</string>
     <string name="crossfade">Przenikanie utworów</string>
     <string name="crossfade_description">Płynnie łączy koniec utworu z początkiem następnego.</string>
     <string name="loop_part">Zapętl część utworu</string>

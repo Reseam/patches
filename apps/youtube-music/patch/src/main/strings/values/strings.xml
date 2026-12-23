@@ -86,6 +86,10 @@
     <string name="search_button_description">Brings back the search button that moved to the navigation bar.</string>
     <string name="show_dislikes">Show dislikes</string>
     <string name="show_dislikes_description">Shows how many people disliked a song, from Return YouTube Dislike.</string>
+    <string name="lyrics_from_lrc_lib">Lyrics from LRCLIB</string>
+    <string name="lyrics_from_lrc_lib_description">Shows lyrics from LRCLIB for songs that have none on YouTube Music.</string>
+    <string name="translate_lyrics">Translate lyrics</string>
+    <string name="translate_lyrics_description">Shows a translation and the pronunciation below each line of lyrics.</string>
     <string name="crossfade">Crossfade</string>
     <string name="crossfade_description">Fades the end of a song into the start of the next one.</string>
     <string name="loop_part">Loop part of a song</string>

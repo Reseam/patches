@@ -86,6 +86,10 @@
     <string name="search_button_description">นำปุ่มค้นหาที่ย้ายไปอยู่แถบนำทางกลับมา</string>
     <string name="show_dislikes">แสดงจำนวนไม่ชอบ</string>
     <string name="show_dislikes_description">แสดงจำนวนคนที่ไม่ชอบเพลง จาก Return YouTube Dislike</string>
+    <string name="lyrics_from_lrc_lib">เนื้อเพลงจาก LRCLIB</string>
+    <string name="lyrics_from_lrc_lib_description">แสดงเนื้อเพลงจาก LRCLIB สำหรับเพลงที่ไม่มีเนื้อเพลงใน YouTube Music</string>
+    <string name="translate_lyrics">แปลเนื้อเพลง</string>
+    <string name="translate_lyrics_description">แสดงคำแปลและการออกเสียงใต้เนื้อเพลงแต่ละบรรทัด</string>
     <string name="crossfade">ครอสเฟด</string>
     <string name="crossfade_description">ค่อยๆ เชื่อมตอนจบของเพลงเข้ากับตอนต้นของเพลงถัดไป</string>
     <string name="loop_part">วนซ้ำบางส่วนของเพลง</string>

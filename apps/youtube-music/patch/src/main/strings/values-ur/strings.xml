@@ -86,6 +86,10 @@
     <string name="search_button_description">تلاش کا وہ بٹن واپس لاتا ہے جو نیویگیشن بار میں چلا گیا تھا۔</string>
     <string name="show_dislikes">ناپسندیدگیاں دکھائیں</string>
     <string name="show_dislikes_description">Return YouTube Dislike سے دکھاتا ہے کہ کتنے لوگوں نے گانا ناپسند کیا۔</string>
+    <string name="lyrics_from_lrc_lib">LRCLIB سے گانے کے بول</string>
+    <string name="lyrics_from_lrc_lib_description">ان گانوں کے لیے LRCLIB کے بول دکھاتا ہے جن کے بول YouTube Music پر نہیں ہیں۔</string>
+    <string name="translate_lyrics">گانے کے بول کا ترجمہ کریں</string>
+    <string name="translate_lyrics_description">بول کی ہر سطر کے نیچے ترجمہ اور تلفظ دکھاتا ہے۔</string>
     <string name="crossfade">کراس فیڈ</string>
     <string name="crossfade_description">ایک گانے کے اختتام کو اگلے گانے کے آغاز میں آہستہ سے ملا دیتا ہے۔</string>
     <string name="loop_part">گانے کا ایک حصہ دہرائیں</string>

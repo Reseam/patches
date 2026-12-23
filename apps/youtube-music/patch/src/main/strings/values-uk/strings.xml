@@ -86,6 +86,10 @@
     <string name="search_button_description">Повертає кнопку пошуку, яка переїхала на панель навігації.</string>
     <string name="show_dislikes">Показувати позначки «Не подобається»</string>
     <string name="show_dislikes_description">Показує, скільком людям не сподобалася пісня, за даними Return YouTube Dislike.</string>
+    <string name="lyrics_from_lrc_lib">Тексти з LRCLIB</string>
+    <string name="lyrics_from_lrc_lib_description">Показує тексти з LRCLIB для пісень, які не мають їх у YouTube Music.</string>
+    <string name="translate_lyrics">Перекладати тексти пісень</string>
+    <string name="translate_lyrics_description">Показує переклад і вимову під кожним рядком тексту.</string>
     <string name="crossfade">Плавний перехід</string>
     <string name="crossfade_description">Плавно переводить кінець пісні в початок наступної.</string>
     <string name="loop_part">Повторювати частину пісні</string>

@@ -86,6 +86,10 @@
     <string name="search_button_description">يعيد زر البحث الذي انتقل إلى شريط التنقل.</string>
     <string name="show_dislikes">إظهار عدد مرات عدم الإعجاب</string>
     <string name="show_dislikes_description">يعرض عدد من لم تعجبهم الأغنية، من Return YouTube Dislike.</string>
+    <string name="lyrics_from_lrc_lib">كلمات الأغاني من LRCLIB</string>
+    <string name="lyrics_from_lrc_lib_description">يعرض كلمات من LRCLIB للأغاني التي لا تتوفر كلماتها على YouTube Music.</string>
+    <string name="translate_lyrics">ترجمة كلمات الأغاني</string>
+    <string name="translate_lyrics_description">يعرض ترجمة وطريقة النطق أسفل كل سطر من الكلمات.</string>
     <string name="crossfade">التداخل التدريجي</string>
     <string name="crossfade_description">يمزج نهاية الأغنية ببداية الأغنية التالية.</string>
     <string name="loop_part">تكرار جزء من أغنية</string>

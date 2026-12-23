@@ -86,6 +86,10 @@
     <string name="search_button_description">नेविगेशन बार में चला गया खोज बटन वापस लाता है।</string>
     <string name="show_dislikes">नापसंद की संख्या दिखाएँ</string>
     <string name="show_dislikes_description">Return YouTube Dislike से दिखाता है कि कितने लोगों ने गाना नापसंद किया।</string>
+    <string name="lyrics_from_lrc_lib">LRCLIB से बोल</string>
+    <string name="lyrics_from_lrc_lib_description">जिन गानों के बोल YouTube Music पर नहीं हैं, उनके लिए LRCLIB के बोल दिखाता है।</string>
+    <string name="translate_lyrics">बोल का अनुवाद करें</string>
+    <string name="translate_lyrics_description">बोल की हर लाइन के नीचे अनुवाद और उच्चारण दिखाता है।</string>
     <string name="crossfade">क्रॉसफ़ेड</string>
     <string name="crossfade_description">एक गाने के अंत को अगले गाने की शुरुआत में धीरे-धीरे मिलाता है।</string>
     <string name="loop_part">गाने का एक हिस्सा दोहराएँ</string>

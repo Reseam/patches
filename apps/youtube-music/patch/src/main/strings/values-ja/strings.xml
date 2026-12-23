@@ -86,6 +86,10 @@
     <string name="search_button_description">ナビゲーションバーに移動した検索ボタンを元に戻します。</string>
     <string name="show_dislikes">低評価数を表示</string>
     <string name="show_dislikes_description">曲の低評価数を Return YouTube Dislike から取得して表示します。</string>
+    <string name="lyrics_from_lrc_lib">LRCLIB の歌詞</string>
+    <string name="lyrics_from_lrc_lib_description">YouTube Music に歌詞がない曲に LRCLIB の歌詞を表示します。</string>
+    <string name="translate_lyrics">歌詞を翻訳</string>
+    <string name="translate_lyrics_description">歌詞の各行の下に翻訳と読み方を表示します。</string>
     <string name="crossfade">クロスフェード</string>
     <string name="crossfade_description">曲の終わりを次の曲の始まりになめらかに重ねます。</string>
     <string name="loop_part">曲の一部をリピート</string>
