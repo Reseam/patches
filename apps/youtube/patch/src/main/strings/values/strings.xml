@@ -231,5 +231,5 @@
     <string name="playback_speed_dialog_button">Playback speed button</string>
     <string name="playback_speed_dialog_button_description">Adds a player button that opens the speed menu.</string>
     <string name="remember_playback_speed">Remember playback speed</string>
-    <string name="remember_playback_speed_description">Plays videos at your default speed and remembers the speed you pick.</string>
+    <string name="remember_playback_speed_description">Plays videos at your default speed, music videos at normal speed if you want, and remembers the speed you pick.</string>
 </resources>

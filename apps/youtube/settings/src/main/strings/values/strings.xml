@@ -648,6 +648,7 @@
     <string name="playback_speed_tap_and_hold_summary">The speed while you hold the player.</string>
     <string name="playback_speed_default">Default playback speed</string>
     <string name="playback_speed_default_summary">The speed new videos start at, or 0 to leave it.</string>
+    <string name="music_videos_at_normal_speed">Play music videos at normal speed</string>
     <string name="remember_playback_speed">Remember playback speed</string>
     <string name="remember_playback_speed_summary">Uses the last speed you picked for later videos.</string>
     <string name="playback_speed_dialog_button">Playback speed button</string>

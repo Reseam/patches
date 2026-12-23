@@ -82,6 +82,7 @@ object VideoSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
         text(default = "0.25 0.5 0.75 1.0 1.25 1.5 1.75 2.0 2.5 3.0 4.0 5.0 6.0 7.0 8.0")
     val playbackSpeedTapAndHold by text(default = "2.0")
     val playbackSpeedDefault by text(default = "0")
+    val musicVideosAtNormalSpeed by toggle(default = false)
     val rememberPlaybackSpeed by toggle(default = false)
     val removeBackgroundPlaybackRestrictions by toggle(default = true)
     val allowShortsBackgroundPlayback by toggle(default = false)
