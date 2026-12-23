@@ -15,6 +15,12 @@ import app.reseam.patches.youtube.YouTubePatchStrings
 import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.patches.youtube.core.YouTubeSettingsPages
 import app.reseam.patches.youtube.core.youTubeSettings
+import app.reseam.patches.youtube.internal.playerControls
+import app.reseam.patches.youtube.internal.playlistHook
+import app.reseam.patches.youtube.internal.registerPlayerControlIcon
+import app.reseam.patches.youtube.internal.registerPlayerControlInitializer
+import app.reseam.patches.youtube.internal.registerPlayerControlLayout
+import app.reseam.youtube.buttons.bindings.PlaylistButtons
 import app.reseam.youtube.settings.PlayerSettings
 import app.reseam.youtube.settings.YouTubeStrings
 
@@ -39,10 +45,19 @@ private const val UNAVAILABLE = 1
 val disableAutoplayInPlaylists = patch(YouTubePatchStrings.disableAutoplayInPlaylists) {
     description(YouTubePatchStrings.disableAutoplayInPlaylistsDescription)
     compatibleWith(YOUTUBE)
-    dependsOn(youTubeSettings)
-    settings(youTubeSettings, section(YouTubeSettingsPages.Player, YouTubeStrings.sectionPlayer, PlayerSettings.disableAutoplayInPlaylists))
+    dependsOn(youTubeSettings, playlistHook, playerControls)
+    settings(youTubeSettings, section(YouTubeSettingsPages.Player, YouTubeStrings.sectionPlayer, PlayerSettings.disableAutoplayInPlaylists, PlayerSettings.disableAutoplayInPlaylistsButton))
 
     execute {
+        resources.addId("reseam_playlist_autoplay_button")
+        registerPlayerControlIcon("reseam_playlist_autoplay_off", "/buttons/reseam_playlist_autoplay_off.xml",
+            "/buttons/bold/reseam_playlist_autoplay_off.xml")
+        registerPlayerControlIcon("reseam_playlist_autoplay_on", "/buttons/reseam_playlist_autoplay_on.xml",
+            "/buttons/bold/reseam_playlist_autoplay_on.xml")
+        registerPlayerControlLayout("/buttons/playlist_autoplay.xml", "/buttons/bold/playlist_autoplay.xml",
+            "reseam_playlist_autoplay_button", position = 10)
+        registerPlayerControlInitializer(PlaylistButtons.initializeAutoplay)
+
         gate(PlayerSettings.disableAutoplayInPlaylists) {
             listNavigationAvailability.before {
                 whenEqual(param(0).fieldOfType(navigationDirection.descriptor), staticField(autoplayDirection)) {

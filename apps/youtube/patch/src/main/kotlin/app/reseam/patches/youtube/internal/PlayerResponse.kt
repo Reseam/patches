@@ -33,12 +33,22 @@ fun registerPlayerResponseVideoIdHook(hook: ExtMethod) {
 
 private val playerResponseVideoIdHooks = RunList<ExtMethod>()
 
+/** Runs when a video is requested, with the playlist it is opened from. The hook is `(String, String) -> Unit`. */
+fun registerPlaylistIdHook(hook: ExtMethod) {
+    require(hook.isStatic && hook.proto == "(Ljava/lang/String;Ljava/lang/String;)V") {
+        "A playlist-id hook must be static (String, String) -> Unit: $hook"
+    }
+    playlistIdHooks.add(hook)
+}
+
+private val playlistIdHooks = RunList<ExtMethod>()
+
 /** The player-request builder and its patch-time hook registration point. */
 val playerResponseHook = patch {
     compatibleWith(YOUTUBE)
 
     afterDependents {
-        if (beforeVideoIdHooks.values.isEmpty() && playerResponseVideoIdHooks.values.isEmpty()) return@afterDependents
+        if (listOf(beforeVideoIdHooks, playerResponseVideoIdHooks, playlistIdHooks).all { it.values.isEmpty() }) return@afterDependents
 
         playerParameterBuilder.before {
             // Video ID, player parameters and the opening/playing flag.
@@ -47,6 +57,9 @@ val playerResponseHook = patch {
             }
             playerResponseVideoIdHooks.values.forEach { hook ->
                 call(hook, param(0), param(12))
+            }
+            playlistIdHooks.values.forEach { hook ->
+                call(hook, param(0), param(3))
             }
         }
     }
@@ -60,5 +73,6 @@ val playerParameterBuilder = method("playerParameterBuilder") {
     // Only the parameters consumed by hooks form the contract.
     param(0, Type.String)
     param(2, Type.String)
+    param(3, Type.String)
     param(12, Type.Boolean)
 }

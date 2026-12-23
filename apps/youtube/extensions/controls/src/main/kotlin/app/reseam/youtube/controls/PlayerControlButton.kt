@@ -90,6 +90,11 @@ internal constructor(
         (button.get() as? ImageView)?.setImageResource(resourceId)
     }
 
+    /** Tells accessibility services that what the button switches is on. */
+    fun setSelected(selected: Boolean) {
+        button.get()?.isSelected = selected
+    }
+
     fun setTextOverlay(text: CharSequence?) {
         val view = textOverlay.get() ?: return
         if (isMainThread()) view.text = text else view.post { view.text = text }

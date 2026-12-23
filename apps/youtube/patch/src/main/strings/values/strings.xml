@@ -137,9 +137,9 @@
     <string name="check_watch_history_dns">Check watch history</string>
     <string name="check_watch_history_dns_description">Warns when your DNS blocks the domain that saves your watch history.</string>
     <string name="disable_autoplay_in_playlists">Disable autoplay in playlists</string>
-    <string name="disable_autoplay_in_playlists_description">Stops at the end of each video in a playlist.</string>
+    <string name="disable_autoplay_in_playlists_description">Stops at the end of each video in a playlist, with an optional button in the player.</string>
     <string name="play_playlists_in_reverse">Play playlists in reverse</string>
-    <string name="play_playlists_in_reverse_description">Autoplays the previous video of a playlist instead of the next one.</string>
+    <string name="play_playlists_in_reverse_description">Autoplays the previous video of a playlist instead of the next one, with an optional button in the player.</string>
     <string name="disable_video_codecs">Disable video codecs</string>
     <string name="disable_video_codecs_description">Turns HDR off or forces it on, and turns off AV1 and VP9 to save battery.</string>
     <string name="feature_flag_overrides">Feature flag overrides</string>

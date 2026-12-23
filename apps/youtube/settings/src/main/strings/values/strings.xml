@@ -609,6 +609,8 @@
     <string name="external_downloader_package_name">External downloader package</string>
     <string name="external_downloader_package_name_summary">The package name of the downloader app.</string>
     <string name="disable_autoplay_in_playlists">Disable autoplay in playlists and queue</string>
+    <string name="disable_autoplay_in_playlists_button">Playlist autoplay button</string>
+    <string name="disable_autoplay_in_playlists_button_summary">Switches autoplay in the player while a playlist or queue plays.</string>
     <string name="fullscreen_video_size">Fullscreen video size</string>
     <string name="fullscreen_video_size_summary">Fill crops the edges, stretch distorts the picture.</string>
     <string name="fullscreen_video_zoom">Fullscreen zoom (%)</string>
@@ -619,6 +621,8 @@
     <string name="disable_pinch_to_zoom">Disable pinch to zoom</string>
     <string name="play_playlists_in_reverse">Play playlists in reverse</string>
     <string name="play_playlists_in_reverse_summary">Autoplay goes from the last video of a playlist to the first.</string>
+    <string name="play_playlists_in_reverse_button">Play in reverse button</string>
+    <string name="play_playlists_in_reverse_button_summary">Switches the playlist\'s direction in the player.</string>
     <string name="disable_inactivity_pause">Disable inactivity pause</string>
     <string name="disable_inactivity_pause_summary">Keeps playing instead of pausing to ask if you are still watching.</string>
     <string name="loop_video">Loop video</string>
