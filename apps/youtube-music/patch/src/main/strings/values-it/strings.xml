@@ -66,6 +66,12 @@
     <string name="allow_other_media_apps_description">Consente alle app per auto e multimediali diverse da Android Auto di sfogliare la tua Home e la tua Raccolta.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Salta le parti dei video musicali che non sono musica, segnalate dalla community di SponsorBlock.</string>
+    <string name="songs_only_in_mixes">Solo brani nei mix</string>
+    <string name="songs_only_in_mixes_description">Esclude i video musicali e i brani caricati dai mix e dalla riproduzione automatica.</string>
+    <string name="no_mix_after_song">Non aggiungere un mix a un brano</string>
+    <string name="no_mix_after_song_description">Riproduce da solo il brano che tocchi, senza un mix dopo.</string>
+    <string name="skip_ai_songs">Salta i brani creati con l’IA nei mix</string>
+    <string name="skip_ai_songs_description">Salta nei mix i brani che YouTube segnala come creati con l’IA.</string>
     <string name="disable_inactivity_pause">Disattiva la pausa per inattività</string>
     <string name="disable_inactivity_pause_description">Continua la musica quando YouTube Music la metterebbe in pausa per chiedere se ci sei ancora.</string>
     <string name="disable_haptic_feedback">Disattiva il feedback aptico</string>

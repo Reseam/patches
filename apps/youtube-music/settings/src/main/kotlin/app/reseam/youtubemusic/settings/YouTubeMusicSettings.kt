@@ -31,6 +31,10 @@ object YouTubeMusicSettings : SettingsGroup(YouTubeMusicStrings) {
 
     val shareYouTubeLinks by toggle(default = false)
 
+    val songsOnlyInMixes by toggle(default = false)
+    val noMixAfterSong by toggle(default = false)
+    val skipAiSongs by toggle(default = false)
+
     val networkProxy by text(default = "")
 
     val disableInactivityPause by toggle(default = true)

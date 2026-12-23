@@ -133,6 +133,12 @@
     <string name="section_queue">Черга</string>
     <string name="section_age_restriction">Вікове обмеження</string>
     <string name="section_branding">Бренд</string>
+    <string name="songs_only_in_mixes">Лише пісні в міксах</string>
+    <string name="songs_only_in_mixes_summary">Прибирає музичні відео й завантажені записи з міксів та автовідтворення.</string>
+    <string name="no_mix_after_song">Не додавати мікс до пісні</string>
+    <string name="no_mix_after_song_summary">Мікси, які ви запускаєте самі, грають як зазвичай.</string>
+    <string name="skip_ai_songs">Пропускати ШІ-пісні в міксах</string>
+    <string name="skip_ai_songs_summary">Запитує YouTube про кожну наступну пісню. Пісні без позначки все одно грають.</string>
     <string name="disable_inactivity_pause">Вимкнути паузу через бездіяльність</string>
     <string name="disable_inactivity_pause_summary">Музика грає далі, коли YouTube Music поставив би паузу, щоб запитати, чи ви ще тут.</string>
     <string name="disable_haptic_feedback">Вимкнути тактильний відгук</string>

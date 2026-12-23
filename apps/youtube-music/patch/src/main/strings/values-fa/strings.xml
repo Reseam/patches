@@ -66,6 +66,12 @@
     <string name="allow_other_media_apps_description">به برنامه‌های خودرو و رسانه‌ای غیر از Android Auto اجازه می‌دهد «صفحهٔ اصلی» و «کتابخانه» شما را مرور کنند.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">بخش‌هایی از ویدیوهای موسیقی را که موسیقی نیستند و انجمن SponsorBlock علامت زده است رد می‌کند.</string>
+    <string name="songs_only_in_mixes">فقط آهنگ در میکس‌ها</string>
+    <string name="songs_only_in_mixes_description">ویدیوهای موسیقی و موارد بارگذاری‌شده را از میکس‌ها و پخش خودکار کنار می‌گذارد.</string>
+    <string name="no_mix_after_song">میکس به آهنگ اضافه نشود</string>
+    <string name="no_mix_after_song_description">آهنگی را که روی آن می‌زنید به‌تنهایی و بدون میکس بعد از آن پخش می‌کند.</string>
+    <string name="skip_ai_songs">رد کردن آهنگ‌های هوش مصنوعی در میکس‌ها</string>
+    <string name="skip_ai_songs_description">آهنگ‌هایی را که YouTube ساخته‌شده با هوش مصنوعی معرفی می‌کند در میکس‌ها رد می‌کند.</string>
     <string name="disable_inactivity_pause">غیرفعال کردن مکث هنگام بی‌فعالیتی</string>
     <string name="disable_inactivity_pause_description">وقتی YouTube Music می‌خواهد برای پرسیدن اینکه هنوز هستید مکث کند، موسیقی را ادامه می‌دهد.</string>
     <string name="disable_haptic_feedback">غیرفعال کردن بازخورد لمسی</string>

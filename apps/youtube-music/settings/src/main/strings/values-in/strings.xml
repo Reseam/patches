@@ -133,6 +133,12 @@
     <string name="section_queue">Antrean</string>
     <string name="section_age_restriction">Batasan usia</string>
     <string name="section_branding">Branding</string>
+    <string name="songs_only_in_mixes">Hanya lagu di mix</string>
+    <string name="songs_only_in_mixes_summary">Tidak menyertakan video musik dan upload dalam mix dan putar otomatis.</string>
+    <string name="no_mix_after_song">Jangan tambahkan mix ke lagu</string>
+    <string name="no_mix_after_song_summary">Mix yang Anda mulai sendiri tetap diputar.</string>
+    <string name="skip_ai_songs">Lewati lagu AI di mix</string>
+    <string name="skip_ai_songs_summary">Menanyakan setiap lagu berikutnya ke YouTube. Lagu tanpa label tetap diputar.</string>
     <string name="disable_inactivity_pause">Nonaktifkan jeda saat tidak aktif</string>
     <string name="disable_inactivity_pause_summary">Tetap memutar musik saat YouTube Music akan menjeda untuk menanyakan apakah Anda masih di sana.</string>
     <string name="disable_haptic_feedback">Nonaktifkan respons haptik</string>

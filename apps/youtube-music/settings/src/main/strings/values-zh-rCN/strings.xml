@@ -133,6 +133,12 @@
     <string name="section_queue">队列</string>
     <string name="section_age_restriction">年龄限制</string>
     <string name="section_branding">品牌</string>
+    <string name="songs_only_in_mixes">合辑中只播放歌曲</string>
+    <string name="songs_only_in_mixes_summary">在合辑和自动播放中不包含音乐视频和用户上传的内容。</string>
+    <string name="no_mix_after_song">不在歌曲后添加合辑</string>
+    <string name="no_mix_after_song_summary">你自己开始的合辑仍会播放。</string>
+    <string name="skip_ai_songs">跳过合辑中的 AI 歌曲</string>
+    <string name="skip_ai_songs_summary">向 YouTube 查询接下来的每首歌曲。没有标注的歌曲仍会播放。</string>
     <string name="disable_inactivity_pause">停用无操作暂停</string>
     <string name="disable_inactivity_pause_summary">当 YouTube Music 要暂停并询问你是否还在时，继续播放音乐。</string>
     <string name="disable_haptic_feedback">停用触感反馈</string>

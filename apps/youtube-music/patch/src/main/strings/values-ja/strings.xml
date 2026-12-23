@@ -66,6 +66,12 @@
     <string name="allow_other_media_apps_description">Android Auto 以外の車載アプリやメディアアプリが、ホームとライブラリを閲覧できるようにします。</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">ミュージックビデオの音楽以外の部分を、SponsorBlock コミュニティの指定に従ってスキップします。</string>
+    <string name="songs_only_in_mixes">ミックスは曲のみ</string>
+    <string name="songs_only_in_mixes_description">ミックスと自動再生からミュージックビデオとアップロードされた曲を除きます。</string>
+    <string name="no_mix_after_song">曲の後にミックスを追加しない</string>
+    <string name="no_mix_after_song_description">タップした曲だけを再生し、その後にミックスを続けません。</string>
+    <string name="skip_ai_songs">ミックスの AI 楽曲をスキップ</string>
+    <string name="skip_ai_songs_description">YouTube が AI で作成されたと表示している曲をミックスでスキップします。</string>
     <string name="disable_inactivity_pause">無操作時の一時停止を無効化</string>
     <string name="disable_inactivity_pause_description">YouTube Music が視聴中かどうかを確認するために一時停止する場面でも、音楽を再生し続けます。</string>
     <string name="disable_haptic_feedback">触覚フィードバックを無効にする</string>

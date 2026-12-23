@@ -66,6 +66,12 @@
     <string name="allow_other_media_apps_description">Permet aux applis auto et multimédias autres qu’Android Auto de parcourir votre Accueil et votre Bibliothèque.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Passe les parties des clips qui ne sont pas de la musique, signalées par la communauté SponsorBlock.</string>
+    <string name="songs_only_in_mixes">Uniquement des titres dans les mix</string>
+    <string name="songs_only_in_mixes_description">Exclut les clips et les titres importés des mix et de la lecture automatique.</string>
+    <string name="no_mix_after_song">Ne pas ajouter de mix à un titre</string>
+    <string name="no_mix_after_song_description">Lit seul le titre que vous touchez, sans mix ensuite.</string>
+    <string name="skip_ai_songs">Passer les titres IA dans les mix</string>
+    <string name="skip_ai_songs_description">Passe dans les mix les titres que YouTube signale comme créés avec l’IA.</string>
     <string name="disable_inactivity_pause">Désactiver la pause pour inactivité</string>
     <string name="disable_inactivity_pause_description">Poursuit la musique quand YouTube Music la mettrait en pause pour demander si vous êtes toujours là.</string>
     <string name="disable_haptic_feedback">Désactiver le retour haptique</string>

@@ -66,6 +66,12 @@
     <string name="allow_other_media_apps_description">Позволяет автомобильным и медиаприложениям, кроме Android Auto, просматривать вашу Главную и Библиотеку.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Пропускает части клипов без музыки, отмеченные сообществом SponsorBlock.</string>
+    <string name="songs_only_in_mixes">Только треки в миксах</string>
+    <string name="songs_only_in_mixes_description">Убирает видеоклипы и загруженные записи из миксов и автовоспроизведения.</string>
+    <string name="no_mix_after_song">Не добавлять микс к треку</string>
+    <string name="no_mix_after_song_description">Воспроизводит выбранный трек отдельно, без микса после него.</string>
+    <string name="skip_ai_songs">Пропускать ИИ-треки в миксах</string>
+    <string name="skip_ai_songs_description">Пропускает в миксах треки, которые YouTube помечает как созданные с помощью ИИ.</string>
     <string name="disable_inactivity_pause">Отключить паузу при бездействии</string>
     <string name="disable_inactivity_pause_description">Музыка играет дальше, когда YouTube Music поставил бы паузу, чтобы спросить, здесь ли вы.</string>
     <string name="disable_haptic_feedback">Отключить вибрацию</string>

@@ -66,6 +66,12 @@
     <string name="allow_other_media_apps_description">Cho phép ứng dụng trên ô tô và ứng dụng nghe nhìn ngoài Android Auto duyệt Trang chủ và Thư viện của bạn.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Bỏ qua các phần không phải nhạc trong video nhạc, do cộng đồng SponsorBlock đánh dấu.</string>
+    <string name="songs_only_in_mixes">Chỉ bài hát trong danh sách kết hợp</string>
+    <string name="songs_only_in_mixes_description">Loại video nhạc và bản tải lên khỏi danh sách kết hợp và tính năng tự động phát.</string>
+    <string name="no_mix_after_song">Không thêm danh sách kết hợp sau bài hát</string>
+    <string name="no_mix_after_song_description">Chỉ phát bài hát bạn chạm vào, không phát danh sách kết hợp sau đó.</string>
+    <string name="skip_ai_songs">Bỏ qua bài hát AI trong danh sách kết hợp</string>
+    <string name="skip_ai_songs_description">Bỏ qua các bài hát trong danh sách kết hợp mà YouTube gắn nhãn là tạo bằng AI.</string>
     <string name="disable_inactivity_pause">Tắt tạm dừng khi không hoạt động</string>
     <string name="disable_inactivity_pause_description">Tiếp tục phát nhạc khi YouTube Music định tạm dừng để hỏi bạn còn ở đó không.</string>
     <string name="disable_haptic_feedback">Tắt phản hồi xúc giác</string>

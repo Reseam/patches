@@ -66,6 +66,12 @@
     <string name="allow_other_media_apps_description">Pozwala aplikacjom samochodowym i multimedialnym innym niż Android Auto przeglądać twoją Główną i Bibliotekę.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Pomija niemuzyczne fragmenty teledysków oznaczone przez społeczność SponsorBlock.</string>
+    <string name="songs_only_in_mixes">Tylko utwory w składankach</string>
+    <string name="songs_only_in_mixes_description">Pomija teledyski i przesłane nagrania w składankach i autoodtwarzaniu.</string>
+    <string name="no_mix_after_song">Nie dodawaj składanki do utworu</string>
+    <string name="no_mix_after_song_description">Odtwarza wybrany utwór osobno, bez składanki po nim.</string>
+    <string name="skip_ai_songs">Pomijaj utwory AI w składankach</string>
+    <string name="skip_ai_songs_description">Pomija w składankach utwory, które YouTube oznacza jako stworzone przez AI.</string>
     <string name="disable_inactivity_pause">Wyłącz pauzę z powodu bezczynności</string>
     <string name="disable_inactivity_pause_description">Muzyka gra dalej, gdy YouTube Music wstrzymałby ją, aby zapytać, czy nadal słuchasz.</string>
     <string name="disable_haptic_feedback">Wyłącz wibracje</string>

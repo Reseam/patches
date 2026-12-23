@@ -66,6 +66,12 @@
     <string name="allow_other_media_apps_description">Mengizinkan aplikasi mobil dan media selain Android Auto menjelajahi Beranda dan Koleksi Anda.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Melewati bagian video musik yang bukan musik, sesuai tanda dari komunitas SponsorBlock.</string>
+    <string name="songs_only_in_mixes">Hanya lagu di mix</string>
+    <string name="songs_only_in_mixes_description">Tidak menyertakan video musik dan upload dalam mix dan putar otomatis.</string>
+    <string name="no_mix_after_song">Jangan tambahkan mix ke lagu</string>
+    <string name="no_mix_after_song_description">Memutar lagu yang Anda ketuk saja, tanpa mix setelahnya.</string>
+    <string name="skip_ai_songs">Lewati lagu AI di mix</string>
+    <string name="skip_ai_songs_description">Melewati lagu di mix yang diberi label buatan AI oleh YouTube.</string>
     <string name="disable_inactivity_pause">Nonaktifkan jeda saat tidak aktif</string>
     <string name="disable_inactivity_pause_description">Tetap memutar musik saat YouTube Music akan menjeda untuk menanyakan apakah Anda masih di sana.</string>
     <string name="disable_haptic_feedback">Nonaktifkan respons haptik</string>

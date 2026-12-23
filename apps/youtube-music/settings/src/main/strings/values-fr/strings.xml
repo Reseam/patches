@@ -133,6 +133,12 @@
     <string name="section_queue">File d’attente</string>
     <string name="section_age_restriction">Limite d’âge</string>
     <string name="section_branding">Image de marque</string>
+    <string name="songs_only_in_mixes">Uniquement des titres dans les mix</string>
+    <string name="songs_only_in_mixes_summary">Exclut les clips et les titres importés des mix et de la lecture automatique.</string>
+    <string name="no_mix_after_song">Ne pas ajouter de mix à un titre</string>
+    <string name="no_mix_after_song_summary">Les mix que vous lancez vous-même sont toujours lus.</string>
+    <string name="skip_ai_songs">Passer les titres IA dans les mix</string>
+    <string name="skip_ai_songs_summary">Interroge YouTube sur chaque titre à venir. Les titres sans cette mention sont quand même lus.</string>
     <string name="disable_inactivity_pause">Désactiver la pause pour inactivité</string>
     <string name="disable_inactivity_pause_summary">Poursuit la musique quand YouTube Music la mettrait en pause pour demander si vous êtes toujours là.</string>
     <string name="disable_haptic_feedback">Désactiver le retour haptique</string>

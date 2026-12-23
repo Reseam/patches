@@ -133,6 +133,12 @@
     <string name="section_queue">キュー</string>
     <string name="section_age_restriction">年齢制限</string>
     <string name="section_branding">ブランド</string>
+    <string name="songs_only_in_mixes">ミックスは曲のみ</string>
+    <string name="songs_only_in_mixes_summary">ミックスと自動再生からミュージックビデオとアップロードされた曲を除きます。</string>
+    <string name="no_mix_after_song">曲の後にミックスを追加しない</string>
+    <string name="no_mix_after_song_summary">自分で開始したミックスはそのまま再生されます。</string>
+    <string name="skip_ai_songs">ミックスの AI 楽曲をスキップ</string>
+    <string name="skip_ai_songs_summary">次に再生する曲を 1 曲ずつ YouTube に確認します。表示のない曲は再生されます。</string>
     <string name="disable_inactivity_pause">無操作時の一時停止を無効化</string>
     <string name="disable_inactivity_pause_summary">YouTube Music が視聴中かどうかを確認するために一時停止する場面でも、音楽を再生し続けます。</string>
     <string name="disable_haptic_feedback">触覚フィードバックを無効にする</string>

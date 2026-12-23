@@ -66,6 +66,12 @@
     <string name="allow_other_media_apps_description">Android Auto 외의 차량용 앱과 미디어 앱이 홈과 보관함을 탐색할 수 있게 합니다.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">SponsorBlock 커뮤니티가 표시한 뮤직비디오의 음악이 아닌 부분을 건너뜁니다.</string>
+    <string name="songs_only_in_mixes">믹스에 노래만 재생</string>
+    <string name="songs_only_in_mixes_description">믹스와 자동재생에서 뮤직비디오와 업로드된 곡을 뺍니다.</string>
+    <string name="no_mix_after_song">노래 뒤에 믹스 추가 안 함</string>
+    <string name="no_mix_after_song_description">탭한 노래만 재생하고 뒤에 믹스를 이어 재생하지 않습니다.</string>
+    <string name="skip_ai_songs">믹스에서 AI 노래 건너뛰기</string>
+    <string name="skip_ai_songs_description">YouTube가 AI로 만들었다고 표시한 노래를 믹스에서 건너뜁니다.</string>
     <string name="disable_inactivity_pause">비활성 일시중지 사용 중지</string>
     <string name="disable_inactivity_pause_description">YouTube Music이 아직 듣고 있는지 묻기 위해 일시중지할 때에도 음악을 계속 재생합니다.</string>
     <string name="disable_haptic_feedback">햅틱 반응 사용 중지</string>

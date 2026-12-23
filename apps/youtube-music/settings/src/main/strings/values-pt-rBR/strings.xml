@@ -133,6 +133,12 @@
     <string name="section_queue">Fila</string>
     <string name="section_age_restriction">Restrição de idade</string>
     <string name="section_branding">Identidade visual</string>
+    <string name="songs_only_in_mixes">Só músicas nos mixes</string>
+    <string name="songs_only_in_mixes_summary">Deixa videoclipes e músicas enviadas fora dos mixes e da reprodução automática.</string>
+    <string name="no_mix_after_song">Não adicionar um mix a uma música</string>
+    <string name="no_mix_after_song_summary">Os mixes que você inicia continuam tocando.</string>
+    <string name="skip_ai_songs">Pular músicas de IA nos mixes</string>
+    <string name="skip_ai_songs_summary">Consulta o YouTube sobre cada música seguinte. Músicas sem a marcação continuam tocando.</string>
     <string name="disable_inactivity_pause">Desativar a pausa por inatividade</string>
     <string name="disable_inactivity_pause_summary">Mantém a música tocando quando o YouTube Music pausaria para perguntar se você ainda está aí.</string>
     <string name="disable_haptic_feedback">Desativar resposta tátil</string>

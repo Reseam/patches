@@ -137,6 +137,12 @@
     <string name="section_queue">Queue</string>
     <string name="section_age_restriction">Age restriction</string>
     <string name="section_branding">Branding</string>
+    <string name="songs_only_in_mixes">Only songs in mixes</string>
+    <string name="songs_only_in_mixes_summary">Leaves music videos and uploads out of mixes and autoplay.</string>
+    <string name="no_mix_after_song">Don\'t add a mix to a song</string>
+    <string name="no_mix_after_song_summary">Mixes you start yourself still play.</string>
+    <string name="skip_ai_songs">Skip AI songs in mixes</string>
+    <string name="skip_ai_songs_summary">Asks YouTube about each upcoming song. Songs without the label still play.</string>
     <string name="disable_inactivity_pause">Disable inactivity pause</string>
     <string name="disable_inactivity_pause_summary">Keeps music playing when YouTube Music would pause to ask if you are still there.</string>
     <string name="disable_haptic_feedback">Disable haptic feedback</string>

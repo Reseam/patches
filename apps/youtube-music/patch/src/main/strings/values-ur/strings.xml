@@ -66,6 +66,12 @@
     <string name="allow_other_media_apps_description">Android Auto کے علاوہ کار اور میڈیا ایپس کو آپ کا ہوم اور لائبریری براؤز کرنے دیتا ہے۔</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">میوزک ویڈیوز کے وہ حصے چھوڑ دیتا ہے جن میں موسیقی نہیں ہوتی، جیسا کہ SponsorBlock کمیونٹی نے نشان زد کیا ہو۔</string>
+    <string name="songs_only_in_mixes">مکسز میں صرف گانے</string>
+    <string name="songs_only_in_mixes_description">میوزک ویڈیوز اور اپ لوڈز کو مکسز اور آٹو پلے سے باہر رکھتا ہے۔</string>
+    <string name="no_mix_after_song">گانے کے ساتھ مکس شامل نہ کریں</string>
+    <string name="no_mix_after_song_description">جس گانے پر آپ ٹیپ کریں اسے اکیلا چلاتا ہے، اس کے بعد مکس نہیں چلتا۔</string>
+    <string name="skip_ai_songs">مکسز میں AI گانے چھوڑیں</string>
+    <string name="skip_ai_songs_description">مکسز میں وہ گانے چھوڑ دیتا ہے جنہیں YouTube نے AI سے بنا ہوا بتایا ہو۔</string>
     <string name="disable_inactivity_pause">غیر فعالی پر روکنا بند کریں</string>
     <string name="disable_inactivity_pause_description">جب YouTube Music یہ پوچھنے کے لیے موسیقی روکتا کہ آپ ابھی موجود ہیں، تب بھی اسے چلتا رکھتا ہے۔</string>
     <string name="disable_haptic_feedback">ہیپٹک فیڈبیک غیر فعال کریں</string>

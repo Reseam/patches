@@ -66,6 +66,12 @@
     <string name="allow_other_media_apps_description">Android Auto dışındaki araç ve medya uygulamalarının Ana Sayfa ve Kitaplık\'ınıza göz atmasına izin verir.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Müzik videolarının SponsorBlock topluluğunun işaretlediği müzik olmayan kısımlarını atlar.</string>
+    <string name="songs_only_in_mixes">Mix\'lerde yalnızca şarkılar</string>
+    <string name="songs_only_in_mixes_description">Müzik videolarını ve yüklenen kayıtları Mix\'lerden ve otomatik oynatmadan çıkarır.</string>
+    <string name="no_mix_after_song">Şarkıya Mix eklemeyin</string>
+    <string name="no_mix_after_song_description">Dokunduğunuz şarkıyı tek başına, ardından Mix olmadan çalar.</string>
+    <string name="skip_ai_songs">Mix\'lerde yapay zekâ şarkılarını atla</string>
+    <string name="skip_ai_songs_description">YouTube\'un yapay zekâ ile yapıldığını belirttiği şarkıları Mix\'lerde atlar.</string>
     <string name="disable_inactivity_pause">Hareketsizlik duraklatmasını devre dışı bırak</string>
     <string name="disable_inactivity_pause_description">YouTube Music hâlâ orada olup olmadığınızı sormak için duraklatacağı zaman müziği sürdürür.</string>
     <string name="disable_haptic_feedback">Dokunsal geri bildirimi kapat</string>

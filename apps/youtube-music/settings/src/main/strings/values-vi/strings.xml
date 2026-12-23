@@ -133,6 +133,12 @@
     <string name="section_queue">Hàng đợi</string>
     <string name="section_age_restriction">Giới hạn độ tuổi</string>
     <string name="section_branding">Thương hiệu</string>
+    <string name="songs_only_in_mixes">Chỉ bài hát trong danh sách kết hợp</string>
+    <string name="songs_only_in_mixes_summary">Loại video nhạc và bản tải lên khỏi danh sách kết hợp và tính năng tự động phát.</string>
+    <string name="no_mix_after_song">Không thêm danh sách kết hợp sau bài hát</string>
+    <string name="no_mix_after_song_summary">Danh sách kết hợp do bạn tự bắt đầu vẫn phát.</string>
+    <string name="skip_ai_songs">Bỏ qua bài hát AI trong danh sách kết hợp</string>
+    <string name="skip_ai_songs_summary">Hỏi YouTube về từng bài hát sắp phát. Bài hát không có nhãn vẫn phát.</string>
     <string name="disable_inactivity_pause">Tắt tạm dừng khi không hoạt động</string>
     <string name="disable_inactivity_pause_summary">Tiếp tục phát nhạc khi YouTube Music định tạm dừng để hỏi bạn còn ở đó không.</string>
     <string name="disable_haptic_feedback">Tắt phản hồi xúc giác</string>

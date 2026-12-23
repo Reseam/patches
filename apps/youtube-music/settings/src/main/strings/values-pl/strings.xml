@@ -133,6 +133,12 @@
     <string name="section_queue">Kolejka</string>
     <string name="section_age_restriction">Ograniczenie wiekowe</string>
     <string name="section_branding">Marka</string>
+    <string name="songs_only_in_mixes">Tylko utwory w składankach</string>
+    <string name="songs_only_in_mixes_summary">Pomija teledyski i przesłane nagrania w składankach i autoodtwarzaniu.</string>
+    <string name="no_mix_after_song">Nie dodawaj składanki do utworu</string>
+    <string name="no_mix_after_song_summary">Składanki, które włączasz samodzielnie, nadal działają.</string>
+    <string name="skip_ai_songs">Pomijaj utwory AI w składankach</string>
+    <string name="skip_ai_songs_summary">Pyta YouTube o każdy kolejny utwór. Utwory bez oznaczenia nadal są odtwarzane.</string>
     <string name="disable_inactivity_pause">Wyłącz pauzę z powodu bezczynności</string>
     <string name="disable_inactivity_pause_summary">Muzyka gra dalej, gdy YouTube Music wstrzymałby ją, aby zapytać, czy nadal słuchasz.</string>
     <string name="disable_haptic_feedback">Wyłącz wibracje</string>

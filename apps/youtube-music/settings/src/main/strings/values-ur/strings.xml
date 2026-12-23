@@ -133,6 +133,12 @@
     <string name="section_queue">قطار</string>
     <string name="section_age_restriction">عمر کی پابندی</string>
     <string name="section_branding">برانڈنگ</string>
+    <string name="songs_only_in_mixes">مکسز میں صرف گانے</string>
+    <string name="songs_only_in_mixes_summary">میوزک ویڈیوز اور اپ لوڈز کو مکسز اور آٹو پلے سے باہر رکھتا ہے۔</string>
+    <string name="no_mix_after_song">گانے کے ساتھ مکس شامل نہ کریں</string>
+    <string name="no_mix_after_song_summary">جو مکسز آپ خود شروع کریں وہ چلتے رہتے ہیں۔</string>
+    <string name="skip_ai_songs">مکسز میں AI گانے چھوڑیں</string>
+    <string name="skip_ai_songs_summary">ہر آنے والے گانے کے بارے میں YouTube سے پوچھتا ہے۔ جن گانوں پر لیبل نہیں وہ چلتے رہتے ہیں۔</string>
     <string name="disable_inactivity_pause">غیر فعالی پر روکنا بند کریں</string>
     <string name="disable_inactivity_pause_summary">جب YouTube Music یہ پوچھنے کے لیے موسیقی روکتا کہ آپ ابھی موجود ہیں، تب بھی اسے چلتا رکھتا ہے۔</string>
     <string name="disable_haptic_feedback">ہیپٹک فیڈبیک غیر فعال کریں</string>

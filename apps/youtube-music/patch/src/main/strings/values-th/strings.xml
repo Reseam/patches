@@ -66,6 +66,12 @@
     <string name="allow_other_media_apps_description">ให้แอปในรถและแอปสื่ออื่นๆ นอกจาก Android Auto เรียกดูหน้าแรกและคลังเพลงของคุณได้</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">ข้ามส่วนที่ไม่ใช่เพลงในมิวสิกวิดีโอตามที่ชุมชน SponsorBlock ทำเครื่องหมายไว้</string>
+    <string name="songs_only_in_mixes">เฉพาะเพลงในมิกซ์</string>
+    <string name="songs_only_in_mixes_description">ไม่รวมมิวสิกวิดีโอและรายการที่ผู้ใช้อัปโหลดในมิกซ์และการเล่นอัตโนมัติ</string>
+    <string name="no_mix_after_song">ไม่ต้องเพิ่มมิกซ์ต่อจากเพลง</string>
+    <string name="no_mix_after_song_description">เล่นเฉพาะเพลงที่คุณแตะ โดยไม่มีมิกซ์ต่อท้าย</string>
+    <string name="skip_ai_songs">ข้ามเพลง AI ในมิกซ์</string>
+    <string name="skip_ai_songs_description">ข้ามเพลงในมิกซ์ที่ YouTube ระบุว่าสร้างด้วย AI</string>
     <string name="disable_inactivity_pause">ปิดการหยุดชั่วคราวเมื่อไม่มีการใช้งาน</string>
     <string name="disable_inactivity_pause_description">เล่นเพลงต่อไปแม้ YouTube Music จะหยุดชั่วคราวเพื่อถามว่าคุณยังอยู่ไหม</string>
     <string name="disable_haptic_feedback">ปิดการสั่นตอบสนอง</string>

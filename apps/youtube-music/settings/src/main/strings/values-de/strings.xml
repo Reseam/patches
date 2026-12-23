@@ -133,6 +133,12 @@
     <string name="section_queue">Wiedergabeliste</string>
     <string name="section_age_restriction">Altersbeschränkung</string>
     <string name="section_branding">Branding</string>
+    <string name="songs_only_in_mixes">Nur Songs in Mixen</string>
+    <string name="songs_only_in_mixes_summary">Lässt Musikvideos und Uploads in Mixen und bei Autoplay weg.</string>
+    <string name="no_mix_after_song">Keinen Mix an einen Song anhängen</string>
+    <string name="no_mix_after_song_summary">Mixe, die du selbst startest, werden weiterhin abgespielt.</string>
+    <string name="skip_ai_songs">KI-Songs in Mixen überspringen</string>
+    <string name="skip_ai_songs_summary">Fragt YouTube zu jedem kommenden Song. Songs ohne Kennzeichnung werden trotzdem abgespielt.</string>
     <string name="disable_inactivity_pause">Pause bei Inaktivität deaktivieren</string>
     <string name="disable_inactivity_pause_summary">Spielt weiter, wenn YouTube Music sonst pausieren würde, um zu fragen, ob du noch da bist.</string>
     <string name="disable_haptic_feedback">Haptisches Feedback deaktivieren</string>

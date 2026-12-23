@@ -133,6 +133,12 @@
     <string name="section_queue">صف</string>
     <string name="section_age_restriction">محدودیت سنی</string>
     <string name="section_branding">نشان تجاری</string>
+    <string name="songs_only_in_mixes">فقط آهنگ در میکس‌ها</string>
+    <string name="songs_only_in_mixes_summary">ویدیوهای موسیقی و موارد بارگذاری‌شده را از میکس‌ها و پخش خودکار کنار می‌گذارد.</string>
+    <string name="no_mix_after_song">میکس به آهنگ اضافه نشود</string>
+    <string name="no_mix_after_song_summary">میکس‌هایی که خودتان شروع می‌کنید همچنان پخش می‌شوند.</string>
+    <string name="skip_ai_songs">رد کردن آهنگ‌های هوش مصنوعی در میکس‌ها</string>
+    <string name="skip_ai_songs_summary">دربارهٔ هر آهنگ بعدی از YouTube می‌پرسد. آهنگ‌های بدون برچسب همچنان پخش می‌شوند.</string>
     <string name="disable_inactivity_pause">غیرفعال کردن مکث هنگام بی‌فعالیتی</string>
     <string name="disable_inactivity_pause_summary">وقتی YouTube Music می‌خواهد برای پرسیدن اینکه هنوز هستید مکث کند، موسیقی را ادامه می‌دهد.</string>
     <string name="disable_haptic_feedback">غیرفعال کردن بازخورد لمسی</string>

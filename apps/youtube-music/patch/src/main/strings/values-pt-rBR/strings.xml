@@ -66,6 +66,12 @@
     <string name="allow_other_media_apps_description">Permite que apps de carro e de mídia além do Android Auto naveguem no seu Início e na sua Biblioteca.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Pula as partes dos videoclipes que não são música, conforme marcado pela comunidade do SponsorBlock.</string>
+    <string name="songs_only_in_mixes">Só músicas nos mixes</string>
+    <string name="songs_only_in_mixes_description">Deixa videoclipes e músicas enviadas fora dos mixes e da reprodução automática.</string>
+    <string name="no_mix_after_song">Não adicionar um mix a uma música</string>
+    <string name="no_mix_after_song_description">Toca sozinha a música em que você toca, sem um mix depois.</string>
+    <string name="skip_ai_songs">Pular músicas de IA nos mixes</string>
+    <string name="skip_ai_songs_description">Pula nos mixes as músicas que o YouTube marca como feitas com IA.</string>
     <string name="disable_inactivity_pause">Desativar a pausa por inatividade</string>
     <string name="disable_inactivity_pause_description">Mantém a música tocando quando o YouTube Music pausaria para perguntar se você ainda está aí.</string>
     <string name="disable_haptic_feedback">Desativar resposta tátil</string>

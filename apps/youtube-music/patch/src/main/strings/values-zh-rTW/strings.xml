@@ -66,6 +66,12 @@
     <string name="allow_other_media_apps_description">允許 Android Auto 以外的車用和媒體應用程式瀏覽你的首頁和媒體庫。</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">略過音樂影片中由 SponsorBlock 社群標示為非音樂的部分。</string>
+    <string name="songs_only_in_mixes">合輯中只播放歌曲</string>
+    <string name="songs_only_in_mixes_description">在合輯和自動播放中排除音樂影片和使用者上傳的內容。</string>
+    <string name="no_mix_after_song">不在歌曲後加入合輯</string>
+    <string name="no_mix_after_song_description">只播放你輕觸的歌曲，之後不接合輯。</string>
+    <string name="skip_ai_songs">略過合輯中的 AI 歌曲</string>
+    <string name="skip_ai_songs_description">略過合輯中被 YouTube 標示為由 AI 製作的歌曲。</string>
     <string name="disable_inactivity_pause">停用閒置暫停</string>
     <string name="disable_inactivity_pause_description">當 YouTube Music 要暫停並詢問你是否還在時，繼續播放音樂。</string>
     <string name="disable_haptic_feedback">停用觸覺回饋</string>

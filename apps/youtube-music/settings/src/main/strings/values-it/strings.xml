@@ -133,6 +133,12 @@
     <string name="section_queue">Coda</string>
     <string name="section_age_restriction">Limiti di età</string>
     <string name="section_branding">Marchio</string>
+    <string name="songs_only_in_mixes">Solo brani nei mix</string>
+    <string name="songs_only_in_mixes_summary">Esclude i video musicali e i brani caricati dai mix e dalla riproduzione automatica.</string>
+    <string name="no_mix_after_song">Non aggiungere un mix a un brano</string>
+    <string name="no_mix_after_song_summary">I mix che avvii tu vengono comunque riprodotti.</string>
+    <string name="skip_ai_songs">Salta i brani creati con l’IA nei mix</string>
+    <string name="skip_ai_songs_summary">Chiede a YouTube di ogni brano in arrivo. I brani senza etichetta vengono comunque riprodotti.</string>
     <string name="disable_inactivity_pause">Disattiva la pausa per inattività</string>
     <string name="disable_inactivity_pause_summary">Continua la musica quando YouTube Music la metterebbe in pausa per chiedere se ci sei ancora.</string>
     <string name="disable_haptic_feedback">Disattiva il feedback aptico</string>

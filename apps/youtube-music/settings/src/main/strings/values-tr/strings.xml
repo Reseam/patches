@@ -133,6 +133,12 @@
     <string name="section_queue">Sıra</string>
     <string name="section_age_restriction">Yaş kısıtlaması</string>
     <string name="section_branding">Marka</string>
+    <string name="songs_only_in_mixes">Mix\'lerde yalnızca şarkılar</string>
+    <string name="songs_only_in_mixes_summary">Müzik videolarını ve yüklenen kayıtları Mix\'lerden ve otomatik oynatmadan çıkarır.</string>
+    <string name="no_mix_after_song">Şarkıya Mix eklemeyin</string>
+    <string name="no_mix_after_song_summary">Kendi başlattığınız Mix\'ler çalmaya devam eder.</string>
+    <string name="skip_ai_songs">Mix\'lerde yapay zekâ şarkılarını atla</string>
+    <string name="skip_ai_songs_summary">Sıradaki her şarkıyı YouTube\'a sorar. Etiketi olmayan şarkılar yine çalar.</string>
     <string name="disable_inactivity_pause">Hareketsizlik duraklatmasını devre dışı bırak</string>
     <string name="disable_inactivity_pause_summary">YouTube Music hâlâ orada olup olmadığınızı sormak için duraklatacağı zaman müziği sürdürür.</string>
     <string name="disable_haptic_feedback">Dokunsal geri bildirimi kapat</string>

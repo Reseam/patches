@@ -133,6 +133,12 @@
     <string name="section_queue">قائمة الانتظار</string>
     <string name="section_age_restriction">القيود العمرية</string>
     <string name="section_branding">الهوية</string>
+    <string name="songs_only_in_mixes">أغانٍ فقط في قوائم المزيج</string>
+    <string name="songs_only_in_mixes_summary">يستبعد الفيديوهات الموسيقية والمقاطع المحمّلة من قوائم المزيج والتشغيل التلقائي.</string>
+    <string name="no_mix_after_song">عدم إضافة مزيج إلى أغنية</string>
+    <string name="no_mix_after_song_summary">تظل قوائم المزيج التي تبدأها بنفسك تعمل.</string>
+    <string name="skip_ai_songs">تخطي أغاني الذكاء الاصطناعي في قوائم المزيج</string>
+    <string name="skip_ai_songs_summary">يسأل YouTube عن كل أغنية قادمة. تظل الأغاني التي لا تحمل هذا التصنيف تعمل.</string>
     <string name="disable_inactivity_pause">إيقاف الإيقاف المؤقت عند عدم النشاط</string>
     <string name="disable_inactivity_pause_summary">يُبقي الموسيقى قيد التشغيل عندما يوقفها YouTube Music مؤقتًا ليسأل إن كنت لا تزال هنا.</string>
     <string name="disable_haptic_feedback">تعطيل الاهتزاز عند اللمس</string>

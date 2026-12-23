@@ -133,6 +133,12 @@
     <string name="section_queue">Cola</string>
     <string name="section_age_restriction">Restricción de edad</string>
     <string name="section_branding">Marca</string>
+    <string name="songs_only_in_mixes">Solo canciones en los mixes</string>
+    <string name="songs_only_in_mixes_summary">Deja los videos musicales y las canciones subidas fuera de los mixes y de la reproducción automática.</string>
+    <string name="no_mix_after_song">No agregar un mix a una canción</string>
+    <string name="no_mix_after_song_summary">Los mixes que inicias tú se siguen reproduciendo.</string>
+    <string name="skip_ai_songs">Omitir canciones de IA en los mixes</string>
+    <string name="skip_ai_songs_summary">Consulta a YouTube cada canción que sigue. Las canciones sin la etiqueta se reproducen igual.</string>
     <string name="disable_inactivity_pause">Desactivar la pausa por inactividad</string>
     <string name="disable_inactivity_pause_summary">Mantiene la música cuando YouTube Music la pausaría para preguntar si sigues ahí.</string>
     <string name="disable_haptic_feedback">Desactivar vibración</string>

@@ -133,6 +133,12 @@
     <string name="section_queue">Очередь</string>
     <string name="section_age_restriction">Возрастные ограничения</string>
     <string name="section_branding">Оформление</string>
+    <string name="songs_only_in_mixes">Только треки в миксах</string>
+    <string name="songs_only_in_mixes_summary">Убирает видеоклипы и загруженные записи из миксов и автовоспроизведения.</string>
+    <string name="no_mix_after_song">Не добавлять микс к треку</string>
+    <string name="no_mix_after_song_summary">Миксы, которые вы запускаете сами, играют как обычно.</string>
+    <string name="skip_ai_songs">Пропускать ИИ-треки в миксах</string>
+    <string name="skip_ai_songs_summary">Спрашивает YouTube о каждом следующем треке. Треки без пометки всё равно играют.</string>
     <string name="disable_inactivity_pause">Отключить паузу при бездействии</string>
     <string name="disable_inactivity_pause_summary">Музыка играет дальше, когда YouTube Music поставил бы паузу, чтобы спросить, здесь ли вы.</string>
     <string name="disable_haptic_feedback">Отключить вибрацию</string>

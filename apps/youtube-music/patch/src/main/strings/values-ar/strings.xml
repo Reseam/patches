@@ -66,6 +66,12 @@
     <string name="allow_other_media_apps_description">يتيح لتطبيقات السيارة والوسائط غير Android Auto تصفّح «الصفحة الرئيسية» و«المكتبة».</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">يتخطى أجزاء الفيديوهات الموسيقية التي ليست موسيقى، كما حدّدها مجتمع SponsorBlock.</string>
+    <string name="songs_only_in_mixes">أغانٍ فقط في قوائم المزيج</string>
+    <string name="songs_only_in_mixes_description">يستبعد الفيديوهات الموسيقية والمقاطع المحمّلة من قوائم المزيج والتشغيل التلقائي.</string>
+    <string name="no_mix_after_song">عدم إضافة مزيج إلى أغنية</string>
+    <string name="no_mix_after_song_description">يشغّل الأغنية التي تنقر عليها وحدها، بدون مزيج بعدها.</string>
+    <string name="skip_ai_songs">تخطي أغاني الذكاء الاصطناعي في قوائم المزيج</string>
+    <string name="skip_ai_songs_description">يتخطى في قوائم المزيج الأغاني التي يصنّفها YouTube على أنها من إنشاء الذكاء الاصطناعي.</string>
     <string name="disable_inactivity_pause">إيقاف الإيقاف المؤقت عند عدم النشاط</string>
     <string name="disable_inactivity_pause_description">يُبقي الموسيقى قيد التشغيل عندما يوقفها YouTube Music مؤقتًا ليسأل إن كنت لا تزال هنا.</string>
     <string name="disable_haptic_feedback">تعطيل الاهتزاز عند اللمس</string>
