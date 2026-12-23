@@ -586,6 +586,9 @@
     <string name="copy_video_url_timestamp">Copy link with time button</string>
     <string name="transcript">Transcript button</string>
     <string name="transcript_summary">Copies the video\'s captions or saves them as a text file.</string>
+    <string name="lock_screen_button">Lock screen button</string>
+    <string name="lock_screen_button_summary">Blocks touches on the player until you unlock it.</string>
+    <string name="lock_screen_button_description">Lock screen</string>
     <string name="external_downloader">External downloader button</string>
     <string name="external_downloader_summary">Adds a player button that sends the video to a downloader app.</string>
     <string name="external_downloader_action_button">Use external downloader for Download</string>

@@ -22,6 +22,8 @@
     <string name="player_button_style_description">Lets you choose bold or thin player buttons.</string>
     <string name="copy_video_url">Copy video link</string>
     <string name="copy_video_url_description">Adds player buttons that copy the video\'s link, with or without the current time.</string>
+    <string name="lock_screen_button">Lock screen button</string>
+    <string name="lock_screen_button_description">Adds a player button that opens YouTube\'s lock screen.</string>
     <string name="copy_transcript">Copy transcript</string>
     <string name="copy_transcript_description">Adds a player button that copies the video\'s captions or saves them as a text file.</string>
     <string name="disable_double_tap_actions">Disable double-tap chapter jumps</string>
