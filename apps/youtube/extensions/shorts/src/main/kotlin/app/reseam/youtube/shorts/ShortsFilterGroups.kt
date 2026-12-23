@@ -195,7 +195,6 @@ internal class ShortsFilterGroups {
             ) {
                 it.isPlayerOverlay
             },
-            FilterRule(ShortsSettings.hideShortsLivePreview, "live_preview_page_vm.e"),
             FilterRule(null, "suggested_action.e") {
                 suggestedActionsBuffer.all { group -> group.isEnabled } ||
                     suggestedActionsBuffer.check(it.elementBuffer).isFiltered

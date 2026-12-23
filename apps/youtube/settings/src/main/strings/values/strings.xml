@@ -397,7 +397,7 @@
     <string name="hide_shorts_like_button">Hide Shorts like button</string>
     <string name="hide_shorts_like_fountain">Hide Shorts like fountain</string>
     <string name="hide_shorts_like_fountain_summary">Hides the like animation.</string>
-    <string name="hide_shorts_live_preview">Hide Shorts live preview</string>
+    <string name="hide_shorts_live_preview">Hide live streams in Shorts</string>
     <string name="hide_shorts_location_label">Hide Shorts location label</string>
     <string name="hide_shorts_paused_overlay_buttons">Hide Shorts paused-overlay buttons</string>
     <string name="hide_shorts_paused_overlay_buttons_summary">Hides the buttons shown when a Short is paused.</string>
