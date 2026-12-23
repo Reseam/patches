@@ -21,7 +21,15 @@ val videoQualityDialogButton = patch(YouTubePatchStrings.videoQualityDialogButto
     description(YouTubePatchStrings.videoQualityDialogButtonDescription)
     compatibleWith(YOUTUBE)
     dependsOn(youTubeSettings, playerControls)
-    settings(youTubeSettings, section(YouTubeSettingsPages.Controls, YouTubeStrings.sectionPlayerButtons, PlayerControlsSettings.videoQualityDialogButton))
+    settings(
+        youTubeSettings,
+        section(
+            YouTubeSettingsPages.Controls,
+            YouTubeStrings.sectionPlayerButtons,
+            PlayerControlsSettings.videoQualityDialogButton,
+            PlayerControlsSettings.hideVideoQualityButtonBorder,
+        ),
+    )
 
     execute {
         resources.addId("reseam_video_quality_button")

@@ -85,5 +85,6 @@ object PlayerControlsSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val copyVideoUrlTimestamp by toggle(default = true)
     val transcript by toggle(default = false)
     val videoQualityDialogButton by toggle(default = false)
+    val hideVideoQualityButtonBorder by toggle(default = false)
     val playbackSpeedDialogButton by toggle(default = false)
 }

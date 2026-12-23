@@ -626,6 +626,8 @@
     <string name="advanced_video_quality_menu_summary">Opens the full quality list instead of the quick menu.</string>
     <string name="hide_premium_video_quality">Hide Premium video quality</string>
     <string name="video_quality_dialog_button">Video quality button</string>
+    <string name="hide_video_quality_button_border">Hide border of the quality button</string>
+    <string name="hide_video_quality_button_border_summary">Shows the video quality in larger text.</string>
     <string name="custom_playback_speed_menu">Custom speed menu</string>
     <string name="custom_playback_speed_menu_summary">Shows your speeds when YouTube opens its speed menu.</string>
     <string name="restore_old_playback_speed_menu">Old speed menu</string>
