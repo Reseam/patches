@@ -13,6 +13,7 @@ import app.reseam.youtube.core.Endpoints
 import app.reseam.youtube.core.Menus
 import app.reseam.youtube.core.Proto
 import app.reseam.youtube.core.ProtoTree
+import app.reseam.youtube.core.YouTubeContext
 import app.reseam.youtube.core.debug
 import app.reseam.youtube.core.number
 import app.reseam.youtube.core.string
@@ -117,8 +118,9 @@ fun onLaunch(intent: Intent?) {
     }
 }
 
+// Leaving YouTube closes the page too, but then YouTube is no longer in front.
 private val forgetTurnedDownVideo = { page: WatchPage ->
-    if (page == WatchPage.CLOSED && untouchedOffer) UnfinishedVideoStore.video = null
+    if (page == WatchPage.CLOSED && untouchedOffer && YouTubeContext.mainActivity?.hasWindowFocus() == true) UnfinishedVideoStore.video = null
     if (page != WatchPage.MINIMIZED) untouchedOffer = false
 }
 
