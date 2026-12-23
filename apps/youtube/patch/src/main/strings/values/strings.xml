@@ -156,6 +156,8 @@
     <string name="translate_comments_description">Translates comments as they load, with YouTube\'s own Translate button.</string>
     <string name="loop_video">Loop video</string>
     <string name="loop_video_description">Replays videos when they end, with an optional loop button in the player.</string>
+    <string name="save_kids_videos">Save videos made for kids</string>
+    <string name="save_kids_videos_description">Lets you save videos made for kids to a playlist from the video page.</string>
     <string name="open_links_externally">Open links in browser</string>
     <string name="open_links_externally_description">Opens links in your browser instead of YouTube\'s.</string>
     <string name="use_android_share_menu">Use Android share menu</string>

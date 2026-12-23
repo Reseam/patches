@@ -72,4 +72,5 @@ object PlayerSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
         )
     val loopVideo by toggle(default = false)
     val loopVideoButton by toggle(default = false)
+    val saveKidsVideos by toggle(default = false)
 }

@@ -642,6 +642,9 @@
     <string name="disable_inactivity_pause_summary">Keeps playing instead of pausing to ask if you are still watching.</string>
     <string name="loop_video">Loop video</string>
     <string name="loop_video_button">Loop video button</string>
+    <string name="save_kids_videos">Save videos made for kids</string>
+    <string name="save_kids_videos_summary">Adds Save to the ⋮ menu below these videos, to put them in a playlist.</string>
+    <string name="save_kids_videos_row">Save</string>
     <string name="video_quality_default">Default quality on Wi-Fi</string>
     <string name="video_quality_default_summary">The highest quality YouTube picks by itself on Wi-Fi and other unmetered networks.</string>
     <string name="video_quality_default_mobile">Default quality on mobile data</string>
