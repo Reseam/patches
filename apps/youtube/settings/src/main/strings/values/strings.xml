@@ -534,6 +534,11 @@
     <string name="continue_watching_off">Off</string>
     <string name="keep_post_images_zoomed">Keep post images zoomed</string>
     <string name="keep_post_images_zoomed_summary">Images in posts stay zoomed after a pinch. Double-tap, pinch in or go back to close them.</string>
+    <string name="open_post_images_fullscreen">Open post images in fullscreen</string>
+    <string name="open_post_images_fullscreen_summary">Tapping an image in a feed no longer opens the post first.</string>
+    <string name="image_viewer_position">Image <xliff:g id="number">%1$d</xliff:g> of <xliff:g id="count">%2$d</xliff:g></string>
+    <string name="image_viewer_close">Close</string>
+    <string name="image_viewer_failed">Couldn\'t load the image. Tap to try again.</string>
     <string name="long_press_to_select_text">Long press to select text</string>
     <string name="long_press_to_select_text_summary">Long press a title, comment, description or post to select or copy its text.</string>
     <string name="select_text_copied">Text copied</string>

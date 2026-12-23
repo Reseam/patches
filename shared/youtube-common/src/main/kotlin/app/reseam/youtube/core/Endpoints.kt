@@ -15,5 +15,7 @@ object Endpoints {
     const val WATCH_PARAMS = 9
     const val REEL_WATCH = 139608561
     const val LIKE = 63158558
+    const val SAVE_IMAGE = 254834803
+    const val SAVE_IMAGE_URL = 1
     const val SYSTEM_SHARE = 106983893
 }

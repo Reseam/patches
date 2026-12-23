@@ -26,7 +26,8 @@ import app.reseam.youtube.settings.YouTubeStrings
 // The command resolver, and any lambda it posts, names the resolver's source file when it logs.
 private val saveImageLogs = methods("save image logs") { strings("SaveImageToDeviceCommandResolver.java") }
 
-private val saveImageCommand = method("save image command") {
+/** Runs the command that saves an image, which [app.reseam.youtube.core.Endpoints.SAVE_IMAGE] names. */
+internal val saveImageCommand = method("save image command") {
     inClass(classTarget("save image resolver") {
         saveImageLogs.all.map { it.owner }.distinct().mapNotNull(bytecode::findClass)
             .singleOrNull { resolver -> resolver.methods.any { it.parameterTypes == listOf(commandClass.descriptor, Type.Map) } }

@@ -68,6 +68,8 @@
     <string name="change_header_description">Changes the logo at the top left.</string>
     <string name="keep_post_images_zoomed">Keep post images zoomed</string>
     <string name="keep_post_images_zoomed_description">Keeps an image in a post zoomed after you let go, so you can move around in it.</string>
+    <string name="open_post_images_fullscreen">Open post images in fullscreen</string>
+    <string name="open_post_images_fullscreen_description">Opens an image of a community post in fullscreen when you tap it in a feed.</string>
     <string name="long_press_to_select_text">Long press to select text</string>
     <string name="long_press_to_select_text_description">Opens the text of a title, comment, description or post to select or copy it.</string>
     <string name="change_app_animations">Change app animations</string>
