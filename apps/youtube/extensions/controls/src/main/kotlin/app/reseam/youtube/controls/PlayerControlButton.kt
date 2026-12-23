@@ -57,6 +57,7 @@ internal constructor(
     init {
         container.get()?.visibility = View.GONE
         button.get()?.run {
+            isActivated = PlayerControls.isBold
             if (description != null) contentDescription = description
             setOnClickListener {
                 animateIcon()
@@ -73,7 +74,7 @@ internal constructor(
     }
 
     private fun animateIcon() {
-        ((button.get() as? ImageView)?.drawable as? AnimatedVectorDrawable)?.start()
+        ((button.get() as? ImageView)?.drawable?.current as? AnimatedVectorDrawable)?.start()
     }
 
     fun setVisibility(shouldShow: Boolean) {

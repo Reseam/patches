@@ -579,6 +579,9 @@
     <string name="custom_branding_name_summary">The name under the launcher icon.</string>
     <string name="custom_branding_icon">App icon</string>
     <string name="change_header_logo">Header logo</string>
+    <string name="player_button_style">Player button style</string>
+    <string name="player_button_style_bold">Bold</string>
+    <string name="player_button_style_thin">Thin</string>
     <string name="copy_video_url">Copy link button</string>
     <string name="copy_video_url_timestamp">Copy link with time button</string>
     <string name="transcript">Transcript button</string>

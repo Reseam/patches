@@ -81,6 +81,15 @@ object PlayerControlsSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val tapToSeek by toggle(default = false)
     val scrubbingPreview by toggle(default = false)
     val disablePreciseSeekingGesture by toggle(default = false)
+    val playerButtonStyle by
+        choice(
+            default = "BOLD",
+            choices =
+                listOf(
+                    Choice("BOLD", YouTubeStrings.playerButtonStyleBold),
+                    Choice("THIN", YouTubeStrings.playerButtonStyleThin),
+                ),
+        )
     val copyVideoUrl by toggle(default = false)
     val copyVideoUrlTimestamp by toggle(default = true)
     val transcript by toggle(default = false)

@@ -10,6 +10,7 @@ import app.reseam.bundle.Logger
 import app.reseam.bundle.identifier
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.debug
+import app.reseam.youtube.settings.PlayerControlsSettings
 import java.util.Collections
 import java.util.WeakHashMap
 import java.util.concurrent.CopyOnWriteArraySet
@@ -33,6 +34,11 @@ object PlayerControls {
         buttons.add(button)
         button.setVisibility(isVisible)
     }
+
+    internal val isBold: Boolean
+        get() = PlayerControlsSettings.playerButtonStyle.value == "BOLD"
+
+    @Export @JvmStatic fun useBoldButtons(original: Boolean): Boolean = isBold
 
     @Export
     @JvmStatic

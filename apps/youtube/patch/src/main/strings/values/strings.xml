@@ -18,6 +18,8 @@
     <string name="hide_shorts_components_hide_shorts_widget_description">Removes the Shorts button from YouTube\'s widget.</string>
     <string name="add_more_double_tap_to_seek_length_options">More double-tap seek lengths</string>
     <string name="add_more_double_tap_to_seek_length_options_description">Adds longer choices to the double-tap seek length setting.</string>
+    <string name="player_button_style">Player button style</string>
+    <string name="player_button_style_description">Lets you choose bold or thin player buttons.</string>
     <string name="copy_video_url">Copy video link</string>
     <string name="copy_video_url_description">Adds player buttons that copy the video\'s link, with or without the current time.</string>
     <string name="copy_transcript">Copy transcript</string>

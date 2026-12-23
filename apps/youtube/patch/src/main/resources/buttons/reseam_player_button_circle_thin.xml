@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app> -->
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<!-- The circle YouTube draws behind the fullscreen button in the thin layout: 36dp, centered on the icon 6dp below the top. -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetTop="6dp">
+    <layer-list>
+        <item
+            android:width="36dp"
+            android:height="36dp"
+            android:drawable="@drawable/player_button_circle_background"
+            android:gravity="center" />
+    </layer-list>
+</inset>

@@ -5,6 +5,7 @@
 package app.reseam.patches.youtube.internal
 
 import app.reseam.patch.ExtMethod
+import app.reseam.patch.PatchRuntime
 import app.reseam.patch.ResourceScope
 import app.reseam.patch.RunList
 import app.reseam.patch.Type
@@ -31,13 +32,15 @@ private val CONSTRAINT_LAYOUTS = listOf(
     "android.support.constraint.ConstraintLayout",
 )
 
+private const val BUTTON_VIEW = "com.google.android.libraries.youtube.common.ui.TouchImageView"
 private const val BOTTOM_CONTROLS_STUB = "video_exploder_bottom_ui_container_stub"
 
 // Inflates youtube_video_exploder_controls_bottom_ui_container in place of youtube_controls_bottom_ui_container.
 private const val BOLD_BOTTOM_CONTROLS = 45643739L
 private const val BUTTON_STROKE = 45713296L
-// 45686474 (before 21.36) puts a circle behind the fullscreen button, and 45724241 sizes it for the bold layout.
-private val BOLD_PLAYER_BUTTONS = listOf(BOLD_BOTTOM_CONTROLS, 45709810L, BUTTON_STROKE, 45686474L, 45724241L)
+private val BOLD_BUTTONS = listOf(BOLD_BOTTOM_CONTROLS, 45709810L, BUTTON_STROKE)
+// 45686474 (before 21.36) puts a circle behind the fullscreen button, and 45724241 sizes it.
+private val BUTTON_CIRCLE = listOf(45686474L, 45724241L)
 
 // Releases before the button stroke experiment only have the thin player buttons.
 private fun boldPlayerButtons() = hasFeature(BUTTON_STROKE)
@@ -55,13 +58,13 @@ private val bottomLayouts = RunList<BottomLayout>()
 private val bottomInitializers = RunList<ExtMethod>()
 private val buttonIcons = RunList<ButtonIcon>()
 
-/** Adds drawable [name], drawn to match the release's player buttons. */
+/** Adds drawable [name], which a [PlayerControls] button shows in the style of the player's own buttons. */
 fun registerPlayerControlIcon(name: String, thinResourcePath: String, boldResourcePath: String) {
     buttonIcons.add(ButtonIcon(name, thinResourcePath, boldResourcePath))
 }
 
 /**
- * Registers an XML fragment, drawn to match the release's player buttons, before the shared seam grafts all controls.
+ * Registers an XML fragment for each style of player buttons, before the shared seam grafts all controls.
  * [position] orders the buttons outward from the fullscreen button, lowest nearest.
  */
 fun registerPlayerControlLayout(thinResourcePath: String, boldResourcePath: String, idName: String, position: Int) {
@@ -150,9 +153,11 @@ val playerControls = patch {
             }
 
         // YouTube enables the bold player buttons for every client, from a config a GmsCore install lacks until its
-        // third launch. Fixing them keeps the bottom layout our buttons are added to the one YouTube inflates.
-        if (boldPlayerButtons()) BOLD_PLAYER_BUTTONS.forEach(::enableBooleanFeature)
-        else disableBooleanFeature(BOLD_BOTTOM_CONTROLS)
+        // third launch.
+        if (boldPlayerButtons()) {
+            BOLD_BUTTONS.forEach { overrideOptionalBooleanFeature(it, PlayerControls.useBoldButtons) }
+            BUTTON_CIRCLE.forEach(::enableBooleanFeature)
+        } else disableBooleanFeature(BOLD_BOTTOM_CONTROLS)
     }
 
     afterDependents {
@@ -173,40 +178,59 @@ val playerControls = patch {
 
         val bold = boldPlayerButtons()
         buttonIcons.values.forEach { icon ->
-            resources.addFile("drawable", icon.name, "res/drawable/${icon.name}.xml",
-                bundledResource(if (bold) icon.boldResourcePath else icon.thinResourcePath))
+            if (bold) {
+                addDrawable("${icon.name}_thin", bundledResource(icon.thinResourcePath))
+                addDrawable("${icon.name}_bold", bundledResource(icon.boldResourcePath))
+                addDrawable(icon.name, styledIcon(icon.name))
+            } else addDrawable(icon.name, bundledResource(icon.thinResourcePath))
         }
 
         if (layouts.isEmpty()) return@afterDependents
+        val thinButtons = layouts.map { it.idName to it.thinResourcePath }
         if (bold) {
-            resources.addFile("drawable", "reseam_player_button_circle", "res/drawable/reseam_player_button_circle.xml",
-                bundledResource("/buttons/bold/reseam_player_button_circle.xml"))
-        }
-        val fullscreenId = resources.id("fullscreen_button")
-        // Placed before these, the buttons would overlap them; they move left of the last button.
-        val followingIds = setOf(resources.id("bottom_end_container"), resources.id("multiview_button"))
-        val bottomLayout = if (bold) "youtube_video_exploder_controls_bottom_ui_container" else "youtube_controls_bottom_ui_container"
-        resources.editXml("layout", bottomLayout) {
-            declareNamespace("yt", AUTO_NS)
-            val parent = CONSTRAINT_LAYOUTS.flatMap { findByTag(it) }.singleOrNull()
-                ?: error("$bottomLayout has no constraint parent")
-            fun idOf(element: XmlElement, attr: String) = resourceRef(element[attr].orEmpty())?.toLong()
-            val anchor = parent.children.firstOrNull { idOf(it, "android:inflatedId") == fullscreenId }
-                ?: error("fullscreen_button is missing from $bottomLayout")
-            var last = "@id/fullscreen_button"
-            var insertBefore = anchor
-            for (layout in layouts) {
-                val fragment = bundledResource(if (bold) layout.boldResourcePath else layout.thinResourcePath)
-                XmlDocument.compile(fragment.toString(Charsets.UTF_8)).use { source ->
-                    val child = adopt(source.root)
-                    child["yt:layout_constraintRight_toLeftOf"] = last
-                    insertBefore = parent.insertBefore(child, insertBefore)
-                    last = "@id/${layout.idName}"
-                }
+            addDrawable("reseam_player_button_circle", bundledResource("/buttons/bold/reseam_player_button_circle.xml"))
+            addDrawable("reseam_player_button_circle_thin", bundledResource("/buttons/reseam_player_button_circle_thin.xml"))
+            addButtons("youtube_controls_bottom_ui_container", thinButtons, background = "@drawable/reseam_player_button_circle_thin")
+            addButtons("youtube_video_exploder_controls_bottom_ui_container", layouts.map { it.idName to it.boldResourcePath })
+        } else addButtons("youtube_controls_bottom_ui_container", thinButtons)
+    }
+}
+
+private fun PatchRuntime.addDrawable(name: String, content: ByteArray) =
+    resources.addFile("drawable", name, "res/drawable/$name.xml", content)
+
+private fun styledIcon(name: String) = """
+    <selector xmlns:android="http://schemas.android.com/apk/res/android">
+        <item android:state_activated="true" android:drawable="@drawable/${name}_bold" />
+        <item android:drawable="@drawable/${name}_thin" />
+    </selector>
+""".trimIndent().toByteArray()
+
+/** Adds each button's id and fragment to [bottomLayout], outward from the fullscreen button. */
+private fun PatchRuntime.addButtons(bottomLayout: String, buttons: List<Pair<String, String>>, background: String? = null) {
+    val fullscreenId = resources.id("fullscreen_button")
+    // Placed before these, the buttons would overlap them; they move left of the last button.
+    val followingIds = setOf(resources.id("bottom_end_container"), resources.id("multiview_button"))
+    resources.editXml("layout", bottomLayout) {
+        declareNamespace("yt", AUTO_NS)
+        val parent = CONSTRAINT_LAYOUTS.flatMap { findByTag(it) }.singleOrNull()
+            ?: error("$bottomLayout has no constraint parent")
+        fun idOf(element: XmlElement, attr: String) = resourceRef(element[attr].orEmpty())?.toLong()
+        val anchor = parent.children.firstOrNull { idOf(it, "android:inflatedId") == fullscreenId }
+            ?: error("fullscreen_button is missing from $bottomLayout")
+        var last = "@id/fullscreen_button"
+        var insertBefore = anchor
+        for ((idName, resourcePath) in buttons) {
+            XmlDocument.compile(bundledResource(resourcePath).toString(Charsets.UTF_8)).use { source ->
+                if (background != null) source.findByTag(BUTTON_VIEW).single()["android:background"] = background
+                val child = adopt(source.root)
+                child["yt:layout_constraintRight_toLeftOf"] = last
+                insertBefore = parent.insertBefore(child, insertBefore)
+                last = "@id/$idName"
             }
-            parent.children
-                .filter { idOf(it, "android:id") in followingIds }
-                .forEach { it["yt:layout_constraintRight_toLeftOf"] = last }
         }
+        parent.children
+            .filter { idOf(it, "android:id") in followingIds }
+            .forEach { it["yt:layout_constraintRight_toLeftOf"] = last }
     }
 }
