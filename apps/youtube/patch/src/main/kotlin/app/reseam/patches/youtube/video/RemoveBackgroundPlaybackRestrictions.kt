@@ -12,7 +12,6 @@ import app.reseam.patch.method
 import app.reseam.patch.methodTarget
 import app.reseam.patch.methods
 import app.reseam.patch.patch
-import app.reseam.patch.point
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.youtube.YouTubePatchStrings
@@ -21,6 +20,7 @@ import app.reseam.patches.youtube.core.YouTubeSettingsPages
 import app.reseam.patches.youtube.core.youTubeSettings
 import app.reseam.patches.youtube.internal.booleanFeatureReads
 import app.reseam.patches.youtube.internal.playerTypeHook
+import app.reseam.patches.youtubecommon.miniplayerRenderer
 import app.reseam.patches.youtubecommon.playableInBackground
 import app.reseam.youtube.settings.VideoSettings
 import app.reseam.youtube.video.bindings.BackgroundPlayback
@@ -32,14 +32,6 @@ private val backgroundPlaybackManagerShorts = method("Shorts background playback
     returns(Type.Boolean)
     opcode(Opcode.IGET_BOOLEAN)
 }
-
-// The miniplayer renderer extension carries the kids playback policy and its command.
-private val miniplayerRenderer = method("miniplayer renderer extension") {
-    name("<clinit>")
-    literals(207720144L)
-}.point {
-    invokeStatic { name("newSingularGeneratedExtension") }
-}.writer(1).field()
 
 // The policy is the one method that takes the renderer.
 private val kidsPlaybackPolicy = method("kids background playback policy") {

@@ -11,6 +11,8 @@ import android.text.Spanned
 import android.text.style.ForegroundColorSpan
 import app.reseam.bundle.Logger
 import app.reseam.youtube.core.debug
+import app.reseam.youtube.core.formatCount
+import app.reseam.youtube.core.formatPercentage
 import app.reseam.youtube.dislike.requests.RYDVoteData
 import app.reseam.youtube.settings.VideoSettings
 import app.reseam.youtube.settings.YouTubeStrings

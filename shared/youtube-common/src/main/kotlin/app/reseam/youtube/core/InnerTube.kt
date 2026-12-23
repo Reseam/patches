@@ -12,21 +12,36 @@ import java.net.HttpURLConnection
 import java.util.concurrent.Executors
 import org.json.JSONException
 import org.json.JSONObject
+import org.json.JSONTokener
 
 private const val API = "https://youtubei.googleapis.com/youtubei/v1"
 private const val TIMEOUT_MILLISECONDS = 5_000
 
 // The app's own client needs its attestation to browse; any WEB release answers public lookups,
 // and old ones keep working for years.
-private const val CLIENT = """{"client":{"clientName":"WEB","clientVersion":"2.20250101.00.00"}}"""
+private const val WEB = """"clientName":"WEB","clientVersion":"2.20250101.00.00""""
+private const val CLIENT = """{"client":{$WEB}}"""
 
 // The server times auto-generated captions by the line for later app versions, and by the word for this one.
 private const val WORD_CAPTIONS_CLIENT = """{"client":{"clientName":"ANDROID","clientVersion":"20.26.46","androidSdkVersion":34}}"""
 private const val CAPTION_TRACKS = "captions.playerCaptionsTracklistRenderer.captionTracks"
 
+// The label for AI comes only as text.
+private const val ENGLISH_CLIENT = """{"client":{$WEB,"hl":"en"}}"""
+private const val HOW_IT_WAS_MADE =
+    "engagementPanels.engagementPanelSectionListRenderer.content.structuredDescriptionContentRenderer.items.howThisWasMadeSectionViewModel.bodyHeader.content"
+
+private const val MUSIC_CLIENT = """{"client":{"clientName":"ANDROID_MUSIC","clientVersion":"9.51.51"}}"""
+private const val LYRIC_LINES =
+    "content.engagementPanelSectionListRenderer.content.elementRenderer.newElement.type.componentType.model.timedLyricsModel.lyricsData.timedLyricsData.lyricLine"
+private val LYRIC_LINE = Regex(""""lyricLine":("(?:[^"\\]|\\.)*")""")
+
 private const val PLAYLIST_ITEMS =
     "contents.twoColumnBrowseResultsRenderer.tabs.tabRenderer.content.sectionListRenderer.contents.itemSectionRenderer.contents"
 private val CONTENT_ID = Regex(""""contentId":"([^"]+)"""")
+
+/** Ends the name of the channels YouTube makes for artists, whose videos are songs that show their cover the whole time. */
+const val SONG_CHANNEL = " - Topic"
 
 /** Public data the app does not hand to patches. Null on failure; callbacks run on the main thread. */
 object InnerTube {
@@ -42,6 +57,15 @@ object InnerTube {
     /** Blocks until it arrives. */
     fun title(videoId: String): String? = readOrNull {
         request("player", "videoDetails.title", JSONObject().put("videoId", videoId)).optJSONObject("videoDetails")?.optString("title")?.ifEmpty { null }
+    }
+
+    class Song(val title: String, val artist: String, val seconds: Long)
+
+    /** Blocks until it arrives. */
+    fun song(videoId: String): Song? = readOrNull {
+        request("player", "videoDetails(title,author,lengthSeconds)", JSONObject().put("videoId", videoId)).optJSONObject("videoDetails")?.let {
+            Song(it.getString("title"), it.getString("author").removeSuffix(SONG_CHANNEL), it.getString("lengthSeconds").toLong())
+        }
     }
 
     /** When the video was published, as an ISO 8601 time. Blocks until it arrives, and throws when it cannot be asked. */
@@ -77,6 +101,17 @@ object InnerTube {
                 ?.substringAfterLast('/')
                 ?.takeIf { it.startsWith("@") }
         }
+
+    /** Whether YouTube labels the video as made with AI, null when it cannot be asked. Blocks until it answers. */
+    fun isMadeWithAi(videoId: String): Boolean? = readOrNull {
+        "\"Made with AI\"" in request("next", HOW_IT_WAS_MADE, JSONObject().put("videoId", videoId), ENGLISH_CLIENT).toString()
+    }
+
+    /** The lines of YouTube Music's lyrics panel [panel] with [params]. Blocks until they arrive. */
+    fun lyricLines(panel: String, params: String): List<String>? = readOrNull {
+        val answer = request("get_panel", LYRIC_LINES, JSONObject().put("panelId", panel).put("params", params), MUSIC_CLIENT)
+        LYRIC_LINE.findAll(answer.toString()).map { JSONTokener(it.groupValues[1]).nextValue() as String }.toList().ifEmpty { null }
+    }
 
     /** The first page of a playlist's videos, in order. Blocks until they arrive. */
     fun playlistVideoIds(playlistId: String): List<String>? = readOrNull {

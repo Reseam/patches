@@ -1,7 +1,7 @@
 // SPDX-FileCopyrightText: 2026 ReVanced contributors
 // SPDX-License-Identifier: GPL-3.0-or-later
 
-package app.reseam.youtube.dislike
+package app.reseam.youtube.core
 
 import android.icu.text.CompactDecimalFormat
 import android.icu.text.DecimalFormat
@@ -27,16 +27,13 @@ private val percentageFormatter by lazy {
     }
 }
 
-internal fun formatCount(count: Long): String =
-    synchronized(ReturnYouTubeDislike::class.java) {
-        countFormatter.format(count)
-    }
+@Synchronized fun formatCount(count: Long): String = countFormatter.format(count)
 
-internal fun formatPercentage(percentage: Float): String =
-    synchronized(ReturnYouTubeDislike::class.java) {
-        percentageFormatter.maximumFractionDigits = if (percentage.toDouble() >= 0.01) 0 else 1
-        percentageFormatter.format(percentage.toDouble())
-    }
+@Synchronized
+fun formatPercentage(percentage: Float): String {
+    percentageFormatter.maximumFractionDigits = if (percentage.toDouble() >= 0.01) 0 else 1
+    return percentageFormatter.format(percentage.toDouble())
+}
 
 private fun englishDigits(locale: Locale): DecimalFormatSymbols =
     DecimalFormatSymbols.getInstance(locale).apply {

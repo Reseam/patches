@@ -20,9 +20,12 @@ import app.reseam.patches.youtubecommon.protobufBytes
 import app.reseam.patches.youtubemusic.YouTubeMusicPatchStrings
 import app.reseam.patches.youtubemusic.core.YOUTUBE_MUSIC
 import app.reseam.patches.youtubemusic.core.YouTubeMusicSettingsPages
+import app.reseam.patches.youtubemusic.core.menuItem
+import app.reseam.patches.youtubemusic.core.menuItems
+import app.reseam.patches.youtubemusic.core.menuRowClick
+import app.reseam.patches.youtubemusic.core.menuRowItem
 import app.reseam.patches.youtubemusic.core.musicActivityOnCreate
 import app.reseam.patches.youtubemusic.core.youTubeMusicSettings
-import app.reseam.patches.youtubemusic.layout.menuRow
 import app.reseam.patches.youtubesavetodevice.saveNewDownloads
 import app.reseam.patches.youtubesavetodevice.useOneTransferExecutor
 import app.reseam.savetodevice.settings.SaveToDeviceSettings
@@ -117,31 +120,9 @@ private val manualRequest = classTarget("request source") {
     .next { opcode(Opcode.SPUT_OBJECT) }
     .field("manual request field")
 
-private val menuSheet = klass("menu sheet") { strings("MUSIC_MENU_BOTTOM_SHEET_FRAGMENT_TAG") }
-
-// Builds the items a menu sheet shows from the menu renderer, for the object the menu is about.
-internal val menuItems = method("menu items") {
-    inClass(menuSheet)
-    returns(Type.List)
-    paramCount(2)
-    param(1, Type.Object)
-}
-
-private val menuRowClick = method("menu row click") {
-    inClass(menuRow)
-    name("onClick")
-    params(Type.View)
-}
-
 // Runs the command of a tapped row.
 private val routeCall = menuRowClick.point("menu row command") {
     invokeVirtual { paramCount(2); hasParam(Type.Map); returns(Type.Void) }
 }
 private val routeCommand = routeCall.callee("route command")
 private val menuRowRouter = routeCall.writer(0, "menu row router").field("menu row router field")
-
-private val menuRowItem = menuRowClick.point("menu row item") { opcode(Opcode.IGET_OBJECT) }.field("menu row item field")
-
-private val menuItem = classTarget("menu item") {
-    bytecode.findClass(menuRowItem.type) ?: error("The menu item class is missing")
-}

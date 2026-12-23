@@ -15,6 +15,8 @@ import app.reseam.patches.youtube.internal.mainActivityInputHook
 import app.reseam.patches.youtube.internal.playerControls
 import app.reseam.patches.youtube.internal.playerTypeHook
 import app.reseam.patches.youtube.internal.videoInformationHook
+import app.reseam.patches.youtubecommon.audioTracks
+import app.reseam.patches.youtubecommon.onAudioTrackStart
 import app.reseam.youtube.settings.PlayerControlsSettings
 import app.reseam.youtube.settings.YouTubeStrings
 import app.reseam.youtube.swipe.bindings.SwipeControls
@@ -22,7 +24,7 @@ import app.reseam.youtube.swipe.bindings.SwipeControls
 val swipeControls = patch(YouTubePatchStrings.swipeControls) {
     description(YouTubePatchStrings.swipeControlsDescription)
     compatibleWith(YOUTUBE)
-    dependsOn(playerTypeHook, playerControls, engagementPanelHook, lockModeHook, videoInformationHook, mainActivityInputHook)
+    dependsOn(playerTypeHook, playerControls, engagementPanelHook, lockModeHook, videoInformationHook, mainActivityInputHook, audioTracks)
     settings(youTubeSettings, section(YouTubeSettingsPages.Controls, YouTubeStrings.sectionSwipeControls,
         PlayerControlsSettings.swipeBrightness, PlayerControlsSettings.swipeVolume,
         PlayerControlsSettings.swipeSwapSides,
@@ -39,8 +41,7 @@ val swipeControls = patch(YouTubePatchStrings.swipeControls) {
 
     execute {
         mainActivityOnCreate.after { SwipeControls.initialize(thisObject) }
-        bytecode.redirectCalls("android.media.AudioTrack", "play", SwipeControls.play)
-        bytecode.redirectCalls("android.media.AudioTrack", "setVolume", SwipeControls.setVolume)
+        onAudioTrackStart(SwipeControls.follow)
         hookMainActivityTouch(SwipeControls.touch)
         hookMainActivityKey(SwipeControls.key)
     }

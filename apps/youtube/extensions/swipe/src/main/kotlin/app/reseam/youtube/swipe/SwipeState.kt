@@ -11,6 +11,7 @@ import android.view.KeyEvent
 import android.view.MotionEvent
 import android.view.View
 import app.reseam.bundle.identifier
+import app.reseam.youtube.audio.VolumeBoost
 import app.reseam.youtube.player.PlayerType
 import app.reseam.youtube.settings.PlayerControlsSettings
 import app.reseam.youtube.settings.YouTubeStrings

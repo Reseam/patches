@@ -71,18 +71,23 @@ fun requestSponsorBlock(
     }
 }
 
-fun fetchSponsorBlockSegments(videoId: String, categories: List<Segment.Category>): List<Segment> {
+fun fetchSponsorBlockSegments(videoId: String, categories: List<Segment.Category>): List<Segment> =
+    parseSponsorBlockSegments(requestSponsorBlockSegments(videoId, categories), categories)
+
+fun requestSponsorBlockSegments(videoId: String, categories: List<Segment.Category>): String {
     // The API leaves out mute segments unless they are asked for; they are skipped like the rest.
     val actionTypes =
         listOfNotNull("skip", "mute", "poi".takeIf { Segment.Category.HIGHLIGHT in categories })
-    val response =
-        requestSponsorBlock(
-            "GET",
-            "/api/skipSegments",
-            "videoID" to videoId,
-            "categories" to JSONArray(categories.map { it.key }).toString(),
-            "actionTypes" to JSONArray(actionTypes).toString(),
-        )
+    return requestSponsorBlock(
+        "GET",
+        "/api/skipSegments",
+        "videoID" to videoId,
+        "categories" to JSONArray(categories.map { it.key }).toString(),
+        "actionTypes" to JSONArray(actionTypes).toString(),
+    )
+}
+
+fun parseSponsorBlockSegments(response: String, categories: List<Segment.Category>): List<Segment> {
     val data = JSONArray(response)
     return (0 until data.length())
         .mapNotNull { data.getJSONObject(it).toSegment(categories) }

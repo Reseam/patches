@@ -11,6 +11,7 @@ import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.youtubecommon.hideById
+import app.reseam.patches.youtubecommon.mediaRouteButton
 import app.reseam.patches.youtubemusic.YouTubeMusicPatchStrings
 import app.reseam.patches.youtubemusic.core.YOUTUBE_MUSIC
 import app.reseam.patches.youtubemusic.core.YouTubeMusicSettingsPages
@@ -56,10 +57,4 @@ val hideButtons = patch(YouTubeMusicPatchStrings.hideButtons) {
             addServerButton.alwaysReturn()
         }
     }
-}
-
-// androidx MediaRouteButton, which names itself in its log tag.
-private val mediaRouteButton = klass("mediaRouteButton") {
-    strings("MediaRouteButton")
-    extends("android.view.View")
 }

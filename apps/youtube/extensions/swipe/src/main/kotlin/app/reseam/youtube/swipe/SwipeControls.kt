@@ -14,6 +14,7 @@ import app.reseam.bundle.Logger
 import app.reseam.bundle.mainThreadHandler
 import app.reseam.runtime.Export
 import app.reseam.runtime.TextValue
+import app.reseam.youtube.audio.VolumeBoost
 import app.reseam.youtube.player.PlayerType
 import app.reseam.youtube.settings.PlayerControlsSettings
 import java.lang.ref.WeakReference
@@ -74,15 +75,7 @@ fun key(activity: Activity, event: KeyEvent?): Boolean {
     return true
 }
 
-/** Every audio track the app starts, so a volume boost and finer volume steps follow the video's audio. */
-@Export
-fun play(track: AudioTrack) {
-    VolumeBoost.attach(track.audioSessionId)
-    FineVolume.attach(track)
-    track.play()
-}
-
-@Export fun setVolume(track: AudioTrack, volume: Float): Int = FineVolume.setVolume(track, volume)
+@Export fun follow(track: AudioTrack) = VolumeBoost.attach(track.audioSessionId)
 
 internal val isSwipeFullscreen: Boolean
     get() = PlayerType.current == PlayerType.WATCH_WHILE_FULLSCREEN

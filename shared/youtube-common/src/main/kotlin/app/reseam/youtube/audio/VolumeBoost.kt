@@ -1,7 +1,7 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-package app.reseam.youtube.swipe
+package app.reseam.youtube.audio
 
 import android.media.audiofx.LoudnessEnhancer
 import app.reseam.bundle.Logger
@@ -9,7 +9,7 @@ import kotlin.math.log10
 import kotlin.math.roundToInt
 
 /** Raises the loudness of the audio session that played last, since stream volume stops at its maximum. */
-internal object VolumeBoost {
+object VolumeBoost {
     private var session = 0
     private var enhancer: LoudnessEnhancer? = null
 

@@ -5,10 +5,10 @@ package app.reseam.youtube.sponsorblock
 
 import android.view.View
 import app.reseam.runtime.Export
+import app.reseam.youtube.playback.PlaybackPosition
+import app.reseam.youtube.playback.playbackDelay
 import app.reseam.youtube.player.ShortsPlayer
 import app.reseam.youtube.player.VideoState
-import app.reseam.youtube.sponsorblock.common.PlaybackPosition
-import app.reseam.youtube.sponsorblock.common.playbackDelay
 import app.reseam.youtube.video.VideoInformation
 import app.reseam.youtubecommon.settings.SponsorBlockSettings
 

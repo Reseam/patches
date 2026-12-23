@@ -3,16 +3,16 @@
 
 @file:JvmName("Haptics")
 
-package app.reseam.facebook.ui
+package app.reseam.bundle
 
 import android.os.VibrationAttributes
 import android.os.VibrationEffect
 import android.os.Vibrator
 import android.view.View
-import app.reseam.facebook.settings.InterfaceSettings
 import app.reseam.runtime.Export
 
-private fun disabled() = InterfaceSettings.disableHaptics.value
+/** Whether the app's setting turns vibrations off; its patch provides the body. */
+@Export external fun disabled(): Boolean
 
 @Export
 fun performHapticFeedback(view: View, feedback: Int): Boolean = !disabled() && view.performHapticFeedback(feedback)

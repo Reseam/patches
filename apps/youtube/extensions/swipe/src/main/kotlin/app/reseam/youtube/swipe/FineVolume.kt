@@ -10,9 +10,8 @@ import android.content.IntentFilter
 import android.media.AudioDeviceCallback
 import android.media.AudioDeviceInfo
 import android.media.AudioManager
-import android.media.AudioTrack
 import android.os.Build
-import java.util.WeakHashMap
+import app.reseam.youtube.audio.AudioTracks
 import kotlin.math.ceil
 import kotlin.math.pow
 
@@ -21,27 +20,14 @@ private const val VOLUME_CHANGED = "android.media.VOLUME_CHANGED_ACTION"
 private const val EXTRA_STREAM_TYPE = "android.media.EXTRA_VOLUME_STREAM_TYPE"
 private const val EXTRA_VOLUME = "android.media.EXTRA_VOLUME_STREAM_VALUE"
 
-/**
- * Plays the app's audio below the stream volume, for volume steps finer than the stream's. The app's own track
- * volume, which it sets for ducking and loudness, is kept and scaled.
- */
+/** Plays the app's audio below the stream volume, for volume steps finer than the stream's. */
 internal object FineVolume {
-    private val requested = WeakHashMap<AudioTrack, Float>()
-
     // The stream index the gain was chosen for; a volume change to any other index ends it.
     @Volatile private var index = -1
 
-    @Volatile
-    var gain = 1f
-        private set(value) {
-            if (field == value) return
-            field = value
-            synchronized(requested) { requested.toList() }.forEach { (track, volume) -> track.setVolume(volume * value) }
-        }
-
-    fun set(streamIndex: Int, value: Float) {
+    fun set(streamIndex: Int, gain: Float) {
         index = streamIndex
-        gain = value
+        AudioTracks.gain = gain
     }
 
     fun reset() = set(-1, 1f)
@@ -70,16 +56,6 @@ internal object FineVolume {
         override fun onAudioDevicesAdded(added: Array<out AudioDeviceInfo>) = reset()
 
         override fun onAudioDevicesRemoved(removed: Array<out AudioDeviceInfo>) = reset()
-    }
-
-    fun attach(track: AudioTrack) {
-        synchronized(requested) { requested.getOrPut(track) { 1f } }
-        if (gain != 1f) track.setVolume(gain)
-    }
-
-    fun setVolume(track: AudioTrack, volume: Float): Int {
-        synchronized(requested) { requested[track] = volume }
-        return track.setVolume(volume * gain)
     }
 
     /** The stream index at or above [level] and the gain that brings it down to [level]. */

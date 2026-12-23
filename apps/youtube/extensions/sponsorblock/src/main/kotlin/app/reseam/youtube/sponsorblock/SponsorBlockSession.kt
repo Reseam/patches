@@ -7,11 +7,13 @@ import android.util.LruCache
 import app.reseam.runtime.Export
 import app.reseam.youtube.sponsorblock.common.Segment
 import app.reseam.youtube.sponsorblock.common.SegmentSession
+import app.reseam.youtube.sponsorblock.common.fetchSponsorBlockSegments
 import app.reseam.youtube.video.VideoInformation
 import app.reseam.youtubecommon.settings.SponsorBlockSettings
 
 internal object SponsorBlockSession {
-    private val session = SegmentSession(Segment.Category.entries) { SponsorBlockPlayback.refresh() }
+    private val session =
+        SegmentSession({ fetchSponsorBlockSegments(it, Segment.Category.entries) }) { SponsorBlockPlayback.refresh() }
     private val videos = LruCache<String, String>(16)
     private var playing = ""
     private var opened = ""

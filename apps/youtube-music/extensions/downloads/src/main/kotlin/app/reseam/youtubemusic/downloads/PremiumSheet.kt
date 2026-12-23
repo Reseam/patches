@@ -11,6 +11,7 @@ import app.reseam.runtime.Export
 import app.reseam.youtube.core.Proto
 import app.reseam.youtube.core.bytes
 import app.reseam.youtube.core.contains
+import app.reseam.youtubemusic.queue.MenuTarget
 import java.lang.ref.WeakReference
 
 private const val ENDPOINT_TAG = "com.google.android.libraries.youtube.innertube.endpoint.tag"
@@ -25,14 +26,7 @@ private const val MENU_COMMAND = 98150882
 private const val ELEMENT_COMMAND = 204158123
 private const val SHOW_SHEET = 278463287
 
-private const val MENU_ITEMS = 1
-private const val ITEM_COMMAND = 3
-private const val QUEUE_ADD_ENDPOINT = 163162354
-private const val QUEUE_TARGET = 1
-internal const val TARGET_VIDEO_ID = 1
-internal const val TARGET_PLAYLIST_ID = 2
-
-internal val QUEUE_ADD_TAG = fieldTag(QUEUE_ADD_ENDPOINT)
+internal val QUEUE_ADD_TAG = fieldTag(MenuTarget.ENDPOINT)
 
 // A playlist's or album's ID behind its length byte. A page also names its mix, RDAMPL and the ID, which is another list.
 private val PLAYLIST_ID = Regex("[\\x0b-\\x40](?=((?:PL|OLAK5uy_|RDCLAK5uy_)[\\w-]+))")
@@ -54,9 +48,9 @@ fun onVideoChanged(videoId: String?) {
 
 @Export
 fun onMenuOpened(menu: ByteArray) {
-    menuDownload = queueTarget(menu)?.let { target ->
-        Proto.string(target, TARGET_VIDEO_ID)?.let(::offlineUpsell)
-            ?: Proto.string(target, TARGET_PLAYLIST_ID)?.let(::playlistOfflineUpsell)
+    menuDownload = MenuTarget.of(menu)?.let { target ->
+        target.videoId?.let(::offlineUpsell)
+            ?: target.playlistId?.let(::playlistOfflineUpsell)
     }
 }
 
@@ -89,19 +83,6 @@ private fun holdsOtherCommands(command: ByteArray): Boolean {
     val elementCommand = fields.bytes(ELEMENT_COMMAND) ?: return false
     return Proto.fields(elementCommand).none { it.number == SHOW_SHEET }
 }
-
-// The menu's Play next and Add to queue name the song, playlist or album the menu is about.
-internal fun queueTarget(menu: ByteArray): ByteArray? =
-    Proto.fields(menu)
-        .filter { it.number == MENU_ITEMS }
-        .mapNotNull { it.bytes }
-        .flatMap { Proto.fields(it) }
-        .filter { it.wireType == Proto.WIRE_LENGTH }
-        .firstNotNullOfOrNull { renderer ->
-            Proto.bytes(checkNotNull(renderer.bytes), ITEM_COMMAND)
-                ?.let { Proto.bytes(it, QUEUE_ADD_ENDPOINT) }
-                ?.let { Proto.bytes(it, QUEUE_TARGET) }
-        }
 
 private fun playlistId(element: ByteArray): String? =
     PLAYLIST_ID.findAll(String(element, Charsets.ISO_8859_1)).firstNotNullOfOrNull { match ->

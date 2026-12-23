@@ -9,7 +9,6 @@ import android.content.Context
 import android.view.View
 import app.reseam.bundle.findActivity
 import app.reseam.runtime.Export
-import app.reseam.youtube.core.Proto
 import app.reseam.youtube.core.contains
 import app.reseam.youtube.savetodevice.OFFLINE_PLAYLIST_ENDPOINT
 import app.reseam.youtube.savetodevice.OFFLINE_VIDEO_ENDPOINT
@@ -22,6 +21,7 @@ import app.reseam.youtube.savetodevice.removePlaylistsWith
 import app.reseam.youtube.savetodevice.removeVideosWith
 import app.reseam.youtube.savetodevice.saveMenuItem
 import app.reseam.youtube.savetodevice.videoSave
+import app.reseam.youtubemusic.queue.MenuTarget
 import app.reseam.youtubemusic.settings.YouTubeMusicSettings
 
 // An icon YouTube Music draws in menus: a phone with an arrow into it.
@@ -74,12 +74,12 @@ fun addItems(context: Context, menu: ByteArray, items: MutableList<Any?>?) {
 // Below the Download of a song, playlist or album that is not downloaded, which is the one that carries an upsell. A
 // playlist's or album's page has its Download outside the menu, which gets the item below Add to queue.
 private fun addNewSave(context: Context, menu: ByteArray, items: MutableList<Any?>) {
-    val target = queueTarget(menu) ?: return
+    val target = MenuTarget.of(menu) ?: return
     val bytes = items.map { it?.let(::itemBytes) ?: ByteArray(0) }
     if (bytes.any { item -> DOWNLOADED_MARKS.any(item::contains) }) return
     val download = bytes.indexOfFirst { item -> DOWNLOAD_MARKS.any(item::contains) }
-    val videoId = Proto.string(target, TARGET_VIDEO_ID)
-    val playlistId = Proto.string(target, TARGET_PLAYLIST_ID)
+    val videoId = target.videoId
+    val playlistId = target.playlistId
     val save =
         when {
             videoId != null && download >= 0 -> videoSave(videoId, offlineUpsell(videoId), ICON_OPEN_IN_PHONE)
