@@ -54,6 +54,7 @@
     <string name="splash_screen_animation_style_8">30 FPS, black and white</string>
     <string name="custom_branding_icon_original">Original</string>
     <string name="custom_branding_icon_reseam" translatable="false">Reseam</string>
+    <string name="custom_branding_icon_green">Green YouTube</string>
     <string name="change_header_logo_default">Default</string>
     <string name="change_header_logo_premium">Premium</string>
     <string name="change_header_logo_reseam" translatable="false">Reseam</string>

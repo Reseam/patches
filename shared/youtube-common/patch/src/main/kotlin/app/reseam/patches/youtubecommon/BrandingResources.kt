@@ -11,6 +11,7 @@ import app.reseam.patch.settings.DisplayText
 
 private object CustomBrandingResources
 internal const val CUSTOM = "custom"
+internal val brandIcons = mapOf("reseam" to "reseam_launcher", "green" to "reseam_launcher_green")
 private val densities = listOf("mdpi", "hdpi", "xhdpi", "xxhdpi", "xxxhdpi")
 private val iconLayers = listOf("foreground", "background")
 
@@ -24,10 +25,12 @@ internal fun ChoiceSetting.withCustom(title: DisplayText?) =
 /** The value an alias stands for when its setting offers it, and the setting's default otherwise. */
 internal fun ChoiceSetting.offered(value: String) = value.takeIf { choices.any { it.value == value } } ?: default
 
-internal fun PatchRuntime.addBrandingIcons(icon: OptionPath?) {
+internal fun PatchRuntime.addBrandingIcons(launchers: List<String>, icon: OptionPath?) {
     listOf(
         "reseam_adaptive_background.xml",
         "reseam_adaptive_monochrome.xml",
+        "reseam_green_foreground.xml",
+        "reseam_green_monochrome.xml",
         "reseam_notification_icon.xml",
     ).forEach { file ->
         val name = file.removeSuffix(".xml")
@@ -35,18 +38,13 @@ internal fun PatchRuntime.addBrandingIcons(icon: OptionPath?) {
         resources.addFile("drawable", name, path, asset("drawable/$file"))
     }
 
-    val adaptiveIconPath = "res/mipmap-anydpi-v26/reseam_launcher.xml"
-    resources.addFile("mipmap", "reseam_launcher", adaptiveIconPath, asset("mipmap-anydpi-v26/reseam_launcher.xml"), "anydpi-v26")
-
-    densities.forEach { density ->
-        val path = "res/mipmap-$density/reseam_launcher.png"
-        resources.addFile(
-            "mipmap",
-            "reseam_launcher",
-            path,
-            asset("mipmap-$density/reseam_launcher.png"),
-            density,
-        )
+    for (launcher in launchers) {
+        val adaptiveIconPath = "mipmap-anydpi-v26/$launcher.xml"
+        resources.addFile("mipmap", launcher, "res/$adaptiveIconPath", asset(adaptiveIconPath), "anydpi-v26")
+        densities.forEach { density ->
+            val path = "mipmap-$density/$launcher.png"
+            resources.addFile("mipmap", launcher, "res/$path", asset(path), density)
+        }
     }
 
     if (icon != null) {

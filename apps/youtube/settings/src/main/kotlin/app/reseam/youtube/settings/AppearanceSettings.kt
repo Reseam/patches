@@ -192,6 +192,7 @@ object AppearanceSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
                 listOf(
                     Choice("original", YouTubeStrings.customBrandingIconOriginal),
                     Choice("reseam", YouTubeStrings.customBrandingIconReseam),
+                    Choice("green", YouTubeStrings.customBrandingIconGreen),
                 ),
         )
     val changeHeaderLogo by

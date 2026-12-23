@@ -66,9 +66,8 @@ fun customBrandingFor(
     fun names(name: String?) = nameSetting.withCustom(name?.let(::Verbatim))
     fun icons(icon: OptionPath?) = iconSetting.withCustom(icon?.let { YouTubeCommonStrings.customBrandingIconCustom })
     fun iconResource(style: String, original: String) = when (style) {
-        "reseam" -> "@mipmap/reseam_launcher"
         CUSTOM -> "@mipmap/reseam_launcher_custom"
-        else -> original
+        else -> brandIcons[style]?.let { "@mipmap/$it" } ?: original
     }
     settings(host) {
         listOf(section(page, section, names(options.getOrNull(customName)), icons(options.getOrNull(customIcon))))
@@ -84,7 +83,7 @@ fun customBrandingFor(
         val originalIcon = manifest.edit { findByTag("application").single()["android:icon"] }
             ?.let(::resourceRef)?.let(resources::reference)
             ?: error("the application has no launcher icon")
-        addBrandingIcons(icon)
+        addBrandingIcons(iconSetting.choices.mapNotNull { brandIcons[it.value] }, icon)
 
         manifest.setAttributeString("application", "label", "@string/reseam_branding_name_${names.default}")
         val nameValues = nameSetting.choices.map { it.value } + CUSTOM
