@@ -10,6 +10,9 @@ import app.reseam.youtube.core.debug
 import java.util.concurrent.atomic.AtomicReference
 
 object EngagementPanel {
+    /** The ID of the panel that opened, or nothing when it closed. */
+    val onChange = Event<String>()
+
     private val panelId = AtomicReference("")
     @Volatile private var openedInFullscreen = false
 
@@ -28,12 +31,15 @@ object EngagementPanel {
         openedInFullscreen = PlayerType.current == PlayerType.WATCH_WHILE_FULLSCREEN
         this.panelId.set(panelId)
         Logger.debug { "Engagement panel opened: $panelId" }
+        onChange.fire(panelId)
     }
 
     @Export
     @JvmStatic
     fun close() {
         val panelId = this.panelId.getAndSet("")
-        if (panelId.isNotEmpty()) Logger.debug { "Engagement panel closed: $panelId" }
+        if (panelId.isEmpty()) return
+        Logger.debug { "Engagement panel closed: $panelId" }
+        onChange.fire("")
     }
 }
