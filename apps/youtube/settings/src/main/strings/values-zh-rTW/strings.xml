@@ -49,6 +49,7 @@
     <string name="splash_screen_animation_style_7">30 FPS，5 秒</string>
     <string name="splash_screen_animation_style_8">30 FPS，黑白</string>
     <string name="custom_branding_icon_original">原始</string>
+    <string name="custom_branding_icon_green">綠色 YouTube</string>
     <string name="change_header_logo_default">預設</string>
     <string name="change_header_logo_premium">Premium</string>
     <string name="change_header_logo_reseam_logo">Reseam 圖示</string>
@@ -141,6 +142,8 @@
     <string name="spoof_device_dimensions_summary">回報最小和最大的螢幕，讓 YouTube 提供所有畫質。</string>
     <string name="pause_on_audio_interrupt">音訊中斷時暫停</string>
     <string name="pause_on_audio_interrupt_summary">其他應用程式播放聲音時暫停，而不是降低音量。</string>
+    <string name="keep_playing_on_audio_interrupt">其他應用程式播放聲音時繼續播放</string>
+    <string name="keep_playing_on_audio_interrupt_summary">通話仍會暫停影片。此設定優先於「音訊中斷時暫停」。</string>
     <string name="open_links_externally">在瀏覽器中開啟連結</string>
     <string name="use_android_share_menu">使用 Android 分享選單</string>
     <string name="use_android_share_menu_summary">分享按鈕會開啟手機的分享選單，而不是 YouTube 的選單。</string>
@@ -230,6 +233,8 @@
     <string name="hide_chips_shelf_summary">隱藏動態中的主題方塊列。</string>
     <string name="hide_community_button">隱藏社群按鈕</string>
     <string name="hide_community_posts">隱藏社群貼文</string>
+    <string name="playback_in_feeds_on_tablets">在平板電腦的首頁動態中播放影片</string>
+    <string name="playback_in_feeds_on_tablets_summary">首頁會顯示與手機相同的卡片，在舊版 YouTube 中為單欄寬卡片。搜尋結果不會播放。「在動態中播放」會出現在 YouTube 設定中。</string>
     <string name="remove_feed_scroll_speed_limit">移除動態捲動速度限制</string>
     <string name="remove_feed_scroll_speed_limit_summary">讓動態可以像手機上的其他清單一樣快速捲動。</string>
     <string name="stop_automatic_feed_refresh">停止動態自動重新整理</string>
@@ -342,6 +347,8 @@
     <string name="hide_comments_thanks_button">隱藏留言中的「感謝」按鈕</string>
     <string name="remove_comments_search_links">移除留言中的搜尋連結</string>
     <string name="remove_comments_search_links_summary">YouTube 連結至搜尋的字詞會變成一般文字。</string>
+    <string name="translate_comments">自動翻譯留言</string>
+    <string name="translate_comments_summary">使用 YouTube 內建的翻譯。輕觸「查看原文」可閱讀留言原文。</string>
     <string name="hide_keyword_content_home">在首頁依關鍵字篩選</string>
     <string name="hide_keyword_content_home_summary">隱藏首頁中與下方詞組相符的影片。</string>
     <string name="hide_keyword_content_subscriptions">在訂閱內容中依關鍵字篩選</string>
@@ -383,7 +390,7 @@
     <string name="hide_shorts_like_button">隱藏 Shorts 喜歡按鈕</string>
     <string name="hide_shorts_like_fountain">隱藏 Shorts 喜歡噴泉</string>
     <string name="hide_shorts_like_fountain_summary">隱藏喜歡動畫。</string>
-    <string name="hide_shorts_live_preview">隱藏 Shorts 直播預覽</string>
+    <string name="hide_shorts_live_preview">隱藏 Shorts 中的直播</string>
     <string name="hide_shorts_location_label">隱藏 Shorts 位置標籤</string>
     <string name="hide_shorts_paused_overlay_buttons">隱藏 Shorts 暫停時的疊加按鈕</string>
     <string name="hide_shorts_paused_overlay_buttons_summary">隱藏 Short 暫停時顯示的按鈕。</string>
@@ -417,6 +424,10 @@
     <string name="disable_resuming_shorts_on_startup_summary">啟動時開啟首頁，而不是上次看的 Short。</string>
     <string name="play_shorts_as_videos">以一般影片播放 Shorts</string>
     <string name="play_shorts_as_videos_summary">Shorts 分頁仍使用 Shorts 播放器。</string>
+    <string name="keep_shorts_out_of_history">不將 Shorts 記入觀看記錄</string>
+    <string name="keep_shorts_out_of_history_summary">這些觀看次數也不會計入創作者的數據。</string>
+    <string name="hold_to_speed_up_shorts">按住以加速播放 Shorts</string>
+    <string name="hold_to_speed_up_shorts_summary">按住任意位置即以按住時的播放速度播放 Shorts。其選單仍在 ⋮ 按鈕中。</string>
     <string name="turn_off_shorts">關閉 Shorts</string>
     <string name="turn_off_shorts_summary">在動態、搜尋和導覽列中隱藏 Shorts，並在一般播放器中開啟 Shorts 連結。</string>
     <string name="open_videos_fullscreen">以全螢幕開啟影片</string>
@@ -454,6 +465,8 @@
     <string name="caption_language_off">關閉</string>
     <string name="second_caption_language">第二字幕語言</string>
     <string name="second_caption_language_summary">在下方一行以此語言再次顯示每則字幕。</string>
+    <string name="word_captions">逐字顯示自動產生的字幕</string>
+    <string name="word_captions_summary">不能與第二字幕語言同時使用。</string>
     <string name="caption_language_app">應用程式語言</string>
     <string name="disable_like_subscribe_glow">停用喜歡和訂閱光暈</string>
     <string name="hide_like_dislike_button">隱藏喜歡和不喜歡按鈕</string>
@@ -526,6 +539,11 @@
     <string name="continue_watching_off">關閉</string>
     <string name="keep_post_images_zoomed">保持貼文圖片放大</string>
     <string name="keep_post_images_zoomed_summary">雙指放大後，貼文中的圖片會保持放大。輕觸兩下、雙指捏合或返回即可關閉。</string>
+    <string name="open_post_images_fullscreen">以全螢幕開啟貼文圖片</string>
+    <string name="open_post_images_fullscreen_summary">在動態中輕觸圖片時，不再先開啟貼文。</string>
+    <string name="image_viewer_position">圖片 <xliff:g id="number">%1$d</xliff:g>/<xliff:g id="count">%2$d</xliff:g></string>
+    <string name="image_viewer_close">關閉</string>
+    <string name="image_viewer_failed">無法載入圖片。輕觸即可重試。</string>
     <string name="long_press_to_select_text">長按選取文字</string>
     <string name="long_press_to_select_text_summary">長按標題、留言、說明或貼文即可選取或複製其文字。</string>
     <string name="select_text_copied">已複製文字</string>
@@ -547,6 +565,8 @@
     <string name="seekbar_custom_color_primary_summary">已播放部分的顏色。</string>
     <string name="seekbar_custom_color_accent">進度列強調色</string>
     <string name="seekbar_custom_color_accent_summary">進度列漸層的顏色。</string>
+    <string name="seekbar_custom_color_unplayed">進度列未播放部分的顏色</string>
+    <string name="seekbar_custom_color_unplayed_summary">你尚未觀看部分的顏色。</string>
     <string name="hide_seekbar">隱藏進度列</string>
     <string name="hide_seekbar_thumbnail">隱藏縮圖進度列</string>
     <string name="hide_seekbar_thumbnail_summary">隱藏影片縮圖上的進度列。</string>
@@ -562,10 +582,16 @@
     <string name="custom_branding_name_summary">啟動器圖示下方的名稱。</string>
     <string name="custom_branding_icon">應用程式圖示</string>
     <string name="change_header_logo">頂端標誌</string>
+    <string name="player_button_style">播放器按鈕樣式</string>
+    <string name="player_button_style_bold">粗</string>
+    <string name="player_button_style_thin">細</string>
     <string name="copy_video_url">複製連結按鈕</string>
     <string name="copy_video_url_timestamp">複製含時間的連結按鈕</string>
     <string name="transcript">轉錄稿按鈕</string>
     <string name="transcript_summary">複製影片字幕或儲存為文字檔。</string>
+    <string name="lock_screen_button">鎖定螢幕按鈕</string>
+    <string name="lock_screen_button_summary">在你解鎖之前，阻擋對播放器的觸控操作。</string>
+    <string name="lock_screen_button_description">鎖定螢幕</string>
     <string name="external_downloader">外部下載工具按鈕</string>
     <string name="external_downloader_summary">新增一個將影片傳送到下載工具應用程式的播放器按鈕。</string>
     <string name="external_downloader_action_button">以外部下載工具執行「下載」</string>
@@ -587,6 +613,8 @@
     <string name="external_downloader_package_name">外部下載工具套件</string>
     <string name="external_downloader_package_name_summary">下載工具應用程式的套件名稱。</string>
     <string name="disable_autoplay_in_playlists">停用播放清單和佇列中的自動播放</string>
+    <string name="disable_autoplay_in_playlists_button">播放清單自動播放按鈕</string>
+    <string name="disable_autoplay_in_playlists_button_summary">播放播放清單或佇列時，在播放器中切換自動播放。</string>
     <string name="fullscreen_video_size">全螢幕影片大小</string>
     <string name="fullscreen_video_size_summary">填滿會裁掉邊緣，延展會讓畫面變形。</string>
     <string name="fullscreen_video_zoom">全螢幕縮放（%）</string>
@@ -597,10 +625,17 @@
     <string name="disable_pinch_to_zoom">停用雙指縮放</string>
     <string name="play_playlists_in_reverse">反向播放播放清單</string>
     <string name="play_playlists_in_reverse_summary">自動播放會從播放清單的最後一部影片播到第一部。</string>
+    <string name="skip_members_only_videos">略過播放清單中的會員專屬影片</string>
+    <string name="skip_members_only_videos_summary">也會略過付費影片和其他你無法播放的影片。</string>
+    <string name="play_playlists_in_reverse_button">反向播放按鈕</string>
+    <string name="play_playlists_in_reverse_button_summary">在播放器中切換播放清單的播放方向。</string>
     <string name="disable_inactivity_pause">停用閒置暫停</string>
     <string name="disable_inactivity_pause_summary">繼續播放，而不是暫停並詢問你是否還在觀看。</string>
     <string name="loop_video">重複播放影片</string>
     <string name="loop_video_button">重複播放影片按鈕</string>
+    <string name="save_kids_videos">儲存為兒童打造的影片</string>
+    <string name="save_kids_videos_summary">在這些影片下方的 ⋮ 選單中加入「儲存」，用來將影片加入播放清單。</string>
+    <string name="save_kids_videos_row">儲存</string>
     <string name="video_quality_default">Wi-Fi 的預設畫質</string>
     <string name="video_quality_default_summary">在 Wi-Fi 和其他不計量的網路上，YouTube 自行選擇的最高畫質。</string>
     <string name="video_quality_default_mobile">行動數據的預設畫質</string>
@@ -614,6 +649,8 @@
     <string name="advanced_video_quality_menu_summary">開啟完整的畫質清單，而不是快速選單。</string>
     <string name="hide_premium_video_quality">隱藏 Premium 影片畫質</string>
     <string name="video_quality_dialog_button">影片畫質按鈕</string>
+    <string name="hide_video_quality_button_border">隱藏畫質按鈕的邊框</string>
+    <string name="hide_video_quality_button_border_summary">以較大的文字顯示影片畫質。</string>
     <string name="custom_playback_speed_menu">自訂速度選單</string>
     <string name="custom_playback_speed_menu_summary">YouTube 開啟速度選單時顯示你的速度。</string>
     <string name="restore_old_playback_speed_menu">舊版速度選單</string>
@@ -624,6 +661,7 @@
     <string name="playback_speed_tap_and_hold_summary">按住播放器時的速度。</string>
     <string name="playback_speed_default">預設播放速度</string>
     <string name="playback_speed_default_summary">新影片開始播放時的速度，設為 0 則維持不變。</string>
+    <string name="music_videos_at_normal_speed">以正常速度播放音樂影片</string>
     <string name="remember_playback_speed">記住播放速度</string>
     <string name="remember_playback_speed_summary">之後的影片使用你上次選擇的速度。</string>
     <string name="playback_speed_dialog_button">播放速度按鈕</string>

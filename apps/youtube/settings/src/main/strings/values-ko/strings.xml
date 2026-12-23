@@ -49,6 +49,7 @@
     <string name="splash_screen_animation_style_7">30 FPS, 5초</string>
     <string name="splash_screen_animation_style_8">30 FPS, 흑백</string>
     <string name="custom_branding_icon_original">원본</string>
+    <string name="custom_branding_icon_green">초록색 YouTube</string>
     <string name="change_header_logo_default">기본값</string>
     <string name="change_header_logo_premium">Premium</string>
     <string name="change_header_logo_reseam_logo">Reseam 아이콘</string>
@@ -141,6 +142,8 @@
     <string name="spoof_device_dimensions_summary">가장 작은 화면과 가장 큰 화면을 보고해 YouTube가 모든 화질을 제공하게 합니다.</string>
     <string name="pause_on_audio_interrupt">오디오 중단 시 일시중지</string>
     <string name="pause_on_audio_interrupt_summary">다른 앱이 소리를 재생하면 볼륨을 낮추지 않고 일시중지합니다.</string>
+    <string name="keep_playing_on_audio_interrupt">다른 앱에서 소리가 나도 계속 재생</string>
+    <string name="keep_playing_on_audio_interrupt_summary">통화 시에는 동영상이 일시중지됩니다. \'오디오 중단 시 일시중지\'보다 우선합니다.</string>
     <string name="open_links_externally">브라우저에서 링크 열기</string>
     <string name="use_android_share_menu">Android 공유 메뉴 사용</string>
     <string name="use_android_share_menu_summary">공유 버튼이 YouTube 메뉴 대신 휴대전화의 공유 메뉴를 엽니다.</string>
@@ -230,6 +233,8 @@
     <string name="hide_chips_shelf_summary">피드의 주제 칩 행을 숨깁니다.</string>
     <string name="hide_community_button">커뮤니티 버튼 숨기기</string>
     <string name="hide_community_posts">커뮤니티 게시물 숨기기</string>
+    <string name="playback_in_feeds_on_tablets">태블릿 홈 피드에서 동영상 재생</string>
+    <string name="playback_in_feeds_on_tablets_summary">홈에 휴대전화와 같은 카드가 표시되며, 이전 YouTube 버전에서는 넓은 한 열로 표시됩니다. 검색결과는 재생되지 않습니다. \'피드에서 재생\'은 YouTube 설정에 표시됩니다.</string>
     <string name="remove_feed_scroll_speed_limit">피드 스크롤 속도 제한 해제</string>
     <string name="remove_feed_scroll_speed_limit_summary">피드를 휴대전화의 다른 목록만큼 빠르게 스크롤할 수 있게 합니다.</string>
     <string name="stop_automatic_feed_refresh">피드 자동 새로고침 중지</string>
@@ -342,6 +347,8 @@
     <string name="hide_comments_thanks_button">댓글의 감사 버튼 숨기기</string>
     <string name="remove_comments_search_links">댓글에서 검색 링크 제거</string>
     <string name="remove_comments_search_links_summary">YouTube가 검색에 연결한 단어를 일반 텍스트로 바꿉니다.</string>
+    <string name="translate_comments">댓글 자동 번역</string>
+    <string name="translate_comments_summary">YouTube의 번역을 사용합니다. 작성된 그대로 댓글을 읽으려면 \'원본 보기\'를 탭하세요.</string>
     <string name="hide_keyword_content_home">홈에서 키워드 필터링</string>
     <string name="hide_keyword_content_home_summary">아래 문구와 일치하는 홈 동영상을 숨깁니다.</string>
     <string name="hide_keyword_content_subscriptions">구독에서 키워드 필터링</string>
@@ -383,7 +390,7 @@
     <string name="hide_shorts_like_button">Shorts 좋아요 버튼 숨기기</string>
     <string name="hide_shorts_like_fountain">Shorts 좋아요 분수 효과 숨기기</string>
     <string name="hide_shorts_like_fountain_summary">좋아요 애니메이션을 숨깁니다.</string>
-    <string name="hide_shorts_live_preview">Shorts 라이브 미리보기 숨기기</string>
+    <string name="hide_shorts_live_preview">Shorts에서 라이브 방송 숨기기</string>
     <string name="hide_shorts_location_label">Shorts 위치 라벨 숨기기</string>
     <string name="hide_shorts_paused_overlay_buttons">Shorts 일시중지 오버레이 버튼 숨기기</string>
     <string name="hide_shorts_paused_overlay_buttons_summary">Short를 일시중지하면 표시되는 버튼을 숨깁니다.</string>
@@ -417,6 +424,10 @@
     <string name="disable_resuming_shorts_on_startup_summary">시작할 때 마지막 Short 대신 홈을 엽니다.</string>
     <string name="play_shorts_as_videos">Shorts를 일반 동영상으로 재생</string>
     <string name="play_shorts_as_videos_summary">Shorts 탭은 계속 Shorts 플레이어를 사용합니다.</string>
+    <string name="keep_shorts_out_of_history">시청 기록에 Shorts 남기지 않기</string>
+    <string name="keep_shorts_out_of_history_summary">크리에이터의 조회수에도 집계되지 않습니다.</string>
+    <string name="hold_to_speed_up_shorts">길게 눌러 Shorts 빠르게 재생</string>
+    <string name="hold_to_speed_up_shorts_summary">어디든 길게 누르면 길게 눌렀을 때 재생 속도로 Shorts를 재생합니다. 메뉴는 ⋮ 버튼에 그대로 있습니다.</string>
     <string name="turn_off_shorts">Shorts 끄기</string>
     <string name="turn_off_shorts_summary">피드, 검색, 내비게이션 바에서 Shorts를 숨기고 Shorts 링크를 일반 플레이어에서 엽니다.</string>
     <string name="open_videos_fullscreen">동영상을 전체 화면으로 열기</string>
@@ -454,6 +465,8 @@
     <string name="caption_language_off">사용 안함</string>
     <string name="second_caption_language">두 번째 자막 언어</string>
     <string name="second_caption_language_summary">각 자막을 이 언어로 한 번 더, 아래 줄에 표시합니다.</string>
+    <string name="word_captions">단어별 자동 생성 자막</string>
+    <string name="word_captions_summary">두 번째 자막 언어와 함께 사용되지 않습니다.</string>
     <string name="caption_language_app">앱 언어</string>
     <string name="disable_like_subscribe_glow">좋아요 및 구독 빛 효과 사용 중지</string>
     <string name="hide_like_dislike_button">좋아요 및 싫어요 버튼 숨기기</string>
@@ -526,6 +539,11 @@
     <string name="continue_watching_off">사용 안 함</string>
     <string name="keep_post_images_zoomed">게시물 이미지 확대 유지</string>
     <string name="keep_post_images_zoomed_summary">두 손가락으로 확대한 게시물 이미지가 확대된 상태로 유지됩니다. 닫으려면 두 번 탭하거나 손가락을 오므리거나 뒤로 가세요.</string>
+    <string name="open_post_images_fullscreen">게시물 이미지를 전체 화면으로 열기</string>
+    <string name="open_post_images_fullscreen_summary">피드에서 이미지를 탭해도 게시물이 먼저 열리지 않습니다.</string>
+    <string name="image_viewer_position">이미지 <xliff:g id="number">%1$d</xliff:g>/<xliff:g id="count">%2$d</xliff:g></string>
+    <string name="image_viewer_close">닫기</string>
+    <string name="image_viewer_failed">이미지를 불러올 수 없습니다. 다시 시도하려면 탭하세요.</string>
     <string name="long_press_to_select_text">길게 눌러 텍스트 선택</string>
     <string name="long_press_to_select_text_summary">제목, 댓글, 설명 또는 게시물을 길게 눌러 텍스트를 선택하거나 복사하세요.</string>
     <string name="select_text_copied">텍스트를 복사했습니다</string>
@@ -547,6 +565,8 @@
     <string name="seekbar_custom_color_primary_summary">재생된 부분의 색상입니다.</string>
     <string name="seekbar_custom_color_accent">탐색 바 강조 색상</string>
     <string name="seekbar_custom_color_accent_summary">탐색 바 그라데이션의 색상입니다.</string>
+    <string name="seekbar_custom_color_unplayed">탐색 바의 재생되지 않은 부분 색상</string>
+    <string name="seekbar_custom_color_unplayed_summary">아직 시청하지 않은 부분의 색상입니다.</string>
     <string name="hide_seekbar">탐색 바 숨기기</string>
     <string name="hide_seekbar_thumbnail">썸네일 진행률 표시줄 숨기기</string>
     <string name="hide_seekbar_thumbnail_summary">동영상 썸네일의 진행률 표시줄을 숨깁니다.</string>
@@ -562,10 +582,16 @@
     <string name="custom_branding_name_summary">런처 아이콘 아래에 표시되는 이름입니다.</string>
     <string name="custom_branding_icon">앱 아이콘</string>
     <string name="change_header_logo">헤더 로고</string>
+    <string name="player_button_style">플레이어 버튼 스타일</string>
+    <string name="player_button_style_bold">굵게</string>
+    <string name="player_button_style_thin">얇게</string>
     <string name="copy_video_url">링크 복사 버튼</string>
     <string name="copy_video_url_timestamp">시간 포함 링크 복사 버튼</string>
     <string name="transcript">스크립트 버튼</string>
     <string name="transcript_summary">동영상 자막을 복사하거나 텍스트 파일로 저장합니다.</string>
+    <string name="lock_screen_button">화면 잠금 버튼</string>
+    <string name="lock_screen_button_summary">잠금을 해제할 때까지 플레이어 터치를 차단합니다.</string>
+    <string name="lock_screen_button_description">화면 잠금</string>
     <string name="external_downloader">외부 다운로더 버튼</string>
     <string name="external_downloader_summary">동영상을 다운로더 앱으로 보내는 플레이어 버튼을 추가합니다.</string>
     <string name="external_downloader_action_button">다운로드에 외부 다운로더 사용</string>
@@ -587,6 +613,8 @@
     <string name="external_downloader_package_name">외부 다운로더 패키지</string>
     <string name="external_downloader_package_name_summary">다운로더 앱의 패키지 이름입니다.</string>
     <string name="disable_autoplay_in_playlists">재생목록 및 현재 재생목록 자동 재생 사용 중지</string>
+    <string name="disable_autoplay_in_playlists_button">재생목록 자동재생 버튼</string>
+    <string name="disable_autoplay_in_playlists_button_summary">재생목록이나 현재 재생목록이 재생되는 동안 플레이어에서 자동재생을 전환합니다.</string>
     <string name="fullscreen_video_size">전체 화면 동영상 크기</string>
     <string name="fullscreen_video_size_summary">채우기는 가장자리를 자르고, 늘이기는 화면을 왜곡합니다.</string>
     <string name="fullscreen_video_zoom">전체 화면 확대(%)</string>
@@ -597,10 +625,17 @@
     <string name="disable_pinch_to_zoom">손가락으로 확대 사용 중지</string>
     <string name="play_playlists_in_reverse">재생목록 역순 재생</string>
     <string name="play_playlists_in_reverse_summary">자동재생이 재생목록의 마지막 동영상에서 첫 동영상으로 진행됩니다.</string>
+    <string name="skip_members_only_videos">재생목록의 회원 전용 동영상 건너뛰기</string>
+    <string name="skip_members_only_videos_summary">유료 동영상과 재생할 수 없는 다른 동영상도 건너뜁니다.</string>
+    <string name="play_playlists_in_reverse_button">역순 재생 버튼</string>
+    <string name="play_playlists_in_reverse_button_summary">플레이어에서 재생목록의 재생 방향을 바꿉니다.</string>
     <string name="disable_inactivity_pause">비활성 일시중지 사용 중지</string>
     <string name="disable_inactivity_pause_summary">계속 시청 중인지 묻기 위해 일시중지하지 않고 재생을 계속합니다.</string>
     <string name="loop_video">동영상 반복</string>
     <string name="loop_video_button">동영상 반복 버튼</string>
+    <string name="save_kids_videos">아동용 동영상 저장</string>
+    <string name="save_kids_videos_summary">이러한 동영상 아래의 ⋮ 메뉴에 저장을 추가해 재생목록에 넣을 수 있게 합니다.</string>
+    <string name="save_kids_videos_row">저장</string>
     <string name="video_quality_default">Wi-Fi 기본 화질</string>
     <string name="video_quality_default_summary">Wi-Fi 및 기타 무제한 네트워크에서 YouTube가 스스로 선택하는 최고 화질입니다.</string>
     <string name="video_quality_default_mobile">모바일 데이터 기본 화질</string>
@@ -614,6 +649,8 @@
     <string name="advanced_video_quality_menu_summary">빠른 메뉴 대신 전체 화질 목록을 엽니다.</string>
     <string name="hide_premium_video_quality">Premium 동영상 화질 숨기기</string>
     <string name="video_quality_dialog_button">동영상 화질 버튼</string>
+    <string name="hide_video_quality_button_border">화질 버튼 테두리 숨기기</string>
+    <string name="hide_video_quality_button_border_summary">동영상 화질을 더 큰 텍스트로 표시합니다.</string>
     <string name="custom_playback_speed_menu">맞춤 속도 메뉴</string>
     <string name="custom_playback_speed_menu_summary">YouTube가 속도 메뉴를 열 때 내 속도를 표시합니다.</string>
     <string name="restore_old_playback_speed_menu">이전 속도 메뉴</string>
@@ -624,6 +661,7 @@
     <string name="playback_speed_tap_and_hold_summary">플레이어를 길게 누르고 있을 때의 속도입니다.</string>
     <string name="playback_speed_default">기본 재생 속도</string>
     <string name="playback_speed_default_summary">새 동영상의 시작 속도이며, 0이면 그대로 둡니다.</string>
+    <string name="music_videos_at_normal_speed">뮤직비디오를 보통 속도로 재생</string>
     <string name="remember_playback_speed">재생 속도 기억</string>
     <string name="remember_playback_speed_summary">이후 동영상에 마지막으로 선택한 속도를 사용합니다.</string>
     <string name="playback_speed_dialog_button">재생 속도 버튼</string>

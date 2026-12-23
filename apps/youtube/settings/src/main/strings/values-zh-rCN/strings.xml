@@ -49,6 +49,7 @@
     <string name="splash_screen_animation_style_7">30 FPS，5 秒</string>
     <string name="splash_screen_animation_style_8">30 FPS，黑白</string>
     <string name="custom_branding_icon_original">原始</string>
+    <string name="custom_branding_icon_green">绿色 YouTube</string>
     <string name="change_header_logo_default">默认</string>
     <string name="change_header_logo_premium">Premium</string>
     <string name="change_header_logo_reseam_logo">Reseam 图标</string>
@@ -141,6 +142,8 @@
     <string name="spoof_device_dimensions_summary">报告最小和最大的屏幕，让 YouTube 提供所有画质。</string>
     <string name="pause_on_audio_interrupt">音频中断时暂停</string>
     <string name="pause_on_audio_interrupt_summary">其他应用播放声音时暂停，而不是降低音量。</string>
+    <string name="keep_playing_on_audio_interrupt">其他应用播放声音时继续播放</string>
+    <string name="keep_playing_on_audio_interrupt_summary">通话仍会暂停视频。此设置优先于“音频中断时暂停”。</string>
     <string name="open_links_externally">在浏览器中打开链接</string>
     <string name="use_android_share_menu">使用 Android 分享菜单</string>
     <string name="use_android_share_menu_summary">分享按钮会打开手机的分享菜单，而不是 YouTube 的菜单。</string>
@@ -230,6 +233,8 @@
     <string name="hide_chips_shelf_summary">隐藏推荐流中的主题标签行。</string>
     <string name="hide_community_button">隐藏社区按钮</string>
     <string name="hide_community_posts">隐藏社区帖子</string>
+    <string name="playback_in_feeds_on_tablets">在平板电脑的首页推荐流中播放视频</string>
+    <string name="playback_in_feeds_on_tablets_summary">首页会显示与手机相同的卡片，在旧版 YouTube 中为单列宽卡片。搜索结果不会播放。“在信息流中播放”会出现在 YouTube 设置中。</string>
     <string name="remove_feed_scroll_speed_limit">移除推荐流滚动速度限制</string>
     <string name="remove_feed_scroll_speed_limit_summary">让推荐流可以像手机上其他列表一样快速滚动。</string>
     <string name="stop_automatic_feed_refresh">停止推荐流自动刷新</string>
@@ -342,6 +347,8 @@
     <string name="hide_comments_thanks_button">隐藏评论中的“感谢”按钮</string>
     <string name="remove_comments_search_links">移除评论中的搜索链接</string>
     <string name="remove_comments_search_links_summary">YouTube 链接到搜索的词语会变为普通文字。</string>
+    <string name="translate_comments">自动翻译评论</string>
+    <string name="translate_comments_summary">使用 YouTube 自带的翻译。点按“查看原文”可阅读评论原文。</string>
     <string name="hide_keyword_content_home">在首页按关键词过滤</string>
     <string name="hide_keyword_content_home_summary">隐藏首页中与下方短语匹配的视频。</string>
     <string name="hide_keyword_content_subscriptions">在订阅内容中按关键词过滤</string>
@@ -383,7 +390,7 @@
     <string name="hide_shorts_like_button">隐藏 Shorts 赞按钮</string>
     <string name="hide_shorts_like_fountain">隐藏 Shorts 点赞喷泉</string>
     <string name="hide_shorts_like_fountain_summary">隐藏点赞动画。</string>
-    <string name="hide_shorts_live_preview">隐藏 Shorts 直播预览</string>
+    <string name="hide_shorts_live_preview">隐藏 Shorts 中的直播</string>
     <string name="hide_shorts_location_label">隐藏 Shorts 位置标签</string>
     <string name="hide_shorts_paused_overlay_buttons">隐藏 Shorts 暂停时的叠加按钮</string>
     <string name="hide_shorts_paused_overlay_buttons_summary">隐藏 Short 暂停时显示的按钮。</string>
@@ -417,6 +424,10 @@
     <string name="disable_resuming_shorts_on_startup_summary">启动时打开首页，而不是上次看的 Short。</string>
     <string name="play_shorts_as_videos">将 Shorts 作为普通视频播放</string>
     <string name="play_shorts_as_videos_summary">Shorts 标签页仍使用 Shorts 播放器。</string>
+    <string name="keep_shorts_out_of_history">不将 Shorts 记入观看记录</string>
+    <string name="keep_shorts_out_of_history_summary">这些观看次数也不会计入创作者的数据。</string>
+    <string name="hold_to_speed_up_shorts">长按加速播放 Shorts</string>
+    <string name="hold_to_speed_up_shorts_summary">长按任意位置即以长按播放速度播放 Shorts。其菜单仍在 ⋮ 按钮中。</string>
     <string name="turn_off_shorts">关闭 Shorts</string>
     <string name="turn_off_shorts_summary">在推荐流、搜索和导航栏中隐藏 Shorts，并在普通播放器中打开 Shorts 链接。</string>
     <string name="open_videos_fullscreen">全屏打开视频</string>
@@ -454,6 +465,8 @@
     <string name="caption_language_off">关闭</string>
     <string name="second_caption_language">第二字幕语言</string>
     <string name="second_caption_language_summary">在下方一行用此语言再次显示每条字幕。</string>
+    <string name="word_captions">逐词显示自动生成的字幕</string>
+    <string name="word_captions_summary">不能与第二字幕语言同时使用。</string>
     <string name="caption_language_app">应用语言</string>
     <string name="disable_like_subscribe_glow">停用点赞和订阅光效</string>
     <string name="hide_like_dislike_button">隐藏赞和踩按钮</string>
@@ -526,6 +539,11 @@
     <string name="continue_watching_off">关闭</string>
     <string name="keep_post_images_zoomed">保持帖子图片放大</string>
     <string name="keep_post_images_zoomed_summary">双指放大后，帖子中的图片会保持放大。点按两次、双指捏合或返回即可关闭。</string>
+    <string name="open_post_images_fullscreen">全屏打开帖子图片</string>
+    <string name="open_post_images_fullscreen_summary">在推荐流中点按图片时，不再先打开帖子。</string>
+    <string name="image_viewer_position">图片 <xliff:g id="number">%1$d</xliff:g>/<xliff:g id="count">%2$d</xliff:g></string>
+    <string name="image_viewer_close">关闭</string>
+    <string name="image_viewer_failed">无法加载图片。点按即可重试。</string>
     <string name="long_press_to_select_text">长按选择文字</string>
     <string name="long_press_to_select_text_summary">长按标题、评论、说明或帖子即可选择或复制其文字。</string>
     <string name="select_text_copied">已复制文字</string>
@@ -547,6 +565,8 @@
     <string name="seekbar_custom_color_primary_summary">已播放部分的颜色。</string>
     <string name="seekbar_custom_color_accent">进度条强调色</string>
     <string name="seekbar_custom_color_accent_summary">进度条渐变的颜色。</string>
+    <string name="seekbar_custom_color_unplayed">进度条未播放部分的颜色</string>
+    <string name="seekbar_custom_color_unplayed_summary">你尚未观看部分的颜色。</string>
     <string name="hide_seekbar">隐藏进度条</string>
     <string name="hide_seekbar_thumbnail">隐藏缩略图进度条</string>
     <string name="hide_seekbar_thumbnail_summary">隐藏视频缩略图上的进度条。</string>
@@ -562,10 +582,16 @@
     <string name="custom_branding_name_summary">启动器图标下方显示的名称。</string>
     <string name="custom_branding_icon">应用图标</string>
     <string name="change_header_logo">顶部标志</string>
+    <string name="player_button_style">播放器按钮样式</string>
+    <string name="player_button_style_bold">粗</string>
+    <string name="player_button_style_thin">细</string>
     <string name="copy_video_url">复制链接按钮</string>
     <string name="copy_video_url_timestamp">复制带时间链接按钮</string>
     <string name="transcript">文字稿按钮</string>
     <string name="transcript_summary">复制视频字幕或将其保存为文本文件。</string>
+    <string name="lock_screen_button">锁定屏幕按钮</string>
+    <string name="lock_screen_button_summary">在你解锁之前，阻止对播放器的触摸操作。</string>
+    <string name="lock_screen_button_description">锁定屏幕</string>
     <string name="external_downloader">外部下载器按钮</string>
     <string name="external_downloader_summary">添加一个将视频发送到下载器应用的播放器按钮。</string>
     <string name="external_downloader_action_button">用外部下载器执行“下载”</string>
@@ -587,6 +613,8 @@
     <string name="external_downloader_package_name">外部下载器包名</string>
     <string name="external_downloader_package_name_summary">下载器应用的包名。</string>
     <string name="disable_autoplay_in_playlists">停用播放列表和队列中的自动播放</string>
+    <string name="disable_autoplay_in_playlists_button">播放列表自动播放按钮</string>
+    <string name="disable_autoplay_in_playlists_button_summary">播放播放列表或队列时，在播放器中切换自动播放。</string>
     <string name="fullscreen_video_size">全屏视频尺寸</string>
     <string name="fullscreen_video_size_summary">填充会裁掉边缘，拉伸会让画面变形。</string>
     <string name="fullscreen_video_zoom">全屏缩放（%）</string>
@@ -597,10 +625,17 @@
     <string name="disable_pinch_to_zoom">停用双指缩放</string>
     <string name="play_playlists_in_reverse">倒序播放播放列表</string>
     <string name="play_playlists_in_reverse_summary">自动播放从播放列表的最后一个视频播到第一个。</string>
+    <string name="skip_members_only_videos">跳过播放列表中的会员专享视频</string>
+    <string name="skip_members_only_videos_summary">也会跳过付费视频和其他你无法播放的视频。</string>
+    <string name="play_playlists_in_reverse_button">倒序播放按钮</string>
+    <string name="play_playlists_in_reverse_button_summary">在播放器中切换播放列表的播放方向。</string>
     <string name="disable_inactivity_pause">停用无操作暂停</string>
     <string name="disable_inactivity_pause_summary">继续播放，而不是暂停并询问你是否还在观看。</string>
     <string name="loop_video">循环播放视频</string>
     <string name="loop_video_button">循环播放视频按钮</string>
+    <string name="save_kids_videos">保存面向儿童的视频</string>
+    <string name="save_kids_videos_summary">在这些视频下方的 ⋮ 菜单中添加“保存”，用于将其加入播放列表。</string>
+    <string name="save_kids_videos_row">保存</string>
     <string name="video_quality_default">WLAN 下的默认画质</string>
     <string name="video_quality_default_summary">在 WLAN 和其他不按流量计费的网络上，YouTube 自行选择的最高画质。</string>
     <string name="video_quality_default_mobile">移动数据下的默认画质</string>
@@ -614,6 +649,8 @@
     <string name="advanced_video_quality_menu_summary">打开完整的画质列表，而不是快捷菜单。</string>
     <string name="hide_premium_video_quality">隐藏 Premium 视频画质</string>
     <string name="video_quality_dialog_button">视频画质按钮</string>
+    <string name="hide_video_quality_button_border">隐藏画质按钮的边框</string>
+    <string name="hide_video_quality_button_border_summary">以更大的文字显示视频画质。</string>
     <string name="custom_playback_speed_menu">自定义速度菜单</string>
     <string name="custom_playback_speed_menu_summary">YouTube 打开速度菜单时显示你的速度。</string>
     <string name="restore_old_playback_speed_menu">旧版速度菜单</string>
@@ -624,6 +661,7 @@
     <string name="playback_speed_tap_and_hold_summary">按住播放器时的速度。</string>
     <string name="playback_speed_default">默认播放速度</string>
     <string name="playback_speed_default_summary">新视频开始播放时的速度，设为 0 则保持不变。</string>
+    <string name="music_videos_at_normal_speed">以正常速度播放音乐视频</string>
     <string name="remember_playback_speed">记住播放速度</string>
     <string name="remember_playback_speed_summary">之后的视频使用你上次选择的速度。</string>
     <string name="playback_speed_dialog_button">播放速度按钮</string>

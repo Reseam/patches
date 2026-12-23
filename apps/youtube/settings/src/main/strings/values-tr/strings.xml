@@ -49,6 +49,7 @@
     <string name="splash_screen_animation_style_7">30 FPS, 5 saniye</string>
     <string name="splash_screen_animation_style_8">30 FPS, siyah beyaz</string>
     <string name="custom_branding_icon_original">Orijinal</string>
+    <string name="custom_branding_icon_green">Yeşil YouTube</string>
     <string name="change_header_logo_default">Varsayılan</string>
     <string name="change_header_logo_premium">Premium</string>
     <string name="change_header_logo_reseam_logo">Reseam simgesi</string>
@@ -141,6 +142,8 @@
     <string name="spoof_device_dimensions_summary">En küçük ve en büyük ekranları bildirir, böylece YouTube her kaliteyi sunar.</string>
     <string name="pause_on_audio_interrupt">Ses kesintisinde duraklat</string>
     <string name="pause_on_audio_interrupt_summary">Başka bir uygulama ses çaldığında sesi kısmak yerine duraklatır.</string>
+    <string name="keep_playing_on_audio_interrupt">Diğer uygulamalar ses çalarken oynatmaya devam et</string>
+    <string name="keep_playing_on_audio_interrupt_summary">Aramalar videoyu yine duraklatır. “Ses kesintisinde duraklat” ayarına göre önceliklidir.</string>
     <string name="open_links_externally">Bağlantıları tarayıcıda aç</string>
     <string name="use_android_share_menu">Android paylaşım menüsünü kullan</string>
     <string name="use_android_share_menu_summary">Paylaş düğmesi YouTube\'un menüsü yerine telefonunuzun paylaşım menüsünü açar.</string>
@@ -230,6 +233,8 @@
     <string name="hide_chips_shelf_summary">Akışlardaki konu çipi satırlarını gizler.</string>
     <string name="hide_community_button">Topluluk düğmesini gizle</string>
     <string name="hide_community_posts">Topluluk gönderilerini gizle</string>
+    <string name="playback_in_feeds_on_tablets">Tabletlerde videoları Ana Sayfa akışında oynat</string>
+    <string name="playback_in_feeds_on_tablets_summary">Ana Sayfa telefonlardaki kartları gösterir; eski YouTube sürümlerinde tek geniş sütun olur. Arama sonuçları oynatılmaz. “Akışlarda oynatma” YouTube\'un kendi ayarlarında görünür.</string>
     <string name="remove_feed_scroll_speed_limit">Akış kaydırma hızı sınırını kaldır</string>
     <string name="remove_feed_scroll_speed_limit_summary">Akışların telefonunuzdaki diğer listeler kadar hızlı kaymasını sağlar.</string>
     <string name="stop_automatic_feed_refresh">Akışların otomatik yenilenmesini durdur</string>
@@ -342,6 +347,8 @@
     <string name="hide_comments_thanks_button">Yorumlardaki Teşekkürler düğmelerini gizle</string>
     <string name="remove_comments_search_links">Yorumlardan arama bağlantılarını kaldır</string>
     <string name="remove_comments_search_links_summary">YouTube\'un aramaya bağladığı sözcükler düz metne dönüşür.</string>
+    <string name="translate_comments">Yorumları otomatik çevir</string>
+    <string name="translate_comments_summary">YouTube\'un kendi çevirisini kullanır. Bir yorumu yazıldığı gibi okumak için “Orijinali göster”e dokunun.</string>
     <string name="hide_keyword_content_home">Ana Sayfa\'da anahtar kelimeleri filtrele</string>
     <string name="hide_keyword_content_home_summary">Ana Sayfa\'da aşağıdaki bir ifadeyle eşleşen videoları gizler.</string>
     <string name="hide_keyword_content_subscriptions">Abonelikler\'de anahtar kelimeleri filtrele</string>
@@ -383,7 +390,7 @@
     <string name="hide_shorts_like_button">Shorts beğen düğmesini gizle</string>
     <string name="hide_shorts_like_fountain">Shorts beğeni fıskiyesini gizle</string>
     <string name="hide_shorts_like_fountain_summary">Beğeni animasyonunu gizler.</string>
-    <string name="hide_shorts_live_preview">Shorts canlı önizlemesini gizle</string>
+    <string name="hide_shorts_live_preview">Shorts\'ta canlı yayınları gizle</string>
     <string name="hide_shorts_location_label">Shorts konum etiketini gizle</string>
     <string name="hide_shorts_paused_overlay_buttons">Shorts duraklatma kaplaması düğmelerini gizle</string>
     <string name="hide_shorts_paused_overlay_buttons_summary">Bir Short duraklatıldığında gösterilen düğmeleri gizler.</string>
@@ -417,6 +424,10 @@
     <string name="disable_resuming_shorts_on_startup_summary">Açılışta son Short yerine Ana Sayfa\'yı açar.</string>
     <string name="play_shorts_as_videos">Shorts\'u normal video olarak oynat</string>
     <string name="play_shorts_as_videos_summary">Shorts sekmesi yine Shorts oynatıcısını kullanır.</string>
+    <string name="keep_shorts_out_of_history">Shorts\'u izleme geçmişine ekleme</string>
+    <string name="keep_shorts_out_of_history_summary">İzlenmeler içerik üreticisi için de sayılmaz.</string>
+    <string name="hold_to_speed_up_shorts">Shorts\'u hızlandırmak için basılı tut</string>
+    <string name="hold_to_speed_up_shorts_summary">Herhangi bir yere basılı tutmak Short\'u basılı tutma oynatma hızında oynatır. Menüsü ⋮ düğmesinde kalır.</string>
     <string name="turn_off_shorts">Shorts\'u kapat</string>
     <string name="turn_off_shorts_summary">Shorts\'u akışlarda, aramada ve gezinme çubuğunda gizler ve Shorts bağlantılarını normal oynatıcıda açar.</string>
     <string name="open_videos_fullscreen">Videoları tam ekran aç</string>
@@ -454,6 +465,8 @@
     <string name="caption_language_off">Kapalı</string>
     <string name="second_caption_language">İkinci altyazı dili</string>
     <string name="second_caption_language_summary">Her altyazıyı bu dilde, altındaki bir satırda yeniden gösterir.</string>
+    <string name="word_captions">Kelime kelime otomatik altyazı</string>
+    <string name="word_captions_summary">İkinci altyazı diliyle birlikte kullanılmaz.</string>
     <string name="caption_language_app">Uygulama dili</string>
     <string name="disable_like_subscribe_glow">Beğen ve abone ol parıltısını kapat</string>
     <string name="hide_like_dislike_button">Beğen ve beğenme düğmesini gizle</string>
@@ -526,6 +539,11 @@
     <string name="continue_watching_off">Kapalı</string>
     <string name="keep_post_images_zoomed">Gönderi resimlerini yakınlaştırılmış tut</string>
     <string name="keep_post_images_zoomed_summary">Gönderilerdeki resimler iki parmakla büyütüldükten sonra öyle kalır. Kapatmak için iki kez dokunun, parmaklarınızı kıstırın veya geri gidin.</string>
+    <string name="open_post_images_fullscreen">Gönderi resimlerini tam ekran aç</string>
+    <string name="open_post_images_fullscreen_summary">Akıştaki bir resme dokunmak artık önce gönderiyi açmaz.</string>
+    <string name="image_viewer_position">Resim <xliff:g id="number">%1$d</xliff:g>/<xliff:g id="count">%2$d</xliff:g></string>
+    <string name="image_viewer_close">Kapat</string>
+    <string name="image_viewer_failed">Resim yüklenemedi. Tekrar denemek için dokunun.</string>
     <string name="long_press_to_select_text">Metni seçmek için uzun basın</string>
     <string name="long_press_to_select_text_summary">Metnini seçmek veya kopyalamak için bir başlığa, yoruma, açıklamaya ya da gönderiye uzun basın.</string>
     <string name="select_text_copied">Metin kopyalandı</string>
@@ -547,6 +565,8 @@
     <string name="seekbar_custom_color_primary_summary">Oynatılan kısmın rengi.</string>
     <string name="seekbar_custom_color_accent">İlerleme çubuğu vurgu rengi</string>
     <string name="seekbar_custom_color_accent_summary">İlerleme çubuğundaki renk geçişinin rengi.</string>
+    <string name="seekbar_custom_color_unplayed">Oynatılmayan kısmın rengi</string>
+    <string name="seekbar_custom_color_unplayed_summary">Henüz izlemediğiniz kısmın rengi.</string>
     <string name="hide_seekbar">İlerleme çubuğunu gizle</string>
     <string name="hide_seekbar_thumbnail">Küçük resim ilerleme çubuklarını gizle</string>
     <string name="hide_seekbar_thumbnail_summary">Video küçük resimlerindeki ilerleme çubuklarını gizler.</string>
@@ -562,10 +582,16 @@
     <string name="custom_branding_name_summary">Başlatıcı simgesinin altındaki ad.</string>
     <string name="custom_branding_icon">Uygulama simgesi</string>
     <string name="change_header_logo">Üst logo</string>
+    <string name="player_button_style">Oynatıcı düğmesi stili</string>
+    <string name="player_button_style_bold">Kalın</string>
+    <string name="player_button_style_thin">İnce</string>
     <string name="copy_video_url">Bağlantıyı kopyala düğmesi</string>
     <string name="copy_video_url_timestamp">Bağlantıyı zamanla kopyala düğmesi</string>
     <string name="transcript">Transkript düğmesi</string>
     <string name="transcript_summary">Videonun altyazılarını kopyalar veya metin dosyası olarak kaydeder.</string>
+    <string name="lock_screen_button">Ekranı kilitle düğmesi</string>
+    <string name="lock_screen_button_summary">Kilidi açana kadar oynatıcıya dokunmaları engeller.</string>
+    <string name="lock_screen_button_description">Ekranı kilitle</string>
     <string name="external_downloader">Harici indirici düğmesi</string>
     <string name="external_downloader_summary">Videoyu bir indirici uygulamaya gönderen bir oynatıcı düğmesi ekler.</string>
     <string name="external_downloader_action_button">İndir için harici indiriciyi kullan</string>
@@ -587,6 +613,8 @@
     <string name="external_downloader_package_name">Harici indirici paketi</string>
     <string name="external_downloader_package_name_summary">İndirici uygulamanın paket adı.</string>
     <string name="disable_autoplay_in_playlists">Oynatma listelerinde ve sırada otomatik oynatmayı kapat</string>
+    <string name="disable_autoplay_in_playlists_button">Oynatma listesi otomatik oynatma düğmesi</string>
+    <string name="disable_autoplay_in_playlists_button_summary">Oynatma listesi veya sıra oynarken otomatik oynatmayı oynatıcıdan açıp kapatır.</string>
     <string name="fullscreen_video_size">Tam ekran video boyutu</string>
     <string name="fullscreen_video_size_summary">Doldur kenarları kırpar, Uzat görüntüyü bozar.</string>
     <string name="fullscreen_video_zoom">Tam ekran yakınlaştırma (%)</string>
@@ -597,10 +625,17 @@
     <string name="disable_pinch_to_zoom">Sıkıştırarak yakınlaştırmayı devre dışı bırak</string>
     <string name="play_playlists_in_reverse">Oynatma listelerini tersten oynat</string>
     <string name="play_playlists_in_reverse_summary">Otomatik oynatma, oynatma listesinin son videosundan ilkine gider.</string>
+    <string name="skip_members_only_videos">Oynatma listelerinde üyelere özel videoları atla</string>
+    <string name="skip_members_only_videos_summary">Ücretli videoları ve oynatamadığınız diğer videoları da atlar.</string>
+    <string name="play_playlists_in_reverse_button">Tersten oynat düğmesi</string>
+    <string name="play_playlists_in_reverse_button_summary">Oynatma listesinin yönünü oynatıcıdan değiştirir.</string>
     <string name="disable_inactivity_pause">Hareketsizlik duraklatmasını devre dışı bırak</string>
     <string name="disable_inactivity_pause_summary">Hâlâ izleyip izlemediğinizi sormak için duraklatmak yerine oynatmaya devam eder.</string>
     <string name="loop_video">Videoyu döngüye al</string>
     <string name="loop_video_button">Videoyu döngüye al düğmesi</string>
+    <string name="save_kids_videos">Çocuklara özel videoları kaydet</string>
+    <string name="save_kids_videos_summary">Bu videoların altındaki ⋮ menüsüne, oynatma listesine eklemek için Kaydet ekler.</string>
+    <string name="save_kids_videos_row">Kaydet</string>
     <string name="video_quality_default">Kablosuz ağda varsayılan kalite</string>
     <string name="video_quality_default_summary">YouTube\'un kablosuz ağda ve diğer sınırsız ağlarda kendisinin seçtiği en yüksek kalite.</string>
     <string name="video_quality_default_mobile">Mobil veride varsayılan kalite</string>
@@ -614,6 +649,8 @@
     <string name="advanced_video_quality_menu_summary">Hızlı menü yerine tam kalite listesini açar.</string>
     <string name="hide_premium_video_quality">Premium video kalitesini gizle</string>
     <string name="video_quality_dialog_button">Video kalitesi düğmesi</string>
+    <string name="hide_video_quality_button_border">Kalite düğmesinin kenarlığını gizle</string>
+    <string name="hide_video_quality_button_border_summary">Video kalitesini daha büyük metinle gösterir.</string>
     <string name="custom_playback_speed_menu">Özel hız menüsü</string>
     <string name="custom_playback_speed_menu_summary">YouTube hız menüsünü açtığında sizin hızlarınızı gösterir.</string>
     <string name="restore_old_playback_speed_menu">Eski hız menüsü</string>
@@ -624,6 +661,7 @@
     <string name="playback_speed_tap_and_hold_summary">Oynatıcıya basılı tutarkenki hız.</string>
     <string name="playback_speed_default">Varsayılan oynatma hızı</string>
     <string name="playback_speed_default_summary">Yeni videoların başladığı hız; değiştirmemek için 0.</string>
+    <string name="music_videos_at_normal_speed">Müzik videolarını normal hızda oynat</string>
     <string name="remember_playback_speed">Oynatma hızını hatırla</string>
     <string name="remember_playback_speed_summary">Sonraki videolar için seçtiğiniz son hızı kullanır.</string>
     <string name="playback_speed_dialog_button">Oynatma hızı düğmesi</string>

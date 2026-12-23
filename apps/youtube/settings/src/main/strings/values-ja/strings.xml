@@ -49,6 +49,7 @@
     <string name="splash_screen_animation_style_7">30 FPS、5 秒</string>
     <string name="splash_screen_animation_style_8">30 FPS、白黒</string>
     <string name="custom_branding_icon_original">オリジナル</string>
+    <string name="custom_branding_icon_green">緑の YouTube</string>
     <string name="change_header_logo_default">デフォルト</string>
     <string name="change_header_logo_premium">Premium</string>
     <string name="change_header_logo_reseam_logo">Reseam アイコン</string>
@@ -141,6 +142,8 @@
     <string name="spoof_device_dimensions_summary">最小と最大の画面を申告し、YouTube がすべての画質を提供するようにします。</string>
     <string name="pause_on_audio_interrupt">ほかの音声が流れたら一時停止</string>
     <string name="pause_on_audio_interrupt_summary">ほかのアプリが音を鳴らしたとき、音量を下げる代わりに一時停止します。</string>
+    <string name="keep_playing_on_audio_interrupt">ほかのアプリの音声が流れても再生を続ける</string>
+    <string name="keep_playing_on_audio_interrupt_summary">通話では動画が一時停止します。「ほかの音声が流れたら一時停止」より優先されます。</string>
     <string name="open_links_externally">リンクをブラウザで開く</string>
     <string name="use_android_share_menu">Android の共有メニューを使用</string>
     <string name="use_android_share_menu_summary">共有ボタンで YouTube の共有メニューではなくスマートフォンの共有メニューを開きます。</string>
@@ -230,6 +233,8 @@
     <string name="hide_chips_shelf_summary">フィードのトピックチップの行を非表示にします。</string>
     <string name="hide_community_button">コミュニティボタンを非表示</string>
     <string name="hide_community_posts">コミュニティ投稿を非表示</string>
+    <string name="playback_in_feeds_on_tablets">タブレットのホームフィードで動画を再生</string>
+    <string name="playback_in_feeds_on_tablets_summary">ホームにはスマートフォンと同じカードが表示されます。古いバージョンの YouTube では幅の広い 1 列になります。検索結果では再生されません。「フィードでの再生」は YouTube の設定に表示されます。</string>
     <string name="remove_feed_scroll_speed_limit">フィードのスクロール速度制限を解除</string>
     <string name="remove_feed_scroll_speed_limit_summary">フィードを、スマートフォンのほかのリストと同じ速さでスクロールできるようにします。</string>
     <string name="stop_automatic_feed_refresh">フィードの自動更新を停止</string>
@@ -342,6 +347,8 @@
     <string name="hide_comments_thanks_button">コメントの Thanks ボタンを非表示</string>
     <string name="remove_comments_search_links">コメントから検索リンクを削除</string>
     <string name="remove_comments_search_links_summary">YouTube が検索にリンクした語句を通常のテキストにします。</string>
+    <string name="translate_comments">コメントを自動で翻訳</string>
+    <string name="translate_comments_summary">YouTube の翻訳を使います。書かれたままのコメントを読むには「原文を表示」をタップします。</string>
     <string name="hide_keyword_content_home">ホームでキーワードをフィルター</string>
     <string name="hide_keyword_content_home_summary">下のフレーズに一致するホームの動画を非表示にします。</string>
     <string name="hide_keyword_content_subscriptions">登録チャンネルでキーワードをフィルター</string>
@@ -383,7 +390,7 @@
     <string name="hide_shorts_like_button">ショートの高評価ボタンを非表示</string>
     <string name="hide_shorts_like_fountain">ショートの高評価の噴水を非表示</string>
     <string name="hide_shorts_like_fountain_summary">高評価のアニメーションを非表示にします。</string>
-    <string name="hide_shorts_live_preview">ショートのライブプレビューを非表示</string>
+    <string name="hide_shorts_live_preview">ショートのライブ配信を非表示</string>
     <string name="hide_shorts_location_label">ショートの場所ラベルを非表示</string>
     <string name="hide_shorts_paused_overlay_buttons">ショートの一時停止時のボタンを非表示</string>
     <string name="hide_shorts_paused_overlay_buttons_summary">ショートを一時停止したときに表示されるボタンを非表示にします。</string>
@@ -417,6 +424,10 @@
     <string name="disable_resuming_shorts_on_startup_summary">起動時に最後のショートではなくホームを開きます。</string>
     <string name="play_shorts_as_videos">ショートを通常の動画として再生</string>
     <string name="play_shorts_as_videos_summary">ショートタブでは引き続きショートプレーヤーが使われます。</string>
+    <string name="keep_shorts_out_of_history">ショートを再生履歴に残さない</string>
+    <string name="keep_shorts_out_of_history_summary">クリエイターの視聴回数にもカウントされません。</string>
+    <string name="hold_to_speed_up_shorts">長押しでショートを速く再生</string>
+    <string name="hold_to_speed_up_shorts_summary">どこを長押ししても、長押し中の再生速度でショートを再生します。メニューは ⋮ ボタンから開けます。</string>
     <string name="turn_off_shorts">ショートをオフにする</string>
     <string name="turn_off_shorts_summary">フィード、検索、ナビゲーションバーのショートを非表示にし、ショートのリンクを通常のプレーヤーで開きます。</string>
     <string name="open_videos_fullscreen">動画を全画面で開く</string>
@@ -454,6 +465,8 @@
     <string name="caption_language_off">オフ</string>
     <string name="second_caption_language">2つ目の字幕の言語</string>
     <string name="second_caption_language_summary">各字幕をこの言語でもう一度、下の行に表示します。</string>
+    <string name="word_captions">単語ごとの自動生成字幕</string>
+    <string name="word_captions_summary">2つ目の字幕の言語とは併用されません。</string>
     <string name="caption_language_app">アプリの言語</string>
     <string name="disable_like_subscribe_glow">高評価と登録の光る効果を無効にする</string>
     <string name="hide_like_dislike_button">高評価と低評価のボタンを非表示</string>
@@ -526,6 +539,11 @@
     <string name="continue_watching_off">オフ</string>
     <string name="keep_post_images_zoomed">投稿の画像を拡大したままにする</string>
     <string name="keep_post_images_zoomed_summary">ピンチ操作の後も投稿の画像を拡大したままにします。閉じるには、ダブルタップするか、ピンチインするか、戻ります。</string>
+    <string name="open_post_images_fullscreen">投稿の画像を全画面で開く</string>
+    <string name="open_post_images_fullscreen_summary">フィードで画像をタップしても、先に投稿が開かなくなります。</string>
+    <string name="image_viewer_position">画像 <xliff:g id="number">%1$d</xliff:g>/<xliff:g id="count">%2$d</xliff:g></string>
+    <string name="image_viewer_close">閉じる</string>
+    <string name="image_viewer_failed">画像を読み込めませんでした。タップして再試行してください。</string>
     <string name="long_press_to_select_text">長押しでテキストを選択</string>
     <string name="long_press_to_select_text_summary">タイトル、コメント、説明、投稿を長押しすると、テキストを選択またはコピーできます。</string>
     <string name="select_text_copied">テキストをコピーしました</string>
@@ -547,6 +565,8 @@
     <string name="seekbar_custom_color_primary_summary">再生済みの部分の色。</string>
     <string name="seekbar_custom_color_accent">シークバーのアクセントカラー</string>
     <string name="seekbar_custom_color_accent_summary">シークバーのグラデーションの色。</string>
+    <string name="seekbar_custom_color_unplayed">シークバーの未再生部分の色</string>
+    <string name="seekbar_custom_color_unplayed_summary">まだ見ていない部分の色。</string>
     <string name="hide_seekbar">シークバーを非表示</string>
     <string name="hide_seekbar_thumbnail">サムネイルのプログレスバーを非表示</string>
     <string name="hide_seekbar_thumbnail_summary">動画のサムネイルのプログレスバーを非表示にします。</string>
@@ -562,10 +582,16 @@
     <string name="custom_branding_name_summary">ランチャーのアイコンの下に表示される名前。</string>
     <string name="custom_branding_icon">アプリアイコン</string>
     <string name="change_header_logo">ヘッダーのロゴ</string>
+    <string name="player_button_style">プレーヤーのボタンのスタイル</string>
+    <string name="player_button_style_bold">太い</string>
+    <string name="player_button_style_thin">細い</string>
     <string name="copy_video_url">リンクをコピーするボタン</string>
     <string name="copy_video_url_timestamp">再生位置付きのリンクをコピーするボタン</string>
     <string name="transcript">文字起こしボタン</string>
     <string name="transcript_summary">動画の字幕をコピーするか、テキストファイルとして保存します。</string>
+    <string name="lock_screen_button">画面をロックするボタン</string>
+    <string name="lock_screen_button_summary">ロックを解除するまで、プレーヤーへのタッチをブロックします。</string>
+    <string name="lock_screen_button_description">画面をロック</string>
     <string name="external_downloader">外部ダウンローダーのボタン</string>
     <string name="external_downloader_summary">動画をダウンローダーアプリに送るボタンをプレーヤーに追加します。</string>
     <string name="external_downloader_action_button">「オフラインに一時保存」で外部ダウンローダーを使う</string>
@@ -587,6 +613,8 @@
     <string name="external_downloader_package_name">外部ダウンローダーのパッケージ</string>
     <string name="external_downloader_package_name_summary">ダウンローダーアプリのパッケージ名。</string>
     <string name="disable_autoplay_in_playlists">プレイリストとキューの自動再生を無効にする</string>
+    <string name="disable_autoplay_in_playlists_button">再生リストの自動再生ボタン</string>
+    <string name="disable_autoplay_in_playlists_button_summary">再生リストやキューの再生中に、プレーヤーで自動再生を切り替えます。</string>
     <string name="fullscreen_video_size">全画面の動画サイズ</string>
     <string name="fullscreen_video_size_summary">フィルは端を切り取り、引き伸ばしは画像をゆがめます。</string>
     <string name="fullscreen_video_zoom">全画面のズーム（%）</string>
@@ -597,10 +625,17 @@
     <string name="disable_pinch_to_zoom">ピンチでのズームを無効化</string>
     <string name="play_playlists_in_reverse">再生リストを逆順に再生</string>
     <string name="play_playlists_in_reverse_summary">自動再生が再生リストの最後の動画から最初の動画へ進みます。</string>
+    <string name="skip_members_only_videos">再生リストのメンバー限定動画をスキップ</string>
+    <string name="skip_members_only_videos_summary">有料の動画など、再生できないほかの動画もスキップします。</string>
+    <string name="play_playlists_in_reverse_button">逆順に再生するボタン</string>
+    <string name="play_playlists_in_reverse_button_summary">プレーヤーで再生リストの再生方向を切り替えます。</string>
     <string name="disable_inactivity_pause">無操作時の一時停止を無効化</string>
     <string name="disable_inactivity_pause_summary">まだ視聴中か確認するために一時停止せず、再生を続けます。</string>
     <string name="loop_video">動画をループ再生</string>
     <string name="loop_video_button">動画のループボタン</string>
+    <string name="save_kids_videos">子ども向け動画を保存</string>
+    <string name="save_kids_videos_summary">これらの動画の下にある ⋮ メニューに「保存」を追加し、再生リストに入れられるようにします。</string>
+    <string name="save_kids_videos_row">保存</string>
     <string name="video_quality_default">Wi-Fi でのデフォルトの画質</string>
     <string name="video_quality_default_summary">Wi-Fi などの従量制でないネットワークで、YouTube が自動で選ぶ最高の画質。</string>
     <string name="video_quality_default_mobile">モバイルデータでのデフォルトの画質</string>
@@ -614,6 +649,8 @@
     <string name="advanced_video_quality_menu_summary">クイックメニューの代わりに画質の全リストを開きます。</string>
     <string name="hide_premium_video_quality">Premium の画質を非表示</string>
     <string name="video_quality_dialog_button">画質ボタン</string>
+    <string name="hide_video_quality_button_border">画質ボタンの枠線を非表示</string>
+    <string name="hide_video_quality_button_border_summary">画質を大きな文字で表示します。</string>
     <string name="custom_playback_speed_menu">カスタム速度メニュー</string>
     <string name="custom_playback_speed_menu_summary">YouTube が速度メニューを開くときに、あなたの速度を表示します。</string>
     <string name="restore_old_playback_speed_menu">以前の速度メニュー</string>
@@ -624,6 +661,7 @@
     <string name="playback_speed_tap_and_hold_summary">プレーヤーを長押ししている間の速度。</string>
     <string name="playback_speed_default">デフォルトの再生速度</string>
     <string name="playback_speed_default_summary">新しい動画を開始する速度。変更しない場合は 0。</string>
+    <string name="music_videos_at_normal_speed">ミュージック ビデオを標準の速度で再生</string>
     <string name="remember_playback_speed">再生速度を記憶</string>
     <string name="remember_playback_speed_summary">最後に選んだ速度を以降の動画にも使います。</string>
     <string name="playback_speed_dialog_button">再生速度ボタン</string>

@@ -49,6 +49,7 @@
     <string name="splash_screen_animation_style_7">۳۰ FPS، ۵ ثانیه</string>
     <string name="splash_screen_animation_style_8">۳۰ FPS، سیاه‌وسفید</string>
     <string name="custom_branding_icon_original">اصلی</string>
+    <string name="custom_branding_icon_green">YouTube سبز</string>
     <string name="change_header_logo_default">پیش‌فرض</string>
     <string name="change_header_logo_premium">Premium</string>
     <string name="change_header_logo_reseam_logo">نماد Reseam</string>
@@ -141,6 +142,8 @@
     <string name="spoof_device_dimensions_summary">کوچک‌ترین و بزرگ‌ترین صفحه‌نمایش را اعلام می‌کند تا YouTube همهٔ کیفیت‌ها را ارائه دهد.</string>
     <string name="pause_on_audio_interrupt">توقف موقت هنگام پخش صدای دیگر</string>
     <string name="pause_on_audio_interrupt_summary">وقتی برنامهٔ دیگری صدا پخش می‌کند، به‌جای کم کردن صدا، پخش را موقتاً متوقف می‌کند.</string>
+    <string name="keep_playing_on_audio_interrupt">ادامهٔ پخش هنگام پخش صدا در برنامه‌های دیگر</string>
+    <string name="keep_playing_on_audio_interrupt_summary">تماس‌ها همچنان ویدیو را موقتاً متوقف می‌کنند. این تنظیم بر «توقف موقت هنگام پخش صدای دیگر» اولویت دارد.</string>
     <string name="open_links_externally">باز کردن پیوندها در مرورگر</string>
     <string name="use_android_share_menu">استفاده از منوی اشتراک‌گذاری Android</string>
     <string name="use_android_share_menu_summary">دکمهٔ اشتراک‌گذاری به‌جای منوی YouTube منوی اشتراک‌گذاری تلفن را باز می‌کند.</string>
@@ -230,6 +233,8 @@
     <string name="hide_chips_shelf_summary">ردیف‌های تراشهٔ موضوعات را در فیدها پنهان می‌کند.</string>
     <string name="hide_community_button">پنهان کردن دکمهٔ انجمن</string>
     <string name="hide_community_posts">پنهان کردن پست‌های انجمن</string>
+    <string name="playback_in_feeds_on_tablets">پخش ویدیوها در فید صفحهٔ اصلی روی تبلت</string>
+    <string name="playback_in_feeds_on_tablets_summary">صفحهٔ اصلی همان کارت‌های تلفن را نشان می‌دهد و در نسخه‌های قدیمی‌تر YouTube در یک ستون پهن. نتایج جستجو پخش نمی‌شوند. «پخش در فیدها» در تنظیمات YouTube ظاهر می‌شود.</string>
     <string name="remove_feed_scroll_speed_limit">حذف محدودیت سرعت پیمایش فید</string>
     <string name="remove_feed_scroll_speed_limit_summary">فیدها را به سرعت دیگر فهرست‌های تلفن شما پیمایش می‌کند.</string>
     <string name="stop_automatic_feed_refresh">توقف بازخوانی خودکار فیدها</string>
@@ -342,6 +347,8 @@
     <string name="hide_comments_thanks_button">پنهان کردن دکمه‌های «تشکر» در نظرها</string>
     <string name="remove_comments_search_links">حذف پیوندهای جستجو از نظرها</string>
     <string name="remove_comments_search_links_summary">واژه‌هایی که YouTube به جستجو پیوند داده به متن ساده تبدیل می‌شوند.</string>
+    <string name="translate_comments">ترجمهٔ خودکار نظرها</string>
+    <string name="translate_comments_summary">از ترجمهٔ خود YouTube استفاده می‌کند. برای خواندن متن اصلی نظر، روی «دیدن متن اصلی» بزنید.</string>
     <string name="hide_keyword_content_home">فیلتر کلیدواژه در صفحهٔ اصلی</string>
     <string name="hide_keyword_content_home_summary">ویدیوهایی از صفحهٔ اصلی را که با یکی از عبارت‌های زیر مطابقت دارند پنهان می‌کند.</string>
     <string name="hide_keyword_content_subscriptions">فیلتر کلیدواژه در اشتراک‌ها</string>
@@ -383,7 +390,7 @@
     <string name="hide_shorts_like_button">پنهان کردن دکمهٔ پسندیدن در Shorts</string>
     <string name="hide_shorts_like_fountain">پنهان کردن فوارهٔ پسند در Shorts</string>
     <string name="hide_shorts_like_fountain_summary">پویانمایی پسندیدن را پنهان می‌کند.</string>
-    <string name="hide_shorts_live_preview">پنهان کردن پیش‌نمایش زنده در Shorts</string>
+    <string name="hide_shorts_live_preview">پنهان کردن پخش‌های زنده در Shorts</string>
     <string name="hide_shorts_location_label">پنهان کردن برچسب مکان در Shorts</string>
     <string name="hide_shorts_paused_overlay_buttons">پنهان کردن دکمه‌های حالت توقف در Shorts</string>
     <string name="hide_shorts_paused_overlay_buttons_summary">دکمه‌هایی را که هنگام توقف Short نمایش داده می‌شوند پنهان می‌کند.</string>
@@ -417,6 +424,10 @@
     <string name="disable_resuming_shorts_on_startup_summary">هنگام باز شدن، به‌جای آخرین Short صفحهٔ اصلی را باز می‌کند.</string>
     <string name="play_shorts_as_videos">پخش Shorts به‌صورت ویدیوی معمولی</string>
     <string name="play_shorts_as_videos_summary">برگهٔ Shorts همچنان از پخش‌کنندهٔ Shorts استفاده می‌کند.</string>
+    <string name="keep_shorts_out_of_history">ثبت نشدن Shorts در سابقهٔ تماشا</string>
+    <string name="keep_shorts_out_of_history_summary">این بازدیدها برای سازنده هم شمرده نمی‌شوند.</string>
+    <string name="hold_to_speed_up_shorts">نگه داشتن برای تند کردن Shorts</string>
+    <string name="hold_to_speed_up_shorts_summary">نگه داشتن هر جای صفحه، Short را با سرعت پخش هنگام نگه داشتن پخش می‌کند. منوی آن در دکمهٔ ⋮ می‌ماند.</string>
     <string name="turn_off_shorts">خاموش کردن Shorts</string>
     <string name="turn_off_shorts_summary">Shorts را در فیدها، جستجو و نوار پیمایش پنهان می‌کند و پیوندهای Shorts را در پخش‌کنندهٔ معمولی باز می‌کند.</string>
     <string name="open_videos_fullscreen">باز کردن ویدیوها در تمام‌صفحه</string>
@@ -454,6 +465,8 @@
     <string name="caption_language_off">خاموش</string>
     <string name="second_caption_language">زبان دوم زیرنویس</string>
     <string name="second_caption_language_summary">هر زیرنویس را دوباره به این زبان، در خطی زیر آن نشان می‌دهد.</string>
+    <string name="word_captions">زیرنویس خودکار کلمه‌به‌کلمه</string>
+    <string name="word_captions_summary">همراه با زبان دوم زیرنویس استفاده نمی‌شود.</string>
     <string name="caption_language_app">زبان برنامه</string>
     <string name="disable_like_subscribe_glow">غیرفعال کردن درخشش پسندیدن و اشتراک</string>
     <string name="hide_like_dislike_button">پنهان کردن دکمهٔ پسندیدن و نپسندیدن</string>
@@ -526,6 +539,11 @@
     <string name="continue_watching_off">خاموش</string>
     <string name="keep_post_images_zoomed">بزرگ نگه داشتن تصویر پست‌ها</string>
     <string name="keep_post_images_zoomed_summary">تصویر پست‌ها پس از بزرگ‌نمایی با دو انگشت بزرگ می‌ماند. برای بستن، دو بار ضربه بزنید، با دو انگشت کوچک کنید یا به عقب برگردید.</string>
+    <string name="open_post_images_fullscreen">باز کردن تصویر پست‌ها در تمام‌صفحه</string>
+    <string name="open_post_images_fullscreen_summary">ضربه زدن روی تصویر در فید دیگر اول پست را باز نمی‌کند.</string>
+    <string name="image_viewer_position">تصویر <xliff:g id="number">%1$d</xliff:g> از <xliff:g id="count">%2$d</xliff:g></string>
+    <string name="image_viewer_close">بستن</string>
+    <string name="image_viewer_failed">تصویر بار نشد. برای تلاش دوباره ضربه بزنید.</string>
     <string name="long_press_to_select_text">فشار طولانی برای انتخاب متن</string>
     <string name="long_press_to_select_text_summary">برای انتخاب یا کپی متن، روی عنوان، نظر، توضیحات یا پست فشار طولانی دهید.</string>
     <string name="select_text_copied">متن کپی شد</string>
@@ -547,6 +565,8 @@
     <string name="seekbar_custom_color_primary_summary">رنگ بخش پخش‌شده.</string>
     <string name="seekbar_custom_color_accent">رنگ تأکیدی نوار پیشرفت</string>
     <string name="seekbar_custom_color_accent_summary">رنگ گرادیان نوار پیشرفت.</string>
+    <string name="seekbar_custom_color_unplayed">رنگ بخش پخش‌نشدهٔ نوار پیشرفت</string>
+    <string name="seekbar_custom_color_unplayed_summary">رنگ بخشی که هنوز ندیده‌اید.</string>
     <string name="hide_seekbar">پنهان کردن نوار پیشرفت</string>
     <string name="hide_seekbar_thumbnail">پنهان کردن نوار پیشرفت تصاویر کوچک</string>
     <string name="hide_seekbar_thumbnail_summary">نوارهای پیشرفت روی تصاویر کوچک ویدیوها را پنهان می‌کند.</string>
@@ -562,10 +582,16 @@
     <string name="custom_branding_name_summary">نامی که زیر نماد راه‌انداز نشان داده می‌شود.</string>
     <string name="custom_branding_icon">نماد برنامه</string>
     <string name="change_header_logo">لوگوی سربرگ</string>
+    <string name="player_button_style">سبک دکمه‌های پخش‌کننده</string>
+    <string name="player_button_style_bold">ضخیم</string>
+    <string name="player_button_style_thin">نازک</string>
     <string name="copy_video_url">دکمهٔ کپی پیوند</string>
     <string name="copy_video_url_timestamp">دکمهٔ کپی پیوند با زمان</string>
     <string name="transcript">دکمهٔ رونوشت</string>
     <string name="transcript_summary">زیرنویس ویدیو را کپی یا به‌صورت فایل متنی ذخیره می‌کند.</string>
+    <string name="lock_screen_button">دکمهٔ قفل صفحه</string>
+    <string name="lock_screen_button_summary">تا وقتی قفل را باز نکنید، لمس پخش‌کننده را مسدود می‌کند.</string>
+    <string name="lock_screen_button_description">قفل صفحه</string>
     <string name="external_downloader">دکمهٔ بارگیرندهٔ خارجی</string>
     <string name="external_downloader_summary">دکمه‌ای به پخش‌کننده اضافه می‌کند که ویدیو را به برنامهٔ بارگیرنده می‌فرستد.</string>
     <string name="external_downloader_action_button">استفاده از بارگیرندهٔ خارجی برای «بارگیری»</string>
@@ -587,6 +613,8 @@
     <string name="external_downloader_package_name">بستهٔ بارگیرندهٔ خارجی</string>
     <string name="external_downloader_package_name_summary">نام بستهٔ برنامهٔ بارگیرنده.</string>
     <string name="disable_autoplay_in_playlists">غیرفعال کردن پخش خودکار در فهرست‌های پخش و صف</string>
+    <string name="disable_autoplay_in_playlists_button">دکمهٔ پخش خودکار فهرست پخش</string>
+    <string name="disable_autoplay_in_playlists_button_summary">هنگام پخش فهرست پخش یا صف، پخش خودکار را در پخش‌کننده روشن یا خاموش می‌کند.</string>
     <string name="fullscreen_video_size">اندازهٔ ویدیو در تمام‌صفحه</string>
     <string name="fullscreen_video_size_summary">پر کردن لبه‌ها را می‌بُرد و کشیدن تصویر را تغییر شکل می‌دهد.</string>
     <string name="fullscreen_video_zoom">بزرگ‌نمایی تمام‌صفحه (٪)</string>
@@ -597,10 +625,17 @@
     <string name="disable_pinch_to_zoom">غیرفعال کردن بزرگ‌نمایی با دو انگشت</string>
     <string name="play_playlists_in_reverse">پخش وارونهٔ فهرست‌های پخش</string>
     <string name="play_playlists_in_reverse_summary">پخش خودکار از آخرین ویدیوی فهرست پخش به اولین می‌رود.</string>
+    <string name="skip_members_only_videos">رد کردن ویدیوهای ویژهٔ اعضا در فهرست‌های پخش</string>
+    <string name="skip_members_only_videos_summary">ویدیوهای پولی و دیگر ویدیوهایی را که نمی‌توانید پخش کنید نیز رد می‌کند.</string>
+    <string name="play_playlists_in_reverse_button">دکمهٔ پخش وارونه</string>
+    <string name="play_playlists_in_reverse_button_summary">جهت فهرست پخش را در پخش‌کننده تغییر می‌دهد.</string>
     <string name="disable_inactivity_pause">غیرفعال کردن مکث هنگام بی‌فعالیتی</string>
     <string name="disable_inactivity_pause_summary">به‌جای مکث برای پرسیدن اینکه هنوز تماشا می‌کنید، پخش را ادامه می‌دهد.</string>
     <string name="loop_video">تکرار ویدیو</string>
     <string name="loop_video_button">دکمهٔ پخش مداوم ویدیو</string>
+    <string name="save_kids_videos">ذخیرهٔ ویدیوهای مخصوص کودکان</string>
+    <string name="save_kids_videos_summary">«ذخیره» را به منوی ⋮ زیر این ویدیوها اضافه می‌کند تا آن‌ها را در فهرست پخش بگذارید.</string>
+    <string name="save_kids_videos_row">ذخیره</string>
     <string name="video_quality_default">کیفیت پیش‌فرض در Wi-Fi</string>
     <string name="video_quality_default_summary">بالاترین کیفیتی که YouTube در Wi-Fi و دیگر شبکه‌های بدون محدودیت حجم، خودش انتخاب می‌کند.</string>
     <string name="video_quality_default_mobile">کیفیت پیش‌فرض در دادهٔ تلفن همراه</string>
@@ -614,6 +649,8 @@
     <string name="advanced_video_quality_menu_summary">به‌جای منوی سریع، فهرست کامل کیفیت‌ها را باز می‌کند.</string>
     <string name="hide_premium_video_quality">پنهان کردن کیفیت‌های Premium</string>
     <string name="video_quality_dialog_button">دکمهٔ کیفیت ویدیو</string>
+    <string name="hide_video_quality_button_border">پنهان کردن کادر دکمهٔ کیفیت</string>
+    <string name="hide_video_quality_button_border_summary">کیفیت ویدیو را با متن بزرگ‌تر نشان می‌دهد.</string>
     <string name="custom_playback_speed_menu">منوی سرعت سفارشی</string>
     <string name="custom_playback_speed_menu_summary">وقتی YouTube منوی سرعتش را باز می‌کند، سرعت‌های شما را نشان می‌دهد.</string>
     <string name="restore_old_playback_speed_menu">منوی سرعت قدیمی</string>
@@ -624,6 +661,7 @@
     <string name="playback_speed_tap_and_hold_summary">سرعت پخش وقتی پخش‌کننده را نگه داشته‌اید.</string>
     <string name="playback_speed_default">سرعت پخش پیش‌فرض</string>
     <string name="playback_speed_default_summary">سرعتی که ویدیوهای جدید با آن شروع می‌شوند، یا 0 برای تغییر ندادن آن.</string>
+    <string name="music_videos_at_normal_speed">پخش موزیک‌ویدیوها با سرعت عادی</string>
     <string name="remember_playback_speed">به خاطر سپردن سرعت پخش</string>
     <string name="remember_playback_speed_summary">آخرین سرعتی را که انتخاب کرده‌اید برای ویدیوهای بعدی به کار می‌برد.</string>
     <string name="playback_speed_dialog_button">دکمهٔ سرعت پخش</string>

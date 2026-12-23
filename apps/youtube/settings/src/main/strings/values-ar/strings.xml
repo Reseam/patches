@@ -49,6 +49,7 @@
     <string name="splash_screen_animation_style_7">30 FPS، 5 ثوانٍ</string>
     <string name="splash_screen_animation_style_8">30 FPS، أبيض وأسود</string>
     <string name="custom_branding_icon_original">الأصلي</string>
+    <string name="custom_branding_icon_green">YouTube أخضر</string>
     <string name="change_header_logo_default">الافتراضي</string>
     <string name="change_header_logo_premium">Premium</string>
     <string name="change_header_logo_reseam_logo">أيقونة Reseam</string>
@@ -141,6 +142,8 @@
     <string name="spoof_device_dimensions_summary">يعرّف الجهاز بأصغر الشاشات وأكبرها، ليعرض YouTube كل مستويات الجودة.</string>
     <string name="pause_on_audio_interrupt">الإيقاف المؤقت عند مقاطعة الصوت</string>
     <string name="pause_on_audio_interrupt_summary">يوقف التشغيل مؤقتًا بدلًا من خفض الصوت عندما يشغّل تطبيق آخر صوتًا.</string>
+    <string name="keep_playing_on_audio_interrupt">متابعة التشغيل عند صدور صوت من تطبيقات أخرى</string>
+    <string name="keep_playing_on_audio_interrupt_summary">تظل المكالمات توقف الفيديو مؤقتًا. لهذا الإعداد الأولوية على «الإيقاف المؤقت عند مقاطعة الصوت».</string>
     <string name="open_links_externally">فتح الروابط في المتصفح</string>
     <string name="use_android_share_menu">استخدام قائمة المشاركة في Android</string>
     <string name="use_android_share_menu_summary">يفتح زر المشاركة قائمة المشاركة في هاتفك بدلًا من قائمة YouTube.</string>
@@ -230,6 +233,8 @@
     <string name="hide_chips_shelf_summary">يُخفي صفوف شرائح المواضيع في الخلاصات.</string>
     <string name="hide_community_button">إخفاء زر المنتدى</string>
     <string name="hide_community_posts">إخفاء منشورات المنتدى</string>
+    <string name="playback_in_feeds_on_tablets">تشغيل الفيديوهات في الخلاصة الرئيسية على الأجهزة اللوحية</string>
+    <string name="playback_in_feeds_on_tablets_summary">تعرض الصفحة الرئيسية البطاقات نفسها التي تظهر على الهواتف، في عمود واحد عريض في إصدارات YouTube الأقدم. لا تُشغَّل نتائج البحث. يظهر «التشغيل في الخلاصات» في إعدادات YouTube.</string>
     <string name="remove_feed_scroll_speed_limit">إزالة حد سرعة التمرير في الخلاصة</string>
     <string name="remove_feed_scroll_speed_limit_summary">يتيح تمرير الخلاصات بسرعة القوائم الأخرى على هاتفك.</string>
     <string name="stop_automatic_feed_refresh">إيقاف التحديث التلقائي للخلاصات</string>
@@ -342,6 +347,8 @@
     <string name="hide_comments_thanks_button">إخفاء أزرار الشكر في التعليقات</string>
     <string name="remove_comments_search_links">إزالة روابط البحث من التعليقات</string>
     <string name="remove_comments_search_links_summary">تصبح الكلمات التي ربطها YouTube بالبحث نصًا عاديًا.</string>
+    <string name="translate_comments">ترجمة التعليقات تلقائيًا</string>
+    <string name="translate_comments_summary">يستخدم ترجمة YouTube. انقر على «عرض النص الأصلي» لقراءة التعليق كما كُتب.</string>
     <string name="hide_keyword_content_home">تصفية الكلمات المفتاحية في الصفحة الرئيسية</string>
     <string name="hide_keyword_content_home_summary">يُخفي فيديوهات الصفحة الرئيسية التي تطابق إحدى العبارات أدناه.</string>
     <string name="hide_keyword_content_subscriptions">تصفية الكلمات المفتاحية في الاشتراكات</string>
@@ -383,7 +390,7 @@
     <string name="hide_shorts_like_button">إخفاء زر الإعجاب في Shorts</string>
     <string name="hide_shorts_like_fountain">إخفاء تأثير الإعجاب في Shorts</string>
     <string name="hide_shorts_like_fountain_summary">يُخفي الحركة التي تظهر عند الإعجاب.</string>
-    <string name="hide_shorts_live_preview">إخفاء معاينة البث المباشر في Shorts</string>
+    <string name="hide_shorts_live_preview">إخفاء البث المباشر في Shorts</string>
     <string name="hide_shorts_location_label">إخفاء تصنيف الموقع في Shorts</string>
     <string name="hide_shorts_paused_overlay_buttons">إخفاء أزرار الإيقاف المؤقت في Shorts</string>
     <string name="hide_shorts_paused_overlay_buttons_summary">يُخفي الأزرار التي تظهر عند إيقاف فيديو Shorts مؤقتًا.</string>
@@ -417,6 +424,10 @@
     <string name="disable_resuming_shorts_on_startup_summary">يفتح الصفحة الرئيسية عند التشغيل بدلًا من آخر فيديو Shorts.</string>
     <string name="play_shorts_as_videos">تشغيل Shorts كفيديوهات عادية</string>
     <string name="play_shorts_as_videos_summary">تظل علامة التبويب Shorts تستخدم مشغّل Shorts.</string>
+    <string name="keep_shorts_out_of_history">عدم حفظ Shorts في سجلّ المشاهدة</string>
+    <string name="keep_shorts_out_of_history_summary">لا تُحتسب المشاهدات لصانع المحتوى أيضًا.</string>
+    <string name="hold_to_speed_up_shorts">الضغط مع الاستمرار لتسريع Shorts</string>
+    <string name="hold_to_speed_up_shorts_summary">يؤدي الضغط مع الاستمرار في أي مكان إلى تشغيل مقطع Shorts بسرعة التشغيل عند الضغط مع الاستمرار. تبقى قائمته في الزر ⋮.</string>
     <string name="turn_off_shorts">إيقاف Shorts</string>
     <string name="turn_off_shorts_summary">يُخفي Shorts في الخلاصات والبحث وشريط التنقل، ويفتح روابط Shorts في المشغّل العادي.</string>
     <string name="open_videos_fullscreen">فتح الفيديوهات بملء الشاشة</string>
@@ -454,6 +465,8 @@
     <string name="caption_language_off">إيقاف</string>
     <string name="second_caption_language">لغة الترجمة الثانية</string>
     <string name="second_caption_language_summary">يعرض كل سطر ترجمة مرة أخرى بهذه اللغة، في سطر أسفله.</string>
+    <string name="word_captions">ترجمة تلقائية كلمة بكلمة</string>
+    <string name="word_captions_summary">لا يُستخدم مع لغة ترجمة ثانية.</string>
     <string name="caption_language_app">لغة التطبيق</string>
     <string name="disable_like_subscribe_glow">تعطيل توهّج زرَّي الإعجاب والاشتراك</string>
     <string name="hide_like_dislike_button">إخفاء زر الإعجاب وعدم الإعجاب</string>
@@ -526,6 +539,11 @@
     <string name="continue_watching_off">إيقاف</string>
     <string name="keep_post_images_zoomed">إبقاء صور المنشورات مكبّرة</string>
     <string name="keep_post_images_zoomed_summary">تبقى صور المنشورات مكبّرة بعد تكبيرها بإصبعين. انقر مرتين أو صغّرها بإصبعين أو ارجع لإغلاقها.</string>
+    <string name="open_post_images_fullscreen">فتح صور المنشورات بملء الشاشة</string>
+    <string name="open_post_images_fullscreen_summary">لم يعد النقر على صورة في الخلاصة يفتح المنشور أولًا.</string>
+    <string name="image_viewer_position">الصورة <xliff:g id="number">%1$d</xliff:g> من <xliff:g id="count">%2$d</xliff:g></string>
+    <string name="image_viewer_close">إغلاق</string>
+    <string name="image_viewer_failed">تعذّر تحميل الصورة. انقر لإعادة المحاولة.</string>
     <string name="long_press_to_select_text">الضغط مطولًا لتحديد النص</string>
     <string name="long_press_to_select_text_summary">اضغط مطولًا على عنوان أو تعليق أو وصف أو منشور لتحديد نصه أو نسخه.</string>
     <string name="select_text_copied">تم نسخ النص</string>
@@ -547,6 +565,8 @@
     <string name="seekbar_custom_color_primary_summary">لون الجزء الذي تم تشغيله.</string>
     <string name="seekbar_custom_color_accent">لون التمييز لشريط التقدم</string>
     <string name="seekbar_custom_color_accent_summary">لون تدرّج شريط التقدم.</string>
+    <string name="seekbar_custom_color_unplayed">لون الجزء غير المشغّل من شريط التقدم</string>
+    <string name="seekbar_custom_color_unplayed_summary">لون الجزء الذي لم تشاهده بعد.</string>
     <string name="hide_seekbar">إخفاء شريط التقدم</string>
     <string name="hide_seekbar_thumbnail">إخفاء أشرطة التقدم في الصور المصغّرة</string>
     <string name="hide_seekbar_thumbnail_summary">يُخفي أشرطة التقدم على الصور المصغّرة للفيديوهات.</string>
@@ -562,10 +582,16 @@
     <string name="custom_branding_name_summary">الاسم الظاهر أسفل أيقونة التطبيق.</string>
     <string name="custom_branding_icon">أيقونة التطبيق</string>
     <string name="change_header_logo">الشعار في الشريط العلوي</string>
+    <string name="player_button_style">نمط أزرار المشغّل</string>
+    <string name="player_button_style_bold">عريض</string>
+    <string name="player_button_style_thin">رفيع</string>
     <string name="copy_video_url">زر نسخ الرابط</string>
     <string name="copy_video_url_timestamp">زر نسخ الرابط مع الوقت</string>
     <string name="transcript">زر نص الفيديو</string>
     <string name="transcript_summary">ينسخ ترجمة الفيديو أو يحفظها كملف نصي.</string>
+    <string name="lock_screen_button">زر قفل الشاشة</string>
+    <string name="lock_screen_button_summary">يمنع اللمس على المشغّل حتى تلغي قفله.</string>
+    <string name="lock_screen_button_description">قفل الشاشة</string>
     <string name="external_downloader">زر أداة التنزيل الخارجية</string>
     <string name="external_downloader_summary">يضيف زرًا إلى المشغّل يرسل الفيديو إلى تطبيق تنزيل.</string>
     <string name="external_downloader_action_button">استخدام أداة التنزيل الخارجية لزر «تنزيل»</string>
@@ -587,6 +613,8 @@
     <string name="external_downloader_package_name">اسم حزمة أداة التنزيل الخارجية</string>
     <string name="external_downloader_package_name_summary">اسم حزمة تطبيق التنزيل.</string>
     <string name="disable_autoplay_in_playlists">تعطيل التشغيل التلقائي في قوائم التشغيل وقائمة الانتظار</string>
+    <string name="disable_autoplay_in_playlists_button">زر التشغيل التلقائي لقوائم التشغيل</string>
+    <string name="disable_autoplay_in_playlists_button_summary">يفعّل التشغيل التلقائي أو يعطّله من المشغّل أثناء تشغيل قائمة تشغيل أو قائمة الانتظار.</string>
     <string name="fullscreen_video_size">حجم الفيديو في ملء الشاشة</string>
     <string name="fullscreen_video_size_summary">«ملء» يقص الحواف، و«تمديد» يشوّه الصورة.</string>
     <string name="fullscreen_video_zoom">التكبير في ملء الشاشة (%)</string>
@@ -597,10 +625,17 @@
     <string name="disable_pinch_to_zoom">إيقاف التكبير بالقرص</string>
     <string name="play_playlists_in_reverse">تشغيل قوائم التشغيل بترتيب عكسي</string>
     <string name="play_playlists_in_reverse_summary">ينتقل التشغيل التلقائي من آخر فيديو في قائمة التشغيل إلى أولها.</string>
+    <string name="skip_members_only_videos">تخطي الفيديوهات المخصّصة للأعضاء في قوائم التشغيل</string>
+    <string name="skip_members_only_videos_summary">يتخطى أيضًا الفيديوهات المدفوعة وغيرها مما لا يمكنك تشغيله.</string>
+    <string name="play_playlists_in_reverse_button">زر التشغيل بترتيب عكسي</string>
+    <string name="play_playlists_in_reverse_button_summary">يغيّر اتجاه قائمة التشغيل من المشغّل.</string>
     <string name="disable_inactivity_pause">إيقاف الإيقاف المؤقت عند عدم النشاط</string>
     <string name="disable_inactivity_pause_summary">يواصل التشغيل بدلًا من الإيقاف المؤقت لسؤالك إن كنت لا تزال تشاهد.</string>
     <string name="loop_video">تكرار الفيديو</string>
     <string name="loop_video_button">زر تكرار الفيديو</string>
+    <string name="save_kids_videos">حفظ الفيديوهات المخصّصة للأطفال</string>
+    <string name="save_kids_videos_summary">يضيف «حفظ» إلى قائمة ⋮ أسفل هذه الفيديوهات لإضافتها إلى قائمة تشغيل.</string>
+    <string name="save_kids_videos_row">حفظ</string>
     <string name="video_quality_default">الجودة الافتراضية عبر Wi-Fi</string>
     <string name="video_quality_default_summary">أعلى جودة يختارها YouTube تلقائيًا عبر Wi-Fi والشبكات الأخرى غير المحدودة.</string>
     <string name="video_quality_default_mobile">الجودة الافتراضية عبر بيانات الجوّال</string>
@@ -614,6 +649,8 @@
     <string name="advanced_video_quality_menu_summary">يفتح قائمة الجودة الكاملة بدلًا من القائمة السريعة.</string>
     <string name="hide_premium_video_quality">إخفاء جودة الفيديو الخاصة بـ Premium</string>
     <string name="video_quality_dialog_button">زر جودة الفيديو</string>
+    <string name="hide_video_quality_button_border">إخفاء إطار زر الجودة</string>
+    <string name="hide_video_quality_button_border_summary">يعرض جودة الفيديو بنص أكبر.</string>
     <string name="custom_playback_speed_menu">قائمة سرعة مخصصة</string>
     <string name="custom_playback_speed_menu_summary">يعرض سرعاتك عندما يفتح YouTube قائمة السرعة.</string>
     <string name="restore_old_playback_speed_menu">قائمة السرعة القديمة</string>
@@ -624,6 +661,7 @@
     <string name="playback_speed_tap_and_hold_summary">السرعة أثناء الضغط مع الاستمرار على المشغّل.</string>
     <string name="playback_speed_default">سرعة التشغيل الافتراضية</string>
     <string name="playback_speed_default_summary">السرعة التي تبدأ بها الفيديوهات الجديدة، أو ٠ لعدم تغييرها.</string>
+    <string name="music_videos_at_normal_speed">تشغيل الفيديوهات الموسيقية بالسرعة العادية</string>
     <string name="remember_playback_speed">تذكُّر سرعة التشغيل</string>
     <string name="remember_playback_speed_summary">يستخدم آخر سرعة اخترتها للفيديوهات اللاحقة.</string>
     <string name="playback_speed_dialog_button">زر سرعة التشغيل</string>

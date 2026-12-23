@@ -49,6 +49,7 @@
     <string name="splash_screen_animation_style_7">30 FPS, 5 วินาที</string>
     <string name="splash_screen_animation_style_8">30 FPS, ขาวดำ</string>
     <string name="custom_branding_icon_original">ต้นฉบับ</string>
+    <string name="custom_branding_icon_green">YouTube สีเขียว</string>
     <string name="change_header_logo_default">ค่าเริ่มต้น</string>
     <string name="change_header_logo_premium">Premium</string>
     <string name="change_header_logo_reseam_logo">ไอคอน Reseam</string>
@@ -141,6 +142,8 @@
     <string name="spoof_device_dimensions_summary">รายงานหน้าจอที่เล็กที่สุดและใหญ่ที่สุด เพื่อให้ YouTube เสนอทุกคุณภาพ</string>
     <string name="pause_on_audio_interrupt">หยุดชั่วคราวเมื่อเสียงถูกขัดจังหวะ</string>
     <string name="pause_on_audio_interrupt_summary">หยุดชั่วคราวแทนการลดเสียงเมื่อแอปอื่นเล่นเสียง</string>
+    <string name="keep_playing_on_audio_interrupt">เล่นต่อเมื่อแอปอื่นเล่นเสียง</string>
+    <string name="keep_playing_on_audio_interrupt_summary">การโทรยังคงหยุดวิดีโอชั่วคราว การตั้งค่านี้มีผลเหนือ \"หยุดชั่วคราวเมื่อเสียงถูกขัดจังหวะ\"</string>
     <string name="open_links_externally">เปิดลิงก์ในเบราว์เซอร์</string>
     <string name="use_android_share_menu">ใช้เมนูแชร์ของ Android</string>
     <string name="use_android_share_menu_summary">ปุ่มแชร์จะเปิดเมนูแชร์ของโทรศัพท์แทนเมนูของ YouTube</string>
@@ -230,6 +233,8 @@
     <string name="hide_chips_shelf_summary">ซ่อนแถวชิปหัวข้อในฟีด</string>
     <string name="hide_community_button">ซ่อนปุ่มชุมชน</string>
     <string name="hide_community_posts">ซ่อนโพสต์ในชุมชน</string>
+    <string name="playback_in_feeds_on_tablets">เล่นวิดีโอในฟีดหน้าแรกบนแท็บเล็ต</string>
+    <string name="playback_in_feeds_on_tablets_summary">หน้าแรกจะแสดงการ์ดแบบเดียวกับในโทรศัพท์ โดยเป็นคอลัมน์กว้างคอลัมน์เดียวใน YouTube เวอร์ชันเก่า ผลการค้นหาจะไม่เล่น \"การเล่นในฟีด\" จะปรากฏในการตั้งค่าของ YouTube</string>
     <string name="remove_feed_scroll_speed_limit">นำขีดจำกัดความเร็วการเลื่อนฟีดออก</string>
     <string name="remove_feed_scroll_speed_limit_summary">ให้ฟีดเลื่อนได้เร็วเท่ารายการอื่นๆ ในโทรศัพท์</string>
     <string name="stop_automatic_feed_refresh">หยุดรีเฟรชฟีดอัตโนมัติ</string>
@@ -342,6 +347,8 @@
     <string name="hide_comments_thanks_button">ซ่อนปุ่ม \"ขอบคุณ\" ในความคิดเห็น</string>
     <string name="remove_comments_search_links">นำลิงก์การค้นหาออกจากความคิดเห็น</string>
     <string name="remove_comments_search_links_summary">คำที่ YouTube ลิงก์ไปยังการค้นหาจะกลายเป็นข้อความธรรมดา</string>
+    <string name="translate_comments">แปลความคิดเห็นโดยอัตโนมัติ</string>
+    <string name="translate_comments_summary">ใช้การแปลของ YouTube เอง แตะ \"ดูต้นฉบับ\" เพื่ออ่านความคิดเห็นตามที่เขียนไว้</string>
     <string name="hide_keyword_content_home">กรองคีย์เวิร์ดในหน้าแรก</string>
     <string name="hide_keyword_content_home_summary">ซ่อนวิดีโอในหน้าแรกที่ตรงกับวลีด้านล่าง</string>
     <string name="hide_keyword_content_subscriptions">กรองคีย์เวิร์ดในการติดตาม</string>
@@ -383,7 +390,7 @@
     <string name="hide_shorts_like_button">ซ่อนปุ่มชอบของ Shorts</string>
     <string name="hide_shorts_like_fountain">ซ่อนน้ำพุชอบของ Shorts</string>
     <string name="hide_shorts_like_fountain_summary">ซ่อนภาพเคลื่อนไหวเมื่อกดชอบ</string>
-    <string name="hide_shorts_live_preview">ซ่อนตัวอย่างไลฟ์ของ Shorts</string>
+    <string name="hide_shorts_live_preview">ซ่อนไลฟ์สตรีมใน Shorts</string>
     <string name="hide_shorts_location_label">ซ่อนป้ายตำแหน่งของ Shorts</string>
     <string name="hide_shorts_paused_overlay_buttons">ซ่อนปุ่มโอเวอร์เลย์เมื่อหยุด Shorts ชั่วคราว</string>
     <string name="hide_shorts_paused_overlay_buttons_summary">ซ่อนปุ่มที่แสดงเมื่อหยุด Short ชั่วคราว</string>
@@ -417,6 +424,10 @@
     <string name="disable_resuming_shorts_on_startup_summary">เปิดหน้าแรกตอนเปิดแอปแทน Short ล่าสุด</string>
     <string name="play_shorts_as_videos">เล่น Shorts เป็นวิดีโอปกติ</string>
     <string name="play_shorts_as_videos_summary">แท็บ Shorts ยังใช้โปรแกรมเล่น Shorts</string>
+    <string name="keep_shorts_out_of_history">ไม่เก็บ Shorts ไว้ในประวัติการดู</string>
+    <string name="keep_shorts_out_of_history_summary">ยอดดูจะไม่นับให้ครีเอเตอร์ด้วย</string>
+    <string name="hold_to_speed_up_shorts">กดค้างเพื่อเร่งความเร็ว Shorts</string>
+    <string name="hold_to_speed_up_shorts_summary">การกดค้างที่ใดก็ได้จะเล่น Shorts ด้วยความเร็วในการเล่นเมื่อกดค้าง ส่วนเมนูยังอยู่ที่ปุ่ม ⋮</string>
     <string name="turn_off_shorts">ปิด Shorts</string>
     <string name="turn_off_shorts_summary">ซ่อน Shorts ในฟีด การค้นหา และแถบนำทาง และเปิดลิงก์ Shorts ในโปรแกรมเล่นปกติ</string>
     <string name="open_videos_fullscreen">เปิดวิดีโอแบบเต็มหน้าจอ</string>
@@ -454,6 +465,8 @@
     <string name="caption_language_off">ปิด</string>
     <string name="second_caption_language">ภาษาคำบรรยายที่สอง</string>
     <string name="second_caption_language_summary">แสดงคำบรรยายแต่ละบรรทัดอีกครั้งในภาษานี้ ในบรรทัดด้านล่าง</string>
+    <string name="word_captions">คำบรรยายอัตโนมัติทีละคำ</string>
+    <string name="word_captions_summary">ไม่ใช้ร่วมกับภาษาคำบรรยายที่สอง</string>
     <string name="caption_language_app">ภาษาของแอป</string>
     <string name="disable_like_subscribe_glow">ปิดแสงเรืองของปุ่มชอบและติดตาม</string>
     <string name="hide_like_dislike_button">ซ่อนปุ่มชอบและไม่ชอบ</string>
@@ -526,6 +539,11 @@
     <string name="continue_watching_off">ปิด</string>
     <string name="keep_post_images_zoomed">คงการซูมรูปภาพในโพสต์</string>
     <string name="keep_post_images_zoomed_summary">รูปภาพในโพสต์จะยังซูมอยู่หลังจากบีบนิ้ว แตะสองครั้ง บีบนิ้วเข้า หรือย้อนกลับเพื่อปิด</string>
+    <string name="open_post_images_fullscreen">เปิดรูปภาพในโพสต์แบบเต็มหน้าจอ</string>
+    <string name="open_post_images_fullscreen_summary">การแตะรูปภาพในฟีดจะไม่เปิดโพสต์ก่อนอีกต่อไป</string>
+    <string name="image_viewer_position">รูปภาพ <xliff:g id="number">%1$d</xliff:g> จาก <xliff:g id="count">%2$d</xliff:g></string>
+    <string name="image_viewer_close">ปิด</string>
+    <string name="image_viewer_failed">โหลดรูปภาพไม่ได้ แตะเพื่อลองอีกครั้ง</string>
     <string name="long_press_to_select_text">กดค้างเพื่อเลือกข้อความ</string>
     <string name="long_press_to_select_text_summary">กดค้างที่ชื่อ ความคิดเห็น คำอธิบาย หรือโพสต์เพื่อเลือกหรือคัดลอกข้อความ</string>
     <string name="select_text_copied">คัดลอกข้อความแล้ว</string>
@@ -547,6 +565,8 @@
     <string name="seekbar_custom_color_primary_summary">สีสำหรับส่วนที่เล่นแล้ว</string>
     <string name="seekbar_custom_color_accent">สีเน้นของแถบเลื่อน</string>
     <string name="seekbar_custom_color_accent_summary">สีสำหรับการไล่สีของแถบเลื่อน</string>
+    <string name="seekbar_custom_color_unplayed">สีของส่วนที่ยังไม่ได้เล่น</string>
+    <string name="seekbar_custom_color_unplayed_summary">สีสำหรับส่วนที่คุณยังไม่ได้ดู</string>
     <string name="hide_seekbar">ซ่อนแถบเลื่อน</string>
     <string name="hide_seekbar_thumbnail">ซ่อนแถบความคืบหน้าบนภาพขนาดย่อ</string>
     <string name="hide_seekbar_thumbnail_summary">ซ่อนแถบความคืบหน้าบนภาพขนาดย่อของวิดีโอ</string>
@@ -562,10 +582,16 @@
     <string name="custom_branding_name_summary">ชื่อใต้ไอคอนตัวเปิดแอป</string>
     <string name="custom_branding_icon">ไอคอนแอป</string>
     <string name="change_header_logo">โลโก้ส่วนหัว</string>
+    <string name="player_button_style">รูปแบบปุ่มของโปรแกรมเล่น</string>
+    <string name="player_button_style_bold">หนา</string>
+    <string name="player_button_style_thin">บาง</string>
     <string name="copy_video_url">ปุ่มคัดลอกลิงก์</string>
     <string name="copy_video_url_timestamp">ปุ่มคัดลอกลิงก์พร้อมเวลา</string>
     <string name="transcript">ปุ่มข้อความถอดเสียง</string>
     <string name="transcript_summary">คัดลอกคำบรรยายของวิดีโอหรือบันทึกเป็นไฟล์ข้อความ</string>
+    <string name="lock_screen_button">ปุ่มล็อกหน้าจอ</string>
+    <string name="lock_screen_button_summary">บล็อกการแตะโปรแกรมเล่นจนกว่าคุณจะปลดล็อก</string>
+    <string name="lock_screen_button_description">ล็อกหน้าจอ</string>
     <string name="external_downloader">ปุ่มตัวดาวน์โหลดภายนอก</string>
     <string name="external_downloader_summary">เพิ่มปุ่มในโปรแกรมเล่นที่ส่งวิดีโอไปยังแอปดาวน์โหลด</string>
     <string name="external_downloader_action_button">ใช้ตัวดาวน์โหลดภายนอกสำหรับ \"ดาวน์โหลด\"</string>
@@ -587,6 +613,8 @@
     <string name="external_downloader_package_name">แพ็กเกจของตัวดาวน์โหลดภายนอก</string>
     <string name="external_downloader_package_name_summary">ชื่อแพ็กเกจของแอปดาวน์โหลด</string>
     <string name="disable_autoplay_in_playlists">ปิดการเล่นอัตโนมัติในเพลย์ลิสต์และคิว</string>
+    <string name="disable_autoplay_in_playlists_button">ปุ่มเล่นเพลย์ลิสต์อัตโนมัติ</string>
+    <string name="disable_autoplay_in_playlists_button_summary">เปิดหรือปิดการเล่นอัตโนมัติในโปรแกรมเล่นขณะเล่นเพลย์ลิสต์หรือคิว</string>
     <string name="fullscreen_video_size">ขนาดวิดีโอเต็มหน้าจอ</string>
     <string name="fullscreen_video_size_summary">เต็มจะตัดขอบออก ยืดจะทำให้ภาพผิดสัดส่วน</string>
     <string name="fullscreen_video_zoom">ซูมเต็มหน้าจอ (%)</string>
@@ -597,10 +625,17 @@
     <string name="disable_pinch_to_zoom">ปิดการบีบเพื่อซูม</string>
     <string name="play_playlists_in_reverse">เล่นเพลย์ลิสต์ย้อนลำดับ</string>
     <string name="play_playlists_in_reverse_summary">เล่นอัตโนมัติจากวิดีโอสุดท้ายของเพลย์ลิสต์ไปยังวิดีโอแรก</string>
+    <string name="skip_members_only_videos">ข้ามวิดีโอเฉพาะสมาชิกในเพลย์ลิสต์</string>
+    <string name="skip_members_only_videos_summary">ข้ามวิดีโอแบบชำระเงินและวิดีโออื่นๆ ที่คุณเล่นไม่ได้ด้วย</string>
+    <string name="play_playlists_in_reverse_button">ปุ่มเล่นย้อนลำดับ</string>
+    <string name="play_playlists_in_reverse_button_summary">เปลี่ยนทิศทางของเพลย์ลิสต์ในโปรแกรมเล่น</string>
     <string name="disable_inactivity_pause">ปิดการหยุดชั่วคราวเมื่อไม่มีการใช้งาน</string>
     <string name="disable_inactivity_pause_summary">เล่นต่อแทนที่จะหยุดชั่วคราวเพื่อถามว่าคุณยังดูอยู่หรือไม่</string>
     <string name="loop_video">เล่นวิดีโอวนซ้ำ</string>
     <string name="loop_video_button">ปุ่มเล่นวิดีโอวนซ้ำ</string>
+    <string name="save_kids_videos">บันทึกวิดีโอที่สร้างมาเพื่อเด็ก</string>
+    <string name="save_kids_videos_summary">เพิ่ม \"บันทึก\" ในเมนู ⋮ ใต้วิดีโอเหล่านี้ เพื่อใส่ลงในเพลย์ลิสต์</string>
+    <string name="save_kids_videos_row">บันทึก</string>
     <string name="video_quality_default">คุณภาพเริ่มต้นเมื่อใช้ Wi-Fi</string>
     <string name="video_quality_default_summary">คุณภาพสูงสุดที่ YouTube เลือกเองเมื่อใช้ Wi-Fi และเครือข่ายอื่นที่ไม่จำกัดปริมาณ</string>
     <string name="video_quality_default_mobile">คุณภาพเริ่มต้นเมื่อใช้อินเทอร์เน็ตมือถือ</string>
@@ -614,6 +649,8 @@
     <string name="advanced_video_quality_menu_summary">เปิดรายการคุณภาพทั้งหมดแทนเมนูด่วน</string>
     <string name="hide_premium_video_quality">ซ่อนคุณภาพวิดีโอ Premium</string>
     <string name="video_quality_dialog_button">ปุ่มคุณภาพวิดีโอ</string>
+    <string name="hide_video_quality_button_border">ซ่อนกรอบของปุ่มคุณภาพ</string>
+    <string name="hide_video_quality_button_border_summary">แสดงคุณภาพวิดีโอด้วยข้อความขนาดใหญ่ขึ้น</string>
     <string name="custom_playback_speed_menu">เมนูความเร็วที่กำหนดเอง</string>
     <string name="custom_playback_speed_menu_summary">แสดงความเร็วของคุณเมื่อ YouTube เปิดเมนูความเร็ว</string>
     <string name="restore_old_playback_speed_menu">เมนูความเร็วแบบเก่า</string>
@@ -624,6 +661,7 @@
     <string name="playback_speed_tap_and_hold_summary">ความเร็วขณะที่คุณกดโปรแกรมเล่นค้างไว้</string>
     <string name="playback_speed_default">ความเร็วในการเล่นเริ่มต้น</string>
     <string name="playback_speed_default_summary">ความเร็วที่วิดีโอใหม่เริ่มเล่น หรือ 0 เพื่อไม่เปลี่ยน</string>
+    <string name="music_videos_at_normal_speed">เล่นมิวสิกวิดีโอด้วยความเร็วปกติ</string>
     <string name="remember_playback_speed">จดจำความเร็วในการเล่น</string>
     <string name="remember_playback_speed_summary">ใช้ความเร็วที่คุณเลือกล่าสุดกับวิดีโอถัดไป</string>
     <string name="playback_speed_dialog_button">ปุ่มความเร็วในการเล่น</string>

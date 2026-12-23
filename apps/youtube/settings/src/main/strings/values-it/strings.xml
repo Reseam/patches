@@ -49,6 +49,7 @@
     <string name="splash_screen_animation_style_7">30 FPS, 5 secondi</string>
     <string name="splash_screen_animation_style_8">30 FPS, bianco e nero</string>
     <string name="custom_branding_icon_original">Originale</string>
+    <string name="custom_branding_icon_green">YouTube verde</string>
     <string name="change_header_logo_default">Predefinita</string>
     <string name="change_header_logo_premium">Premium</string>
     <string name="change_header_logo_reseam_logo">Icona di Reseam</string>
@@ -141,6 +142,8 @@
     <string name="spoof_device_dimensions_summary">Dichiara lo schermo più piccolo e quello più grande, così YouTube offre ogni qualità.</string>
     <string name="pause_on_audio_interrupt">Metti in pausa quando un’altra app riproduce audio</string>
     <string name="pause_on_audio_interrupt_summary">Mette in pausa invece di abbassare il volume quando un’altra app riproduce un suono.</string>
+    <string name="keep_playing_on_audio_interrupt">Continua la riproduzione quando altre app emettono suoni</string>
+    <string name="keep_playing_on_audio_interrupt_summary">Le chiamate mettono comunque in pausa il video. Ha la precedenza su «Metti in pausa quando un’altra app riproduce audio».</string>
     <string name="open_links_externally">Apri i link nel browser</string>
     <string name="use_android_share_menu">Usa il menu di condivisione di Android</string>
     <string name="use_android_share_menu_summary">Il pulsante Condividi apre il menu di condivisione del telefono invece di quello di YouTube.</string>
@@ -230,6 +233,8 @@
     <string name="hide_chips_shelf_summary">Nasconde le righe di chip degli argomenti nei feed.</string>
     <string name="hide_community_button">Nascondi il pulsante della community</string>
     <string name="hide_community_posts">Nascondi i post della community</string>
+    <string name="playback_in_feeds_on_tablets">Riproduci i video nel feed della Home sui tablet</string>
+    <string name="playback_in_feeds_on_tablets_summary">La Home mostra le schede dei telefoni, in un’unica colonna larga nelle versioni di YouTube meno recenti. I risultati di ricerca non vengono riprodotti. «Riproduzione nei feed» compare nelle impostazioni di YouTube.</string>
     <string name="remove_feed_scroll_speed_limit">Rimuovi il limite di velocità di scorrimento dei feed</string>
     <string name="remove_feed_scroll_speed_limit_summary">Lascia scorrere i feed alla stessa velocità degli altri elenchi del telefono.</string>
     <string name="stop_automatic_feed_refresh">Interrompi l’aggiornamento automatico dei feed</string>
@@ -342,6 +347,8 @@
     <string name="hide_comments_thanks_button">Nascondi i pulsanti Grazie nei commenti</string>
     <string name="remove_comments_search_links">Rimuovi i link di ricerca dai commenti</string>
     <string name="remove_comments_search_links_summary">Le parole che YouTube ha collegato a una ricerca diventano testo normale.</string>
+    <string name="translate_comments">Traduci automaticamente i commenti</string>
+    <string name="translate_comments_summary">Usa la traduzione di YouTube. Tocca «Vedi originale» per leggere un commento com’è stato scritto.</string>
     <string name="hide_keyword_content_home">Filtra parole chiave nella Home</string>
     <string name="hide_keyword_content_home_summary">Nasconde i video della Home che corrispondono a una frase qui sotto.</string>
     <string name="hide_keyword_content_subscriptions">Filtra parole chiave nelle Iscrizioni</string>
@@ -383,7 +390,7 @@
     <string name="hide_shorts_like_button">Nascondi il pulsante Mi piace di Shorts</string>
     <string name="hide_shorts_like_fountain">Nascondi la fontana di Mi piace di Shorts</string>
     <string name="hide_shorts_like_fountain_summary">Nasconde l’animazione del Mi piace.</string>
-    <string name="hide_shorts_live_preview">Nascondi l’anteprima delle dirette in Shorts</string>
+    <string name="hide_shorts_live_preview">Nascondi le dirette in Shorts</string>
     <string name="hide_shorts_location_label">Nascondi l’etichetta del luogo di Shorts</string>
     <string name="hide_shorts_paused_overlay_buttons">Nascondi i pulsanti degli Shorts in pausa</string>
     <string name="hide_shorts_paused_overlay_buttons_summary">Nasconde i pulsanti mostrati quando uno Short è in pausa.</string>
@@ -417,6 +424,10 @@
     <string name="disable_resuming_shorts_on_startup_summary">All’avvio apre la Home invece dell’ultimo Short.</string>
     <string name="play_shorts_as_videos">Riproduci gli Shorts come video normali</string>
     <string name="play_shorts_as_videos_summary">La scheda Shorts usa comunque il player di Shorts.</string>
+    <string name="keep_shorts_out_of_history">Escludi gli Shorts dalla cronologia</string>
+    <string name="keep_shorts_out_of_history_summary">Le visualizzazioni non contano nemmeno per il creator.</string>
+    <string name="hold_to_speed_up_shorts">Tieni premuto per velocizzare gli Shorts</string>
+    <string name="hold_to_speed_up_shorts_summary">Tenere premuto in qualsiasi punto riproduce lo Short alla velocità tenendo premuto. Il suo menu resta nel pulsante ⋮.</string>
     <string name="turn_off_shorts">Disattiva Shorts</string>
     <string name="turn_off_shorts_summary">Nasconde gli Shorts nei feed, nella ricerca e nella barra di navigazione e apre i link degli Shorts nel player normale.</string>
     <string name="open_videos_fullscreen">Apri i video a schermo intero</string>
@@ -454,6 +465,8 @@
     <string name="caption_language_off">Disattivati</string>
     <string name="second_caption_language">Seconda lingua dei sottotitoli</string>
     <string name="second_caption_language_summary">Mostra ogni sottotitolo di nuovo in questa lingua, su una riga sotto.</string>
+    <string name="word_captions">Sottotitoli automatici parola per parola</string>
+    <string name="word_captions_summary">Non si usa insieme a una seconda lingua dei sottotitoli.</string>
     <string name="caption_language_app">Lingua dell’app</string>
     <string name="disable_like_subscribe_glow">Disattiva il bagliore di Mi piace e Iscriviti</string>
     <string name="hide_like_dislike_button">Nascondi il pulsante Mi piace e Non mi piace</string>
@@ -526,6 +539,11 @@
     <string name="continue_watching_off">Disattivato</string>
     <string name="keep_post_images_zoomed">Mantieni ingrandite le immagini dei post</string>
     <string name="keep_post_images_zoomed_summary">Le immagini nei post restano ingrandite dopo il pizzico. Tocca due volte, pizzica verso l’interno o torna indietro per chiuderle.</string>
+    <string name="open_post_images_fullscreen">Apri le immagini dei post a schermo intero</string>
+    <string name="open_post_images_fullscreen_summary">Toccare un’immagine in un feed non apre più prima il post.</string>
+    <string name="image_viewer_position">Immagine <xliff:g id="number">%1$d</xliff:g> di <xliff:g id="count">%2$d</xliff:g></string>
+    <string name="image_viewer_close">Chiudi</string>
+    <string name="image_viewer_failed">Impossibile caricare l’immagine. Tocca per riprovare.</string>
     <string name="long_press_to_select_text">Tieni premuto per selezionare il testo</string>
     <string name="long_press_to_select_text_summary">Tieni premuto un titolo, un commento, una descrizione o un post per selezionarne o copiarne il testo.</string>
     <string name="select_text_copied">Testo copiato</string>
@@ -547,6 +565,8 @@
     <string name="seekbar_custom_color_primary_summary">Colore della parte riprodotta.</string>
     <string name="seekbar_custom_color_accent">Colore di accento della barra di avanzamento</string>
     <string name="seekbar_custom_color_accent_summary">Colore della sfumatura della barra di avanzamento.</string>
+    <string name="seekbar_custom_color_unplayed">Colore della parte non riprodotta</string>
+    <string name="seekbar_custom_color_unplayed_summary">Colore della parte che non hai ancora guardato.</string>
     <string name="hide_seekbar">Nascondi la barra di avanzamento</string>
     <string name="hide_seekbar_thumbnail">Nascondi le barre di avanzamento delle miniature</string>
     <string name="hide_seekbar_thumbnail_summary">Nasconde le barre di avanzamento sulle miniature dei video.</string>
@@ -562,10 +582,16 @@
     <string name="custom_branding_name_summary">Il nome sotto l’icona nel launcher.</string>
     <string name="custom_branding_icon">Icona dell’app</string>
     <string name="change_header_logo">Logo dell’intestazione</string>
+    <string name="player_button_style">Stile dei pulsanti del player</string>
+    <string name="player_button_style_bold">Spesso</string>
+    <string name="player_button_style_thin">Sottile</string>
     <string name="copy_video_url">Pulsante Copia link</string>
     <string name="copy_video_url_timestamp">Pulsante Copia link con il minuto</string>
     <string name="transcript">Pulsante Trascrizione</string>
     <string name="transcript_summary">Copia i sottotitoli del video o li salva come file di testo.</string>
+    <string name="lock_screen_button">Pulsante Blocca schermo</string>
+    <string name="lock_screen_button_summary">Blocca i tocchi sul player finché non lo sblocchi.</string>
+    <string name="lock_screen_button_description">Blocca schermo</string>
     <string name="external_downloader">Pulsante del downloader esterno</string>
     <string name="external_downloader_summary">Aggiunge al player un pulsante che invia il video a un’app di download.</string>
     <string name="external_downloader_action_button">Usa il downloader esterno per Scarica</string>
@@ -587,6 +613,8 @@
     <string name="external_downloader_package_name">Pacchetto del downloader esterno</string>
     <string name="external_downloader_package_name_summary">Il nome del pacchetto dell’app di download.</string>
     <string name="disable_autoplay_in_playlists">Disattiva la riproduzione automatica in playlist e coda</string>
+    <string name="disable_autoplay_in_playlists_button">Pulsante di riproduzione automatica delle playlist</string>
+    <string name="disable_autoplay_in_playlists_button_summary">Attiva o disattiva la riproduzione automatica dal player durante una playlist o la coda.</string>
     <string name="fullscreen_video_size">Dimensione del video a schermo intero</string>
     <string name="fullscreen_video_size_summary">Riempi taglia i bordi, Allunga deforma l’immagine.</string>
     <string name="fullscreen_video_zoom">Zoom a schermo intero (%)</string>
@@ -597,10 +625,17 @@
     <string name="disable_pinch_to_zoom">Disattiva lo zoom con due dita</string>
     <string name="play_playlists_in_reverse">Riproduci le playlist al contrario</string>
     <string name="play_playlists_in_reverse_summary">La riproduzione automatica va dall’ultimo video di una playlist al primo.</string>
+    <string name="skip_members_only_videos">Salta i video solo per gli abbonati nelle playlist</string>
+    <string name="skip_members_only_videos_summary">Salta anche i video a pagamento e altri che non puoi riprodurre.</string>
+    <string name="play_playlists_in_reverse_button">Pulsante Riproduci al contrario</string>
+    <string name="play_playlists_in_reverse_button_summary">Cambia la direzione della playlist dal player.</string>
     <string name="disable_inactivity_pause">Disattiva la pausa per inattività</string>
     <string name="disable_inactivity_pause_summary">Continua a riprodurre invece di mettere in pausa per chiedere se stai ancora guardando.</string>
     <string name="loop_video">Ripeti il video</string>
     <string name="loop_video_button">Pulsante Ripeti video</string>
+    <string name="save_kids_videos">Salva i video destinati ai bambini</string>
+    <string name="save_kids_videos_summary">Aggiunge Salva al menu ⋮ sotto questi video, per metterli in una playlist.</string>
+    <string name="save_kids_videos_row">Salva</string>
     <string name="video_quality_default">Qualità predefinita con il Wi-Fi</string>
     <string name="video_quality_default_summary">La qualità più alta che YouTube sceglie da sé con il Wi-Fi e altre reti senza limiti di dati.</string>
     <string name="video_quality_default_mobile">Qualità predefinita con i dati mobili</string>
@@ -614,6 +649,8 @@
     <string name="advanced_video_quality_menu_summary">Apre l’elenco completo delle qualità invece del menu rapido.</string>
     <string name="hide_premium_video_quality">Nascondi la qualità video Premium</string>
     <string name="video_quality_dialog_button">Pulsante della qualità video</string>
+    <string name="hide_video_quality_button_border">Nascondi il bordo del pulsante della qualità</string>
+    <string name="hide_video_quality_button_border_summary">Mostra la qualità video con un testo più grande.</string>
     <string name="custom_playback_speed_menu">Menu della velocità personalizzato</string>
     <string name="custom_playback_speed_menu_summary">Mostra le tue velocità quando YouTube apre il suo menu della velocità.</string>
     <string name="restore_old_playback_speed_menu">Vecchio menu della velocità</string>
@@ -624,6 +661,7 @@
     <string name="playback_speed_tap_and_hold_summary">La velocità mentre tieni premuto il player.</string>
     <string name="playback_speed_default">Velocità di riproduzione predefinita</string>
     <string name="playback_speed_default_summary">La velocità con cui partono i nuovi video, oppure 0 per non cambiarla.</string>
+    <string name="music_videos_at_normal_speed">Riproduci i video musicali a velocità normale</string>
     <string name="remember_playback_speed">Ricorda la velocità di riproduzione</string>
     <string name="remember_playback_speed_summary">Usa l’ultima velocità che hai scelto per i video successivi.</string>
     <string name="playback_speed_dialog_button">Pulsante della velocità di riproduzione</string>

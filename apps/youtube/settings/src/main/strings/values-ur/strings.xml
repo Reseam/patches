@@ -49,6 +49,7 @@
     <string name="splash_screen_animation_style_7">30 FPS، 5 سیکنڈ</string>
     <string name="splash_screen_animation_style_8">30 FPS، سیاہ و سفید</string>
     <string name="custom_branding_icon_original">اصل</string>
+    <string name="custom_branding_icon_green">سبز YouTube</string>
     <string name="change_header_logo_default">ڈیفالٹ</string>
     <string name="change_header_logo_premium">Premium</string>
     <string name="change_header_logo_reseam_logo">Reseam آئیکن</string>
@@ -141,6 +142,8 @@
     <string name="spoof_device_dimensions_summary">سب سے چھوٹی اور سب سے بڑی اسکرینز ظاہر کرتا ہے، تاکہ YouTube ہر کوالٹی پیش کرے۔</string>
     <string name="pause_on_audio_interrupt">آڈیو میں رکاوٹ پر روکیں</string>
     <string name="pause_on_audio_interrupt_summary">جب کوئی دوسری ایپ آواز چلائے تو والیوم کم کرنے کے بجائے پلے بیک روک دیتا ہے۔</string>
+    <string name="keep_playing_on_audio_interrupt">دوسری ایپس کی آواز چلنے پر بھی چلاتے رہیں</string>
+    <string name="keep_playing_on_audio_interrupt_summary">کالز اب بھی ویڈیو کو روکتی ہیں۔ اسے “آڈیو میں رکاوٹ پر روکیں” پر ترجیح حاصل ہے۔</string>
     <string name="open_links_externally">لنکس براؤزر میں کھولیں</string>
     <string name="use_android_share_menu">Android کا شیئر مینیو استعمال کریں</string>
     <string name="use_android_share_menu_summary">شیئر بٹن YouTube کے مینیو کی بجائے آپ کے فون کا شیئر مینیو کھولتا ہے۔</string>
@@ -230,6 +233,8 @@
     <string name="hide_chips_shelf_summary">فیڈز میں موضوعات کے چپس کی قطاریں چھپاتا ہے۔</string>
     <string name="hide_community_button">کمیونٹی بٹن چھپائیں</string>
     <string name="hide_community_posts">کمیونٹی پوسٹس چھپائیں</string>
+    <string name="playback_in_feeds_on_tablets">ٹیبلیٹس پر ہوم فیڈ میں ویڈیوز چلائیں</string>
+    <string name="playback_in_feeds_on_tablets_summary">ہوم میں فون والے کارڈز نظر آتے ہیں، YouTube کے پرانے ورژنز میں ایک چوڑے کالم میں۔ تلاش کے نتائج نہیں چلتے۔ “فیڈز میں پلے بیک” YouTube کی ترتیبات میں نظر آتا ہے۔</string>
     <string name="remove_feed_scroll_speed_limit">فیڈ کی اسکرول رفتار کی حد ہٹائیں</string>
     <string name="remove_feed_scroll_speed_limit_summary">فیڈز کو آپ کے فون کی دوسری فہرستوں جتنی تیزی سے اسکرول ہونے دیتا ہے۔</string>
     <string name="stop_automatic_feed_refresh">فیڈز کا خودکار ریفریش روکیں</string>
@@ -342,6 +347,8 @@
     <string name="hide_comments_thanks_button">تبصروں میں Thanks بٹن چھپائیں</string>
     <string name="remove_comments_search_links">تبصروں سے تلاش کے لنکس ہٹائیں</string>
     <string name="remove_comments_search_links_summary">جن الفاظ کو YouTube نے تلاش سے جوڑا ہے وہ سادہ متن بن جاتے ہیں۔</string>
+    <string name="translate_comments">تبصروں کا خودکار ترجمہ کریں</string>
+    <string name="translate_comments_summary">YouTube کا اپنا ترجمہ استعمال کرتا ہے۔ تبصرہ اصل شکل میں پڑھنے کے لیے “اصل دیکھیں” پر تھپتھپائیں۔</string>
     <string name="hide_keyword_content_home">ہوم پر کلیدی الفاظ فلٹر کریں</string>
     <string name="hide_keyword_content_home_summary">ہوم کی وہ ویڈیوز چھپاتا ہے جو نیچے دیے گئے کسی جملے سے ملتی ہوں۔</string>
     <string name="hide_keyword_content_subscriptions">سبسکرپشنز میں کلیدی الفاظ فلٹر کریں</string>
@@ -383,7 +390,7 @@
     <string name="hide_shorts_like_button">Shorts میں پسند کا بٹن چھپائیں</string>
     <string name="hide_shorts_like_fountain">Shorts میں پسند کا فوارہ چھپائیں</string>
     <string name="hide_shorts_like_fountain_summary">پسند کی اینیمیشن چھپاتا ہے۔</string>
-    <string name="hide_shorts_live_preview">Shorts میں لائیو پیش منظر چھپائیں</string>
+    <string name="hide_shorts_live_preview">Shorts میں لائیو اسٹریمز چھپائیں</string>
     <string name="hide_shorts_location_label">Shorts میں مقام کا لیبل چھپائیں</string>
     <string name="hide_shorts_paused_overlay_buttons">Shorts موقوف ہونے پر دکھنے والے بٹن چھپائیں</string>
     <string name="hide_shorts_paused_overlay_buttons_summary">Short موقوف ہونے پر دکھائی دینے والے بٹن چھپاتا ہے۔</string>
@@ -417,6 +424,10 @@
     <string name="disable_resuming_shorts_on_startup_summary">ایپ کھلنے پر آخری Short کے بجائے ہوم کھولتا ہے۔</string>
     <string name="play_shorts_as_videos">Shorts کو عام ویڈیوز کی طرح چلائیں</string>
     <string name="play_shorts_as_videos_summary">Shorts ٹیب اب بھی Shorts پلیئر استعمال کرتا ہے۔</string>
+    <string name="keep_shorts_out_of_history">Shorts کو دیکھنے کی سرگزشت سے باہر رکھیں</string>
+    <string name="keep_shorts_out_of_history_summary">یہ ویوز تخلیق کار کے لیے بھی شمار نہیں ہوتے۔</string>
+    <string name="hold_to_speed_up_shorts">Shorts تیز چلانے کے لیے دبائے رکھیں</string>
+    <string name="hold_to_speed_up_shorts_summary">کہیں بھی دبائے رکھنے سے Short، دبائے رکھنے پر پلے بیک کی رفتار سے چلتا ہے۔ اس کا مینیو ⋮ بٹن میں رہتا ہے۔</string>
     <string name="turn_off_shorts">Shorts بند کریں</string>
     <string name="turn_off_shorts_summary">فیڈز، تلاش اور نیویگیشن بار میں Shorts چھپاتا ہے، اور Shorts کے لنکس عام پلیئر میں کھولتا ہے۔</string>
     <string name="open_videos_fullscreen">ویڈیوز فل اسکرین میں کھولیں</string>
@@ -454,6 +465,8 @@
     <string name="caption_language_off">آف</string>
     <string name="second_caption_language">کیپشنز کی دوسری زبان</string>
     <string name="second_caption_language_summary">ہر کیپشن کو اس زبان میں نیچے کی ایک لائن میں دوبارہ دکھاتا ہے۔</string>
+    <string name="word_captions">لفظ بہ لفظ خودکار کیپشنز</string>
+    <string name="word_captions_summary">کیپشنز کی دوسری زبان کے ساتھ استعمال نہیں ہوتا۔</string>
     <string name="caption_language_app">ایپ کی زبان</string>
     <string name="disable_like_subscribe_glow">پسند اور سبسکرائب کی چمک غیر فعال کریں</string>
     <string name="hide_like_dislike_button">پسند اور ناپسند کا بٹن چھپائیں</string>
@@ -526,6 +539,11 @@
     <string name="continue_watching_off">آف</string>
     <string name="keep_post_images_zoomed">پوسٹ کی تصاویر زوم رکھیں</string>
     <string name="keep_post_images_zoomed_summary">چٹکی سے بڑی کرنے کے بعد پوسٹس کی تصاویر زوم رہتی ہیں۔ بند کرنے کے لیے دو بار تھپتھپائیں، چٹکی سے چھوٹا کریں یا واپس جائیں۔</string>
+    <string name="open_post_images_fullscreen">پوسٹس کی تصاویر فل اسکرین میں کھولیں</string>
+    <string name="open_post_images_fullscreen_summary">فیڈ میں تصویر پر تھپتھپانے سے اب پہلے پوسٹ نہیں کھلتی۔</string>
+    <string name="image_viewer_position">تصویر <xliff:g id="number">%1$d</xliff:g>/<xliff:g id="count">%2$d</xliff:g></string>
+    <string name="image_viewer_close">بند کریں</string>
+    <string name="image_viewer_failed">تصویر لوڈ نہیں ہو سکی۔ دوبارہ کوشش کے لیے تھپتھپائیں۔</string>
     <string name="long_press_to_select_text">متن منتخب کرنے کے لیے دیر تک دبائیں</string>
     <string name="long_press_to_select_text_summary">متن منتخب یا کاپی کرنے کے لیے عنوان، تبصرے، تفصیل یا پوسٹ کو دیر تک دبائیں۔</string>
     <string name="select_text_copied">متن کاپی ہو گیا</string>
@@ -547,6 +565,8 @@
     <string name="seekbar_custom_color_primary_summary">چلائے گئے حصے کا رنگ۔</string>
     <string name="seekbar_custom_color_accent">سیک بار کا ایکسنٹ رنگ</string>
     <string name="seekbar_custom_color_accent_summary">سیک بار کے گریڈیئنٹ کا رنگ۔</string>
+    <string name="seekbar_custom_color_unplayed">سیک بار کے نہ چلے ہوئے حصے کا رنگ</string>
+    <string name="seekbar_custom_color_unplayed_summary">اس حصے کا رنگ جو آپ نے ابھی نہیں دیکھا۔</string>
     <string name="hide_seekbar">سیک بار چھپائیں</string>
     <string name="hide_seekbar_thumbnail">تھمب نیل کی پیشرفت بارز چھپائیں</string>
     <string name="hide_seekbar_thumbnail_summary">ویڈیو تھمب نیلز پر پیشرفت بارز چھپاتا ہے۔</string>
@@ -562,10 +582,16 @@
     <string name="custom_branding_name_summary">لانچر آئیکن کے نیچے نظر آنے والا نام۔</string>
     <string name="custom_branding_icon">ایپ آئیکن</string>
     <string name="change_header_logo">ہیڈر لوگو</string>
+    <string name="player_button_style">پلیئر کے بٹنز کا انداز</string>
+    <string name="player_button_style_bold">موٹے</string>
+    <string name="player_button_style_thin">پتلے</string>
     <string name="copy_video_url">لنک کاپی کرنے کا بٹن</string>
     <string name="copy_video_url_timestamp">وقت کے ساتھ لنک کاپی کرنے کا بٹن</string>
     <string name="transcript">ٹرانسکرپٹ کا بٹن</string>
     <string name="transcript_summary">ویڈیو کے کیپشنز کاپی کرتا ہے یا انہیں ٹیکسٹ فائل میں محفوظ کرتا ہے۔</string>
+    <string name="lock_screen_button">اسکرین لاک بٹن</string>
+    <string name="lock_screen_button_summary">جب تک آپ اَن لاک نہ کریں، پلیئر پر ٹچ کو بلاک کرتا ہے۔</string>
+    <string name="lock_screen_button_description">اسکرین لاک کریں</string>
     <string name="external_downloader">بیرونی ڈاؤن لوڈر بٹن</string>
     <string name="external_downloader_summary">پلیئر میں ایک بٹن شامل کرتا ہے جو ویڈیو کو ڈاؤن لوڈر ایپ پر بھیجتا ہے۔</string>
     <string name="external_downloader_action_button">ڈاؤن لوڈ کے لیے بیرونی ڈاؤن لوڈر استعمال کریں</string>
@@ -587,6 +613,8 @@
     <string name="external_downloader_package_name">بیرونی ڈاؤن لوڈر کا پیکیج</string>
     <string name="external_downloader_package_name_summary">ڈاؤن لوڈر ایپ کا پیکیج نام۔</string>
     <string name="disable_autoplay_in_playlists">پلے لسٹس اور قطار میں آٹو پلے غیر فعال کریں</string>
+    <string name="disable_autoplay_in_playlists_button">پلے لسٹ آٹو پلے بٹن</string>
+    <string name="disable_autoplay_in_playlists_button_summary">پلے لسٹ یا قطار چلتے وقت پلیئر میں آٹو پلے آن یا آف کرتا ہے۔</string>
     <string name="fullscreen_video_size">فل اسکرین ویڈیو کا سائز</string>
     <string name="fullscreen_video_size_summary">بھریں کنارے کاٹ دیتا ہے، کھینچیں تصویر بگاڑ دیتا ہے۔</string>
     <string name="fullscreen_video_zoom">فل اسکرین زوم (%)</string>
@@ -597,10 +625,17 @@
     <string name="disable_pinch_to_zoom">چٹکی سے زوم بند کریں</string>
     <string name="play_playlists_in_reverse">پلے لسٹس الٹی ترتیب میں چلائیں</string>
     <string name="play_playlists_in_reverse_summary">آٹو پلے پلے لسٹ کی آخری ویڈیو سے پہلی کی طرف جاتا ہے۔</string>
+    <string name="skip_members_only_videos">پلے لسٹس میں صرف ممبرز والی ویڈیوز چھوڑ دیں</string>
+    <string name="skip_members_only_videos_summary">ادائیگی والی اور دوسری ویڈیوز بھی چھوڑ دیتا ہے جو آپ نہیں چلا سکتے۔</string>
+    <string name="play_playlists_in_reverse_button">الٹی ترتیب میں چلانے کا بٹن</string>
+    <string name="play_playlists_in_reverse_button_summary">پلیئر میں پلے لسٹ کی سمت بدلتا ہے۔</string>
     <string name="disable_inactivity_pause">غیر فعالی پر روکنا بند کریں</string>
     <string name="disable_inactivity_pause_summary">یہ پوچھنے کے لیے رکنے کی بجائے کہ کیا آپ ابھی بھی دیکھ رہے ہیں، چلتا رہتا ہے۔</string>
     <string name="loop_video">ویڈیو لوپ کریں</string>
     <string name="loop_video_button">ویڈیو لوپ بٹن</string>
+    <string name="save_kids_videos">بچوں کے لیے بنی ویڈیوز محفوظ کریں</string>
+    <string name="save_kids_videos_summary">ان ویڈیوز کے نیچے ⋮ مینیو میں محفوظ کریں شامل کرتا ہے، تاکہ انہیں پلے لسٹ میں ڈالا جا سکے۔</string>
+    <string name="save_kids_videos_row">محفوظ کریں</string>
     <string name="video_quality_default">Wi-Fi پر ڈیفالٹ کوالٹی</string>
     <string name="video_quality_default_summary">Wi-Fi اور دیگر غیر محدود نیٹ ورکس پر YouTube خود جو سب سے زیادہ کوالٹی منتخب کرتا ہے۔</string>
     <string name="video_quality_default_mobile">موبائل ڈیٹا پر ڈیفالٹ کوالٹی</string>
@@ -614,6 +649,8 @@
     <string name="advanced_video_quality_menu_summary">فوری مینو کے بجائے کوالٹی کی مکمل فہرست کھولتا ہے۔</string>
     <string name="hide_premium_video_quality">Premium ویڈیو کوالٹی چھپائیں</string>
     <string name="video_quality_dialog_button">ویڈیو کوالٹی بٹن</string>
+    <string name="hide_video_quality_button_border">کوالٹی بٹن کا بارڈر چھپائیں</string>
+    <string name="hide_video_quality_button_border_summary">ویڈیو کوالٹی کو بڑے متن میں دکھاتا ہے۔</string>
     <string name="custom_playback_speed_menu">حسب ضرورت رفتار مینو</string>
     <string name="custom_playback_speed_menu_summary">YouTube کا رفتار مینو کھلنے پر آپ کی رفتاریں دکھاتا ہے۔</string>
     <string name="restore_old_playback_speed_menu">پرانا رفتار مینو</string>
@@ -624,6 +661,7 @@
     <string name="playback_speed_tap_and_hold_summary">پلیئر کو دبائے رکھنے کے دوران رفتار۔</string>
     <string name="playback_speed_default">ڈیفالٹ پلے بیک کی رفتار</string>
     <string name="playback_speed_default_summary">نئی ویڈیوز جس رفتار سے شروع ہوں، یا کوئی تبدیلی نہ کرنے کے لیے 0۔</string>
+    <string name="music_videos_at_normal_speed">میوزک ویڈیوز عام رفتار پر چلائیں</string>
     <string name="remember_playback_speed">پلے بیک کی رفتار یاد رکھیں</string>
     <string name="remember_playback_speed_summary">آپ کی آخری منتخب کردہ رفتار اگلی ویڈیوز کے لیے استعمال کرتا ہے۔</string>
     <string name="playback_speed_dialog_button">پلے بیک کی رفتار کا بٹن</string>

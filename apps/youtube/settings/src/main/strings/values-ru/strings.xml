@@ -49,6 +49,7 @@
     <string name="splash_screen_animation_style_7">30 FPS, 5 секунд</string>
     <string name="splash_screen_animation_style_8">30 FPS, чёрно-белый</string>
     <string name="custom_branding_icon_original">Оригинал</string>
+    <string name="custom_branding_icon_green">Зелёный YouTube</string>
     <string name="change_header_logo_default">По умолчанию</string>
     <string name="change_header_logo_premium">Premium</string>
     <string name="change_header_logo_reseam_logo">Значок Reseam</string>
@@ -141,6 +142,8 @@
     <string name="spoof_device_dimensions_summary">Сообщает самый маленький и самый большой экраны, чтобы YouTube предлагал любое качество.</string>
     <string name="pause_on_audio_interrupt">Пауза при другом звуке</string>
     <string name="pause_on_audio_interrupt_summary">Ставит на паузу, а не приглушает звук, когда звук воспроизводит другое приложение.</string>
+    <string name="keep_playing_on_audio_interrupt">Не прерывать видео из-за звука других приложений</string>
+    <string name="keep_playing_on_audio_interrupt_summary">Звонки по-прежнему ставят видео на паузу. Важнее настройки «Пауза при другом звуке».</string>
     <string name="open_links_externally">Открывать ссылки в браузере</string>
     <string name="use_android_share_menu">Меню «Поделиться» Android</string>
     <string name="use_android_share_menu_summary">Кнопка «Поделиться» открывает меню «Поделиться» телефона вместо меню YouTube.</string>
@@ -230,6 +233,8 @@
     <string name="hide_chips_shelf_summary">Скрывает ряды чипов с темами в лентах.</string>
     <string name="hide_community_button">Скрыть кнопку сообщества</string>
     <string name="hide_community_posts">Скрыть записи сообщества</string>
+    <string name="playback_in_feeds_on_tablets">Воспроизводить видео в ленте главной на планшетах</string>
+    <string name="playback_in_feeds_on_tablets_summary">На главной показываются карточки, как на телефоне, в старых версиях YouTube в один широкий столбец. Результаты поиска не воспроизводятся. «Воспроизведение в лентах» появляется в настройках YouTube.</string>
     <string name="remove_feed_scroll_speed_limit">Убрать ограничение скорости прокрутки лент</string>
     <string name="remove_feed_scroll_speed_limit_summary">Ленты прокручиваются так же быстро, как другие списки на телефоне.</string>
     <string name="stop_automatic_feed_refresh">Отключить автообновление лент</string>
@@ -342,6 +347,8 @@
     <string name="hide_comments_thanks_button">Скрыть кнопки «Спасибо» в комментариях</string>
     <string name="remove_comments_search_links">Убрать поисковые ссылки из комментариев</string>
     <string name="remove_comments_search_links_summary">Слова, которые YouTube связал с поиском, становятся обычным текстом.</string>
+    <string name="translate_comments">Переводить комментарии автоматически</string>
+    <string name="translate_comments_summary">Использует перевод YouTube. Нажмите «Показать оригинал», чтобы прочитать комментарий в исходном виде.</string>
     <string name="hide_keyword_content_home">Фильтр ключевых слов на главной</string>
     <string name="hide_keyword_content_home_summary">Скрывает видео на главной, которые совпадают с фразой ниже.</string>
     <string name="hide_keyword_content_subscriptions">Фильтр ключевых слов в подписках</string>
@@ -383,7 +390,7 @@
     <string name="hide_shorts_like_button">Скрыть кнопку «Нравится» в Shorts</string>
     <string name="hide_shorts_like_fountain">Скрыть фонтан лайков в Shorts</string>
     <string name="hide_shorts_like_fountain_summary">Скрывает анимацию отметки «Нравится».</string>
-    <string name="hide_shorts_live_preview">Скрыть превью трансляций в Shorts</string>
+    <string name="hide_shorts_live_preview">Скрыть трансляции в Shorts</string>
     <string name="hide_shorts_location_label">Скрыть метку места в Shorts</string>
     <string name="hide_shorts_paused_overlay_buttons">Скрыть кнопки на паузе в Shorts</string>
     <string name="hide_shorts_paused_overlay_buttons_summary">Скрывает кнопки, которые видны, когда Short на паузе.</string>
@@ -417,6 +424,10 @@
     <string name="disable_resuming_shorts_on_startup_summary">При запуске открывает главную, а не последний Short.</string>
     <string name="play_shorts_as_videos">Воспроизводить Shorts как обычные видео</string>
     <string name="play_shorts_as_videos_summary">Вкладка Shorts по-прежнему использует плеер Shorts.</string>
+    <string name="keep_shorts_out_of_history">Не сохранять Shorts в истории просмотра</string>
+    <string name="keep_shorts_out_of_history_summary">Автору эти просмотры тоже не засчитываются.</string>
+    <string name="hold_to_speed_up_shorts">Ускорять Shorts удержанием</string>
+    <string name="hold_to_speed_up_shorts_summary">Удержание в любом месте включает для Short скорость при удержании. Его меню остаётся за кнопкой ⋮.</string>
     <string name="turn_off_shorts">Отключить Shorts</string>
     <string name="turn_off_shorts_summary">Скрывает Shorts в лентах, поиске и на панели навигации и открывает ссылки на Shorts в обычном плеере.</string>
     <string name="open_videos_fullscreen">Открывать видео на весь экран</string>
@@ -454,6 +465,8 @@
     <string name="caption_language_off">Выкл.</string>
     <string name="second_caption_language">Второй язык субтитров</string>
     <string name="second_caption_language_summary">Показывает каждую строку субтитров ещё раз на этом языке, строкой ниже.</string>
+    <string name="word_captions">Автоматические субтитры слово за словом</string>
+    <string name="word_captions_summary">Не используется вместе со вторым языком субтитров.</string>
     <string name="caption_language_app">Язык приложения</string>
     <string name="disable_like_subscribe_glow">Отключить свечение «Нравится» и «Подписаться»</string>
     <string name="hide_like_dislike_button">Скрыть кнопку «Нравится» и «Не нравится»</string>
@@ -526,6 +539,11 @@
     <string name="continue_watching_off">Выкл.</string>
     <string name="keep_post_images_zoomed">Не сбрасывать масштаб изображений в записях</string>
     <string name="keep_post_images_zoomed_summary">Изображения в записях остаются увеличенными после жеста двумя пальцами. Чтобы закрыть, коснитесь дважды, сведите пальцы или вернитесь назад.</string>
+    <string name="open_post_images_fullscreen">Открывать изображения из записей на весь экран</string>
+    <string name="open_post_images_fullscreen_summary">Нажатие на изображение в ленте больше не открывает сначала запись.</string>
+    <string name="image_viewer_position">Изображение <xliff:g id="number">%1$d</xliff:g> из <xliff:g id="count">%2$d</xliff:g></string>
+    <string name="image_viewer_close">Закрыть</string>
+    <string name="image_viewer_failed">Не удалось загрузить изображение. Нажмите, чтобы повторить.</string>
     <string name="long_press_to_select_text">Долгое нажатие для выделения текста</string>
     <string name="long_press_to_select_text_summary">Нажмите и удерживайте название, комментарий, описание или запись, чтобы выделить или скопировать текст.</string>
     <string name="select_text_copied">Текст скопирован</string>
@@ -547,6 +565,8 @@
     <string name="seekbar_custom_color_primary_summary">Цвет для просмотренной части.</string>
     <string name="seekbar_custom_color_accent">Акцентный цвет полосы перемотки</string>
     <string name="seekbar_custom_color_accent_summary">Цвет для градиента полосы перемотки.</string>
+    <string name="seekbar_custom_color_unplayed">Цвет непросмотренной части полосы</string>
+    <string name="seekbar_custom_color_unplayed_summary">Цвет части, которую вы ещё не посмотрели.</string>
     <string name="hide_seekbar">Скрыть полосу перемотки</string>
     <string name="hide_seekbar_thumbnail">Скрыть полосы прогресса на значках видео</string>
     <string name="hide_seekbar_thumbnail_summary">Скрывает полосы прогресса на значках видео.</string>
@@ -562,10 +582,16 @@
     <string name="custom_branding_name_summary">Название под значком в лаунчере.</string>
     <string name="custom_branding_icon">Значок приложения</string>
     <string name="change_header_logo">Логотип в заголовке</string>
+    <string name="player_button_style">Стиль кнопок плеера</string>
+    <string name="player_button_style_bold">Жирные</string>
+    <string name="player_button_style_thin">Тонкие</string>
     <string name="copy_video_url">Кнопка копирования ссылки</string>
     <string name="copy_video_url_timestamp">Кнопка копирования ссылки со временем</string>
     <string name="transcript">Кнопка расшифровки</string>
     <string name="transcript_summary">Копирует субтитры видео или сохраняет их в текстовый файл.</string>
+    <string name="lock_screen_button">Кнопка блокировки экрана</string>
+    <string name="lock_screen_button_summary">Блокирует касания плеера, пока вы его не разблокируете.</string>
+    <string name="lock_screen_button_description">Заблокировать экран</string>
     <string name="external_downloader">Кнопка внешнего загрузчика</string>
     <string name="external_downloader_summary">Добавляет в плеер кнопку, которая отправляет видео в приложение-загрузчик.</string>
     <string name="external_downloader_action_button">Использовать внешний загрузчик для «Скачать»</string>
@@ -587,6 +613,8 @@
     <string name="external_downloader_package_name">Пакет внешнего загрузчика</string>
     <string name="external_downloader_package_name_summary">Имя пакета приложения-загрузчика.</string>
     <string name="disable_autoplay_in_playlists">Отключить автовоспроизведение в плейлистах и очереди</string>
+    <string name="disable_autoplay_in_playlists_button">Кнопка автовоспроизведения плейлистов</string>
+    <string name="disable_autoplay_in_playlists_button_summary">Включает и выключает автовоспроизведение в плеере, пока идёт плейлист или очередь.</string>
     <string name="fullscreen_video_size">Размер видео на весь экран</string>
     <string name="fullscreen_video_size_summary">«Заполнить» обрезает края, «Растянуть» искажает картинку.</string>
     <string name="fullscreen_video_zoom">Увеличение на весь экран (%)</string>
@@ -597,10 +625,17 @@
     <string name="disable_pinch_to_zoom">Отключить масштабирование щипком</string>
     <string name="play_playlists_in_reverse">Воспроизводить плейлисты в обратном порядке</string>
     <string name="play_playlists_in_reverse_summary">Автовоспроизведение идёт от последнего видео плейлиста к первому.</string>
+    <string name="skip_members_only_videos">Пропускать видео только для спонсоров в плейлистах</string>
+    <string name="skip_members_only_videos_summary">Также пропускает платные и другие недоступные вам видео.</string>
+    <string name="play_playlists_in_reverse_button">Кнопка обратного порядка</string>
+    <string name="play_playlists_in_reverse_button_summary">Меняет направление плейлиста в плеере.</string>
     <string name="disable_inactivity_pause">Отключить паузу при бездействии</string>
     <string name="disable_inactivity_pause_summary">Продолжает воспроизведение вместо паузы с вопросом, смотрите ли вы ещё.</string>
     <string name="loop_video">Повтор видео</string>
     <string name="loop_video_button">Кнопка повтора видео</string>
+    <string name="save_kids_videos">Сохранять видео для детей</string>
+    <string name="save_kids_videos_summary">Добавляет «Сохранить» в меню ⋮ под такими видео, чтобы их можно было добавить в плейлист.</string>
+    <string name="save_kids_videos_row">Сохранить</string>
     <string name="video_quality_default">Качество по умолчанию в Wi-Fi</string>
     <string name="video_quality_default_summary">Наивысшее качество, которое YouTube сам выбирает в Wi-Fi и других сетях без ограничения трафика.</string>
     <string name="video_quality_default_mobile">Качество по умолчанию в мобильной сети</string>
@@ -614,6 +649,8 @@
     <string name="advanced_video_quality_menu_summary">Открывает полный список качества вместо быстрого меню.</string>
     <string name="hide_premium_video_quality">Скрыть качество Premium</string>
     <string name="video_quality_dialog_button">Кнопка качества видео</string>
+    <string name="hide_video_quality_button_border">Скрыть рамку кнопки качества</string>
+    <string name="hide_video_quality_button_border_summary">Показывает качество видео более крупным текстом.</string>
     <string name="custom_playback_speed_menu">Своё меню скорости</string>
     <string name="custom_playback_speed_menu_summary">Показывает ваши скорости, когда YouTube открывает меню скорости.</string>
     <string name="restore_old_playback_speed_menu">Старое меню скорости</string>
@@ -624,6 +661,7 @@
     <string name="playback_speed_tap_and_hold_summary">Скорость, пока вы удерживаете плеер.</string>
     <string name="playback_speed_default">Скорость воспроизведения по умолчанию</string>
     <string name="playback_speed_default_summary">Скорость, с которой начинаются новые видео, или 0, чтобы не менять её.</string>
+    <string name="music_videos_at_normal_speed">Воспроизводить музыкальные клипы с обычной скоростью</string>
     <string name="remember_playback_speed">Запоминать скорость воспроизведения</string>
     <string name="remember_playback_speed_summary">Использует последнюю выбранную вами скорость для следующих видео.</string>
     <string name="playback_speed_dialog_button">Кнопка скорости воспроизведения</string>
