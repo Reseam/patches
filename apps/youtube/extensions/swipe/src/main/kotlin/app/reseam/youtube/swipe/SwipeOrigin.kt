@@ -47,7 +47,9 @@ private fun fullscreenOrigin(owner: SwipeState, event: MotionEvent, density: Flo
             event.x < width - 20 * density &&
             event.y > 40 * density &&
             event.y < decor.height - 80 * density
-    if (!inside) return null
+    // The panel of more videos closes with a swipe of its own.
+    val moreVideos = decor.findViewById<View>(owner.activity.identifier("fullscreen_engagement_overlay", "id"))
+    if (!inside || moreVideos?.isShown == true) return null
     val onSide = event.x < width * .375f || event.x > width * .625f
     val onVolumeSide = (event.x > width / 2) != PlayerControlsSettings.swipeSwapSides.value
     val vertical =
