@@ -66,4 +66,18 @@
     <string name="allow_other_media_apps_description">يتيح لتطبيقات السيارة والوسائط غير Android Auto تصفّح «الصفحة الرئيسية» و«المكتبة».</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">يتخطى أجزاء الفيديوهات الموسيقية التي ليست موسيقى، كما حدّدها مجتمع SponsorBlock.</string>
+    <string name="disable_inactivity_pause">إيقاف الإيقاف المؤقت عند عدم النشاط</string>
+    <string name="disable_inactivity_pause_description">يُبقي الموسيقى قيد التشغيل عندما يوقفها YouTube Music مؤقتًا ليسأل إن كنت لا تزال هنا.</string>
+    <string name="disable_haptic_feedback">تعطيل الاهتزاز عند اللمس</string>
+    <string name="disable_haptic_feedback_description">يوقف الاهتزاز عند النقر والتمرير.</string>
+    <string name="share_you_tube_links">مشاركة روابط YouTube</string>
+    <string name="share_you_tube_links_description">يشارك الأغاني وقوائم التشغيل والفنانين كروابط YouTube.</string>
+    <string name="search_button">زر البحث في الأعلى</string>
+    <string name="search_button_description">يعيد زر البحث الذي انتقل إلى شريط التنقل.</string>
+    <string name="exit_fullscreen_at_end">الخروج من ملء الشاشة عند انتهاء الفيديو</string>
+    <string name="exit_fullscreen_at_end_description">يخرج من وضع ملء الشاشة عند انتهاء الفيديو الموسيقي، كما يفعل زر الخروج.</string>
+    <string name="network_proxy">خادم وكيل</string>
+    <string name="network_proxy_description">يرسل بيانات التطبيق عبر خادم وكيل HTTP تختاره.</string>
+    <string name="kids_miniplayer">تشغيل فيديوهات الأطفال في المشغّل المصغّر</string>
+    <string name="kids_miniplayer_description">يُبقي الفيديوهات المخصّصة للأطفال قيد التشغيل في المشغّل المصغّر.</string>
 </resources>

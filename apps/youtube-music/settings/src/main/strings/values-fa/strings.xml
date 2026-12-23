@@ -133,4 +133,20 @@
     <string name="section_queue">صف</string>
     <string name="section_age_restriction">محدودیت سنی</string>
     <string name="section_branding">نشان تجاری</string>
+    <string name="disable_inactivity_pause">غیرفعال کردن مکث هنگام بی‌فعالیتی</string>
+    <string name="disable_inactivity_pause_summary">وقتی YouTube Music می‌خواهد برای پرسیدن اینکه هنوز هستید مکث کند، موسیقی را ادامه می‌دهد.</string>
+    <string name="disable_haptic_feedback">غیرفعال کردن بازخورد لمسی</string>
+    <string name="disable_haptic_feedback_summary">لرزش هنگام ضربه و کشیدن را متوقف می‌کند.</string>
+    <string name="section_haptic_feedback">بازخورد لمسی</string>
+    <string name="share_you_tube_links">هم‌رسانی پیوندهای YouTube</string>
+    <string name="share_you_tube_links_summary">آلبوم‌ها پیوند YouTube Music خود را حفظ می‌کنند.</string>
+    <string name="search_button">دکمهٔ جستجو در بالا</string>
+    <string name="search_button_summary">حتی وقتی جستجو یک زبانه است آن را نشان می‌دهد.</string>
+    <string name="exit_fullscreen_at_end">خروج از تمام‌صفحه پس از پایان ویدیو</string>
+    <string name="network_proxy">پراکسی</string>
+    <string name="network_proxy_summary">یک پروکسی HTTP بدون گذرواژه، مانند 192.168.1.10:8080. خالی یعنی هیچ‌کدام.</string>
+    <string name="network_proxy_invalid">پروکسی به نشانی و درگاه نیاز دارد، مانند 192.168.1.10:8080</string>
+    <string name="section_network">شبکه</string>
+    <string name="kids_miniplayer">پخش ویدیوهای کودکان در پخش‌کنندهٔ کوچک</string>
+    <string name="kids_miniplayer_summary">YouTube Music ویدیوهای مخصوص کودکان را در آنجا مکث می‌کند.</string>
 </resources>

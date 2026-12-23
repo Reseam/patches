@@ -66,4 +66,18 @@
     <string name="allow_other_media_apps_description">Lets car and media apps other than Android Auto browse your Home and Library.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Skips the parts of music videos that are not music, as marked by the SponsorBlock community.</string>
+    <string name="disable_inactivity_pause">Disable inactivity pause</string>
+    <string name="disable_inactivity_pause_description">Keeps music playing when YouTube Music would pause to ask if you are still there.</string>
+    <string name="disable_haptic_feedback">Disable haptic feedback</string>
+    <string name="disable_haptic_feedback_description">Stops vibrations for taps and swipes.</string>
+    <string name="share_you_tube_links">Share YouTube links</string>
+    <string name="share_you_tube_links_description">Shares songs, playlists and artists as YouTube links.</string>
+    <string name="search_button">Search button at the top</string>
+    <string name="search_button_description">Brings back the search button that moved to the navigation bar.</string>
+    <string name="exit_fullscreen_at_end">Exit fullscreen when a video ends</string>
+    <string name="exit_fullscreen_at_end_description">Leaves fullscreen when a music video ends, as the exit button does.</string>
+    <string name="network_proxy">Proxy</string>
+    <string name="network_proxy_description">Sends the app\'s traffic through an HTTP proxy you choose.</string>
+    <string name="kids_miniplayer">Play kids videos in the miniplayer</string>
+    <string name="kids_miniplayer_description">Keeps videos made for kids playing in the miniplayer.</string>
 </resources>

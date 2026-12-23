@@ -133,4 +133,20 @@
     <string name="section_queue">Wiedergabeliste</string>
     <string name="section_age_restriction">Altersbeschränkung</string>
     <string name="section_branding">Branding</string>
+    <string name="disable_inactivity_pause">Pause bei Inaktivität deaktivieren</string>
+    <string name="disable_inactivity_pause_summary">Spielt weiter, wenn YouTube Music sonst pausieren würde, um zu fragen, ob du noch da bist.</string>
+    <string name="disable_haptic_feedback">Haptisches Feedback deaktivieren</string>
+    <string name="disable_haptic_feedback_summary">Schaltet Vibrationen beim Tippen und Wischen aus.</string>
+    <string name="section_haptic_feedback">Haptisches Feedback</string>
+    <string name="share_you_tube_links">YouTube-Links teilen</string>
+    <string name="share_you_tube_links_summary">Alben behalten ihren YouTube Music-Link.</string>
+    <string name="search_button">Suchschaltfläche oben</string>
+    <string name="search_button_summary">Zeigt sie auch, wenn die Suche ein Tab ist.</string>
+    <string name="exit_fullscreen_at_end">Vollbild am Ende eines Videos verlassen</string>
+    <string name="network_proxy">Proxy</string>
+    <string name="network_proxy_summary">Ein HTTP-Proxy ohne Passwort, z. B. 192.168.1.10:8080. Leer bedeutet keiner.</string>
+    <string name="network_proxy_invalid">Der Proxy braucht eine Adresse und einen Port, z. B. 192.168.1.10:8080</string>
+    <string name="section_network">Netzwerk</string>
+    <string name="kids_miniplayer">Videos für Kinder im Miniplayer abspielen</string>
+    <string name="kids_miniplayer_summary">YouTube Music pausiert Videos für Kinder dort.</string>
 </resources>

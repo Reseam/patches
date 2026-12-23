@@ -66,4 +66,18 @@
     <string name="allow_other_media_apps_description">Permite que apps para auto y multimedia distintas de Android Auto exploren tu Principal y tu Biblioteca.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Omite las partes de los videos musicales que no son música, marcadas por la comunidad de SponsorBlock.</string>
+    <string name="disable_inactivity_pause">Desactivar la pausa por inactividad</string>
+    <string name="disable_inactivity_pause_description">Mantiene la música cuando YouTube Music la pausaría para preguntar si sigues ahí.</string>
+    <string name="disable_haptic_feedback">Desactivar vibración</string>
+    <string name="disable_haptic_feedback_description">Quita las vibraciones al tocar y deslizar.</string>
+    <string name="share_you_tube_links">Compartir enlaces de YouTube</string>
+    <string name="share_you_tube_links_description">Comparte canciones, playlists y artistas como enlaces de YouTube.</string>
+    <string name="search_button">Botón de búsqueda arriba</string>
+    <string name="search_button_description">Recupera el botón de búsqueda que pasó a la barra de navegación.</string>
+    <string name="exit_fullscreen_at_end">Salir de pantalla completa cuando termina un vídeo</string>
+    <string name="exit_fullscreen_at_end_description">Sale de la pantalla completa cuando termina un video musical, como lo hace el botón de salir.</string>
+    <string name="network_proxy">Proxy</string>
+    <string name="network_proxy_description">Envía el tráfico de la app a través de un proxy HTTP que elijas.</string>
+    <string name="kids_miniplayer">Reproducir videos para niños en el minirreproductor</string>
+    <string name="kids_miniplayer_description">Sigue reproduciendo en el minirreproductor los videos creados para niños.</string>
 </resources>

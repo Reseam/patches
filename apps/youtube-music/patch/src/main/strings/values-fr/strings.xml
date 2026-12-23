@@ -66,4 +66,18 @@
     <string name="allow_other_media_apps_description">Permet aux applis auto et multimédias autres qu’Android Auto de parcourir votre Accueil et votre Bibliothèque.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Passe les parties des clips qui ne sont pas de la musique, signalées par la communauté SponsorBlock.</string>
+    <string name="disable_inactivity_pause">Désactiver la pause pour inactivité</string>
+    <string name="disable_inactivity_pause_description">Poursuit la musique quand YouTube Music la mettrait en pause pour demander si vous êtes toujours là.</string>
+    <string name="disable_haptic_feedback">Désactiver le retour haptique</string>
+    <string name="disable_haptic_feedback_description">Supprime les vibrations quand vous touchez ou balayez l’écran.</string>
+    <string name="share_you_tube_links">Partager des liens YouTube</string>
+    <string name="share_you_tube_links_description">Partage les titres, les playlists et les artistes sous forme de liens YouTube.</string>
+    <string name="search_button">Bouton de recherche en haut</string>
+    <string name="search_button_description">Rétablit le bouton de recherche déplacé dans la barre de navigation.</string>
+    <string name="exit_fullscreen_at_end">Quitter le plein écran à la fin d’une vidéo</string>
+    <string name="exit_fullscreen_at_end_description">Quitte le plein écran à la fin d’un clip, comme le fait le bouton de sortie.</string>
+    <string name="network_proxy">Proxy</string>
+    <string name="network_proxy_description">Fait passer le trafic de l’application par un proxy HTTP de votre choix.</string>
+    <string name="kids_miniplayer">Lire les vidéos pour enfants dans le mini-lecteur</string>
+    <string name="kids_miniplayer_description">Poursuit dans le mini-lecteur la lecture des vidéos conçues pour les enfants.</string>
 </resources>

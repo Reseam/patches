@@ -133,4 +133,20 @@
     <string name="section_queue">Очередь</string>
     <string name="section_age_restriction">Возрастные ограничения</string>
     <string name="section_branding">Оформление</string>
+    <string name="disable_inactivity_pause">Отключить паузу при бездействии</string>
+    <string name="disable_inactivity_pause_summary">Музыка играет дальше, когда YouTube Music поставил бы паузу, чтобы спросить, здесь ли вы.</string>
+    <string name="disable_haptic_feedback">Отключить вибрацию</string>
+    <string name="disable_haptic_feedback_summary">Отключает вибрацию при нажатиях и свайпах.</string>
+    <string name="section_haptic_feedback">Вибрация</string>
+    <string name="share_you_tube_links">Делиться ссылками YouTube</string>
+    <string name="share_you_tube_links_summary">У альбомов остаётся ссылка на YouTube Music.</string>
+    <string name="search_button">Кнопка поиска вверху</string>
+    <string name="search_button_summary">Показывает её, даже если поиск вынесен во вкладку.</string>
+    <string name="exit_fullscreen_at_end">Выходить из полноэкранного режима в конце видео</string>
+    <string name="network_proxy">Прокси</string>
+    <string name="network_proxy_summary">HTTP-прокси без пароля, например 192.168.1.10:8080. Пустое поле: без прокси.</string>
+    <string name="network_proxy_invalid">Для прокси нужны адрес и порт, например 192.168.1.10:8080</string>
+    <string name="section_network">Сеть</string>
+    <string name="kids_miniplayer">Воспроизводить видео для детей в мини-плеере</string>
+    <string name="kids_miniplayer_summary">YouTube Music ставит там видео для детей на паузу.</string>
 </resources>

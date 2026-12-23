@@ -133,4 +133,20 @@
     <string name="section_queue">Hàng đợi</string>
     <string name="section_age_restriction">Giới hạn độ tuổi</string>
     <string name="section_branding">Thương hiệu</string>
+    <string name="disable_inactivity_pause">Tắt tạm dừng khi không hoạt động</string>
+    <string name="disable_inactivity_pause_summary">Tiếp tục phát nhạc khi YouTube Music định tạm dừng để hỏi bạn còn ở đó không.</string>
+    <string name="disable_haptic_feedback">Tắt phản hồi xúc giác</string>
+    <string name="disable_haptic_feedback_summary">Tắt rung khi chạm và vuốt.</string>
+    <string name="section_haptic_feedback">Phản hồi xúc giác</string>
+    <string name="share_you_tube_links">Chia sẻ liên kết YouTube</string>
+    <string name="share_you_tube_links_summary">Album giữ nguyên liên kết YouTube Music.</string>
+    <string name="search_button">Nút tìm kiếm ở trên cùng</string>
+    <string name="search_button_summary">Hiển thị nút này ngay cả khi tìm kiếm là một thẻ.</string>
+    <string name="exit_fullscreen_at_end">Thoát toàn màn hình khi video kết thúc</string>
+    <string name="network_proxy">Proxy</string>
+    <string name="network_proxy_summary">Proxy HTTP không có mật khẩu, chẳng hạn 192.168.1.10:8080. Để trống nghĩa là không dùng.</string>
+    <string name="network_proxy_invalid">Proxy cần có địa chỉ và cổng, chẳng hạn 192.168.1.10:8080</string>
+    <string name="section_network">Mạng</string>
+    <string name="kids_miniplayer">Phát video trẻ em trong trình phát thu nhỏ</string>
+    <string name="kids_miniplayer_summary">YouTube Music tạm dừng video dành cho trẻ em ở đó.</string>
 </resources>

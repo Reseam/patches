@@ -133,4 +133,20 @@
     <string name="section_queue">قطار</string>
     <string name="section_age_restriction">عمر کی پابندی</string>
     <string name="section_branding">برانڈنگ</string>
+    <string name="disable_inactivity_pause">غیر فعالی پر روکنا بند کریں</string>
+    <string name="disable_inactivity_pause_summary">جب YouTube Music یہ پوچھنے کے لیے موسیقی روکتا کہ آپ ابھی موجود ہیں، تب بھی اسے چلتا رکھتا ہے۔</string>
+    <string name="disable_haptic_feedback">ہیپٹک فیڈبیک غیر فعال کریں</string>
+    <string name="disable_haptic_feedback_summary">ٹیپ اور سوائپ پر وائبریشن بند کرتا ہے۔</string>
+    <string name="section_haptic_feedback">ہیپٹک فیڈ بیک</string>
+    <string name="share_you_tube_links">YouTube لنکس شیئر کریں</string>
+    <string name="share_you_tube_links_summary">البمز اپنا YouTube Music لنک برقرار رکھتے ہیں۔</string>
+    <string name="search_button">اوپر تلاش کا بٹن</string>
+    <string name="search_button_summary">اسے تب بھی دکھاتا ہے جب تلاش ایک ٹیب ہو۔</string>
+    <string name="exit_fullscreen_at_end">ویڈیو ختم ہونے پر فل اسکرین سے نکلیں</string>
+    <string name="network_proxy">پراکسی</string>
+    <string name="network_proxy_summary">بغیر پاس ورڈ کی HTTP پراکسی، جیسے 192.168.1.10:8080۔ خالی کا مطلب ہے کوئی نہیں۔</string>
+    <string name="network_proxy_invalid">پراکسی کو پتا اور پورٹ درکار ہے، جیسے 192.168.1.10:8080</string>
+    <string name="section_network">نیٹ ورک</string>
+    <string name="kids_miniplayer">بچوں کی ویڈیوز منی پلیئر میں چلائیں</string>
+    <string name="kids_miniplayer_summary">YouTube Music وہاں بچوں کے لیے بنی ویڈیوز روک دیتا ہے۔</string>
 </resources>

@@ -66,4 +66,18 @@
     <string name="allow_other_media_apps_description">Android Auto کے علاوہ کار اور میڈیا ایپس کو آپ کا ہوم اور لائبریری براؤز کرنے دیتا ہے۔</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">میوزک ویڈیوز کے وہ حصے چھوڑ دیتا ہے جن میں موسیقی نہیں ہوتی، جیسا کہ SponsorBlock کمیونٹی نے نشان زد کیا ہو۔</string>
+    <string name="disable_inactivity_pause">غیر فعالی پر روکنا بند کریں</string>
+    <string name="disable_inactivity_pause_description">جب YouTube Music یہ پوچھنے کے لیے موسیقی روکتا کہ آپ ابھی موجود ہیں، تب بھی اسے چلتا رکھتا ہے۔</string>
+    <string name="disable_haptic_feedback">ہیپٹک فیڈبیک غیر فعال کریں</string>
+    <string name="disable_haptic_feedback_description">ٹیپ اور سوائپ پر وائبریشن بند کرتا ہے۔</string>
+    <string name="share_you_tube_links">YouTube لنکس شیئر کریں</string>
+    <string name="share_you_tube_links_description">گانے، پلے لسٹس اور فنکار YouTube لنکس کے طور پر شیئر کرتا ہے۔</string>
+    <string name="search_button">اوپر تلاش کا بٹن</string>
+    <string name="search_button_description">تلاش کا وہ بٹن واپس لاتا ہے جو نیویگیشن بار میں چلا گیا تھا۔</string>
+    <string name="exit_fullscreen_at_end">ویڈیو ختم ہونے پر فل اسکرین سے نکلیں</string>
+    <string name="exit_fullscreen_at_end_description">میوزک ویڈیو ختم ہونے پر باہر نکلنے کے بٹن کی طرح فل اسکرین بند کرتا ہے۔</string>
+    <string name="network_proxy">پراکسی</string>
+    <string name="network_proxy_description">ایپ کا ٹریفک آپ کی چنی ہوئی HTTP پراکسی کے ذریعے بھیجتا ہے۔</string>
+    <string name="kids_miniplayer">بچوں کی ویڈیوز منی پلیئر میں چلائیں</string>
+    <string name="kids_miniplayer_description">بچوں کے لیے بنی ویڈیوز کو منی پلیئر میں چلتا رکھتا ہے۔</string>
 </resources>

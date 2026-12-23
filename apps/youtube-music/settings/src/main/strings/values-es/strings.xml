@@ -133,4 +133,20 @@
     <string name="section_queue">Cola</string>
     <string name="section_age_restriction">Restricción de edad</string>
     <string name="section_branding">Marca</string>
+    <string name="disable_inactivity_pause">Desactivar la pausa por inactividad</string>
+    <string name="disable_inactivity_pause_summary">Mantiene la música cuando YouTube Music la pausaría para preguntar si sigues ahí.</string>
+    <string name="disable_haptic_feedback">Desactivar vibración</string>
+    <string name="disable_haptic_feedback_summary">Quita las vibraciones al tocar y deslizar.</string>
+    <string name="section_haptic_feedback">Vibración</string>
+    <string name="share_you_tube_links">Compartir enlaces de YouTube</string>
+    <string name="share_you_tube_links_summary">Los álbumes conservan su enlace de YouTube Music.</string>
+    <string name="search_button">Botón de búsqueda arriba</string>
+    <string name="search_button_summary">Lo muestra aunque la búsqueda sea una pestaña.</string>
+    <string name="exit_fullscreen_at_end">Salir de pantalla completa cuando termina un vídeo</string>
+    <string name="network_proxy">Proxy</string>
+    <string name="network_proxy_summary">Un proxy HTTP sin contraseña, como 192.168.1.10:8080. Vacío significa ninguno.</string>
+    <string name="network_proxy_invalid">El proxy necesita una dirección y un puerto, como 192.168.1.10:8080</string>
+    <string name="section_network">Red</string>
+    <string name="kids_miniplayer">Reproducir videos para niños en el minirreproductor</string>
+    <string name="kids_miniplayer_summary">YouTube Music pausa ahí los videos creados para niños.</string>
 </resources>

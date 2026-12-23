@@ -66,4 +66,18 @@
     <string name="allow_other_media_apps_description">Mengizinkan aplikasi mobil dan media selain Android Auto menjelajahi Beranda dan Koleksi Anda.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Melewati bagian video musik yang bukan musik, sesuai tanda dari komunitas SponsorBlock.</string>
+    <string name="disable_inactivity_pause">Nonaktifkan jeda saat tidak aktif</string>
+    <string name="disable_inactivity_pause_description">Tetap memutar musik saat YouTube Music akan menjeda untuk menanyakan apakah Anda masih di sana.</string>
+    <string name="disable_haptic_feedback">Nonaktifkan respons haptik</string>
+    <string name="disable_haptic_feedback_description">Menghentikan getaran saat mengetuk dan menggeser.</string>
+    <string name="share_you_tube_links">Bagikan link YouTube</string>
+    <string name="share_you_tube_links_description">Membagikan lagu, playlist, dan artis sebagai link YouTube.</string>
+    <string name="search_button">Tombol pencarian di atas</string>
+    <string name="search_button_description">Mengembalikan tombol pencarian yang pindah ke bilah navigasi.</string>
+    <string name="exit_fullscreen_at_end">Keluar dari layar penuh saat video selesai</string>
+    <string name="exit_fullscreen_at_end_description">Keluar dari layar penuh saat video musik berakhir, seperti tombol keluar.</string>
+    <string name="network_proxy">Proxy</string>
+    <string name="network_proxy_description">Mengirim lalu lintas aplikasi melalui proxy HTTP pilihan Anda.</string>
+    <string name="kids_miniplayer">Putar video anak-anak di miniplayer</string>
+    <string name="kids_miniplayer_description">Tetap memutar video untuk anak-anak di miniplayer.</string>
 </resources>

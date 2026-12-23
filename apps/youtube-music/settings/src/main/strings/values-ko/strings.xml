@@ -133,4 +133,20 @@
     <string name="section_queue">현재 재생목록</string>
     <string name="section_age_restriction">연령 제한</string>
     <string name="section_branding">브랜드</string>
+    <string name="disable_inactivity_pause">비활성 일시중지 사용 중지</string>
+    <string name="disable_inactivity_pause_summary">YouTube Music이 아직 듣고 있는지 묻기 위해 일시중지할 때에도 음악을 계속 재생합니다.</string>
+    <string name="disable_haptic_feedback">햅틱 반응 사용 중지</string>
+    <string name="disable_haptic_feedback_summary">탭하거나 스와이프할 때 진동하지 않게 합니다.</string>
+    <string name="section_haptic_feedback">햅틱 반응</string>
+    <string name="share_you_tube_links">YouTube 링크 공유</string>
+    <string name="share_you_tube_links_summary">앨범은 YouTube Music 링크를 유지합니다.</string>
+    <string name="search_button">상단 검색 버튼</string>
+    <string name="search_button_summary">검색이 탭으로 있어도 표시합니다.</string>
+    <string name="exit_fullscreen_at_end">동영상이 끝나면 전체 화면 종료</string>
+    <string name="network_proxy">프록시</string>
+    <string name="network_proxy_summary">비밀번호가 없는 HTTP 프록시입니다(예: 192.168.1.10:8080). 비워 두면 사용하지 않습니다.</string>
+    <string name="network_proxy_invalid">프록시에는 주소와 포트가 필요합니다(예: 192.168.1.10:8080)</string>
+    <string name="section_network">네트워크</string>
+    <string name="kids_miniplayer">미니 플레이어에서 아동용 동영상 재생</string>
+    <string name="kids_miniplayer_summary">YouTube Music은 여기에서 아동용 동영상을 일시중지합니다.</string>
 </resources>

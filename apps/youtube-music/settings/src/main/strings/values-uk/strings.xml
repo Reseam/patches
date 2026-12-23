@@ -133,4 +133,20 @@
     <string name="section_queue">Черга</string>
     <string name="section_age_restriction">Вікове обмеження</string>
     <string name="section_branding">Бренд</string>
+    <string name="disable_inactivity_pause">Вимкнути паузу через бездіяльність</string>
+    <string name="disable_inactivity_pause_summary">Музика грає далі, коли YouTube Music поставив би паузу, щоб запитати, чи ви ще тут.</string>
+    <string name="disable_haptic_feedback">Вимкнути тактильний відгук</string>
+    <string name="disable_haptic_feedback_summary">Вимикає вібрацію під час дотиків і свайпів.</string>
+    <string name="section_haptic_feedback">Тактильний відгук</string>
+    <string name="share_you_tube_links">Ділитися посиланнями YouTube</string>
+    <string name="share_you_tube_links_summary">Альбоми зберігають посилання на YouTube Music.</string>
+    <string name="search_button">Кнопка пошуку вгорі</string>
+    <string name="search_button_summary">Показує її, навіть якщо пошук є вкладкою.</string>
+    <string name="exit_fullscreen_at_end">Виходити з повноекранного режиму наприкінці відео</string>
+    <string name="network_proxy">Проксі</string>
+    <string name="network_proxy_summary">HTTP-проксі без пароля, наприклад 192.168.1.10:8080. Порожнє поле: без проксі.</string>
+    <string name="network_proxy_invalid">Для проксі потрібні адреса й порт, наприклад 192.168.1.10:8080</string>
+    <string name="section_network">Мережа</string>
+    <string name="kids_miniplayer">Відтворювати відео для дітей у мініплеєрі</string>
+    <string name="kids_miniplayer_summary">YouTube Music ставить там відео для дітей на паузу.</string>
 </resources>

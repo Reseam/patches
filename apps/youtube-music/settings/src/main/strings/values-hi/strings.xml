@@ -133,4 +133,20 @@
     <string name="section_queue">सूची</string>
     <string name="section_age_restriction">उम्र की पाबंदी</string>
     <string name="section_branding">ब्रांडिंग</string>
+    <string name="disable_inactivity_pause">निष्क्रिय होने पर रोकना बंद करें</string>
+    <string name="disable_inactivity_pause_summary">जब YouTube Music यह पूछने के लिए रुकता कि आप अभी भी सुन रहे हैं, तब भी संगीत चलाता रहता है।</string>
+    <string name="disable_haptic_feedback">वाइब्रेशन बंद करें</string>
+    <string name="disable_haptic_feedback_summary">टैप और स्वाइप पर वाइब्रेशन बंद करता है।</string>
+    <string name="section_haptic_feedback">वाइब्रेशन</string>
+    <string name="share_you_tube_links">YouTube लिंक शेयर करें</string>
+    <string name="share_you_tube_links_summary">एल्बम अपना YouTube Music लिंक बनाए रखते हैं।</string>
+    <string name="search_button">ऊपर खोज बटन</string>
+    <string name="search_button_summary">खोज के टैब होने पर भी इसे दिखाता है।</string>
+    <string name="exit_fullscreen_at_end">वीडियो खत्म होने पर फ़ुल स्क्रीन से निकलें</string>
+    <string name="network_proxy">प्रॉक्सी</string>
+    <string name="network_proxy_summary">बिना पासवर्ड वाला HTTP प्रॉक्सी, जैसे 192.168.1.10:8080। ख़ाली का मतलब कोई नहीं।</string>
+    <string name="network_proxy_invalid">प्रॉक्सी के लिए पता और पोर्ट चाहिए, जैसे 192.168.1.10:8080</string>
+    <string name="section_network">नेटवर्क</string>
+    <string name="kids_miniplayer">बच्चों के वीडियो मिनीप्लेयर में चलाएँ</string>
+    <string name="kids_miniplayer_summary">YouTube Music वहाँ बच्चों के लिए बने वीडियो रोक देता है।</string>
 </resources>

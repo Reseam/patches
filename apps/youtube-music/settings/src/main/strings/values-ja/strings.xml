@@ -133,4 +133,20 @@
     <string name="section_queue">キュー</string>
     <string name="section_age_restriction">年齢制限</string>
     <string name="section_branding">ブランド</string>
+    <string name="disable_inactivity_pause">無操作時の一時停止を無効化</string>
+    <string name="disable_inactivity_pause_summary">YouTube Music が視聴中かどうかを確認するために一時停止する場面でも、音楽を再生し続けます。</string>
+    <string name="disable_haptic_feedback">触覚フィードバックを無効にする</string>
+    <string name="disable_haptic_feedback_summary">タップやスワイプのときの振動を止めます。</string>
+    <string name="section_haptic_feedback">触覚フィードバック</string>
+    <string name="share_you_tube_links">YouTube のリンクを共有</string>
+    <string name="share_you_tube_links_summary">アルバムは YouTube Music のリンクのままです。</string>
+    <string name="search_button">上部の検索ボタン</string>
+    <string name="search_button_summary">検索がタブになっていても表示します。</string>
+    <string name="exit_fullscreen_at_end">動画の終了時に全画面を終了</string>
+    <string name="network_proxy">プロキシ</string>
+    <string name="network_proxy_summary">パスワードなしの HTTP プロキシ（例: 192.168.1.10:8080）。空欄の場合は使いません。</string>
+    <string name="network_proxy_invalid">プロキシにはアドレスとポートが必要です（例: 192.168.1.10:8080）</string>
+    <string name="section_network">ネットワーク</string>
+    <string name="kids_miniplayer">子ども向け動画をミニプレーヤーで再生</string>
+    <string name="kids_miniplayer_summary">YouTube Music はそこで子ども向け動画を一時停止します。</string>
 </resources>

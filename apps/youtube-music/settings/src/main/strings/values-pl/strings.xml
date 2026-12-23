@@ -133,4 +133,20 @@
     <string name="section_queue">Kolejka</string>
     <string name="section_age_restriction">Ograniczenie wiekowe</string>
     <string name="section_branding">Marka</string>
+    <string name="disable_inactivity_pause">Wyłącz pauzę z powodu bezczynności</string>
+    <string name="disable_inactivity_pause_summary">Muzyka gra dalej, gdy YouTube Music wstrzymałby ją, aby zapytać, czy nadal słuchasz.</string>
+    <string name="disable_haptic_feedback">Wyłącz wibracje</string>
+    <string name="disable_haptic_feedback_summary">Wyłącza wibracje przy dotknięciach i przesunięciach.</string>
+    <string name="section_haptic_feedback">Wibracje</string>
+    <string name="share_you_tube_links">Udostępniaj linki YouTube</string>
+    <string name="share_you_tube_links_summary">Albumy zachowują link YouTube Music.</string>
+    <string name="search_button">Przycisk wyszukiwania u góry</string>
+    <string name="search_button_summary">Pokazuje go nawet wtedy, gdy wyszukiwanie jest kartą.</string>
+    <string name="exit_fullscreen_at_end">Wychodź z pełnego ekranu po zakończeniu filmu</string>
+    <string name="network_proxy">Proxy</string>
+    <string name="network_proxy_summary">Serwer proxy HTTP bez hasła, na przykład 192.168.1.10:8080. Puste pole oznacza brak.</string>
+    <string name="network_proxy_invalid">Serwer proxy wymaga adresu i portu, na przykład 192.168.1.10:8080</string>
+    <string name="section_network">Sieć</string>
+    <string name="kids_miniplayer">Odtwarzaj filmy dla dzieci w miniodtwarzaczu</string>
+    <string name="kids_miniplayer_summary">YouTube Music wstrzymuje tam filmy przeznaczone dla dzieci.</string>
 </resources>

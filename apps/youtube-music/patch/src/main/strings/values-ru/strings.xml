@@ -66,4 +66,18 @@
     <string name="allow_other_media_apps_description">Позволяет автомобильным и медиаприложениям, кроме Android Auto, просматривать вашу Главную и Библиотеку.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Пропускает части клипов без музыки, отмеченные сообществом SponsorBlock.</string>
+    <string name="disable_inactivity_pause">Отключить паузу при бездействии</string>
+    <string name="disable_inactivity_pause_description">Музыка играет дальше, когда YouTube Music поставил бы паузу, чтобы спросить, здесь ли вы.</string>
+    <string name="disable_haptic_feedback">Отключить вибрацию</string>
+    <string name="disable_haptic_feedback_description">Отключает вибрацию при нажатиях и свайпах.</string>
+    <string name="share_you_tube_links">Делиться ссылками YouTube</string>
+    <string name="share_you_tube_links_description">Отправляет треки, плейлисты и исполнителей ссылками на YouTube.</string>
+    <string name="search_button">Кнопка поиска вверху</string>
+    <string name="search_button_description">Возвращает кнопку поиска, которая переехала на панель навигации.</string>
+    <string name="exit_fullscreen_at_end">Выходить из полноэкранного режима в конце видео</string>
+    <string name="exit_fullscreen_at_end_description">Выходит из полноэкранного режима, когда клип заканчивается, как кнопка выхода.</string>
+    <string name="network_proxy">Прокси</string>
+    <string name="network_proxy_description">Направляет трафик приложения через выбранный вами HTTP-прокси.</string>
+    <string name="kids_miniplayer">Воспроизводить видео для детей в мини-плеере</string>
+    <string name="kids_miniplayer_description">Видео для детей продолжают играть в мини-плеере.</string>
 </resources>

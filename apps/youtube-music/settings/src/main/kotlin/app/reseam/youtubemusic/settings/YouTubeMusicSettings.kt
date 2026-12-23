@@ -7,6 +7,7 @@ import app.reseam.patch.settings.Choice
 import app.reseam.patch.settings.SettingsGroup
 import app.reseam.patch.settings.Verbatim
 import app.reseam.patch.settings.choice
+import app.reseam.patch.settings.text
 import app.reseam.patch.settings.toggle
 
 // Keys derive from this object's name: `you_tube_music_settings.<property>`. Renaming a property
@@ -20,6 +21,13 @@ object YouTubeMusicSettings : SettingsGroup(YouTubeMusicStrings) {
 
     val keepFullVolume by toggle(default = false)
     val pauseOnMute by toggle(default = false)
+
+    val shareYouTubeLinks by toggle(default = false)
+
+    val networkProxy by text(default = "")
+
+    val disableInactivityPause by toggle(default = true)
+    val disableHapticFeedback by toggle(default = false)
 
     val removeViewerDiscretionDialog by toggle(default = false)
 
@@ -82,10 +90,13 @@ object YouTubeMusicSettings : SettingsGroup(YouTubeMusicStrings) {
 
     val forcePortrait by toggle(default = false)
 
+    val searchButton by toggle(default = false)
     val hideCastButton by toggle(default = false)
     val hideSearchButton by toggle(default = false)
     val hideHistoryButton by toggle(default = false)
     val hideActivityFeedButton by toggle(default = false)
+
+    val kidsMiniplayer by toggle(default = false)
 
     val miniplayerPreviousButton by toggle(default = true)
     val miniplayerNextButton by toggle(default = true)
@@ -108,6 +119,8 @@ object YouTubeMusicSettings : SettingsGroup(YouTubeMusicStrings) {
     val hideMenuQuality by toggle(default = false)
     val hideMenuCaptions by toggle(default = false)
     val hideMenuSleepTimer by toggle(default = false)
+
+    val exitFullscreenAtEnd by toggle(default = false)
 
     val hideSpeedDial by toggle(default = false)
     val hideSongVideoSwitch by toggle(default = false)

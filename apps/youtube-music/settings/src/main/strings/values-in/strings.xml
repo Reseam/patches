@@ -133,4 +133,20 @@
     <string name="section_queue">Antrean</string>
     <string name="section_age_restriction">Batasan usia</string>
     <string name="section_branding">Branding</string>
+    <string name="disable_inactivity_pause">Nonaktifkan jeda saat tidak aktif</string>
+    <string name="disable_inactivity_pause_summary">Tetap memutar musik saat YouTube Music akan menjeda untuk menanyakan apakah Anda masih di sana.</string>
+    <string name="disable_haptic_feedback">Nonaktifkan respons haptik</string>
+    <string name="disable_haptic_feedback_summary">Menghentikan getaran saat mengetuk dan menggeser.</string>
+    <string name="section_haptic_feedback">Respons haptik</string>
+    <string name="share_you_tube_links">Bagikan link YouTube</string>
+    <string name="share_you_tube_links_summary">Album tetap memakai link YouTube Music.</string>
+    <string name="search_button">Tombol pencarian di atas</string>
+    <string name="search_button_summary">Menampilkannya meskipun pencarian sudah menjadi tab.</string>
+    <string name="exit_fullscreen_at_end">Keluar dari layar penuh saat video selesai</string>
+    <string name="network_proxy">Proxy</string>
+    <string name="network_proxy_summary">Proxy HTTP tanpa sandi, seperti 192.168.1.10:8080. Kosong berarti tidak ada.</string>
+    <string name="network_proxy_invalid">Proxy memerlukan alamat dan port, seperti 192.168.1.10:8080</string>
+    <string name="section_network">Jaringan</string>
+    <string name="kids_miniplayer">Putar video anak-anak di miniplayer</string>
+    <string name="kids_miniplayer_summary">YouTube Music menjeda video untuk anak-anak di sana.</string>
 </resources>

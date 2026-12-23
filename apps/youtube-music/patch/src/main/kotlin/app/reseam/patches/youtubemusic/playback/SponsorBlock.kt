@@ -6,14 +6,17 @@ package app.reseam.patches.youtubemusic.playback
 import app.reseam.patch.appEntry
 import app.reseam.patch.patch
 import app.reseam.patch.settings.ChoiceSetting
+import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.youtubecommon.playingVideo
 import app.reseam.patches.youtubemusic.YouTubeMusicPatchStrings
 import app.reseam.patches.youtubemusic.core.YOUTUBE_MUSIC
 import app.reseam.patches.youtubemusic.core.YouTubeMusicSettingsPages
 import app.reseam.patches.youtubemusic.core.youTubeMusicSettings
+import app.reseam.patches.youtubesavetodevice.afterDownloadStatus
 import app.reseam.youtubecommon.settings.SponsorBlockSettings
 import app.reseam.youtubecommon.settings.YouTubeCommonStrings
+import app.reseam.youtubemusic.sponsorblock.bindings.DownloadedSegments
 import app.reseam.youtubemusic.sponsorblock.bindings.SponsorBlock
 
 val sponsorBlock = patch(YouTubeMusicPatchStrings.sponsorBlock) {
@@ -45,6 +48,9 @@ val sponsorBlock = patch(YouTubeMusicPatchStrings.sponsorBlock) {
 
     execute {
         appEntry { SponsorBlock.initialize() }
+        gate(SponsorBlockSettings.sbEnabled) {
+            afterDownloadStatus { videoId, status -> DownloadedSegments.onDownloadStatus(videoId, status) }
+        }
     }
 }
 

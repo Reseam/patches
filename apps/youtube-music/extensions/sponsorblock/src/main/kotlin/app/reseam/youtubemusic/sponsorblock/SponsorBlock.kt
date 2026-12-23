@@ -10,7 +10,6 @@ import app.reseam.runtime.Export
 import app.reseam.youtube.playback.PlayingVideo
 import app.reseam.youtube.sponsorblock.common.Segment
 import app.reseam.youtube.sponsorblock.common.SegmentSession
-import app.reseam.youtube.sponsorblock.common.fetchSponsorBlockSegments
 import app.reseam.youtube.sponsorblock.common.isTooShort
 import app.reseam.youtube.sponsorblock.common.reportSponsorBlockSkip
 import app.reseam.youtube.sponsorblock.common.segmentSkipEnd
@@ -19,8 +18,8 @@ import app.reseam.youtubecommon.settings.SponsorBlockSettings
 private val main = mainThreadHandler()
 
 // A highlight only offers a jump to it, which needs the skip button YouTube Music lacks.
-private val categories = Segment.Category.entries - Segment.Category.HIGHLIGHT
-private val session = SegmentSession({ fetchSponsorBlockSegments(it, categories) }, ::check)
+internal val categories = Segment.Category.entries - Segment.Category.HIGHLIGHT
+private val session = SegmentSession(::songSegments, ::check)
 private var playback = ""
 private val skipped = mutableSetOf<String>()
 private val checkTask = Runnable(::check)

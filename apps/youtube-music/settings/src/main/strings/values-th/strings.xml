@@ -133,4 +133,20 @@
     <string name="section_queue">คิว</string>
     <string name="section_age_restriction">การจำกัดอายุ</string>
     <string name="section_branding">แบรนด์</string>
+    <string name="disable_inactivity_pause">ปิดการหยุดชั่วคราวเมื่อไม่มีการใช้งาน</string>
+    <string name="disable_inactivity_pause_summary">เล่นเพลงต่อไปแม้ YouTube Music จะหยุดชั่วคราวเพื่อถามว่าคุณยังอยู่ไหม</string>
+    <string name="disable_haptic_feedback">ปิดการสั่นตอบสนอง</string>
+    <string name="disable_haptic_feedback_summary">ปิดการสั่นเมื่อแตะและปัด</string>
+    <string name="section_haptic_feedback">การสั่นตอบสนอง</string>
+    <string name="share_you_tube_links">แชร์ลิงก์ YouTube</string>
+    <string name="share_you_tube_links_summary">อัลบั้มจะยังใช้ลิงก์ YouTube Music</string>
+    <string name="search_button">ปุ่มค้นหาที่ด้านบน</string>
+    <string name="search_button_summary">แสดงปุ่มนี้แม้การค้นหาจะเป็นแท็บแล้ว</string>
+    <string name="exit_fullscreen_at_end">ออกจากโหมดเต็มหน้าจอเมื่อวิดีโอจบ</string>
+    <string name="network_proxy">พร็อกซี</string>
+    <string name="network_proxy_summary">พร็อกซี HTTP ที่ไม่มีรหัสผ่าน เช่น 192.168.1.10:8080 เว้นว่างไว้หากไม่ใช้</string>
+    <string name="network_proxy_invalid">พร็อกซีต้องมีที่อยู่และพอร์ต เช่น 192.168.1.10:8080</string>
+    <string name="section_network">เครือข่าย</string>
+    <string name="kids_miniplayer">เล่นวิดีโอสำหรับเด็กในมินิเพลเยอร์</string>
+    <string name="kids_miniplayer_summary">YouTube Music จะหยุดวิดีโอที่สร้างมาเพื่อเด็กชั่วคราวในนั้น</string>
 </resources>

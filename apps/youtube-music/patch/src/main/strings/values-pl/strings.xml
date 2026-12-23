@@ -66,4 +66,18 @@
     <string name="allow_other_media_apps_description">Pozwala aplikacjom samochodowym i multimedialnym innym niż Android Auto przeglądać twoją Główną i Bibliotekę.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">Pomija niemuzyczne fragmenty teledysków oznaczone przez społeczność SponsorBlock.</string>
+    <string name="disable_inactivity_pause">Wyłącz pauzę z powodu bezczynności</string>
+    <string name="disable_inactivity_pause_description">Muzyka gra dalej, gdy YouTube Music wstrzymałby ją, aby zapytać, czy nadal słuchasz.</string>
+    <string name="disable_haptic_feedback">Wyłącz wibracje</string>
+    <string name="disable_haptic_feedback_description">Wyłącza wibracje przy dotknięciach i przesunięciach.</string>
+    <string name="share_you_tube_links">Udostępniaj linki YouTube</string>
+    <string name="share_you_tube_links_description">Udostępnia utwory, playlisty i wykonawców jako linki YouTube.</string>
+    <string name="search_button">Przycisk wyszukiwania u góry</string>
+    <string name="search_button_description">Przywraca przycisk wyszukiwania przeniesiony na pasek nawigacyjny.</string>
+    <string name="exit_fullscreen_at_end">Wychodź z pełnego ekranu po zakończeniu filmu</string>
+    <string name="exit_fullscreen_at_end_description">Zamyka pełny ekran po zakończeniu teledysku, tak jak przycisk wyjścia.</string>
+    <string name="network_proxy">Proxy</string>
+    <string name="network_proxy_description">Wysyła ruch aplikacji przez wybrany przez Ciebie serwer proxy HTTP.</string>
+    <string name="kids_miniplayer">Odtwarzaj filmy dla dzieci w miniodtwarzaczu</string>
+    <string name="kids_miniplayer_description">Filmy przeznaczone dla dzieci grają dalej w miniodtwarzaczu.</string>
 </resources>

@@ -66,4 +66,18 @@
     <string name="allow_other_media_apps_description">به برنامه‌های خودرو و رسانه‌ای غیر از Android Auto اجازه می‌دهد «صفحهٔ اصلی» و «کتابخانه» شما را مرور کنند.</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">بخش‌هایی از ویدیوهای موسیقی را که موسیقی نیستند و انجمن SponsorBlock علامت زده است رد می‌کند.</string>
+    <string name="disable_inactivity_pause">غیرفعال کردن مکث هنگام بی‌فعالیتی</string>
+    <string name="disable_inactivity_pause_description">وقتی YouTube Music می‌خواهد برای پرسیدن اینکه هنوز هستید مکث کند، موسیقی را ادامه می‌دهد.</string>
+    <string name="disable_haptic_feedback">غیرفعال کردن بازخورد لمسی</string>
+    <string name="disable_haptic_feedback_description">لرزش هنگام ضربه و کشیدن را متوقف می‌کند.</string>
+    <string name="share_you_tube_links">هم‌رسانی پیوندهای YouTube</string>
+    <string name="share_you_tube_links_description">آهنگ‌ها، فهرست‌های پخش و هنرمندان را به‌صورت پیوند YouTube هم‌رسانی می‌کند.</string>
+    <string name="search_button">دکمهٔ جستجو در بالا</string>
+    <string name="search_button_description">دکمهٔ جستجو را که به نوار پیمایش منتقل شده بود برمی‌گرداند.</string>
+    <string name="exit_fullscreen_at_end">خروج از تمام‌صفحه پس از پایان ویدیو</string>
+    <string name="exit_fullscreen_at_end_description">با پایان ویدیوی موسیقی از تمام‌صفحه خارج می‌شود، مانند دکمهٔ خروج.</string>
+    <string name="network_proxy">پراکسی</string>
+    <string name="network_proxy_description">داده‌های برنامه را از طریق پروکسی HTTP انتخابی شما می‌فرستد.</string>
+    <string name="kids_miniplayer">پخش ویدیوهای کودکان در پخش‌کنندهٔ کوچک</string>
+    <string name="kids_miniplayer_description">پخش ویدیوهای مخصوص کودکان را در پخش‌کنندهٔ کوچک ادامه می‌دهد.</string>
 </resources>

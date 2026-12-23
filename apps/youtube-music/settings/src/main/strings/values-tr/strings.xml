@@ -133,4 +133,20 @@
     <string name="section_queue">Sıra</string>
     <string name="section_age_restriction">Yaş kısıtlaması</string>
     <string name="section_branding">Marka</string>
+    <string name="disable_inactivity_pause">Hareketsizlik duraklatmasını devre dışı bırak</string>
+    <string name="disable_inactivity_pause_summary">YouTube Music hâlâ orada olup olmadığınızı sormak için duraklatacağı zaman müziği sürdürür.</string>
+    <string name="disable_haptic_feedback">Dokunsal geri bildirimi kapat</string>
+    <string name="disable_haptic_feedback_summary">Dokunma ve kaydırmalardaki titreşimi kapatır.</string>
+    <string name="section_haptic_feedback">Dokunsal geri bildirim</string>
+    <string name="share_you_tube_links">YouTube bağlantıları paylaş</string>
+    <string name="share_you_tube_links_summary">Albümler YouTube Music bağlantısını korur.</string>
+    <string name="search_button">Üstte arama düğmesi</string>
+    <string name="search_button_summary">Arama bir sekme olsa bile düğmeyi gösterir.</string>
+    <string name="exit_fullscreen_at_end">Video bitince tam ekrandan çık</string>
+    <string name="network_proxy">Proxy</string>
+    <string name="network_proxy_summary">192.168.1.10:8080 gibi, şifresiz bir HTTP proxy. Boş bırakırsanız kullanılmaz.</string>
+    <string name="network_proxy_invalid">Proxy için 192.168.1.10:8080 gibi bir adres ve bağlantı noktası gerekir</string>
+    <string name="section_network">Ağ</string>
+    <string name="kids_miniplayer">Çocuk videolarını mini oynatıcıda oynat</string>
+    <string name="kids_miniplayer_summary">YouTube Music çocuklara özel videoları orada duraklatır.</string>
 </resources>

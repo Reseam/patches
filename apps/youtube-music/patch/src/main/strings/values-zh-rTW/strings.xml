@@ -66,4 +66,18 @@
     <string name="allow_other_media_apps_description">允許 Android Auto 以外的車用和媒體應用程式瀏覽你的首頁和媒體庫。</string>
     <string name="sponsor_block">SponsorBlock</string>
     <string name="sponsor_block_description">略過音樂影片中由 SponsorBlock 社群標示為非音樂的部分。</string>
+    <string name="disable_inactivity_pause">停用閒置暫停</string>
+    <string name="disable_inactivity_pause_description">當 YouTube Music 要暫停並詢問你是否還在時，繼續播放音樂。</string>
+    <string name="disable_haptic_feedback">停用觸覺回饋</string>
+    <string name="disable_haptic_feedback_description">輕觸和滑動時不再震動。</string>
+    <string name="share_you_tube_links">分享 YouTube 連結</string>
+    <string name="share_you_tube_links_description">以 YouTube 連結分享歌曲、播放清單和藝人。</string>
+    <string name="search_button">頂端的搜尋按鈕</string>
+    <string name="search_button_description">恢復移到導覽列的搜尋按鈕。</string>
+    <string name="exit_fullscreen_at_end">影片結束時結束全螢幕</string>
+    <string name="exit_fullscreen_at_end_description">音樂影片結束時離開全螢幕，效果與離開按鈕相同。</string>
+    <string name="network_proxy">代理</string>
+    <string name="network_proxy_description">透過你選擇的 HTTP Proxy 傳送應用程式的流量。</string>
+    <string name="kids_miniplayer">在迷你播放器中播放兒童影片</string>
+    <string name="kids_miniplayer_description">讓為兒童打造的影片在迷你播放器中繼續播放。</string>
 </resources>

@@ -133,4 +133,20 @@
     <string name="section_queue">قائمة الانتظار</string>
     <string name="section_age_restriction">القيود العمرية</string>
     <string name="section_branding">الهوية</string>
+    <string name="disable_inactivity_pause">إيقاف الإيقاف المؤقت عند عدم النشاط</string>
+    <string name="disable_inactivity_pause_summary">يُبقي الموسيقى قيد التشغيل عندما يوقفها YouTube Music مؤقتًا ليسأل إن كنت لا تزال هنا.</string>
+    <string name="disable_haptic_feedback">تعطيل الاهتزاز عند اللمس</string>
+    <string name="disable_haptic_feedback_summary">يوقف الاهتزاز عند النقر والتمرير.</string>
+    <string name="section_haptic_feedback">الاهتزاز عند اللمس</string>
+    <string name="share_you_tube_links">مشاركة روابط YouTube</string>
+    <string name="share_you_tube_links_summary">تحتفظ الألبومات برابط YouTube Music.</string>
+    <string name="search_button">زر البحث في الأعلى</string>
+    <string name="search_button_summary">يعرضه حتى عندما يكون البحث علامة تبويب.</string>
+    <string name="exit_fullscreen_at_end">الخروج من ملء الشاشة عند انتهاء الفيديو</string>
+    <string name="network_proxy">خادم وكيل</string>
+    <string name="network_proxy_summary">خادم وكيل HTTP بدون كلمة مرور، مثل 192.168.1.10:8080. يعني الحقل الفارغ عدم استخدام أي خادم.</string>
+    <string name="network_proxy_invalid">يحتاج الخادم الوكيل إلى عنوان ومنفذ، مثل 192.168.1.10:8080</string>
+    <string name="section_network">الشبكة</string>
+    <string name="kids_miniplayer">تشغيل فيديوهات الأطفال في المشغّل المصغّر</string>
+    <string name="kids_miniplayer_summary">يوقف YouTube Music هناك الفيديوهات المخصّصة للأطفال مؤقتًا.</string>
 </resources>
