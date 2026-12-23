@@ -84,6 +84,10 @@
     <string name="share_you_tube_links_description">آهنگ‌ها، فهرست‌های پخش و هنرمندان را به‌صورت پیوند YouTube هم‌رسانی می‌کند.</string>
     <string name="search_button">دکمهٔ جستجو در بالا</string>
     <string name="search_button_description">دکمهٔ جستجو را که به نوار پیمایش منتقل شده بود برمی‌گرداند.</string>
+    <string name="crossfade">محو تدریجی بین آهنگ‌ها</string>
+    <string name="crossfade_description">پایان یک آهنگ را به‌نرمی به آغاز آهنگ بعدی پیوند می‌دهد.</string>
+    <string name="loop_part">تکرار بخشی از آهنگ</string>
+    <string name="loop_part_description">بخشی از آهنگ را که انتخاب می‌کنید تکرار می‌کند، از منوی آهنگِ در حال پخش.</string>
     <string name="exit_fullscreen_at_end">خروج از تمام‌صفحه پس از پایان ویدیو</string>
     <string name="exit_fullscreen_at_end_description">با پایان ویدیوی موسیقی از تمام‌صفحه خارج می‌شود، مانند دکمهٔ خروج.</string>
     <string name="network_proxy">پراکسی</string>

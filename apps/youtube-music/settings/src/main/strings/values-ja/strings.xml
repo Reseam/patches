@@ -153,6 +153,17 @@
     <string name="volume_boost_off">オフ</string>
     <string name="search_button">上部の検索ボタン</string>
     <string name="search_button_summary">検索がタブになっていても表示します。</string>
+    <string name="crossfade">クロスフェード</string>
+    <string name="crossfade_summary">2 曲を同時に再生する長さです。とても短い曲は最後まで再生されます。</string>
+    <string name="crossfade_off">オフ</string>
+    <string name="loop_part">曲の一部をリピート</string>
+    <string name="loop_part_summary">再生中の曲のメニューに追加します。</string>
+    <string name="loop_part_from">開始</string>
+    <string name="loop_part_to">終了</string>
+    <string name="loop_part_now">現在</string>
+    <string name="loop_part_start">リピート</string>
+    <string name="loop_part_stop">リピートを停止</string>
+    <string name="loop_part_invalid">終了は開始の 1 秒以上後にしてください。</string>
     <string name="exit_fullscreen_at_end">動画の終了時に全画面を終了</string>
     <string name="network_proxy">プロキシ</string>
     <string name="network_proxy_summary">パスワードなしの HTTP プロキシ（例: 192.168.1.10:8080）。空欄の場合は使いません。</string>

@@ -153,6 +153,17 @@
     <string name="volume_boost_off">Wyłączone</string>
     <string name="search_button">Przycisk wyszukiwania u góry</string>
     <string name="search_button_summary">Pokazuje go nawet wtedy, gdy wyszukiwanie jest kartą.</string>
+    <string name="crossfade">Przenikanie utworów</string>
+    <string name="crossfade_summary">Jak długo oba utwory grają jednocześnie. Bardzo krótkie utwory grają do końca.</string>
+    <string name="crossfade_off">Wyłączone</string>
+    <string name="loop_part">Zapętl część utworu</string>
+    <string name="loop_part_summary">Dodaje tę opcję do menu odtwarzanego utworu.</string>
+    <string name="loop_part_from">Od</string>
+    <string name="loop_part_to">Do</string>
+    <string name="loop_part_now">Teraz</string>
+    <string name="loop_part_start">Zapętl</string>
+    <string name="loop_part_stop">Zatrzymaj zapętlanie</string>
+    <string name="loop_part_invalid">Wybierz koniec co najmniej sekundę po początku.</string>
     <string name="exit_fullscreen_at_end">Wychodź z pełnego ekranu po zakończeniu filmu</string>
     <string name="network_proxy">Proxy</string>
     <string name="network_proxy_summary">Serwer proxy HTTP bez hasła, na przykład 192.168.1.10:8080. Puste pole oznacza brak.</string>

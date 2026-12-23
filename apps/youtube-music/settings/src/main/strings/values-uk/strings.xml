@@ -153,6 +153,17 @@
     <string name="volume_boost_off">Вимкнено</string>
     <string name="search_button">Кнопка пошуку вгорі</string>
     <string name="search_button_summary">Показує її, навіть якщо пошук є вкладкою.</string>
+    <string name="crossfade">Плавний перехід</string>
+    <string name="crossfade_summary">Скільки обидві пісні грають одночасно. Дуже короткі пісні грають до кінця.</string>
+    <string name="crossfade_off">Вимкнено</string>
+    <string name="loop_part">Повторювати частину пісні</string>
+    <string name="loop_part_summary">Додає цей пункт до меню пісні, що грає.</string>
+    <string name="loop_part_from">Від</string>
+    <string name="loop_part_to">До</string>
+    <string name="loop_part_now">Зараз</string>
+    <string name="loop_part_start">Повторювати</string>
+    <string name="loop_part_stop">Зупинити повтор</string>
+    <string name="loop_part_invalid">Кінець має бути щонайменше на секунду пізніше за початок.</string>
     <string name="exit_fullscreen_at_end">Виходити з повноекранного режиму наприкінці відео</string>
     <string name="network_proxy">Проксі</string>
     <string name="network_proxy_summary">HTTP-проксі без пароля, наприклад 192.168.1.10:8080. Порожнє поле: без проксі.</string>

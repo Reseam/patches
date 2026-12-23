@@ -84,6 +84,10 @@
     <string name="share_you_tube_links_description">गाने, प्लेलिस्ट और कलाकारों को YouTube लिंक के रूप में शेयर करता है।</string>
     <string name="search_button">ऊपर खोज बटन</string>
     <string name="search_button_description">नेविगेशन बार में चला गया खोज बटन वापस लाता है।</string>
+    <string name="crossfade">क्रॉसफ़ेड</string>
+    <string name="crossfade_description">एक गाने के अंत को अगले गाने की शुरुआत में धीरे-धीरे मिलाता है।</string>
+    <string name="loop_part">गाने का एक हिस्सा दोहराएँ</string>
+    <string name="loop_part_description">गाने का वह हिस्सा दोहराता है जो आप चुनते हैं, चल रहे गाने के मेन्यू से।</string>
     <string name="exit_fullscreen_at_end">वीडियो खत्म होने पर फ़ुल स्क्रीन से निकलें</string>
     <string name="exit_fullscreen_at_end_description">म्यूज़िक वीडियो ख़त्म होने पर, बाहर निकलने वाले बटन की तरह फ़ुल स्क्रीन बंद करता है।</string>
     <string name="network_proxy">प्रॉक्सी</string>

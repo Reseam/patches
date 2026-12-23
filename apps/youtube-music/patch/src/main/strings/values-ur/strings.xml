@@ -84,6 +84,10 @@
     <string name="share_you_tube_links_description">گانے، پلے لسٹس اور فنکار YouTube لنکس کے طور پر شیئر کرتا ہے۔</string>
     <string name="search_button">اوپر تلاش کا بٹن</string>
     <string name="search_button_description">تلاش کا وہ بٹن واپس لاتا ہے جو نیویگیشن بار میں چلا گیا تھا۔</string>
+    <string name="crossfade">کراس فیڈ</string>
+    <string name="crossfade_description">ایک گانے کے اختتام کو اگلے گانے کے آغاز میں آہستہ سے ملا دیتا ہے۔</string>
+    <string name="loop_part">گانے کا ایک حصہ دہرائیں</string>
+    <string name="loop_part_description">گانے کا وہ حصہ دہراتا ہے جو آپ چنیں، چلتے ہوئے گانے کے مینیو سے۔</string>
     <string name="exit_fullscreen_at_end">ویڈیو ختم ہونے پر فل اسکرین سے نکلیں</string>
     <string name="exit_fullscreen_at_end_description">میوزک ویڈیو ختم ہونے پر باہر نکلنے کے بٹن کی طرح فل اسکرین بند کرتا ہے۔</string>
     <string name="network_proxy">پراکسی</string>

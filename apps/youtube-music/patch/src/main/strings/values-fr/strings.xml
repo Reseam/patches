@@ -84,6 +84,10 @@
     <string name="share_you_tube_links_description">Partage les titres, les playlists et les artistes sous forme de liens YouTube.</string>
     <string name="search_button">Bouton de recherche en haut</string>
     <string name="search_button_description">Rétablit le bouton de recherche déplacé dans la barre de navigation.</string>
+    <string name="crossfade">Fondu enchaîné</string>
+    <string name="crossfade_description">Enchaîne en fondu la fin d’un titre et le début du suivant.</string>
+    <string name="loop_part">Répéter une partie d’un titre</string>
+    <string name="loop_part_description">Répète la partie du titre que vous choisissez, depuis le menu du titre en cours.</string>
     <string name="exit_fullscreen_at_end">Quitter le plein écran à la fin d’une vidéo</string>
     <string name="exit_fullscreen_at_end_description">Quitte le plein écran à la fin d’un clip, comme le fait le bouton de sortie.</string>
     <string name="network_proxy">Proxy</string>

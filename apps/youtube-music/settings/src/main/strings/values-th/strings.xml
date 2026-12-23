@@ -153,6 +153,17 @@
     <string name="volume_boost_off">ปิด</string>
     <string name="search_button">ปุ่มค้นหาที่ด้านบน</string>
     <string name="search_button_summary">แสดงปุ่มนี้แม้การค้นหาจะเป็นแท็บแล้ว</string>
+    <string name="crossfade">ครอสเฟด</string>
+    <string name="crossfade_summary">ระยะเวลาที่ทั้งสองเพลงเล่นพร้อมกัน เพลงที่สั้นมากจะเล่นจนจบ</string>
+    <string name="crossfade_off">ปิด</string>
+    <string name="loop_part">วนซ้ำบางส่วนของเพลง</string>
+    <string name="loop_part_summary">เพิ่มลงในเมนูของเพลงที่กำลังเล่น</string>
+    <string name="loop_part_from">จาก</string>
+    <string name="loop_part_to">ถึง</string>
+    <string name="loop_part_now">ตอนนี้</string>
+    <string name="loop_part_start">วนซ้ำ</string>
+    <string name="loop_part_stop">หยุดวนซ้ำ</string>
+    <string name="loop_part_invalid">เลือกจุดจบหลังจุดเริ่มต้นอย่างน้อยหนึ่งวินาที</string>
     <string name="exit_fullscreen_at_end">ออกจากโหมดเต็มหน้าจอเมื่อวิดีโอจบ</string>
     <string name="network_proxy">พร็อกซี</string>
     <string name="network_proxy_summary">พร็อกซี HTTP ที่ไม่มีรหัสผ่าน เช่น 192.168.1.10:8080 เว้นว่างไว้หากไม่ใช้</string>

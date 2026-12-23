@@ -153,6 +153,17 @@
     <string name="volume_boost_off">Disattivato</string>
     <string name="search_button">Pulsante di ricerca in alto</string>
     <string name="search_button_summary">Lo mostra anche quando la ricerca è una scheda.</string>
+    <string name="crossfade">Dissolvenza incrociata</string>
+    <string name="crossfade_summary">Per quanto tempo i due brani suonano insieme. I brani molto brevi arrivano alla fine.</string>
+    <string name="crossfade_off">Disattivato</string>
+    <string name="loop_part">Ripeti una parte di un brano</string>
+    <string name="loop_part_summary">Lo aggiunge al menu del brano in riproduzione.</string>
+    <string name="loop_part_from">Da</string>
+    <string name="loop_part_to">A</string>
+    <string name="loop_part_now">Adesso</string>
+    <string name="loop_part_start">Ripeti</string>
+    <string name="loop_part_stop">Interrompi la ripetizione</string>
+    <string name="loop_part_invalid">Scegli una fine almeno un secondo dopo l’inizio.</string>
     <string name="exit_fullscreen_at_end">Esci dallo schermo intero alla fine di un video</string>
     <string name="network_proxy">Proxy</string>
     <string name="network_proxy_summary">Un proxy HTTP senza password, ad esempio 192.168.1.10:8080. Vuoto significa nessuno.</string>

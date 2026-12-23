@@ -84,6 +84,10 @@
     <string name="share_you_tube_links_description">Comparte canciones, playlists y artistas como enlaces de YouTube.</string>
     <string name="search_button">Botón de búsqueda arriba</string>
     <string name="search_button_description">Recupera el botón de búsqueda que pasó a la barra de navegación.</string>
+    <string name="crossfade">Fundido cruzado</string>
+    <string name="crossfade_description">Funde el final de una canción con el principio de la siguiente.</string>
+    <string name="loop_part">Repetir una parte de una canción</string>
+    <string name="loop_part_description">Repite la parte de la canción que elijas, desde el menú de la canción que suena.</string>
     <string name="exit_fullscreen_at_end">Salir de pantalla completa cuando termina un vídeo</string>
     <string name="exit_fullscreen_at_end_description">Sale de la pantalla completa cuando termina un video musical, como lo hace el botón de salir.</string>
     <string name="network_proxy">Proxy</string>

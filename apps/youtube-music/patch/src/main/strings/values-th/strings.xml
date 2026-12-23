@@ -84,6 +84,10 @@
     <string name="share_you_tube_links_description">แชร์เพลง เพลย์ลิสต์ และศิลปินเป็นลิงก์ YouTube</string>
     <string name="search_button">ปุ่มค้นหาที่ด้านบน</string>
     <string name="search_button_description">นำปุ่มค้นหาที่ย้ายไปอยู่แถบนำทางกลับมา</string>
+    <string name="crossfade">ครอสเฟด</string>
+    <string name="crossfade_description">ค่อยๆ เชื่อมตอนจบของเพลงเข้ากับตอนต้นของเพลงถัดไป</string>
+    <string name="loop_part">วนซ้ำบางส่วนของเพลง</string>
+    <string name="loop_part_description">เล่นซ้ำส่วนของเพลงที่คุณเลือก จากเมนูของเพลงที่กำลังเล่น</string>
     <string name="exit_fullscreen_at_end">ออกจากโหมดเต็มหน้าจอเมื่อวิดีโอจบ</string>
     <string name="exit_fullscreen_at_end_description">ออกจากโหมดเต็มหน้าจอเมื่อมิวสิกวิดีโอจบ เหมือนปุ่มออก</string>
     <string name="network_proxy">พร็อกซี</string>

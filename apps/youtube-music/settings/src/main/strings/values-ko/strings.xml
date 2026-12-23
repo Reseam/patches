@@ -153,6 +153,17 @@
     <string name="volume_boost_off">사용 안 함</string>
     <string name="search_button">상단 검색 버튼</string>
     <string name="search_button_summary">검색이 탭으로 있어도 표시합니다.</string>
+    <string name="crossfade">크로스페이드</string>
+    <string name="crossfade_summary">두 노래가 동시에 재생되는 시간입니다. 아주 짧은 노래는 끝까지 재생됩니다.</string>
+    <string name="crossfade_off">사용 안 함</string>
+    <string name="loop_part">노래 일부 반복</string>
+    <string name="loop_part_summary">재생 중인 노래의 메뉴에 추가합니다.</string>
+    <string name="loop_part_from">시작</string>
+    <string name="loop_part_to">끝</string>
+    <string name="loop_part_now">지금</string>
+    <string name="loop_part_start">반복</string>
+    <string name="loop_part_stop">반복 중지</string>
+    <string name="loop_part_invalid">끝은 시작보다 1초 이상 뒤여야 합니다.</string>
     <string name="exit_fullscreen_at_end">동영상이 끝나면 전체 화면 종료</string>
     <string name="network_proxy">프록시</string>
     <string name="network_proxy_summary">비밀번호가 없는 HTTP 프록시입니다(예: 192.168.1.10:8080). 비워 두면 사용하지 않습니다.</string>

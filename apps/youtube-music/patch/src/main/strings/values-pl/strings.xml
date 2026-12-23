@@ -84,6 +84,10 @@
     <string name="share_you_tube_links_description">Udostępnia utwory, playlisty i wykonawców jako linki YouTube.</string>
     <string name="search_button">Przycisk wyszukiwania u góry</string>
     <string name="search_button_description">Przywraca przycisk wyszukiwania przeniesiony na pasek nawigacyjny.</string>
+    <string name="crossfade">Przenikanie utworów</string>
+    <string name="crossfade_description">Płynnie łączy koniec utworu z początkiem następnego.</string>
+    <string name="loop_part">Zapętl część utworu</string>
+    <string name="loop_part_description">Powtarza wybraną część utworu. Włączysz to w menu odtwarzanego utworu.</string>
     <string name="exit_fullscreen_at_end">Wychodź z pełnego ekranu po zakończeniu filmu</string>
     <string name="exit_fullscreen_at_end_description">Zamyka pełny ekran po zakończeniu teledysku, tak jak przycisk wyjścia.</string>
     <string name="network_proxy">Proxy</string>

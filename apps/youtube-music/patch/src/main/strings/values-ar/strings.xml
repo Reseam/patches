@@ -84,6 +84,10 @@
     <string name="share_you_tube_links_description">يشارك الأغاني وقوائم التشغيل والفنانين كروابط YouTube.</string>
     <string name="search_button">زر البحث في الأعلى</string>
     <string name="search_button_description">يعيد زر البحث الذي انتقل إلى شريط التنقل.</string>
+    <string name="crossfade">التداخل التدريجي</string>
+    <string name="crossfade_description">يمزج نهاية الأغنية ببداية الأغنية التالية.</string>
+    <string name="loop_part">تكرار جزء من أغنية</string>
+    <string name="loop_part_description">يكرّر الجزء الذي تختاره من الأغنية، من قائمة الأغنية قيد التشغيل.</string>
     <string name="exit_fullscreen_at_end">الخروج من ملء الشاشة عند انتهاء الفيديو</string>
     <string name="exit_fullscreen_at_end_description">يخرج من وضع ملء الشاشة عند انتهاء الفيديو الموسيقي، كما يفعل زر الخروج.</string>
     <string name="network_proxy">خادم وكيل</string>

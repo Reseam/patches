@@ -27,6 +27,8 @@ object YouTubeMusicSettings : SettingsGroup(YouTubeMusicStrings) {
             default = "0",
             choices = listOf(Choice("0", YouTubeMusicStrings.volumeBoostOff)) + listOf("25", "50", "100", "200").map { Choice(it, Verbatim("+$it%")) },
         )
+    val crossfade by
+        choice(default = "0", choices = listOf(Choice("0", YouTubeMusicStrings.crossfadeOff)) + (1..12).map { Choice("$it", Verbatim("$it s")) })
     val pitchFollowsSpeed by toggle(default = false)
 
     val shareYouTubeLinks by toggle(default = false)
@@ -34,6 +36,7 @@ object YouTubeMusicSettings : SettingsGroup(YouTubeMusicStrings) {
     val songsOnlyInMixes by toggle(default = false)
     val noMixAfterSong by toggle(default = false)
     val skipAiSongs by toggle(default = false)
+    val loopPart by toggle(default = false)
 
     val networkProxy by text(default = "")
 

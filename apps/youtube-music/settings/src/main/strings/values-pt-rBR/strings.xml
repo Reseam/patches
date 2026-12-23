@@ -153,6 +153,17 @@
     <string name="volume_boost_off">Desativada</string>
     <string name="search_button">Botão de busca no topo</string>
     <string name="search_button_summary">Mostra o botão mesmo quando a busca é uma aba.</string>
+    <string name="crossfade">Transição gradual</string>
+    <string name="crossfade_summary">Por quanto tempo as duas músicas tocam juntas. Músicas muito curtas tocam até o fim.</string>
+    <string name="crossfade_off">Desativada</string>
+    <string name="loop_part">Repetir parte de uma música</string>
+    <string name="loop_part_summary">Adiciona a opção ao menu da música que está tocando.</string>
+    <string name="loop_part_from">De</string>
+    <string name="loop_part_to">Até</string>
+    <string name="loop_part_now">Agora</string>
+    <string name="loop_part_start">Repetir</string>
+    <string name="loop_part_stop">Parar de repetir</string>
+    <string name="loop_part_invalid">Escolha um fim pelo menos um segundo depois do início.</string>
     <string name="exit_fullscreen_at_end">Sair da tela cheia quando um vídeo termina</string>
     <string name="network_proxy">Proxy</string>
     <string name="network_proxy_summary">Um proxy HTTP sem senha, como 192.168.1.10:8080. Vazio significa nenhum.</string>

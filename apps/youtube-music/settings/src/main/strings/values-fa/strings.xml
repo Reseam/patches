@@ -153,6 +153,17 @@
     <string name="volume_boost_off">خاموش</string>
     <string name="search_button">دکمهٔ جستجو در بالا</string>
     <string name="search_button_summary">حتی وقتی جستجو یک زبانه است آن را نشان می‌دهد.</string>
+    <string name="crossfade">محو تدریجی بین آهنگ‌ها</string>
+    <string name="crossfade_summary">مدتی که هر دو آهنگ هم‌زمان پخش می‌شوند. آهنگ‌های بسیار کوتاه تا پایان پخش می‌شوند.</string>
+    <string name="crossfade_off">خاموش</string>
+    <string name="loop_part">تکرار بخشی از آهنگ</string>
+    <string name="loop_part_summary">آن را به منوی آهنگِ در حال پخش اضافه می‌کند.</string>
+    <string name="loop_part_from">از</string>
+    <string name="loop_part_to">تا</string>
+    <string name="loop_part_now">اکنون</string>
+    <string name="loop_part_start">تکرار</string>
+    <string name="loop_part_stop">توقف تکرار</string>
+    <string name="loop_part_invalid">پایانی را انتخاب کنید که دست‌کم یک ثانیه پس از آغاز باشد.</string>
     <string name="exit_fullscreen_at_end">خروج از تمام‌صفحه پس از پایان ویدیو</string>
     <string name="network_proxy">پراکسی</string>
     <string name="network_proxy_summary">یک پروکسی HTTP بدون گذرواژه، مانند 192.168.1.10:8080. خالی یعنی هیچ‌کدام.</string>

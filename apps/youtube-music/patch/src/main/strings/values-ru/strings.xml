@@ -84,6 +84,10 @@
     <string name="share_you_tube_links_description">Отправляет треки, плейлисты и исполнителей ссылками на YouTube.</string>
     <string name="search_button">Кнопка поиска вверху</string>
     <string name="search_button_description">Возвращает кнопку поиска, которая переехала на панель навигации.</string>
+    <string name="crossfade">Плавный переход</string>
+    <string name="crossfade_description">Плавно переводит конец трека в начало следующего.</string>
+    <string name="loop_part">Повторять часть трека</string>
+    <string name="loop_part_description">Повторяет выбранную часть трека. Включается в меню играющего трека.</string>
     <string name="exit_fullscreen_at_end">Выходить из полноэкранного режима в конце видео</string>
     <string name="exit_fullscreen_at_end_description">Выходит из полноэкранного режима, когда клип заканчивается, как кнопка выхода.</string>
     <string name="network_proxy">Прокси</string>

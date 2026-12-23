@@ -84,6 +84,10 @@
     <string name="share_you_tube_links_description">Membagikan lagu, playlist, dan artis sebagai link YouTube.</string>
     <string name="search_button">Tombol pencarian di atas</string>
     <string name="search_button_description">Mengembalikan tombol pencarian yang pindah ke bilah navigasi.</string>
+    <string name="crossfade">Crossfade</string>
+    <string name="crossfade_description">Memadukan akhir sebuah lagu dengan awal lagu berikutnya.</string>
+    <string name="loop_part">Ulangi bagian lagu</string>
+    <string name="loop_part_description">Mengulangi bagian lagu yang Anda pilih, dari menu lagu yang sedang diputar.</string>
     <string name="exit_fullscreen_at_end">Keluar dari layar penuh saat video selesai</string>
     <string name="exit_fullscreen_at_end_description">Keluar dari layar penuh saat video musik berakhir, seperti tombol keluar.</string>
     <string name="network_proxy">Proxy</string>

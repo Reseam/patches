@@ -153,6 +153,17 @@
     <string name="volume_boost_off">Выкл.</string>
     <string name="search_button">Кнопка поиска вверху</string>
     <string name="search_button_summary">Показывает её, даже если поиск вынесен во вкладку.</string>
+    <string name="crossfade">Плавный переход</string>
+    <string name="crossfade_summary">Сколько оба трека играют одновременно. Очень короткие треки играют до конца.</string>
+    <string name="crossfade_off">Выкл.</string>
+    <string name="loop_part">Повторять часть трека</string>
+    <string name="loop_part_summary">Добавляет этот пункт в меню играющего трека.</string>
+    <string name="loop_part_from">От</string>
+    <string name="loop_part_to">До</string>
+    <string name="loop_part_now">Сейчас</string>
+    <string name="loop_part_start">Повторять</string>
+    <string name="loop_part_stop">Остановить повтор</string>
+    <string name="loop_part_invalid">Конец должен быть хотя бы на секунду позже начала.</string>
     <string name="exit_fullscreen_at_end">Выходить из полноэкранного режима в конце видео</string>
     <string name="network_proxy">Прокси</string>
     <string name="network_proxy_summary">HTTP-прокси без пароля, например 192.168.1.10:8080. Пустое поле: без прокси.</string>

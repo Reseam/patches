@@ -153,6 +153,17 @@
     <string name="volume_boost_off">آف</string>
     <string name="search_button">اوپر تلاش کا بٹن</string>
     <string name="search_button_summary">اسے تب بھی دکھاتا ہے جب تلاش ایک ٹیب ہو۔</string>
+    <string name="crossfade">کراس فیڈ</string>
+    <string name="crossfade_summary">دونوں گانے کتنی دیر ایک ساتھ چلیں۔ بہت چھوٹے گانے آخر تک چلتے ہیں۔</string>
+    <string name="crossfade_off">آف</string>
+    <string name="loop_part">گانے کا ایک حصہ دہرائیں</string>
+    <string name="loop_part_summary">اسے چلتے ہوئے گانے کے مینیو میں شامل کرتا ہے۔</string>
+    <string name="loop_part_from">سے</string>
+    <string name="loop_part_to">تک</string>
+    <string name="loop_part_now">ابھی</string>
+    <string name="loop_part_start">دہرائیں</string>
+    <string name="loop_part_stop">دہرانا بند کریں</string>
+    <string name="loop_part_invalid">اختتام آغاز سے کم از کم ایک سیکنڈ بعد چنیں۔</string>
     <string name="exit_fullscreen_at_end">ویڈیو ختم ہونے پر فل اسکرین سے نکلیں</string>
     <string name="network_proxy">پراکسی</string>
     <string name="network_proxy_summary">بغیر پاس ورڈ کی HTTP پراکسی، جیسے 192.168.1.10:8080۔ خالی کا مطلب ہے کوئی نہیں۔</string>

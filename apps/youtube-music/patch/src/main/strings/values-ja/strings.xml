@@ -84,6 +84,10 @@
     <string name="share_you_tube_links_description">曲、プレイリスト、アーティストを YouTube のリンクで共有します。</string>
     <string name="search_button">上部の検索ボタン</string>
     <string name="search_button_description">ナビゲーションバーに移動した検索ボタンを元に戻します。</string>
+    <string name="crossfade">クロスフェード</string>
+    <string name="crossfade_description">曲の終わりを次の曲の始まりになめらかに重ねます。</string>
+    <string name="loop_part">曲の一部をリピート</string>
+    <string name="loop_part_description">選んだ部分を繰り返します。再生中の曲のメニューから使えます。</string>
     <string name="exit_fullscreen_at_end">動画の終了時に全画面を終了</string>
     <string name="exit_fullscreen_at_end_description">ミュージックビデオが終わると、終了ボタンと同じように全画面表示を終了します。</string>
     <string name="network_proxy">プロキシ</string>

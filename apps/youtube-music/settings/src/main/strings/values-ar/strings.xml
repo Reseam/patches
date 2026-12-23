@@ -153,6 +153,17 @@
     <string name="volume_boost_off">إيقاف</string>
     <string name="search_button">زر البحث في الأعلى</string>
     <string name="search_button_summary">يعرضه حتى عندما يكون البحث علامة تبويب.</string>
+    <string name="crossfade">التداخل التدريجي</string>
+    <string name="crossfade_summary">مدة تشغيل الأغنيتين معًا. تُشغَّل الأغاني القصيرة جدًا حتى نهايتها.</string>
+    <string name="crossfade_off">إيقاف</string>
+    <string name="loop_part">تكرار جزء من أغنية</string>
+    <string name="loop_part_summary">يضيفه إلى قائمة الأغنية قيد التشغيل.</string>
+    <string name="loop_part_from">من</string>
+    <string name="loop_part_to">إلى</string>
+    <string name="loop_part_now">الآن</string>
+    <string name="loop_part_start">تكرار</string>
+    <string name="loop_part_stop">إيقاف التكرار</string>
+    <string name="loop_part_invalid">اختر نهاية بعد البداية بثانية واحدة على الأقل.</string>
     <string name="exit_fullscreen_at_end">الخروج من ملء الشاشة عند انتهاء الفيديو</string>
     <string name="network_proxy">خادم وكيل</string>
     <string name="network_proxy_summary">خادم وكيل HTTP بدون كلمة مرور، مثل 192.168.1.10:8080. يعني الحقل الفارغ عدم استخدام أي خادم.</string>

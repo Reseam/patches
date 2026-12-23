@@ -153,6 +153,17 @@
     <string name="volume_boost_off">Kapalı</string>
     <string name="search_button">Üstte arama düğmesi</string>
     <string name="search_button_summary">Arama bir sekme olsa bile düğmeyi gösterir.</string>
+    <string name="crossfade">Çapraz geçiş</string>
+    <string name="crossfade_summary">İki şarkının aynı anda ne kadar çalacağı. Çok kısa şarkılar sonuna kadar çalar.</string>
+    <string name="crossfade_off">Kapalı</string>
+    <string name="loop_part">Şarkının bir bölümünü tekrarla</string>
+    <string name="loop_part_summary">Çalan şarkının menüsüne ekler.</string>
+    <string name="loop_part_from">Başlangıç</string>
+    <string name="loop_part_to">Bitiş</string>
+    <string name="loop_part_now">Şimdi</string>
+    <string name="loop_part_start">Tekrarla</string>
+    <string name="loop_part_stop">Tekrarı durdur</string>
+    <string name="loop_part_invalid">Başlangıçtan en az bir saniye sonrasını bitiş olarak seçin.</string>
     <string name="exit_fullscreen_at_end">Video bitince tam ekrandan çık</string>
     <string name="network_proxy">Proxy</string>
     <string name="network_proxy_summary">192.168.1.10:8080 gibi, şifresiz bir HTTP proxy. Boş bırakırsanız kullanılmaz.</string>

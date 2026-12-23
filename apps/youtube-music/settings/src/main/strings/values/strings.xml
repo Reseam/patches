@@ -157,6 +157,17 @@
     <string name="volume_boost_off">Off</string>
     <string name="search_button">Search button at the top</string>
     <string name="search_button_summary">Shows it even when search is a tab.</string>
+    <string name="crossfade">Crossfade</string>
+    <string name="crossfade_summary">How long both songs play at the same time. Very short songs play to their end.</string>
+    <string name="crossfade_off">Off</string>
+    <string name="loop_part">Loop part of a song</string>
+    <string name="loop_part_summary">Adds it to the menu of the song that plays.</string>
+    <string name="loop_part_from">From</string>
+    <string name="loop_part_to">To</string>
+    <string name="loop_part_now">Now</string>
+    <string name="loop_part_start">Loop</string>
+    <string name="loop_part_stop">Stop looping</string>
+    <string name="loop_part_invalid">Choose an end at least a second after the start.</string>
     <string name="exit_fullscreen_at_end">Exit fullscreen when a video ends</string>
     <string name="network_proxy">Proxy</string>
     <string name="network_proxy_summary">An HTTP proxy without a password, such as 192.168.1.10:8080. Empty means none.</string>

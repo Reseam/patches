@@ -153,6 +153,17 @@
     <string name="volume_boost_off">关闭</string>
     <string name="search_button">顶部的搜索按钮</string>
     <string name="search_button_summary">即使搜索已是标签页，也会显示该按钮。</string>
+    <string name="crossfade">交叉淡入淡出</string>
+    <string name="crossfade_summary">两首歌同时播放的时长。很短的歌曲会播放到结尾。</string>
+    <string name="crossfade_off">关闭</string>
+    <string name="loop_part">循环播放歌曲片段</string>
+    <string name="loop_part_summary">将其添加到正在播放的歌曲的菜单。</string>
+    <string name="loop_part_from">从</string>
+    <string name="loop_part_to">到</string>
+    <string name="loop_part_now">当前</string>
+    <string name="loop_part_start">循环</string>
+    <string name="loop_part_stop">停止循环</string>
+    <string name="loop_part_invalid">结束时间至少要比开始时间晚一秒。</string>
     <string name="exit_fullscreen_at_end">视频结束时退出全屏</string>
     <string name="network_proxy">代理</string>
     <string name="network_proxy_summary">不带密码的 HTTP 代理，例如 192.168.1.10:8080。留空表示不使用。</string>

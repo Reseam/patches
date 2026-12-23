@@ -84,6 +84,10 @@
     <string name="share_you_tube_links_description">Shares songs, playlists and artists as YouTube links.</string>
     <string name="search_button">Search button at the top</string>
     <string name="search_button_description">Brings back the search button that moved to the navigation bar.</string>
+    <string name="crossfade">Crossfade</string>
+    <string name="crossfade_description">Fades the end of a song into the start of the next one.</string>
+    <string name="loop_part">Loop part of a song</string>
+    <string name="loop_part_description">Repeats the part of a song you choose, from the menu of the song that plays.</string>
     <string name="exit_fullscreen_at_end">Exit fullscreen when a video ends</string>
     <string name="exit_fullscreen_at_end_description">Leaves fullscreen when a music video ends, as the exit button does.</string>
     <string name="network_proxy">Proxy</string>

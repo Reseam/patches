@@ -153,6 +153,17 @@
     <string name="volume_boost_off">Aus</string>
     <string name="search_button">Suchschaltfläche oben</string>
     <string name="search_button_summary">Zeigt sie auch, wenn die Suche ein Tab ist.</string>
+    <string name="crossfade">Überblenden</string>
+    <string name="crossfade_summary">Wie lange beide Songs gleichzeitig laufen. Sehr kurze Songs werden bis zum Ende gespielt.</string>
+    <string name="crossfade_off">Aus</string>
+    <string name="loop_part">Teil eines Songs wiederholen</string>
+    <string name="loop_part_summary">Fügt es dem Menü des laufenden Songs hinzu.</string>
+    <string name="loop_part_from">Von</string>
+    <string name="loop_part_to">Bis</string>
+    <string name="loop_part_now">Jetzt</string>
+    <string name="loop_part_start">Wiederholen</string>
+    <string name="loop_part_stop">Wiederholung beenden</string>
+    <string name="loop_part_invalid">Wähle ein Ende, das mindestens eine Sekunde nach dem Anfang liegt.</string>
     <string name="exit_fullscreen_at_end">Vollbild am Ende eines Videos verlassen</string>
     <string name="network_proxy">Proxy</string>
     <string name="network_proxy_summary">Ein HTTP-Proxy ohne Passwort, z. B. 192.168.1.10:8080. Leer bedeutet keiner.</string>

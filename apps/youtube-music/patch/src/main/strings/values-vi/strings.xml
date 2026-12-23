@@ -84,6 +84,10 @@
     <string name="share_you_tube_links_description">Chia sẻ bài hát, danh sách phát và nghệ sĩ dưới dạng liên kết YouTube.</string>
     <string name="search_button">Nút tìm kiếm ở trên cùng</string>
     <string name="search_button_description">Khôi phục nút tìm kiếm đã chuyển xuống thanh điều hướng.</string>
+    <string name="crossfade">Chuyển bài mượt</string>
+    <string name="crossfade_description">Hòa phần cuối của một bài hát vào phần đầu của bài tiếp theo.</string>
+    <string name="loop_part">Lặp lại một đoạn của bài hát</string>
+    <string name="loop_part_description">Lặp lại đoạn bạn chọn, từ trình đơn của bài hát đang phát.</string>
     <string name="exit_fullscreen_at_end">Thoát toàn màn hình khi video kết thúc</string>
     <string name="exit_fullscreen_at_end_description">Thoát toàn màn hình khi video nhạc kết thúc, giống như nút thoát.</string>
     <string name="network_proxy">Proxy</string>

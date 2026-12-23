@@ -84,6 +84,10 @@
     <string name="share_you_tube_links_description">Condivide brani, playlist e artisti come link di YouTube.</string>
     <string name="search_button">Pulsante di ricerca in alto</string>
     <string name="search_button_description">Ripristina il pulsante di ricerca spostato nella barra di navigazione.</string>
+    <string name="crossfade">Dissolvenza incrociata</string>
+    <string name="crossfade_description">Sfuma la fine di un brano nell’inizio di quello successivo.</string>
+    <string name="loop_part">Ripeti una parte di un brano</string>
+    <string name="loop_part_description">Ripete la parte del brano che scegli, dal menu del brano in riproduzione.</string>
     <string name="exit_fullscreen_at_end">Esci dallo schermo intero alla fine di un video</string>
     <string name="exit_fullscreen_at_end_description">Esce dallo schermo intero quando finisce un video musicale, come fa il pulsante di uscita.</string>
     <string name="network_proxy">Proxy</string>

@@ -153,6 +153,17 @@
     <string name="volume_boost_off">Nonaktif</string>
     <string name="search_button">Tombol pencarian di atas</string>
     <string name="search_button_summary">Menampilkannya meskipun pencarian sudah menjadi tab.</string>
+    <string name="crossfade">Crossfade</string>
+    <string name="crossfade_summary">Berapa lama kedua lagu diputar bersamaan. Lagu yang sangat pendek diputar sampai selesai.</string>
+    <string name="crossfade_off">Nonaktif</string>
+    <string name="loop_part">Ulangi bagian lagu</string>
+    <string name="loop_part_summary">Menambahkannya ke menu lagu yang sedang diputar.</string>
+    <string name="loop_part_from">Dari</string>
+    <string name="loop_part_to">Sampai</string>
+    <string name="loop_part_now">Sekarang</string>
+    <string name="loop_part_start">Ulangi</string>
+    <string name="loop_part_stop">Berhenti mengulangi</string>
+    <string name="loop_part_invalid">Pilih akhir setidaknya satu detik setelah awal.</string>
     <string name="exit_fullscreen_at_end">Keluar dari layar penuh saat video selesai</string>
     <string name="network_proxy">Proxy</string>
     <string name="network_proxy_summary">Proxy HTTP tanpa sandi, seperti 192.168.1.10:8080. Kosong berarti tidak ada.</string>

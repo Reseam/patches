@@ -153,6 +153,17 @@
     <string name="volume_boost_off">Désactivé</string>
     <string name="search_button">Bouton de recherche en haut</string>
     <string name="search_button_summary">L’affiche même quand la recherche est un onglet.</string>
+    <string name="crossfade">Fondu enchaîné</string>
+    <string name="crossfade_summary">Durée pendant laquelle les deux titres jouent en même temps. Les titres très courts vont jusqu’à leur fin.</string>
+    <string name="crossfade_off">Désactivé</string>
+    <string name="loop_part">Répéter une partie d’un titre</string>
+    <string name="loop_part_summary">L’ajoute au menu du titre en cours.</string>
+    <string name="loop_part_from">De</string>
+    <string name="loop_part_to">À</string>
+    <string name="loop_part_now">Maintenant</string>
+    <string name="loop_part_start">Répéter</string>
+    <string name="loop_part_stop">Arrêter de répéter</string>
+    <string name="loop_part_invalid">Choisissez une fin au moins une seconde après le début.</string>
     <string name="exit_fullscreen_at_end">Quitter le plein écran à la fin d’une vidéo</string>
     <string name="network_proxy">Proxy</string>
     <string name="network_proxy_summary">Un proxy HTTP sans mot de passe, comme 192.168.1.10:8080. Vide pour aucun.</string>

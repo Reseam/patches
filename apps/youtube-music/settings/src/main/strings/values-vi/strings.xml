@@ -153,6 +153,17 @@
     <string name="volume_boost_off">Tắt</string>
     <string name="search_button">Nút tìm kiếm ở trên cùng</string>
     <string name="search_button_summary">Hiển thị nút này ngay cả khi tìm kiếm là một thẻ.</string>
+    <string name="crossfade">Chuyển bài mượt</string>
+    <string name="crossfade_summary">Thời gian hai bài hát phát cùng lúc. Bài hát rất ngắn sẽ phát đến hết.</string>
+    <string name="crossfade_off">Tắt</string>
+    <string name="loop_part">Lặp lại một đoạn của bài hát</string>
+    <string name="loop_part_summary">Thêm vào trình đơn của bài hát đang phát.</string>
+    <string name="loop_part_from">Từ</string>
+    <string name="loop_part_to">Đến</string>
+    <string name="loop_part_now">Bây giờ</string>
+    <string name="loop_part_start">Lặp lại</string>
+    <string name="loop_part_stop">Dừng lặp lại</string>
+    <string name="loop_part_invalid">Chọn điểm kết thúc sau điểm bắt đầu ít nhất một giây.</string>
     <string name="exit_fullscreen_at_end">Thoát toàn màn hình khi video kết thúc</string>
     <string name="network_proxy">Proxy</string>
     <string name="network_proxy_summary">Proxy HTTP không có mật khẩu, chẳng hạn 192.168.1.10:8080. Để trống nghĩa là không dùng.</string>

@@ -84,6 +84,10 @@
     <string name="share_you_tube_links_description">Надсилає пісні, плейлисти й виконавців посиланнями на YouTube.</string>
     <string name="search_button">Кнопка пошуку вгорі</string>
     <string name="search_button_description">Повертає кнопку пошуку, яка переїхала на панель навігації.</string>
+    <string name="crossfade">Плавний перехід</string>
+    <string name="crossfade_description">Плавно переводить кінець пісні в початок наступної.</string>
+    <string name="loop_part">Повторювати частину пісні</string>
+    <string name="loop_part_description">Повторює вибрану частину пісні. Вмикається в меню пісні, що грає.</string>
     <string name="exit_fullscreen_at_end">Виходити з повноекранного режиму наприкінці відео</string>
     <string name="exit_fullscreen_at_end_description">Виходить із повноекранного режиму, коли музичне відео закінчується, як кнопка виходу.</string>
     <string name="network_proxy">Проксі</string>

@@ -153,6 +153,17 @@
     <string name="volume_boost_off">關閉</string>
     <string name="search_button">頂端的搜尋按鈕</string>
     <string name="search_button_summary">即使搜尋已是分頁，也會顯示該按鈕。</string>
+    <string name="crossfade">交叉淡化</string>
+    <string name="crossfade_summary">兩首歌同時播放的時間。很短的歌曲會播放到結尾。</string>
+    <string name="crossfade_off">關閉</string>
+    <string name="loop_part">循環播放歌曲片段</string>
+    <string name="loop_part_summary">將其加入正在播放的歌曲的選單。</string>
+    <string name="loop_part_from">從</string>
+    <string name="loop_part_to">到</string>
+    <string name="loop_part_now">目前</string>
+    <string name="loop_part_start">循環</string>
+    <string name="loop_part_stop">停止循環</string>
+    <string name="loop_part_invalid">結束時間至少要比開始時間晚一秒。</string>
     <string name="exit_fullscreen_at_end">影片結束時結束全螢幕</string>
     <string name="network_proxy">代理</string>
     <string name="network_proxy_summary">不含密碼的 HTTP Proxy，例如 192.168.1.10:8080。留空表示不使用。</string>

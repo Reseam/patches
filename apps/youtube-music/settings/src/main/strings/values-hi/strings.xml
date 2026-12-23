@@ -153,6 +153,17 @@
     <string name="volume_boost_off">बंद</string>
     <string name="search_button">ऊपर खोज बटन</string>
     <string name="search_button_summary">खोज के टैब होने पर भी इसे दिखाता है।</string>
+    <string name="crossfade">क्रॉसफ़ेड</string>
+    <string name="crossfade_summary">दोनों गाने कितनी देर एक साथ चलें। बहुत छोटे गाने अंत तक चलते हैं।</string>
+    <string name="crossfade_off">बंद</string>
+    <string name="loop_part">गाने का एक हिस्सा दोहराएँ</string>
+    <string name="loop_part_summary">इसे चल रहे गाने के मेन्यू में जोड़ता है।</string>
+    <string name="loop_part_from">से</string>
+    <string name="loop_part_to">तक</string>
+    <string name="loop_part_now">अभी</string>
+    <string name="loop_part_start">दोहराएँ</string>
+    <string name="loop_part_stop">दोहराना बंद करें</string>
+    <string name="loop_part_invalid">अंत को शुरुआत से कम से कम एक सेकंड बाद चुनें।</string>
     <string name="exit_fullscreen_at_end">वीडियो खत्म होने पर फ़ुल स्क्रीन से निकलें</string>
     <string name="network_proxy">प्रॉक्सी</string>
     <string name="network_proxy_summary">बिना पासवर्ड वाला HTTP प्रॉक्सी, जैसे 192.168.1.10:8080। ख़ाली का मतलब कोई नहीं।</string>
