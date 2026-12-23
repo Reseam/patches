@@ -138,8 +138,13 @@
     <string name="disable_haptic_feedback">Tắt phản hồi xúc giác</string>
     <string name="disable_haptic_feedback_summary">Tắt rung khi chạm và vuốt.</string>
     <string name="section_haptic_feedback">Phản hồi xúc giác</string>
+    <string name="volume_boost">Tăng cường âm lượng</string>
+    <string name="volume_boost_summary">Phát nhạc to hơn âm lượng tối đa. Giá trị cao có thể làm méo tiếng.</string>
+    <string name="pitch_follows_speed">Cao độ theo tốc độ</string>
+    <string name="pitch_follows_speed_summary">Bật cùng với tốc độ phát khác 1× để nghe nightcore hoặc bài hát chậm.</string>
     <string name="share_you_tube_links">Chia sẻ liên kết YouTube</string>
     <string name="share_you_tube_links_summary">Album giữ nguyên liên kết YouTube Music.</string>
+    <string name="volume_boost_off">Tắt</string>
     <string name="search_button">Nút tìm kiếm ở trên cùng</string>
     <string name="search_button_summary">Hiển thị nút này ngay cả khi tìm kiếm là một thẻ.</string>
     <string name="exit_fullscreen_at_end">Thoát toàn màn hình khi video kết thúc</string>

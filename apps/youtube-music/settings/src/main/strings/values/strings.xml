@@ -142,8 +142,13 @@
     <string name="disable_haptic_feedback">Disable haptic feedback</string>
     <string name="disable_haptic_feedback_summary">Stops vibrations for taps and swipes.</string>
     <string name="section_haptic_feedback">Haptic feedback</string>
+    <string name="volume_boost">Volume boost</string>
+    <string name="volume_boost_summary">Makes music louder than full volume. High values can distort.</string>
+    <string name="pitch_follows_speed">Pitch follows speed</string>
+    <string name="pitch_follows_speed_summary">Turn this on with a playback speed other than 1× for nightcore or slowed songs.</string>
     <string name="share_you_tube_links">Share YouTube links</string>
     <string name="share_you_tube_links_summary">Albums keep their YouTube Music link.</string>
+    <string name="volume_boost_off">Off</string>
     <string name="search_button">Search button at the top</string>
     <string name="search_button_summary">Shows it even when search is a tab.</string>
     <string name="exit_fullscreen_at_end">Exit fullscreen when a video ends</string>

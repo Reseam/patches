@@ -70,6 +70,10 @@
     <string name="disable_inactivity_pause_description">Mantém a música tocando quando o YouTube Music pausaria para perguntar se você ainda está aí.</string>
     <string name="disable_haptic_feedback">Desativar resposta tátil</string>
     <string name="disable_haptic_feedback_description">Desativa as vibrações ao tocar e deslizar.</string>
+    <string name="volume_boost">Aumento de volume</string>
+    <string name="volume_boost_description">Deixa a música mais alta que o volume máximo do celular.</string>
+    <string name="pitch_follows_speed">Tom acompanha a velocidade</string>
+    <string name="pitch_follows_speed_description">Aumenta ou diminui o tom com a velocidade de reprodução, como no nightcore.</string>
     <string name="share_you_tube_links">Compartilhar links do YouTube</string>
     <string name="share_you_tube_links_description">Compartilha músicas, playlists e artistas como links do YouTube.</string>
     <string name="search_button">Botão de busca no topo</string>

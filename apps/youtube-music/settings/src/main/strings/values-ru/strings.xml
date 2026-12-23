@@ -138,8 +138,13 @@
     <string name="disable_haptic_feedback">Отключить вибрацию</string>
     <string name="disable_haptic_feedback_summary">Отключает вибрацию при нажатиях и свайпах.</string>
     <string name="section_haptic_feedback">Вибрация</string>
+    <string name="volume_boost">Усиление громкости</string>
+    <string name="volume_boost_summary">Делает музыку громче максимума. При высоких значениях возможны искажения.</string>
+    <string name="pitch_follows_speed">Высота звука зависит от скорости</string>
+    <string name="pitch_follows_speed_summary">Включите вместе со скоростью, отличной от 1×, для найткора или замедленных треков.</string>
     <string name="share_you_tube_links">Делиться ссылками YouTube</string>
     <string name="share_you_tube_links_summary">У альбомов остаётся ссылка на YouTube Music.</string>
+    <string name="volume_boost_off">Выкл.</string>
     <string name="search_button">Кнопка поиска вверху</string>
     <string name="search_button_summary">Показывает её, даже если поиск вынесен во вкладку.</string>
     <string name="exit_fullscreen_at_end">Выходить из полноэкранного режима в конце видео</string>

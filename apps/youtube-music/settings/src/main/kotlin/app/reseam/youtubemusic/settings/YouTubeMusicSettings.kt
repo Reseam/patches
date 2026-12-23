@@ -22,6 +22,13 @@ object YouTubeMusicSettings : SettingsGroup(YouTubeMusicStrings) {
     val keepFullVolume by toggle(default = false)
     val pauseOnMute by toggle(default = false)
 
+    val volumeBoost by
+        choice(
+            default = "0",
+            choices = listOf(Choice("0", YouTubeMusicStrings.volumeBoostOff)) + listOf("25", "50", "100", "200").map { Choice(it, Verbatim("+$it%")) },
+        )
+    val pitchFollowsSpeed by toggle(default = false)
+
     val shareYouTubeLinks by toggle(default = false)
 
     val networkProxy by text(default = "")

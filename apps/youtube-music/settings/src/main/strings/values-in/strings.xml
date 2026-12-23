@@ -138,8 +138,13 @@
     <string name="disable_haptic_feedback">Nonaktifkan respons haptik</string>
     <string name="disable_haptic_feedback_summary">Menghentikan getaran saat mengetuk dan menggeser.</string>
     <string name="section_haptic_feedback">Respons haptik</string>
+    <string name="volume_boost">Penguat volume</string>
+    <string name="volume_boost_summary">Membuat musik lebih keras daripada volume penuh. Nilai tinggi dapat membuat suara pecah.</string>
+    <string name="pitch_follows_speed">Nada mengikuti kecepatan</string>
+    <string name="pitch_follows_speed_summary">Aktifkan bersama kecepatan putar selain 1× untuk nightcore atau lagu yang diperlambat.</string>
     <string name="share_you_tube_links">Bagikan link YouTube</string>
     <string name="share_you_tube_links_summary">Album tetap memakai link YouTube Music.</string>
+    <string name="volume_boost_off">Nonaktif</string>
     <string name="search_button">Tombol pencarian di atas</string>
     <string name="search_button_summary">Menampilkannya meskipun pencarian sudah menjadi tab.</string>
     <string name="exit_fullscreen_at_end">Keluar dari layar penuh saat video selesai</string>

@@ -138,8 +138,13 @@
     <string name="disable_haptic_feedback">Wyłącz wibracje</string>
     <string name="disable_haptic_feedback_summary">Wyłącza wibracje przy dotknięciach i przesunięciach.</string>
     <string name="section_haptic_feedback">Wibracje</string>
+    <string name="volume_boost">Wzmocnienie głośności</string>
+    <string name="volume_boost_summary">Odtwarza muzykę głośniej niż na pełnej głośności. Wysokie wartości mogą zniekształcać dźwięk.</string>
+    <string name="pitch_follows_speed">Wysokość dźwięku zgodna z szybkością</string>
+    <string name="pitch_follows_speed_summary">Włącz to razem z szybkością inną niż 1×, aby uzyskać nightcore lub spowolnione utwory.</string>
     <string name="share_you_tube_links">Udostępniaj linki YouTube</string>
     <string name="share_you_tube_links_summary">Albumy zachowują link YouTube Music.</string>
+    <string name="volume_boost_off">Wyłączone</string>
     <string name="search_button">Przycisk wyszukiwania u góry</string>
     <string name="search_button_summary">Pokazuje go nawet wtedy, gdy wyszukiwanie jest kartą.</string>
     <string name="exit_fullscreen_at_end">Wychodź z pełnego ekranu po zakończeniu filmu</string>

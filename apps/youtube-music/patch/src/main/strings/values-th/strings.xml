@@ -70,6 +70,10 @@
     <string name="disable_inactivity_pause_description">เล่นเพลงต่อไปแม้ YouTube Music จะหยุดชั่วคราวเพื่อถามว่าคุณยังอยู่ไหม</string>
     <string name="disable_haptic_feedback">ปิดการสั่นตอบสนอง</string>
     <string name="disable_haptic_feedback_description">ปิดการสั่นเมื่อแตะและปัด</string>
+    <string name="volume_boost">เพิ่มระดับเสียง</string>
+    <string name="volume_boost_description">ทำให้เพลงดังกว่าระดับเสียงสูงสุดของโทรศัพท์</string>
+    <string name="pitch_follows_speed">ระดับเสียงสูงต่ำตามความเร็ว</string>
+    <string name="pitch_follows_speed_description">ปรับเสียงให้สูงขึ้นหรือต่ำลงตามความเร็วในการเล่น เหมือนไนต์คอร์</string>
     <string name="share_you_tube_links">แชร์ลิงก์ YouTube</string>
     <string name="share_you_tube_links_description">แชร์เพลง เพลย์ลิสต์ และศิลปินเป็นลิงก์ YouTube</string>
     <string name="search_button">ปุ่มค้นหาที่ด้านบน</string>

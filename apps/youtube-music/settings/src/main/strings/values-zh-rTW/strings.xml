@@ -138,8 +138,13 @@
     <string name="disable_haptic_feedback">停用觸覺回饋</string>
     <string name="disable_haptic_feedback_summary">輕觸和滑動時不再震動。</string>
     <string name="section_haptic_feedback">觸覺回饋</string>
+    <string name="volume_boost">音量增強</string>
+    <string name="volume_boost_summary">讓音樂比最大音量更大聲。數值過高可能會失真。</string>
+    <string name="pitch_follows_speed">音高隨速度變化</string>
+    <string name="pitch_follows_speed_summary">想聽 Nightcore 或慢速歌曲時，請搭配 1× 以外的播放速度開啟。</string>
     <string name="share_you_tube_links">分享 YouTube 連結</string>
     <string name="share_you_tube_links_summary">專輯保留 YouTube Music 連結。</string>
+    <string name="volume_boost_off">關閉</string>
     <string name="search_button">頂端的搜尋按鈕</string>
     <string name="search_button_summary">即使搜尋已是分頁，也會顯示該按鈕。</string>
     <string name="exit_fullscreen_at_end">影片結束時結束全螢幕</string>

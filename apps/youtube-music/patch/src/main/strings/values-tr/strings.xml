@@ -70,6 +70,10 @@
     <string name="disable_inactivity_pause_description">YouTube Music hâlâ orada olup olmadığınızı sormak için duraklatacağı zaman müziği sürdürür.</string>
     <string name="disable_haptic_feedback">Dokunsal geri bildirimi kapat</string>
     <string name="disable_haptic_feedback_description">Dokunma ve kaydırmalardaki titreşimi kapatır.</string>
+    <string name="volume_boost">Ses güçlendirme</string>
+    <string name="volume_boost_description">Müziği telefonun en yüksek sesinden daha yüksek çalar.</string>
+    <string name="pitch_follows_speed">Perde hızı izlesin</string>
+    <string name="pitch_follows_speed_description">Nightcore\'daki gibi, oynatma hızıyla birlikte perdeyi yükseltir veya düşürür.</string>
     <string name="share_you_tube_links">YouTube bağlantıları paylaş</string>
     <string name="share_you_tube_links_description">Şarkıları, oynatma listelerini ve sanatçıları YouTube bağlantısı olarak paylaşır.</string>
     <string name="search_button">Üstte arama düğmesi</string>

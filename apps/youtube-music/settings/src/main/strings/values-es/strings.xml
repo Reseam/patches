@@ -138,8 +138,13 @@
     <string name="disable_haptic_feedback">Desactivar vibración</string>
     <string name="disable_haptic_feedback_summary">Quita las vibraciones al tocar y deslizar.</string>
     <string name="section_haptic_feedback">Vibración</string>
+    <string name="volume_boost">Aumento de volumen</string>
+    <string name="volume_boost_summary">Hace que la música suene más fuerte que el volumen máximo. Los valores altos pueden distorsionar.</string>
+    <string name="pitch_follows_speed">El tono sigue a la velocidad</string>
+    <string name="pitch_follows_speed_summary">Actívalo con una velocidad distinta de 1× para nightcore o canciones ralentizadas.</string>
     <string name="share_you_tube_links">Compartir enlaces de YouTube</string>
     <string name="share_you_tube_links_summary">Los álbumes conservan su enlace de YouTube Music.</string>
+    <string name="volume_boost_off">Desactivado</string>
     <string name="search_button">Botón de búsqueda arriba</string>
     <string name="search_button_summary">Lo muestra aunque la búsqueda sea una pestaña.</string>
     <string name="exit_fullscreen_at_end">Salir de pantalla completa cuando termina un vídeo</string>

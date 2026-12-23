@@ -70,6 +70,10 @@
     <string name="disable_inactivity_pause_description">YouTube Music が視聴中かどうかを確認するために一時停止する場面でも、音楽を再生し続けます。</string>
     <string name="disable_haptic_feedback">触覚フィードバックを無効にする</string>
     <string name="disable_haptic_feedback_description">タップやスワイプのときの振動を止めます。</string>
+    <string name="volume_boost">音量ブースト</string>
+    <string name="volume_boost_description">スマートフォンの最大音量より大きな音で音楽を再生します。</string>
+    <string name="pitch_follows_speed">音の高さを速度に合わせる</string>
+    <string name="pitch_follows_speed_description">ナイトコアのように、再生速度に合わせて音の高さを変えます。</string>
     <string name="share_you_tube_links">YouTube のリンクを共有</string>
     <string name="share_you_tube_links_description">曲、プレイリスト、アーティストを YouTube のリンクで共有します。</string>
     <string name="search_button">上部の検索ボタン</string>

@@ -70,6 +70,10 @@
     <string name="disable_inactivity_pause_description">Музика грає далі, коли YouTube Music поставив би паузу, щоб запитати, чи ви ще тут.</string>
     <string name="disable_haptic_feedback">Вимкнути тактильний відгук</string>
     <string name="disable_haptic_feedback_description">Вимикає вібрацію під час дотиків і свайпів.</string>
+    <string name="volume_boost">Підсилення гучності</string>
+    <string name="volume_boost_description">Робить музику гучнішою за максимальну гучність телефона.</string>
+    <string name="pitch_follows_speed">Висота звуку залежить від швидкості</string>
+    <string name="pitch_follows_speed_description">Підвищує або знижує тон разом зі швидкістю відтворення, як у найткорі.</string>
     <string name="share_you_tube_links">Ділитися посиланнями YouTube</string>
     <string name="share_you_tube_links_description">Надсилає пісні, плейлисти й виконавців посиланнями на YouTube.</string>
     <string name="search_button">Кнопка пошуку вгорі</string>

@@ -138,8 +138,13 @@
     <string name="disable_haptic_feedback">Désactiver le retour haptique</string>
     <string name="disable_haptic_feedback_summary">Supprime les vibrations quand vous touchez ou balayez l’écran.</string>
     <string name="section_haptic_feedback">Retour haptique</string>
+    <string name="volume_boost">Amplification du volume</string>
+    <string name="volume_boost_summary">Rend la musique plus forte que le volume maximal. Les valeurs élevées peuvent créer de la distorsion.</string>
+    <string name="pitch_follows_speed">La hauteur suit la vitesse</string>
+    <string name="pitch_follows_speed_summary">À activer avec une vitesse autre que 1× pour du nightcore ou des titres ralentis.</string>
     <string name="share_you_tube_links">Partager des liens YouTube</string>
     <string name="share_you_tube_links_summary">Les albums gardent leur lien YouTube Music.</string>
+    <string name="volume_boost_off">Désactivé</string>
     <string name="search_button">Bouton de recherche en haut</string>
     <string name="search_button_summary">L’affiche même quand la recherche est un onglet.</string>
     <string name="exit_fullscreen_at_end">Quitter le plein écran à la fin d’une vidéo</string>

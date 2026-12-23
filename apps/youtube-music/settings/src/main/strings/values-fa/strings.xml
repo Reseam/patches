@@ -138,8 +138,13 @@
     <string name="disable_haptic_feedback">غیرفعال کردن بازخورد لمسی</string>
     <string name="disable_haptic_feedback_summary">لرزش هنگام ضربه و کشیدن را متوقف می‌کند.</string>
     <string name="section_haptic_feedback">بازخورد لمسی</string>
+    <string name="volume_boost">تقویت صدا</string>
+    <string name="volume_boost_summary">موسیقی را بلندتر از صدای کامل پخش می‌کند. مقدارهای زیاد ممکن است صدا را خراب کنند.</string>
+    <string name="pitch_follows_speed">زیر و بمی صدا تابع سرعت</string>
+    <string name="pitch_follows_speed_summary">برای نایت‌کور یا آهنگ‌های کندشده، آن را همراه با سرعتی غیر از 1× روشن کنید.</string>
     <string name="share_you_tube_links">هم‌رسانی پیوندهای YouTube</string>
     <string name="share_you_tube_links_summary">آلبوم‌ها پیوند YouTube Music خود را حفظ می‌کنند.</string>
+    <string name="volume_boost_off">خاموش</string>
     <string name="search_button">دکمهٔ جستجو در بالا</string>
     <string name="search_button_summary">حتی وقتی جستجو یک زبانه است آن را نشان می‌دهد.</string>
     <string name="exit_fullscreen_at_end">خروج از تمام‌صفحه پس از پایان ویدیو</string>

@@ -70,6 +70,10 @@
     <string name="disable_inactivity_pause_description">يُبقي الموسيقى قيد التشغيل عندما يوقفها YouTube Music مؤقتًا ليسأل إن كنت لا تزال هنا.</string>
     <string name="disable_haptic_feedback">تعطيل الاهتزاز عند اللمس</string>
     <string name="disable_haptic_feedback_description">يوقف الاهتزاز عند النقر والتمرير.</string>
+    <string name="volume_boost">تعزيز الصوت</string>
+    <string name="volume_boost_description">يجعل الموسيقى أعلى من أقصى مستوى صوت في الهاتف.</string>
+    <string name="pitch_follows_speed">طبقة الصوت تتبع السرعة</string>
+    <string name="pitch_follows_speed_description">يرفع طبقة الصوت أو يخفضها مع سرعة التشغيل، كما في نايتكور.</string>
     <string name="share_you_tube_links">مشاركة روابط YouTube</string>
     <string name="share_you_tube_links_description">يشارك الأغاني وقوائم التشغيل والفنانين كروابط YouTube.</string>
     <string name="search_button">زر البحث في الأعلى</string>

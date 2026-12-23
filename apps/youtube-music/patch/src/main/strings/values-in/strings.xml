@@ -70,6 +70,10 @@
     <string name="disable_inactivity_pause_description">Tetap memutar musik saat YouTube Music akan menjeda untuk menanyakan apakah Anda masih di sana.</string>
     <string name="disable_haptic_feedback">Nonaktifkan respons haptik</string>
     <string name="disable_haptic_feedback_description">Menghentikan getaran saat mengetuk dan menggeser.</string>
+    <string name="volume_boost">Penguat volume</string>
+    <string name="volume_boost_description">Membuat musik lebih keras daripada volume tertinggi ponsel.</string>
+    <string name="pitch_follows_speed">Nada mengikuti kecepatan</string>
+    <string name="pitch_follows_speed_description">Menaikkan atau menurunkan nada mengikuti kecepatan putar, seperti pada nightcore.</string>
     <string name="share_you_tube_links">Bagikan link YouTube</string>
     <string name="share_you_tube_links_description">Membagikan lagu, playlist, dan artis sebagai link YouTube.</string>
     <string name="search_button">Tombol pencarian di atas</string>

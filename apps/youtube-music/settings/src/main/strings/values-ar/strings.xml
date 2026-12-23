@@ -138,8 +138,13 @@
     <string name="disable_haptic_feedback">تعطيل الاهتزاز عند اللمس</string>
     <string name="disable_haptic_feedback_summary">يوقف الاهتزاز عند النقر والتمرير.</string>
     <string name="section_haptic_feedback">الاهتزاز عند اللمس</string>
+    <string name="volume_boost">تعزيز الصوت</string>
+    <string name="volume_boost_summary">يجعل الموسيقى أعلى من أقصى مستوى للصوت. قد تشوّه القيم العالية الصوت.</string>
+    <string name="pitch_follows_speed">طبقة الصوت تتبع السرعة</string>
+    <string name="pitch_follows_speed_summary">فعّله مع سرعة تشغيل غير 1× للحصول على نايتكور أو أغانٍ مبطّأة.</string>
     <string name="share_you_tube_links">مشاركة روابط YouTube</string>
     <string name="share_you_tube_links_summary">تحتفظ الألبومات برابط YouTube Music.</string>
+    <string name="volume_boost_off">إيقاف</string>
     <string name="search_button">زر البحث في الأعلى</string>
     <string name="search_button_summary">يعرضه حتى عندما يكون البحث علامة تبويب.</string>
     <string name="exit_fullscreen_at_end">الخروج من ملء الشاشة عند انتهاء الفيديو</string>

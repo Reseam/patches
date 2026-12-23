@@ -138,8 +138,13 @@
     <string name="disable_haptic_feedback">ปิดการสั่นตอบสนอง</string>
     <string name="disable_haptic_feedback_summary">ปิดการสั่นเมื่อแตะและปัด</string>
     <string name="section_haptic_feedback">การสั่นตอบสนอง</string>
+    <string name="volume_boost">เพิ่มระดับเสียง</string>
+    <string name="volume_boost_summary">ทำให้เพลงดังกว่าระดับเสียงสูงสุด ค่าที่สูงอาจทำให้เสียงแตก</string>
+    <string name="pitch_follows_speed">ระดับเสียงสูงต่ำตามความเร็ว</string>
+    <string name="pitch_follows_speed_summary">เปิดใช้พร้อมความเร็วอื่นที่ไม่ใช่ 1× เพื่อฟังไนต์คอร์หรือเพลงแบบช้า</string>
     <string name="share_you_tube_links">แชร์ลิงก์ YouTube</string>
     <string name="share_you_tube_links_summary">อัลบั้มจะยังใช้ลิงก์ YouTube Music</string>
+    <string name="volume_boost_off">ปิด</string>
     <string name="search_button">ปุ่มค้นหาที่ด้านบน</string>
     <string name="search_button_summary">แสดงปุ่มนี้แม้การค้นหาจะเป็นแท็บแล้ว</string>
     <string name="exit_fullscreen_at_end">ออกจากโหมดเต็มหน้าจอเมื่อวิดีโอจบ</string>

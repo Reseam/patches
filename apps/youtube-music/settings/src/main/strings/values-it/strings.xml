@@ -138,8 +138,13 @@
     <string name="disable_haptic_feedback">Disattiva il feedback aptico</string>
     <string name="disable_haptic_feedback_summary">Elimina le vibrazioni quando tocchi e scorri.</string>
     <string name="section_haptic_feedback">Feedback aptico</string>
+    <string name="volume_boost">Amplificazione del volume</string>
+    <string name="volume_boost_summary">Rende la musica più forte del volume massimo. Valori alti possono distorcere.</string>
+    <string name="pitch_follows_speed">La tonalità segue la velocità</string>
+    <string name="pitch_follows_speed_summary">Attivalo con una velocità diversa da 1× per il nightcore o i brani rallentati.</string>
     <string name="share_you_tube_links">Condividi link di YouTube</string>
     <string name="share_you_tube_links_summary">Gli album mantengono il loro link di YouTube Music.</string>
+    <string name="volume_boost_off">Disattivato</string>
     <string name="search_button">Pulsante di ricerca in alto</string>
     <string name="search_button_summary">Lo mostra anche quando la ricerca è una scheda.</string>
     <string name="exit_fullscreen_at_end">Esci dallo schermo intero alla fine di un video</string>

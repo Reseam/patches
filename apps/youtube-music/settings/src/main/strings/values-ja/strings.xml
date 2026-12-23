@@ -138,8 +138,13 @@
     <string name="disable_haptic_feedback">触覚フィードバックを無効にする</string>
     <string name="disable_haptic_feedback_summary">タップやスワイプのときの振動を止めます。</string>
     <string name="section_haptic_feedback">触覚フィードバック</string>
+    <string name="volume_boost">音量ブースト</string>
+    <string name="volume_boost_summary">最大音量より大きな音で再生します。値が大きいと音が割れることがあります。</string>
+    <string name="pitch_follows_speed">音の高さを速度に合わせる</string>
+    <string name="pitch_follows_speed_summary">ナイトコアやスロー再生には、1× 以外の再生速度と一緒にオンにしてください。</string>
     <string name="share_you_tube_links">YouTube のリンクを共有</string>
     <string name="share_you_tube_links_summary">アルバムは YouTube Music のリンクのままです。</string>
+    <string name="volume_boost_off">オフ</string>
     <string name="search_button">上部の検索ボタン</string>
     <string name="search_button_summary">検索がタブになっていても表示します。</string>
     <string name="exit_fullscreen_at_end">動画の終了時に全画面を終了</string>

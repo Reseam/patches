@@ -70,6 +70,10 @@
     <string name="disable_inactivity_pause_description">وقتی YouTube Music می‌خواهد برای پرسیدن اینکه هنوز هستید مکث کند، موسیقی را ادامه می‌دهد.</string>
     <string name="disable_haptic_feedback">غیرفعال کردن بازخورد لمسی</string>
     <string name="disable_haptic_feedback_description">لرزش هنگام ضربه و کشیدن را متوقف می‌کند.</string>
+    <string name="volume_boost">تقویت صدا</string>
+    <string name="volume_boost_description">موسیقی را بلندتر از بیشترین صدای تلفن پخش می‌کند.</string>
+    <string name="pitch_follows_speed">زیر و بمی صدا تابع سرعت</string>
+    <string name="pitch_follows_speed_description">مانند نایت‌کور، زیر و بمی صدا را همراه با سرعت پخش بالا یا پایین می‌برد.</string>
     <string name="share_you_tube_links">هم‌رسانی پیوندهای YouTube</string>
     <string name="share_you_tube_links_description">آهنگ‌ها، فهرست‌های پخش و هنرمندان را به‌صورت پیوند YouTube هم‌رسانی می‌کند.</string>
     <string name="search_button">دکمهٔ جستجو در بالا</string>

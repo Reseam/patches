@@ -138,8 +138,13 @@
     <string name="disable_haptic_feedback">Вимкнути тактильний відгук</string>
     <string name="disable_haptic_feedback_summary">Вимикає вібрацію під час дотиків і свайпів.</string>
     <string name="section_haptic_feedback">Тактильний відгук</string>
+    <string name="volume_boost">Підсилення гучності</string>
+    <string name="volume_boost_summary">Робить музику гучнішою за максимум. Високі значення можуть спотворювати звук.</string>
+    <string name="pitch_follows_speed">Висота звуку залежить від швидкості</string>
+    <string name="pitch_follows_speed_summary">Увімкніть разом зі швидкістю, відмінною від 1×, для найткору або сповільнених пісень.</string>
     <string name="share_you_tube_links">Ділитися посиланнями YouTube</string>
     <string name="share_you_tube_links_summary">Альбоми зберігають посилання на YouTube Music.</string>
+    <string name="volume_boost_off">Вимкнено</string>
     <string name="search_button">Кнопка пошуку вгорі</string>
     <string name="search_button_summary">Показує її, навіть якщо пошук є вкладкою.</string>
     <string name="exit_fullscreen_at_end">Виходити з повноекранного режиму наприкінці відео</string>

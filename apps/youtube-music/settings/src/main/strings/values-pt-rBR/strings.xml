@@ -138,8 +138,13 @@
     <string name="disable_haptic_feedback">Desativar resposta tátil</string>
     <string name="disable_haptic_feedback_summary">Desativa as vibrações ao tocar e deslizar.</string>
     <string name="section_haptic_feedback">Resposta tátil</string>
+    <string name="volume_boost">Aumento de volume</string>
+    <string name="volume_boost_summary">Deixa a música mais alta que o volume máximo. Valores altos podem distorcer.</string>
+    <string name="pitch_follows_speed">Tom acompanha a velocidade</string>
+    <string name="pitch_follows_speed_summary">Ative com uma velocidade diferente de 1× para nightcore ou músicas desaceleradas.</string>
     <string name="share_you_tube_links">Compartilhar links do YouTube</string>
     <string name="share_you_tube_links_summary">Os álbuns mantêm o link do YouTube Music.</string>
+    <string name="volume_boost_off">Desativada</string>
     <string name="search_button">Botão de busca no topo</string>
     <string name="search_button_summary">Mostra o botão mesmo quando a busca é uma aba.</string>
     <string name="exit_fullscreen_at_end">Sair da tela cheia quando um vídeo termina</string>

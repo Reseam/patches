@@ -70,6 +70,10 @@
     <string name="disable_inactivity_pause_description">当 YouTube Music 要暂停并询问你是否还在时，继续播放音乐。</string>
     <string name="disable_haptic_feedback">停用触感反馈</string>
     <string name="disable_haptic_feedback_description">点按和滑动时不再振动。</string>
+    <string name="volume_boost">音量增强</string>
+    <string name="volume_boost_description">让音乐比手机的最大音量更响。</string>
+    <string name="pitch_follows_speed">音调随速度变化</string>
+    <string name="pitch_follows_speed_description">像 Nightcore 那样，让音调随播放速度升高或降低。</string>
     <string name="share_you_tube_links">分享 YouTube 链接</string>
     <string name="share_you_tube_links_description">以 YouTube 链接的形式分享歌曲、播放列表和音乐人。</string>
     <string name="search_button">顶部的搜索按钮</string>

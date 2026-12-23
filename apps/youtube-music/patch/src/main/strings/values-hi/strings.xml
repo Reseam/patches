@@ -70,6 +70,10 @@
     <string name="disable_inactivity_pause_description">जब YouTube Music यह पूछने के लिए रुकता कि आप अभी भी सुन रहे हैं, तब भी संगीत चलाता रहता है।</string>
     <string name="disable_haptic_feedback">वाइब्रेशन बंद करें</string>
     <string name="disable_haptic_feedback_description">टैप और स्वाइप पर वाइब्रेशन बंद करता है।</string>
+    <string name="volume_boost">वॉल्यूम बूस्ट</string>
+    <string name="volume_boost_description">संगीत को फ़ोन के सबसे ज़्यादा वॉल्यूम से भी तेज़ करता है।</string>
+    <string name="pitch_follows_speed">पिच स्पीड के साथ बदले</string>
+    <string name="pitch_follows_speed_description">नाइटकोर की तरह, चलाने की स्पीड के साथ पिच को ऊपर या नीचे करता है।</string>
     <string name="share_you_tube_links">YouTube लिंक शेयर करें</string>
     <string name="share_you_tube_links_description">गाने, प्लेलिस्ट और कलाकारों को YouTube लिंक के रूप में शेयर करता है।</string>
     <string name="search_button">ऊपर खोज बटन</string>

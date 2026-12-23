@@ -70,6 +70,10 @@
     <string name="disable_inactivity_pause_description">جب YouTube Music یہ پوچھنے کے لیے موسیقی روکتا کہ آپ ابھی موجود ہیں، تب بھی اسے چلتا رکھتا ہے۔</string>
     <string name="disable_haptic_feedback">ہیپٹک فیڈبیک غیر فعال کریں</string>
     <string name="disable_haptic_feedback_description">ٹیپ اور سوائپ پر وائبریشن بند کرتا ہے۔</string>
+    <string name="volume_boost">آواز میں اضافہ</string>
+    <string name="volume_boost_description">موسیقی کو فون کی سب سے اونچی آواز سے بھی اونچا کرتا ہے۔</string>
+    <string name="pitch_follows_speed">سُر رفتار کے مطابق</string>
+    <string name="pitch_follows_speed_description">نائٹ کور کی طرح پلے بیک کی رفتار کے ساتھ سُر اونچا یا نیچا کرتا ہے۔</string>
     <string name="share_you_tube_links">YouTube لنکس شیئر کریں</string>
     <string name="share_you_tube_links_description">گانے، پلے لسٹس اور فنکار YouTube لنکس کے طور پر شیئر کرتا ہے۔</string>
     <string name="search_button">اوپر تلاش کا بٹن</string>

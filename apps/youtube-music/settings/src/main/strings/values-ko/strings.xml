@@ -138,8 +138,13 @@
     <string name="disable_haptic_feedback">햅틱 반응 사용 중지</string>
     <string name="disable_haptic_feedback_summary">탭하거나 스와이프할 때 진동하지 않게 합니다.</string>
     <string name="section_haptic_feedback">햅틱 반응</string>
+    <string name="volume_boost">볼륨 증폭</string>
+    <string name="volume_boost_summary">최대 볼륨보다 더 크게 재생합니다. 값이 높으면 소리가 왜곡될 수 있습니다.</string>
+    <string name="pitch_follows_speed">속도에 맞춰 음높이 변경</string>
+    <string name="pitch_follows_speed_summary">나이트코어나 느린 노래를 들으려면 1×가 아닌 재생 속도와 함께 켜세요.</string>
     <string name="share_you_tube_links">YouTube 링크 공유</string>
     <string name="share_you_tube_links_summary">앨범은 YouTube Music 링크를 유지합니다.</string>
+    <string name="volume_boost_off">사용 안 함</string>
     <string name="search_button">상단 검색 버튼</string>
     <string name="search_button_summary">검색이 탭으로 있어도 표시합니다.</string>
     <string name="exit_fullscreen_at_end">동영상이 끝나면 전체 화면 종료</string>

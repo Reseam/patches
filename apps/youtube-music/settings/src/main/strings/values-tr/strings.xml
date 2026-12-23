@@ -138,8 +138,13 @@
     <string name="disable_haptic_feedback">Dokunsal geri bildirimi kapat</string>
     <string name="disable_haptic_feedback_summary">Dokunma ve kaydırmalardaki titreşimi kapatır.</string>
     <string name="section_haptic_feedback">Dokunsal geri bildirim</string>
+    <string name="volume_boost">Ses güçlendirme</string>
+    <string name="volume_boost_summary">Müziği tam sesten daha yüksek çalar. Yüksek değerler sesi bozabilir.</string>
+    <string name="pitch_follows_speed">Perde hızı izlesin</string>
+    <string name="pitch_follows_speed_summary">Nightcore veya yavaşlatılmış şarkılar için 1× dışında bir hızla birlikte açın.</string>
     <string name="share_you_tube_links">YouTube bağlantıları paylaş</string>
     <string name="share_you_tube_links_summary">Albümler YouTube Music bağlantısını korur.</string>
+    <string name="volume_boost_off">Kapalı</string>
     <string name="search_button">Üstte arama düğmesi</string>
     <string name="search_button_summary">Arama bir sekme olsa bile düğmeyi gösterir.</string>
     <string name="exit_fullscreen_at_end">Video bitince tam ekrandan çık</string>

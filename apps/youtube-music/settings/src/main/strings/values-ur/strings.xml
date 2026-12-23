@@ -138,8 +138,13 @@
     <string name="disable_haptic_feedback">ہیپٹک فیڈبیک غیر فعال کریں</string>
     <string name="disable_haptic_feedback_summary">ٹیپ اور سوائپ پر وائبریشن بند کرتا ہے۔</string>
     <string name="section_haptic_feedback">ہیپٹک فیڈ بیک</string>
+    <string name="volume_boost">آواز میں اضافہ</string>
+    <string name="volume_boost_summary">موسیقی کو پوری آواز سے بھی اونچا کرتا ہے۔ زیادہ قدریں آواز بگاڑ سکتی ہیں۔</string>
+    <string name="pitch_follows_speed">سُر رفتار کے مطابق</string>
+    <string name="pitch_follows_speed_summary">نائٹ کور یا سست گانوں کے لیے اسے 1× کے علاوہ کسی رفتار کے ساتھ آن کریں۔</string>
     <string name="share_you_tube_links">YouTube لنکس شیئر کریں</string>
     <string name="share_you_tube_links_summary">البمز اپنا YouTube Music لنک برقرار رکھتے ہیں۔</string>
+    <string name="volume_boost_off">آف</string>
     <string name="search_button">اوپر تلاش کا بٹن</string>
     <string name="search_button_summary">اسے تب بھی دکھاتا ہے جب تلاش ایک ٹیب ہو۔</string>
     <string name="exit_fullscreen_at_end">ویڈیو ختم ہونے پر فل اسکرین سے نکلیں</string>

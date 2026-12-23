@@ -138,8 +138,13 @@
     <string name="disable_haptic_feedback">वाइब्रेशन बंद करें</string>
     <string name="disable_haptic_feedback_summary">टैप और स्वाइप पर वाइब्रेशन बंद करता है।</string>
     <string name="section_haptic_feedback">वाइब्रेशन</string>
+    <string name="volume_boost">वॉल्यूम बूस्ट</string>
+    <string name="volume_boost_summary">संगीत को पूरे वॉल्यूम से भी तेज़ करता है। ज़्यादा वैल्यू पर आवाज़ बिगड़ सकती है।</string>
+    <string name="pitch_follows_speed">पिच स्पीड के साथ बदले</string>
+    <string name="pitch_follows_speed_summary">नाइटकोर या धीमे गानों के लिए इसे 1× के अलावा किसी और स्पीड के साथ चालू करें।</string>
     <string name="share_you_tube_links">YouTube लिंक शेयर करें</string>
     <string name="share_you_tube_links_summary">एल्बम अपना YouTube Music लिंक बनाए रखते हैं।</string>
+    <string name="volume_boost_off">बंद</string>
     <string name="search_button">ऊपर खोज बटन</string>
     <string name="search_button_summary">खोज के टैब होने पर भी इसे दिखाता है।</string>
     <string name="exit_fullscreen_at_end">वीडियो खत्म होने पर फ़ुल स्क्रीन से निकलें</string>

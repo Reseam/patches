@@ -70,6 +70,10 @@
     <string name="disable_inactivity_pause_description">Tiếp tục phát nhạc khi YouTube Music định tạm dừng để hỏi bạn còn ở đó không.</string>
     <string name="disable_haptic_feedback">Tắt phản hồi xúc giác</string>
     <string name="disable_haptic_feedback_description">Tắt rung khi chạm và vuốt.</string>
+    <string name="volume_boost">Tăng cường âm lượng</string>
+    <string name="volume_boost_description">Phát nhạc to hơn mức âm lượng cao nhất của điện thoại.</string>
+    <string name="pitch_follows_speed">Cao độ theo tốc độ</string>
+    <string name="pitch_follows_speed_description">Tăng hoặc giảm cao độ theo tốc độ phát, như trong nightcore.</string>
     <string name="share_you_tube_links">Chia sẻ liên kết YouTube</string>
     <string name="share_you_tube_links_description">Chia sẻ bài hát, danh sách phát và nghệ sĩ dưới dạng liên kết YouTube.</string>
     <string name="search_button">Nút tìm kiếm ở trên cùng</string>
