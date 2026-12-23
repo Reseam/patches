@@ -150,6 +150,8 @@
     <string name="use_android_share_menu_description">Shares through your phone\'s share menu instead of YouTube\'s.</string>
     <string name="pause_on_audio_interrupt">Pause on audio interrupt</string>
     <string name="pause_on_audio_interrupt_description">Pauses instead of lowering the volume when another app plays sound.</string>
+    <string name="keep_playing_on_audio_interrupt">Keep playing when other apps play sound</string>
+    <string name="keep_playing_on_audio_interrupt_description">Keeps the video playing when another app plays sound, except calls.</string>
     <string name="sanitize_sharing_links">Clean share links</string>
     <string name="sanitize_sharing_links_description">Removes tracking from the links you share.</string>
     <string name="spoof_device_dimensions">Spoof device dimensions</string>

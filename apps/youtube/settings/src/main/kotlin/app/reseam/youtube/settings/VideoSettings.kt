@@ -43,6 +43,7 @@ object VideoSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val rydFeedLikes by toggle(default = false)
     val rydToastOnConnectionError by toggle(default = true)
     val pauseOnAudioInterrupt by toggle(default = false)
+    val keepPlayingOnAudioInterrupt by toggle(default = false)
     val disableStableVolume by toggle(default = false)
     val playLoudVideosAtFullVolume by toggle(default = false)
     val removeViewerDiscretionDialog by toggle(default = false)

@@ -149,6 +149,8 @@
     <string name="spoof_device_dimensions_summary">Reports the smallest and largest screens, so YouTube offers every quality.</string>
     <string name="pause_on_audio_interrupt">Pause on audio interrupt</string>
     <string name="pause_on_audio_interrupt_summary">Pauses instead of lowering the volume when another app plays sound.</string>
+    <string name="keep_playing_on_audio_interrupt">Keep playing when other apps play sound</string>
+    <string name="keep_playing_on_audio_interrupt_summary">Calls still pause the video. This wins over Pause on audio interrupt.</string>
     <string name="open_links_externally">Open links in browser</string>
     <string name="use_android_share_menu">Use Android share menu</string>
     <string name="use_android_share_menu_summary">The share button opens your phone\'s share menu instead of YouTube\'s.</string>
