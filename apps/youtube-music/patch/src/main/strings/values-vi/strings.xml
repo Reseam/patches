@@ -84,6 +84,8 @@
     <string name="share_you_tube_links_description">Chia sẻ bài hát, danh sách phát và nghệ sĩ dưới dạng liên kết YouTube.</string>
     <string name="search_button">Nút tìm kiếm ở trên cùng</string>
     <string name="search_button_description">Khôi phục nút tìm kiếm đã chuyển xuống thanh điều hướng.</string>
+    <string name="show_dislikes">Hiển thị lượt không thích</string>
+    <string name="show_dislikes_description">Hiển thị số người không thích một bài hát, theo Return YouTube Dislike.</string>
     <string name="crossfade">Chuyển bài mượt</string>
     <string name="crossfade_description">Hòa phần cuối của một bài hát vào phần đầu của bài tiếp theo.</string>
     <string name="loop_part">Lặp lại một đoạn của bài hát</string>

@@ -153,6 +153,11 @@
     <string name="volume_boost_off">Tắt</string>
     <string name="search_button">Nút tìm kiếm ở trên cùng</string>
     <string name="search_button_summary">Hiển thị nút này ngay cả khi tìm kiếm là một thẻ.</string>
+    <string name="show_dislikes">Hiển thị lượt không thích</string>
+    <string name="show_dislikes_summary">Ước tính của Return YouTube Dislike, dịch vụ này sẽ biết bạn phát bài hát nào.</string>
+    <string name="show_dislikes_off">Tắt</string>
+    <string name="show_dislikes_number">Số lượng</string>
+    <string name="show_dislikes_percentage">Phần trăm</string>
     <string name="crossfade">Chuyển bài mượt</string>
     <string name="crossfade_summary">Thời gian hai bài hát phát cùng lúc. Bài hát rất ngắn sẽ phát đến hết.</string>
     <string name="crossfade_off">Tắt</string>

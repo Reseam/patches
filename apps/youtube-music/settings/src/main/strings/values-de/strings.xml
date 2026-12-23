@@ -153,6 +153,11 @@
     <string name="volume_boost_off">Aus</string>
     <string name="search_button">Suchschaltfläche oben</string>
     <string name="search_button_summary">Zeigt sie auch, wenn die Suche ein Tab ist.</string>
+    <string name="show_dislikes">„Mag ich nicht“-Zahl anzeigen</string>
+    <string name="show_dislikes_summary">Eine Schätzung von Return YouTube Dislike, das erfährt, welche Songs du abspielst.</string>
+    <string name="show_dislikes_off">Aus</string>
+    <string name="show_dislikes_number">Anzahl</string>
+    <string name="show_dislikes_percentage">Prozent</string>
     <string name="crossfade">Überblenden</string>
     <string name="crossfade_summary">Wie lange beide Songs gleichzeitig laufen. Sehr kurze Songs werden bis zum Ende gespielt.</string>
     <string name="crossfade_off">Aus</string>

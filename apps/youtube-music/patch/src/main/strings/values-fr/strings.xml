@@ -84,6 +84,8 @@
     <string name="share_you_tube_links_description">Partage les titres, les playlists et les artistes sous forme de liens YouTube.</string>
     <string name="search_button">Bouton de recherche en haut</string>
     <string name="search_button_description">Rétablit le bouton de recherche déplacé dans la barre de navigation.</string>
+    <string name="show_dislikes">Afficher les « Je n’aime pas »</string>
+    <string name="show_dislikes_description">Affiche combien de personnes n’ont pas aimé un titre, d’après Return YouTube Dislike.</string>
     <string name="crossfade">Fondu enchaîné</string>
     <string name="crossfade_description">Enchaîne en fondu la fin d’un titre et le début du suivant.</string>
     <string name="loop_part">Répéter une partie d’un titre</string>

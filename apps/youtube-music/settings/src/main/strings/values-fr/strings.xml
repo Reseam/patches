@@ -153,6 +153,11 @@
     <string name="volume_boost_off">Désactivé</string>
     <string name="search_button">Bouton de recherche en haut</string>
     <string name="search_button_summary">L’affiche même quand la recherche est un onglet.</string>
+    <string name="show_dislikes">Afficher les « Je n’aime pas »</string>
+    <string name="show_dislikes_summary">Une estimation de Return YouTube Dislike, qui sait quels titres vous écoutez.</string>
+    <string name="show_dislikes_off">Désactivé</string>
+    <string name="show_dislikes_number">Nombre</string>
+    <string name="show_dislikes_percentage">Pourcentage</string>
     <string name="crossfade">Fondu enchaîné</string>
     <string name="crossfade_summary">Durée pendant laquelle les deux titres jouent en même temps. Les titres très courts vont jusqu’à leur fin.</string>
     <string name="crossfade_off">Désactivé</string>

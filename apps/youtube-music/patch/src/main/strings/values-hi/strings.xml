@@ -84,6 +84,8 @@
     <string name="share_you_tube_links_description">गाने, प्लेलिस्ट और कलाकारों को YouTube लिंक के रूप में शेयर करता है।</string>
     <string name="search_button">ऊपर खोज बटन</string>
     <string name="search_button_description">नेविगेशन बार में चला गया खोज बटन वापस लाता है।</string>
+    <string name="show_dislikes">नापसंद की संख्या दिखाएँ</string>
+    <string name="show_dislikes_description">Return YouTube Dislike से दिखाता है कि कितने लोगों ने गाना नापसंद किया।</string>
     <string name="crossfade">क्रॉसफ़ेड</string>
     <string name="crossfade_description">एक गाने के अंत को अगले गाने की शुरुआत में धीरे-धीरे मिलाता है।</string>
     <string name="loop_part">गाने का एक हिस्सा दोहराएँ</string>

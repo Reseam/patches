@@ -84,6 +84,8 @@
     <string name="share_you_tube_links_description">Отправляет треки, плейлисты и исполнителей ссылками на YouTube.</string>
     <string name="search_button">Кнопка поиска вверху</string>
     <string name="search_button_description">Возвращает кнопку поиска, которая переехала на панель навигации.</string>
+    <string name="show_dislikes">Показывать отметки «Не нравится»</string>
+    <string name="show_dislikes_description">Показывает, скольким людям не понравился трек, по данным Return YouTube Dislike.</string>
     <string name="crossfade">Плавный переход</string>
     <string name="crossfade_description">Плавно переводит конец трека в начало следующего.</string>
     <string name="loop_part">Повторять часть трека</string>

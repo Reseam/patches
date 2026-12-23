@@ -153,6 +153,11 @@
     <string name="volume_boost_off">Kapalı</string>
     <string name="search_button">Üstte arama düğmesi</string>
     <string name="search_button_summary">Arama bir sekme olsa bile düğmeyi gösterir.</string>
+    <string name="show_dislikes">Beğenmeme sayısını göster</string>
+    <string name="show_dislikes_summary">Return YouTube Dislike\'ın tahminidir. Hizmet hangi şarkıları çaldığınızı öğrenir.</string>
+    <string name="show_dislikes_off">Kapalı</string>
+    <string name="show_dislikes_number">Sayı</string>
+    <string name="show_dislikes_percentage">Yüzde</string>
     <string name="crossfade">Çapraz geçiş</string>
     <string name="crossfade_summary">İki şarkının aynı anda ne kadar çalacağı. Çok kısa şarkılar sonuna kadar çalar.</string>
     <string name="crossfade_off">Kapalı</string>

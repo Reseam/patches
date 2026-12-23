@@ -84,6 +84,8 @@
     <string name="share_you_tube_links_description">Teilt Songs, Playlists und Künstler als YouTube-Links.</string>
     <string name="search_button">Suchschaltfläche oben</string>
     <string name="search_button_description">Bringt die Suchschaltfläche zurück, die in die Navigationsleiste gewandert ist.</string>
+    <string name="show_dislikes">„Mag ich nicht“-Zahl anzeigen</string>
+    <string name="show_dislikes_description">Zeigt mit Return YouTube Dislike, wie viele Leute einen Song nicht mögen.</string>
     <string name="crossfade">Überblenden</string>
     <string name="crossfade_description">Blendet das Ende eines Songs in den Anfang des nächsten über.</string>
     <string name="loop_part">Teil eines Songs wiederholen</string>

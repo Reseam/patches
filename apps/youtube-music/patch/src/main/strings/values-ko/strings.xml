@@ -84,6 +84,8 @@
     <string name="share_you_tube_links_description">노래, 재생목록, 아티스트를 YouTube 링크로 공유합니다.</string>
     <string name="search_button">상단 검색 버튼</string>
     <string name="search_button_description">탐색 메뉴로 옮겨진 검색 버튼을 되돌립니다.</string>
+    <string name="show_dislikes">싫어요 수 표시</string>
+    <string name="show_dislikes_description">Return YouTube Dislike에서 노래의 싫어요 수를 가져와 표시합니다.</string>
     <string name="crossfade">크로스페이드</string>
     <string name="crossfade_description">노래의 끝부분을 다음 노래의 시작 부분과 자연스럽게 이어 줍니다.</string>
     <string name="loop_part">노래 일부 반복</string>

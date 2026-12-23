@@ -84,6 +84,8 @@
     <string name="share_you_tube_links_description">แชร์เพลง เพลย์ลิสต์ และศิลปินเป็นลิงก์ YouTube</string>
     <string name="search_button">ปุ่มค้นหาที่ด้านบน</string>
     <string name="search_button_description">นำปุ่มค้นหาที่ย้ายไปอยู่แถบนำทางกลับมา</string>
+    <string name="show_dislikes">แสดงจำนวนไม่ชอบ</string>
+    <string name="show_dislikes_description">แสดงจำนวนคนที่ไม่ชอบเพลง จาก Return YouTube Dislike</string>
     <string name="crossfade">ครอสเฟด</string>
     <string name="crossfade_description">ค่อยๆ เชื่อมตอนจบของเพลงเข้ากับตอนต้นของเพลงถัดไป</string>
     <string name="loop_part">วนซ้ำบางส่วนของเพลง</string>

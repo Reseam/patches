@@ -84,6 +84,8 @@
     <string name="share_you_tube_links_description">以 YouTube 連結分享歌曲、播放清單和藝人。</string>
     <string name="search_button">頂端的搜尋按鈕</string>
     <string name="search_button_description">恢復移到導覽列的搜尋按鈕。</string>
+    <string name="show_dislikes">顯示不喜歡人數</string>
+    <string name="show_dislikes_description">透過 Return YouTube Dislike 顯示有多少人不喜歡歌曲。</string>
     <string name="crossfade">交叉淡化</string>
     <string name="crossfade_description">讓一首歌的結尾與下一首歌的開頭平順銜接。</string>
     <string name="loop_part">循環播放歌曲片段</string>

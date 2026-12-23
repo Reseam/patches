@@ -84,6 +84,8 @@
     <string name="share_you_tube_links_description">Shares songs, playlists and artists as YouTube links.</string>
     <string name="search_button">Search button at the top</string>
     <string name="search_button_description">Brings back the search button that moved to the navigation bar.</string>
+    <string name="show_dislikes">Show dislikes</string>
+    <string name="show_dislikes_description">Shows how many people disliked a song, from Return YouTube Dislike.</string>
     <string name="crossfade">Crossfade</string>
     <string name="crossfade_description">Fades the end of a song into the start of the next one.</string>
     <string name="loop_part">Loop part of a song</string>

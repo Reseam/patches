@@ -94,6 +94,17 @@ object YouTubeMusicSettings : SettingsGroup(YouTubeMusicStrings) {
 
     val hideCategoryBar by toggle(default = false)
 
+    val showDislikes by
+        choice(
+            default = "off",
+            choices =
+                listOf(
+                    Choice("off", YouTubeMusicStrings.showDislikesOff),
+                    Choice("number", YouTubeMusicStrings.showDislikesNumber),
+                    Choice("percentage", YouTubeMusicStrings.showDislikesPercentage),
+                ),
+        )
+
     val hideLikeDislikeButton by toggle(default = false)
     val hideDownloadButton by toggle(default = false)
     val hideCommentsButton by toggle(default = false)

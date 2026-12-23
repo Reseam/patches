@@ -153,6 +153,11 @@
     <string name="volume_boost_off">آف</string>
     <string name="search_button">اوپر تلاش کا بٹن</string>
     <string name="search_button_summary">اسے تب بھی دکھاتا ہے جب تلاش ایک ٹیب ہو۔</string>
+    <string name="show_dislikes">ناپسندیدگیاں دکھائیں</string>
+    <string name="show_dislikes_summary">Return YouTube Dislike کا اندازہ، جسے پتا چلتا ہے کہ آپ کون سے گانے چلاتے ہیں۔</string>
+    <string name="show_dislikes_off">آف</string>
+    <string name="show_dislikes_number">تعداد</string>
+    <string name="show_dislikes_percentage">فیصد</string>
     <string name="crossfade">کراس فیڈ</string>
     <string name="crossfade_summary">دونوں گانے کتنی دیر ایک ساتھ چلیں۔ بہت چھوٹے گانے آخر تک چلتے ہیں۔</string>
     <string name="crossfade_off">آف</string>

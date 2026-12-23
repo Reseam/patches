@@ -84,6 +84,8 @@
     <string name="share_you_tube_links_description">Udostępnia utwory, playlisty i wykonawców jako linki YouTube.</string>
     <string name="search_button">Przycisk wyszukiwania u góry</string>
     <string name="search_button_description">Przywraca przycisk wyszukiwania przeniesiony na pasek nawigacyjny.</string>
+    <string name="show_dislikes">Pokaż łapki w dół</string>
+    <string name="show_dislikes_description">Pokazuje, ilu osobom utwór się nie podoba, według Return YouTube Dislike.</string>
     <string name="crossfade">Przenikanie utworów</string>
     <string name="crossfade_description">Płynnie łączy koniec utworu z początkiem następnego.</string>
     <string name="loop_part">Zapętl część utworu</string>

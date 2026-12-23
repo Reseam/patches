@@ -153,6 +153,11 @@
     <string name="volume_boost_off">Выкл.</string>
     <string name="search_button">Кнопка поиска вверху</string>
     <string name="search_button_summary">Показывает её, даже если поиск вынесен во вкладку.</string>
+    <string name="show_dislikes">Показывать отметки «Не нравится»</string>
+    <string name="show_dislikes_summary">Оценка сервиса Return YouTube Dislike, который узнаёт, какие треки вы слушаете.</string>
+    <string name="show_dislikes_off">Выкл.</string>
+    <string name="show_dislikes_number">Число</string>
+    <string name="show_dislikes_percentage">Процент</string>
     <string name="crossfade">Плавный переход</string>
     <string name="crossfade_summary">Сколько оба трека играют одновременно. Очень короткие треки играют до конца.</string>
     <string name="crossfade_off">Выкл.</string>

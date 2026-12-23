@@ -84,6 +84,8 @@
     <string name="share_you_tube_links_description">آهنگ‌ها، فهرست‌های پخش و هنرمندان را به‌صورت پیوند YouTube هم‌رسانی می‌کند.</string>
     <string name="search_button">دکمهٔ جستجو در بالا</string>
     <string name="search_button_description">دکمهٔ جستجو را که به نوار پیمایش منتقل شده بود برمی‌گرداند.</string>
+    <string name="show_dislikes">نمایش تعداد نپسندیدن‌ها</string>
+    <string name="show_dislikes_description">نشان می‌دهد چند نفر آهنگ را نپسندیده‌اند، بر پایهٔ Return YouTube Dislike.</string>
     <string name="crossfade">محو تدریجی بین آهنگ‌ها</string>
     <string name="crossfade_description">پایان یک آهنگ را به‌نرمی به آغاز آهنگ بعدی پیوند می‌دهد.</string>
     <string name="loop_part">تکرار بخشی از آهنگ</string>

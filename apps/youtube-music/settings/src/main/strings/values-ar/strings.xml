@@ -153,6 +153,11 @@
     <string name="volume_boost_off">إيقاف</string>
     <string name="search_button">زر البحث في الأعلى</string>
     <string name="search_button_summary">يعرضه حتى عندما يكون البحث علامة تبويب.</string>
+    <string name="show_dislikes">إظهار عدد مرات عدم الإعجاب</string>
+    <string name="show_dislikes_summary">تقدير من Return YouTube Dislike، الذي يعرف الأغاني التي تشغّلها.</string>
+    <string name="show_dislikes_off">إيقاف</string>
+    <string name="show_dislikes_number">العدد</string>
+    <string name="show_dislikes_percentage">النسبة المئوية</string>
     <string name="crossfade">التداخل التدريجي</string>
     <string name="crossfade_summary">مدة تشغيل الأغنيتين معًا. تُشغَّل الأغاني القصيرة جدًا حتى نهايتها.</string>
     <string name="crossfade_off">إيقاف</string>

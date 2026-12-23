@@ -153,6 +153,11 @@
     <string name="volume_boost_off">Disattivato</string>
     <string name="search_button">Pulsante di ricerca in alto</string>
     <string name="search_button_summary">Lo mostra anche quando la ricerca è una scheda.</string>
+    <string name="show_dislikes">Mostra i Non mi piace</string>
+    <string name="show_dislikes_summary">Una stima di Return YouTube Dislike, che viene a sapere quali brani ascolti.</string>
+    <string name="show_dislikes_off">Disattivato</string>
+    <string name="show_dislikes_number">Numero</string>
+    <string name="show_dislikes_percentage">Percentuale</string>
     <string name="crossfade">Dissolvenza incrociata</string>
     <string name="crossfade_summary">Per quanto tempo i due brani suonano insieme. I brani molto brevi arrivano alla fine.</string>
     <string name="crossfade_off">Disattivato</string>

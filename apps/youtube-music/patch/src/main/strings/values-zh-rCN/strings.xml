@@ -84,6 +84,8 @@
     <string name="share_you_tube_links_description">以 YouTube 链接的形式分享歌曲、播放列表和音乐人。</string>
     <string name="search_button">顶部的搜索按钮</string>
     <string name="search_button_description">恢复被移到导航栏的搜索按钮。</string>
+    <string name="show_dislikes">显示踩数</string>
+    <string name="show_dislikes_description">通过 Return YouTube Dislike 显示有多少人点踩了歌曲。</string>
     <string name="crossfade">交叉淡入淡出</string>
     <string name="crossfade_description">让一首歌的结尾与下一首歌的开头平滑衔接。</string>
     <string name="loop_part">循环播放歌曲片段</string>

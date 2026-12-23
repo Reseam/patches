@@ -153,6 +153,11 @@
     <string name="volume_boost_off">Вимкнено</string>
     <string name="search_button">Кнопка пошуку вгорі</string>
     <string name="search_button_summary">Показує її, навіть якщо пошук є вкладкою.</string>
+    <string name="show_dislikes">Показувати позначки «Не подобається»</string>
+    <string name="show_dislikes_summary">Оцінка сервісу Return YouTube Dislike, який дізнається, які пісні ви слухаєте.</string>
+    <string name="show_dislikes_off">Вимкнено</string>
+    <string name="show_dislikes_number">Кількість</string>
+    <string name="show_dislikes_percentage">Відсоток</string>
     <string name="crossfade">Плавний перехід</string>
     <string name="crossfade_summary">Скільки обидві пісні грають одночасно. Дуже короткі пісні грають до кінця.</string>
     <string name="crossfade_off">Вимкнено</string>

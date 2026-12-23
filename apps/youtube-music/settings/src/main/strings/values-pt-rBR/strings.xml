@@ -153,6 +153,11 @@
     <string name="volume_boost_off">Desativada</string>
     <string name="search_button">Botão de busca no topo</string>
     <string name="search_button_summary">Mostra o botão mesmo quando a busca é uma aba.</string>
+    <string name="show_dislikes">Mostrar os Não gostei</string>
+    <string name="show_dislikes_summary">Uma estimativa do Return YouTube Dislike, que fica sabendo quais músicas você toca.</string>
+    <string name="show_dislikes_off">Desativada</string>
+    <string name="show_dislikes_number">Número</string>
+    <string name="show_dislikes_percentage">Porcentagem</string>
     <string name="crossfade">Transição gradual</string>
     <string name="crossfade_summary">Por quanto tempo as duas músicas tocam juntas. Músicas muito curtas tocam até o fim.</string>
     <string name="crossfade_off">Desativada</string>

@@ -84,6 +84,8 @@
     <string name="share_you_tube_links_description">Condivide brani, playlist e artisti come link di YouTube.</string>
     <string name="search_button">Pulsante di ricerca in alto</string>
     <string name="search_button_description">Ripristina il pulsante di ricerca spostato nella barra di navigazione.</string>
+    <string name="show_dislikes">Mostra i Non mi piace</string>
+    <string name="show_dislikes_description">Mostra a quante persone non è piaciuto un brano, secondo Return YouTube Dislike.</string>
     <string name="crossfade">Dissolvenza incrociata</string>
     <string name="crossfade_description">Sfuma la fine di un brano nell’inizio di quello successivo.</string>
     <string name="loop_part">Ripeti una parte di un brano</string>

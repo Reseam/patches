@@ -153,6 +153,11 @@
     <string name="volume_boost_off">خاموش</string>
     <string name="search_button">دکمهٔ جستجو در بالا</string>
     <string name="search_button_summary">حتی وقتی جستجو یک زبانه است آن را نشان می‌دهد.</string>
+    <string name="show_dislikes">نمایش تعداد نپسندیدن‌ها</string>
+    <string name="show_dislikes_summary">برآوردی از Return YouTube Dislike است که می‌فهمد چه آهنگ‌هایی پخش می‌کنید.</string>
+    <string name="show_dislikes_off">خاموش</string>
+    <string name="show_dislikes_number">تعداد</string>
+    <string name="show_dislikes_percentage">درصد</string>
     <string name="crossfade">محو تدریجی بین آهنگ‌ها</string>
     <string name="crossfade_summary">مدتی که هر دو آهنگ هم‌زمان پخش می‌شوند. آهنگ‌های بسیار کوتاه تا پایان پخش می‌شوند.</string>
     <string name="crossfade_off">خاموش</string>

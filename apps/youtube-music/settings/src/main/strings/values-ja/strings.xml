@@ -153,6 +153,11 @@
     <string name="volume_boost_off">オフ</string>
     <string name="search_button">上部の検索ボタン</string>
     <string name="search_button_summary">検索がタブになっていても表示します。</string>
+    <string name="show_dislikes">低評価数を表示</string>
+    <string name="show_dislikes_summary">Return YouTube Dislike による推定値です。再生した曲がこのサービスに伝わります。</string>
+    <string name="show_dislikes_off">オフ</string>
+    <string name="show_dislikes_number">数</string>
+    <string name="show_dislikes_percentage">割合</string>
     <string name="crossfade">クロスフェード</string>
     <string name="crossfade_summary">2 曲を同時に再生する長さです。とても短い曲は最後まで再生されます。</string>
     <string name="crossfade_off">オフ</string>

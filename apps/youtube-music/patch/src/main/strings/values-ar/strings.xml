@@ -84,6 +84,8 @@
     <string name="share_you_tube_links_description">يشارك الأغاني وقوائم التشغيل والفنانين كروابط YouTube.</string>
     <string name="search_button">زر البحث في الأعلى</string>
     <string name="search_button_description">يعيد زر البحث الذي انتقل إلى شريط التنقل.</string>
+    <string name="show_dislikes">إظهار عدد مرات عدم الإعجاب</string>
+    <string name="show_dislikes_description">يعرض عدد من لم تعجبهم الأغنية، من Return YouTube Dislike.</string>
     <string name="crossfade">التداخل التدريجي</string>
     <string name="crossfade_description">يمزج نهاية الأغنية ببداية الأغنية التالية.</string>
     <string name="loop_part">تكرار جزء من أغنية</string>

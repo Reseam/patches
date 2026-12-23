@@ -153,6 +153,11 @@
     <string name="volume_boost_off">बंद</string>
     <string name="search_button">ऊपर खोज बटन</string>
     <string name="search_button_summary">खोज के टैब होने पर भी इसे दिखाता है।</string>
+    <string name="show_dislikes">नापसंद की संख्या दिखाएँ</string>
+    <string name="show_dislikes_summary">Return YouTube Dislike का अनुमान, जिसे पता चलता है कि आप कौन से गाने चलाते हैं।</string>
+    <string name="show_dislikes_off">बंद</string>
+    <string name="show_dislikes_number">संख्या</string>
+    <string name="show_dislikes_percentage">प्रतिशत</string>
     <string name="crossfade">क्रॉसफ़ेड</string>
     <string name="crossfade_summary">दोनों गाने कितनी देर एक साथ चलें। बहुत छोटे गाने अंत तक चलते हैं।</string>
     <string name="crossfade_off">बंद</string>

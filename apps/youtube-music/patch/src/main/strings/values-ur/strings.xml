@@ -84,6 +84,8 @@
     <string name="share_you_tube_links_description">گانے، پلے لسٹس اور فنکار YouTube لنکس کے طور پر شیئر کرتا ہے۔</string>
     <string name="search_button">اوپر تلاش کا بٹن</string>
     <string name="search_button_description">تلاش کا وہ بٹن واپس لاتا ہے جو نیویگیشن بار میں چلا گیا تھا۔</string>
+    <string name="show_dislikes">ناپسندیدگیاں دکھائیں</string>
+    <string name="show_dislikes_description">Return YouTube Dislike سے دکھاتا ہے کہ کتنے لوگوں نے گانا ناپسند کیا۔</string>
     <string name="crossfade">کراس فیڈ</string>
     <string name="crossfade_description">ایک گانے کے اختتام کو اگلے گانے کے آغاز میں آہستہ سے ملا دیتا ہے۔</string>
     <string name="loop_part">گانے کا ایک حصہ دہرائیں</string>

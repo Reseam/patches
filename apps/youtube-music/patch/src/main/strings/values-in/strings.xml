@@ -84,6 +84,8 @@
     <string name="share_you_tube_links_description">Membagikan lagu, playlist, dan artis sebagai link YouTube.</string>
     <string name="search_button">Tombol pencarian di atas</string>
     <string name="search_button_description">Mengembalikan tombol pencarian yang pindah ke bilah navigasi.</string>
+    <string name="show_dislikes">Tampilkan jumlah tidak suka</string>
+    <string name="show_dislikes_description">Menampilkan jumlah orang yang tidak menyukai lagu, dari Return YouTube Dislike.</string>
     <string name="crossfade">Crossfade</string>
     <string name="crossfade_description">Memadukan akhir sebuah lagu dengan awal lagu berikutnya.</string>
     <string name="loop_part">Ulangi bagian lagu</string>

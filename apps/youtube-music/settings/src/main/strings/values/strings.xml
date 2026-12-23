@@ -157,6 +157,11 @@
     <string name="volume_boost_off">Off</string>
     <string name="search_button">Search button at the top</string>
     <string name="search_button_summary">Shows it even when search is a tab.</string>
+    <string name="show_dislikes">Show dislikes</string>
+    <string name="show_dislikes_summary">An estimate by Return YouTube Dislike, which learns which songs you play.</string>
+    <string name="show_dislikes_off">Off</string>
+    <string name="show_dislikes_number">Number</string>
+    <string name="show_dislikes_percentage">Percentage</string>
     <string name="crossfade">Crossfade</string>
     <string name="crossfade_summary">How long both songs play at the same time. Very short songs play to their end.</string>
     <string name="crossfade_off">Off</string>

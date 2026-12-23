@@ -153,6 +153,11 @@
     <string name="volume_boost_off">关闭</string>
     <string name="search_button">顶部的搜索按钮</string>
     <string name="search_button_summary">即使搜索已是标签页，也会显示该按钮。</string>
+    <string name="show_dislikes">显示踩数</string>
+    <string name="show_dislikes_summary">由 Return YouTube Dislike 估算，该服务会得知你播放的歌曲。</string>
+    <string name="show_dislikes_off">关闭</string>
+    <string name="show_dislikes_number">数量</string>
+    <string name="show_dislikes_percentage">百分比</string>
     <string name="crossfade">交叉淡入淡出</string>
     <string name="crossfade_summary">两首歌同时播放的时长。很短的歌曲会播放到结尾。</string>
     <string name="crossfade_off">关闭</string>

@@ -84,6 +84,8 @@
     <string name="share_you_tube_links_description">Şarkıları, oynatma listelerini ve sanatçıları YouTube bağlantısı olarak paylaşır.</string>
     <string name="search_button">Üstte arama düğmesi</string>
     <string name="search_button_description">Gezinme çubuğuna taşınan arama düğmesini geri getirir.</string>
+    <string name="show_dislikes">Beğenmeme sayısını göster</string>
+    <string name="show_dislikes_description">Bir şarkıyı kaç kişinin beğenmediğini Return YouTube Dislike verileriyle gösterir.</string>
     <string name="crossfade">Çapraz geçiş</string>
     <string name="crossfade_description">Bir şarkının sonunu sonrakinin başına yumuşakça bağlar.</string>
     <string name="loop_part">Şarkının bir bölümünü tekrarla</string>

@@ -84,6 +84,8 @@
     <string name="share_you_tube_links_description">Надсилає пісні, плейлисти й виконавців посиланнями на YouTube.</string>
     <string name="search_button">Кнопка пошуку вгорі</string>
     <string name="search_button_description">Повертає кнопку пошуку, яка переїхала на панель навігації.</string>
+    <string name="show_dislikes">Показувати позначки «Не подобається»</string>
+    <string name="show_dislikes_description">Показує, скільком людям не сподобалася пісня, за даними Return YouTube Dislike.</string>
     <string name="crossfade">Плавний перехід</string>
     <string name="crossfade_description">Плавно переводить кінець пісні в початок наступної.</string>
     <string name="loop_part">Повторювати частину пісні</string>

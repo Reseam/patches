@@ -84,6 +84,8 @@
     <string name="share_you_tube_links_description">Comparte canciones, playlists y artistas como enlaces de YouTube.</string>
     <string name="search_button">Botón de búsqueda arriba</string>
     <string name="search_button_description">Recupera el botón de búsqueda que pasó a la barra de navegación.</string>
+    <string name="show_dislikes">Mostrar los No me gusta</string>
+    <string name="show_dislikes_description">Muestra a cuántas personas no les gustó una canción, según Return YouTube Dislike.</string>
     <string name="crossfade">Fundido cruzado</string>
     <string name="crossfade_description">Funde el final de una canción con el principio de la siguiente.</string>
     <string name="loop_part">Repetir una parte de una canción</string>

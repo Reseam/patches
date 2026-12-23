@@ -153,6 +153,11 @@
     <string name="volume_boost_off">Nonaktif</string>
     <string name="search_button">Tombol pencarian di atas</string>
     <string name="search_button_summary">Menampilkannya meskipun pencarian sudah menjadi tab.</string>
+    <string name="show_dislikes">Tampilkan jumlah tidak suka</string>
+    <string name="show_dislikes_summary">Perkiraan dari Return YouTube Dislike, yang mengetahui lagu yang Anda putar.</string>
+    <string name="show_dislikes_off">Nonaktif</string>
+    <string name="show_dislikes_number">Jumlah</string>
+    <string name="show_dislikes_percentage">Persentase</string>
     <string name="crossfade">Crossfade</string>
     <string name="crossfade_summary">Berapa lama kedua lagu diputar bersamaan. Lagu yang sangat pendek diputar sampai selesai.</string>
     <string name="crossfade_off">Nonaktif</string>

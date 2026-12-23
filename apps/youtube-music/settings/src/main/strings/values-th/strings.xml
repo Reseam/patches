@@ -153,6 +153,11 @@
     <string name="volume_boost_off">ปิด</string>
     <string name="search_button">ปุ่มค้นหาที่ด้านบน</string>
     <string name="search_button_summary">แสดงปุ่มนี้แม้การค้นหาจะเป็นแท็บแล้ว</string>
+    <string name="show_dislikes">แสดงจำนวนไม่ชอบ</string>
+    <string name="show_dislikes_summary">ค่าประมาณจาก Return YouTube Dislike ซึ่งจะรู้ว่าคุณเล่นเพลงใด</string>
+    <string name="show_dislikes_off">ปิด</string>
+    <string name="show_dislikes_number">จำนวน</string>
+    <string name="show_dislikes_percentage">เปอร์เซ็นต์</string>
     <string name="crossfade">ครอสเฟด</string>
     <string name="crossfade_summary">ระยะเวลาที่ทั้งสองเพลงเล่นพร้อมกัน เพลงที่สั้นมากจะเล่นจนจบ</string>
     <string name="crossfade_off">ปิด</string>
