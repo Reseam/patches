@@ -33,7 +33,7 @@ private const val BUILD_VERSION = "android.os.Build\$VERSION"
 private const val HELPER = "patch_setClientContext"
 
 /** The request families whose client context a patch can rewrite. */
-enum class ClientContextEndpoint { BROWSE, SEARCH, REEL, GUIDE }
+enum class ClientContextEndpoint { BROWSE, SEARCH, REEL, GUIDE, SETTINGS }
 
 private class ClientInfoHook(val endpoint: ClientContextEndpoint, val emit: CodeScope.(ValueRef) -> Unit)
 
@@ -50,9 +50,14 @@ fun hookClientContextOsName(endpoint: ClientContextEndpoint, hook: ExtMethod) = 
 fun hookClientContextAppVersion(endpoint: ClientContextEndpoint, hook: ExtMethod) = hookClientInfo(endpoint, appVersionField, hook)
 
 /** Like [hookClientContextAppVersion] for browse requests, with the page that is asked for: `(version, browse id) -> version`. */
-fun hookBrowseAppVersion(hook: ExtMethod) {
+fun hookBrowseAppVersion(hook: ExtMethod) = hookBrowse(appVersionField, hook)
+
+/** Like [hookBrowseAppVersion], for the kind of device: `(form factor, browse id) -> form factor`. */
+fun hookBrowseFormFactor(hook: ExtMethod) = hookBrowse(formFactorField, hook)
+
+private fun hookBrowse(field: FieldTarget, hook: ExtMethod) {
     clientInfoHooks.add(ClientInfoHook(ClientContextEndpoint.BROWSE) { clientInfo ->
-        clientInfo.set(appVersionField, call(hook, clientInfo.field(appVersionField), thisObject.field(browseIdField)))
+        clientInfo.set(field, call(hook, clientInfo.field(field), thisObject.field(browseIdField)))
     })
 }
 
@@ -64,6 +69,13 @@ private fun hookClientInfo(endpoint: ClientContextEndpoint, field: FieldTarget, 
 fun overrideClientContextOsName(endpoint: ClientContextEndpoint, setting: ToggleSetting, value: String) {
     clientInfoHooks.add(ClientInfoHook(endpoint) { clientInfo ->
         whenEnabled(setting) { clientInfo.set(osNameField, string(value)) }
+    })
+}
+
+/** Like [overrideClientContextOsName], for the kind of device the app reports. */
+fun overrideClientContextFormFactor(endpoint: ClientContextEndpoint, setting: ToggleSetting, value: Int) {
+    clientInfoHooks.add(ClientInfoHook(endpoint) { clientInfo ->
+        whenEnabled(setting) { clientInfo.set(formFactorField, int(value)) }
     })
 }
 
@@ -192,9 +204,16 @@ val guideEndpoint = method("guideEndpoint") {
     returns(Type.Void)
 }
 
+private val settingsEndpoint = method("settingsEndpoint") {
+    strings("account/get_setting")
+    flags(AccessFlags.PUBLIC or AccessFlags.CONSTRUCTOR)
+    returns(Type.Void)
+}
+
 private fun endpointSources(endpoint: ClientContextEndpoint): List<MethodTarget> = when (endpoint) {
     ClientContextEndpoint.BROWSE -> listOf(browseEndpointParent)
     ClientContextEndpoint.SEARCH -> listOf(searchEndpointParent)
     ClientContextEndpoint.REEL -> reelEndpoints.all
     ClientContextEndpoint.GUIDE -> listOf(guideEndpoint)
+    ClientContextEndpoint.SETTINGS -> listOf(settingsEndpoint)
 }

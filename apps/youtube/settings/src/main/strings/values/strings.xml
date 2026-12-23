@@ -240,6 +240,8 @@
     <string name="hide_chips_shelf_summary">Hides the rows of topic chips in feeds.</string>
     <string name="hide_community_button">Hide community button</string>
     <string name="hide_community_posts">Hide community posts</string>
+    <string name="playback_in_feeds_on_tablets">Play videos in the home feed on tablets</string>
+    <string name="playback_in_feeds_on_tablets_summary">Home shows the cards phones get, in one wide column on older YouTube versions. Search results don\'t play. Playback in feeds appears in YouTube\'s own settings.</string>
     <string name="remove_feed_scroll_speed_limit">Remove feed scroll speed limit</string>
     <string name="remove_feed_scroll_speed_limit_summary">Lets feeds scroll as fast as other lists on your phone.</string>
     <string name="stop_automatic_feed_refresh">Stop automatic feed refresh</string>

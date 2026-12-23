@@ -42,6 +42,8 @@
     <string name="external_downloader_description">Sends videos to a downloader app of your choice.</string>
     <string name="live_rings_open_channel">Live rings open the channel</string>
     <string name="live_rings_open_channel_description">Opens the channel when you tap its live ring, instead of the live stream.</string>
+    <string name="playback_in_feeds_on_tablets">Play videos in the home feed on tablets</string>
+    <string name="playback_in_feeds_on_tablets_description">Plays videos in the home feed on tablets as on phones, and adds YouTube\'s setting for it.</string>
     <string name="remove_feed_scroll_speed_limit">Remove feed scroll speed limit</string>
     <string name="remove_feed_scroll_speed_limit_description">Lets feeds scroll as fast as other lists on your phone.</string>
     <string name="stop_automatic_feed_refresh">Stop automatic feed refresh</string>
