@@ -354,6 +354,8 @@
     <string name="hide_comments_thanks_button">Hide Thanks buttons in comments</string>
     <string name="remove_comments_search_links">Remove search links from comments</string>
     <string name="remove_comments_search_links_summary">Words YouTube linked to a search become plain text.</string>
+    <string name="translate_comments">Translate comments automatically</string>
+    <string name="translate_comments_summary">Uses YouTube\'s own translation. Tap See original to read a comment as it was written.</string>
     <string name="hide_keyword_content_home">Filter keywords on Home</string>
     <string name="hide_keyword_content_home_summary">Hides Home videos that match a phrase below.</string>
     <string name="hide_keyword_content_subscriptions">Filter keywords in Subscriptions</string>

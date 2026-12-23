@@ -5,8 +5,8 @@ package app.reseam.patches.youtube.hide
 
 import app.reseam.patch.PatchRuntime
 import app.reseam.patch.after
-import app.reseam.patch.method
 import app.reseam.patch.settings.gate
+import app.reseam.patches.youtube.internal.entityPayload
 import app.reseam.youtube.hidelayout.bindings.CommentSearchLinks
 import app.reseam.youtube.settings.CommentsSettings
 
@@ -15,9 +15,4 @@ internal fun PatchRuntime.removeCommentSearchLinks() {
     gate(CommentsSettings.removeCommentsSearchLinks) {
         entityPayload.after { returnValue(CommentSearchLinks.withoutSearchLinks(result)) }
     }
-}
-
-private val entityPayload = method("entity payload") {
-    strings("There can be only one field in EntityMutationPayload")
-    returns("[B")
 }

@@ -152,6 +152,8 @@
     <string name="disable_video_codecs_description">Turns HDR off or forces it on, and turns off AV1 and VP9 to save battery.</string>
     <string name="feature_flag_overrides">Feature flag overrides</string>
     <string name="feature_flag_overrides_description">Turns YouTube\'s experiment flags on or off by ID.</string>
+    <string name="translate_comments">Translate comments</string>
+    <string name="translate_comments_description">Translates comments as they load, with YouTube\'s own Translate button.</string>
     <string name="loop_video">Loop video</string>
     <string name="loop_video_description">Replays videos when they end, with an optional loop button in the player.</string>
     <string name="open_links_externally">Open links in browser</string>
