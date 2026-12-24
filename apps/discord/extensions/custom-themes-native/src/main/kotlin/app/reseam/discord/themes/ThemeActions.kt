@@ -7,33 +7,54 @@ package app.reseam.discord.themes
 
 import android.app.Activity
 import android.app.AlertDialog
-import android.app.Fragment
-import android.content.Intent
+import android.content.Context
+import android.content.ContextWrapper
 import android.widget.Toast
+import app.reseam.bundle.Logger
+import app.reseam.bundle.ReseamPatches
+import app.reseam.bundle.showToast
+import app.reseam.discord.settings.DiscordStrings
 import app.reseam.runtime.Export
+import app.reseam.runtime.Reseam
+import kotlin.concurrent.thread
 
-private const val REQUEST_CODE = 0x7E3E
-private const val TAG = "ReseamThemeImport"
+private const val PHOENIX_ACTIVITY = "com.discord.nativeapp.MainActivity"
+private val THEME_FILE_TYPES = listOf("application/json", "text/plain", "application/octet-stream")
 
-// Both clients read the theme library when they start.
+// The RN client reads the theme library when it starts.
 private const val RESTART = "Restart Discord to see the theme"
 
+/** Whether [context] shows over Phoenix. The RN client has theme screens of its own, which keep the library in memory. */
 @Export
-@Suppress("DEPRECATION")
-fun importTheme(activity: Activity) {
-    val request = ThemeFileRequest()
-    activity.fragmentManager.beginTransaction().add(request, TAG).commitNow()
-    request.startActivityForResult(
-        Intent(Intent.ACTION_OPEN_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType("*/*")
-            .putExtra(Intent.EXTRA_MIME_TYPES, arrayOf("application/json", "text/plain", "application/octet-stream")),
-        REQUEST_CODE,
-    )
+fun isPhoenix(context: Context): Boolean =
+    generateSequence(context) { (it as? ContextWrapper)?.baseContext }.any { it.javaClass.name == PHOENIX_ACTIVITY }
+
+@Export
+fun openThemes(activity: Activity) {
+    val library = try {
+        ThemeLibrary(activity)
+    } catch (error: Exception) {
+        Logger.warn(error) { "discord themes: cannot read the saved themes" }
+        ReseamPatches.bundle().ui(activity).dialog()
+            .title(DiscordStrings.themes)
+            .message(DiscordStrings.themesUnreadable)
+            .dismissAction(DiscordStrings.themeClose)
+            .show()
+        return
+    }
+    ThemesScreen(activity, library).show()
+}
+
+@Export
+fun importTheme(activity: Activity) = pickTheme(activity) { document ->
+    ThemeLibrary(activity).run { apply(add(document).id) }
+    activity.showToast("${document.name} imported. $RESTART")
 }
 
 @Export
 fun chooseTheme(activity: Activity) {
     val library = ThemeLibrary(activity)
-    val choices = listOf(null to "Discord's own") + library.themes.map { it.id to it.name }
+    val choices = listOf(null to "Discord's own") + library.themes.map { it.id to it.document.name }
     AlertDialog.Builder(activity)
         .setTitle("Theme")
         .setSingleChoiceItems(choices.map { it.second }.toTypedArray(), choices.indexOfFirst { it.first == library.applied }) { dialog, which ->
@@ -44,18 +65,15 @@ fun chooseTheme(activity: Activity) {
         .show()
 }
 
-/** A framework fragment receives the picked file without the host forwarding results. */
-@Suppress("DEPRECATION")
-class ThemeFileRequest : Fragment() {
-    override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
-        val activity = activity!!
-        fragmentManager!!.beginTransaction().remove(this).commit()
-        val uri = data?.data
-        if (requestCode != REQUEST_CODE || resultCode != Activity.RESULT_OK || uri == null) return
-        val message = runCatching {
-            val json = activity.contentResolver.openInputStream(uri)!!.use { it.readBytes().toString(Charsets.UTF_8) }
-            "${ThemeLibrary(activity).import(json).name} imported. $RESTART"
-        }.getOrElse { "This file is not a Reseam theme: ${it.message}" }
-        Toast.makeText(activity, message, Toast.LENGTH_LONG).show()
+internal fun pickTheme(activity: Activity, onPicked: (ThemeDocument) -> Unit) =
+    Reseam.openFile(activity, THEME_FILE_TYPES) { uri ->
+        thread(name = "Reseam-ThemeImport") {
+            val theme = runCatching { ThemeDocument.parse(activity.contentResolver.openInputStream(uri)!!.use { it.readBytes().toString(Charsets.UTF_8) }) }
+            activity.runOnUiThread {
+                theme.fold(onPicked) { error ->
+                    Logger.warn(error) { "discord themes: cannot import a file" }
+                    activity.showToast(DiscordStrings.themeImportFailed)
+                }
+            }
+        }
     }
-}
