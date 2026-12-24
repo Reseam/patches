@@ -31,6 +31,7 @@ val hideNitroButtons = patch(DiscordPatchStrings.hideNitroButtons) {
         gate(DiscordSettings.hideNitroButtons) {
             phoenix(Layout.hideNitroButtons)
             premiumFeatureUpsellPill.alwaysReturnNull()
+            nitroUpsellButton.alwaysReturnNull()
             profileUpsellCard.after { returnValue(ProfileUpsell.withoutButton(result, string("NitroWheelIcon"))) }
             settingRows.after { SettingsRow.withoutRow(moduleExports, string("PREMIUM")) }
             profileBar.after { returnValue(ProfileUpsell.withoutNitroButton(result)) }
@@ -44,8 +45,14 @@ private val premiumFeatureUpsellPill = function {
     paramCount(1)
 }
 
+private val nitroUpsellButton = function {
+    name("NitroUpsellButton")
+    strings("NitroWheelIcon", "shiny")
+    paramCount(1)
+}
+
 private val profileBar = function {
     name("YouBannerDecorations")
-    strings("navigateToPremium", "useHasPremiumSubscriptionToDisplay")
+    strings("navigateToPremium", "NitroWheelIcon")
     paramCount(1)
 }

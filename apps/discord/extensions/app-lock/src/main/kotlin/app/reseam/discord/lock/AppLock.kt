@@ -19,7 +19,12 @@ import app.reseam.runtime.Export
 import java.util.WeakHashMap
 
 // Calls are answered on a screen of their own, which stays open to whoever picks up the phone.
-private val CHAT_SCREENS = setOf("com.discord.main.MainActivity", "com.discord.nativeapp.MainActivity", "com.discord.share.ShareActivity")
+private val CHAT_SCREENS = setOf(
+    "com.discord.main.MainActivity",
+    "com.discord.nativeapp.MainActivity",
+    "com.discord.share.ShareActivity",
+    "com.discord.nativeapp.ShareActivity",
+)
 
 @Export
 fun start(application: Application) = application.registerActivityLifecycleCallbacks(AppLockCallbacks(application))
