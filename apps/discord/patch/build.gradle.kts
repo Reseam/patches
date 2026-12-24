@@ -9,7 +9,7 @@ val phoenixRuntime = configurations.create("phoenixRuntime") { isTransitive = fa
 dependencies {
     compileOnly(project(":shared:bundle:patch"))
     compileOnly(project(":apps:universal:patch"))
-    phoenixRuntime("app.reseam:phoenix-runtime:0.1.4")
+    phoenixRuntime("app.reseam:phoenix-runtime:0.1.5")
 }
 
 val phoenixNames = tasks.register<Sync>("phoenixNames") {
