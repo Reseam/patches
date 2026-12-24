@@ -5,6 +5,7 @@
 
 package app.reseam.discord.phoenix.features
 
+import app.reseam.discord.phoenix.Phoenix
 import app.reseam.discord.phoenix.bridge.Gate
 import app.reseam.discord.phoenix.ui.View
 import app.reseam.discord.phoenix.ui.Views
@@ -26,6 +27,9 @@ private val STICKER_IMAGE = Regex("^(https://media\\.discordapp\\.net/stickers/\
 
 @Export
 fun premiumAppIcons(gate: Gate) = gate { AppIcons }
+
+@Export
+fun localFavorites() = Phoenix.ungated { FavoriteChannels }
 
 @Export
 fun localThemes(gate: Gate) = LocalNitro.enableFor(gate, LocalNitro.CLIENT_THEMES)

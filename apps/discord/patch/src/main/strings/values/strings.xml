@@ -126,6 +126,8 @@
     <string name="grant_phoenix_access_description">Opens Phoenix for an account the access experiment would otherwise keep out.</string>
     <string name="log_phoenix_bridge">Log Phoenix bridge</string>
     <string name="log_phoenix_bridge_description">Writes Phoenix\'s view updates and host calls to logcat, for building Phoenix patches.</string>
+    <string name="local_favorites">Local favorites</string>
+    <string name="local_favorites_description">Lets you add up to 200 favorite channels without Nitro. New ones stay on this phone and aren\'t sent to Discord.</string>
     <string name="local_themes">Local themes</string>
     <string name="local_themes_description">Unlocks the Nitro themes on this phone.</string>
     <string name="premium_app_icons">Premium app icons</string>
