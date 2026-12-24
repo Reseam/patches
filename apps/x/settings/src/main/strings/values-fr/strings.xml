@@ -287,6 +287,12 @@
     <string name="third_tab">Troisième onglet</string>
     <string name="fourth_tab">Quatrième onglet</string>
     <string name="fifth_tab">Cinquième onglet</string>
+    <string name="disable_home_long_press">Désactiver l’appui long sur Accueil</string>
+    <string name="disable_home_long_press_summary">L’appui long sur Accueil n’ouvre plus le changement de compte.</string>
+    <string name="disable_explore_long_press">Désactiver l’appui long sur Explorer</string>
+    <string name="disable_explore_long_press_summary">L’appui long sur Explorer n’ouvre plus la recherche.</string>
+    <string name="disable_messages_long_press">Désactiver l’appui long sur Messages</string>
+    <string name="disable_messages_long_press_summary">L’appui long sur Messages n’ouvre plus la recherche de messages.</string>
     <string name="navigation_tab_home">Accueil</string>
     <string name="navigation_tab_explore">Explorer</string>
     <string name="navigation_tab_grok">Grok</string>

@@ -66,6 +66,8 @@
     <string name="not_interested_button_description">Fügt dem Vollbild-Player eine Schaltfläche hinzu, die mit einem Tippen „Kein Interesse“ meldet.</string>
     <string name="customize_navigation_bar">Navigationsleiste anpassen</string>
     <string name="customize_navigation_bar_description">Ordnet die Tabs der Navigationsleiste neu, blendet sie aus und ersetzt sie.</string>
+    <string name="disable_navigation_bar_long_press">Langes Drücken in der Navigationsleiste deaktivieren</string>
+    <string name="disable_navigation_bar_long_press_description">Damit kannst du abschalten, was langes Drücken auf die Tabs „Start“, „Entdecken“ und „Nachrichten“ öffnet.</string>
     <string name="hide_drawer_items">Einträge im Seitenmenü ausblenden</string>
     <string name="hide_drawer_items_description">Blendet ausgewählte Zeilen des Seitenmenüs aus, etwa Premium, Geld und Spaces.</string>
     <string name="hide_notification_prompts">Benachrichtigungshinweise ausblenden</string>

@@ -66,6 +66,8 @@
     <string name="not_interested_button_description">Tam ekran video oynatıcıya tek dokunuşla çalışan bir İlgimi çekmiyor düğmesi ekler.</string>
     <string name="customize_navigation_bar">Gezinme çubuğunu özelleştir</string>
     <string name="customize_navigation_bar_description">Gezinme çubuğunun sekmelerini yeniden sıralar, gizler ve değiştirir.</string>
+    <string name="disable_navigation_bar_long_press">Gezinme çubuğuna uzun basmayı kapat</string>
+    <string name="disable_navigation_bar_long_press_description">Ana Sayfa, Keşfet ve Mesajlar sekmelerine basılı tutunca açılanları kapatmanızı sağlar.</string>
     <string name="hide_drawer_items">Çekmece öğelerini gizle</string>
     <string name="hide_drawer_items_description">Çekmecede Premium, Money ve Spaces gibi seçilen satırları gizler.</string>
     <string name="hide_notification_prompts">Bildirim istemlerini gizle</string>

@@ -287,6 +287,12 @@
     <string name="third_tab">Terza scheda</string>
     <string name="fourth_tab">Quarta scheda</string>
     <string name="fifth_tab">Quinta scheda</string>
+    <string name="disable_home_long_press">Disattiva la pressione prolungata su Home</string>
+    <string name="disable_home_long_press_summary">Tenere premuto Home non apre più il cambio account.</string>
+    <string name="disable_explore_long_press">Disattiva la pressione prolungata su Esplora</string>
+    <string name="disable_explore_long_press_summary">Tenere premuto Esplora non apre più la ricerca.</string>
+    <string name="disable_messages_long_press">Disattiva la pressione prolungata su Messaggi</string>
+    <string name="disable_messages_long_press_summary">Tenere premuto Messaggi non apre più la ricerca nei messaggi.</string>
     <string name="navigation_tab_home">Home</string>
     <string name="navigation_tab_explore">Esplora</string>
     <string name="navigation_tab_grok">Grok</string>

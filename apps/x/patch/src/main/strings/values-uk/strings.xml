@@ -66,6 +66,8 @@
     <string name="not_interested_button_description">Додає в повноекранний програвач кнопку «Не цікавить», що спрацьовує одним дотиком.</string>
     <string name="customize_navigation_bar">Налаштувати панель навігації</string>
     <string name="customize_navigation_bar_description">Змінює порядок, приховує й замінює вкладки панелі навігації.</string>
+    <string name="disable_navigation_bar_long_press">Вимкнути довге натискання панелі навігації</string>
+    <string name="disable_navigation_bar_long_press_description">Дає змогу вимкнути те, що відкривається під час утримання вкладок «Головна», «Огляд» і «Повідомлення».</string>
     <string name="hide_drawer_items">Приховати пункти бічної панелі</string>
     <string name="hide_drawer_items_description">Приховує вибрані рядки бічної панелі, наприклад Premium, Money і Spaces.</string>
     <string name="hide_notification_prompts">Приховати запити сповіщень</string>

@@ -66,6 +66,8 @@
     <string name="not_interested_button_description">在全屏视频播放器中添加一键“不感兴趣”按钮。</string>
     <string name="customize_navigation_bar">自定义导航栏</string>
     <string name="customize_navigation_bar_description">重新排列、隐藏和替换导航栏中的标签页。</string>
+    <string name="disable_navigation_bar_long_press">停用长按导航栏</string>
+    <string name="disable_navigation_bar_long_press_description">可关闭长按首页、探索和消息标签页时打开的功能。</string>
     <string name="hide_drawer_items">隐藏抽屉项目</string>
     <string name="hide_drawer_items_description">隐藏抽屉中选定的行，例如 Premium、Money 和 Spaces。</string>
     <string name="hide_notification_prompts">隐藏通知提示</string>

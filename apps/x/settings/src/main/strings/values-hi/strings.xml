@@ -287,6 +287,12 @@
     <string name="third_tab">तीसरा टैब</string>
     <string name="fourth_tab">चौथा टैब</string>
     <string name="fifth_tab">पाँचवाँ टैब</string>
+    <string name="disable_home_long_press">Home को देर तक दबाना बंद करें</string>
+    <string name="disable_home_long_press_summary">Home को दबाए रखने पर अब अकाउंट बदलने का मेन्यू नहीं खुलता।</string>
+    <string name="disable_explore_long_press">Explore को देर तक दबाना बंद करें</string>
+    <string name="disable_explore_long_press_summary">Explore को दबाए रखने पर अब खोज नहीं खुलती।</string>
+    <string name="disable_messages_long_press">मैसेज को देर तक दबाना बंद करें</string>
+    <string name="disable_messages_long_press_summary">मैसेज को दबाए रखने पर अब मैसेज की खोज नहीं खुलती।</string>
     <string name="navigation_tab_home">Home</string>
     <string name="navigation_tab_explore">Explore</string>
     <string name="navigation_tab_grok">Grok</string>

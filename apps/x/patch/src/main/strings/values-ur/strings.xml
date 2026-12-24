@@ -66,6 +66,8 @@
     <string name="not_interested_button_description">فل اسکرین ویڈیو پلیئر میں ایک ٹیپ والا “دلچسپی نہیں” بٹن شامل کرتا ہے۔</string>
     <string name="customize_navigation_bar">نیویگیشن بار حسب ضرورت بنائیں</string>
     <string name="customize_navigation_bar_description">نیویگیشن بار کے ٹیبز کی ترتیب بدلتا، انہیں چھپاتا اور تبدیل کرتا ہے۔</string>
+    <string name="disable_navigation_bar_long_press">نیویگیشن بار کو دیر تک دبانا غیر فعال کریں</string>
+    <string name="disable_navigation_bar_long_press_description">ہوم، ایکسپلور اور پیغامات کے ٹیبز کو دبائے رکھنے سے جو کھلتا ہے، اسے بند کرنے دیتا ہے۔</string>
     <string name="hide_drawer_items">سائیڈ مینو کے آئٹمز چھپائیں</string>
     <string name="hide_drawer_items_description">سائیڈ مینو کی منتخب قطاریں چھپاتا ہے، جیسے Premium، منی اور اسپیسز۔</string>
     <string name="hide_notification_prompts">اطلاعات کے پرامپٹس چھپائیں</string>

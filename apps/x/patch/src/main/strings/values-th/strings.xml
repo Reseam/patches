@@ -66,6 +66,8 @@
     <string name="not_interested_button_description">เพิ่มปุ่มไม่สนใจที่แตะครั้งเดียวในโปรแกรมเล่นวิดีโอแบบเต็มหน้าจอ</string>
     <string name="customize_navigation_bar">ปรับแต่งแถบนำทาง</string>
     <string name="customize_navigation_bar_description">จัดลำดับ ซ่อน และแทนที่แท็บของแถบนำทาง</string>
+    <string name="disable_navigation_bar_long_press">ปิดการกดแถบนำทางค้าง</string>
+    <string name="disable_navigation_bar_long_press_description">ให้คุณปิดสิ่งที่เปิดขึ้นเมื่อกดแท็บหน้าแรก สำรวจ และข้อความค้างไว้</string>
     <string name="hide_drawer_items">ซ่อนรายการในลิ้นชัก</string>
     <string name="hide_drawer_items_description">ซ่อนแถวที่เลือกในลิ้นชัก เช่น Premium, Money และ Spaces</string>
     <string name="hide_notification_prompts">ซ่อนข้อความชวนเปิดการแจ้งเตือน</string>

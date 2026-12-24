@@ -66,6 +66,8 @@
     <string name="not_interested_button_description">Ajoute au lecteur plein écran un bouton pour signaler en un geste qu’une vidéo ne vous intéresse pas.</string>
     <string name="customize_navigation_bar">Personnaliser la barre de navigation</string>
     <string name="customize_navigation_bar_description">Réorganise, masque et remplace les onglets de la barre de navigation.</string>
+    <string name="disable_navigation_bar_long_press">Désactiver l’appui long sur la barre de navigation</string>
+    <string name="disable_navigation_bar_long_press_description">Permet de désactiver ce qu’ouvre un appui long sur les onglets Accueil, Explorer et Messages.</string>
     <string name="hide_drawer_items">Masquer des éléments du menu latéral</string>
     <string name="hide_drawer_items_description">Masque les lignes de votre choix dans le menu latéral, comme Premium, Argent et Spaces.</string>
     <string name="hide_notification_prompts">Masquer les invites de notifications</string>

@@ -289,6 +289,12 @@
     <string name="third_tab">Третья вкладка</string>
     <string name="fourth_tab">Четвёртая вкладка</string>
     <string name="fifth_tab">Пятая вкладка</string>
+    <string name="disable_home_long_press">Отключить долгое нажатие на «Главная»</string>
+    <string name="disable_home_long_press_summary">Удержание «Главная» больше не открывает смену аккаунта.</string>
+    <string name="disable_explore_long_press">Отключить долгое нажатие на «Обзор»</string>
+    <string name="disable_explore_long_press_summary">Удержание «Обзор» больше не открывает поиск.</string>
+    <string name="disable_messages_long_press">Отключить долгое нажатие на «Сообщения»</string>
+    <string name="disable_messages_long_press_summary">Удержание «Сообщения» больше не открывает поиск по сообщениям.</string>
     <string name="navigation_tab_home">Главная</string>
     <string name="navigation_tab_explore">Обзор</string>
     <string name="navigation_tab_grok">Grok</string>

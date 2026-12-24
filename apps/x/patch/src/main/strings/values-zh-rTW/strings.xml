@@ -66,6 +66,8 @@
     <string name="not_interested_button_description">在全螢幕影片播放器中新增一鍵「不感興趣」按鈕。</string>
     <string name="customize_navigation_bar">自訂導覽列</string>
     <string name="customize_navigation_bar_description">重新排列、隱藏和取代導覽列的分頁。</string>
+    <string name="disable_navigation_bar_long_press">停用長按導覽列</string>
+    <string name="disable_navigation_bar_long_press_description">可關閉長按「首頁」、「探索」和「訊息」分頁時開啟的功能。</string>
     <string name="hide_drawer_items">隱藏側邊選單項目</string>
     <string name="hide_drawer_items_description">隱藏側邊選單中選取的項目，例如 Premium、Money 和語音空間。</string>
     <string name="hide_notification_prompts">隱藏通知提示</string>

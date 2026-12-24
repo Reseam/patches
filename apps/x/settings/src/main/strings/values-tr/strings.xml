@@ -287,6 +287,12 @@
     <string name="third_tab">Üçüncü sekme</string>
     <string name="fourth_tab">Dördüncü sekme</string>
     <string name="fifth_tab">Beşinci sekme</string>
+    <string name="disable_home_long_press">Ana Sayfa sekmesine uzun basmayı kapat</string>
+    <string name="disable_home_long_press_summary">Ana Sayfa sekmesine basılı tutmak artık hesap değiştiriciyi açmaz.</string>
+    <string name="disable_explore_long_press">Keşfet sekmesine uzun basmayı kapat</string>
+    <string name="disable_explore_long_press_summary">Keşfet sekmesine basılı tutmak artık aramayı açmaz.</string>
+    <string name="disable_messages_long_press">Mesajlar sekmesine uzun basmayı kapat</string>
+    <string name="disable_messages_long_press_summary">Mesajlar sekmesine basılı tutmak artık mesaj aramasını açmaz.</string>
     <string name="navigation_tab_home">Ana Sayfa</string>
     <string name="navigation_tab_explore">Keşfet</string>
     <string name="navigation_tab_grok">Grok</string>

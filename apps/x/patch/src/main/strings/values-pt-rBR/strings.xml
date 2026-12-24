@@ -66,6 +66,8 @@
     <string name="not_interested_button_description">Adiciona ao player em tela cheia um botão Não tenho interesse de um toque.</string>
     <string name="customize_navigation_bar">Personalizar barra de navegação</string>
     <string name="customize_navigation_bar_description">Reordena, oculta e substitui as abas da barra de navegação.</string>
+    <string name="disable_navigation_bar_long_press">Desativar toque longo na barra de navegação</string>
+    <string name="disable_navigation_bar_long_press_description">Permite desativar o que abre ao segurar as abas Página Inicial, Explorar e Mensagens.</string>
     <string name="hide_drawer_items">Ocultar itens do menu lateral</string>
     <string name="hide_drawer_items_description">Oculta as linhas escolhidas do menu lateral, como Premium, Money e Espaços.</string>
     <string name="hide_notification_prompts">Ocultar pedidos de notificação</string>

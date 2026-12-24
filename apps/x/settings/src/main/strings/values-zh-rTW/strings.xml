@@ -286,6 +286,12 @@
     <string name="third_tab">第三個分頁</string>
     <string name="fourth_tab">第四個分頁</string>
     <string name="fifth_tab">第五個分頁</string>
+    <string name="disable_home_long_press">停用長按「首頁」</string>
+    <string name="disable_home_long_press_summary">長按「首頁」不再開啟帳號切換。</string>
+    <string name="disable_explore_long_press">停用長按「探索」</string>
+    <string name="disable_explore_long_press_summary">長按「探索」不再開啟搜尋。</string>
+    <string name="disable_messages_long_press">停用長按「訊息」</string>
+    <string name="disable_messages_long_press_summary">長按「訊息」不再開啟訊息搜尋。</string>
     <string name="navigation_tab_home">首頁</string>
     <string name="navigation_tab_explore">探索</string>
     <string name="navigation_tab_grok">Grok</string>

@@ -286,6 +286,12 @@
     <string name="third_tab">3 番目のタブ</string>
     <string name="fourth_tab">4 番目のタブ</string>
     <string name="fifth_tab">5 番目のタブ</string>
+    <string name="disable_home_long_press">ホームの長押しを無効にする</string>
+    <string name="disable_home_long_press_summary">ホームを長押ししてもアカウントの切り替えが開かなくなります。</string>
+    <string name="disable_explore_long_press">話題を検索の長押しを無効にする</string>
+    <string name="disable_explore_long_press_summary">話題を検索を長押ししても検索が開かなくなります。</string>
+    <string name="disable_messages_long_press">メッセージの長押しを無効にする</string>
+    <string name="disable_messages_long_press_summary">メッセージを長押ししてもメッセージの検索が開かなくなります。</string>
     <string name="navigation_tab_home">ホーム</string>
     <string name="navigation_tab_explore">話題を検索</string>
     <string name="navigation_tab_grok">Grok</string>

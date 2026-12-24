@@ -295,6 +295,12 @@
     <string name="third_tab">Third tab</string>
     <string name="fourth_tab">Fourth tab</string>
     <string name="fifth_tab">Fifth tab</string>
+    <string name="disable_home_long_press">Disable Home long-press</string>
+    <string name="disable_home_long_press_summary">Holding Home no longer opens the account switcher.</string>
+    <string name="disable_explore_long_press">Disable Explore long-press</string>
+    <string name="disable_explore_long_press_summary">Holding Explore no longer opens search.</string>
+    <string name="disable_messages_long_press">Disable Messages long-press</string>
+    <string name="disable_messages_long_press_summary">Holding Messages no longer opens message search.</string>
     <string name="navigation_tab_home">Home</string>
     <string name="navigation_tab_explore">Explore</string>
     <string name="navigation_tab_grok">Grok</string>

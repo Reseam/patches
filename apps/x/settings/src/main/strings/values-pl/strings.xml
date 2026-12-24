@@ -289,6 +289,12 @@
     <string name="third_tab">Trzecia karta</string>
     <string name="fourth_tab">Czwarta karta</string>
     <string name="fifth_tab">Piąta karta</string>
+    <string name="disable_home_long_press">Wyłącz przytrzymanie karty Strona główna</string>
+    <string name="disable_home_long_press_summary">Przytrzymanie karty Strona główna nie otwiera już przełączania kont.</string>
+    <string name="disable_explore_long_press">Wyłącz przytrzymanie karty Odkrywaj</string>
+    <string name="disable_explore_long_press_summary">Przytrzymanie karty Odkrywaj nie otwiera już wyszukiwania.</string>
+    <string name="disable_messages_long_press">Wyłącz przytrzymanie karty Wiadomości</string>
+    <string name="disable_messages_long_press_summary">Przytrzymanie karty Wiadomości nie otwiera już wyszukiwania wiadomości.</string>
     <string name="navigation_tab_home">Strona główna</string>
     <string name="navigation_tab_explore">Odkrywaj</string>
     <string name="navigation_tab_grok">Grok</string>

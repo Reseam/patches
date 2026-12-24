@@ -286,6 +286,12 @@
     <string name="third_tab">Tab thứ ba</string>
     <string name="fourth_tab">Tab thứ tư</string>
     <string name="fifth_tab">Tab thứ năm</string>
+    <string name="disable_home_long_press">Tắt nhấn giữ Trang chủ</string>
+    <string name="disable_home_long_press_summary">Nhấn giữ Trang chủ không còn mở trình chuyển tài khoản.</string>
+    <string name="disable_explore_long_press">Tắt nhấn giữ Khám phá</string>
+    <string name="disable_explore_long_press_summary">Nhấn giữ Khám phá không còn mở tìm kiếm.</string>
+    <string name="disable_messages_long_press">Tắt nhấn giữ Tin nhắn</string>
+    <string name="disable_messages_long_press_summary">Nhấn giữ Tin nhắn không còn mở tìm kiếm tin nhắn.</string>
     <string name="navigation_tab_home">Trang chủ</string>
     <string name="navigation_tab_explore">Khám phá</string>
     <string name="navigation_tab_grok">Grok</string>

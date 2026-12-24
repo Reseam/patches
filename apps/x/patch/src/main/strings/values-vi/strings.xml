@@ -66,6 +66,8 @@
     <string name="not_interested_button_description">Thêm nút Không quan tâm một chạm vào trình phát video toàn màn hình.</string>
     <string name="customize_navigation_bar">Tùy chỉnh thanh điều hướng</string>
     <string name="customize_navigation_bar_description">Sắp xếp lại, ẩn và thay thế các tab của thanh điều hướng.</string>
+    <string name="disable_navigation_bar_long_press">Tắt nhấn giữ thanh điều hướng</string>
+    <string name="disable_navigation_bar_long_press_description">Cho phép bạn tắt những gì mở ra khi nhấn giữ các tab Trang chủ, Khám phá và Tin nhắn.</string>
     <string name="hide_drawer_items">Ẩn mục trong ngăn</string>
     <string name="hide_drawer_items_description">Ẩn các hàng đã chọn trong ngăn, như Premium, Money và Spaces.</string>
     <string name="hide_notification_prompts">Ẩn lời nhắc thông báo</string>

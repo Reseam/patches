@@ -66,6 +66,8 @@
     <string name="not_interested_button_description">फ़ुल-स्क्रीन वीडियो प्लेयर में एक टैप वाला Not interested बटन जोड़ता है।</string>
     <string name="customize_navigation_bar">नेविगेशन बार अपने हिसाब से बदलें</string>
     <string name="customize_navigation_bar_description">नेविगेशन बार के टैब का क्रम बदलता है, उन्हें छिपाता है और बदलता है।</string>
+    <string name="disable_navigation_bar_long_press">नेविगेशन बार को देर तक दबाना बंद करें</string>
+    <string name="disable_navigation_bar_long_press_description">Home, Explore और मैसेज टैब को दबाए रखने पर जो खुलता है, उसे बंद करने देता है।</string>
     <string name="hide_drawer_items">ड्रॉअर के आइटम छिपाएँ</string>
     <string name="hide_drawer_items_description">ड्रॉअर की चुनी हुई पंक्तियाँ छिपाता है, जैसे Premium, Money और Spaces।</string>
     <string name="hide_notification_prompts">नोटिफ़िकेशन के सुझाव छिपाएँ</string>

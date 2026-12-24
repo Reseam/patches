@@ -286,6 +286,12 @@
     <string name="third_tab">แท็บที่สาม</string>
     <string name="fourth_tab">แท็บที่สี่</string>
     <string name="fifth_tab">แท็บที่ห้า</string>
+    <string name="disable_home_long_press">ปิดการกดหน้าแรกค้าง</string>
+    <string name="disable_home_long_press_summary">การกดหน้าแรกค้างไว้จะไม่เปิดตัวสลับบัญชีอีก</string>
+    <string name="disable_explore_long_press">ปิดการกดสำรวจค้าง</string>
+    <string name="disable_explore_long_press_summary">การกดสำรวจค้างไว้จะไม่เปิดการค้นหาอีก</string>
+    <string name="disable_messages_long_press">ปิดการกดข้อความค้าง</string>
+    <string name="disable_messages_long_press_summary">การกดข้อความค้างไว้จะไม่เปิดการค้นหาข้อความอีก</string>
     <string name="navigation_tab_home">หน้าแรก</string>
     <string name="navigation_tab_explore">สำรวจ</string>
     <string name="navigation_tab_grok">Grok</string>

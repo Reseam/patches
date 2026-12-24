@@ -66,6 +66,8 @@
     <string name="not_interested_button_description">Dodaje do pełnoekranowego odtwarzacza przycisk Nie interesuje mnie to, działający jednym dotknięciem.</string>
     <string name="customize_navigation_bar">Dostosuj pasek nawigacji</string>
     <string name="customize_navigation_bar_description">Zmienia kolejność, ukrywa i zastępuje karty paska nawigacji.</string>
+    <string name="disable_navigation_bar_long_press">Wyłącz przytrzymanie paska nawigacji</string>
+    <string name="disable_navigation_bar_long_press_description">Pozwala wyłączyć to, co otwiera przytrzymanie kart Strona główna, Odkrywaj i Wiadomości.</string>
     <string name="hide_drawer_items">Ukryj elementy panelu bocznego</string>
     <string name="hide_drawer_items_description">Ukrywa wybrane wiersze panelu bocznego, np. Premium, Money i Spaces.</string>
     <string name="hide_notification_prompts">Ukryj prośby o powiadomienia</string>

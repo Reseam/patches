@@ -66,6 +66,8 @@
     <string name="not_interested_button_description">دکمهٔ «علاقه‌ای ندارم» را با یک ضربه به پخش‌کنندهٔ تمام‌صفحه اضافه می‌کند.</string>
     <string name="customize_navigation_bar">سفارشی‌سازی نوار پیمایش</string>
     <string name="customize_navigation_bar_description">ترتیب برگه‌های نوار پیمایش را تغییر می‌دهد و آن‌ها را پنهان یا جایگزین می‌کند.</string>
+    <string name="disable_navigation_bar_long_press">غیرفعال کردن لمس طولانی نوار پیمایش</string>
+    <string name="disable_navigation_bar_long_press_description">به شما امکان می‌دهد آنچه را با نگه داشتن برگه‌های خانه، کاوش و پیام‌ها باز می‌شود غیرفعال کنید.</string>
     <string name="hide_drawer_items">پنهان کردن موارد منوی کناری</string>
     <string name="hide_drawer_items_description">ردیف‌های انتخابی منوی کناری مانند Premium، Money و Spaces را پنهان می‌کند.</string>
     <string name="hide_notification_prompts">پنهان کردن درخواست‌های اعلان</string>

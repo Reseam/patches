@@ -288,6 +288,12 @@
     <string name="third_tab">علامة التبويب الثالثة</string>
     <string name="fourth_tab">علامة التبويب الرابعة</string>
     <string name="fifth_tab">علامة التبويب الخامسة</string>
+    <string name="disable_home_long_press">تعطيل الضغط مع الاستمرار على الرئيسية</string>
+    <string name="disable_home_long_press_summary">لم يعد الضغط مع الاستمرار على «الرئيسية» يفتح تبديل الحسابات.</string>
+    <string name="disable_explore_long_press">تعطيل الضغط مع الاستمرار على استكشاف</string>
+    <string name="disable_explore_long_press_summary">لم يعد الضغط مع الاستمرار على «استكشاف» يفتح البحث.</string>
+    <string name="disable_messages_long_press">تعطيل الضغط مع الاستمرار على الرسائل</string>
+    <string name="disable_messages_long_press_summary">لم يعد الضغط مع الاستمرار على «الرسائل» يفتح البحث في الرسائل.</string>
     <string name="navigation_tab_home">الرئيسية</string>
     <string name="navigation_tab_explore">استكشاف</string>
     <string name="navigation_tab_grok">Grok</string>

@@ -287,6 +287,12 @@
     <string name="third_tab">Terceira aba</string>
     <string name="fourth_tab">Quarta aba</string>
     <string name="fifth_tab">Quinta aba</string>
+    <string name="disable_home_long_press">Desativar toque longo em Página Inicial</string>
+    <string name="disable_home_long_press_summary">Segurar Página Inicial não abre mais a troca de conta.</string>
+    <string name="disable_explore_long_press">Desativar toque longo em Explorar</string>
+    <string name="disable_explore_long_press_summary">Segurar Explorar não abre mais a busca.</string>
+    <string name="disable_messages_long_press">Desativar toque longo em Mensagens</string>
+    <string name="disable_messages_long_press_summary">Segurar Mensagens não abre mais a busca de mensagens.</string>
     <string name="navigation_tab_home">Página Inicial</string>
     <string name="navigation_tab_explore">Explorar</string>
     <string name="navigation_tab_grok">Grok</string>

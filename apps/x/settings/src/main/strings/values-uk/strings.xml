@@ -289,6 +289,12 @@
     <string name="third_tab">Третя вкладка</string>
     <string name="fourth_tab">Четверта вкладка</string>
     <string name="fifth_tab">П’ята вкладка</string>
+    <string name="disable_home_long_press">Вимкнути довге натискання «Головна»</string>
+    <string name="disable_home_long_press_summary">Утримання «Головна» більше не відкриває перемикання облікових записів.</string>
+    <string name="disable_explore_long_press">Вимкнути довге натискання «Огляд»</string>
+    <string name="disable_explore_long_press_summary">Утримання «Огляд» більше не відкриває пошук.</string>
+    <string name="disable_messages_long_press">Вимкнути довге натискання «Повідомлення»</string>
+    <string name="disable_messages_long_press_summary">Утримання «Повідомлення» більше не відкриває пошук повідомлень.</string>
     <string name="navigation_tab_home">Головна</string>
     <string name="navigation_tab_explore">Огляд</string>
     <string name="navigation_tab_grok">Grok</string>

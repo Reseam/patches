@@ -286,6 +286,12 @@
     <string name="third_tab">Tab ketiga</string>
     <string name="fourth_tab">Tab keempat</string>
     <string name="fifth_tab">Tab kelima</string>
+    <string name="disable_home_long_press">Nonaktifkan tekan lama Beranda</string>
+    <string name="disable_home_long_press_summary">Menahan Beranda tidak lagi membuka pengalih akun.</string>
+    <string name="disable_explore_long_press">Nonaktifkan tekan lama Jelajahi</string>
+    <string name="disable_explore_long_press_summary">Menahan Jelajahi tidak lagi membuka pencarian.</string>
+    <string name="disable_messages_long_press">Nonaktifkan tekan lama Pesan</string>
+    <string name="disable_messages_long_press_summary">Menahan Pesan tidak lagi membuka pencarian pesan.</string>
     <string name="navigation_tab_home">Beranda</string>
     <string name="navigation_tab_explore">Jelajahi</string>
     <string name="navigation_tab_grok">Grok</string>

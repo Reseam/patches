@@ -66,6 +66,8 @@
     <string name="not_interested_button_description">Añade al reproductor a pantalla completa un botón No me interesa de un solo toque.</string>
     <string name="customize_navigation_bar">Personalizar barra de navegación</string>
     <string name="customize_navigation_bar_description">Reordena, oculta y sustituye las pestañas de la barra de navegación.</string>
+    <string name="disable_navigation_bar_long_press">Desactivar pulsación larga de la barra de navegación</string>
+    <string name="disable_navigation_bar_long_press_description">Te permite desactivar lo que se abre al mantener pulsadas las pestañas Inicio, Explorar y Mensajes.</string>
     <string name="hide_drawer_items">Ocultar elementos del menú lateral</string>
     <string name="hide_drawer_items_description">Oculta las filas que elijas del menú lateral, como Premium, Dinero y Espacios.</string>
     <string name="hide_notification_prompts">Ocultar avisos de notificaciones</string>

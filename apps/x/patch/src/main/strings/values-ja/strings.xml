@@ -66,6 +66,8 @@
     <string name="not_interested_button_description">全画面の動画プレーヤーに、1 回のタップで使える「興味がない」ボタンを追加します。</string>
     <string name="customize_navigation_bar">ナビゲーションバーをカスタマイズ</string>
     <string name="customize_navigation_bar_description">ナビゲーションバーのタブを並べ替え、非表示、置き換えできます。</string>
+    <string name="disable_navigation_bar_long_press">ナビゲーションバーの長押しを無効にする</string>
+    <string name="disable_navigation_bar_long_press_description">ホーム、話題を検索、メッセージのタブを長押ししたときに開くものをオフにできます。</string>
     <string name="hide_drawer_items">ドロワーの項目を非表示</string>
     <string name="hide_drawer_items_description">Premium、マネー、スペースなど、ドロワーの選んだ行を非表示にします。</string>
     <string name="hide_notification_prompts">通知の案内を非表示</string>

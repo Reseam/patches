@@ -287,6 +287,12 @@
     <string name="third_tab">تیسرا ٹیب</string>
     <string name="fourth_tab">چوتھا ٹیب</string>
     <string name="fifth_tab">پانچواں ٹیب</string>
+    <string name="disable_home_long_press">ہوم کو دیر تک دبانا غیر فعال کریں</string>
+    <string name="disable_home_long_press_summary">ہوم کو دبائے رکھنے سے اب اکاؤنٹ بدلنے کا مینو نہیں کھلتا۔</string>
+    <string name="disable_explore_long_press">ایکسپلور کو دیر تک دبانا غیر فعال کریں</string>
+    <string name="disable_explore_long_press_summary">ایکسپلور کو دبائے رکھنے سے اب تلاش نہیں کھلتی۔</string>
+    <string name="disable_messages_long_press">پیغامات کو دیر تک دبانا غیر فعال کریں</string>
+    <string name="disable_messages_long_press_summary">پیغامات کو دبائے رکھنے سے اب پیغامات کی تلاش نہیں کھلتی۔</string>
     <string name="navigation_tab_home">ہوم</string>
     <string name="navigation_tab_explore">ایکسپلور</string>
     <string name="navigation_tab_grok">Grok</string>

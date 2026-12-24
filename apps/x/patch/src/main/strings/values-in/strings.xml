@@ -66,6 +66,8 @@
     <string name="not_interested_button_description">Menambahkan tombol Tidak tertarik sekali ketuk ke pemutar video layar penuh.</string>
     <string name="customize_navigation_bar">Sesuaikan bilah navigasi</string>
     <string name="customize_navigation_bar_description">Mengurutkan ulang, menyembunyikan, dan mengganti tab bilah navigasi.</string>
+    <string name="disable_navigation_bar_long_press">Nonaktifkan tekan lama bilah navigasi</string>
+    <string name="disable_navigation_bar_long_press_description">Memungkinkan Anda menonaktifkan apa yang terbuka saat menahan tab Beranda, Jelajahi, dan Pesan.</string>
     <string name="hide_drawer_items">Sembunyikan item laci</string>
     <string name="hide_drawer_items_description">Menyembunyikan baris laci yang dipilih, seperti Premium, Money, dan Spaces.</string>
     <string name="hide_notification_prompts">Sembunyikan ajakan notifikasi</string>

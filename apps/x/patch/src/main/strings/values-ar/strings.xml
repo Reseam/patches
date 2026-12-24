@@ -66,6 +66,8 @@
     <string name="not_interested_button_description">يضيف إلى مشغّل الفيديو بملء الشاشة زر «لست مهتمًا» بنقرة واحدة.</string>
     <string name="customize_navigation_bar">تخصيص شريط التنقل</string>
     <string name="customize_navigation_bar_description">يعيد ترتيب علامات تبويب شريط التنقل ويُخفيها ويستبدلها.</string>
+    <string name="disable_navigation_bar_long_press">تعطيل الضغط مع الاستمرار على شريط التنقل</string>
+    <string name="disable_navigation_bar_long_press_description">يتيح لك إيقاف ما يفتحه الضغط مع الاستمرار على علامات التبويب «الرئيسية» و«استكشاف» و«الرسائل».</string>
     <string name="hide_drawer_items">إخفاء عناصر القائمة الجانبية</string>
     <string name="hide_drawer_items_description">يُخفي صفوفًا تختارها من القائمة الجانبية، مثل Premium وMoney والمساحات.</string>
     <string name="hide_notification_prompts">إخفاء دعوات الإشعارات</string>

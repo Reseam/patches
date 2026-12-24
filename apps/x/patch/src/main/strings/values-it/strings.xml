@@ -66,6 +66,8 @@
     <string name="not_interested_button_description">Aggiunge al player a schermo intero un pulsante Non mi interessa con un solo tocco.</string>
     <string name="customize_navigation_bar">Personalizza la barra di navigazione</string>
     <string name="customize_navigation_bar_description">Riordina, nasconde e sostituisce le schede della barra di navigazione.</string>
+    <string name="disable_navigation_bar_long_press">Disattiva la pressione prolungata sulla barra di navigazione</string>
+    <string name="disable_navigation_bar_long_press_description">Permette di disattivare ciò che si apre tenendo premute le schede Home, Esplora e Messaggi.</string>
     <string name="hide_drawer_items">Nascondi le voci del menu laterale</string>
     <string name="hide_drawer_items_description">Nasconde le righe che scegli nel menu laterale, come Premium, Denaro e Spazi.</string>
     <string name="hide_notification_prompts">Nascondi le richieste di notifica</string>

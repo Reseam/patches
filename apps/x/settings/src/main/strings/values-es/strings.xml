@@ -287,6 +287,12 @@
     <string name="third_tab">Tercera pestaña</string>
     <string name="fourth_tab">Cuarta pestaña</string>
     <string name="fifth_tab">Quinta pestaña</string>
+    <string name="disable_home_long_press">Desactivar pulsación larga de Inicio</string>
+    <string name="disable_home_long_press_summary">Mantener pulsado Inicio ya no abre el cambio de cuenta.</string>
+    <string name="disable_explore_long_press">Desactivar pulsación larga de Explorar</string>
+    <string name="disable_explore_long_press_summary">Mantener pulsado Explorar ya no abre la búsqueda.</string>
+    <string name="disable_messages_long_press">Desactivar pulsación larga de Mensajes</string>
+    <string name="disable_messages_long_press_summary">Mantener pulsado Mensajes ya no abre la búsqueda de mensajes.</string>
     <string name="navigation_tab_home">Inicio</string>
     <string name="navigation_tab_explore">Explorar</string>
     <string name="navigation_tab_grok">Grok</string>

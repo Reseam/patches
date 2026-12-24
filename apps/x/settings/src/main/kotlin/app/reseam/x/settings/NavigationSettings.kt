@@ -17,6 +17,9 @@ object NavigationSettings : SettingsGroup(XStrings, X_KEYS) {
     val thirdTab by choice(default = "grok", choices = navigationTabs, icon = Vector.lucide("panel-bottom"))
     val fourthTab by choice(default = "notifications", choices = navigationTabs, icon = Vector.lucide("panel-bottom"))
     val fifthTab by choice(default = "dm", choices = navigationTabs, icon = Vector.lucide("panel-bottom"))
+    val disableHomeLongPress by toggle(default = false, icon = Vector.lucide("house"))
+    val disableExploreLongPress by toggle(default = false, icon = Vector.lucide("search"))
+    val disableMessagesLongPress by toggle(default = false, icon = Vector.lucide("message-circle"))
 }
 
 private val navigationTabs =

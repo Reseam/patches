@@ -66,6 +66,8 @@
     <string name="not_interested_button_description">Добавляет в полноэкранный плеер кнопку «Неинтересно», которая срабатывает одним касанием.</string>
     <string name="customize_navigation_bar">Настроить панель навигации</string>
     <string name="customize_navigation_bar_description">Меняет порядок вкладок панели навигации, скрывает и заменяет их.</string>
+    <string name="disable_navigation_bar_long_press">Отключить долгое нажатие на панели навигации</string>
+    <string name="disable_navigation_bar_long_press_description">Позволяет отключить то, что открывается при удержании вкладок «Главная», «Обзор» и «Сообщения».</string>
     <string name="hide_drawer_items">Скрыть пункты бокового меню</string>
     <string name="hide_drawer_items_description">Скрывает выбранные строки бокового меню, например Premium, «Деньги» и Spaces.</string>
     <string name="hide_notification_prompts">Скрыть предложения включить уведомления</string>

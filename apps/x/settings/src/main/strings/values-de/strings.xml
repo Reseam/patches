@@ -287,6 +287,12 @@
     <string name="third_tab">Dritter Tab</string>
     <string name="fourth_tab">Vierter Tab</string>
     <string name="fifth_tab">Fünfter Tab</string>
+    <string name="disable_home_long_press">Langes Drücken auf „Start“ deaktivieren</string>
+    <string name="disable_home_long_press_summary">Langes Drücken auf „Start“ öffnet den Kontowechsel nicht mehr.</string>
+    <string name="disable_explore_long_press">Langes Drücken auf „Entdecken“ deaktivieren</string>
+    <string name="disable_explore_long_press_summary">Langes Drücken auf „Entdecken“ öffnet die Suche nicht mehr.</string>
+    <string name="disable_messages_long_press">Langes Drücken auf „Nachrichten“ deaktivieren</string>
+    <string name="disable_messages_long_press_summary">Langes Drücken auf „Nachrichten“ öffnet die Nachrichtensuche nicht mehr.</string>
     <string name="navigation_tab_home">Start</string>
     <string name="navigation_tab_explore">Entdecken</string>
     <string name="navigation_tab_grok">Grok</string>
