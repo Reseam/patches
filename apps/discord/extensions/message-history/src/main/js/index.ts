@@ -23,8 +23,9 @@ interface Message {
     content: string;
 }
 
-// A message as Discord's API sends it, the form the archive keeps so either client can show it again.
-type ApiMessage = Message & Record<string, unknown>;
+// A message as Discord's API sends it, the form the archive keeps so either client can show it again. Only
+// messages Discord makes on this phone, such as an upload in progress or a notice, have a state.
+type ApiMessage = Message & { state?: string } & Record<string, unknown>;
 
 interface Action {
     type: string;
@@ -73,8 +74,12 @@ function recordShown(message: Message): Shown {
     return shown;
 }
 
+const isLocal = (messageId: string) => apiMessages.get(messageId)?.state !== undefined;
+
 const canKeep = (channelId: string, messageId: string) =>
-    shownMessages.has(messageKey(channelId, messageId)) && ChannelMessages.getOrCreate(channelId).has(messageId);
+    !isLocal(messageId) &&
+    shownMessages.has(messageKey(channelId, messageId)) &&
+    ChannelMessages.getOrCreate(channelId).has(messageId);
 
 function keepDeleted(channelId: string, messageIds: string[]) {
     for (const id of messageIds) {
@@ -190,7 +195,8 @@ export function recordEdit(message: Message, update: any, updated: Message) {
     const shown = shownMessages.get(messageKey(message.channel_id, message.id));
     const isTextEdit =
         update.edited_timestamp != null && typeof update.content === "string" && updated.content !== message.content;
-    if (shown?.canRecordEdit && isTextEdit && String(update.edited_timestamp) !== shown.editedAt) {
+    // A bot's reply has no text until the bot has thought of it.
+    if (shown?.canRecordEdit && shown.text !== "" && isTextEdit && String(update.edited_timestamp) !== shown.editedAt) {
         shown.editedAt = String(update.edited_timestamp);
         shown.canRecordEdit = false;
         const edits = [...(archived().edits.get(message.id) ?? []), shown.text.slice(0, MAX_EDIT_LENGTH)].slice(-MAX_EDITS);

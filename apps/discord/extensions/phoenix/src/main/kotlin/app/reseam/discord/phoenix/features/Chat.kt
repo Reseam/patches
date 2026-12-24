@@ -9,12 +9,15 @@ import app.reseam.discord.phoenix.Messages
 import app.reseam.discord.phoenix.WireValue
 import app.reseam.discord.phoenix.bridge.Gate
 import app.reseam.discord.phoenix.bridge.application
-import app.reseam.discord.phoenix.discord.AllowedMentions
 import app.reseam.discord.phoenix.rest.CreateMessage
 import app.reseam.discord.phoenix.rest.Rest
 import app.reseam.discord.phoenix.snowflakeTime
 import app.reseam.discord.phoenix.ui.Views
+import app.reseam.discord.phoenix.ui.accessibilityChecked
+import app.reseam.discord.phoenix.ui.accessibilityTapLabel
 import app.reseam.discord.phoenix.ui.field
+import app.reseam.discord.phoenix.ui.on
+import app.reseam.discord.phoenix.ui.spans
 import app.reseam.discord.phoenix.ui.text
 import app.reseam.discord.phoenix.ui.view
 import app.reseam.discord.phoenix.ui.with
@@ -99,30 +102,41 @@ fun quickReplyAndDelete(gate: Gate) {
     gate { QuickActions(own) }
 }
 
+private val REPLY_PING = view { accessibilityId("composer.reply_mention") }
+
+// Turns the reply bar's own switch off whenever Discord turned it on, also for a reply that takes over an open bar.
 @Export
 fun repliesWithoutPings(gate: Gate) = gate {
-    Rest.edit(CreateMessage) { send ->
-        val message = send.body
-        if (message.messageReference == null) return@edit
-        // Without allowed mentions Discord parses every kind.
-        val mentions = message.allowedMentions ?: AllowedMentions().apply { parse = mutableListOf("users", "roles", "everyone") }
-        message.allowedMentions = mentions.apply { repliedUser = false }
+    val wanted = ConcurrentHashMap.newKeySet<Int>()
+    val turningOff = ConcurrentHashMap.newKeySet<Int>()
+    Views.on(REPLY_PING, "press") { switch, _ ->
+        if (switch.accessibilityChecked == true) wanted -= switch.id else wanted += switch.id
+        true
+    }
+    Views.edit(REPLY_PING) {
+        if (accessibilityChecked != true) turningOff -= id
+        else if (id !in wanted && turningOff.add(id)) Views.send(this, "press")
     }
 }
 
-// Discord's own Reveal spoilers, the action its screen reader offers on a message with spoilers.
+// Discord's own Reveal spoilers, the action its screen reader offers on text with spoilers. On other text the same
+// tap opens its link, such as the Dismiss of a message only the user can see, and is named by the link's words.
 @Export
 fun revealSpoilers(gate: Gate) = gate {
-    val revealed = ConcurrentHashMap.newKeySet<Int>()
-    Views.edit(view { matching(TEXT); on("accessibilityTap"); within(MESSAGE_ROW) }) {
-        if (revealed.add(id)) Views.send(this, "accessibilityTap")
+    val revealing = ConcurrentHashMap.newKeySet<Int>()
+    Views.edit(view { matching(TEXT); within(MESSAGE_ROW) }) {
+        val action = accessibilityTapLabel?.takeIf { "accessibilityTap" in on.orEmpty() }
+        val shown = spans?.joinToString("") { it.text.orEmpty() } ?: text.orEmpty()
+        if (action == null || action in shown) revealing -= id
+        else if (revealing.add(id)) Views.send(this, "accessibilityTap")
     }
 }
 
 @Export
 fun reviewDb(gate: Gate) = gate { Reviews() }
 
-// A blocked group is collapsed to a row holding one pressable label until Discord's own press opens it.
+// A blocked group is collapsed to a row holding one pressable label until Discord's own press opens it. It is a row
+// of the message list itself, unlike a button inside a message.
 @Export
 fun showBlockedMessages(gate: Gate) = gate {
     BlockedUsers.follow()
@@ -135,7 +149,7 @@ fun showBlockedMessages(gate: Gate) = gate {
         lacks(MESSAGE_ROW)
         within(MESSAGE_LIST)
     }
-    Views.edit(collapsed) { if (BlockedUsers.any && opened.add(id)) Views.send(this, "press") }
+    Views.edit(collapsed) { if (parent?.parent?.kind == "list" && BlockedUsers.any && opened.add(id)) Views.send(this, "press") }
 }
 
 // Discord's own Leaving Discord warning, answered with its primary button.

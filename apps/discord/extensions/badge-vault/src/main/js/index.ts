@@ -17,7 +17,7 @@ interface BadgeRows {
 
 const vault = NativeModules.ReseamBadgeVault;
 
-// Accounts with Discord's badge directory draw a profile's catalog badges, the rest its plain ones.
+// Discord draws a profile's catalog badges once it has them, its plain ones until then.
 export function addVaultBadges(rows: BadgeRows): BadgeRows {
     const added: VaultBadge[] = JSON.parse(vault.badgesOf(rows.userId));
     if (added.length === 0) return rows;

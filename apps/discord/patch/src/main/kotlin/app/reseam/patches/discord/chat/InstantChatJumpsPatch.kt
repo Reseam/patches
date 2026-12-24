@@ -27,11 +27,20 @@ val instantChatJumps = patch(DiscordPatchStrings.instantChatJumps) {
         gate(DiscordSettings.instantChatJumps) {
             phoenix(Chat.instantChatJumps)
             computeScrollData.after { returnValue(InstantChatJumps.instant(result)) }
+            scrollToRow.setArgument(2, "animated", false)
         }
     }
 }
 
+/** Where to scroll once rows that hold the message are loaded. */
 private val computeScrollData = function {
     name("computeScrollData")
     paramCount(1)
+}
+
+/** Scrolls to a message the chat already shows. */
+private val scrollToRow = function {
+    name("scrollTo")
+    strings("DCDChatManager", "highlight")
+    paramCount(3)
 }

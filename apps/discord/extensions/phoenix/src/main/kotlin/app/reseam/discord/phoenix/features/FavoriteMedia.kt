@@ -26,7 +26,7 @@ private const val FAVORITE = "reseam.favorite-media"
 private val VIEWER_HEADER = view { accessibilityId("viewer-header") }
 private val VIEWER_MENU = view { child(view { child(icon("ic_mana_more_vertical")) }); within(VIEWER_HEADER) }
 private val VIEWER_ACTIONS = view { child(VIEWER_MENU) }
-private val VIEWER_PAGES = view { kind("hscroll"); within(view { kind("modal"); contains(VIEWER_HEADER) }) }
+private val VIEWER_PAGES = view { kind("hscroll"); within(view { accessibilityId("media-viewer") }) }
 
 // A star after the media viewer's menu: the image or video shown joins the GIF favorites, the way Discord's
 // own star adds a GIF on its other client.
@@ -34,7 +34,7 @@ internal object FavoriteMedia {
     private val favoriteTint by lazy { application.getColor(application.identifier("yellow_300", "color")).toLong() }
 
     init {
-        Views.append(VIEWER_ACTIONS) { actions -> shown()?.let { gif -> FavoriteGifs.contains(gif.url)?.let { star(actions, it) } } }
+        Views.append(VIEWER_ACTIONS) { actions -> shown()?.let { gif -> FavoriteGifs.contains(gif)?.let { star(actions, it) } } }
         Views.on(view { accessibilityId(FAVORITE) }, "press") { _, _ ->
             shown()?.let(FavoriteGifs::toggle)
             false

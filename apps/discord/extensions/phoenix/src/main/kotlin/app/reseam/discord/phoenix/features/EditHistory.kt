@@ -25,12 +25,10 @@ private const val QUOTE_BAR_ALPHA = 0x66000000L
 // Up to three earlier versions of an edited message under its text, newest first, quoted the way
 // Discord draws a blockquote: muted text beside a bar.
 internal class EditHistory(private val archive: MessageArchive) {
-    private val shown = object : LinkedHashMap<String, String>(16, 0.75f, true) {
-        override fun removeEldestEntry(eldest: MutableMap.MutableEntry<String, String>) = size > MAX_MESSAGES
-    }
+    private val shown = lastUsed<String, String>(MAX_MESSAGES)
 
     init {
-        Messages.edit { message -> if (record(message.id, message.content)) Views.refresh() }
+        Messages.onReceived { message -> if (record(message.id, message.content)) Views.refresh() }
         Views.append(MessageContent) { content, message -> archive.edits(message).ifEmpty { null }?.let { history(content, it.asReversed()) } }
     }
 
@@ -62,7 +60,8 @@ internal class EditHistory(private val archive: MessageArchive) {
     // Whether [text] is an edit of what the message showed before.
     private fun record(id: String, text: String): Boolean {
         val before = synchronized(shown) { shown.put(id, text) }
-        if (before == null || before == text) return false
+        // A bot's reply has no text until the bot has thought of it.
+        if (before.isNullOrEmpty() || before == text) return false
         archive.setEdits(id, (archive.edits(id) + before).takeLast(MAX_EDITS))
         return true
     }

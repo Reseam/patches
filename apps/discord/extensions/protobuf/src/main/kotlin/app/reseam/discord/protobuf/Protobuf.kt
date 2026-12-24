@@ -1,20 +1,26 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-package app.reseam.discord.phoenix.features
+package app.reseam.discord.protobuf
 
+import android.util.Base64
 import java.io.ByteArrayOutputStream
 
 // The top-level fields of a protobuf message, each with its value's bytes as they are on the wire.
 // A length-delimited value holds only its payload.
-internal class ProtoField(val number: Int, val type: Int, val value: ByteArray)
+class ProtoField(val number: Int, val type: Int, val value: ByteArray)
 
 private const val VARINT = 0
 private const val FIXED64 = 1
 private const val LENGTH_DELIMITED = 2
 private const val FIXED32 = 5
 
-internal fun protoFields(message: ByteArray): List<ProtoField> = buildList {
+/** The fields of user settings, which Discord sends in base64. */
+fun settingsFields(settings: String): List<ProtoField> = protoFields(Base64.decode(settings, Base64.DEFAULT))
+
+fun List<ProtoField>.toSettings(): String = Base64.encodeToString(protoMessage(this), Base64.NO_WRAP)
+
+fun protoFields(message: ByteArray): List<ProtoField> = buildList {
     var at = 0
     fun varint(): Long {
         var value = 0L
@@ -43,7 +49,7 @@ internal fun protoFields(message: ByteArray): List<ProtoField> = buildList {
     }
 }
 
-internal fun protoMessage(fields: List<ProtoField>): ByteArray = ByteArrayOutputStream().apply {
+fun protoMessage(fields: List<ProtoField>): ByteArray = ByteArrayOutputStream().apply {
     for (field in fields) {
         writeVarint((field.number.toLong() shl 3) or field.type.toLong())
         if (field.type == LENGTH_DELIMITED) writeVarint(field.value.size.toLong())
@@ -51,13 +57,13 @@ internal fun protoMessage(fields: List<ProtoField>): ByteArray = ByteArrayOutput
     }
 }.toByteArray()
 
-internal fun varintField(number: Int, value: Long) = ProtoField(number, VARINT, ByteArrayOutputStream().apply { writeVarint(value) }.toByteArray())
+fun varintField(number: Int, value: Long) = ProtoField(number, VARINT, ByteArrayOutputStream().apply { writeVarint(value) }.toByteArray())
 
-internal fun stringField(number: Int, value: String) = ProtoField(number, LENGTH_DELIMITED, value.toByteArray())
+fun stringField(number: Int, value: String) = ProtoField(number, LENGTH_DELIMITED, value.toByteArray())
 
-internal fun messageField(number: Int, fields: List<ProtoField>) = ProtoField(number, LENGTH_DELIMITED, protoMessage(fields))
+fun messageField(number: Int, fields: List<ProtoField>) = ProtoField(number, LENGTH_DELIMITED, protoMessage(fields))
 
-internal val ProtoField.varint: Long
+val ProtoField.varint: Long
     get() = value.foldIndexed(0L) { index, sum, byte -> sum or ((byte.toLong() and 0x7F) shl (7 * index)) }
 
 private fun ByteArrayOutputStream.writeVarint(value: Long) {

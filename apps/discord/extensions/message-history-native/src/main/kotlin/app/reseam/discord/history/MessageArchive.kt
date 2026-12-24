@@ -31,7 +31,8 @@ class MessageArchive private constructor(private val file: File) {
     init {
         file.readAtomically().takeIf(String::isNotEmpty)?.let(::JSONObject)?.let { saved ->
             saved.getJSONObject("edits").let { all -> all.keys().forEach { edits[it] = all.getJSONArray(it).strings() } }
-            if (savesKept) saved.getJSONArray("kept").objects().forEach { kept[it.getString("id")] = it } else save()
+            // Cancelled uploads, which earlier versions kept, have a state, as no message from Discord does.
+            if (savesKept) saved.getJSONArray("kept").objects().filterNot { it.has("state") }.forEach { kept[it.getString("id")] = it } else save()
         }
     }
 

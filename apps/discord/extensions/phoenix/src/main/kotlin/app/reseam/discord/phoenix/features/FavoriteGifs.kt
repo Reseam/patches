@@ -3,21 +3,25 @@
 
 package app.reseam.discord.phoenix.features
 
-import android.util.Base64
+import android.net.Uri
 import android.util.Log
 import app.reseam.discord.phoenix.gateway.Gateway
-import app.reseam.discord.phoenix.gateway.GatewayEvent
-import app.reseam.discord.phoenix.json.DiscordObject
 import app.reseam.discord.phoenix.rest.GetUserSettingsProto
 import app.reseam.discord.phoenix.rest.ModifyUserSettingsProto
 import app.reseam.discord.phoenix.rest.Rest
 import app.reseam.discord.phoenix.ui.Views
+import app.reseam.discord.protobuf.ProtoField
+import app.reseam.discord.protobuf.messageField
+import app.reseam.discord.protobuf.protoFields
+import app.reseam.discord.protobuf.settingsFields
+import app.reseam.discord.protobuf.stringField
+import app.reseam.discord.protobuf.toSettings
+import app.reseam.discord.protobuf.varint
+import app.reseam.discord.protobuf.varintField
 import java.util.concurrent.atomic.AtomicBoolean
-import org.json.JSONObject
 
 // Discord's frecency settings hold the GIF favorites in FavoriteGIFs, a map from each favorite's URL to
 // FavoriteGIF { format, src, width, height, order }.
-private const val FRECENCY_SETTINGS = 2
 private const val FAVORITE_GIFS = 2
 private const val GIFS = 1
 private const val KEY = 1
@@ -30,16 +34,13 @@ private const val ORDER = 5
 
 internal enum class GifFormat(val value: Long) { IMAGE(1), VIDEO(2) }
 
-internal class FavoriteGif(val url: String, val format: GifFormat, val width: Int, val height: Int)
+private const val CDN = "https://cdn.discordapp.com"
+private val ATTACHMENTS = setOf("attachments", "ephemeral-attachments")
 
-private class UserSettingsProto(override val json: JSONObject) : DiscordObject {
-    private val settings get() = json.getJSONObject("settings")
-    val type: Int get() = settings.getInt("type")
-    val proto: String get() = settings.getString("proto")
-    val partial: Boolean get() = json.optBoolean("partial")
+internal class FavoriteGif(val url: String, val format: GifFormat, val width: Int, val height: Int) {
+    // Discord files an attachment under its own address, while the viewer shows it from the media server and signed.
+    val key = Uri.parse(url).run { if (pathSegments.firstOrNull() in ATTACHMENTS) CDN + encodedPath else url }
 }
-
-private object UserSettingsProtoUpdate : GatewayEvent<UserSettingsProto>("USER_SETTINGS_PROTO_UPDATE", ::UserSettingsProto)
 
 // FavoriteGIFs as Discord last sent it, loaded on first use and kept current by its settings updates.
 // A partial update without it leaves it as it was.
@@ -50,28 +51,28 @@ internal object FavoriteGifs {
     init {
         Gateway.edit(UserSettingsProtoUpdate) { update ->
             if (update.type != FRECENCY_SETTINGS) return@edit
-            val sent = decode(update.proto).favoriteGifs()
+            val sent = settingsFields(update.proto).favoriteGifs()
             if (sent != null || !update.partial) show(sent.orEmpty())
         }
     }
 
-    /** Whether [url] is a favorite, or null until the favorites are in, which redraws. */
-    fun contains(url: String): Boolean? = favoriteGifs?.let { fields -> fields.any { it.number == GIFS && it.key == url } } ?: null.also { load() }
+    /** Whether [gif] is a favorite, or null until the favorites are in, which redraws. */
+    fun contains(gif: FavoriteGif): Boolean? = favoriteGifs?.any { it.holds(gif) } ?: null.also { load() }
 
     fun toggle(gif: FavoriteGif) {
         val fields = favoriteGifs ?: return
-        val changed = if (fields.any { it.number == GIFS && it.key == gif.url }) fields.filterNot { it.number == GIFS && it.key == gif.url } else fields + entry(gif, fields)
-        val body = ModifyUserSettingsProto.Body().apply { settings = encode(listOf(messageField(FAVORITE_GIFS, changed))) }
-        Rest.send(ModifyUserSettingsProto, body, "$FRECENCY_SETTINGS").whenComplete { response, error ->
+        val changed = if (fields.any { it.holds(gif) }) fields.filterNot { it.holds(gif) } else fields + entry(gif, fields)
+        val body = ModifyUserSettingsProto.Body().apply { settings = listOf(messageField(FAVORITE_GIFS, changed)).toSettings() }
+        Rest.send(ModifyUserSettingsProto, body, FRECENCY_SETTINGS).whenComplete { response, error ->
             if (response == null) Log.w("Reseam", "favorite media: cannot save the favorites", error)
-            else show(decode(response.body.settings).favoriteGifs().orEmpty())
+            else show(settingsFields(response.body.settings).favoriteGifs().orEmpty())
         }
     }
 
     private fun load() {
         if (!loading.compareAndSet(false, true)) return
-        Rest.get(GetUserSettingsProto, "$FRECENCY_SETTINGS").whenComplete { response, error ->
-            if (response != null) return@whenComplete show(decode(response.body.settings).favoriteGifs().orEmpty())
+        Rest.get(GetUserSettingsProto, FRECENCY_SETTINGS).whenComplete { response, error ->
+            if (response != null) return@whenComplete show(settingsFields(response.body.settings).favoriteGifs().orEmpty())
             loading.set(false)
             Log.w("Reseam", "favorite media: cannot load the favorites", error)
         }
@@ -82,11 +83,9 @@ internal object FavoriteGifs {
         Views.refresh()
     }
 
-    private fun decode(settings: String) = protoFields(Base64.decode(settings, Base64.DEFAULT))
-
-    private fun encode(settings: List<ProtoField>) = Base64.encodeToString(protoMessage(settings), Base64.NO_WRAP)
-
     private fun List<ProtoField>.favoriteGifs() = lastOrNull { it.number == FAVORITE_GIFS }?.let { protoFields(it.value) }
+
+    private fun ProtoField.holds(gif: FavoriteGif) = number == GIFS && key == gif.key
 
     private val ProtoField.key get() = protoFields(value).first { it.number == KEY }.value.decodeToString()
 
@@ -101,6 +100,6 @@ internal object FavoriteGifs {
             varintField(HEIGHT, gif.height.toLong()),
             varintField(ORDER, order + 1),
         )
-        return messageField(GIFS, listOf(stringField(KEY, gif.url), messageField(VALUE, favorite)))
+        return messageField(GIFS, listOf(stringField(KEY, gif.key), messageField(VALUE, favorite)))
     }
 }

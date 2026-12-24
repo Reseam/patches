@@ -31,6 +31,7 @@ internal object MessageMenu {
     // Any list's long press opens a menu, and in a chat so does one on media or text inside a row, so each
     // names the message it is about, or none.
     init {
+        GivenMessages.follow()
         Phoenix.ungated {
             Views.on(view { on("rowLongPress") }, "rowLongPress") { list, row ->
                 pressed = MessageActions.messageAt(list, row)

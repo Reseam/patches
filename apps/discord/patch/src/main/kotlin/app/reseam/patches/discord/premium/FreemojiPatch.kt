@@ -29,7 +29,7 @@ val freemoji = patch(DiscordPatchStrings.freemoji) {
             phoenix(Premium.freemoji)
             canUseEmojisEverywhere.before { whenFalse(Freemoji.isCheckingRealNitro()) { returnTrue() } }
             canUseAnimatedEmojis.before { whenFalse(Freemoji.isCheckingRealNitro()) { returnTrue() } }
-            getEmojiUnavailableReason.before { Freemoji.checkRealNitro() }
+            getEmojiUnavailableReason.before { Freemoji.checkRealNitro(param(0)) }
             getEmojiUnavailableReason.after {
                 returnValue(Freemoji.unlessNitroLocked(result, param(0)))
             }
