@@ -32,6 +32,55 @@
     <string name="choose_theme_summary">Picks the theme both Discord clients use.</string>
     <string name="import_theme">Import theme</string>
     <string name="import_theme_summary">Adds a theme from a .reseam-theme.json file and applies it.</string>
+    <string name="themes">Themes</string>
+    <string name="themes_summary">Pick, create, edit, share and import themes.</string>
+    <string name="search_themes">Search themes</string>
+    <string name="themes_unreadable">Your saved themes can\'t be read, so they were left as they are.</string>
+    <string name="discord_theme">Discord\'s theme</string>
+    <string name="discord_theme_summary">The theme picked in Appearance</string>
+    <string name="theme_in_use">In use</string>
+    <string name="built_in_theme">Built in</string>
+    <string name="new_theme">New theme</string>
+    <string name="theme_import_failed">This file isn\'t a Reseam theme.</string>
+    <string name="theme_options">Options for <xliff:g id="theme">%1$s</xliff:g></string>
+    <string name="edit_theme">Edit theme</string>
+    <string name="duplicate_theme">Duplicate</string>
+    <string name="theme_copy"><xliff:g id="theme">%1$s</xliff:g> copy</string>
+    <string name="share_theme">Share theme</string>
+    <string name="delete_theme">Delete theme</string>
+    <string name="delete_theme_question">Delete <xliff:g id="theme">%1$s</xliff:g>?</string>
+    <string name="theme_name">Name</string>
+    <string name="base_theme">Base theme</string>
+    <string name="base_theme_note">Phoenix always follows the theme picked in Appearance. The base sets the preview here and the theme React Native starts from.</string>
+    <string name="base_dark">Dark</string>
+    <string name="base_midnight">Midnight</string>
+    <string name="base_light">Light</string>
+    <string name="theme_react_native_only">This theme also has colors or a background that only React Native shows. They stay in the theme.</string>
+    <string name="search_colors">Search colors</string>
+    <string name="palettes">Palettes</string>
+    <string name="palette_note">A palette replaces one family of Discord\'s colors, tone for tone.</string>
+    <string name="palette_neutral">Neutral</string>
+    <string name="palette_brand">Brand</string>
+    <string name="palette_red">Red</string>
+    <string name="palette_green">Green</string>
+    <string name="palette_yellow">Yellow</string>
+    <string name="palette_blue">Blue</string>
+    <string name="discord_colors">Discord\'s colors</string>
+    <string name="use_discord_colors">Use Discord\'s colors</string>
+    <string name="use_palette_color">Use the palette\'s color</string>
+    <string name="palette_colors">Colors: <xliff:g id="palette">%1$s</xliff:g></string>
+    <string name="edited_color"><xliff:g id="color">%1$s</xliff:g> · Edited</string>
+    <string name="color_code">Color code</string>
+    <string name="color_hue">Hue</string>
+    <string name="color_saturation">Saturation</string>
+    <string name="color_brightness">Brightness</string>
+    <string name="save_theme">Save</string>
+    <string name="theme_cancel">Cancel</string>
+    <string name="theme_close">Close</string>
+    <string name="preview_message">A message in this theme</string>
+    <string name="preview_muted">Less important text</string>
+    <string name="preview_link">A link</string>
+    <string name="preview_button">Button</string>
     <string name="default_to_phoenix">Default to Phoenix</string>
     <string name="default_to_phoenix_summary">Starts Discord\'s native Phoenix client instead of the React Native one.</string>
     <string name="phoenix_kept_crashing">Phoenix kept crashing, so Default to Phoenix is now off.</string>

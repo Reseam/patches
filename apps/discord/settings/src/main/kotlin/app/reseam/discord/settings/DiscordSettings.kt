@@ -41,6 +41,7 @@ object DiscordSettings : SettingsGroup(DiscordStrings) {
     val coloredNames by toggle(default = true, icon = Vector.lucide("at-sign"))
     val copyProfileText by toggle(default = true, icon = Vector.lucide("copy"))
     val customThemes by toggle(default = true, icon = Vector.lucide("swatch-book"))
+    val themes by action(icon = Vector.lucide("palette"))
     val chooseTheme by action(icon = Vector.lucide("palette"))
     val importTheme by action(icon = Vector.lucide("file-input"))
     val defaultToPhoenix by toggle(default = false, icon = Vector.lucide("rocket"))

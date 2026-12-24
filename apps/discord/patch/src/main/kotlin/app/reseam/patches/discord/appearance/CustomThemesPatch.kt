@@ -4,18 +4,24 @@
 package app.reseam.patches.discord.appearance
 
 import app.reseam.discord.bindings.CustomThemes
-import app.reseam.discord.phoenix.bridge.bindings.PhoenixBridge
 import app.reseam.discord.phoenix.features.bindings.Appearance
 import app.reseam.discord.settings.DiscordSettings
 import app.reseam.discord.settings.DiscordStrings
+import app.reseam.discord.themes.bindings.PaletteResources
 import app.reseam.discord.themes.bindings.ThemeActions
+import app.reseam.discord.themes.bindings.ThemeFiles
 import app.reseam.discord.themes.bindings.ThemesPackage
+import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.function
+import app.reseam.patch.klass
+import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.settings.addReactPackage
+import app.reseam.patch.settings.enabledWhile
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.onAction
+import app.reseam.patch.settings.onShown
 import app.reseam.patch.settings.section
 import app.reseam.patches.bundle.moduleExports
 import app.reseam.patches.discord.DiscordPatchStrings
@@ -34,14 +40,21 @@ val customThemes = patch(DiscordPatchStrings.customThemes) {
     dependsOn(discordModules, phoenixRuntime)
     settings(
         discordSettings,
-        section(DiscordStrings.sectionAppearance, DiscordSettings.customThemes, DiscordSettings.chooseTheme, DiscordSettings.importTheme),
+        section(DiscordStrings.sectionAppearance, DiscordSettings.customThemes, DiscordSettings.themes, DiscordSettings.chooseTheme, DiscordSettings.importTheme),
     )
 
     execute {
+        onAction(DiscordSettings.themes) { ThemeActions.openThemes(activity) }
+        onShown(DiscordSettings.themes) { returnValue(ThemeActions.isPhoenix(context)) }
+        enabledWhile(DiscordSettings.themes, DiscordSettings.customThemes)
+        listOf(DiscordSettings.chooseTheme, DiscordSettings.importTheme).forEach { action ->
+            onShown(action) { whenTrue(ThemeActions.isPhoenix(context)) { returnFalse() } }
+        }
         onAction(DiscordSettings.chooseTheme) { ThemeActions.chooseTheme(activity) }
         onAction(DiscordSettings.importTheme) { ThemeActions.importTheme(activity) }
         val palette = resources.names("color").filter(PALETTE_COLOR::matches).joinToString(" ")
-        PhoenixBridge.paletteColors.implement { returnValue(string(palette)) }
+        PaletteResources.paletteColors.implement { returnValue(string(palette)) }
+        ThemeFiles.uriForFile.implement { returnValue(call(getUriForFile, param(0), param(1), param(2))) }
         gate(DiscordSettings.customThemes) {
             phoenix(Appearance.customThemes)
             colorTokensModule.after { CustomThemes.tokensLoaded(moduleExports) }
@@ -79,6 +92,13 @@ val customThemes = patch(DiscordPatchStrings.customThemes) {
 
 // Discord's raw palette colors, such as primary_630.
 private val PALETTE_COLOR = Regex("^[a-z_]+_\\d+$")
+
+// Discord's build renames it.
+private val getUriForFile = method("getUriForFile") {
+    inClass(klass("androidx.core.content.FileProvider"))
+    params(Type.Context, Type.String, "java.io.File")
+    returns("android.net.Uri")
+}
 
 private val colorTokensModule = function {
     name("")

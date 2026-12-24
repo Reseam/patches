@@ -41,8 +41,10 @@ const listeners = new Set<() => void>();
 export const withoutKey = <Value>(object: Record<string, Value>, key: string) =>
     Object.fromEntries(Object.entries(object).filter(([other]) => other !== key));
 
-function loadLibrary(): Library {
-    if (library !== null) return library;
+const loadLibrary = (): Library => library ?? readLibrary();
+
+// Import theme writes the library outside this store, so each change starts from what is saved.
+function readLibrary(): Library {
     const saved = NativeModules.ReseamDiscordThemes.readThemes();
     if (saved === "") return (library = { themes: [], applied: null, backgroundStyles: {} });
     const document: LibraryDocument = JSON.parse(saved);
@@ -105,7 +107,7 @@ function shownThemeChanged() {
 export const backgroundStyle = (id: string): BackgroundStyle => loadLibrary().backgroundStyles[id] ?? "gradient";
 
 export function setBackgroundStyle(id: string, style: BackgroundStyle) {
-    const saved = loadLibrary();
+    const saved = readLibrary();
     const others = withoutKey(saved.backgroundStyles, id);
     saved.backgroundStyles = style === "gradient" ? others : { ...others, [id]: style };
     saveLibrary(saved);
@@ -123,8 +125,7 @@ export function shownBackground(): ThemeBackground | null {
 }
 
 export function applyTheme(id: string | null) {
-    const saved = loadLibrary();
-    if (saved.applied === id) return;
+    const saved = readLibrary();
     saved.applied = id;
     saveLibrary(saved);
     shownThemeChanged();
@@ -134,7 +135,7 @@ const newThemeId = () => `${Date.now().toString(36)}${Math.random().toString(36)
 
 export function addTheme(theme: Theme): ThemeEntry {
     const entry = { id: newThemeId(), revision: 1, builtIn: false, theme };
-    const saved = loadLibrary();
+    const saved = readLibrary();
     saved.themes.push(entry);
     saveLibrary(saved);
     notify();
@@ -147,7 +148,7 @@ export function findSameTheme(theme: Theme): ThemeEntry | null {
 }
 
 export function updateTheme(id: string, theme: Theme): ThemeEntry {
-    const saved = loadLibrary();
+    const saved = readLibrary();
     const previous = saved.themes.find(entry => entry.id === id)!;
     const entry = { ...previous, revision: previous.revision + 1, theme };
     saved.themes = saved.themes.map(other => (other === previous ? entry : other));
@@ -158,7 +159,7 @@ export function updateTheme(id: string, theme: Theme): ThemeEntry {
 }
 
 export function deleteTheme(id: string) {
-    const saved = loadLibrary();
+    const saved = readLibrary();
     saved.themes = saved.themes.filter(entry => entry.id !== id);
     saved.backgroundStyles = withoutKey(saved.backgroundStyles, id);
     const wasApplied = saved.applied === id;

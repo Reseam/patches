@@ -75,9 +75,6 @@ fun inbound(kind: String, frame: ByteArray, inflation: Any?): ByteArray? = Gatew
 
 @Export external fun guestThread(host: Any): HandlerThread
 
-// Discord's raw palette color resources, space-separated, which the custom themes patch fills in.
-@Export external fun paletteColors(): String
-
 lateinit var application: Application
     private set
 
