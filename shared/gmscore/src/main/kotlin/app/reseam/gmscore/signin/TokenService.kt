@@ -36,6 +36,11 @@ private val HANDLERS = mapOf<Int, GoogleAccounts.(Parcel) -> Bundle>(
 
 /** Speaks the `IAuthManagerService` wire format of the Play services client the app ships. */
 private class AuthManagerBinder(private val accounts: GoogleAccounts) : Binder() {
+    init {
+        // Android 8 crashes when the app looks up a binder that has no descriptor.
+        attachInterface(null, DESCRIPTOR)
+    }
+
     override fun onTransact(code: Int, data: Parcel, reply: Parcel?, flags: Int): Boolean {
         val handler = HANDLERS[code] ?: return super.onTransact(code, data, reply, flags)
         data.enforceInterface(DESCRIPTOR)
