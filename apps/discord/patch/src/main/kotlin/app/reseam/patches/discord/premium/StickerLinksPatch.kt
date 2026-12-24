@@ -48,12 +48,6 @@ private val getStickerSendability = function {
     paramCount(3)
 }
 
-private val getStickerAssetUrl = function {
-    name("")
-    strings("STICKER_ASSET", "getBestMediaProxySize", "getForceSdrEmojisStickersConfig")
-    paramCount(1)
-}
-
 private val sendStickers = function {
     name("sendStickers")
     strings("_sendMessage", "stickerIds")

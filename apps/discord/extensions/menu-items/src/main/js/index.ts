@@ -1,14 +1,22 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+import { intl, t } from "discord:intl/index.native.tsx";
+
 type Icon = { name?: string };
-type Row = { icon?: { props?: { IconComponent?: Icon } } };
+type Row = { label: string; icon?: { props?: { IconComponent?: Icon } } };
+
+function without(groups: Row[][] | null, isHidden: (row: Row) => boolean) {
+    if (groups == null) return groups;
+    return groups.map(group => group.filter(row => !isHidden(row))).filter(group => group.length > 0);
+}
 
 export function withoutRows(groups: Row[][] | null, icon: string) {
-    if (groups == null) return groups;
-    return groups
-        .map(group => group.filter(row => row.icon?.props?.IconComponent?.name !== icon))
-        .filter(group => group.length > 0);
+    return without(groups, row => row.icon?.props?.IconComponent?.name === icon);
+}
+
+export function withoutLabelledRow(groups: Row[][] | null, message: string) {
+    return without(groups, row => row.label === intl.string(t[message]));
 }
 
 export function withoutItems(items: { IconComponent?: Icon }[], icon: string) {

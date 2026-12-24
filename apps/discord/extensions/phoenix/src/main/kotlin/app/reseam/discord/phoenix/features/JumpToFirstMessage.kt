@@ -5,6 +5,8 @@ package app.reseam.discord.phoenix.features
 
 import app.reseam.discord.phoenix.host.Host
 import app.reseam.discord.phoenix.host.event.Link
+import app.reseam.discord.phoenix.rest.ListMessages
+import app.reseam.discord.phoenix.rest.Rest
 import app.reseam.discord.phoenix.ui.ViewProps.FloatOrString
 import app.reseam.discord.phoenix.ui.Views
 import app.reseam.discord.phoenix.ui.absolute
@@ -24,12 +26,11 @@ private val ARROW_DOWN = icon("ic_mana_arrow_large_down")
 private val JUMP_TO_PRESENT = view { accessibilityId("floating-nav-slot"); contains(ARROW_DOWN) }
 private val NAV_BUTTON = view { on("press"); within(JUMP_TO_PRESENT) }
 
-// Above Discord's Jump To Present, in the same slot, a copy that opens the channel's link to its own
-// id, which is older than every message in it, so Discord's own link handling loads the first messages.
+// Above Discord's Jump To Present, in the same slot, a copy that opens the link to the chat's
+// first message. When Discord can't name it, the chat's own id is as old and opens the messages around it.
 internal object JumpToFirstMessage {
     init {
-        OpenServer.follow()
-        OpenChannel.follow()
+        OpenChat.follow()
         // The slot overlays the chat through a negative top margin, so growing it upward takes no room.
         Views.edit(JUMP_TO_PRESENT) {
             val buttonHeight = find(NAV_BUTTON)?.height as? FloatOrString.Float ?: return@edit
@@ -49,9 +50,13 @@ internal object JumpToFirstMessage {
             }
             edit(IMAGE) { uri = iconUri("ic_mana_arrow_large_up") }
         }
-        Views.on(view { accessibilityId(FIRST_MESSAGE) }, "press") { _, _ ->
-            val channel = OpenChannel.id ?: return@on false
-            Host.send(Link(url = "https://discord.com/channels/${OpenServer.id ?: "@me"}/$channel/$channel", isColdStart = false))
+        Views.on(view { accessibilityId(FIRST_MESSAGE) }, "press") { button, _ ->
+            val channel = OpenChat.channelOf(button) ?: return@on false
+            val first = Rest.get(ListMessages, channel, query = mapOf("after" to "0", "limit" to "1"))
+                .handle { oldest, _ -> oldest?.body?.lastOrNull()?.id ?: channel }
+            OpenChat.serverOf(channel).thenAcceptBoth(first) { server, message ->
+                Host.send(Link(url = "https://discord.com/channels/$server/$channel/$message", isColdStart = false))
+            }
             false
         }
     }

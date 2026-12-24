@@ -19,7 +19,7 @@
     <string name="disable_message_swipes">Disable message swipes</string>
     <string name="disable_message_swipes_description">Stops swipes on messages from starting replies or edits.</string>
     <string name="draft_preview">Draft preview</string>
-    <string name="draft_preview_description">Long-press the send button to preview your message before sending it.</string>
+    <string name="draft_preview_description">Hold the send button for 2 seconds to preview your message before sending it.</string>
     <string name="allow_region_blocked_video">Allow camera and screen share in blocked regions</string>
     <string name="allow_region_blocked_video_description">Turns camera and screen sharing back on where Discord blocks them by region, such as Brazil. Using it may break Discord\'s terms or local law.</string>
     <string name="favorite_any_media">Favorite any media</string>

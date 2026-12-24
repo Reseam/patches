@@ -11,6 +11,12 @@ const MAX_CARDS = 5;
 const RESEAM_MINT = 0xa2ebbd;
 const AVATAR_SIZE = 96;
 
+interface Component {
+    type: unknown;
+    components?: Component[];
+    accessory?: Component;
+}
+
 const isAddLink = (url: string | undefined) => url?.match(ADD_LINK)?.[0] === url;
 
 const escapeMarkdown = (text: string) => text.replace(/[\\*_~`|#>[\]()-]/g, "\\$&");
@@ -60,7 +66,19 @@ function card(link: string) {
     };
 }
 
-// Discord numbers components by position, so a message with its own components keeps them alone.
+// Discord's server numbers the components of a message in order, and the chat list draws none without its number.
+function numbered(components: Component[]) {
+    let id = 0;
+    const number = (component: Component): Component & { id: number } => ({
+        ...component,
+        id: ++id,
+        components: component.components?.map(number),
+        accessory: component.accessory && number(component.accessory),
+    });
+    return components.map(number);
+}
+
+// The cards would share their numbers with a message's own components, so such a message gets none.
 export function withAddCards(args: any) {
     const { message } = args;
     const links = [...new Set<string>(message.content.match(ADD_LINK))].slice(0, MAX_CARDS);
@@ -68,7 +86,7 @@ export function withAddCards(args: any) {
     return {
         ...args,
         message: message
-            .set("components", transformComponents(links.map(card)))
+            .set("components", transformComponents(numbered(links.map(card))))
             .set("embeds", message.embeds.filter((embed: { url?: string }) => !isAddLink(embed.url))),
     };
 }

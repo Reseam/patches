@@ -45,7 +45,7 @@
     <string name="disable_message_swipes">Disable message swipes</string>
     <string name="disable_message_swipes_summary">Stops swipes on messages from starting replies or edits.</string>
     <string name="draft_preview">Draft preview</string>
-    <string name="draft_preview_summary">Long-press the send button to preview your message before sending it.</string>
+    <string name="draft_preview_summary">Hold the send button for 2 seconds to preview your message before sending it.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">Sends locked custom emoji as image links.</string>
     <string name="allow_region_blocked_video">Allow camera and screen share in blocked regions</string>
