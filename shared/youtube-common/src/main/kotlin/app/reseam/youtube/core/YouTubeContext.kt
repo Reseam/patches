@@ -6,6 +6,7 @@ package app.reseam.youtube.core
 import android.app.Activity
 import android.content.Context
 import app.reseam.bundle.Logger
+import app.reseam.bundle.useHttpEngine
 import app.reseam.runtime.Export
 import java.lang.ref.WeakReference
 
@@ -17,6 +18,7 @@ object YouTubeContext {
     @JvmStatic
     fun init(applicationContext: Context) {
         context = applicationContext
+        useHttpEngine(applicationContext)
         Logger.info { "Reseam extensions loaded" }
     }
 
