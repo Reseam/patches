@@ -43,5 +43,20 @@ enum class Card(val tree: String, val element: List<Int>, private val tap: List<
     }
 }
 
+/**
+ * The lines under a card's title, each in [LINE] of the list at [LINES]. A line holds its parts as entries: the views
+ * are the entry with an icon, and the age follows them.
+ */
+object CardLines {
+    val LINES = listOf(8178, 3, 514549827)
+
+    /** From the element of a new card to its lines. */
+    val NEW_LOCKUP = listOf(1, 8179, 3) + LINES
+    const val LINE = 1
+    const val ENTRY = 1
+    const val ENTRY_TEXT = 2
+    const val ENTRY_ICON = 6
+}
+
 /** [page] is the browse id of the page the card was sent for. */
 class CardTap(val videoId: String?, val playlistId: String?, val page: String?)

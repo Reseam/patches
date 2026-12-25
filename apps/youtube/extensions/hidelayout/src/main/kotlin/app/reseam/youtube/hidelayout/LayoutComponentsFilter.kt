@@ -7,6 +7,7 @@ package app.reseam.youtube.hidelayout
 import app.reseam.bundle.Logger
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.debug
+import app.reseam.youtube.litho.Card
 import app.reseam.youtube.litho.Filter
 import app.reseam.youtube.litho.FilterGroup.ByteArrayFilterGroup
 import app.reseam.youtube.litho.FilterGroup.StringFilterGroup
@@ -21,6 +22,7 @@ class LayoutComponentsFilter : Filter() {
     init {
         addIdentifierCallbacks(*filtering.groups.identifierGroups)
         addPathCallbacks(*filtering.groups.pathGroups)
+        addTreeRewrite(Card.NEW_LOCKUP.tree, ::withoutHiddenCardLines)
     }
 
     override fun isFiltered(component: LithoComponent, group: StringFilterGroup): Boolean =

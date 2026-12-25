@@ -15,6 +15,7 @@ internal val rootCards =
         "video_with_context.e",
         "related_video_with_context.e",
         "video_lockup_with_attachment.e",
+        "lockup.e",
         "compact_video.e",
         "inline_shorts",
         "shorts_video_cell",
