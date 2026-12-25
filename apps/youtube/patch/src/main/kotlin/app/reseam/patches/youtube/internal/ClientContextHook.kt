@@ -33,7 +33,7 @@ private const val BUILD_VERSION = "android.os.Build\$VERSION"
 private const val HELPER = "patch_setClientContext"
 
 /** The request families whose client context a patch can rewrite. */
-enum class ClientContextEndpoint { BROWSE, SEARCH, REEL, GUIDE, SETTINGS }
+enum class ClientContextEndpoint { BROWSE, SEARCH, REEL, GUIDE, SETTINGS, CONFIG }
 
 private class ClientInfoHook(val endpoint: ClientContextEndpoint, val emit: CodeScope.(ValueRef) -> Unit)
 
@@ -69,6 +69,13 @@ private fun hookClientInfo(endpoint: ClientContextEndpoint, field: FieldTarget, 
 fun overrideClientContextOsName(endpoint: ClientContextEndpoint, setting: ToggleSetting, value: String) {
     clientInfoHooks.add(ClientInfoHook(endpoint) { clientInfo ->
         whenEnabled(setting) { clientInfo.set(osNameField, string(value)) }
+    })
+}
+
+/** Like [overrideClientContextOsName], for the app version. */
+fun overrideClientContextAppVersion(endpoint: ClientContextEndpoint, setting: ToggleSetting, value: String) {
+    clientInfoHooks.add(ClientInfoHook(endpoint) { clientInfo ->
+        whenEnabled(setting) { clientInfo.set(appVersionField, string(value)) }
     })
 }
 
@@ -204,6 +211,13 @@ val guideEndpoint = method("guideEndpoint") {
     returns(Type.Void)
 }
 
+// Takes the same request services as the guide, which tells it from the unrelated constructors that name "config".
+val configEndpoint = method("configEndpoint") {
+    strings("config")
+    name("<init>")
+    param(0, guideEndpoint.parameterTypes.first())
+}
+
 private val settingsEndpoint = method("settingsEndpoint") {
     strings("account/get_setting")
     flags(AccessFlags.PUBLIC or AccessFlags.CONSTRUCTOR)
@@ -216,4 +230,5 @@ private fun endpointSources(endpoint: ClientContextEndpoint): List<MethodTarget>
     ClientContextEndpoint.REEL -> reelEndpoints.all
     ClientContextEndpoint.GUIDE -> listOf(guideEndpoint)
     ClientContextEndpoint.SETTINGS -> listOf(settingsEndpoint)
+    ClientContextEndpoint.CONFIG -> listOf(configEndpoint)
 }
