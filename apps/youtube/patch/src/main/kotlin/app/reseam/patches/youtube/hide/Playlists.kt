@@ -13,11 +13,11 @@ import app.reseam.patch.settings.gate
 import app.reseam.patches.youtubecommon.emptyComponentBuilder
 import app.reseam.patches.youtubecommon.emptyComponentField
 import app.reseam.youtube.hidelayout.bindings.HomePlaylists
-import app.reseam.youtube.hidelayout.bindings.LayoutComponentsFilter
+import app.reseam.youtube.hidelayout.bindings.MixPlaylists
 import app.reseam.youtube.settings.FeedSettings
 
 internal fun PatchRuntime.hidePlaylists() {
-    hideElements(FeedSettings.hideMixPlaylists) { LayoutComponentsFilter.filterMixPlaylists(param(1), param(2)) }
+    hideElements(FeedSettings.hideMixPlaylists) { MixPlaylists.filterMixPlaylists(param(1), param(2)) }
     hideElements(FeedSettings.hideHomePlaylists) { HomePlaylists.isHomePlaylist(param(2)) }
 }
 

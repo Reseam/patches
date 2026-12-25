@@ -8,12 +8,16 @@ package app.reseam.youtube.litho
 import app.reseam.bundle.Logger
 import app.reseam.bundle.postToMainThread
 import app.reseam.runtime.Export
+import app.reseam.youtube.core.Proto
 import app.reseam.youtube.core.debug
 import java.util.Collections
 import java.util.WeakHashMap
 
-// A container without children, which the app itself draws for an element it cannot show.
-private val emptyContainer = byteArrayOf(0x0A, 0x06, 0xBA.toByte(), 0xA2.toByte(), 0xE1.toByte(), 0xDD.toByte(), 0x04, 0x00)
+private const val ELEMENT_TYPE = 1
+private const val CONTAINER = 158796327
+
+// What the app itself draws for an element it cannot show.
+private val emptyContainer = Proto.Writer().message(ELEMENT_TYPE) { message(CONTAINER) {} }.toByteArray()
 
 /** What a processor was last asked to draw. [entry] is the method asked, among those the patch hooks. */
 private class Request(val entry: Int, val element: Any, val width: Int, val height: Int, val state: Any?)
@@ -40,8 +44,7 @@ fun requested(processor: Any, entry: Int, element: Any?, width: Int, height: Int
 
 /**
  * The element RenderNext draws in place of [element]: with the tree rewrites applied, or empty when a filter hides
- * it. RenderNext resolves templates and lays out in native code and shows no component before layout, so a filter
- * sees the root alone.
+ * it. RenderNext shows no component before layout, so a filter sees the root alone.
  */
 @Export fun prepare(element: ByteArray?): ByteArray? = element?.let { whilePreparing(it) { prepared(it) } }
 

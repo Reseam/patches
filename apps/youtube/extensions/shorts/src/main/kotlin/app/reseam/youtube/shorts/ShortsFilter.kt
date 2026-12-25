@@ -14,7 +14,6 @@ class ShortsFilter : Filter() {
     init {
         addIdentifierCallbacks(*groups.identifierGroups)
         addPathCallbacks(*groups.pathGroups)
-        val overlay = ShortsOverlay(groups)
-        listOf("reel_player_overlay", "reel_player_overlay_css").forEach { addTreeRewrite(it, overlay::withoutHiddenParts) }
+        listOf("reel_player_overlay", "reel_player_overlay_css").forEach { addTreeRewrite(it, ::withoutHiddenOverlayParts) }
     }
 }

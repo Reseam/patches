@@ -3,6 +3,7 @@
 
 package app.reseam.patches.youtube.layout
 
+import app.reseam.patch.Type
 import app.reseam.patch.before
 import app.reseam.patch.classTarget
 import app.reseam.patch.dex.Opcode
@@ -35,7 +36,7 @@ val disableLayoutExperiments = patch(YouTubePatchStrings.disableLayoutExperiment
         // A request whose body is built before its headers carries the same state in the body's client info.
         val body = methods("request body") { inClass(request); accesses { owner(CLIENT_INFO) } }
             .points("config info") { opcode(Opcode.IPUT_OBJECT); field { owner(CLIENT_INFO) } }.all
-            .single { it.field().ref.fieldType != STRING }
+            .single { it.field().ref.fieldType != Type.String }
         val configInfo = klass(body.field().ref.fieldType)
         body.captureAs("configInfo", configInfo.descriptor).before {
             whenEnabled(AdvancedSettings.disableLayoutExperiments) {
@@ -47,7 +48,6 @@ val disableLayoutExperiments = patch(YouTubePatchStrings.disableLayoutExperiment
 }
 
 private const val CLIENT_INFO = "com.google.protos.youtube.api.innertube.InnertubeContext\$ClientInfo"
-private const val STRING = "Ljava/lang/String;"
 
 private val request = classTarget("request") {
     bytecode.findClass(method("experiment state headers") { strings("X-Youtube-Cold-Config-Data") }.owner) ?: error("The request class is missing")

@@ -35,55 +35,53 @@ private const val BUTTON_ACCESSIBILITY_ID = 17
 private val saveIcon = ByteArrayFilterGroup(null, "_bookmark_")
 
 /**
- * The Shorts player overlay as the server sends it: one tree whose view model lists the overlay's parts. RenderNext
- * builds the overlay from that model in native code, where no rule for a component runs, so hidden parts leave here.
+ * The Shorts player overlay as the server sends it, one tree whose view model lists the overlay's parts. RenderNext
+ * runs no rule for the components it builds from that model, so hidden parts leave here.
  */
-internal class ShortsOverlay(private val groups: ShortsFilterGroups) {
-    fun withoutHiddenParts(tree: ByteArray): ByteArray =
-        ProtoTree.rewriteAt(tree, OVERLAY) { overlay ->
-            val panels = if (ShortsSettings.hideShortsInfoPanel.value) Proto.replace(overlay, mapOf(INFO_PANEL to null)) else overlay
-            val metadata = ProtoTree.rewriteAt(panels, METADATA) { entries(it, ::metadataItem) }
-            ProtoTree.rewriteAt(metadata, ACTION_BAR) { entries(it, ::actionButton) }
-        }
+internal fun withoutHiddenOverlayParts(tree: ByteArray): ByteArray =
+    ProtoTree.rewriteAt(tree, OVERLAY) { overlay ->
+        val panels = if (ShortsSettings.hideShortsInfoPanel.value) Proto.replace(overlay, mapOf(INFO_PANEL to null)) else overlay
+        val metadata = ProtoTree.rewriteAt(panels, METADATA) { entries(it, ::metadataItem) }
+        ProtoTree.rewriteAt(metadata, ACTION_BAR) { entries(it, ::actionButton) }
+    }
 
-    private fun metadataItem(item: List<Proto.Field>, bytes: ByteArray): ByteArray? =
+private fun metadataItem(item: List<Proto.Field>, bytes: ByteArray): ByteArray? =
+    when {
+        item.bytes(CHANNEL_BAR) != null ->
+            if (ShortsSettings.hideShortsChannelBar.value) null else ProtoTree.rewriteAt(bytes, listOf(CHANNEL_BAR), ::channelBar)
+        item.bytes(VIDEO_TITLE) != null -> bytes.takeUnless { ShortsSettings.hideShortsVideoTitle.value }
+        item.bytes(BADGE) != null -> bytes.takeUnless { ShortsSettings.hideShortsAutoDubbedLabel.value }
+        item.bytes(DISCLOSURES) != null -> bytes.takeUnless { AdsSettings.hidePaidPromotionLabel.value }
+        item.bytes(PRODUCT_STICKER) != null -> bytes.takeUnless { ShortsSettings.hideShortsTaggedProducts.value }
+        item.bytes(SUGGESTED_ACTION) != null -> bytes.takeUnless(::hidesSuggestedAction)
+        item.bytes(CAROUSEL) != null ->
+            ProtoTree.rewriteAt(bytes, listOf(CAROUSEL)) { pills -> entries(pills) { _, pill -> pill.takeUnless(::hidesCarouselPill) } }
+        else -> bytes
+    }
+
+private fun channelBar(bar: ByteArray): ByteArray {
+    val hidden = buildMap<Int, ByteArray?> {
+        if (ShortsSettings.hideShortsSubscribeButton.value) put(SUBSCRIBE_BUTTON, null)
+        if (ShortsSettings.hideShortsJoinButton.value) put(JOIN_BUTTON, null)
+    }
+    return if (hidden.isEmpty()) bar else Proto.replace(bar, hidden)
+}
+
+private fun actionButton(button: List<Proto.Field>, bytes: ByteArray): ByteArray? {
+    val hidden =
         when {
-            item.bytes(CHANNEL_BAR) != null ->
-                if (ShortsSettings.hideShortsChannelBar.value) null else ProtoTree.rewriteAt(bytes, listOf(CHANNEL_BAR), ::channelBar)
-            item.bytes(VIDEO_TITLE) != null -> bytes.takeUnless { ShortsSettings.hideShortsVideoTitle.value }
-            item.bytes(BADGE) != null -> bytes.takeUnless { ShortsSettings.hideShortsAutoDubbedLabel.value }
-            item.bytes(DISCLOSURES) != null -> bytes.takeUnless { AdsSettings.hidePaidPromotionLabel.value }
-            item.bytes(PRODUCT_STICKER) != null -> bytes.takeUnless { ShortsSettings.hideShortsTaggedProducts.value }
-            item.bytes(SUGGESTED_ACTION) != null -> bytes.takeUnless(groups::hidesSuggestedAction)
-            item.bytes(CAROUSEL) != null ->
-                ProtoTree.rewriteAt(bytes, listOf(CAROUSEL)) { pills -> entries(pills) { _, pill -> pill.takeUnless(groups::hidesCarouselPill) } }
-            else -> bytes
+            button.bytes(LIKE_BUTTON) != null -> ShortsSettings.hideShortsLikeButton.value
+            button.bytes(SOUND_BUTTON) != null -> ShortsSettings.hideShortsSoundButton.value
+            button.bytes(TOGGLE_BUTTON) != null -> ShortsSettings.hideShortsSaveButton.value && saveIcon.check(bytes).isFiltered
+            else ->
+                when (button.bytes(BUTTON)?.let { Proto.string(it, BUTTON_ACCESSIBILITY_ID) }) {
+                    COMMENTS_BUTTON_ID -> ShortsSettings.hideShortsCommentsButton.value
+                    SHARE_BUTTON_ID -> ShortsSettings.hideShortsShareButton.value
+                    REMIX_BUTTON_ID -> ShortsSettings.hideShortsRemixButton.value
+                    else -> ShortsSettings.hideShortsAskButton.value && opensAskPanel(bytes)
+                }
         }
-
-    private fun channelBar(bar: ByteArray): ByteArray {
-        val hidden = buildMap<Int, ByteArray?> {
-            if (ShortsSettings.hideShortsSubscribeButton.value) put(SUBSCRIBE_BUTTON, null)
-            if (ShortsSettings.hideShortsJoinButton.value) put(JOIN_BUTTON, null)
-        }
-        return if (hidden.isEmpty()) bar else Proto.replace(bar, hidden)
-    }
-
-    private fun actionButton(button: List<Proto.Field>, bytes: ByteArray): ByteArray? {
-        val hidden =
-            when {
-                button.bytes(LIKE_BUTTON) != null -> ShortsSettings.hideShortsLikeButton.value
-                button.bytes(SOUND_BUTTON) != null -> ShortsSettings.hideShortsSoundButton.value
-                button.bytes(TOGGLE_BUTTON) != null -> ShortsSettings.hideShortsSaveButton.value && saveIcon.check(bytes).isFiltered
-                else ->
-                    when (button.bytes(BUTTON)?.let { Proto.string(it, BUTTON_ACCESSIBILITY_ID) }) {
-                        COMMENTS_BUTTON -> ShortsSettings.hideShortsCommentsButton.value
-                        SHARE_BUTTON -> ShortsSettings.hideShortsShareButton.value
-                        REMIX_BUTTON -> ShortsSettings.hideShortsRemixButton.value
-                        else -> ShortsSettings.hideShortsAskButton.value && groups.opensAskPanel(bytes)
-                    }
-            }
-        return bytes.takeUnless { hidden }
-    }
+    return bytes.takeUnless { hidden }
 }
 
 // A list holds its entries in one repeated field, each entry a message with the one field of its kind.

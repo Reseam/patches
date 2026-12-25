@@ -18,7 +18,10 @@ fun addHeader(request: UrlRequest.Builder, name: String, value: String): UrlRequ
     if (AdvancedSettings.disableLayoutExperiments.value && name in experimentStateHeaders) request
     else request.addHeader(name, value)
 
-// The cold config data, the cold hash and the hot hash of the request's config info.
-private val experimentStateFields = mapOf<Int, ByteArray?>(1 to null, 3 to null, 5 to null)
+private const val COLD_CONFIG_DATA = 1
+private const val COLD_HASH = 3
+private const val HOT_HASH = 5
 
-@Export fun withoutExperimentState(configInfo: ByteArray): ByteArray = Proto.replace(configInfo, experimentStateFields)
+@Export
+fun withoutExperimentState(configInfo: ByteArray): ByteArray =
+    Proto.replace(configInfo, mapOf(COLD_CONFIG_DATA to null, COLD_HASH to null, HOT_HASH to null))

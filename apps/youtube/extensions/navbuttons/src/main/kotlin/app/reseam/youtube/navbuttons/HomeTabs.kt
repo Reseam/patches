@@ -7,6 +7,9 @@ package app.reseam.youtube.navbuttons
 
 import app.reseam.runtime.Export
 import app.reseam.youtube.navigation.NavigationBar.NavigationButton
+import app.reseam.youtube.navigation.PageTab
+import app.reseam.youtube.navigation.decode
+import app.reseam.youtube.navigation.encode
 import app.reseam.youtube.settings.AppearanceSettings
 
 @Export
@@ -32,7 +35,3 @@ private fun withoutFeedTabs(tabs: Collection<Any>): Collection<Any> {
     val selected = pages.indexOfFirst { it.isSelected }
     return listOf(tabs.elementAt(if (selected < 0) home else selected))
 }
-
-@Export external fun encode(tab: Any): ByteArray
-
-@Export external fun decode(tabs: ByteArray): Collection<Any>

@@ -7,6 +7,7 @@ package app.reseam.youtube.core
 object Endpoints {
     const val BROWSE = 48687626
     const val BROWSE_ID = 2
+    const val BROWSE_PARAMS = 3
     const val WATCH = 48687757
     const val WATCH_VIDEO_ID = 1
     const val WATCH_PLAYLIST_ID = 2

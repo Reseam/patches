@@ -74,18 +74,15 @@ private fun Card.withAge(tree: ByteArray, date: () -> String?): ByteArray =
         Card.SHORT -> ProtoTree.rewriteAt(tree, element + SHORT_DETAILS) { textWithDate(it, date) }
     }
 
-// The row holds "Channel   3.5M   6y ago" as one entry, or the views, marked by their icon, and the age as two.
 private fun rowWithDate(row: ByteArray, date: () -> String?): ByteArray {
-    val entries = Proto.fields(row).filter { it.number == CardLines.ENTRY && it.wireType == Proto.WIRE_LENGTH }.map { checkNotNull(it.bytes) }
-    val ageAlone = entries.getOrNull(entries.lastIndex - 1)?.let { Proto.bytes(it, CardLines.ENTRY_ICON) } != null
-    var index = 0
-    return Proto.rewriteLength(row) { number, entry ->
-        if (number != CardLines.ENTRY) return@rewriteLength entry
-        val isLast = index++ == entries.lastIndex
+    val age = CardLines.agePosition(row)
+    return CardLines.rewriteEntries(row) { position, entry ->
         ProtoTree.rewriteAt(entry, listOf(CardLines.ENTRY_TEXT)) { text ->
-            if (!ageAlone) textWithDate(text, date)
-            else if (isLast) date()?.let { Proto.replace(text, mapOf(TEXT to it.encodeToByteArray())) } ?: text
-            else text
+            when (age) {
+                null -> textWithDate(text, date)
+                position -> date()?.let { Proto.replace(text, mapOf(TEXT to it.encodeToByteArray())) } ?: text
+                else -> text
+            }
         }
     }
 }
