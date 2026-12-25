@@ -5,7 +5,12 @@
 package app.reseam.patches.youtube.ads
 
 import app.reseam.patch.Type
+import app.reseam.patch.before
+import app.reseam.patch.dex.AccessFlags
+import app.reseam.patch.dex.isSet
+import app.reseam.patch.klass
 import app.reseam.patch.method
+import app.reseam.patch.methods
 import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
@@ -30,6 +35,10 @@ val videoAds = patch(YouTubePatchStrings.videoAds) {
         overrideClientContextOsName(ClientContextEndpoint.REEL, AdsSettings.hideVideoAds, "Android Automotive")
         gate(AdsSettings.hideVideoAds) {
             loadVideoAds.alwaysReturn()
+            adSlotSteps.all.forEach { step ->
+                if (step.returnType == Type.Void) step.alwaysReturn()
+                else step.before { returnValue(callStatic(step.returnType, "empty", "()${step.returnType}")) }
+            }
         }
     }
 }
@@ -41,4 +50,15 @@ private val loadVideoAds = method("loadVideoAds") {
     )
     params(Type.List)
     returns(Type.Void)
+}
+
+// YouTube can hold a video until its preroll slot is done, which never happens when the ad does not load.
+private val adSlotScheduler = klass("ad slot scheduler") {
+    strings("Bootstrapped layout construction resulted in non PlayerBytesLayout.")
+}
+
+private val adSlotSteps = methods("ad slot steps") {
+    inClass(adSlotScheduler)
+    flags(AccessFlags.PUBLIC)
+    custom { !isStatic && name != "<init>" && !AccessFlags.FINAL.isSet(info.accessFlags) }
 }
