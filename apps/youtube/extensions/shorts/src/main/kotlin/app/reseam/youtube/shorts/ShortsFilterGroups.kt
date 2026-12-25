@@ -28,6 +28,11 @@ private val LithoComponent.isCarouselPill: Boolean
 private val LithoComponent.isTreeRoot: Boolean
     get() = path.indexOf(".e", identifier.length) < 0
 
+// The accessibility identifiers of the action bar's buttons.
+internal const val COMMENTS_BUTTON = "id.reel_comment_button"
+internal const val SHARE_BUTTON = "id.reel_share_button"
+internal const val REMIX_BUTTON = "id.reel_remix_button"
+
 private val SHORTS_CARDS = listOf("compact_video", "video_lockup_with_attachment", "video_card")
 
 private val cardDecisions = WeakHashMap<ByteArray, Boolean>()
@@ -124,6 +129,13 @@ internal class ShortsFilterGroups {
             )
         }
 
+    fun hidesSuggestedAction(action: ByteArray): Boolean =
+        suggestedActionsBuffer.all { group -> group.isEnabled } || suggestedActionsBuffer.check(action).isFiltered
+
+    fun hidesCarouselPill(pill: ByteArray): Boolean = reelCarouselBuffer.check(pill).isFiltered
+
+    fun opensAskPanel(button: ByteArray): Boolean = askPanel.check(button).isFiltered
+
     // Search results send a Shorts grid's title as a separate header without the Shorts icon; no other
     // result there has a separate header.
     private fun isShortsShelfHeader(header: LithoComponent): Boolean =
@@ -195,10 +207,7 @@ internal class ShortsFilterGroups {
             ) {
                 it.isPlayerOverlay
             },
-            FilterRule(null, "suggested_action.e") {
-                suggestedActionsBuffer.all { group -> group.isEnabled } ||
-                    suggestedActionsBuffer.check(it.elementBuffer).isFiltered
-            },
+            FilterRule(null, "suggested_action.e") { hidesSuggestedAction(it.elementBuffer) },
             FilterRule(ShortsSettings.hideShortsPausedOverlayButtons, "shorts_paused_state"),
             FilterRule(ShortsSettings.hideShortsChannelBar, "reel_channel_bar.e"),
             FilterRule(ShortsSettings.hideShortsInfoPanel, "shorts_info_panel_overview"),
@@ -212,9 +221,7 @@ internal class ShortsFilterGroups {
             FilterRule(ShortsSettings.hideShortsSoundButton, "reel_pivot_button"),
             FilterRule(ShortsSettings.hideShortsStickers, "stickers_layer.e"),
             FilterRule(ShortsSettings.hideShortsTaggedProducts, "product_sticker.e"),
-            FilterRule(null, "reel_carousel.e") {
-                it.isCarouselPill && reelCarouselBuffer.check(it.elementBuffer).isFiltered
-            },
+            FilterRule(null, "reel_carousel.e") { it.isCarouselPill && hidesCarouselPill(it.elementBuffer) },
             FilterRule(ShortsSettings.hideShortsSoundMetadataLabel, "reel_sound_metadata"),
             FilterRule(ShortsSettings.hideShortsLikeFountain, "like_fountain.e"),
             FilterRule(
@@ -232,17 +239,15 @@ internal class ShortsFilterGroups {
             // The action bar's buttons share one component and keep their positions only while every button
             // shows; accessibility names each one.
             FilterRule(ShortsSettings.hideShortsCommentsButton, "reel_action_button.e") {
-                it.accessibility.contains("id.reel_comment_button")
+                it.accessibility.contains(COMMENTS_BUTTON)
             },
             FilterRule(ShortsSettings.hideShortsShareButton, "reel_action_button.e") {
-                it.accessibility.contains("id.reel_share_button")
+                it.accessibility.contains(SHARE_BUTTON)
             },
             FilterRule(ShortsSettings.hideShortsRemixButton, "reel_action_button.e") {
-                it.accessibility.contains("id.reel_remix_button")
+                it.accessibility.contains(REMIX_BUTTON)
             },
-            FilterRule(ShortsSettings.hideShortsAskButton, "reel_action_button.e") {
-                askPanel.check(it.elementBuffer).isFiltered
-            },
+            FilterRule(ShortsSettings.hideShortsAskButton, "reel_action_button.e") { opensAskPanel(it.elementBuffer) },
             FilterRule(ShortsSettings.hideShortsSaveButton, "reel_save_button.e"),
         )
 }

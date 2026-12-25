@@ -29,7 +29,7 @@ import app.reseam.youtube.litho.bindings.LithoFilter
 val lithoFilter = patch {
     execute {
         installLithoHooks()
-        keepElementsOnLitho()
+        installRenderNextHooks()
     }
 }
 

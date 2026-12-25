@@ -45,12 +45,16 @@ fun getValue(originalValue: Int): Int =
 
 private const val ALPHA = 0xFF000000.toInt()
 
-// Feed cards draw the row under the title as a surface that fades out. Each stop keeps its opacity.
+// Feed cards draw the row under the title as a surface that fades, out of the background or into a tint. A stop of
+// the background takes the theme's color and keeps its opacity, so the fade still starts where the card around it is.
 @Export
 fun getGradient(colors: IntArray, positions: FloatArray?): IntArray {
     if (colors.none { it and ALPHA == ALPHA }) return colors
-    val theme = ThemeColor.entries.firstOrNull { theme -> colors.all { it or ALPHA in theme.originals } } ?: return colors
-    return IntArray(colors.size) { theme.resolve(colors[it]) and ALPHA.inv() or (colors[it] and ALPHA) }
+    val themed = IntArray(colors.size) { index ->
+        val color = colors[index]
+        ThemeColor.entries.firstOrNull { color or ALPHA in it.originals }?.let { it.resolve(color) and ALPHA.inv() or (color and ALPHA) } ?: color
+    }
+    return if (themed.contentEquals(colors)) colors else themed
 }
 
 @Export
