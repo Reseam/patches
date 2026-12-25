@@ -20,12 +20,16 @@ import app.reseam.youtube.navbuttons.bindings.BottomBar
 
 private const val BOTTOM_BAR_MESSAGE = 117866661L
 
+/** Moves the icons of a bar without labels down. Only releases that draw such a bar have it. */
+internal const val LOW_ICONS_WITHOUT_LABELS = 45845634L
+
 /** Hands the buttons of the bottom bar to the extension wherever the app reads them. */
 val bottomBarHook = patch {
     compatibleWith(YOUTUBE)
     dependsOn(youTubeSettings)
 
     execute {
+        BottomBar.drawsIconOnlyTabs.implement { returnValue(bool(hasFeature(LOW_ICONS_WITHOUT_LABELS))) }
         methods("bottom bar readers") { literals(BOTTOM_BAR_MESSAGE) }.points { checkCast(bottomBar.descriptor) }.forEach {
             captureAs("bar", bottomBar.descriptor).after {
                 capture("bar").assign(parseProtobuf(bottomBar, "bottom bar", BottomBar.arrange(protobufBytes(capture("bar")))))

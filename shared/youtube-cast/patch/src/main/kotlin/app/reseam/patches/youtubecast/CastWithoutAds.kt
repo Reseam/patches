@@ -42,10 +42,7 @@ fun castWithoutAdsFor(
     execute {
         castButton.method("performClick").before { whenTrue(CastButton.open(thisObject)) { returnTrue() } }
         bytecode.findClass(ENTRY_POINT_BUTTON)?.let {
-            entryPointClickListener.before {
-                CastButton.addEntryPoint(thisObject, thisObject.field(entryPointStateField))
-                capture("listener").assign(CastButton.onClick(capture("listener")))
-            }
+            entryPointClickListener.before { capture("listener").assign(CastButton.onClick(capture("listener"))) }
             setEntryPointState.before {
                 param(0).assign(CastButton.entryPointState(thisObject, param(0)).cast(entryPointState.descriptor))
             }
@@ -87,9 +84,6 @@ private val setEntryPointState = method("cast entry point state setter") {
     params(entryPointState.descriptor)
     returns(Type.Void)
 }
-
-private val entryPointStateField = setEntryPointState.point("cast entry point state") { opcode(Opcode.IPUT_OBJECT) }
-    .field("cast entry point state field")
 
 private val connectionLook = mediaRouteButton.method("onCreateDrawableState")
 

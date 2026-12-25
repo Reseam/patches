@@ -24,6 +24,7 @@ import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.patches.youtube.core.YouTubeSettingsPages
 import app.reseam.patches.youtube.core.youTubeSettings
 import app.reseam.patches.youtube.internal.ClientContextEndpoint
+import app.reseam.patches.youtube.internal.LOW_ICONS_WITHOUT_LABELS
 import app.reseam.patches.youtube.internal.bottomBarHook
 import app.reseam.patches.youtube.internal.clientContextHook
 import app.reseam.patches.youtube.internal.disableBooleanFeature
@@ -49,7 +50,6 @@ private const val STATUS_BAR_FOLLOWS_HEADER = 45428748L
 private const val STATUS_BAR_FOLLOWS_PLAYER = 45830993L
 private const val TRANSLUCENT_NAVIGATION_BUTTONS = 45630927L
 private const val TRANSLUCENT_SYSTEM_BUTTONS = 45632194L
-private const val LOW_ICONS_WITHOUT_LABELS = 45845634L
 private const val SCROLL_HIDES_HEADER = 45649805L
 private const val SCROLL_HIDES_PIVOT_BAR = 45677535L
 private const val RECYCLER_VIEW = "android.support.v7.widget.RecyclerView"

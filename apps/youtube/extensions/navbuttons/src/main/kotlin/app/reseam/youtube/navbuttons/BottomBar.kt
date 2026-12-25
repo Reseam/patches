@@ -24,6 +24,9 @@ internal var sentWithSubscriptions = true
 
 @Export fun useGlass(original: Boolean): Boolean = glass || original
 
+/** Whether the release has icons for tabs in buttons without a label. Older ones crash on such a button. The patch emits this body. */
+@Export external fun drawsIconOnlyTabs(): Boolean
+
 /**
  * Whether a page keeps clear of the glass bar. [shortSpace] is what a Short that runs behind the bar keeps clear itself,
  * unless something else is open over it, [openPage].
@@ -40,7 +43,7 @@ fun arrange(bar: ByteArray): ByteArray {
     sentWithSubscriptions = sent.haveSubscriptions()
     val (buttons, format) =
         when (AppearanceSettings.homeTabs.value) {
-            "NEW" -> sent.filterNot { it.button == NavigationButton.SUBSCRIPTIONS } to ButtonFormat.ICON_ONLY
+            "NEW" -> sent.filterNot { it.button == NavigationButton.SUBSCRIPTIONS } to if (drawsIconOnlyTabs()) ButtonFormat.ICON_ONLY else ButtonFormat.LABELLED
             "OLD" -> sent.withSubscriptions() to ButtonFormat.LABELLED
             else -> {
                 // Without a Home button, nothing leads to a Subscriptions tab in Home.

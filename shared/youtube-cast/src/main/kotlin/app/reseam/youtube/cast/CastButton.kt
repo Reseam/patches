@@ -46,12 +46,6 @@ fun connection(state: Int): Int {
 // The patch emits this body.
 @Export external fun setEntryPointState(button: View, state: Any)
 
-/** Draws a new [button] with the look of our connection, before the app tells it a state. */
-@Export
-fun addEntryPoint(button: View, state: Enum<*>?) {
-    if (state != null) setEntryPointState(button, state)
-}
-
 /** The state to draw the entry point button in, one of the app's own. */
 @Export
 fun entryPointState(button: View, state: Enum<*>): Any {
