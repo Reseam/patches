@@ -93,6 +93,9 @@ internal class LayoutFilterGroups(private val filtering: LayoutFiltering) {
             feedRule(PlayerSettings.hideInfoPanels, "publisher_transparency_panel"),
             feedRule(FeedSettings.hideLatestPosts, "post_shelf"),
             feedRule(FeedSettings.hideMedicalPanels, "medical_panel"),
+            // Litho cards are hidden where litho parses them, which RenderNext never does.
+            FilterRule(FeedSettings.hideMixPlaylists, "lockup.e") { it.isTreeRoot && isMixPlaylist(it.buffer) },
+            FilterRule(FeedSettings.hideHomePlaylists, "lockup.e") { it.isTreeRoot && isHomePlaylist(it.buffer) },
             FilterRule(
                 FeedSettings.hideMoviesSection,
                 "browsy_bar",
@@ -192,19 +195,11 @@ private val headerActions =
         ),
     )
 
+// The root of a post is named after its content, such as text, images, videos or, for polls and quizzes, options.
 internal val communityPosts = arrayOf(
     "post_base_wrapper",
-    "text_post_root.e",
-    "images_post_root.e",
+    "_post_root",
+    "_post_responsive_root",
     "images_post_slim.e",
-    "images_post_root_slim.e",
-    "text_post_root_slim.e",
-    "post_base_wrapper_slim.e",
-    "poll_post_root.e",
-    "videos_post_root.e",
     "post_shelf_slim.e",
-    "videos_post_responsive_root.e",
-    "text_post_responsive_root.e",
-    "poll_post_responsive_root.e",
-    "shared_post_root.e",
 )

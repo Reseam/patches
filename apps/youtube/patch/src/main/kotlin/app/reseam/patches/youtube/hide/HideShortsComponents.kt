@@ -9,8 +9,8 @@ import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.method
 import app.reseam.patch.methods
-import app.reseam.patch.points
 import app.reseam.patch.patch
+import app.reseam.patch.points
 import app.reseam.patch.resourceRef
 import app.reseam.patch.settings.section
 import app.reseam.patches.youtube.YouTubePatchStrings
@@ -19,7 +19,9 @@ import app.reseam.patches.youtube.core.YouTubeSettingsPages
 import app.reseam.patches.youtube.core.youTubeSettings
 import app.reseam.patches.youtube.internal.engagementPanelHook
 import app.reseam.patches.youtube.internal.navigationBarHook
+import app.reseam.patches.youtube.internal.pageTabsHook
 import app.reseam.patches.youtube.internal.playerTypeHook
+import app.reseam.patches.youtube.internal.registerPageTabsHook
 import app.reseam.patches.youtube.shorts.hideShortsLiveStreams
 import app.reseam.patches.youtubecommon.lithoFilter
 import app.reseam.patches.youtubecommon.registerLithoFilter
@@ -27,6 +29,7 @@ import app.reseam.youtube.settings.ShortsSettings
 import app.reseam.youtube.settings.YouTubeStrings
 import app.reseam.youtube.shorts.bindings.ShortsFilter
 import app.reseam.youtube.shorts.bindings.ShortsGestureHints
+import app.reseam.youtube.shorts.bindings.ShortsTab
 
 val hideShortsComponents = patch(YouTubePatchStrings.hideShortsComponents) {
     description(YouTubePatchStrings.hideShortsComponentsDescription)
@@ -45,7 +48,7 @@ val hideShortsComponents = patch(YouTubePatchStrings.hideShortsComponents) {
         default = false,
     )
 
-    dependsOn(lithoFilter, engagementPanelHook, playerTypeHook, navigationBarHook, youTubeSettings)
+    dependsOn(lithoFilter, engagementPanelHook, playerTypeHook, navigationBarHook, pageTabsHook, youTubeSettings)
     settings(
         youTubeSettings,
         section(
@@ -99,6 +102,7 @@ val hideShortsComponents = patch(YouTubePatchStrings.hideShortsComponents) {
 
     execute {
         registerLithoFilter(ShortsFilter)
+        registerPageTabsHook(ShortsTab.withoutShortsTab)
 
         resources.names("xml").filter { it.endsWith("main_shortcuts") }.forEach { shortcuts ->
             resources.editXml("xml", shortcuts) {

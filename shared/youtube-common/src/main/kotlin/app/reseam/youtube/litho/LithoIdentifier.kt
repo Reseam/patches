@@ -35,7 +35,8 @@ internal fun identifierOf(buffer: ByteArray): String? {
         Logger.debug { "Could not find the identifier in the buffer" }
         return null
     }
-    return String(buffer, startIndex, endIndex - startIndex, Charsets.US_ASCII)
+    // A variant styled with CSS classes carries the data of the component it stands in for.
+    return String(buffer, startIndex, endIndex - startIndex, Charsets.US_ASCII).replaceFirst("_css.e", ".e")
 }
 
 private fun isAsciiNumber(character: Int): Boolean = character in '0'.code..'9'.code
