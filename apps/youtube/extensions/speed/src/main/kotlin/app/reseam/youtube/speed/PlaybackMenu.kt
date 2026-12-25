@@ -6,6 +6,7 @@ package app.reseam.youtube.speed
 
 import android.view.View
 import android.view.ViewGroup
+import app.reseam.youtube.core.isOnPage
 
 internal enum class PlaybackMenu(val pattern: String, private val childCount: Int) {
     SELECTOR("playback_rate_selector_menu_sheet.e", 5),
@@ -15,7 +16,7 @@ internal enum class PlaybackMenu(val pattern: String, private val childCount: In
     @Volatile var visible = false
 
     fun replaceIfVisible(menu: ViewGroup) {
-        if (!visible || menu.childCount == 0) return
+        if (!visible || menu.childCount == 0 || menu.isOnPage) return
         val first = menu.getChildAt(0) as? ViewGroup ?: return
         if (first.childCount != childCount) return
         val sheet =
