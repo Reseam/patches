@@ -49,16 +49,20 @@ internal fun Context.keyringStatus(): KeyringStatus {
 @Suppress("DEPRECATION")
 internal fun Context.shippedKeyringVersion(): Int = shippedKeyring().versionCode
 
+private var shipped: PackageInfo? = null
+
+// Android reads a package only from a file. The copy stays out of the cache, which Android may empty under a running app.
+@Synchronized
 @Suppress("DEPRECATION")
-private fun Context.shippedKeyring(): PackageInfo {
-    val apk = File.createTempFile("keyring", ".apk", cacheDir)
-    return try {
+private fun Context.shippedKeyring(): PackageInfo = shipped ?: run {
+    val apk = File(noBackupFilesDir, "reseam-keyring.apk")
+    try {
         assets.open(KEYRING_ASSET).use { asset -> apk.outputStream().use(asset::copyTo) }
         packageManager.getPackageArchiveInfo(apk.path, PackageManager.GET_SIGNATURES)!!
     } finally {
         apk.delete()
     }
-}
+}.also { shipped = it }
 
 internal fun keyringService() = Intent(AccountManager.ACTION_AUTHENTICATOR_INTENT).setPackage(KEYRING_PACKAGE)
 
