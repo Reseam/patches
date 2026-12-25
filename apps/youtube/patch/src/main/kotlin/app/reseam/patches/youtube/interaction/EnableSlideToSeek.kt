@@ -17,6 +17,7 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.patches.youtube.core.YouTubeSettingsPages
 import app.reseam.patches.youtube.core.youTubeSettings
+import app.reseam.patches.youtube.internal.tapAndHoldSpeedLiteral
 import app.reseam.youtube.settings.PlayerControlsSettings
 import app.reseam.youtube.settings.YouTubeStrings
 
@@ -37,6 +38,14 @@ val enableSlideToSeek = patch {
                     .captureAs("disabled", Type.Boolean)
                     .after { capture("disabled").assign(bool(false)) }
             }
+
+            // YouTube only slides while paused; holding a playing video speeds it up instead.
+            tapAndHoldSpeedLiteral
+                .previous { invokeVirtual { owner("android.os.Handler"); name("removeCallbacks") } }
+                .next { invokeVirtual { params(); returns(Type.Boolean) } }
+                .next { resultOf(Type.Boolean) }
+                .captureAs("playing", Type.Boolean)
+                .after { capture("playing").assign(bool(false)) }
 
             fastForwardGesture
                 .point { invokeVirtual { returns(Type.Boolean); params() } }

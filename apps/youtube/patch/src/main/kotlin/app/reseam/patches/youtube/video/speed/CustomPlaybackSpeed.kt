@@ -23,7 +23,6 @@ import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patch.points
 import app.reseam.patch.settings.section
-import app.reseam.patch.types.MethodRef
 import app.reseam.patch.types.NewField
 import app.reseam.patches.youtube.YouTubePatchStrings
 import app.reseam.patches.youtube.core.YOUTUBE
@@ -34,6 +33,8 @@ import app.reseam.patches.youtube.internal.hookLithoText
 import app.reseam.patches.youtube.internal.lithoRecyclerViewBinder
 import app.reseam.patches.youtube.internal.lithoTextHook
 import app.reseam.patches.youtube.internal.playbackRateSetter
+import app.reseam.patches.youtube.internal.tapAndHoldSpeed
+import app.reseam.patches.youtube.internal.tapAndHoldSpeedLiteral
 import app.reseam.patches.youtube.internal.videoInformationHook
 import app.reseam.patches.youtubecommon.lithoFilter
 import app.reseam.patches.youtubecommon.registerLithoFilter
@@ -74,20 +75,6 @@ private val serverSpeedCount = speedArrayGenerator
     .next { resultOf(Type.Int) }
 
 private val generatedSpeedCount = speedArrayGenerator.point("generated playback speed count") { literal(7) }
-
-private val tapAndHoldSpeed = method("tap and hold playback speed") {
-    name("run")
-    flags(AccessFlags.PUBLIC or AccessFlags.FINAL)
-    returns(Type.Void)
-    params()
-    literals(2.0f.toRawBits().toLong())
-    calls(MethodRef("Landroid/os/Handler;", "removeCallbacks", "(Ljava/lang/Runnable;)V"))
-}
-
-private val tapAndHoldSpeedLiteral = tapAndHoldSpeed.point("tap and hold speed literal") {
-    opcode(Opcode.CONST_HIGH16)
-    literal((2.0f.toRawBits()).toLong())
-}.captureAs("tapSpeed", Type.Float)
 
 private val tapAndHoldComparisons = tapAndHoldSpeed.points("tap and hold speed comparison") {
     opcode(Opcode.CMPL_FLOAT)
@@ -158,7 +145,7 @@ val customPlaybackSpeed = patch(YouTubePatchStrings.customPlaybackSpeed) {
             returnVoid()
         }
 
-        tapAndHoldSpeedLiteral.after {
+        tapAndHoldSpeedLiteral.captureAs("tapSpeed", Type.Float).after {
             capture("tapSpeed").assign(CustomPlaybackSpeed.getTapAndHoldSpeed())
         }
         tapAndHoldComparisons.forEach {
