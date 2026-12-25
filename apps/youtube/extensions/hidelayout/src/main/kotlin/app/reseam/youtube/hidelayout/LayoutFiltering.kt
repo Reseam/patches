@@ -60,9 +60,13 @@ internal class LayoutFiltering {
     fun hideHorizontalShelf(content: LithoComponent): Boolean {
         if (content.index != 0 || !content.isTreeRoot) return false
         val buffer = content.buffer
-        val descriptionResult = AtomicReference<Boolean>()
-        if (descriptionSearch.matches(buffer, descriptionResult))
-            return descriptionResult.get() == true
+        val watchingVideo = PlayerType.current.isMaximizedOrFullscreen
+        // Shelves in feeds hold the same parts, such as the posts a quiz section is told by.
+        if (watchingVideo) {
+            val descriptionResult = AtomicReference<Boolean>()
+            if (descriptionSearch.matches(buffer, descriptionResult))
+                return descriptionResult.get() == true
+        }
         val hideGeneric = FeedSettings.hideHorizontalShelves.value
         val hideTickets = FeedSettings.hideTicketShelf.value
         val hidePlayables = FeedSettings.hidePlayables.value
@@ -73,10 +77,7 @@ internal class LayoutFiltering {
             playables.check(buffer).isFiltered -> hidePlayables
             creatorStore.check(buffer).isFiltered -> hideStore
             youTabShelf.check(buffer).isFiltered -> false
-            else -> {
-                val watchingVideo = PlayerType.current.isMaximizedOrFullscreen
-                (hideStore && watchingVideo) || (hideGeneric && hideShelves())
-            }
+            else -> (hideStore && watchingVideo) || (hideGeneric && hideShelves())
         }
     }
 }
