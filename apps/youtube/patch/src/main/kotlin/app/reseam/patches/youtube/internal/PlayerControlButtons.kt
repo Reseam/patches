@@ -113,16 +113,15 @@ private fun styledIcon(name: String) = """
     </selector>
 """.trimIndent().toByteArray()
 
-/** Adds each button's id and fragment to [bottomLayout], outward from the fullscreen button. */
+/** Adds each button's id and fragment to [bottomLayout], between the fullscreen button and what YouTube puts next to it. */
 private fun PatchRuntime.addButtons(bottomLayout: String, buttons: List<Pair<String, String>>, background: String? = null) {
     val fullscreenId = resources.id("fullscreen_button")
-    // Placed before these, the buttons would overlap them; they move left of the last button.
-    val followingIds = setOf(resources.id("bottom_end_container"), resources.id("multiview_button"))
     resources.editXml("layout", bottomLayout) {
         declareNamespace("yt", AUTO_NS)
         val parent = CONSTRAINT_LAYOUTS.flatMap { findByTag(it) }.singleOrNull()
             ?: error("$bottomLayout has no constraint parent")
         fun idOf(element: XmlElement, attr: String) = resourceRef(element[attr].orEmpty())?.toLong()
+        val nextToFullscreen = parent.children.filter { idOf(it, "yt:layout_constraintRight_toLeftOf") == fullscreenId }
         val anchor = parent.children.firstOrNull { idOf(it, "android:inflatedId") == fullscreenId }
             ?: error("fullscreen_button is missing from $bottomLayout")
         var last = "@id/fullscreen_button"
@@ -136,8 +135,6 @@ private fun PatchRuntime.addButtons(bottomLayout: String, buttons: List<Pair<Str
                 last = "@id/$idName"
             }
         }
-        parent.children
-            .filter { idOf(it, "android:id") in followingIds }
-            .forEach { it["yt:layout_constraintRight_toLeftOf"] = last }
+        nextToFullscreen.forEach { it["yt:layout_constraintRight_toLeftOf"] = last }
     }
 }
