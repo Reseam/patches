@@ -8,7 +8,7 @@
     <string name="settings_entry_description">Додає «Налаштування Reseam» до налаштувань YouTube Music.</string>
     <string name="save_to_device">Зберегти на пристрій</string>
     <string name="save_to_device_description">Зберігає пісні, альбоми й плейлисти як аудіофайли у вибраній вами папці.</string>
-    <string name="unlock_downloads">Відкрити завантаження</string>
+    <string name="unlock_downloads">Дозволити завантаження</string>
     <string name="unlock_downloads_description">Завантажує пісні, альбоми й плейлисти без Premium.</string>
     <string name="download_songs_as_they_play">Завантажувати пісні під час відтворення</string>
     <string name="download_songs_as_they_play_description">Завантажує кожну пісню, яку ви слухаєте, до вибраного вами ліміту.</string>

@@ -60,9 +60,9 @@
     <string name="seekbar_description">يُخفي شريط التقدم أو يغيّر طريقة التنقل في الفيديو.</string>
     <string name="swipe_controls">عناصر التحكم بالسحب</string>
     <string name="swipe_controls_description">يضيف إيماءات للصوت والسطوع والسرعة والتقديم في وضع ملء الشاشة، والسحب إلى الفيديو التالي أو السابق.</string>
-    <string name="unlock_downloads">فتح التنزيلات</string>
+    <string name="unlock_downloads">السماح بالتنزيلات</string>
     <string name="unlock_downloads_description">ينزّل الفيديوهات بكل مستويات الجودة.</string>
-    <string name="unlock_queue">فتح قائمة الانتظار</string>
+    <string name="unlock_queue">السماح بقائمة الانتظار</string>
     <string name="unlock_queue_description">يتيح لك إضافة الفيديوهات إلى قائمة الانتظار.</string>
     <string name="alternative_thumbnails">صور مصغّرة بديلة</string>
     <string name="alternative_thumbnails_description">يستبدل الصور المصغّرة بصور DeArrow أو لقطات من الفيديو، والعناوين بعناوين DeArrow.</string>
@@ -118,8 +118,8 @@
     <string name="disable_layout_experiments_description">يمنع YouTube من طرح تصاميم جديدة في هذا التطبيق.</string>
     <string name="hide_status_bar">إخفاء شريط الحالة</string>
     <string name="hide_status_bar_description">يخفي الساعة وأيقونات الإشعارات في أعلى الشاشة.</string>
-    <string name="ungroup_notifications">فك تجميع الإشعارات</string>
-    <string name="ungroup_notifications_description">يعرض كل إشعار من YouTube بمفرده.</string>
+    <string name="ungroup_notifications">فك تجميع إشعارات Android</string>
+    <string name="ungroup_notifications_description">يعرض كل إشعار من YouTube بمفرده في لوحة إشعارات Android.</string>
     <string name="word_captions">ترجمة كلمة بكلمة</string>
     <string name="word_captions_description">يعرض الترجمة المنشأة تلقائيًا مع نطق كل كلمة.</string>
     <string name="dual_captions">ترجمة مزدوجة</string>

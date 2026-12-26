@@ -109,6 +109,8 @@
     <string name="swipe_press_to_engage">Premi prima di scorrere</string>
     <string name="swipe_press_to_engage_summary">Lo scorrimento inizia dopo una pressione prolungata. Se tieni fermo il dito resta la velocità tenendo premuto.</string>
     <string name="swipe_haptic_feedback">Feedback aptico allo scorrimento</string>
+    <string name="swipe_remember_brightness">Ricorda la luminosità a schermo intero</string>
+    <string name="swipe_remembered_brightness">Luminosità a schermo intero memorizzata</string>
     <string name="swipe_lowest_value_enable_auto_brightness">Usa la luminosità automatica al minimo</string>
     <string name="swipe_overlay_style">Indicatore di scorrimento</string>
     <string name="swipe_overlay_position">Posizione dell’indicatore di scorrimento</string>
@@ -174,8 +176,8 @@
     <string name="change_form_factor_summary">Il tipo di dispositivo per cui YouTube fornisce il layout.</string>
     <string name="disable_layout_experiments">Disattiva gli esperimenti di layout</string>
     <string name="disable_quic">Disattiva QUIC</string>
-    <string name="ungroup_notifications">Separa le notifiche</string>
-    <string name="ungroup_notifications_summary">Ogni notifica appare a sé invece che in un gruppo di YouTube.</string>
+    <string name="ungroup_notifications">Separa le notifiche di Android</string>
+    <string name="ungroup_notifications_summary">Ognuna appare a sé nell’area notifiche di Android. La scheda Notifiche di YouTube non cambia.</string>
     <string name="disable_quic_summary">Si collega invece tramite HTTPS, per le reti che rallentano o bloccano QUIC.</string>
     <string name="spoof_app_version">Simula la versione dell’app</string>
     <string name="spoof_app_version_summary">Dichiara una versione precedente dell’app, che riporta alcuni vecchi layout.</string>
@@ -199,6 +201,7 @@
     <string name="double_tap_seek_60">60 secondi</string>
     <string name="haptics_chapters">Nessuna vibrazione sui capitoli</string>
     <string name="haptics_precise_seeking">Nessuna vibrazione nello scorrimento preciso</string>
+    <string name="haptics_press_and_hold">Nessuna vibrazione tenendo premuto</string>
     <string name="haptics_seek_undo">Nessuna vibrazione quando annulli un salto</string>
     <string name="haptics_zoom">Nessuna vibrazione per lo zoom</string>
     <string name="hide_end_screen_store_banner">Nascondi i banner del negozio nella schermata finale</string>
@@ -323,7 +326,7 @@
     <string name="hide_explore_podcast_section">Nascondi le sezioni dei podcast</string>
     <string name="hide_explore_section">Nascondi le sezioni Esplora</string>
     <string name="hide_featured_links_section">Nascondi i link in evidenza</string>
-    <string name="hide_featured_videos_section">Nascondi i video in evidenza</string>
+    <string name="hide_featured_videos_section">Nascondi i video in evidenza nella descrizione</string>
     <string name="hide_how_this_was_made_section">Nascondi Come sono stati realizzati questi contenuti</string>
     <string name="hide_hype_points">Nascondi i punti Hype</string>
     <string name="hide_info_cards_section">Nascondi le schede informative</string>
@@ -594,10 +597,10 @@
     <string name="external_downloader">Pulsante del downloader esterno</string>
     <string name="external_downloader_summary">Aggiunge al player un pulsante che invia il video a un’app di download.</string>
     <string name="external_downloader_action_button">Usa il downloader esterno per Scarica</string>
-    <string name="unlock_queue">Sblocca la coda</string>
+    <string name="unlock_queue">Consenti la coda</string>
     <string name="restore_cast_queue">Ripristina la finestra Riproduci/Metti in coda di Cast</string>
     <string name="restore_cast_queue_summary">Durante la trasmissione chiede se riprodurre un video o metterlo in coda e mantiene la sessione Cast.</string>
-    <string name="unlock_downloads">Sblocca i download</string>
+    <string name="unlock_downloads">Consenti i download</string>
     <string name="unlock_downloads_summary">Scarica i video in ogni qualità.</string>
     <string name="download_shorts">Scarica gli Shorts</string>
     <string name="download_shorts_summary">Aggiunge Scarica ai menu degli Shorts nel player, nei feed, nella ricerca e nei canali.</string>
@@ -735,7 +738,7 @@
     <string name="section_age_restriction">Limiti di età</string>
     <string name="section_swipe_controls">Controlli a scorrimento</string>
     <string name="section_queue">Coda</string>
-    <string name="section_unlock_downloads">Sblocca i download</string>
+    <string name="section_unlock_downloads">Consenti i download</string>
     <string name="section_external_downloader">Downloader esterno</string>
     <string name="section_images">Immagini</string>
     <string name="section_form_factor">Tipo di dispositivo</string>

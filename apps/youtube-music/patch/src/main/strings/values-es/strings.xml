@@ -8,7 +8,7 @@
     <string name="settings_entry_description">Añade Ajustes de Reseam a los ajustes de YouTube Music.</string>
     <string name="save_to_device">Guardar en el dispositivo</string>
     <string name="save_to_device_description">Guarda las canciones, los álbumes y las playlists como archivos de audio en la carpeta que elijas.</string>
-    <string name="unlock_downloads">Desbloquear descargas</string>
+    <string name="unlock_downloads">Permitir descargas</string>
     <string name="unlock_downloads_description">Descarga canciones, álbumes y playlists sin Premium.</string>
     <string name="download_songs_as_they_play">Descargar canciones al reproducirlas</string>
     <string name="download_songs_as_they_play_description">Descarga cada canción que reproduces, hasta el límite que elijas.</string>

@@ -92,7 +92,7 @@
     <string name="start_minimized">ミニプレーヤーで開始</string>
     <string name="start_minimized_summary">新しい曲をミニプレーヤーに留めます。</string>
     <string name="playback_speed">再生速度</string>
-    <string name="unlock_downloads">オフライン保存をロック解除</string>
+    <string name="unlock_downloads">オフライン保存を許可</string>
     <string name="unlock_downloads_summary">Premium なしで曲、アルバム、プレイリストをオフラインに保存します。</string>
     <string name="download_format">ダウンロード形式</string>
     <string name="download_format_automatic">自動</string>

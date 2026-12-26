@@ -92,7 +92,7 @@
     <string name="start_minimized">Im Miniplayer starten</string>
     <string name="start_minimized_summary">Lässt einen neuen Song im Miniplayer.</string>
     <string name="playback_speed">Wiedergabegeschwindigkeit</string>
-    <string name="unlock_downloads">Downloads freischalten</string>
+    <string name="unlock_downloads">Downloads erlauben</string>
     <string name="unlock_downloads_summary">Lädt Songs, Alben und Playlists ohne Premium herunter.</string>
     <string name="download_format">Download-Format</string>
     <string name="download_format_automatic">Automatisch</string>

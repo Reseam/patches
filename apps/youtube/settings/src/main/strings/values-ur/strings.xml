@@ -109,6 +109,8 @@
     <string name="swipe_press_to_engage">سوائپ سے پہلے دبائیں</string>
     <string name="swipe_press_to_engage_summary">سوائپ دیر تک دبانے کے بعد شروع ہوتا ہے۔ انگلی نہ ہلانے پر دبائے رکھنے والی رفتار برقرار رہتی ہے۔</string>
     <string name="swipe_haptic_feedback">سوائپ پر ہیپٹک فیڈبیک</string>
+    <string name="swipe_remember_brightness">فل اسکرین کی چمک یاد رکھیں</string>
+    <string name="swipe_remembered_brightness">یاد رکھی گئی فل اسکرین چمک</string>
     <string name="swipe_lowest_value_enable_auto_brightness">کم ترین سطح پر خودکار چمک استعمال کریں</string>
     <string name="swipe_overlay_style">سوائپ اوورلے</string>
     <string name="swipe_overlay_position">سوائپ اوورلے کی جگہ</string>
@@ -174,8 +176,8 @@
     <string name="change_form_factor_summary">آلے کی وہ قسم جس کے لیے YouTube اپنا لے آؤٹ دکھاتا ہے۔</string>
     <string name="disable_layout_experiments">لے آؤٹ کے تجربات بند کریں</string>
     <string name="disable_quic">QUIC بند کریں</string>
-    <string name="ungroup_notifications">اطلاعات کا گروپ ختم کریں</string>
-    <string name="ungroup_notifications_summary">ہر اطلاع ایک YouTube گروپ میں نہیں، الگ دکھتی ہے۔</string>
+    <string name="ungroup_notifications">Android اطلاعات کا گروپ ختم کریں</string>
+    <string name="ungroup_notifications_summary">ہر اطلاع Android کے نوٹیفکیشن شیڈ میں الگ دکھتی ہے۔ YouTube کا اطلاعات والا ٹیب ویسا ہی رہتا ہے۔</string>
     <string name="disable_quic_summary">QUIC کو سست یا بلاک کرنے والے نیٹ ورکس کے لیے اس کی بجائے HTTPS سے جڑتا ہے۔</string>
     <string name="spoof_app_version">ایپ ورژن جعلی ظاہر کریں</string>
     <string name="spoof_app_version_summary">ایپ کا پرانا ورژن ظاہر کرتا ہے، جس سے کچھ پرانے لے آؤٹ واپس آ جاتے ہیں۔</string>
@@ -199,6 +201,7 @@
     <string name="double_tap_seek_60">60 سیکنڈ</string>
     <string name="haptics_chapters">چیپٹرز پر ہیپٹکس نہیں</string>
     <string name="haptics_precise_seeking">درست سیک پر ہیپٹکس نہیں</string>
+    <string name="haptics_press_and_hold">دبا کر رکھنے پر ہیپٹکس نہیں</string>
     <string name="haptics_seek_undo">سیک واپس لینے پر ہیپٹکس نہیں</string>
     <string name="haptics_zoom">زوم پر ہیپٹکس نہیں</string>
     <string name="hide_end_screen_store_banner">اینڈ اسکرین اسٹور بینرز چھپائیں</string>
@@ -323,7 +326,7 @@
     <string name="hide_explore_podcast_section">پوڈکاسٹ سیکشنز چھپائیں</string>
     <string name="hide_explore_section">دریافت کریں سیکشنز چھپائیں</string>
     <string name="hide_featured_links_section">نمایاں لنکس چھپائیں</string>
-    <string name="hide_featured_videos_section">نمایاں ویڈیوز چھپائیں</string>
+    <string name="hide_featured_videos_section">تفصیل میں نمایاں ویڈیوز چھپائیں</string>
     <string name="hide_how_this_was_made_section">“یہ کیسے بنایا گیا” چھپائیں</string>
     <string name="hide_hype_points">Hype پوائنٹس چھپائیں</string>
     <string name="hide_info_cards_section">معلوماتی کارڈز چھپائیں</string>
@@ -594,10 +597,10 @@
     <string name="external_downloader">بیرونی ڈاؤن لوڈر بٹن</string>
     <string name="external_downloader_summary">پلیئر میں ایک بٹن شامل کرتا ہے جو ویڈیو کو ڈاؤن لوڈر ایپ پر بھیجتا ہے۔</string>
     <string name="external_downloader_action_button">ڈاؤن لوڈ کے لیے بیرونی ڈاؤن لوڈر استعمال کریں</string>
-    <string name="unlock_queue">قطار ان لاک کریں</string>
+    <string name="unlock_queue">قطار کی اجازت دیں</string>
     <string name="restore_cast_queue">کاسٹ کا چلائیں/قطار ڈائیلاگ بحال کریں</string>
     <string name="restore_cast_queue_summary">کاسٹ کرتے وقت پوچھتا ہے کہ ویڈیو چلائیں یا قطار میں لگائیں، اور کاسٹ سیشن برقرار رکھتا ہے۔</string>
-    <string name="unlock_downloads">ڈاؤن لوڈز ان لاک کریں</string>
+    <string name="unlock_downloads">ڈاؤن لوڈز کی اجازت دیں</string>
     <string name="unlock_downloads_summary">ویڈیوز ہر کوالٹی میں ڈاؤن لوڈ کرتا ہے۔</string>
     <string name="download_shorts">Shorts ڈاؤن لوڈ کریں</string>
     <string name="download_shorts_summary">پلیئر، فیڈز، تلاش اور چینلز میں Shorts کے مینو میں ڈاؤن لوڈ شامل کرتا ہے۔</string>
@@ -735,7 +738,7 @@
     <string name="section_age_restriction">عمر کی پابندی</string>
     <string name="section_swipe_controls">سوائپ کنٹرولز</string>
     <string name="section_queue">قطار</string>
-    <string name="section_unlock_downloads">ڈاؤن لوڈز ان لاک کریں</string>
+    <string name="section_unlock_downloads">ڈاؤن لوڈز کی اجازت دیں</string>
     <string name="section_external_downloader">بیرونی ڈاؤن لوڈر</string>
     <string name="section_images">تصاویر</string>
     <string name="section_form_factor">فارم فیکٹر</string>

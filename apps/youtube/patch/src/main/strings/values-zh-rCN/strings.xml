@@ -60,9 +60,9 @@
     <string name="seekbar_description">隐藏进度条或更改跳转方式。</string>
     <string name="swipe_controls">滑动控制</string>
     <string name="swipe_controls_description">在全屏下添加音量、亮度、速度和拖动进度手势，以及滑动切换到下一个或上一个视频。</string>
-    <string name="unlock_downloads">解锁下载</string>
+    <string name="unlock_downloads">允许下载</string>
     <string name="unlock_downloads_description">以所有画质下载视频。</string>
-    <string name="unlock_queue">解锁队列</string>
+    <string name="unlock_queue">允许队列</string>
     <string name="unlock_queue_description">允许将视频加入队列。</string>
     <string name="alternative_thumbnails">替代缩略图</string>
     <string name="alternative_thumbnails_description">用 DeArrow 图片或视频截帧替换缩略图，并用 DeArrow 标题替换标题。</string>
@@ -118,8 +118,8 @@
     <string name="disable_layout_experiments_description">阻止 YouTube 向此应用推出新布局。</string>
     <string name="hide_status_bar">隐藏状态栏</string>
     <string name="hide_status_bar_description">隐藏屏幕顶部的时钟和通知图标。</string>
-    <string name="ungroup_notifications">取消通知分组</string>
-    <string name="ungroup_notifications_description">单独显示每条 YouTube 通知。</string>
+    <string name="ungroup_notifications">取消 Android 通知分组</string>
+    <string name="ungroup_notifications_description">在 Android 通知栏中单独显示每条 YouTube 通知。</string>
     <string name="word_captions">逐词字幕</string>
     <string name="word_captions_description">随着每个词说出，逐词显示自动生成的字幕。</string>
     <string name="dual_captions">双语字幕</string>

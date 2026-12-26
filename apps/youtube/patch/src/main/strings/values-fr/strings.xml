@@ -60,9 +60,9 @@
     <string name="seekbar_description">Masque la barre de progression ou change la façon d’avancer et de reculer.</string>
     <string name="swipe_controls">Commandes par balayage</string>
     <string name="swipe_controls_description">Ajoute des gestes pour le volume, la luminosité, la vitesse et la navigation dans la vidéo en plein écran, et le balayage vers la vidéo suivante ou précédente.</string>
-    <string name="unlock_downloads">Débloquer les téléchargements</string>
+    <string name="unlock_downloads">Autoriser les téléchargements</string>
     <string name="unlock_downloads_description">Télécharge les vidéos dans toutes les qualités.</string>
-    <string name="unlock_queue">Débloquer la file d’attente</string>
+    <string name="unlock_queue">Autoriser la file d’attente</string>
     <string name="unlock_queue_description">Permet de mettre des vidéos en file d’attente.</string>
     <string name="alternative_thumbnails">Miniatures alternatives</string>
     <string name="alternative_thumbnails_description">Remplace les miniatures par des images DeArrow ou des images fixes de la vidéo, et les titres par des titres DeArrow.</string>
@@ -118,8 +118,8 @@
     <string name="disable_layout_experiments_description">Empêche YouTube de déployer de nouvelles mises en page dans cette app.</string>
     <string name="hide_status_bar">Masquer la barre d’état</string>
     <string name="hide_status_bar_description">Masque l’horloge et les icônes de notification en haut de l’écran.</string>
-    <string name="ungroup_notifications">Dégrouper les notifications</string>
-    <string name="ungroup_notifications_description">Affiche chaque notification YouTube séparément.</string>
+    <string name="ungroup_notifications">Dégrouper les notifications Android</string>
+    <string name="ungroup_notifications_description">Affiche chaque notification YouTube séparément dans le volet de notifications d’Android.</string>
     <string name="word_captions">Sous-titres mot par mot</string>
     <string name="word_captions_description">Affiche les sous-titres générés automatiquement à mesure que chaque mot est prononcé.</string>
     <string name="dual_captions">Double sous-titrage</string>

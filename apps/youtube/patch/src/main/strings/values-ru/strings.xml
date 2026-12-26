@@ -60,9 +60,9 @@
     <string name="seekbar_description">Скрывает полосу перемотки или меняет способ перемотки.</string>
     <string name="swipe_controls">Управление свайпами</string>
     <string name="swipe_controls_description">Добавляет в полноэкранном режиме жесты громкости, яркости, скорости и перемотки, а также свайп к следующему или предыдущему видео.</string>
-    <string name="unlock_downloads">Разблокировать скачивание</string>
+    <string name="unlock_downloads">Разрешить скачивание</string>
     <string name="unlock_downloads_description">Скачивает видео в любом качестве.</string>
-    <string name="unlock_queue">Разблокировать очередь</string>
+    <string name="unlock_queue">Разрешить очередь</string>
     <string name="unlock_queue_description">Позволяет добавлять видео в очередь.</string>
     <string name="alternative_thumbnails">Альтернативные значки видео</string>
     <string name="alternative_thumbnails_description">Заменяет миниатюры изображениями DeArrow или кадрами из видео, а названия — названиями DeArrow.</string>
@@ -118,8 +118,8 @@
     <string name="disable_layout_experiments_description">Не даёт YouTube внедрять новые варианты интерфейса в это приложение.</string>
     <string name="hide_status_bar">Скрыть строку состояния</string>
     <string name="hide_status_bar_description">Скрывает часы и значки уведомлений вверху экрана.</string>
-    <string name="ungroup_notifications">Разгруппировать уведомления</string>
-    <string name="ungroup_notifications_description">Показывает каждое уведомление YouTube отдельно.</string>
+    <string name="ungroup_notifications">Разгруппировать уведомления Android</string>
+    <string name="ungroup_notifications_description">Показывает каждое уведомление YouTube отдельно в шторке уведомлений Android.</string>
     <string name="word_captions">Субтитры слово за словом</string>
     <string name="word_captions_description">Показывает автоматические субтитры по мере произнесения слов.</string>
     <string name="dual_captions">Двойные субтитры</string>

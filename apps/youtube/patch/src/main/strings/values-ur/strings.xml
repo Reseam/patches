@@ -60,9 +60,9 @@
     <string name="seekbar_description">سیک بار چھپاتا ہے یا سیک کرنے کا طریقہ بدلتا ہے۔</string>
     <string name="swipe_controls">سوائپ کنٹرولز</string>
     <string name="swipe_controls_description">فل اسکرین میں آواز، چمک، رفتار اور آگے پیچھے کرنے کے اشارے، اور اگلی یا پچھلی ویڈیو پر سوائپ شامل کرتا ہے۔</string>
-    <string name="unlock_downloads">ڈاؤن لوڈز ان لاک کریں</string>
+    <string name="unlock_downloads">ڈاؤن لوڈز کی اجازت دیں</string>
     <string name="unlock_downloads_description">ویڈیوز ہر کوالٹی میں ڈاؤن لوڈ کرتا ہے۔</string>
-    <string name="unlock_queue">قطار ان لاک کریں</string>
+    <string name="unlock_queue">قطار کی اجازت دیں</string>
     <string name="unlock_queue_description">آپ کو ویڈیوز قطار میں لگانے دیتا ہے۔</string>
     <string name="alternative_thumbnails">متبادل تھمب نیلز</string>
     <string name="alternative_thumbnails_description">تھمب نیلز کو DeArrow تصاویر یا ویڈیو کے فریمز سے، اور عنوانات کو DeArrow عنوانات سے بدلتا ہے۔</string>
@@ -118,8 +118,8 @@
     <string name="disable_layout_experiments_description">YouTube کو اس ایپ میں نئے لے آؤٹ لانے سے روکتا ہے۔</string>
     <string name="hide_status_bar">اسٹیٹس بار چھپائیں</string>
     <string name="hide_status_bar_description">اسکرین کے اوپر گھڑی اور اطلاع کے آئیکنز چھپاتا ہے۔</string>
-    <string name="ungroup_notifications">اطلاعات کا گروپ ختم کریں</string>
-    <string name="ungroup_notifications_description">YouTube کی ہر اطلاع الگ دکھاتا ہے۔</string>
+    <string name="ungroup_notifications">Android اطلاعات کا گروپ ختم کریں</string>
+    <string name="ungroup_notifications_description">YouTube کی ہر اطلاع کو Android کے نوٹیفکیشن شیڈ میں الگ دکھاتا ہے۔</string>
     <string name="word_captions">لفظ بہ لفظ کیپشنز</string>
     <string name="word_captions_description">خودکار کیپشنز ہر لفظ بولے جانے کے ساتھ دکھاتا ہے۔</string>
     <string name="dual_captions">دوہرے کیپشنز</string>

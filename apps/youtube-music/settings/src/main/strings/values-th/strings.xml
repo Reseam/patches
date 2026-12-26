@@ -92,7 +92,7 @@
     <string name="start_minimized">เริ่มในมินิเพลเยอร์</string>
     <string name="start_minimized_summary">ค้างเพลงใหม่ไว้ในมินิเพลเยอร์</string>
     <string name="playback_speed">ความเร็วในการเล่น</string>
-    <string name="unlock_downloads">ปลดล็อกการดาวน์โหลด</string>
+    <string name="unlock_downloads">อนุญาตการดาวน์โหลด</string>
     <string name="unlock_downloads_summary">ดาวน์โหลดเพลง อัลบั้ม และเพลย์ลิสต์ได้โดยไม่ต้องมี Premium</string>
     <string name="download_format">รูปแบบการดาวน์โหลด</string>
     <string name="download_format_automatic">อัตโนมัติ</string>

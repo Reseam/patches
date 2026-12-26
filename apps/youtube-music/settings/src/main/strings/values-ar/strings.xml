@@ -92,7 +92,7 @@
     <string name="start_minimized">البدء في المشغّل المصغّر</string>
     <string name="start_minimized_summary">يُبقي الأغنية الجديدة في المشغّل المصغّر.</string>
     <string name="playback_speed">سرعة التشغيل</string>
-    <string name="unlock_downloads">فتح التنزيلات</string>
+    <string name="unlock_downloads">السماح بالتنزيلات</string>
     <string name="unlock_downloads_summary">ينزّل الأغاني والألبومات وقوائم التشغيل بدون Premium.</string>
     <string name="download_format">صيغة التنزيل</string>
     <string name="download_format_automatic">تلقائي</string>

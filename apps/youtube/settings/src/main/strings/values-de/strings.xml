@@ -109,6 +109,8 @@
     <string name="swipe_press_to_engage">Vor dem Wischen drücken</string>
     <string name="swipe_press_to_engage_summary">Wischen beginnt nach langem Drücken. Stillhalten behält die Geschwindigkeit beim Gedrückthalten.</string>
     <string name="swipe_haptic_feedback">Haptisches Feedback beim Wischen</string>
+    <string name="swipe_remember_brightness">Helligkeit im Vollbild merken</string>
+    <string name="swipe_remembered_brightness">Gemerkte Helligkeit im Vollbild</string>
     <string name="swipe_lowest_value_enable_auto_brightness">Beim Minimum automatische Helligkeit verwenden</string>
     <string name="swipe_overlay_style">Wisch-Overlay</string>
     <string name="swipe_overlay_position">Position des Wisch-Overlays</string>
@@ -174,8 +176,8 @@
     <string name="change_form_factor_summary">Der Gerätetyp, für den YouTube sein Layout ausliefert.</string>
     <string name="disable_layout_experiments">Layout-Experimente deaktivieren</string>
     <string name="disable_quic">QUIC deaktivieren</string>
-    <string name="ungroup_notifications">Benachrichtigungen nicht gruppieren</string>
-    <string name="ungroup_notifications_summary">Jede Benachrichtigung erscheint einzeln statt in einer YouTube-Gruppe.</string>
+    <string name="ungroup_notifications">Android-Benachrichtigungen nicht gruppieren</string>
+    <string name="ungroup_notifications_summary">Jede erscheint einzeln in der Benachrichtigungsleiste von Android. Der Tab „Benachrichtigungen“ in YouTube bleibt gleich.</string>
     <string name="disable_quic_summary">Verbindet sich stattdessen über HTTPS, für Netzwerke, die QUIC verlangsamen oder blockieren.</string>
     <string name="spoof_app_version">App-Version vortäuschen</string>
     <string name="spoof_app_version_summary">Meldet eine ältere App-Version, was einige ältere Layouts zurückbringt.</string>
@@ -199,6 +201,7 @@
     <string name="double_tap_seek_60">60 Sekunden</string>
     <string name="haptics_chapters">Keine Haptik bei Kapiteln</string>
     <string name="haptics_precise_seeking">Keine Haptik beim genauen Spulen</string>
+    <string name="haptics_press_and_hold">Keine Haptik beim Gedrückthalten</string>
     <string name="haptics_seek_undo">Keine Haptik beim Rückgängigmachen eines Sprungs</string>
     <string name="haptics_zoom">Keine Haptik beim Zoomen</string>
     <string name="hide_end_screen_store_banner">Shop-Banner im Abspann ausblenden</string>
@@ -323,7 +326,7 @@
     <string name="hide_explore_podcast_section">Podcast-Bereiche ausblenden</string>
     <string name="hide_explore_section">Entdecken-Bereiche ausblenden</string>
     <string name="hide_featured_links_section">Empfohlene Links ausblenden</string>
-    <string name="hide_featured_videos_section">Empfohlene Videos ausblenden</string>
+    <string name="hide_featured_videos_section">Empfohlene Videos in der Beschreibung ausblenden</string>
     <string name="hide_how_this_was_made_section">„So wurde dieser Inhalt erstellt“ ausblenden</string>
     <string name="hide_hype_points">Hype-Punkte ausblenden</string>
     <string name="hide_info_cards_section">Infokarten ausblenden</string>
@@ -594,10 +597,10 @@
     <string name="external_downloader">Schaltfläche für externen Downloader</string>
     <string name="external_downloader_summary">Fügt eine Player-Schaltfläche hinzu, die das Video an eine Downloader-App sendet.</string>
     <string name="external_downloader_action_button">Externen Downloader für „Herunterladen“ verwenden</string>
-    <string name="unlock_queue">Wiedergabeliste freischalten</string>
+    <string name="unlock_queue">Wiedergabeliste erlauben</string>
     <string name="restore_cast_queue">Cast-Dialog „Abspielen/Wiedergabeliste“ wiederherstellen</string>
     <string name="restore_cast_queue_summary">Fragt beim Streamen, ob ein Video abgespielt oder eingereiht werden soll, und behält die Cast-Sitzung.</string>
-    <string name="unlock_downloads">Downloads freischalten</string>
+    <string name="unlock_downloads">Downloads erlauben</string>
     <string name="unlock_downloads_summary">Lädt Videos in jeder Qualität herunter.</string>
     <string name="download_shorts">Shorts herunterladen</string>
     <string name="download_shorts_summary">Fügt den Menüs von Shorts im Player, in Feeds, in der Suche und in Kanälen „Herunterladen“ hinzu.</string>
@@ -735,7 +738,7 @@
     <string name="section_age_restriction">Altersbeschränkung</string>
     <string name="section_swipe_controls">Wischgesten</string>
     <string name="section_queue">Wiedergabeliste</string>
-    <string name="section_unlock_downloads">Downloads freischalten</string>
+    <string name="section_unlock_downloads">Downloads erlauben</string>
     <string name="section_external_downloader">Externer Downloader</string>
     <string name="section_images">Bilder</string>
     <string name="section_form_factor">Gerätetyp</string>

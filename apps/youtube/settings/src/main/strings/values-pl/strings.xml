@@ -109,6 +109,8 @@
     <string name="swipe_press_to_engage">Naciśnij przed przesunięciem</string>
     <string name="swipe_press_to_engage_summary">Przesuwanie zaczyna się po długim naciśnięciu. Nieruchomy palec zachowuje szybkość przy przytrzymaniu.</string>
     <string name="swipe_haptic_feedback">Wibracja przy przesuwaniu</string>
+    <string name="swipe_remember_brightness">Zapamiętuj jasność na pełnym ekranie</string>
+    <string name="swipe_remembered_brightness">Zapamiętana jasność na pełnym ekranie</string>
     <string name="swipe_lowest_value_enable_auto_brightness">Automatyczna jasność na minimum</string>
     <string name="swipe_overlay_style">Nakładka przesuwania</string>
     <string name="swipe_overlay_position">Pozycja nakładki przesuwania</string>
@@ -174,8 +176,8 @@
     <string name="change_form_factor_summary">Typ urządzenia, dla którego YouTube dostarcza układ.</string>
     <string name="disable_layout_experiments">Wyłącz eksperymenty z układem</string>
     <string name="disable_quic">Wyłącz QUIC</string>
-    <string name="ungroup_notifications">Rozgrupuj powiadomienia</string>
-    <string name="ungroup_notifications_summary">Każde powiadomienie pojawia się osobno zamiast w jednej grupie YouTube.</string>
+    <string name="ungroup_notifications">Rozgrupuj powiadomienia Androida</string>
+    <string name="ungroup_notifications_summary">Każde pojawia się osobno w panelu powiadomień Androida. Karta Powiadomienia w YouTube się nie zmienia.</string>
     <string name="disable_quic_summary">Łączy się zamiast tego przez HTTPS, dla sieci, które spowalniają lub blokują QUIC.</string>
     <string name="spoof_app_version">Fałszuj wersję aplikacji</string>
     <string name="spoof_app_version_summary">Zgłasza starszą wersję aplikacji, co przywraca niektóre starsze układy.</string>
@@ -199,6 +201,7 @@
     <string name="double_tap_seek_60">60 sekund</string>
     <string name="haptics_chapters">Bez wibracji dla rozdziałów</string>
     <string name="haptics_precise_seeking">Bez wibracji przy precyzyjnym przewijaniu</string>
+    <string name="haptics_press_and_hold">Bez wibracji przy przytrzymaniu</string>
     <string name="haptics_seek_undo">Bez wibracji przy cofaniu przewinięcia</string>
     <string name="haptics_zoom">Bez wibracji przy powiększaniu</string>
     <string name="hide_end_screen_store_banner">Ukryj banery sklepu na ekranie końcowym</string>
@@ -323,7 +326,7 @@
     <string name="hide_explore_podcast_section">Ukryj sekcje podcastów</string>
     <string name="hide_explore_section">Ukryj sekcje Odkrywaj</string>
     <string name="hide_featured_links_section">Ukryj polecane linki</string>
-    <string name="hide_featured_videos_section">Ukryj polecane filmy</string>
+    <string name="hide_featured_videos_section">Ukryj polecane filmy w opisie</string>
     <string name="hide_how_this_was_made_section">Ukryj Jak to powstało</string>
     <string name="hide_hype_points">Ukryj punkty Hype</string>
     <string name="hide_info_cards_section">Ukryj karty informacyjne</string>
@@ -594,10 +597,10 @@
     <string name="external_downloader">Przycisk zewnętrznego programu do pobierania</string>
     <string name="external_downloader_summary">Dodaje przycisk odtwarzacza, który wysyła film do aplikacji do pobierania.</string>
     <string name="external_downloader_action_button">Używaj zewnętrznego programu do pobierania dla opcji Pobierz</string>
-    <string name="unlock_queue">Odblokuj kolejkę</string>
+    <string name="unlock_queue">Zezwalaj na kolejkę</string>
     <string name="restore_cast_queue">Przywróć okno Odtwórz/Dodaj do kolejki przy przesyłaniu</string>
     <string name="restore_cast_queue_summary">Podczas przesyłania pyta, czy odtworzyć film, czy dodać go do kolejki, i utrzymuje sesję Cast.</string>
-    <string name="unlock_downloads">Odblokuj pobieranie</string>
+    <string name="unlock_downloads">Zezwalaj na pobieranie</string>
     <string name="unlock_downloads_summary">Pobiera filmy w każdej jakości.</string>
     <string name="download_shorts">Pobieraj Shorts</string>
     <string name="download_shorts_summary">Dodaje opcję Pobierz do menu Shorts w odtwarzaczu, kanałach, wyszukiwaniu i na kanałach.</string>
@@ -735,7 +738,7 @@
     <string name="section_age_restriction">Ograniczenie wiekowe</string>
     <string name="section_swipe_controls">Sterowanie gestami</string>
     <string name="section_queue">Kolejka</string>
-    <string name="section_unlock_downloads">Odblokuj pobieranie</string>
+    <string name="section_unlock_downloads">Zezwalaj na pobieranie</string>
     <string name="section_external_downloader">Zewnętrzny program do pobierania</string>
     <string name="section_images">Obrazy</string>
     <string name="section_form_factor">Typ urządzenia</string>

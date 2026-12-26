@@ -60,9 +60,9 @@
     <string name="seekbar_description">Oculta la barra de progreso o cambia cómo se avanza y retrocede.</string>
     <string name="swipe_controls">Controles por deslizamiento</string>
     <string name="swipe_controls_description">Añade gestos de volumen, brillo, velocidad y avance en pantalla completa, y deslizar al vídeo siguiente o anterior.</string>
-    <string name="unlock_downloads">Desbloquear descargas</string>
+    <string name="unlock_downloads">Permitir descargas</string>
     <string name="unlock_downloads_description">Descarga videos en todas las calidades.</string>
-    <string name="unlock_queue">Desbloquear cola</string>
+    <string name="unlock_queue">Permitir cola</string>
     <string name="unlock_queue_description">Te permite poner videos en cola.</string>
     <string name="alternative_thumbnails">Miniaturas alternativas</string>
     <string name="alternative_thumbnails_description">Sustituye las miniaturas por imágenes de DeArrow o fotogramas del vídeo, y los títulos por títulos de DeArrow.</string>
@@ -118,8 +118,8 @@
     <string name="disable_layout_experiments_description">Impide que YouTube lance diseños nuevos en esta app.</string>
     <string name="hide_status_bar">Ocultar la barra de estado</string>
     <string name="hide_status_bar_description">Oculta el reloj y los iconos de notificaciones de la parte superior de la pantalla.</string>
-    <string name="ungroup_notifications">Desagrupar notificaciones</string>
-    <string name="ungroup_notifications_description">Muestra cada notificación de YouTube por separado.</string>
+    <string name="ungroup_notifications">Desagrupar notificaciones de Android</string>
+    <string name="ungroup_notifications_description">Muestra cada notificación de YouTube por separado en el panel de notificaciones de Android.</string>
     <string name="word_captions">Subtítulos palabra por palabra</string>
     <string name="word_captions_description">Muestra los subtítulos generados automáticamente a medida que se dice cada palabra.</string>
     <string name="dual_captions">Subtítulos dobles</string>

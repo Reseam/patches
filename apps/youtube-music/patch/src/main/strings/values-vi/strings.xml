@@ -8,7 +8,7 @@
     <string name="settings_entry_description">Thêm Cài đặt Reseam vào phần cài đặt của YouTube Music.</string>
     <string name="save_to_device">Lưu vào thiết bị</string>
     <string name="save_to_device_description">Lưu bài hát, đĩa nhạc và danh sách phát dưới dạng tệp âm thanh trong thư mục bạn chọn.</string>
-    <string name="unlock_downloads">Mở khóa tải xuống</string>
+    <string name="unlock_downloads">Cho phép tải xuống</string>
     <string name="unlock_downloads_description">Tải xuống bài hát, đĩa nhạc và danh sách phát mà không cần Premium.</string>
     <string name="download_songs_as_they_play">Tải bài hát xuống khi phát</string>
     <string name="download_songs_as_they_play_description">Tải xuống từng bài hát bạn phát, cho đến giới hạn bạn chọn.</string>

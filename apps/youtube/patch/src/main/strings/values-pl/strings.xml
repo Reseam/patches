@@ -60,9 +60,9 @@
     <string name="seekbar_description">Ukrywa pasek przewijania lub zmienia sposób przewijania.</string>
     <string name="swipe_controls">Sterowanie gestami</string>
     <string name="swipe_controls_description">Dodaje gesty głośności, jasności, prędkości i przewijania na pełnym ekranie oraz przesuwanie do następnego lub poprzedniego filmu.</string>
-    <string name="unlock_downloads">Odblokuj pobieranie</string>
+    <string name="unlock_downloads">Zezwalaj na pobieranie</string>
     <string name="unlock_downloads_description">Pobiera filmy w każdej jakości.</string>
-    <string name="unlock_queue">Odblokuj kolejkę</string>
+    <string name="unlock_queue">Zezwalaj na kolejkę</string>
     <string name="unlock_queue_description">Pozwala dodawać filmy do kolejki.</string>
     <string name="alternative_thumbnails">Alternatywne miniatury</string>
     <string name="alternative_thumbnails_description">Zastępuje miniatury obrazami z DeArrow lub klatkami z filmu, a tytuły tytułami z DeArrow.</string>
@@ -118,8 +118,8 @@
     <string name="disable_layout_experiments_description">Nie pozwala YouTube wprowadzać nowych układów w tej aplikacji.</string>
     <string name="hide_status_bar">Ukryj pasek stanu</string>
     <string name="hide_status_bar_description">Ukrywa zegar i ikony powiadomień u góry ekranu.</string>
-    <string name="ungroup_notifications">Rozgrupuj powiadomienia</string>
-    <string name="ungroup_notifications_description">Pokazuje każde powiadomienie YouTube osobno.</string>
+    <string name="ungroup_notifications">Rozgrupuj powiadomienia Androida</string>
+    <string name="ungroup_notifications_description">Pokazuje każde powiadomienie YouTube osobno w panelu powiadomień Androida.</string>
     <string name="word_captions">Napisy słowo po słowie</string>
     <string name="word_captions_description">Pokazuje automatycznie wygenerowane napisy w miarę wypowiadania słów.</string>
     <string name="dual_captions">Podwójne napisy</string>

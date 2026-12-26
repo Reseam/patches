@@ -60,9 +60,9 @@
     <string name="seekbar_description">Blendet die Fortschrittsleiste aus oder ändert, wie das Spulen funktioniert.</string>
     <string name="swipe_controls">Wischgesten</string>
     <string name="swipe_controls_description">Fügt im Vollbild Gesten für Lautstärke, Helligkeit, Geschwindigkeit und Spulen hinzu sowie Wischen zum nächsten oder vorherigen Video.</string>
-    <string name="unlock_downloads">Downloads freischalten</string>
+    <string name="unlock_downloads">Downloads erlauben</string>
     <string name="unlock_downloads_description">Lädt Videos in jeder Qualität herunter.</string>
-    <string name="unlock_queue">Wiedergabeliste freischalten</string>
+    <string name="unlock_queue">Wiedergabeliste erlauben</string>
     <string name="unlock_queue_description">Lässt dich Videos in die Wiedergabeliste einreihen.</string>
     <string name="alternative_thumbnails">Alternative Thumbnails</string>
     <string name="alternative_thumbnails_description">Ersetzt Thumbnails durch DeArrow-Bilder oder Standbilder aus dem Video und Titel durch DeArrow-Titel.</string>
@@ -118,8 +118,8 @@
     <string name="disable_layout_experiments_description">Verhindert, dass YouTube neue Layouts für diese App ausrollt.</string>
     <string name="hide_status_bar">Statusleiste ausblenden</string>
     <string name="hide_status_bar_description">Blendet die Uhr und die Benachrichtigungssymbole oben auf dem Bildschirm aus.</string>
-    <string name="ungroup_notifications">Benachrichtigungen nicht gruppieren</string>
-    <string name="ungroup_notifications_description">Zeigt jede YouTube-Benachrichtigung einzeln.</string>
+    <string name="ungroup_notifications">Android-Benachrichtigungen nicht gruppieren</string>
+    <string name="ungroup_notifications_description">Zeigt jede YouTube-Benachrichtigung einzeln in der Benachrichtigungsleiste von Android.</string>
     <string name="word_captions">Untertitel Wort für Wort</string>
     <string name="word_captions_description">Zeigt automatisch erstellte Untertitel mit jedem gesprochenen Wort an.</string>
     <string name="dual_captions">Doppelte Untertitel</string>

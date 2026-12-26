@@ -60,9 +60,9 @@
     <string name="seekbar_description">Oculta a barra de progresso ou muda como o avanço funciona.</string>
     <string name="swipe_controls">Controles por deslize</string>
     <string name="swipe_controls_description">Adiciona gestos de volume, brilho, velocidade e avanço em tela cheia, e deslizar para o vídeo seguinte ou anterior.</string>
-    <string name="unlock_downloads">Desbloquear downloads</string>
+    <string name="unlock_downloads">Permitir downloads</string>
     <string name="unlock_downloads_description">Baixa vídeos em todas as qualidades.</string>
-    <string name="unlock_queue">Desbloquear fila</string>
+    <string name="unlock_queue">Permitir fila</string>
     <string name="unlock_queue_description">Permite adicionar vídeos à fila.</string>
     <string name="alternative_thumbnails">Miniaturas alternativas</string>
     <string name="alternative_thumbnails_description">Substitui as miniaturas por imagens do DeArrow ou quadros do vídeo, e os títulos por títulos do DeArrow.</string>
@@ -118,8 +118,8 @@
     <string name="disable_layout_experiments_description">Impede que o YouTube lance novos layouts neste app.</string>
     <string name="hide_status_bar">Ocultar a barra de status</string>
     <string name="hide_status_bar_description">Oculta o relógio e os ícones de notificação no topo da tela.</string>
-    <string name="ungroup_notifications">Desagrupar notificações</string>
-    <string name="ungroup_notifications_description">Mostra cada notificação do YouTube separadamente.</string>
+    <string name="ungroup_notifications">Desagrupar notificações do Android</string>
+    <string name="ungroup_notifications_description">Mostra cada notificação do YouTube separada na aba de notificações do Android.</string>
     <string name="word_captions">Legendas palavra por palavra</string>
     <string name="word_captions_description">Mostra as legendas geradas automaticamente conforme cada palavra é falada.</string>
     <string name="dual_captions">Legendas duplas</string>

@@ -8,7 +8,7 @@
     <string name="settings_entry_description">يضيف «إعدادات Reseam» إلى إعدادات YouTube Music.</string>
     <string name="save_to_device">الحفظ على الجهاز</string>
     <string name="save_to_device_description">يحفظ الأغاني والألبومات وقوائم التشغيل كملفات صوتية في مجلد تختاره.</string>
-    <string name="unlock_downloads">فتح التنزيلات</string>
+    <string name="unlock_downloads">السماح بالتنزيلات</string>
     <string name="unlock_downloads_description">ينزّل الأغاني والألبومات وقوائم التشغيل بدون Premium.</string>
     <string name="download_songs_as_they_play">تنزيل الأغاني أثناء تشغيلها</string>
     <string name="download_songs_as_they_play_description">ينزّل كل أغنية تشغّلها، حتى حدّ تختاره.</string>

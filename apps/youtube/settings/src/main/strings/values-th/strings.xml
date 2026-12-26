@@ -109,6 +109,8 @@
     <string name="swipe_press_to_engage">กดก่อนปัด</string>
     <string name="swipe_press_to_engage_summary">การปัดจะเริ่มหลังจากกดค้าง หากไม่ขยับนิ้วจะยังคงใช้ความเร็วเมื่อกดค้าง</string>
     <string name="swipe_haptic_feedback">การสั่นตอบสนองเมื่อปัด</string>
+    <string name="swipe_remember_brightness">จดจำความสว่างแบบเต็มหน้าจอ</string>
+    <string name="swipe_remembered_brightness">ความสว่างแบบเต็มหน้าจอที่จดจำไว้</string>
     <string name="swipe_lowest_value_enable_auto_brightness">ใช้ความสว่างอัตโนมัติเมื่อต่ำสุด</string>
     <string name="swipe_overlay_style">โอเวอร์เลย์การปัด</string>
     <string name="swipe_overlay_position">ตำแหน่งโอเวอร์เลย์การปัด</string>
@@ -174,8 +176,8 @@
     <string name="change_form_factor_summary">ประเภทอุปกรณ์ที่ YouTube ใช้แสดงเลย์เอาต์</string>
     <string name="disable_layout_experiments">ปิดการทดลองเลย์เอาต์</string>
     <string name="disable_quic">ปิด QUIC</string>
-    <string name="ungroup_notifications">เลิกจัดกลุ่มการแจ้งเตือน</string>
-    <string name="ungroup_notifications_summary">การแจ้งเตือนแต่ละรายการแสดงแยกกันแทนที่จะอยู่ในกลุ่มเดียวของ YouTube</string>
+    <string name="ungroup_notifications">เลิกจัดกลุ่มการแจ้งเตือนของ Android</string>
+    <string name="ungroup_notifications_summary">แต่ละรายการแสดงแยกกันในแถบการแจ้งเตือนของ Android ส่วนแท็บการแจ้งเตือนใน YouTube ยังเหมือนเดิม</string>
     <string name="disable_quic_summary">เชื่อมต่อผ่าน HTTPS แทน สำหรับเครือข่ายที่ทำให้ QUIC ช้าหรือบล็อก QUIC</string>
     <string name="spoof_app_version">ปลอมเวอร์ชันแอป</string>
     <string name="spoof_app_version_summary">รายงานเวอร์ชันแอปที่เก่ากว่า ซึ่งนำเลย์เอาต์แบบเก่าบางส่วนกลับมา</string>
@@ -199,6 +201,7 @@
     <string name="double_tap_seek_60">60 วินาที</string>
     <string name="haptics_chapters">ไม่สั่นเมื่อเปลี่ยนบท</string>
     <string name="haptics_precise_seeking">ไม่สั่นเมื่อเลื่อนเวลาแบบละเอียด</string>
+    <string name="haptics_press_and_hold">ไม่สั่นเมื่อกดค้าง</string>
     <string name="haptics_seek_undo">ไม่สั่นเมื่อเลิกทำการเลื่อนเวลา</string>
     <string name="haptics_zoom">ไม่สั่นเมื่อซูม</string>
     <string name="hide_end_screen_store_banner">ซ่อนแบนเนอร์ร้านค้าในหน้าจอตอนจบ</string>
@@ -323,7 +326,7 @@
     <string name="hide_explore_podcast_section">ซ่อนส่วนพอดแคสต์</string>
     <string name="hide_explore_section">ซ่อนส่วน \"สำรวจ\"</string>
     <string name="hide_featured_links_section">ซ่อนลิงก์แนะนำ</string>
-    <string name="hide_featured_videos_section">ซ่อนวิดีโอแนะนำ</string>
+    <string name="hide_featured_videos_section">ซ่อนวิดีโอแนะนำในคำอธิบาย</string>
     <string name="hide_how_this_was_made_section">ซ่อน \"วิธีสร้างเนื้อหานี้\"</string>
     <string name="hide_hype_points">ซ่อนคะแนน Hype</string>
     <string name="hide_info_cards_section">ซ่อนการ์ดข้อมูล</string>
@@ -594,10 +597,10 @@
     <string name="external_downloader">ปุ่มตัวดาวน์โหลดภายนอก</string>
     <string name="external_downloader_summary">เพิ่มปุ่มในโปรแกรมเล่นที่ส่งวิดีโอไปยังแอปดาวน์โหลด</string>
     <string name="external_downloader_action_button">ใช้ตัวดาวน์โหลดภายนอกสำหรับ \"ดาวน์โหลด\"</string>
-    <string name="unlock_queue">ปลดล็อกคิว</string>
+    <string name="unlock_queue">อนุญาตคิว</string>
     <string name="restore_cast_queue">นำกล่องโต้ตอบ \"เล่น/เพิ่มลงในคิว\" ขณะแคสต์กลับมา</string>
     <string name="restore_cast_queue_summary">ถามว่าจะเล่นวิดีโอหรือเพิ่มลงในคิวขณะแคสต์ และคงเซสชัน Cast ไว้</string>
-    <string name="unlock_downloads">ปลดล็อกการดาวน์โหลด</string>
+    <string name="unlock_downloads">อนุญาตการดาวน์โหลด</string>
     <string name="unlock_downloads_summary">ดาวน์โหลดวิดีโอได้ทุกคุณภาพ</string>
     <string name="download_shorts">ดาวน์โหลด Shorts</string>
     <string name="download_shorts_summary">เพิ่ม \"ดาวน์โหลด\" ในเมนูของ Shorts ในโปรแกรมเล่น ฟีด การค้นหา และช่อง</string>
@@ -735,7 +738,7 @@
     <string name="section_age_restriction">การจำกัดอายุ</string>
     <string name="section_swipe_controls">การควบคุมด้วยการปัด</string>
     <string name="section_queue">คิว</string>
-    <string name="section_unlock_downloads">ปลดล็อกการดาวน์โหลด</string>
+    <string name="section_unlock_downloads">อนุญาตการดาวน์โหลด</string>
     <string name="section_external_downloader">ตัวดาวน์โหลดภายนอก</string>
     <string name="section_images">รูปภาพ</string>
     <string name="section_form_factor">ประเภทอุปกรณ์</string>

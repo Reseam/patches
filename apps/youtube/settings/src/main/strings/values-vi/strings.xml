@@ -109,6 +109,8 @@
     <string name="swipe_press_to_engage">Nhấn trước khi vuốt</string>
     <string name="swipe_press_to_engage_summary">Thao tác vuốt bắt đầu sau khi nhấn giữ. Giữ yên ngón tay sẽ giữ tốc độ phát khi nhấn giữ.</string>
     <string name="swipe_haptic_feedback">Phản hồi xúc giác khi vuốt</string>
+    <string name="swipe_remember_brightness">Ghi nhớ độ sáng toàn màn hình</string>
+    <string name="swipe_remembered_brightness">Độ sáng toàn màn hình đã ghi nhớ</string>
     <string name="swipe_lowest_value_enable_auto_brightness">Dùng độ sáng tự động ở mức thấp nhất</string>
     <string name="swipe_overlay_style">Lớp phủ khi vuốt</string>
     <string name="swipe_overlay_position">Vị trí lớp phủ khi vuốt</string>
@@ -174,8 +176,8 @@
     <string name="change_form_factor_summary">Loại thiết bị mà YouTube cung cấp bố cục.</string>
     <string name="disable_layout_experiments">Tắt thử nghiệm bố cục</string>
     <string name="disable_quic">Tắt QUIC</string>
-    <string name="ungroup_notifications">Không nhóm thông báo</string>
-    <string name="ungroup_notifications_summary">Mỗi thông báo hiển thị riêng thay vì nằm trong một nhóm YouTube.</string>
+    <string name="ungroup_notifications">Không nhóm thông báo Android</string>
+    <string name="ungroup_notifications_summary">Mỗi thông báo hiển thị riêng trong ngăn thông báo của Android. Thẻ Thông báo của YouTube không thay đổi.</string>
     <string name="disable_quic_summary">Kết nối qua HTTPS, cho các mạng làm chậm hoặc chặn QUIC.</string>
     <string name="spoof_app_version">Giả mạo phiên bản ứng dụng</string>
     <string name="spoof_app_version_summary">Báo cáo phiên bản ứng dụng cũ hơn, giúp khôi phục một số bố cục cũ.</string>
@@ -199,6 +201,7 @@
     <string name="double_tap_seek_60">60 giây</string>
     <string name="haptics_chapters">Không rung khi chuyển chương</string>
     <string name="haptics_precise_seeking">Không rung khi tua chính xác</string>
+    <string name="haptics_press_and_hold">Không rung khi nhấn giữ</string>
     <string name="haptics_seek_undo">Không rung khi hoàn tác tua</string>
     <string name="haptics_zoom">Không rung khi thu phóng</string>
     <string name="hide_end_screen_store_banner">Ẩn biểu ngữ cửa hàng ở màn hình kết thúc</string>
@@ -323,7 +326,7 @@
     <string name="hide_explore_podcast_section">Ẩn mục podcast</string>
     <string name="hide_explore_section">Ẩn mục Khám phá</string>
     <string name="hide_featured_links_section">Ẩn đường liên kết nổi bật</string>
-    <string name="hide_featured_videos_section">Ẩn video nổi bật</string>
+    <string name="hide_featured_videos_section">Ẩn video nổi bật trong phần mô tả</string>
     <string name="hide_how_this_was_made_section">Ẩn Cách tạo nội dung này</string>
     <string name="hide_hype_points">Ẩn điểm Hype</string>
     <string name="hide_info_cards_section">Ẩn thẻ thông tin</string>
@@ -594,10 +597,10 @@
     <string name="external_downloader">Nút trình tải xuống bên ngoài</string>
     <string name="external_downloader_summary">Thêm nút trên trình phát để gửi video đến ứng dụng tải xuống.</string>
     <string name="external_downloader_action_button">Dùng trình tải xuống bên ngoài cho Tải xuống</string>
-    <string name="unlock_queue">Mở khóa hàng đợi</string>
+    <string name="unlock_queue">Cho phép hàng đợi</string>
     <string name="restore_cast_queue">Khôi phục hộp thoại Phát/Thêm vào hàng đợi khi truyền</string>
     <string name="restore_cast_queue_summary">Hỏi nên phát hay thêm video vào hàng đợi khi đang truyền, và giữ phiên Cast.</string>
-    <string name="unlock_downloads">Mở khóa tải xuống</string>
+    <string name="unlock_downloads">Cho phép tải xuống</string>
     <string name="unlock_downloads_summary">Tải xuống video ở mọi chất lượng.</string>
     <string name="download_shorts">Tải xuống Shorts</string>
     <string name="download_shorts_summary">Thêm Tải xuống vào trình đơn của Shorts trên trình phát, bảng feed, tìm kiếm và kênh.</string>
@@ -735,7 +738,7 @@
     <string name="section_age_restriction">Giới hạn độ tuổi</string>
     <string name="section_swipe_controls">Điều khiển bằng thao tác vuốt</string>
     <string name="section_queue">Hàng đợi</string>
-    <string name="section_unlock_downloads">Mở khóa tải xuống</string>
+    <string name="section_unlock_downloads">Cho phép tải xuống</string>
     <string name="section_external_downloader">Trình tải xuống bên ngoài</string>
     <string name="section_images">Hình ảnh</string>
     <string name="section_form_factor">Kiểu thiết bị</string>

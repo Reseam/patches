@@ -60,9 +60,9 @@
     <string name="seekbar_description">Menyembunyikan bilah putar atau mengubah cara melompat.</string>
     <string name="swipe_controls">Kontrol geser</string>
     <string name="swipe_controls_description">Menambahkan gestur volume, kecerahan, kecepatan, dan maju-mundur di layar penuh, serta geser ke video berikutnya atau sebelumnya.</string>
-    <string name="unlock_downloads">Buka download</string>
+    <string name="unlock_downloads">Izinkan download</string>
     <string name="unlock_downloads_description">Mendownload video dalam semua kualitas.</string>
-    <string name="unlock_queue">Buka antrean</string>
+    <string name="unlock_queue">Izinkan antrean</string>
     <string name="unlock_queue_description">Memungkinkan Anda memasukkan video ke antrean.</string>
     <string name="alternative_thumbnails">Thumbnail alternatif</string>
     <string name="alternative_thumbnails_description">Mengganti thumbnail dengan gambar DeArrow atau cuplikan dari video, dan judul dengan judul DeArrow.</string>
@@ -118,8 +118,8 @@
     <string name="disable_layout_experiments_description">Mencegah YouTube meluncurkan tata letak baru ke aplikasi ini.</string>
     <string name="hide_status_bar">Sembunyikan status bar</string>
     <string name="hide_status_bar_description">Menyembunyikan jam dan ikon notifikasi di bagian atas layar.</string>
-    <string name="ungroup_notifications">Pisahkan notifikasi</string>
-    <string name="ungroup_notifications_description">Menampilkan setiap notifikasi YouTube secara terpisah.</string>
+    <string name="ungroup_notifications">Pisahkan notifikasi Android</string>
+    <string name="ungroup_notifications_description">Menampilkan setiap notifikasi YouTube secara terpisah di panel notifikasi Android.</string>
     <string name="word_captions">Teks kata demi kata</string>
     <string name="word_captions_description">Menampilkan teks otomatis saat setiap kata diucapkan.</string>
     <string name="dual_captions">Teks ganda</string>

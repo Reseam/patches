@@ -92,7 +92,7 @@
     <string name="start_minimized">Начинать в мини-плеере</string>
     <string name="start_minimized_summary">Оставляет новый трек в мини-плеере.</string>
     <string name="playback_speed">Скорость воспроизведения</string>
-    <string name="unlock_downloads">Разблокировать скачивание</string>
+    <string name="unlock_downloads">Разрешить скачивание</string>
     <string name="unlock_downloads_summary">Скачивает треки, альбомы и плейлисты без Premium.</string>
     <string name="download_format">Формат загрузки</string>
     <string name="download_format_automatic">Автоматически</string>

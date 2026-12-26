@@ -60,9 +60,9 @@
     <string name="seekbar_description">Приховує повзунок або змінює спосіб перемотування.</string>
     <string name="swipe_controls">Керування жестами</string>
     <string name="swipe_controls_description">Додає в повноекранному режимі жести гучності, яскравості, швидкості та перемотування, а також свайп до наступного чи попереднього відео.</string>
-    <string name="unlock_downloads">Відкрити завантаження</string>
+    <string name="unlock_downloads">Дозволити завантаження</string>
     <string name="unlock_downloads_description">Завантажує відео в будь-якій якості.</string>
-    <string name="unlock_queue">Відкрити чергу</string>
+    <string name="unlock_queue">Дозволити чергу</string>
     <string name="unlock_queue_description">Дає змогу додавати відео в чергу.</string>
     <string name="alternative_thumbnails">Альтернативні мініатюри</string>
     <string name="alternative_thumbnails_description">Замінює мініатюри зображеннями DeArrow або кадрами з відео, а назви — назвами DeArrow.</string>
@@ -118,8 +118,8 @@
     <string name="disable_layout_experiments_description">Не дає YouTube запроваджувати нові варіанти інтерфейсу в цьому застосунку.</string>
     <string name="hide_status_bar">Приховати рядок стану</string>
     <string name="hide_status_bar_description">Приховує годинник і значки сповіщень угорі екрана.</string>
-    <string name="ungroup_notifications">Розгрупувати сповіщення</string>
-    <string name="ungroup_notifications_description">Показує кожне сповіщення YouTube окремо.</string>
+    <string name="ungroup_notifications">Розгрупувати сповіщення Android</string>
+    <string name="ungroup_notifications_description">Показує кожне сповіщення YouTube окремо на панелі сповіщень Android.</string>
     <string name="word_captions">Субтитри слово за словом</string>
     <string name="word_captions_description">Показує автоматичні субтитри, щойно вимовляється кожне слово.</string>
     <string name="dual_captions">Подвійні субтитри</string>

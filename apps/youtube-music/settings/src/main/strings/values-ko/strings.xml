@@ -92,7 +92,7 @@
     <string name="start_minimized">미니 플레이어로 시작</string>
     <string name="start_minimized_summary">새 노래를 미니 플레이어에 둡니다.</string>
     <string name="playback_speed">재생 속도</string>
-    <string name="unlock_downloads">다운로드 잠금 해제</string>
+    <string name="unlock_downloads">다운로드 허용</string>
     <string name="unlock_downloads_summary">Premium 없이 노래, 앨범, 재생목록을 다운로드합니다.</string>
     <string name="download_format">다운로드 형식</string>
     <string name="download_format_automatic">자동</string>

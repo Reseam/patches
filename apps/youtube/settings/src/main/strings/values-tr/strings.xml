@@ -109,6 +109,8 @@
     <string name="swipe_press_to_engage">Kaydırmadan önce bas</string>
     <string name="swipe_press_to_engage_summary">Kaydırma uzun basıştan sonra başlar. Parmağınızı oynatmazsanız basılı tutma hızı korunur.</string>
     <string name="swipe_haptic_feedback">Kaydırma dokunsal geri bildirimi</string>
+    <string name="swipe_remember_brightness">Tam ekran parlaklığını hatırla</string>
+    <string name="swipe_remembered_brightness">Hatırlanan tam ekran parlaklığı</string>
     <string name="swipe_lowest_value_enable_auto_brightness">En düşükte otomatik parlaklığı kullan</string>
     <string name="swipe_overlay_style">Kaydırma kaplaması</string>
     <string name="swipe_overlay_position">Kaydırma kaplamasının konumu</string>
@@ -174,8 +176,8 @@
     <string name="change_form_factor_summary">YouTube\'un düzenini sunduğu cihaz türü.</string>
     <string name="disable_layout_experiments">Düzen deneylerini devre dışı bırak</string>
     <string name="disable_quic">QUIC\'i devre dışı bırak</string>
-    <string name="ungroup_notifications">Bildirimleri gruplama</string>
-    <string name="ungroup_notifications_summary">Her bildirim tek bir YouTube grubunda değil, ayrı görünür.</string>
+    <string name="ungroup_notifications">Android bildirimlerini gruplama</string>
+    <string name="ungroup_notifications_summary">Her biri Android bildirim panelinde ayrı görünür. YouTube\'daki Bildirimler sekmesi değişmez.</string>
     <string name="disable_quic_summary">QUIC\'i yavaşlatan veya engelleyen ağlar için bunun yerine HTTPS ile bağlanır.</string>
     <string name="spoof_app_version">Uygulama sürümünü taklit et</string>
     <string name="spoof_app_version_summary">Daha eski bir uygulama sürümü bildirir; bu bazı eski düzenleri geri getirir.</string>
@@ -199,6 +201,7 @@
     <string name="double_tap_seek_60">60 saniye</string>
     <string name="haptics_chapters">Bölümler için titreşim yok</string>
     <string name="haptics_precise_seeking">Hassas sarma için titreşim yok</string>
+    <string name="haptics_press_and_hold">Basılı tutma için titreşim yok</string>
     <string name="haptics_seek_undo">Sarmayı geri alma için titreşim yok</string>
     <string name="haptics_zoom">Yakınlaştırma için titreşim yok</string>
     <string name="hide_end_screen_store_banner">Bitiş ekranı mağaza bannerlarını gizle</string>
@@ -323,7 +326,7 @@
     <string name="hide_explore_podcast_section">Podcast bölümlerini gizle</string>
     <string name="hide_explore_section">Keşfet bölümlerini gizle</string>
     <string name="hide_featured_links_section">Öne çıkan bağlantıları gizle</string>
-    <string name="hide_featured_videos_section">Öne çıkan videoları gizle</string>
+    <string name="hide_featured_videos_section">Açıklamadaki öne çıkan videoları gizle</string>
     <string name="hide_how_this_was_made_section">Bu içerik nasıl yapıldı\'yı gizle</string>
     <string name="hide_hype_points">Hype puanlarını gizle</string>
     <string name="hide_info_cards_section">Bilgi kartlarını gizle</string>
@@ -594,10 +597,10 @@
     <string name="external_downloader">Harici indirici düğmesi</string>
     <string name="external_downloader_summary">Videoyu bir indirici uygulamaya gönderen bir oynatıcı düğmesi ekler.</string>
     <string name="external_downloader_action_button">İndir için harici indiriciyi kullan</string>
-    <string name="unlock_queue">Sıranın kilidini aç</string>
+    <string name="unlock_queue">Sıraya izin ver</string>
     <string name="restore_cast_queue">Yayınla Oynat/Sıraya ekle iletişim kutusunu geri getir</string>
     <string name="restore_cast_queue_summary">Yayınlarken bir videonun oynatılmasını mı yoksa sıraya eklenmesini mi istediğinizi sorar ve Cast oturumunu korur.</string>
-    <string name="unlock_downloads">İndirmelerin kilidini aç</string>
+    <string name="unlock_downloads">İndirmelere izin ver</string>
     <string name="unlock_downloads_summary">Videoları her kalitede indirir.</string>
     <string name="download_shorts">Shorts\'u indir</string>
     <string name="download_shorts_summary">Oynatıcıda, akışlarda, aramada ve kanallarda Shorts menülerine İndir seçeneğini ekler.</string>
@@ -735,7 +738,7 @@
     <string name="section_age_restriction">Yaş kısıtlaması</string>
     <string name="section_swipe_controls">Kaydırma kontrolleri</string>
     <string name="section_queue">Sıra</string>
-    <string name="section_unlock_downloads">İndirmelerin kilidini aç</string>
+    <string name="section_unlock_downloads">İndirmelere izin ver</string>
     <string name="section_external_downloader">Harici indirici</string>
     <string name="section_images">Resimler</string>
     <string name="section_form_factor">Cihaz türü</string>

@@ -92,7 +92,7 @@
     <string name="start_minimized">Démarrer dans le mini-lecteur</string>
     <string name="start_minimized_summary">Garde un nouveau titre dans le mini-lecteur.</string>
     <string name="playback_speed">Vitesse de lecture</string>
-    <string name="unlock_downloads">Débloquer les téléchargements</string>
+    <string name="unlock_downloads">Autoriser les téléchargements</string>
     <string name="unlock_downloads_summary">Télécharge des titres, des albums et des playlists sans Premium.</string>
     <string name="download_format">Format de téléchargement</string>
     <string name="download_format_automatic">Automatique</string>

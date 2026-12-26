@@ -60,9 +60,9 @@
     <string name="seekbar_description">シークバーを非表示にするか、シークの動作を変更します。</string>
     <string name="swipe_controls">スワイプ操作</string>
     <string name="swipe_controls_description">全画面で音量、明るさ、速度、シークのジェスチャーと、次または前の動画へのスワイプを追加します。</string>
-    <string name="unlock_downloads">オフライン保存をロック解除</string>
+    <string name="unlock_downloads">オフライン保存を許可</string>
     <string name="unlock_downloads_description">動画をすべての画質でオフラインに保存します。</string>
-    <string name="unlock_queue">キューをロック解除</string>
+    <string name="unlock_queue">キューを許可</string>
     <string name="unlock_queue_description">動画をキューに追加できるようにします。</string>
     <string name="alternative_thumbnails">代替サムネイル</string>
     <string name="alternative_thumbnails_description">サムネイルを DeArrow の画像または動画のフレームに、タイトルを DeArrow のタイトルに置き換えます。</string>
@@ -118,8 +118,8 @@
     <string name="disable_layout_experiments_description">YouTube がこのアプリに新しいレイアウトを配信するのを止めます。</string>
     <string name="hide_status_bar">ステータスバーを非表示</string>
     <string name="hide_status_bar_description">画面上部の時計と通知アイコンを非表示にします。</string>
-    <string name="ungroup_notifications">通知をグループ化しない</string>
-    <string name="ungroup_notifications_description">YouTube の通知を1件ずつ表示します。</string>
+    <string name="ungroup_notifications">Android の通知をグループ化しない</string>
+    <string name="ungroup_notifications_description">YouTube の通知を Android の通知シェードに1件ずつ表示します。</string>
     <string name="word_captions">単語ごとの字幕</string>
     <string name="word_captions_description">自動生成された字幕を、話された単語ごとに表示します。</string>
     <string name="dual_captions">二重字幕</string>

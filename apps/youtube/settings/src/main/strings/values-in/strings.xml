@@ -109,6 +109,8 @@
     <string name="swipe_press_to_engage">Tekan sebelum menggeser</string>
     <string name="swipe_press_to_engage_summary">Geseran dimulai setelah tekan lama. Menahan jari tetap diam mempertahankan kecepatan tekan dan tahan.</string>
     <string name="swipe_haptic_feedback">Respons haptik saat menggeser</string>
+    <string name="swipe_remember_brightness">Ingat kecerahan layar penuh</string>
+    <string name="swipe_remembered_brightness">Kecerahan layar penuh yang diingat</string>
     <string name="swipe_lowest_value_enable_auto_brightness">Gunakan kecerahan otomatis di titik minimum</string>
     <string name="swipe_overlay_style">Overlay geser</string>
     <string name="swipe_overlay_position">Posisi overlay geser</string>
@@ -174,8 +176,8 @@
     <string name="change_form_factor_summary">Jenis perangkat yang tata letaknya disajikan YouTube.</string>
     <string name="disable_layout_experiments">Nonaktifkan eksperimen tata letak</string>
     <string name="disable_quic">Nonaktifkan QUIC</string>
-    <string name="ungroup_notifications">Pisahkan notifikasi</string>
-    <string name="ungroup_notifications_summary">Setiap notifikasi tampil sendiri, bukan dalam satu grup YouTube.</string>
+    <string name="ungroup_notifications">Pisahkan notifikasi Android</string>
+    <string name="ungroup_notifications_summary">Setiap notifikasi tampil sendiri di panel notifikasi Android. Tab Notifikasi di YouTube tidak berubah.</string>
     <string name="disable_quic_summary">Terhubung lewat HTTPS, untuk jaringan yang memperlambat atau memblokir QUIC.</string>
     <string name="spoof_app_version">Palsukan versi aplikasi</string>
     <string name="spoof_app_version_summary">Melaporkan versi aplikasi lama, yang mengembalikan beberapa tata letak lama.</string>
@@ -199,6 +201,7 @@
     <string name="double_tap_seek_60">60 detik</string>
     <string name="haptics_chapters">Tanpa haptik untuk bab</string>
     <string name="haptics_precise_seeking">Tanpa haptik untuk lompat presisi</string>
+    <string name="haptics_press_and_hold">Tanpa haptik untuk tekan lama</string>
     <string name="haptics_seek_undo">Tanpa haptik untuk urungkan lompatan</string>
     <string name="haptics_zoom">Tanpa haptik untuk zoom</string>
     <string name="hide_end_screen_store_banner">Sembunyikan banner toko layar akhir</string>
@@ -323,7 +326,7 @@
     <string name="hide_explore_podcast_section">Sembunyikan bagian podcast</string>
     <string name="hide_explore_section">Sembunyikan bagian Jelajahi</string>
     <string name="hide_featured_links_section">Sembunyikan link unggulan</string>
-    <string name="hide_featured_videos_section">Sembunyikan video unggulan</string>
+    <string name="hide_featured_videos_section">Sembunyikan video unggulan di deskripsi</string>
     <string name="hide_how_this_was_made_section">Sembunyikan Cara pembuatan</string>
     <string name="hide_hype_points">Sembunyikan poin Hype</string>
     <string name="hide_info_cards_section">Sembunyikan kartu info</string>
@@ -594,10 +597,10 @@
     <string name="external_downloader">Tombol downloader eksternal</string>
     <string name="external_downloader_summary">Menambahkan tombol pemutar yang mengirim video ke aplikasi downloader.</string>
     <string name="external_downloader_action_button">Gunakan downloader eksternal untuk Download</string>
-    <string name="unlock_queue">Buka antrean</string>
+    <string name="unlock_queue">Izinkan antrean</string>
     <string name="restore_cast_queue">Kembalikan dialog Putar/Antrekan Cast</string>
     <string name="restore_cast_queue_summary">Menanyakan apakah video akan diputar atau dimasukkan ke antrean saat cast, dan mempertahankan sesi Cast.</string>
-    <string name="unlock_downloads">Buka download</string>
+    <string name="unlock_downloads">Izinkan download</string>
     <string name="unlock_downloads_summary">Mendownload video dalam semua kualitas.</string>
     <string name="download_shorts">Download Shorts</string>
     <string name="download_shorts_summary">Menambahkan Download ke menu Shorts di pemutar, feed, penelusuran, dan channel.</string>
@@ -735,7 +738,7 @@
     <string name="section_age_restriction">Batasan usia</string>
     <string name="section_swipe_controls">Kontrol geser</string>
     <string name="section_queue">Antrean</string>
-    <string name="section_unlock_downloads">Buka download</string>
+    <string name="section_unlock_downloads">Izinkan download</string>
     <string name="section_external_downloader">Downloader eksternal</string>
     <string name="section_images">Gambar</string>
     <string name="section_form_factor">Faktor bentuk</string>

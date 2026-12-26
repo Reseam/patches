@@ -109,6 +109,8 @@
     <string name="swipe_press_to_engage">الضغط قبل السحب</string>
     <string name="swipe_press_to_engage_summary">يبدأ السحب بعد ضغطة طويلة. إبقاء الإصبع ثابتًا يُبقي سرعة الضغط مع الاستمرار.</string>
     <string name="swipe_haptic_feedback">الاهتزاز عند السحب</string>
+    <string name="swipe_remember_brightness">تذكُّر سطوع ملء الشاشة</string>
+    <string name="swipe_remembered_brightness">سطوع ملء الشاشة المحفوظ</string>
     <string name="swipe_lowest_value_enable_auto_brightness">استخدام السطوع التلقائي عند الحد الأدنى</string>
     <string name="swipe_overlay_style">طبقة السحب</string>
     <string name="swipe_overlay_position">موضع طبقة السحب</string>
@@ -174,8 +176,8 @@
     <string name="change_form_factor_summary">نوع الجهاز الذي يعرض YouTube التخطيط الخاص به.</string>
     <string name="disable_layout_experiments">إيقاف تجارب التصميم</string>
     <string name="disable_quic">إيقاف QUIC</string>
-    <string name="ungroup_notifications">فك تجميع الإشعارات</string>
-    <string name="ungroup_notifications_summary">يظهر كل إشعار بمفرده بدلًا من مجموعة واحدة لـ YouTube.</string>
+    <string name="ungroup_notifications">فك تجميع إشعارات Android</string>
+    <string name="ungroup_notifications_summary">يظهر كل إشعار بمفرده في لوحة إشعارات Android. ولا تتغير علامة تبويب الإشعارات في YouTube.</string>
     <string name="disable_quic_summary">يتصل عبر HTTPS بدلًا من ذلك، للشبكات التي تبطئ QUIC أو تحظره.</string>
     <string name="spoof_app_version">انتحال إصدار التطبيق</string>
     <string name="spoof_app_version_summary">يعرّف التطبيق بإصدار أقدم، ما يعيد بعض التخطيطات القديمة.</string>
@@ -199,6 +201,7 @@
     <string name="double_tap_seek_60">٦٠ ثانية</string>
     <string name="haptics_chapters">بدون اهتزاز عند الفصول</string>
     <string name="haptics_precise_seeking">بدون اهتزاز عند التنقل الدقيق</string>
+    <string name="haptics_press_and_hold">بدون اهتزاز عند الضغط مع الاستمرار</string>
     <string name="haptics_seek_undo">بدون اهتزاز عند التراجع عن التنقل</string>
     <string name="haptics_zoom">بدون اهتزاز عند التكبير</string>
     <string name="hide_end_screen_store_banner">إخفاء لافتات المتجر في الشاشة النهائية</string>
@@ -323,7 +326,7 @@
     <string name="hide_explore_podcast_section">إخفاء أقسام البودكاست</string>
     <string name="hide_explore_section">إخفاء أقسام «استكشاف»</string>
     <string name="hide_featured_links_section">إخفاء الروابط المميزة</string>
-    <string name="hide_featured_videos_section">إخفاء الفيديوهات المميزة</string>
+    <string name="hide_featured_videos_section">إخفاء الفيديوهات المميزة في الوصف</string>
     <string name="hide_how_this_was_made_section">إخفاء «كيف صُنع هذا المحتوى»</string>
     <string name="hide_hype_points">إخفاء نقاط Hype</string>
     <string name="hide_info_cards_section">إخفاء بطاقات المعلومات</string>
@@ -594,10 +597,10 @@
     <string name="external_downloader">زر أداة التنزيل الخارجية</string>
     <string name="external_downloader_summary">يضيف زرًا إلى المشغّل يرسل الفيديو إلى تطبيق تنزيل.</string>
     <string name="external_downloader_action_button">استخدام أداة التنزيل الخارجية لزر «تنزيل»</string>
-    <string name="unlock_queue">فتح قائمة الانتظار</string>
+    <string name="unlock_queue">السماح بقائمة الانتظار</string>
     <string name="restore_cast_queue">استعادة مربع حوار التشغيل/الإضافة إلى قائمة الانتظار عند البث</string>
     <string name="restore_cast_queue_summary">يسألك هل تريد تشغيل الفيديو أو إضافته إلى قائمة الانتظار أثناء البث، ويحافظ على جلسة البث.</string>
-    <string name="unlock_downloads">فتح التنزيلات</string>
+    <string name="unlock_downloads">السماح بالتنزيلات</string>
     <string name="unlock_downloads_summary">ينزّل الفيديوهات بكل مستويات الجودة.</string>
     <string name="download_shorts">تنزيل Shorts</string>
     <string name="download_shorts_summary">يضيف «تنزيل» إلى قوائم Shorts في المشغّل والخلاصات والبحث والقنوات.</string>
@@ -735,7 +738,7 @@
     <string name="section_age_restriction">القيود العمرية</string>
     <string name="section_swipe_controls">عناصر التحكم بالسحب</string>
     <string name="section_queue">قائمة الانتظار</string>
-    <string name="section_unlock_downloads">فتح التنزيلات</string>
+    <string name="section_unlock_downloads">السماح بالتنزيلات</string>
     <string name="section_external_downloader">أداة تنزيل خارجية</string>
     <string name="section_images">الصور</string>
     <string name="section_form_factor">نوع الجهاز</string>

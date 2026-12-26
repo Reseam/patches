@@ -92,7 +92,7 @@
     <string name="start_minimized">मिनीप्लेयर में शुरू करें</string>
     <string name="start_minimized_summary">नया गाना मिनीप्लेयर में रखता है।</string>
     <string name="playback_speed">चलाने की स्पीड</string>
-    <string name="unlock_downloads">डाउनलोड अनलॉक करें</string>
+    <string name="unlock_downloads">डाउनलोड की अनुमति दें</string>
     <string name="unlock_downloads_summary">गाने, एल्बम और प्लेलिस्ट बिना Premium के डाउनलोड करता है।</string>
     <string name="download_format">डाउनलोड फ़ॉर्मैट</string>
     <string name="download_format_automatic">अपने-आप</string>

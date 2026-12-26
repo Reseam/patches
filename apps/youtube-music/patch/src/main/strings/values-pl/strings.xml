@@ -8,7 +8,7 @@
     <string name="settings_entry_description">Dodaje Ustawienia Reseam do ustawień YouTube Music.</string>
     <string name="save_to_device">Zapisz na urządzeniu</string>
     <string name="save_to_device_description">Zapisuje utwory, albumy i playlisty jako pliki audio w wybranym folderze.</string>
-    <string name="unlock_downloads">Odblokuj pobieranie</string>
+    <string name="unlock_downloads">Zezwalaj na pobieranie</string>
     <string name="unlock_downloads_description">Pobiera utwory, albumy i playlisty bez Premium.</string>
     <string name="download_songs_as_they_play">Pobieraj utwory podczas odtwarzania</string>
     <string name="download_songs_as_they_play_description">Pobiera każdy odtwarzany utwór, aż do wybranego limitu.</string>

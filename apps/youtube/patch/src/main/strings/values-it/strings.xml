@@ -60,9 +60,9 @@
     <string name="seekbar_description">Nasconde la barra di avanzamento o cambia il modo di andare avanti e indietro.</string>
     <string name="swipe_controls">Controlli a scorrimento</string>
     <string name="swipe_controls_description">Aggiunge gesti per volume, luminosità, velocità e avanzamento a schermo intero, e lo scorrimento al video successivo o precedente.</string>
-    <string name="unlock_downloads">Sblocca i download</string>
+    <string name="unlock_downloads">Consenti i download</string>
     <string name="unlock_downloads_description">Scarica i video in ogni qualità.</string>
-    <string name="unlock_queue">Sblocca la coda</string>
+    <string name="unlock_queue">Consenti la coda</string>
     <string name="unlock_queue_description">Ti permette di mettere i video in coda.</string>
     <string name="alternative_thumbnails">Miniature alternative</string>
     <string name="alternative_thumbnails_description">Sostituisce le miniature con immagini DeArrow o fotogrammi del video, e i titoli con titoli DeArrow.</string>
@@ -118,8 +118,8 @@
     <string name="disable_layout_experiments_description">Impedisce a YouTube di distribuire nuovi layout a questa app.</string>
     <string name="hide_status_bar">Nascondi la barra di stato</string>
     <string name="hide_status_bar_description">Nasconde l’orologio e le icone delle notifiche in cima allo schermo.</string>
-    <string name="ungroup_notifications">Separa le notifiche</string>
-    <string name="ungroup_notifications_description">Mostra ogni notifica di YouTube a sé.</string>
+    <string name="ungroup_notifications">Separa le notifiche di Android</string>
+    <string name="ungroup_notifications_description">Mostra ogni notifica di YouTube separatamente nell’area notifiche di Android.</string>
     <string name="word_captions">Sottotitoli parola per parola</string>
     <string name="word_captions_description">Mostra i sottotitoli generati automaticamente man mano che ogni parola viene pronunciata.</string>
     <string name="dual_captions">Sottotitoli doppi</string>

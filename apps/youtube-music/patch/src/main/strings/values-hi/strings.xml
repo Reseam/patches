@@ -8,7 +8,7 @@
     <string name="settings_entry_description">YouTube Music की सेटिंग में Reseam सेटिंग जोड़ता है।</string>
     <string name="save_to_device">डिवाइस में सेव करें</string>
     <string name="save_to_device_description">गाने, एल्बम और प्लेलिस्ट आपके चुने फ़ोल्डर में ऑडियो फ़ाइल के रूप में सेव करता है।</string>
-    <string name="unlock_downloads">डाउनलोड अनलॉक करें</string>
+    <string name="unlock_downloads">डाउनलोड की अनुमति दें</string>
     <string name="unlock_downloads_description">गाने, एल्बम और प्लेलिस्ट बिना Premium के डाउनलोड करता है।</string>
     <string name="download_songs_as_they_play">चलते समय गाने डाउनलोड करें</string>
     <string name="download_songs_as_they_play_description">आपका चलाया हर गाना डाउनलोड करता है, आपकी चुनी सीमा तक।</string>

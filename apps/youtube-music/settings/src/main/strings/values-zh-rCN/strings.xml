@@ -92,7 +92,7 @@
     <string name="start_minimized">以迷你播放器开始</string>
     <string name="start_minimized_summary">新歌曲停留在迷你播放器中。</string>
     <string name="playback_speed">播放速度</string>
-    <string name="unlock_downloads">解锁下载</string>
+    <string name="unlock_downloads">允许下载</string>
     <string name="unlock_downloads_summary">无需 Premium 即可下载歌曲、专辑和播放列表。</string>
     <string name="download_format">下载格式</string>
     <string name="download_format_automatic">自动</string>

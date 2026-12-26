@@ -60,9 +60,9 @@
     <string name="seekbar_description">Ẩn thanh tiến trình hoặc thay đổi cách tua.</string>
     <string name="swipe_controls">Điều khiển bằng thao tác vuốt</string>
     <string name="swipe_controls_description">Thêm cử chỉ âm lượng, độ sáng, tốc độ và tua ở chế độ toàn màn hình, cùng với vuốt sang video tiếp theo hoặc trước đó.</string>
-    <string name="unlock_downloads">Mở khóa tải xuống</string>
+    <string name="unlock_downloads">Cho phép tải xuống</string>
     <string name="unlock_downloads_description">Tải xuống video ở mọi chất lượng.</string>
-    <string name="unlock_queue">Mở khóa hàng đợi</string>
+    <string name="unlock_queue">Cho phép hàng đợi</string>
     <string name="unlock_queue_description">Cho phép bạn thêm video vào hàng đợi.</string>
     <string name="alternative_thumbnails">Hình thu nhỏ thay thế</string>
     <string name="alternative_thumbnails_description">Thay hình thu nhỏ bằng hình ảnh DeArrow hoặc khung hình từ video, và tiêu đề bằng tiêu đề DeArrow.</string>
@@ -118,8 +118,8 @@
     <string name="disable_layout_experiments_description">Ngăn YouTube triển khai bố cục mới cho ứng dụng này.</string>
     <string name="hide_status_bar">Ẩn thanh trạng thái</string>
     <string name="hide_status_bar_description">Ẩn đồng hồ và biểu tượng thông báo ở đầu màn hình.</string>
-    <string name="ungroup_notifications">Không nhóm thông báo</string>
-    <string name="ungroup_notifications_description">Hiển thị riêng từng thông báo YouTube.</string>
+    <string name="ungroup_notifications">Không nhóm thông báo Android</string>
+    <string name="ungroup_notifications_description">Hiển thị riêng từng thông báo YouTube trong ngăn thông báo của Android.</string>
     <string name="word_captions">Phụ đề từng từ một</string>
     <string name="word_captions_description">Hiển thị phụ đề tự động tạo theo từng từ được nói.</string>
     <string name="dual_captions">Phụ đề kép</string>

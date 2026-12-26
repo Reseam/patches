@@ -109,6 +109,8 @@
     <string name="swipe_press_to_engage">Pressionar antes de deslizar</string>
     <string name="swipe_press_to_engage_summary">O deslize começa depois de um toque longo. Manter o dedo parado mantém a velocidade ao tocar e segurar.</string>
     <string name="swipe_haptic_feedback">Resposta tátil ao deslizar</string>
+    <string name="swipe_remember_brightness">Lembrar brilho da tela cheia</string>
+    <string name="swipe_remembered_brightness">Brilho da tela cheia lembrado</string>
     <string name="swipe_lowest_value_enable_auto_brightness">Usar brilho automático no mínimo</string>
     <string name="swipe_overlay_style">Sobreposição do deslize</string>
     <string name="swipe_overlay_position">Posição da sobreposição do deslize</string>
@@ -174,8 +176,8 @@
     <string name="change_form_factor_summary">O tipo de dispositivo para o qual o YouTube monta o layout.</string>
     <string name="disable_layout_experiments">Desativar experimentos de layout</string>
     <string name="disable_quic">Desativar QUIC</string>
-    <string name="ungroup_notifications">Desagrupar notificações</string>
-    <string name="ungroup_notifications_summary">Cada notificação aparece separada em vez de em um grupo do YouTube.</string>
+    <string name="ungroup_notifications">Desagrupar notificações do Android</string>
+    <string name="ungroup_notifications_summary">Cada uma aparece separada na aba de notificações do Android. A guia Notificações do YouTube não muda.</string>
     <string name="disable_quic_summary">Conecta por HTTPS, para redes que deixam o QUIC lento ou o bloqueiam.</string>
     <string name="spoof_app_version">Falsificar versão do app</string>
     <string name="spoof_app_version_summary">Informa uma versão mais antiga do app, o que traz de volta alguns layouts antigos.</string>
@@ -199,6 +201,7 @@
     <string name="double_tap_seek_60">60 segundos</string>
     <string name="haptics_chapters">Sem resposta tátil nos capítulos</string>
     <string name="haptics_precise_seeking">Sem resposta tátil no avanço preciso</string>
+    <string name="haptics_press_and_hold">Sem resposta tátil ao manter pressionado</string>
     <string name="haptics_seek_undo">Sem resposta tátil ao desfazer o avanço</string>
     <string name="haptics_zoom">Sem resposta tátil no zoom</string>
     <string name="hide_end_screen_store_banner">Ocultar banners de loja na tela final</string>
@@ -323,7 +326,7 @@
     <string name="hide_explore_podcast_section">Ocultar seções de podcasts</string>
     <string name="hide_explore_section">Ocultar seções Explorar</string>
     <string name="hide_featured_links_section">Ocultar links em destaque</string>
-    <string name="hide_featured_videos_section">Ocultar vídeos em destaque</string>
+    <string name="hide_featured_videos_section">Ocultar vídeos em destaque na descrição</string>
     <string name="hide_how_this_was_made_section">Ocultar Como este conteúdo foi feito</string>
     <string name="hide_hype_points">Ocultar pontos de Hype</string>
     <string name="hide_info_cards_section">Ocultar cartões informativos</string>
@@ -594,10 +597,10 @@
     <string name="external_downloader">Botão do app de download externo</string>
     <string name="external_downloader_summary">Adiciona ao player um botão que envia o vídeo para um app de download.</string>
     <string name="external_downloader_action_button">Usar o app de download externo em Download</string>
-    <string name="unlock_queue">Desbloquear fila</string>
+    <string name="unlock_queue">Permitir fila</string>
     <string name="restore_cast_queue">Restaurar a caixa Reproduzir/Adicionar à fila do Cast</string>
     <string name="restore_cast_queue_summary">Pergunta se você quer reproduzir um vídeo ou adicioná-lo à fila durante a transmissão e mantém a sessão do Cast.</string>
-    <string name="unlock_downloads">Desbloquear downloads</string>
+    <string name="unlock_downloads">Permitir downloads</string>
     <string name="unlock_downloads_summary">Baixa vídeos em todas as qualidades.</string>
     <string name="download_shorts">Baixar Shorts</string>
     <string name="download_shorts_summary">Adiciona Baixar aos menus dos Shorts no player, nos feeds, na pesquisa e nos canais.</string>
@@ -735,7 +738,7 @@
     <string name="section_age_restriction">Restrição de idade</string>
     <string name="section_swipe_controls">Controles por deslize</string>
     <string name="section_queue">Fila</string>
-    <string name="section_unlock_downloads">Desbloquear downloads</string>
+    <string name="section_unlock_downloads">Permitir downloads</string>
     <string name="section_external_downloader">App de download externo</string>
     <string name="section_images">Imagens</string>
     <string name="section_form_factor">Formato do dispositivo</string>

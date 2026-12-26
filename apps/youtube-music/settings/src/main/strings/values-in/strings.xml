@@ -92,7 +92,7 @@
     <string name="start_minimized">Mulai di miniplayer</string>
     <string name="start_minimized_summary">Menahan lagu baru di miniplayer.</string>
     <string name="playback_speed">Kecepatan putar</string>
-    <string name="unlock_downloads">Buka download</string>
+    <string name="unlock_downloads">Izinkan download</string>
     <string name="unlock_downloads_summary">Mendownload lagu, album, dan playlist tanpa Premium.</string>
     <string name="download_format">Format unduhan</string>
     <string name="download_format_automatic">Otomatis</string>

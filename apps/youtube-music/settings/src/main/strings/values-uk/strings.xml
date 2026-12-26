@@ -92,7 +92,7 @@
     <string name="start_minimized">Починати в мініплеєрі</string>
     <string name="start_minimized_summary">Залишає нову пісню в мініплеєрі.</string>
     <string name="playback_speed">Швидкість відтворення</string>
-    <string name="unlock_downloads">Відкрити завантаження</string>
+    <string name="unlock_downloads">Дозволити завантаження</string>
     <string name="unlock_downloads_summary">Завантажує пісні, альбоми й плейлисти без Premium.</string>
     <string name="download_format">Формат завантаження</string>
     <string name="download_format_automatic">Автоматично</string>

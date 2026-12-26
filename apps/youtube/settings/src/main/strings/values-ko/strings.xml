@@ -109,6 +109,8 @@
     <string name="swipe_press_to_engage">스와이프 전에 누르기</string>
     <string name="swipe_press_to_engage_summary">길게 누른 뒤에 스와이프가 시작됩니다. 손가락을 움직이지 않으면 길게 눌렀을 때의 속도가 유지됩니다.</string>
     <string name="swipe_haptic_feedback">스와이프 햅틱 반응</string>
+    <string name="swipe_remember_brightness">전체 화면 밝기 기억</string>
+    <string name="swipe_remembered_brightness">기억된 전체 화면 밝기</string>
     <string name="swipe_lowest_value_enable_auto_brightness">최소 밝기에서 자동 밝기 사용</string>
     <string name="swipe_overlay_style">스와이프 오버레이</string>
     <string name="swipe_overlay_position">스와이프 오버레이 위치</string>
@@ -174,8 +176,8 @@
     <string name="change_form_factor_summary">YouTube가 레이아웃을 제공할 기기 유형입니다.</string>
     <string name="disable_layout_experiments">레이아웃 실험 사용 중지</string>
     <string name="disable_quic">QUIC 사용 중지</string>
-    <string name="ungroup_notifications">알림 그룹 해제</string>
-    <string name="ungroup_notifications_summary">각 알림이 하나의 YouTube 그룹이 아니라 따로 표시됩니다.</string>
+    <string name="ungroup_notifications">Android 알림 그룹 해제</string>
+    <string name="ungroup_notifications_summary">각 알림이 Android 알림창에 따로 표시됩니다. YouTube의 알림 탭은 그대로입니다.</string>
     <string name="disable_quic_summary">QUIC를 느리게 하거나 차단하는 네트워크를 위해 대신 HTTPS로 연결합니다.</string>
     <string name="spoof_app_version">앱 버전 위장</string>
     <string name="spoof_app_version_summary">이전 앱 버전을 보고해 일부 이전 레이아웃을 되돌립니다.</string>
@@ -199,6 +201,7 @@
     <string name="double_tap_seek_60">60초</string>
     <string name="haptics_chapters">챕터 진동 끄기</string>
     <string name="haptics_precise_seeking">정밀 탐색 진동 끄기</string>
+    <string name="haptics_press_and_hold">길게 누르기 진동 끄기</string>
     <string name="haptics_seek_undo">탐색 취소 진동 끄기</string>
     <string name="haptics_zoom">확대/축소 진동 끄기</string>
     <string name="hide_end_screen_store_banner">최종 화면 스토어 배너 숨기기</string>
@@ -323,7 +326,7 @@
     <string name="hide_explore_podcast_section">팟캐스트 섹션 숨기기</string>
     <string name="hide_explore_section">탐색 섹션 숨기기</string>
     <string name="hide_featured_links_section">추천 링크 숨기기</string>
-    <string name="hide_featured_videos_section">추천 동영상 숨기기</string>
+    <string name="hide_featured_videos_section">설명의 추천 동영상 숨기기</string>
     <string name="hide_how_this_was_made_section">제작 방식 숨기기</string>
     <string name="hide_hype_points">Hype 포인트 숨기기</string>
     <string name="hide_info_cards_section">정보 카드 숨기기</string>
@@ -594,10 +597,10 @@
     <string name="external_downloader">외부 다운로더 버튼</string>
     <string name="external_downloader_summary">동영상을 다운로더 앱으로 보내는 플레이어 버튼을 추가합니다.</string>
     <string name="external_downloader_action_button">다운로드에 외부 다운로더 사용</string>
-    <string name="unlock_queue">현재 재생목록 잠금 해제</string>
+    <string name="unlock_queue">현재 재생목록 허용</string>
     <string name="restore_cast_queue">전송 시 재생/현재 재생목록 대화상자 복원</string>
     <string name="restore_cast_queue_summary">전송 중에 동영상을 재생할지 현재 재생목록에 추가할지 묻고, Cast 세션을 유지합니다.</string>
-    <string name="unlock_downloads">다운로드 잠금 해제</string>
+    <string name="unlock_downloads">다운로드 허용</string>
     <string name="unlock_downloads_summary">모든 화질로 동영상을 다운로드합니다.</string>
     <string name="download_shorts">Shorts 다운로드</string>
     <string name="download_shorts_summary">플레이어, 피드, 검색, 채널에서 Shorts 메뉴에 \'다운로드\'를 추가합니다.</string>
@@ -735,7 +738,7 @@
     <string name="section_age_restriction">연령 제한</string>
     <string name="section_swipe_controls">스와이프 제어</string>
     <string name="section_queue">현재 재생목록</string>
-    <string name="section_unlock_downloads">다운로드 잠금 해제</string>
+    <string name="section_unlock_downloads">다운로드 허용</string>
     <string name="section_external_downloader">외부 다운로더</string>
     <string name="section_images">이미지</string>
     <string name="section_form_factor">기기 유형</string>

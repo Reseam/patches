@@ -60,9 +60,9 @@
     <string name="seekbar_description">탐색 바를 숨기거나 탐색 방식을 변경합니다.</string>
     <string name="swipe_controls">스와이프 제어</string>
     <string name="swipe_controls_description">전체 화면에서 볼륨, 밝기, 속도, 탐색 동작과 다음 또는 이전 동영상으로 스와이프를 추가합니다.</string>
-    <string name="unlock_downloads">다운로드 잠금 해제</string>
+    <string name="unlock_downloads">다운로드 허용</string>
     <string name="unlock_downloads_description">모든 화질로 동영상을 다운로드합니다.</string>
-    <string name="unlock_queue">현재 재생목록 잠금 해제</string>
+    <string name="unlock_queue">현재 재생목록 허용</string>
     <string name="unlock_queue_description">동영상을 현재 재생목록에 추가할 수 있습니다.</string>
     <string name="alternative_thumbnails">대체 썸네일</string>
     <string name="alternative_thumbnails_description">썸네일을 DeArrow 이미지나 동영상의 정지 화면으로, 제목을 DeArrow 제목으로 바꿉니다.</string>
@@ -118,8 +118,8 @@
     <string name="disable_layout_experiments_description">YouTube가 이 앱에 새 레이아웃을 배포하지 못하게 합니다.</string>
     <string name="hide_status_bar">상태 표시줄 숨기기</string>
     <string name="hide_status_bar_description">화면 상단의 시계와 알림 아이콘을 숨깁니다.</string>
-    <string name="ungroup_notifications">알림 그룹 해제</string>
-    <string name="ungroup_notifications_description">YouTube 알림을 하나씩 따로 표시합니다.</string>
+    <string name="ungroup_notifications">Android 알림 그룹 해제</string>
+    <string name="ungroup_notifications_description">각 YouTube 알림을 Android 알림창에 따로 표시합니다.</string>
     <string name="word_captions">단어별 자막</string>
     <string name="word_captions_description">자동 생성된 자막을 말하는 단어에 맞춰 한 단어씩 표시합니다.</string>
     <string name="dual_captions">이중 자막</string>

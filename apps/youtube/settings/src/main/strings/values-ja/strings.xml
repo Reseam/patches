@@ -109,6 +109,8 @@
     <string name="swipe_press_to_engage">押してからスワイプ</string>
     <string name="swipe_press_to_engage_summary">長押しするとスワイプが始まります。指を動かさなければ、長押し中の再生速度のままです。</string>
     <string name="swipe_haptic_feedback">スワイプ時の触覚フィードバック</string>
+    <string name="swipe_remember_brightness">全画面の明るさを記憶</string>
+    <string name="swipe_remembered_brightness">記憶した全画面の明るさ</string>
     <string name="swipe_lowest_value_enable_auto_brightness">最小のとき自動の明るさを使う</string>
     <string name="swipe_overlay_style">スワイプのオーバーレイ</string>
     <string name="swipe_overlay_position">スワイプのオーバーレイの位置</string>
@@ -174,8 +176,8 @@
     <string name="change_form_factor_summary">YouTube がレイアウトを出し分けるデバイスの種類。</string>
     <string name="disable_layout_experiments">レイアウトの実験を無効化</string>
     <string name="disable_quic">QUIC を無効化</string>
-    <string name="ungroup_notifications">通知をグループ化しない</string>
-    <string name="ungroup_notifications_summary">通知を YouTube のグループにまとめず、1件ずつ表示します。</string>
+    <string name="ungroup_notifications">Android の通知をグループ化しない</string>
+    <string name="ungroup_notifications_summary">Android の通知シェードに1件ずつ表示します。YouTube の通知タブは変わりません。</string>
     <string name="disable_quic_summary">QUIC が遅い、またはブロックされるネットワーク向けに、代わりに HTTPS で接続します。</string>
     <string name="spoof_app_version">アプリのバージョンを偽装</string>
     <string name="spoof_app_version_summary">古いアプリバージョンを申告し、一部の以前のレイアウトを復活させます。</string>
@@ -199,6 +201,7 @@
     <string name="double_tap_seek_60">60 秒</string>
     <string name="haptics_chapters">チャプターで振動しない</string>
     <string name="haptics_precise_seeking">精密なシークで振動しない</string>
+    <string name="haptics_press_and_hold">長押しで振動しない</string>
     <string name="haptics_seek_undo">シークの取り消しで振動しない</string>
     <string name="haptics_zoom">ズームで振動しない</string>
     <string name="hide_end_screen_store_banner">終了画面のストアバナーを非表示</string>
@@ -323,7 +326,7 @@
     <string name="hide_explore_podcast_section">ポッドキャストのセクションを非表示</string>
     <string name="hide_explore_section">探索のセクションを非表示</string>
     <string name="hide_featured_links_section">注目のリンクを非表示</string>
-    <string name="hide_featured_videos_section">注目の動画を非表示</string>
+    <string name="hide_featured_videos_section">概要欄の注目の動画を非表示</string>
     <string name="hide_how_this_was_made_section">「このコンテンツの作成方法」を非表示</string>
     <string name="hide_hype_points">Hype ポイントを非表示</string>
     <string name="hide_info_cards_section">情報カードを非表示</string>
@@ -594,10 +597,10 @@
     <string name="external_downloader">外部ダウンローダーのボタン</string>
     <string name="external_downloader_summary">動画をダウンローダーアプリに送るボタンをプレーヤーに追加します。</string>
     <string name="external_downloader_action_button">「オフラインに一時保存」で外部ダウンローダーを使う</string>
-    <string name="unlock_queue">キューをロック解除</string>
+    <string name="unlock_queue">キューを許可</string>
     <string name="restore_cast_queue">キャストの「再生/キューに追加」ダイアログを復元</string>
     <string name="restore_cast_queue_summary">キャスト中に動画を再生するかキューに追加するかを確認し、キャストのセッションを維持します。</string>
-    <string name="unlock_downloads">オフライン保存をロック解除</string>
+    <string name="unlock_downloads">オフライン保存を許可</string>
     <string name="unlock_downloads_summary">動画をすべての画質でオフラインに保存します。</string>
     <string name="download_shorts">ショートをダウンロード</string>
     <string name="download_shorts_summary">プレーヤー、フィード、検索、チャンネルのショートのメニューに「ダウンロード」を追加します。</string>
@@ -735,7 +738,7 @@
     <string name="section_age_restriction">年齢制限</string>
     <string name="section_swipe_controls">スワイプ操作</string>
     <string name="section_queue">キュー</string>
-    <string name="section_unlock_downloads">オフライン保存をロック解除</string>
+    <string name="section_unlock_downloads">オフライン保存を許可</string>
     <string name="section_external_downloader">外部ダウンローダー</string>
     <string name="section_images">画像</string>
     <string name="section_form_factor">フォームファクター</string>

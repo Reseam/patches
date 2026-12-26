@@ -60,9 +60,9 @@
     <string name="seekbar_description">ซ่อนแถบเลื่อนหรือเปลี่ยนวิธีการเลื่อนเวลา</string>
     <string name="swipe_controls">การควบคุมด้วยการปัด</string>
     <string name="swipe_controls_description">เพิ่มท่าทางสำหรับระดับเสียง ความสว่าง ความเร็ว และการกรอในโหมดเต็มหน้าจอ และการปัดไปวิดีโอถัดไปหรือก่อนหน้า</string>
-    <string name="unlock_downloads">ปลดล็อกการดาวน์โหลด</string>
+    <string name="unlock_downloads">อนุญาตการดาวน์โหลด</string>
     <string name="unlock_downloads_description">ดาวน์โหลดวิดีโอได้ทุกคุณภาพ</string>
-    <string name="unlock_queue">ปลดล็อกคิว</string>
+    <string name="unlock_queue">อนุญาตคิว</string>
     <string name="unlock_queue_description">เพิ่มวิดีโอลงในคิวได้</string>
     <string name="alternative_thumbnails">ภาพขนาดย่อทางเลือก</string>
     <string name="alternative_thumbnails_description">แทนที่ภาพปกด้วยรูปภาพจาก DeArrow หรือเฟรมจากวิดีโอ และแทนที่ชื่อด้วยชื่อจาก DeArrow</string>
@@ -118,8 +118,8 @@
     <string name="disable_layout_experiments_description">ไม่ให้ YouTube ปล่อยเลย์เอาต์ใหม่ให้แอปนี้</string>
     <string name="hide_status_bar">ซ่อนแถบสถานะ</string>
     <string name="hide_status_bar_description">ซ่อนนาฬิกาและไอคอนการแจ้งเตือนที่ด้านบนของหน้าจอ</string>
-    <string name="ungroup_notifications">เลิกจัดกลุ่มการแจ้งเตือน</string>
-    <string name="ungroup_notifications_description">แสดงการแจ้งเตือนของ YouTube แยกกันทีละรายการ</string>
+    <string name="ungroup_notifications">เลิกจัดกลุ่มการแจ้งเตือนของ Android</string>
+    <string name="ungroup_notifications_description">แสดงการแจ้งเตือนของ YouTube แยกแต่ละรายการในแถบการแจ้งเตือนของ Android</string>
     <string name="word_captions">คำบรรยายทีละคำ</string>
     <string name="word_captions_description">แสดงคำบรรยายที่สร้างขึ้นอัตโนมัติตามแต่ละคำที่พูด</string>
     <string name="dual_captions">คำบรรยายสองภาษา</string>

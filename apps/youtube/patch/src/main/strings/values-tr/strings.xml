@@ -60,9 +60,9 @@
     <string name="seekbar_description">İlerleme çubuğunu gizler veya sarma şeklini değiştirir.</string>
     <string name="swipe_controls">Kaydırma kontrolleri</string>
     <string name="swipe_controls_description">Tam ekranda ses, parlaklık, hız ve sarma hareketleri ile sonraki ya da önceki videoya kaydırma ekler.</string>
-    <string name="unlock_downloads">İndirmelerin kilidini aç</string>
+    <string name="unlock_downloads">İndirmelere izin ver</string>
     <string name="unlock_downloads_description">Videoları her kalitede indirir.</string>
-    <string name="unlock_queue">Sıranın kilidini aç</string>
+    <string name="unlock_queue">Sıraya izin ver</string>
     <string name="unlock_queue_description">Videoları sıraya eklemenizi sağlar.</string>
     <string name="alternative_thumbnails">Alternatif küçük resimler</string>
     <string name="alternative_thumbnails_description">Küçük resimleri DeArrow görselleri veya videodan karelerle, başlıkları da DeArrow başlıklarıyla değiştirir.</string>
@@ -118,8 +118,8 @@
     <string name="disable_layout_experiments_description">YouTube\'un bu uygulamaya yeni düzenler sunmasını engeller.</string>
     <string name="hide_status_bar">Durum çubuğunu gizle</string>
     <string name="hide_status_bar_description">Ekranın üstündeki saati ve bildirim simgelerini gizler.</string>
-    <string name="ungroup_notifications">Bildirimleri gruplama</string>
-    <string name="ungroup_notifications_description">Her YouTube bildirimini ayrı gösterir.</string>
+    <string name="ungroup_notifications">Android bildirimlerini gruplama</string>
+    <string name="ungroup_notifications_description">Her YouTube bildirimini Android bildirim panelinde ayrı gösterir.</string>
     <string name="word_captions">Kelime kelime altyazı</string>
     <string name="word_captions_description">Otomatik oluşturulan altyazıları her kelime söylendikçe gösterir.</string>
     <string name="dual_captions">Çift altyazı</string>

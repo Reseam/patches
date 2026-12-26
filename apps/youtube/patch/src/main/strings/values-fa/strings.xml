@@ -60,9 +60,9 @@
     <string name="seekbar_description">نوار پیشرفت را پنهان یا نحوهٔ جابه‌جایی را تغییر می‌دهد.</string>
     <string name="swipe_controls">کنترل‌های تند کشیدن</string>
     <string name="swipe_controls_description">در تمام‌صفحه حرکت‌های صدا، روشنایی، سرعت و جلو و عقب بردن را اضافه می‌کند، و کشیدن به ویدیوی بعدی یا قبلی را.</string>
-    <string name="unlock_downloads">باز کردن قفل بارگیری</string>
+    <string name="unlock_downloads">اجازه دادن به بارگیری</string>
     <string name="unlock_downloads_description">ویدیوها را با هر کیفیتی بارگیری می‌کند.</string>
-    <string name="unlock_queue">باز کردن قفل صف</string>
+    <string name="unlock_queue">اجازه دادن به صف</string>
     <string name="unlock_queue_description">امکان افزودن ویدیو به صف را می‌دهد.</string>
     <string name="alternative_thumbnails">تصاویر کوچک جایگزین</string>
     <string name="alternative_thumbnails_description">تصاویر بندانگشتی را با تصاویر DeArrow یا فریم‌هایی از ویدیو، و عنوان‌ها را با عنوان‌های DeArrow جایگزین می‌کند.</string>
@@ -118,8 +118,8 @@
     <string name="disable_layout_experiments_description">از عرضهٔ چیدمان‌های جدید YouTube در این برنامه جلوگیری می‌کند.</string>
     <string name="hide_status_bar">پنهان کردن نوار وضعیت</string>
     <string name="hide_status_bar_description">ساعت و نمادهای اعلان بالای صفحه را پنهان می‌کند.</string>
-    <string name="ungroup_notifications">جدا کردن اعلان‌ها از گروه</string>
-    <string name="ungroup_notifications_description">هر اعلان YouTube را جداگانه نشان می‌دهد.</string>
+    <string name="ungroup_notifications">جدا کردن اعلان‌های Android از گروه</string>
+    <string name="ungroup_notifications_description">هر اعلان YouTube را جداگانه در کشوی اعلان‌های Android نشان می‌دهد.</string>
     <string name="word_captions">زیرنویس کلمه‌به‌کلمه</string>
     <string name="word_captions_description">زیرنویس خودکار را هم‌زمان با گفته شدن هر کلمه نشان می‌دهد.</string>
     <string name="dual_captions">زیرنویس دوگانه</string>

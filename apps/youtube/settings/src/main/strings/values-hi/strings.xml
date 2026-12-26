@@ -109,6 +109,8 @@
     <string name="swipe_press_to_engage">स्वाइप से पहले दबाएँ</string>
     <string name="swipe_press_to_engage_summary">देर तक दबाने के बाद स्वाइप शुरू होता है। उंगली स्थिर रखने पर दबाए रखने वाली स्पीड बनी रहती है।</string>
     <string name="swipe_haptic_feedback">स्वाइप पर वाइब्रेशन</string>
+    <string name="swipe_remember_brightness">फ़ुलस्क्रीन की ब्राइटनेस याद रखें</string>
+    <string name="swipe_remembered_brightness">याद रखी गई फ़ुलस्क्रीन ब्राइटनेस</string>
     <string name="swipe_lowest_value_enable_auto_brightness">सबसे कम पर अपने-आप ब्राइटनेस इस्तेमाल करें</string>
     <string name="swipe_overlay_style">स्वाइप ओवरले</string>
     <string name="swipe_overlay_position">स्वाइप ओवरले की जगह</string>
@@ -174,8 +176,8 @@
     <string name="change_form_factor_summary">वह डिवाइस टाइप जिसके हिसाब से YouTube अपना लेआउट देता है।</string>
     <string name="disable_layout_experiments">लेआउट के प्रयोग बंद करें</string>
     <string name="disable_quic">QUIC बंद करें</string>
-    <string name="ungroup_notifications">सूचनाओं का ग्रुप हटाएँ</string>
-    <string name="ungroup_notifications_summary">हर सूचना एक YouTube ग्रुप में नहीं, अलग दिखती है।</string>
+    <string name="ungroup_notifications">Android सूचनाओं का ग्रुप हटाएँ</string>
+    <string name="ungroup_notifications_summary">हर सूचना Android के नोटिफ़िकेशन शेड में अलग दिखती है। YouTube का नोटिफ़िकेशन टैब वैसा ही रहता है।</string>
     <string name="disable_quic_summary">QUIC को धीमा या ब्लॉक करने वाले नेटवर्क के लिए उसकी जगह HTTPS से जुड़ता है।</string>
     <string name="spoof_app_version">ऐप का वर्शन बदलकर बताएँ</string>
     <string name="spoof_app_version_summary">ऐप का पुराना वर्शन बताता है, जिससे कुछ पुराने लेआउट वापस आ जाते हैं।</string>
@@ -199,6 +201,7 @@
     <string name="double_tap_seek_60">60 सेकंड</string>
     <string name="haptics_chapters">चैप्टर पर वाइब्रेशन नहीं</string>
     <string name="haptics_precise_seeking">बारीक आगे-पीछे करने पर वाइब्रेशन नहीं</string>
+    <string name="haptics_press_and_hold">दबाकर रखने पर वाइब्रेशन नहीं</string>
     <string name="haptics_seek_undo">आगे-पीछे करना वापस लेने पर वाइब्रेशन नहीं</string>
     <string name="haptics_zoom">ज़ूम पर वाइब्रेशन नहीं</string>
     <string name="hide_end_screen_store_banner">एंड स्क्रीन के स्टोर बैनर छिपाएँ</string>
@@ -323,7 +326,7 @@
     <string name="hide_explore_podcast_section">पॉडकास्ट सेक्शन छिपाएँ</string>
     <string name="hide_explore_section">Explore सेक्शन छिपाएँ</string>
     <string name="hide_featured_links_section">चुनिंदा लिंक छिपाएँ</string>
-    <string name="hide_featured_videos_section">चुनिंदा वीडियो छिपाएँ</string>
+    <string name="hide_featured_videos_section">विवरण में चुनिंदा वीडियो छिपाएँ</string>
     <string name="hide_how_this_was_made_section">How this was made छिपाएँ</string>
     <string name="hide_hype_points">Hype पॉइंट छिपाएँ</string>
     <string name="hide_info_cards_section">जानकारी वाले कार्ड छिपाएँ</string>
@@ -594,10 +597,10 @@
     <string name="external_downloader">बाहरी डाउनलोडर का बटन</string>
     <string name="external_downloader_summary">प्लेयर में एक बटन जोड़ता है जो वीडियो को डाउनलोडर ऐप में भेजता है।</string>
     <string name="external_downloader_action_button">डाउनलोड के लिए बाहरी डाउनलोडर इस्तेमाल करें</string>
-    <string name="unlock_queue">सूची अनलॉक करें</string>
+    <string name="unlock_queue">सूची की अनुमति दें</string>
     <string name="restore_cast_queue">कास्ट का चलाएँ/सूची में जोड़ें डायलॉग वापस लाएँ</string>
     <string name="restore_cast_queue_summary">कास्ट करते समय पूछता है कि वीडियो चलाना है या सूची में जोड़ना है, और कास्ट सेशन बनाए रखता है।</string>
-    <string name="unlock_downloads">डाउनलोड अनलॉक करें</string>
+    <string name="unlock_downloads">डाउनलोड की अनुमति दें</string>
     <string name="unlock_downloads_summary">वीडियो हर क्वालिटी में डाउनलोड करता है।</string>
     <string name="download_shorts">Shorts डाउनलोड करें</string>
     <string name="download_shorts_summary">प्लेयर, फ़ीड, खोज और चैनल में Shorts के मेन्यू में डाउनलोड जोड़ता है।</string>
@@ -735,7 +738,7 @@
     <string name="section_age_restriction">उम्र की पाबंदी</string>
     <string name="section_swipe_controls">स्वाइप कंट्रोल</string>
     <string name="section_queue">सूची</string>
-    <string name="section_unlock_downloads">डाउनलोड अनलॉक करें</string>
+    <string name="section_unlock_downloads">डाउनलोड की अनुमति दें</string>
     <string name="section_external_downloader">बाहरी डाउनलोडर</string>
     <string name="section_images">तस्वीरें</string>
     <string name="section_form_factor">फ़ॉर्म फ़ैक्टर</string>

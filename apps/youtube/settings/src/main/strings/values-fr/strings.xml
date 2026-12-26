@@ -109,6 +109,8 @@
     <string name="swipe_press_to_engage">Appuyer avant de balayer</string>
     <string name="swipe_press_to_engage_summary">Le balayage commence après un appui long. Garder le doigt immobile conserve la vitesse de lecture à l’appui long.</string>
     <string name="swipe_haptic_feedback">Retour haptique au balayage</string>
+    <string name="swipe_remember_brightness">Mémoriser la luminosité en plein écran</string>
+    <string name="swipe_remembered_brightness">Luminosité mémorisée en plein écran</string>
     <string name="swipe_lowest_value_enable_auto_brightness">Utiliser la luminosité automatique au minimum</string>
     <string name="swipe_overlay_style">Indicateur de balayage</string>
     <string name="swipe_overlay_position">Position de l’indicateur de balayage</string>
@@ -174,8 +176,8 @@
     <string name="change_form_factor_summary">Le type d’appareil pour lequel YouTube sert sa mise en page.</string>
     <string name="disable_layout_experiments">Désactiver les expériences de mise en page</string>
     <string name="disable_quic">Désactiver QUIC</string>
-    <string name="ungroup_notifications">Dégrouper les notifications</string>
-    <string name="ungroup_notifications_summary">Chaque notification s’affiche séparément au lieu d’un groupe YouTube.</string>
+    <string name="ungroup_notifications">Dégrouper les notifications Android</string>
+    <string name="ungroup_notifications_summary">Chacune s’affiche séparément dans le volet de notifications d’Android. L’onglet Notifications de YouTube ne change pas.</string>
     <string name="disable_quic_summary">Se connecte en HTTPS à la place, pour les réseaux qui ralentissent ou bloquent QUIC.</string>
     <string name="spoof_app_version">Simuler la version de l’application</string>
     <string name="spoof_app_version_summary">Déclare une version plus ancienne de l’application, ce qui rétablit certaines anciennes mises en page.</string>
@@ -199,6 +201,7 @@
     <string name="double_tap_seek_60">60 secondes</string>
     <string name="haptics_chapters">Pas de vibration aux chapitres</string>
     <string name="haptics_precise_seeking">Pas de vibration pour l’avance précise</string>
+    <string name="haptics_press_and_hold">Pas de vibration à l’appui prolongé</string>
     <string name="haptics_seek_undo">Pas de vibration à l’annulation d’une avance</string>
     <string name="haptics_zoom">Pas de vibration au zoom</string>
     <string name="hide_end_screen_store_banner">Masquer les bannières de boutique de l’écran de fin</string>
@@ -323,7 +326,7 @@
     <string name="hide_explore_podcast_section">Masquer les sections de podcasts</string>
     <string name="hide_explore_section">Masquer les sections Explorer</string>
     <string name="hide_featured_links_section">Masquer les liens à la une</string>
-    <string name="hide_featured_videos_section">Masquer les vidéos à la une</string>
+    <string name="hide_featured_videos_section">Masquer les vidéos à la une dans la description</string>
     <string name="hide_how_this_was_made_section">Masquer Comment ce contenu a été créé</string>
     <string name="hide_hype_points">Masquer les points Hype</string>
     <string name="hide_info_cards_section">Masquer les fiches d’information</string>
@@ -594,10 +597,10 @@
     <string name="external_downloader">Bouton du téléchargeur externe</string>
     <string name="external_downloader_summary">Ajoute au lecteur un bouton qui envoie la vidéo à une application de téléchargement.</string>
     <string name="external_downloader_action_button">Utiliser le téléchargeur externe pour Télécharger</string>
-    <string name="unlock_queue">Débloquer la file d’attente</string>
+    <string name="unlock_queue">Autoriser la file d’attente</string>
     <string name="restore_cast_queue">Rétablir la boîte de dialogue Lire/Mettre en file d’attente de Cast</string>
     <string name="restore_cast_queue_summary">Demande s’il faut lire une vidéo ou la mettre en file d’attente pendant la diffusion, et garde la session Cast.</string>
-    <string name="unlock_downloads">Débloquer les téléchargements</string>
+    <string name="unlock_downloads">Autoriser les téléchargements</string>
     <string name="unlock_downloads_summary">Télécharge les vidéos dans toutes les qualités.</string>
     <string name="download_shorts">Télécharger les Shorts</string>
     <string name="download_shorts_summary">Ajoute Télécharger aux menus des Shorts dans le lecteur, les flux, la recherche et les chaînes.</string>
@@ -735,7 +738,7 @@
     <string name="section_age_restriction">Limite d’âge</string>
     <string name="section_swipe_controls">Commandes par balayage</string>
     <string name="section_queue">File d’attente</string>
-    <string name="section_unlock_downloads">Débloquer les téléchargements</string>
+    <string name="section_unlock_downloads">Autoriser les téléchargements</string>
     <string name="section_external_downloader">Téléchargeur externe</string>
     <string name="section_images">Images</string>
     <string name="section_form_factor">Format d’appareil</string>

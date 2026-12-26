@@ -92,7 +92,7 @@
     <string name="start_minimized">Empezar en el minirreproductor</string>
     <string name="start_minimized_summary">Mantiene una canción nueva en el minirreproductor.</string>
     <string name="playback_speed">Velocidad de reproducción</string>
-    <string name="unlock_downloads">Desbloquear descargas</string>
+    <string name="unlock_downloads">Permitir descargas</string>
     <string name="unlock_downloads_summary">Descarga canciones, álbumes y playlists sin Premium.</string>
     <string name="download_format">Formato de descarga</string>
     <string name="download_format_automatic">Automática</string>

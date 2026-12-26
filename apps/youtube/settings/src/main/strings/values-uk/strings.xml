@@ -109,6 +109,8 @@
     <string name="swipe_press_to_engage">Натиснути перед свайпом</string>
     <string name="swipe_press_to_engage_summary">Свайп починається після довгого натискання. Якщо не рухати палець, зберігається швидкість під час утримання.</string>
     <string name="swipe_haptic_feedback">Тактильний відгук свайпу</string>
+    <string name="swipe_remember_brightness">Запам’ятовувати яскравість на весь екран</string>
+    <string name="swipe_remembered_brightness">Збережена яскравість на весь екран</string>
     <string name="swipe_lowest_value_enable_auto_brightness">Автояскравість на мінімумі</string>
     <string name="swipe_overlay_style">Накладка свайпу</string>
     <string name="swipe_overlay_position">Положення накладки свайпу</string>
@@ -174,8 +176,8 @@
     <string name="change_form_factor_summary">Тип пристрою, для якого YouTube надає макет.</string>
     <string name="disable_layout_experiments">Вимкнути експерименти з інтерфейсом</string>
     <string name="disable_quic">Вимкнути QUIC</string>
-    <string name="ungroup_notifications">Розгрупувати сповіщення</string>
-    <string name="ungroup_notifications_summary">Кожне сповіщення з’являється окремо, а не в одній групі YouTube.</string>
+    <string name="ungroup_notifications">Розгрупувати сповіщення Android</string>
+    <string name="ungroup_notifications_summary">Кожне з’являється окремо на панелі сповіщень Android. Вкладка «Сповіщення» в YouTube не змінюється.</string>
     <string name="disable_quic_summary">Підключається через HTTPS — для мереж, які сповільнюють або блокують QUIC.</string>
     <string name="spoof_app_version">Підробити версію застосунку</string>
     <string name="spoof_app_version_summary">Повідомляє старішу версію застосунку, що повертає деякі старі макети.</string>
@@ -199,6 +201,7 @@
     <string name="double_tap_seek_60">60 секунд</string>
     <string name="haptics_chapters">Без вібрації для розділів</string>
     <string name="haptics_precise_seeking">Без вібрації для точного перемотування</string>
+    <string name="haptics_press_and_hold">Без вібрації під час утримання</string>
     <string name="haptics_seek_undo">Без вібрації для скасування перемотування</string>
     <string name="haptics_zoom">Без вібрації для масштабування</string>
     <string name="hide_end_screen_store_banner">Приховати банери магазину в кінцевій заставці</string>
@@ -323,7 +326,7 @@
     <string name="hide_explore_podcast_section">Приховати розділи подкастів</string>
     <string name="hide_explore_section">Приховати розділи «Огляд»</string>
     <string name="hide_featured_links_section">Приховати рекомендовані посилання</string>
-    <string name="hide_featured_videos_section">Приховати рекомендовані відео</string>
+    <string name="hide_featured_videos_section">Приховати рекомендовані відео в описі</string>
     <string name="hide_how_this_was_made_section">Приховати «Як це створено»</string>
     <string name="hide_hype_points">Приховати бали Hype</string>
     <string name="hide_info_cards_section">Приховати інформаційні картки</string>
@@ -594,10 +597,10 @@
     <string name="external_downloader">Кнопка зовнішнього завантажувача</string>
     <string name="external_downloader_summary">Додає кнопку плеєра, що надсилає відео в застосунок для завантаження.</string>
     <string name="external_downloader_action_button">Використовувати зовнішній завантажувач для «Завантажити»</string>
-    <string name="unlock_queue">Відкрити чергу</string>
+    <string name="unlock_queue">Дозволити чергу</string>
     <string name="restore_cast_queue">Повернути діалог «Відтворити/В чергу» під час трансляції</string>
     <string name="restore_cast_queue_summary">Під час трансляції запитує, відтворити відео чи додати його в чергу, і зберігає сеанс Cast.</string>
-    <string name="unlock_downloads">Відкрити завантаження</string>
+    <string name="unlock_downloads">Дозволити завантаження</string>
     <string name="unlock_downloads_summary">Завантажує відео в будь-якій якості.</string>
     <string name="download_shorts">Завантажувати Shorts</string>
     <string name="download_shorts_summary">Додає «Завантажити» в меню Shorts у плеєрі, стрічках, пошуку й каналах.</string>
@@ -735,7 +738,7 @@
     <string name="section_age_restriction">Вікове обмеження</string>
     <string name="section_swipe_controls">Керування жестами</string>
     <string name="section_queue">Черга</string>
-    <string name="section_unlock_downloads">Відкрити завантаження</string>
+    <string name="section_unlock_downloads">Дозволити завантаження</string>
     <string name="section_external_downloader">Зовнішній завантажувач</string>
     <string name="section_images">Зображення</string>
     <string name="section_form_factor">Тип пристрою</string>

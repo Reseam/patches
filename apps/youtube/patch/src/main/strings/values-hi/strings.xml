@@ -60,9 +60,9 @@
     <string name="seekbar_description">प्रोग्रेस बार छिपाता है या आगे-पीछे करने का तरीका बदलता है।</string>
     <string name="swipe_controls">स्वाइप कंट्रोल</string>
     <string name="swipe_controls_description">फ़ुल स्क्रीन में वॉल्यूम, ब्राइटनेस, स्पीड और आगे-पीछे करने के जेस्चर, और अगले या पिछले वीडियो पर स्वाइप जोड़ता है।</string>
-    <string name="unlock_downloads">डाउनलोड अनलॉक करें</string>
+    <string name="unlock_downloads">डाउनलोड की अनुमति दें</string>
     <string name="unlock_downloads_description">वीडियो हर क्वालिटी में डाउनलोड करता है।</string>
-    <string name="unlock_queue">सूची अनलॉक करें</string>
+    <string name="unlock_queue">सूची की अनुमति दें</string>
     <string name="unlock_queue_description">आपको वीडियो सूची में जोड़ने देता है।</string>
     <string name="alternative_thumbnails">वैकल्पिक थंबनेल</string>
     <string name="alternative_thumbnails_description">थंबनेल को DeArrow इमेज या वीडियो के फ़्रेम से, और टाइटल को DeArrow टाइटल से बदलता है।</string>
@@ -118,8 +118,8 @@
     <string name="disable_layout_experiments_description">YouTube को इस ऐप में नए लेआउट लाने से रोकता है।</string>
     <string name="hide_status_bar">स्टेटस बार छिपाएँ</string>
     <string name="hide_status_bar_description">स्क्रीन के ऊपर की घड़ी और सूचना आइकन छिपाता है।</string>
-    <string name="ungroup_notifications">सूचनाओं का ग्रुप हटाएँ</string>
-    <string name="ungroup_notifications_description">YouTube की हर सूचना को अलग दिखाता है।</string>
+    <string name="ungroup_notifications">Android सूचनाओं का ग्रुप हटाएँ</string>
+    <string name="ungroup_notifications_description">हर YouTube सूचना को Android के नोटिफ़िकेशन शेड में अलग दिखाता है।</string>
     <string name="word_captions">शब्द-दर-शब्द कैप्शन</string>
     <string name="word_captions_description">अपने-आप बने कैप्शन को हर शब्द बोले जाने के साथ दिखाता है।</string>
     <string name="dual_captions">दो भाषाओं में कैप्शन</string>

@@ -92,7 +92,7 @@
     <string name="start_minimized">منی پلیئر میں شروع کریں</string>
     <string name="start_minimized_summary">نئے گانے کو منی پلیئر میں رکھتا ہے۔</string>
     <string name="playback_speed">پلے بیک کی رفتار</string>
-    <string name="unlock_downloads">ڈاؤن لوڈز ان لاک کریں</string>
+    <string name="unlock_downloads">ڈاؤن لوڈز کی اجازت دیں</string>
     <string name="unlock_downloads_summary">Premium کے بغیر گانے، البمز اور پلے لسٹس ڈاؤن لوڈ کرتا ہے۔</string>
     <string name="download_format">ڈاؤن لوڈ فارمیٹ</string>
     <string name="download_format_automatic">خودکار</string>

@@ -109,6 +109,8 @@
     <string name="swipe_press_to_engage">滑動前先按住</string>
     <string name="swipe_press_to_engage_summary">按住後才會開始滑動。手指不動則維持按住時的播放速度。</string>
     <string name="swipe_haptic_feedback">滑動觸覺回饋</string>
+    <string name="swipe_remember_brightness">記住全螢幕亮度</string>
+    <string name="swipe_remembered_brightness">已記住的全螢幕亮度</string>
     <string name="swipe_lowest_value_enable_auto_brightness">亮度調到最低時使用自動亮度</string>
     <string name="swipe_overlay_style">滑動疊加層</string>
     <string name="swipe_overlay_position">滑動疊加層位置</string>
@@ -174,8 +176,8 @@
     <string name="change_form_factor_summary">YouTube 依此提供版面配置的裝置類型。</string>
     <string name="disable_layout_experiments">停用版面配置實驗</string>
     <string name="disable_quic">停用 QUIC</string>
-    <string name="ungroup_notifications">取消通知分組</string>
-    <string name="ungroup_notifications_summary">每則通知分別顯示，而不是歸入同一個 YouTube 群組。</string>
+    <string name="ungroup_notifications">取消 Android 通知分組</string>
+    <string name="ungroup_notifications_summary">每則通知在 Android 通知欄中分別顯示。YouTube 的「通知」分頁維持不變。</string>
     <string name="disable_quic_summary">改用 HTTPS 連線，適用於會拖慢或封鎖 QUIC 的網路。</string>
     <string name="spoof_app_version">偽裝應用程式版本</string>
     <string name="spoof_app_version_summary">回報較舊的應用程式版本，以恢復一些舊版版面配置。</string>
@@ -199,6 +201,7 @@
     <string name="double_tap_seek_60">60 秒</string>
     <string name="haptics_chapters">章節不震動</string>
     <string name="haptics_precise_seeking">精確跳轉不震動</string>
+    <string name="haptics_press_and_hold">長按不震動</string>
     <string name="haptics_seek_undo">復原跳轉不震動</string>
     <string name="haptics_zoom">縮放不震動</string>
     <string name="hide_end_screen_store_banner">隱藏片尾商店橫幅</string>
@@ -323,7 +326,7 @@
     <string name="hide_explore_podcast_section">隱藏 Podcast 區塊</string>
     <string name="hide_explore_section">隱藏「探索」區塊</string>
     <string name="hide_featured_links_section">隱藏精選連結</string>
-    <string name="hide_featured_videos_section">隱藏精選影片</string>
+    <string name="hide_featured_videos_section">隱藏說明中的精選影片</string>
     <string name="hide_how_this_was_made_section">隱藏「製作方式」</string>
     <string name="hide_hype_points">隱藏 Hype 點數</string>
     <string name="hide_info_cards_section">隱藏資訊卡</string>
@@ -594,10 +597,10 @@
     <string name="external_downloader">外部下載工具按鈕</string>
     <string name="external_downloader_summary">新增一個將影片傳送到下載工具應用程式的播放器按鈕。</string>
     <string name="external_downloader_action_button">以外部下載工具執行「下載」</string>
-    <string name="unlock_queue">解鎖佇列</string>
+    <string name="unlock_queue">允許佇列</string>
     <string name="restore_cast_queue">恢復投放的「播放/加入佇列」對話方塊</string>
     <string name="restore_cast_queue_summary">投放時詢問要播放影片還是加入佇列，並保持投放工作階段。</string>
-    <string name="unlock_downloads">解鎖下載</string>
+    <string name="unlock_downloads">允許下載</string>
     <string name="unlock_downloads_summary">以所有畫質下載影片。</string>
     <string name="download_shorts">下載 Shorts</string>
     <string name="download_shorts_summary">在播放器、動態、搜尋和頻道中，於 Shorts 的選單新增「下載」。</string>
@@ -735,7 +738,7 @@
     <string name="section_age_restriction">年齡限制</string>
     <string name="section_swipe_controls">滑動控制</string>
     <string name="section_queue">佇列</string>
-    <string name="section_unlock_downloads">解鎖下載</string>
+    <string name="section_unlock_downloads">允許下載</string>
     <string name="section_external_downloader">外部下載工具</string>
     <string name="section_images">圖片</string>
     <string name="section_form_factor">裝置類型</string>

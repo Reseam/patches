@@ -109,6 +109,8 @@
     <string name="swipe_press_to_engage">فشار دادن پیش از تند کشیدن</string>
     <string name="swipe_press_to_engage_summary">تند کشیدن پس از فشار طولانی شروع می‌شود. ثابت نگه داشتن انگشت، سرعت هنگام نگه داشتن را حفظ می‌کند.</string>
     <string name="swipe_haptic_feedback">بازخورد لمسی تند کشیدن</string>
+    <string name="swipe_remember_brightness">به خاطر سپردن روشنایی تمام‌صفحه</string>
+    <string name="swipe_remembered_brightness">روشنایی ذخیره‌شدهٔ تمام‌صفحه</string>
     <string name="swipe_lowest_value_enable_auto_brightness">روشنایی خودکار در کمترین مقدار</string>
     <string name="swipe_overlay_style">روکش تند کشیدن</string>
     <string name="swipe_overlay_position">جای روکش تند کشیدن</string>
@@ -174,8 +176,8 @@
     <string name="change_form_factor_summary">نوع دستگاهی که YouTube چیدمانش را برای آن ارائه می‌دهد.</string>
     <string name="disable_layout_experiments">غیرفعال کردن آزمایش‌های چیدمان</string>
     <string name="disable_quic">غیرفعال کردن QUIC</string>
-    <string name="ungroup_notifications">جدا کردن اعلان‌ها از گروه</string>
-    <string name="ungroup_notifications_summary">هر اعلان جداگانه نشان داده می‌شود، نه در یک گروه YouTube.</string>
+    <string name="ungroup_notifications">جدا کردن اعلان‌های Android از گروه</string>
+    <string name="ungroup_notifications_summary">هر اعلان جداگانه در کشوی اعلان‌های Android نشان داده می‌شود. برگهٔ اعلان‌ها در YouTube تغییری نمی‌کند.</string>
     <string name="disable_quic_summary">برای شبکه‌هایی که QUIC را کند یا مسدود می‌کنند، به‌جای آن از HTTPS وصل می‌شود.</string>
     <string name="spoof_app_version">جعل نسخهٔ برنامه</string>
     <string name="spoof_app_version_summary">نسخهٔ قدیمی‌تری از برنامه را اعلام می‌کند که برخی چیدمان‌های قدیمی را برمی‌گرداند.</string>
@@ -199,6 +201,7 @@
     <string name="double_tap_seek_60">۶۰ ثانیه</string>
     <string name="haptics_chapters">بدون لرزش برای فصل‌ها</string>
     <string name="haptics_precise_seeking">بدون لرزش برای جابه‌جایی دقیق</string>
+    <string name="haptics_press_and_hold">بدون لرزش هنگام نگه داشتن انگشت</string>
     <string name="haptics_seek_undo">بدون لرزش برای لغو جابه‌جایی</string>
     <string name="haptics_zoom">بدون لرزش برای بزرگ‌نمایی</string>
     <string name="hide_end_screen_store_banner">پنهان کردن بنرهای فروشگاه در صفحهٔ پایانی</string>
@@ -323,7 +326,7 @@
     <string name="hide_explore_podcast_section">پنهان کردن بخش‌های پادکست</string>
     <string name="hide_explore_section">پنهان کردن بخش‌های «کاوش»</string>
     <string name="hide_featured_links_section">پنهان کردن پیوندهای ویژه</string>
-    <string name="hide_featured_videos_section">پنهان کردن ویدیوهای ویژه</string>
+    <string name="hide_featured_videos_section">پنهان کردن ویدیوهای ویژه در توضیحات</string>
     <string name="hide_how_this_was_made_section">پنهان کردن «نحوهٔ ساخت این محتوا»</string>
     <string name="hide_hype_points">پنهان کردن امتیازهای Hype</string>
     <string name="hide_info_cards_section">پنهان کردن کارت‌های اطلاعات</string>
@@ -594,10 +597,10 @@
     <string name="external_downloader">دکمهٔ بارگیرندهٔ خارجی</string>
     <string name="external_downloader_summary">دکمه‌ای به پخش‌کننده اضافه می‌کند که ویدیو را به برنامهٔ بارگیرنده می‌فرستد.</string>
     <string name="external_downloader_action_button">استفاده از بارگیرندهٔ خارجی برای «بارگیری»</string>
-    <string name="unlock_queue">باز کردن قفل صف</string>
+    <string name="unlock_queue">اجازه دادن به صف</string>
     <string name="restore_cast_queue">بازگرداندن کادر پخش/صف هنگام ارسال محتوا</string>
     <string name="restore_cast_queue_summary">هنگام ارسال محتوا می‌پرسد ویدیو پخش شود یا به صف برود، و جلسهٔ ارسال محتوا را حفظ می‌کند.</string>
-    <string name="unlock_downloads">باز کردن قفل بارگیری</string>
+    <string name="unlock_downloads">اجازه دادن به بارگیری</string>
     <string name="unlock_downloads_summary">ویدیوها را با هر کیفیتی بارگیری می‌کند.</string>
     <string name="download_shorts">بارگیری Shorts</string>
     <string name="download_shorts_summary">گزینهٔ «بارگیری» را به منوهای Shorts در پخش‌کننده، فیدها، جستجو و کانال‌ها اضافه می‌کند.</string>
@@ -735,7 +738,7 @@
     <string name="section_age_restriction">محدودیت سنی</string>
     <string name="section_swipe_controls">کنترل‌های تند کشیدن</string>
     <string name="section_queue">صف</string>
-    <string name="section_unlock_downloads">باز کردن قفل بارگیری</string>
+    <string name="section_unlock_downloads">اجازه دادن به بارگیری</string>
     <string name="section_external_downloader">بارگیرندهٔ خارجی</string>
     <string name="section_images">تصاویر</string>
     <string name="section_form_factor">نوع دستگاه</string>

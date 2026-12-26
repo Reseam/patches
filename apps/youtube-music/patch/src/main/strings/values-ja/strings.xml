@@ -8,7 +8,7 @@
     <string name="settings_entry_description">YouTube Music の設定に Reseam 設定を追加します。</string>
     <string name="save_to_device">デバイスに保存</string>
     <string name="save_to_device_description">曲、アルバム、プレイリストを、選んだフォルダに音声ファイルとして保存します。</string>
-    <string name="unlock_downloads">オフライン保存をロック解除</string>
+    <string name="unlock_downloads">オフライン保存を許可</string>
     <string name="unlock_downloads_description">Premium なしで曲、アルバム、プレイリストをオフラインに保存します。</string>
     <string name="download_songs_as_they_play">再生した曲をダウンロード</string>
     <string name="download_songs_as_they_play_description">再生した曲を、選んだ上限までダウンロードします。</string>
