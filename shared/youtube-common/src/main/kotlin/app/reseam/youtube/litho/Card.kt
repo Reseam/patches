@@ -33,11 +33,15 @@ enum class Card(val tree: String, val element: List<Int>, private val tap: List<
     }
 
     companion object {
+        private val NEW_LOCKUP_CONTENT_ID = NEW_LOCKUP.element + listOf(1, 8179, 4)
         private val TARGETS = listOf(Endpoints.WATCH, Endpoints.REEL_WATCH)
         // Both endpoints start with the video.
         private const val VIDEO_ID = Endpoints.WATCH_VIDEO_ID
         private const val ORIGIN = 2
         private const val ORIGIN_PAGE = 11
+
+        /** The id of what a [NEW_LOCKUP] stands for: a video, or a playlist even when a tap starts one of its videos. */
+        fun contentId(tree: ByteArray): String? = ProtoTree.bytesAt(tree, NEW_LOCKUP_CONTENT_ID)?.decodeToString()
 
         fun of(tree: ByteArray): Card? = identifierOf(tree)?.substringBefore(".e")?.let { name -> entries.firstOrNull { it.tree == name } }
     }

@@ -9,7 +9,7 @@ import app.reseam.runtime.Export
 import app.reseam.youtube.litho.Card
 
 private const val HOME = "FEwhat_to_watch"
-private const val MIX = "RD"
+internal const val MIX = "RD"
 
 /** Whether [tree] is a card YouTube sent for Home that plays a playlist, which courses and podcasts are too. */
 @Export
