@@ -11,11 +11,11 @@ import app.reseam.youtube.settings.AppearanceSettings
 private const val NEW_CARDS = "21.51.370"
 private const val OLD_CARDS = "21.30.216"
 
-/** The version to ask for feeds as: YouTube picks the cards by it. */
+/** The version to ask for a page as: YouTube picks the cards by it. */
 @Export
-fun feedAppVersion(version: String): String =
+fun feedAppVersion(version: String, page: String?): String =
     when (AppearanceSettings.videoCards.value) {
-        "NEW" -> maxOf(version, NEW_CARDS)
+        "NEW" -> if (page == YOU) version else maxOf(version, NEW_CARDS)
         "OLD" -> minOf(version, OLD_CARDS)
         else -> version
     }

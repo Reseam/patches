@@ -8,7 +8,7 @@ package app.reseam.youtube.misc
 import app.reseam.runtime.Export
 import app.reseam.youtube.settings.AppearanceSettings
 
-private const val YOU = "FElibrary"
+internal const val YOU = "FElibrary"
 private const val OLD_YOU_TAB = "21.23.492"
 
 /** The version to ask for a page as: YouTube lays out the You tab by it. */

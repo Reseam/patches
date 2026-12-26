@@ -46,10 +46,7 @@ private val clientInfoHooks = RunList<ClientInfoHook>()
  */
 fun hookClientContextOsName(endpoint: ClientContextEndpoint, hook: ExtMethod) = hookClientInfo(endpoint, osNameField, hook)
 
-/** Like [hookClientContextOsName], for the app version. */
-fun hookClientContextAppVersion(endpoint: ClientContextEndpoint, hook: ExtMethod) = hookClientInfo(endpoint, appVersionField, hook)
-
-/** Like [hookClientContextAppVersion] for browse requests, with the page that is asked for: `(version, browse id) -> version`. */
+/** Like [hookClientContextOsName] for the app version of browse requests, with the page that is asked for: `(version, browse id) -> version`. */
 fun hookBrowseAppVersion(hook: ExtMethod) = hookBrowse(appVersionField, hook)
 
 /** Like [hookBrowseAppVersion], for the kind of device: `(form factor, browse id) -> form factor`. */
