@@ -118,8 +118,8 @@
     <string name="disable_layout_experiments_description">Stops YouTube from rolling out new layouts to this app.</string>
     <string name="hide_status_bar">Hide status bar</string>
     <string name="hide_status_bar_description">Hides the clock and notification icons at the top of the screen.</string>
-    <string name="ungroup_notifications">Ungroup notifications</string>
-    <string name="ungroup_notifications_description">Shows each YouTube notification on its own.</string>
+    <string name="ungroup_notifications">Ungroup Android notifications</string>
+    <string name="ungroup_notifications_description">Shows each YouTube notification on its own in Android\'s notification shade.</string>
     <string name="word_captions">Word-by-word captions</string>
     <string name="word_captions_description">Shows auto-generated captions as each word is spoken.</string>
     <string name="dual_captions">Dual captions</string>
