@@ -60,9 +60,9 @@
     <string name="seekbar_description">Hides the seekbar or changes how seeking works.</string>
     <string name="swipe_controls">Swipe controls</string>
     <string name="swipe_controls_description">Adds volume, brightness, speed and seek gestures in fullscreen, and swipes to the next or previous video.</string>
-    <string name="unlock_downloads">Unlock downloads</string>
+    <string name="unlock_downloads">Allow downloads</string>
     <string name="unlock_downloads_description">Downloads videos in every quality.</string>
-    <string name="unlock_queue">Unlock queue</string>
+    <string name="unlock_queue">Allow queue</string>
     <string name="unlock_queue_description">Lets you queue videos.</string>
     <string name="alternative_thumbnails">Alternative thumbnails</string>
     <string name="alternative_thumbnails_description">Replaces thumbnails with DeArrow images or still frames from the video, and titles with DeArrow titles.</string>

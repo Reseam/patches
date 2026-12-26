@@ -38,7 +38,7 @@ private val PLAYLIST_ID = Regex("[\\x0b-\\x40](?=((?:PL|OLAK5uy_|RDCLAK5uy_)[\\w
 private var listSender = WeakReference<View>(null)
 private var listDownload: ByteArray? = null
 
-// R8 renames the element a tap comes from, so the Unlock downloads patch emits this body.
+// R8 renames the element a tap comes from, so the Allow downloads patch emits this body.
 @Export external fun elementBytes(tag: Any): ByteArray?
 
 @Export

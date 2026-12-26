@@ -604,10 +604,10 @@
     <string name="external_downloader">External downloader button</string>
     <string name="external_downloader_summary">Adds a player button that sends the video to a downloader app.</string>
     <string name="external_downloader_action_button">Use external downloader for Download</string>
-    <string name="unlock_queue">Unlock queue</string>
+    <string name="unlock_queue">Allow queue</string>
     <string name="restore_cast_queue">Restore Cast Play/Queue dialog</string>
     <string name="restore_cast_queue_summary">Asks whether to play or queue a video while casting, and keeps the Cast session.</string>
-    <string name="unlock_downloads">Unlock downloads</string>
+    <string name="unlock_downloads">Allow downloads</string>
     <string name="unlock_downloads_summary">Downloads videos in every quality.</string>
     <string name="download_shorts">Download Shorts</string>
     <string name="download_shorts_summary">Adds Download to the menus of Shorts in the player, feeds, search and channels.</string>
@@ -747,7 +747,7 @@
     <string name="section_age_restriction">Age restriction</string>
     <string name="section_swipe_controls">Swipe controls</string>
     <string name="section_queue">Queue</string>
-    <string name="section_unlock_downloads">Unlock downloads</string>
+    <string name="section_unlock_downloads">Allow downloads</string>
     <string name="section_external_downloader">External downloader</string>
     <string name="section_images">Images</string>
     <string name="section_form_factor">Form factor</string>

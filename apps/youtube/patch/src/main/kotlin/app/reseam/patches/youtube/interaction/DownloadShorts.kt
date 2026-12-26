@@ -29,7 +29,7 @@ import app.reseam.youtube.settings.YouTubeStrings
 val downloadShorts = patch(YouTubePatchStrings.downloadShorts) {
     description(YouTubePatchStrings.downloadShortsDescription)
     compatibleWith(YOUTUBE)
-    // Shorts are offered the qualities Unlock downloads offers, and download through its answers.
+    // Shorts are offered the qualities Allow downloads offers, and download through its answers.
     dependsOn(youTubeSettings, videoInformationHook, unlockDownloads)
     settings(
         youTubeSettings,
