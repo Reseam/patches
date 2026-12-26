@@ -109,7 +109,6 @@
     <string name="swipe_press_to_engage">Nhấn trước khi vuốt</string>
     <string name="swipe_press_to_engage_summary">Thao tác vuốt bắt đầu sau khi nhấn giữ. Giữ yên ngón tay sẽ giữ tốc độ phát khi nhấn giữ.</string>
     <string name="swipe_haptic_feedback">Phản hồi xúc giác khi vuốt</string>
-    <string name="swipe_save_and_restore_brightness">Khôi phục độ sáng khi thoát toàn màn hình</string>
     <string name="swipe_lowest_value_enable_auto_brightness">Dùng độ sáng tự động ở mức thấp nhất</string>
     <string name="swipe_overlay_style">Lớp phủ khi vuốt</string>
     <string name="swipe_overlay_position">Vị trí lớp phủ khi vuốt</string>

@@ -109,7 +109,6 @@
     <string name="swipe_press_to_engage">กดก่อนปัด</string>
     <string name="swipe_press_to_engage_summary">การปัดจะเริ่มหลังจากกดค้าง หากไม่ขยับนิ้วจะยังคงใช้ความเร็วเมื่อกดค้าง</string>
     <string name="swipe_haptic_feedback">การสั่นตอบสนองเมื่อปัด</string>
-    <string name="swipe_save_and_restore_brightness">คืนค่าความสว่างเมื่อออกจากโหมดเต็มหน้าจอ</string>
     <string name="swipe_lowest_value_enable_auto_brightness">ใช้ความสว่างอัตโนมัติเมื่อต่ำสุด</string>
     <string name="swipe_overlay_style">โอเวอร์เลย์การปัด</string>
     <string name="swipe_overlay_position">ตำแหน่งโอเวอร์เลย์การปัด</string>

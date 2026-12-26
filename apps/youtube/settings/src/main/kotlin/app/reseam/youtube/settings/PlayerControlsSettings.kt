@@ -33,7 +33,8 @@ object PlayerControlsSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val swipeVolumeBoost by text(default = "0")
     val swipePressToEngage by toggle(default = false)
     val swipeHapticFeedback by toggle(default = true)
-    val swipeSaveAndRestoreBrightness by toggle(default = true)
+    val swipeRememberBrightness by toggle(default = true)
+    val swipeRememberedBrightness by text(default = "")
     val swipeLowestValueEnableAutoBrightness by toggle(default = false)
     val swipeOverlayStyle by
         choice(

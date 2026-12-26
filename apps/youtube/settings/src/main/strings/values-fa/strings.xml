@@ -109,7 +109,6 @@
     <string name="swipe_press_to_engage">فشار دادن پیش از تند کشیدن</string>
     <string name="swipe_press_to_engage_summary">تند کشیدن پس از فشار طولانی شروع می‌شود. ثابت نگه داشتن انگشت، سرعت هنگام نگه داشتن را حفظ می‌کند.</string>
     <string name="swipe_haptic_feedback">بازخورد لمسی تند کشیدن</string>
-    <string name="swipe_save_and_restore_brightness">بازگرداندن روشنایی بیرون از تمام‌صفحه</string>
     <string name="swipe_lowest_value_enable_auto_brightness">روشنایی خودکار در کمترین مقدار</string>
     <string name="swipe_overlay_style">روکش تند کشیدن</string>
     <string name="swipe_overlay_position">جای روکش تند کشیدن</string>

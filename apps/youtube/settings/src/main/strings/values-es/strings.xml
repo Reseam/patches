@@ -109,7 +109,6 @@
     <string name="swipe_press_to_engage">Pulsar antes de deslizar</string>
     <string name="swipe_press_to_engage_summary">El deslizamiento empieza tras una pulsación larga. Si no mueves el dedo, se mantiene la velocidad al mantener pulsado.</string>
     <string name="swipe_haptic_feedback">Vibración al deslizar</string>
-    <string name="swipe_save_and_restore_brightness">Restaurar brillo fuera de pantalla completa</string>
     <string name="swipe_lowest_value_enable_auto_brightness">Usar brillo automático en el mínimo</string>
     <string name="swipe_overlay_style">Indicador de deslizamiento</string>
     <string name="swipe_overlay_position">Posición del indicador de deslizamiento</string>

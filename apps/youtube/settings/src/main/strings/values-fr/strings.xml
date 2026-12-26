@@ -109,7 +109,6 @@
     <string name="swipe_press_to_engage">Appuyer avant de balayer</string>
     <string name="swipe_press_to_engage_summary">Le balayage commence après un appui long. Garder le doigt immobile conserve la vitesse de lecture à l’appui long.</string>
     <string name="swipe_haptic_feedback">Retour haptique au balayage</string>
-    <string name="swipe_save_and_restore_brightness">Rétablir la luminosité hors plein écran</string>
     <string name="swipe_lowest_value_enable_auto_brightness">Utiliser la luminosité automatique au minimum</string>
     <string name="swipe_overlay_style">Indicateur de balayage</string>
     <string name="swipe_overlay_position">Position de l’indicateur de balayage</string>

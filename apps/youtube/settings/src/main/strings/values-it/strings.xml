@@ -109,7 +109,6 @@
     <string name="swipe_press_to_engage">Premi prima di scorrere</string>
     <string name="swipe_press_to_engage_summary">Lo scorrimento inizia dopo una pressione prolungata. Se tieni fermo il dito resta la velocità tenendo premuto.</string>
     <string name="swipe_haptic_feedback">Feedback aptico allo scorrimento</string>
-    <string name="swipe_save_and_restore_brightness">Ripristina la luminosità fuori dallo schermo intero</string>
     <string name="swipe_lowest_value_enable_auto_brightness">Usa la luminosità automatica al minimo</string>
     <string name="swipe_overlay_style">Indicatore di scorrimento</string>
     <string name="swipe_overlay_position">Posizione dell’indicatore di scorrimento</string>

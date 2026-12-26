@@ -109,7 +109,6 @@
     <string name="swipe_press_to_engage">Tekan sebelum menggeser</string>
     <string name="swipe_press_to_engage_summary">Geseran dimulai setelah tekan lama. Menahan jari tetap diam mempertahankan kecepatan tekan dan tahan.</string>
     <string name="swipe_haptic_feedback">Respons haptik saat menggeser</string>
-    <string name="swipe_save_and_restore_brightness">Pulihkan kecerahan di luar layar penuh</string>
     <string name="swipe_lowest_value_enable_auto_brightness">Gunakan kecerahan otomatis di titik minimum</string>
     <string name="swipe_overlay_style">Overlay geser</string>
     <string name="swipe_overlay_position">Posisi overlay geser</string>

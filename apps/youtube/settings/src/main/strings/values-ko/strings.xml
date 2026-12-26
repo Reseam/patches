@@ -109,7 +109,6 @@
     <string name="swipe_press_to_engage">스와이프 전에 누르기</string>
     <string name="swipe_press_to_engage_summary">길게 누른 뒤에 스와이프가 시작됩니다. 손가락을 움직이지 않으면 길게 눌렀을 때의 속도가 유지됩니다.</string>
     <string name="swipe_haptic_feedback">스와이프 햅틱 반응</string>
-    <string name="swipe_save_and_restore_brightness">전체 화면 밖에서 밝기 복원</string>
     <string name="swipe_lowest_value_enable_auto_brightness">최소 밝기에서 자동 밝기 사용</string>
     <string name="swipe_overlay_style">스와이프 오버레이</string>
     <string name="swipe_overlay_position">스와이프 오버레이 위치</string>

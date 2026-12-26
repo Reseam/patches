@@ -109,7 +109,6 @@
     <string name="swipe_press_to_engage">الضغط قبل السحب</string>
     <string name="swipe_press_to_engage_summary">يبدأ السحب بعد ضغطة طويلة. إبقاء الإصبع ثابتًا يُبقي سرعة الضغط مع الاستمرار.</string>
     <string name="swipe_haptic_feedback">الاهتزاز عند السحب</string>
-    <string name="swipe_save_and_restore_brightness">استعادة السطوع خارج ملء الشاشة</string>
     <string name="swipe_lowest_value_enable_auto_brightness">استخدام السطوع التلقائي عند الحد الأدنى</string>
     <string name="swipe_overlay_style">طبقة السحب</string>
     <string name="swipe_overlay_position">موضع طبقة السحب</string>

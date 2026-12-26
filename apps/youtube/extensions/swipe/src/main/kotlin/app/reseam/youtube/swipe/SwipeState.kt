@@ -10,6 +10,7 @@ import android.os.Build
 import android.view.KeyEvent
 import android.view.MotionEvent
 import android.view.View
+import android.view.WindowManager.LayoutParams.BRIGHTNESS_OVERRIDE_NONE
 import app.reseam.bundle.identifier
 import app.reseam.youtube.audio.VolumeBoost
 import app.reseam.youtube.player.PlayerType
@@ -35,9 +36,7 @@ internal class SwipeState(val activity: Activity) {
     val forwarding
         get() = gesture.forwarding
 
-    private data class BrightnessOverride(val original: Float, val saved: Float = -1f)
-
-    private var brightnessOverride: BrightnessOverride? = null
+    private var swipedBrightness: Float? = null
     private val hide = Runnable { overlay.visibility = View.GONE }
 
     val maxVolume
@@ -110,15 +109,13 @@ internal class SwipeState(val activity: Activity) {
     }
 
     fun setBrightnessLevel(level: Float) {
-        val previous = brightnessOverride ?: BrightnessOverride(activity.window.attributes.screenBrightness)
-        brightnessOverride = previous
         val step = swipeNumber(PlayerControlsSettings.swipeBrightnessStep, 1f, .1f, 100f) / 100
         val value = level.snapTo(step).coerceIn(0f, 1f)
         val brightness =
-            if (value == 0f && PlayerControlsSettings.swipeLowestValueEnableAutoBrightness.value) -1f
+            if (value == 0f && PlayerControlsSettings.swipeLowestValueEnableAutoBrightness.value) BRIGHTNESS_OVERRIDE_NONE
             else value
         setBrightness(brightness)
-        brightnessOverride = previous.copy(saved = brightness)
+        swipedBrightness = brightness
         show(
             SwipeFeedback(
                 YouTubeStrings.swipeOverlayBrightness,
@@ -135,6 +132,7 @@ internal class SwipeState(val activity: Activity) {
 
     private fun setBrightness(value: Float) {
         val attributes = activity.window.attributes
+        if (attributes.screenBrightness == value) return
         attributes.screenBrightness = value
         activity.window.attributes = attributes
     }
@@ -146,10 +144,18 @@ internal class SwipeState(val activity: Activity) {
             swipeMain.removeCallbacks(hide)
             hide.run()
         }
-        val brightness = brightnessOverride
-        if (brightness != null && PlayerControlsSettings.swipeSaveAndRestoreBrightness.value) {
-            setBrightness(if (fullscreen) brightness.saved else brightness.original)
-        }
+        if (PlayerControlsSettings.swipeBrightness.value) updateBrightness(fullscreen)
+    }
+
+    private fun updateBrightness(fullscreen: Boolean) {
+        val remember = PlayerControlsSettings.swipeRememberBrightness.value
+        if (remember) swipedBrightness?.let { PlayerControlsSettings.swipeRememberedBrightness.value = it.toString() }
+        swipedBrightness = null
+        setBrightness(
+            if (fullscreen && remember)
+                swipeNumber(PlayerControlsSettings.swipeRememberedBrightness, BRIGHTNESS_OVERRIDE_NONE, BRIGHTNESS_OVERRIDE_NONE, 1f)
+            else BRIGHTNESS_OVERRIDE_NONE
+        )
     }
 
     fun show(feedback: SwipeFeedback) {

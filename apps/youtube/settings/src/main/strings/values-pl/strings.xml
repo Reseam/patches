@@ -109,7 +109,6 @@
     <string name="swipe_press_to_engage">Naciśnij przed przesunięciem</string>
     <string name="swipe_press_to_engage_summary">Przesuwanie zaczyna się po długim naciśnięciu. Nieruchomy palec zachowuje szybkość przy przytrzymaniu.</string>
     <string name="swipe_haptic_feedback">Wibracja przy przesuwaniu</string>
-    <string name="swipe_save_and_restore_brightness">Przywracaj jasność poza pełnym ekranem</string>
     <string name="swipe_lowest_value_enable_auto_brightness">Automatyczna jasność na minimum</string>
     <string name="swipe_overlay_style">Nakładka przesuwania</string>
     <string name="swipe_overlay_position">Pozycja nakładki przesuwania</string>

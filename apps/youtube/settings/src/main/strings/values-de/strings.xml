@@ -109,7 +109,6 @@
     <string name="swipe_press_to_engage">Vor dem Wischen drücken</string>
     <string name="swipe_press_to_engage_summary">Wischen beginnt nach langem Drücken. Stillhalten behält die Geschwindigkeit beim Gedrückthalten.</string>
     <string name="swipe_haptic_feedback">Haptisches Feedback beim Wischen</string>
-    <string name="swipe_save_and_restore_brightness">Helligkeit außerhalb des Vollbilds wiederherstellen</string>
     <string name="swipe_lowest_value_enable_auto_brightness">Beim Minimum automatische Helligkeit verwenden</string>
     <string name="swipe_overlay_style">Wisch-Overlay</string>
     <string name="swipe_overlay_position">Position des Wisch-Overlays</string>

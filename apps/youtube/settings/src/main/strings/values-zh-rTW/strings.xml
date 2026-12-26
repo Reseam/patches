@@ -109,7 +109,6 @@
     <string name="swipe_press_to_engage">滑動前先按住</string>
     <string name="swipe_press_to_engage_summary">按住後才會開始滑動。手指不動則維持按住時的播放速度。</string>
     <string name="swipe_haptic_feedback">滑動觸覺回饋</string>
-    <string name="swipe_save_and_restore_brightness">離開全螢幕後恢復亮度</string>
     <string name="swipe_lowest_value_enable_auto_brightness">亮度調到最低時使用自動亮度</string>
     <string name="swipe_overlay_style">滑動疊加層</string>
     <string name="swipe_overlay_position">滑動疊加層位置</string>

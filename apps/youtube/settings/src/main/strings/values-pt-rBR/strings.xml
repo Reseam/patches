@@ -109,7 +109,6 @@
     <string name="swipe_press_to_engage">Pressionar antes de deslizar</string>
     <string name="swipe_press_to_engage_summary">O deslize começa depois de um toque longo. Manter o dedo parado mantém a velocidade ao tocar e segurar.</string>
     <string name="swipe_haptic_feedback">Resposta tátil ao deslizar</string>
-    <string name="swipe_save_and_restore_brightness">Restaurar brilho fora da tela cheia</string>
     <string name="swipe_lowest_value_enable_auto_brightness">Usar brilho automático no mínimo</string>
     <string name="swipe_overlay_style">Sobreposição do deslize</string>
     <string name="swipe_overlay_position">Posição da sobreposição do deslize</string>

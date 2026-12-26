@@ -5,6 +5,7 @@ package app.reseam.patches.youtube.interaction
 
 import app.reseam.patch.*
 import app.reseam.patch.settings.section
+import app.reseam.patch.settings.stored
 import app.reseam.patches.youtube.YouTubePatchStrings
 import app.reseam.patches.youtube.core.*
 import app.reseam.patches.youtube.internal.engagementPanelHook
@@ -31,13 +32,14 @@ val swipeControls = patch(YouTubePatchStrings.swipeControls) {
         PlayerControlsSettings.swipeVolumeBoost, PlayerControlsSettings.swipeSpeed,
         PlayerControlsSettings.swipeSeek, PlayerControlsSettings.swipeNextPrevious,
         PlayerControlsSettings.swipePressToEngage, PlayerControlsSettings.swipeHapticFeedback,
-        PlayerControlsSettings.swipeSaveAndRestoreBrightness, PlayerControlsSettings.swipeLowestValueEnableAutoBrightness,
+        PlayerControlsSettings.swipeRememberBrightness, PlayerControlsSettings.swipeLowestValueEnableAutoBrightness,
         PlayerControlsSettings.swipeOverlayStyle, PlayerControlsSettings.swipeOverlayPosition,
         PlayerControlsSettings.swipeOverlayBackgroundOpacity,
         PlayerControlsSettings.swipeOverlayProgressBrightnessColor, PlayerControlsSettings.swipeOverlayProgressVolumeColor,
         PlayerControlsSettings.swipeTextOverlaySize, PlayerControlsSettings.swipeOverlayTimeout,
         PlayerControlsSettings.swipeThreshold, PlayerControlsSettings.swipeVolumeSensitivity,
-        PlayerControlsSettings.swipeVolumeStep, PlayerControlsSettings.swipeBrightnessStep))
+        PlayerControlsSettings.swipeVolumeStep, PlayerControlsSettings.swipeBrightnessStep),
+        stored(PlayerControlsSettings.swipeRememberedBrightness))
 
     execute {
         mainActivityOnCreate.after { SwipeControls.initialize(thisObject) }

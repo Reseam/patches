@@ -109,7 +109,6 @@
     <string name="swipe_press_to_engage">Нажать перед свайпом</string>
     <string name="swipe_press_to_engage_summary">Свайп начинается после долгого нажатия. Если не двигать палец, сохраняется скорость при удержании.</string>
     <string name="swipe_haptic_feedback">Вибрация при свайпе</string>
-    <string name="swipe_save_and_restore_brightness">Возвращать яркость вне полноэкранного режима</string>
     <string name="swipe_lowest_value_enable_auto_brightness">Автояркость на минимуме</string>
     <string name="swipe_overlay_style">Индикатор свайпа</string>
     <string name="swipe_overlay_position">Положение индикатора свайпа</string>
