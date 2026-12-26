@@ -70,6 +70,7 @@ object PlayerControlsSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val doubleTapSeekBack by choice(default = DOUBLE_TAP_SEEK_YOUTUBE, choices = doubleTapSeekChoices)
     val hapticsChapters by toggle(default = false)
     val hapticsPreciseSeeking by toggle(default = false)
+    val hapticsPressAndHold by toggle(default = false)
     val hapticsSeekUndo by toggle(default = false)
     val hapticsZoom by toggle(default = false)
     val seekbarCustomColor by toggle(default = false)

@@ -4,8 +4,10 @@
 package app.reseam.patches.youtube.interaction
 
 import app.reseam.patch.Type
+import app.reseam.patch.before
 import app.reseam.patch.method
 import app.reseam.patch.patch
+import app.reseam.patch.point
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.youtube.YouTubePatchStrings
@@ -15,12 +17,14 @@ import app.reseam.patches.youtube.core.youTubeSettings
 import app.reseam.youtube.settings.PlayerControlsSettings
 import app.reseam.youtube.settings.YouTubeStrings
 
+private const val PRESS_AND_HOLD_FAILURE = "Failed to easy seek haptics vibrate."
+
 /**
  * Each player gesture vibrates from its own method, and each of those names the failure it logs
  * when the vibrator refuses. Returning early is the whole patch.
  *
- * The tap-and-hold vibration is not covered: it lives in one arm of a shared dispatch method that
- * hundreds of unrelated callbacks also run through, so returning early there is not an option.
+ * The press-and-hold vibration is one arm of a shared dispatch method that hundreds of unrelated
+ * callbacks also run through, so only that arm returns.
  */
 val disableHapticFeedback = patch(YouTubePatchStrings.disableHapticFeedback) {
     description(YouTubePatchStrings.disableHapticFeedbackDescription)
@@ -32,6 +36,7 @@ val disableHapticFeedback = patch(YouTubePatchStrings.disableHapticFeedback) {
             YouTubeStrings.sectionHapticFeedback,
             PlayerControlsSettings.hapticsChapters,
             PlayerControlsSettings.hapticsPreciseSeeking,
+            PlayerControlsSettings.hapticsPressAndHold,
             PlayerControlsSettings.hapticsSeekUndo,
             PlayerControlsSettings.hapticsZoom,
         ),
@@ -43,6 +48,9 @@ val disableHapticFeedback = patch(YouTubePatchStrings.disableHapticFeedback) {
         }
         gate(PlayerControlsSettings.hapticsPreciseSeeking) {
             preciseSeekingHaptics.alwaysReturn()
+        }
+        gate(PlayerControlsSettings.hapticsPressAndHold) {
+            pressAndHoldHaptics.before { returnVoid() }
         }
         gate(PlayerControlsSettings.hapticsSeekUndo) {
             seekUndoHaptics.alwaysReturn()
@@ -62,6 +70,13 @@ val preciseSeekingHaptics = method("preciseSeekingHaptics") {
     strings("Failed to haptics vibrate for fine scrubbing.")
     returns(Type.Void)
 }
+
+private val pressAndHoldHaptics = method("pressAndHoldHaptics") {
+    strings(PRESS_AND_HOLD_FAILURE)
+    returns(Type.Void)
+}
+    .point("press and hold vibration failure") { string(PRESS_AND_HOLD_FAILURE) }
+    .previous { invokeVirtual { owner("j\$.util.Optional"); name("isPresent") } }
 
 val seekUndoHaptics = method("seekUndoHaptics") {
     strings("Failed to execute seek undo haptics vibrate.")

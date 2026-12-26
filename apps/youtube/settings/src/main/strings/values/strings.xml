@@ -208,6 +208,7 @@
     <string name="double_tap_seek_60">60 seconds</string>
     <string name="haptics_chapters">No haptics for chapters</string>
     <string name="haptics_precise_seeking">No haptics for precise seeking</string>
+    <string name="haptics_press_and_hold">No haptics for press and hold</string>
     <string name="haptics_seek_undo">No haptics for seek undo</string>
     <string name="haptics_zoom">No haptics for zoom</string>
     <string name="hide_end_screen_store_banner">Hide end-screen store banners</string>
