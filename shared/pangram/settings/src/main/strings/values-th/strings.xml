@@ -3,7 +3,7 @@
     <string name="pangram_sign_in">ลงชื่อเข้าใช้</string>
     <string name="pangram_sign_out">ออกจากระบบ</string>
     <string name="pangram_close">ปิด</string>
-    <string name="pangram_signed_out_message">ลงชื่อเข้าใช้ผ่านเบราว์เซอร์เพื่อตรวจโพสต์ใหม่ Pangram ต้องใช้แพ็กเกจแบบชำระเงินหรือช่วงทดลองใช้ฟรี</string>
+    <string name="pangram_signed_out_message">ลงชื่อเข้าใช้เพื่อตรวจโพสต์ใหม่ Pangram ต้องใช้แพ็กเกจแบบชำระเงินหรือช่วงทดลองใช้ฟรี</string>
     <string name="pangram_signed_in">ลงชื่อเข้าใช้ Pangram แล้ว</string>
     <string name="pangram_sign_in_failed">ลงชื่อเข้าใช้ไม่สำเร็จ</string>
     <string name="pangram_feed_consent_title">อนุญาตให้ Pangram ตรวจโพสต์ไหม</string>

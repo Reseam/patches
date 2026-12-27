@@ -3,7 +3,7 @@
     <string name="pangram_sign_in">Iniciar sesión</string>
     <string name="pangram_sign_out">Cerrar sesión</string>
     <string name="pangram_close">Cerrar</string>
-    <string name="pangram_signed_out_message">Inicia sesión en tu navegador para revisar publicaciones nuevas. Pangram necesita un plan de pago o una prueba gratuita.</string>
+    <string name="pangram_signed_out_message">Inicia sesión para revisar publicaciones nuevas. Pangram necesita un plan de pago o una prueba gratuita.</string>
     <string name="pangram_signed_in">Sesión iniciada en Pangram</string>
     <string name="pangram_sign_in_failed">No se completó el inicio de sesión</string>
     <string name="pangram_feed_consent_title">¿Dejar que Pangram revise publicaciones?</string>

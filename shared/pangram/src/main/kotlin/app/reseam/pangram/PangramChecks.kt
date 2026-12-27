@@ -21,7 +21,7 @@ import java.util.concurrent.ConcurrentHashMap
 import org.json.JSONObject
 
 private val LIMIT_ZONE: ZoneId = ZoneId.of("America/New_York")
-private const val SITE = "https://www.pangram.com"
+internal const val SITE = "https://www.pangram.com"
 
 /** Checks of text, whose results Pangram shows under [page] of its site. */
 internal abstract class PangramTextChecks(login: Login, private val page: String, parallel: Int) :

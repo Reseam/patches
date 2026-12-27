@@ -3,7 +3,7 @@
     <string name="pangram_sign_in">سائن ان کریں</string>
     <string name="pangram_sign_out">سائن آؤٹ کریں</string>
     <string name="pangram_close">بند کریں</string>
-    <string name="pangram_signed_out_message">نئی پوسٹس جانچنے کے لیے اپنے براؤزر سے سائن ان کریں۔ Pangram کے لیے بامعاوضہ پلان یا مفت ٹرائل ضروری ہے۔</string>
+    <string name="pangram_signed_out_message">نئی پوسٹس جانچنے کے لیے سائن ان کریں۔ Pangram کے لیے بامعاوضہ پلان یا مفت ٹرائل ضروری ہے۔</string>
     <string name="pangram_signed_in">Pangram میں سائن ان ہو گئے</string>
     <string name="pangram_sign_in_failed">سائن ان مکمل نہیں ہوا</string>
     <string name="pangram_feed_consent_title">Pangram کو پوسٹس جانچنے دیں؟</string>

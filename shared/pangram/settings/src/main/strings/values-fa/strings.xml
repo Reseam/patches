@@ -3,7 +3,7 @@
     <string name="pangram_sign_in">ورود</string>
     <string name="pangram_sign_out">خروج از حساب</string>
     <string name="pangram_close">بستن</string>
-    <string name="pangram_signed_out_message">برای بررسی پست‌های جدید، از طریق مرورگر وارد شوید. Pangram به طرح پولی یا دورهٔ آزمایشی رایگان نیاز دارد.</string>
+    <string name="pangram_signed_out_message">برای بررسی پست‌های جدید، وارد شوید. Pangram به طرح پولی یا دورهٔ آزمایشی رایگان نیاز دارد.</string>
     <string name="pangram_signed_in">وارد Pangram شدید</string>
     <string name="pangram_sign_in_failed">ورود کامل نشد</string>
     <string name="pangram_feed_consent_title">اجازه می‌دهید Pangram پست‌ها را بررسی کند؟</string>

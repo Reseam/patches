@@ -3,7 +3,6 @@
 
 package app.reseam.pangram
 
-import android.net.Uri
 import app.reseam.ailabels.DetectorException
 import app.reseam.ailabels.Post
 import app.reseam.ailabels.PostKind
@@ -19,9 +18,6 @@ import java.util.UUID
 import org.json.JSONObject
 
 internal class PangramHttpException(val code: Int, error: String?) : IOException("Pangram returned $code: $error")
-
-/** The browser login took too long or was used already. */
-internal class LoginExpiredException : IOException("Pangram login request expired")
 
 /** An image's bytes as its server sent them, for Pangram to keep when it no longer has the image. */
 internal class ImageFile(val bytes: ByteArray, val type: String)
@@ -62,28 +58,6 @@ internal object PangramApi {
     }
 
     fun account(session: String): Account = call(session, "/chrome/check-session/").getJSONObject("user").toAccount()
-
-    /**
-     * Pangram's login for clients outside the browser, made for its Word add-in: the user signs in at
-     * [loginUrl] in a real browser, where every sign-in method works, and [consumeLogin] then returns the session.
-     */
-    fun startLogin(): String = post("/addins/word/auth-request/", jsonObject()).getString("token")
-
-    fun loginUrl(token: String): String =
-        Uri.parse("https://www.pangram.com/login").buildUpon()
-            .appendQueryParameter("type", "addon")
-            .appendQueryParameter("client", "m365-word")
-            .appendQueryParameter("wordAuthRequest", token)
-            .appendQueryParameter("addinOrigin", "https://word-addin.pangram.com")
-            .build().toString()
-
-    /** The session once the user signed in, null while Pangram still waits for them. */
-    fun consumeLogin(token: String): String? =
-        try {
-            post("/addins/word/auth-request/consume/", jsonObject("token" to token)).optString("sessionId").ifEmpty { null }
-        } catch (e: PangramHttpException) {
-            throw if (e.code == HttpURLConnection.HTTP_NOT_FOUND) LoginExpiredException() else e
-        }
 
     fun answerFeedConsent(session: String, agree: Boolean) {
         call(session, "/feed/consent", "agree" to agree)

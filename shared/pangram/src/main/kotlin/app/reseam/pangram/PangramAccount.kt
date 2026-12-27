@@ -13,15 +13,11 @@ import app.reseam.bundle.postToMainThread
 import app.reseam.bundle.resumedActivity
 import app.reseam.bundle.showToast
 import app.reseam.pangram.settings.PangramStrings
-import java.io.IOException
 import java.util.concurrent.Executors
 
 /** Signing in to and out of Pangram, and what Pangram asks the user to agree to. */
 internal object PangramAccount {
     private const val CONSENT_URL = "https://www.pangram.com/chrome/consent"
-    private const val LOGIN_TIMEOUT_MS = 10 * 60_000L
-    private const val LOGIN_POLL_MS = 1_000L
-    private const val LOGIN_POLL_MAX_MS = 5_000L
 
     private val thread = Executors.newSingleThreadExecutor()
 
@@ -66,41 +62,17 @@ internal object PangramAccount {
             .show()
     }
 
-    /** Signs in through the browser, so Google and the other sign-in methods work, then waits for the session. */
-    private fun signIn(activity: Activity) {
+    private fun finishSignIn(activity: Activity, session: String) {
         thread.execute {
-            val token = runCatching { PangramApi.startLogin() }
-                .onFailure { Logger.warn(it) { "Starting the Pangram login failed" } }
-                .getOrElse { return@execute activity.showToast(PangramStrings.pangramUnavailable) }
-            postToMainThread { activity.openUrl(PangramApi.loginUrl(token)) }
-            val session = awaitLogin(token) ?: return@execute activity.showToast(PangramStrings.pangramSignInFailed)
+            val account = runCatching { PangramApi.account(session) }
+                .onFailure { Logger.warn(it) { "Loading the Pangram account failed" } }
+                .getOrElse { return@execute activity.showToast(PangramStrings.pangramSignInFailed) }
             Session.save(session)
+            Session.savePlan(account.planActive)
             CheckEvents.notifyChanged()
             activity.showToast(PangramStrings.pangramSignedIn)
-            val account = runCatching { loadAccount(session) }
-                .onFailure { Logger.warn(it) { "Loading the Pangram account failed" } }
-                .getOrNull()
-            if (account?.feedConsentAnswered == false) postToMainThread { askFeedConsent(session) }
+            if (!account.feedConsentAnswered) postToMainThread { askFeedConsent(session) }
         }
-    }
-
-    private fun awaitLogin(token: String): String? {
-        val deadline = System.currentTimeMillis() + LOGIN_TIMEOUT_MS
-        var wait = LOGIN_POLL_MS
-        while (System.currentTimeMillis() < deadline) {
-            Thread.sleep(wait)
-            wait = minOf(wait + LOGIN_POLL_MS / 4, LOGIN_POLL_MAX_MS)
-            // The session is handed out once; a background app may lose the answer to a cut connection.
-            if (resumedActivity() == null) continue
-            try {
-                PangramApi.consumeLogin(token)?.let { return it }
-            } catch (e: LoginExpiredException) {
-                return null
-            } catch (e: IOException) {
-                Logger.info(e) { "Pangram login not reachable yet" }
-            }
-        }
-        return null
     }
 
     /** Pangram asks once whether feed posts may be checked; its extension asks the same. */
@@ -128,6 +100,7 @@ internal object PangramAccount {
 
     private fun signOut() {
         Session.signOut()
+        SignInPage.forgetUser()
         CheckEvents.notifyChanged()
     }
 
@@ -136,7 +109,7 @@ internal object PangramAccount {
             .title(NAME)
             .message(PangramStrings.pangramSignedOutMessage)
             .dismissAction(PangramStrings.pangramClose)
-            .action(PangramStrings.pangramSignIn) { signIn(activity) }
+            .action(PangramStrings.pangramSignIn) { SignInPage(activity) { finishSignIn(activity, it) }.show() }
             .show()
     }
 

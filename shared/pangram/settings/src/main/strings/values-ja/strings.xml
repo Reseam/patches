@@ -3,7 +3,7 @@
     <string name="pangram_sign_in">ログイン</string>
     <string name="pangram_sign_out">ログアウト</string>
     <string name="pangram_close">閉じる</string>
-    <string name="pangram_signed_out_message">新しいポストをチェックするには、ブラウザでログインしてください。Pangram には有料プランか無料トライアルが必要です。</string>
+    <string name="pangram_signed_out_message">新しいポストをチェックするには、ログインしてください。Pangram には有料プランか無料トライアルが必要です。</string>
     <string name="pangram_signed_in">Pangram にログインしました</string>
     <string name="pangram_sign_in_failed">ログインが完了しませんでした</string>
     <string name="pangram_feed_consent_title">Pangram にポストのチェックを許可しますか？</string>

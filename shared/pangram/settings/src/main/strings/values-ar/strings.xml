@@ -3,7 +3,7 @@
     <string name="pangram_sign_in">تسجيل الدخول</string>
     <string name="pangram_sign_out">تسجيل الخروج</string>
     <string name="pangram_close">إغلاق</string>
-    <string name="pangram_signed_out_message">سجّل الدخول عبر المتصفح لفحص المنشورات الجديدة. يتطلب Pangram خطة مدفوعة أو فترة تجريبية مجانية.</string>
+    <string name="pangram_signed_out_message">سجّل الدخول لفحص المنشورات الجديدة. يتطلب Pangram خطة مدفوعة أو فترة تجريبية مجانية.</string>
     <string name="pangram_signed_in">تم تسجيل الدخول إلى Pangram</string>
     <string name="pangram_sign_in_failed">لم يكتمل تسجيل الدخول</string>
     <string name="pangram_feed_consent_title">هل تسمح لـ Pangram بفحص المنشورات؟</string>
