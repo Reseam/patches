@@ -27,7 +27,7 @@
     <string name="open_post_links">پوسٹ لنکس کھولیں</string>
     <string name="open_post_links_description">پوسٹ لنک کو “آپ کے لیے” ٹائم لائن کے اوپر کھولنے کے بجائے سیدھا پوسٹ پر کھولتا ہے۔</string>
     <string name="login_transfer">لاگ ان امپورٹ اور ایکسپورٹ کریں</string>
-    <string name="login_transfer_description">آپ کا لاگ ان کلپ بورڈ پر کاپی کرتا ہے اور کاپی شدہ لاگ ان پیسٹ کر کے سائن ان کرنے دیتا ہے۔</string>
+    <string name="login_transfer_description">آپ کا لاگ ان کلپ بورڈ پر کاپی کرتا ہے اور لاگ ان پیسٹ کر کے سائن ان کرنے یا اکاؤنٹ شامل کرنے دیتا ہے۔</string>
     <string name="download_button">ڈاؤن لوڈ بٹن</string>
     <string name="download_button_description">تصاویر، GIFs یا ویڈیوز والی پوسٹس میں ڈاؤن لوڈ بٹن شامل کرتا ہے۔</string>
     <string name="download_videos">ویڈیوز ڈاؤن لوڈ کریں</string>
@@ -36,6 +36,8 @@
     <string name="photo_picker_description">آپ کو X کی اپنی گیلری یا فون کے تصویر چننے کے ٹول سے تصاویر اور ویڈیوز چننے دیتا ہے۔</string>
     <string name="save_all_media">تمام میڈیا محفوظ کریں</string>
     <string name="save_all_media_description">جب آپ ایک میڈیا محفوظ کرتے ہیں تو پوسٹ کا تمام میڈیا محفوظ کرنے کی پیشکش کرتا ہے۔</string>
+    <string name="continue_thread_media">تھریڈز میں تصاویر جاری رکھیں</string>
+    <string name="continue_thread_media_description">پوسٹ کی آخری تصویر سے آگے سوائپ کرنے پر تھریڈ کی اگلی پوسٹ کی تصاویر کھولتا ہے۔</string>
     <string name="save_media">میڈیا محفوظ کریں</string>
     <string name="save_media_description">تصاویر، ویڈیوز اور GIFs کو ان کی پوسٹ کے نام سے آپ کے منتخب کردہ فولڈر میں محفوظ کرتا ہے۔</string>
     <string name="show_sensitive_media">حساس میڈیا دکھائیں</string>
@@ -130,4 +132,22 @@
     <string name="show_withheld_posts_description">آپ کے ملک میں روکی گئی پوسٹس اور پروفائلز دکھاتا ہے۔</string>
     <string name="translate_posts">پوسٹس کا ترجمہ کریں</string>
     <string name="translate_posts_description">آپ کو منتخب کرنے دیتا ہے کہ پوسٹس کا ترجمہ کون کرے، یا ترجمے بند کرنے دیتا ہے۔ آپ کی منتخب کردہ سروس کو متن ملتا ہے۔</string>
+    <string name="all_media_tab">پروفائلز پر میڈیا کا “سبھی” منظر</string>
+    <string name="all_media_tab_description">پروفائلز کے “میڈیا” ٹیب میں “سبھی” شامل کرتا ہے: تصاویر اور ویڈیوز ایک ساتھ۔</string>
+    <string name="hide_media_items">“میڈیا” ٹیب میں جوابات اور GIFs چھپائیں</string>
+    <string name="hide_media_items_description">پروفائل کے “میڈیا” ٹیب میں جوابات یا صرف GIFs والی پوسٹس چھپاتا ہے۔</string>
+    <string name="play_profile_videos">پروفائل کی ویڈیوز ترتیب سے چلائیں</string>
+    <string name="play_profile_videos_description">پروفائل کی ویڈیوز آپ کے کھولے ہوئے ٹیب کی ترتیب میں چلاتا ہے، دیکھی ہوئی ویڈیوز بھی۔</string>
+    <string name="media_filter_buttons">پروفائلز پر میڈیا فلٹر کے بٹن دکھائیں</string>
+    <string name="media_filter_buttons_description">پروفائل کے تین نقطوں والے مینو میں ایسے بٹن شامل کرتا ہے جو “میڈیا” ٹیب میں جوابات اور GIFs چھپاتے یا دکھاتے ہیں۔</string>
+    <string name="hide_profile_top_bar">پروفائل اسکرول کرتے وقت اوپر والی بار چھپائیں</string>
+    <string name="hide_profile_top_bar_description">نیچے اسکرول کرنے پر پروفائل کے اوپر والی بار چھپاتا ہے، اور اوپر اسکرول کرنے پر دوبارہ دکھاتا ہے۔</string>
+    <string name="full_size_videos">پروفائل کی ویڈیوز پورے سائز میں دکھائیں</string>
+    <string name="full_size_videos_description">پروفائل کے “میڈیا” ٹیب کی ویڈیوز چھوٹے تھمب نیلز کے بجائے پوری پوسٹس کے طور پر دکھاتا ہے۔</string>
+    <string name="keep_video_overlay_hidden">ویڈیو کے کنٹرولز چھپے رکھیں</string>
+    <string name="keep_video_overlay_hidden_description">دوسری ویڈیو پر سوائپ کرنے پر فل اسکرین پلیئر کے کنٹرولز چھپے رکھتا ہے۔</string>
+    <string name="center_full_screen_videos">فل اسکرین ویڈیوز درمیان میں رکھیں</string>
+    <string name="center_full_screen_videos_description">فل اسکرین پلیئر میں ویڈیوز کو پوری اسکرین کے درمیان رکھتا ہے، کنٹرولز کے لیے سیاہ پٹی چھوڑے بغیر۔</string>
+    <string name="hide_system_bars">ویڈیوز پر سسٹم بارز چھپائیں</string>
+    <string name="hide_system_bars_description">فل اسکرین پلیئر کے کنٹرولز کے ساتھ اسٹیٹس اور نیویگیشن بارز بھی چھپاتا ہے۔</string>
 </resources>

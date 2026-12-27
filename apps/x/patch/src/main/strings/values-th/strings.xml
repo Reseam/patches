@@ -27,7 +27,7 @@
     <string name="open_post_links">เปิดลิงก์โพสต์</string>
     <string name="open_post_links_description">เปิดลิงก์โพสต์ที่ตัวโพสต์โดยตรง แทนการเปิดเหนือไทม์ไลน์สำหรับคุณ</string>
     <string name="login_transfer">นำเข้าและส่งออกการเข้าสู่ระบบ</string>
-    <string name="login_transfer_description">คัดลอกข้อมูลเข้าสู่ระบบไปยังคลิปบอร์ด และให้เข้าสู่ระบบด้วยการวางข้อมูลนั้นได้</string>
+    <string name="login_transfer_description">คัดลอกข้อมูลเข้าสู่ระบบไปยังคลิปบอร์ด และให้เข้าสู่ระบบหรือเพิ่มบัญชีด้วยการวางข้อมูลนั้นได้</string>
     <string name="download_button">ปุ่มดาวน์โหลด</string>
     <string name="download_button_description">เพิ่มปุ่มดาวน์โหลดในโพสต์ที่มีรูปภาพ GIF หรือวิดีโอ</string>
     <string name="download_videos">ดาวน์โหลดวิดีโอ</string>
@@ -36,6 +36,8 @@
     <string name="photo_picker_description">ให้คุณเลือกรูปภาพและวิดีโอในแกลเลอรีของ X หรือเครื่องมือเลือกรูปภาพของโทรศัพท์</string>
     <string name="save_all_media">บันทึกสื่อทั้งหมด</string>
     <string name="save_all_media_description">เสนอให้บันทึกสื่อทั้งหมดของโพสต์เมื่อคุณบันทึกรายการหนึ่ง</string>
+    <string name="continue_thread_media">ดูรูปภาพต่อเนื่องในเธรด</string>
+    <string name="continue_thread_media_description">เปิดรูปภาพของโพสต์ถัดไปในเธรดเมื่อคุณปัดเลยรูปสุดท้ายของโพสต์</string>
     <string name="save_media">บันทึกสื่อ</string>
     <string name="save_media_description">บันทึกรูปภาพ วิดีโอ และ GIF ลงในโฟลเดอร์ที่คุณเลือก โดยตั้งชื่อตามโพสต์</string>
     <string name="show_sensitive_media">แสดงสื่อที่ละเอียดอ่อน</string>
@@ -130,4 +132,22 @@
     <string name="show_withheld_posts_description">แสดงโพสต์และโปรไฟล์ที่ถูกระงับในประเทศของคุณ</string>
     <string name="translate_posts">แปลโพสต์</string>
     <string name="translate_posts_description">ให้คุณเลือกผู้แปลโพสต์ หรือปิดการแปล บริการที่คุณเลือกจะได้รับข้อความ</string>
+    <string name="all_media_tab">มุมมองทั้งหมดของสื่อบนโปรไฟล์</string>
+    <string name="all_media_tab_description">เพิ่มทั้งหมดลงในแท็บสื่อของโปรไฟล์ รวมรูปภาพและวิดีโอไว้ด้วยกัน</string>
+    <string name="hide_media_items">ซ่อนการตอบกลับและ GIF ในแท็บสื่อ</string>
+    <string name="hide_media_items_description">ซ่อนการตอบกลับหรือโพสต์ที่มีแต่ GIF ในแท็บสื่อของโปรไฟล์</string>
+    <string name="play_profile_videos">เล่นวิดีโอของโปรไฟล์ตามลำดับ</string>
+    <string name="play_profile_videos_description">เล่นวิดีโอของโปรไฟล์ตามลำดับในแท็บที่คุณเปิด รวมถึงวิดีโอที่ดูแล้ว</string>
+    <string name="media_filter_buttons">แสดงปุ่มกรองสื่อในโปรไฟล์</string>
+    <string name="media_filter_buttons_description">เพิ่มปุ่มซ่อนหรือแสดงการตอบกลับและ GIF ในแท็บสื่อลงในเมนูจุดสามจุดของโปรไฟล์</string>
+    <string name="hide_profile_top_bar">ซ่อนแถบด้านบนเมื่อเลื่อนโปรไฟล์</string>
+    <string name="hide_profile_top_bar_description">ซ่อนแถบด้านบนของโปรไฟล์เมื่อคุณเลื่อนลง และแสดงอีกครั้งเมื่อเลื่อนขึ้น</string>
+    <string name="full_size_videos">แสดงวิดีโอในโปรไฟล์แบบเต็มขนาด</string>
+    <string name="full_size_videos_description">แสดงวิดีโอในแท็บสื่อของโปรไฟล์เป็นโพสต์เต็ม ไม่ใช่ภาพขนาดย่อ</string>
+    <string name="keep_video_overlay_hidden">ซ่อนตัวควบคุมวิดีโอไว้ตลอด</string>
+    <string name="keep_video_overlay_hidden_description">ซ่อนตัวควบคุมของโปรแกรมเล่นแบบเต็มหน้าจอไว้เมื่อปัดไปวิดีโออื่น</string>
+    <string name="center_full_screen_videos">จัดวิดีโอเต็มหน้าจอไว้ตรงกลาง</string>
+    <string name="center_full_screen_videos_description">จัดวิดีโอไว้ตรงกลางของทั้งหน้าจอในโปรแกรมเล่นแบบเต็มหน้าจอ โดยไม่เว้นแถบดำไว้ให้ตัวควบคุม</string>
+    <string name="hide_system_bars">ซ่อนแถบระบบบนวิดีโอ</string>
+    <string name="hide_system_bars_description">ซ่อนแถบสถานะและแถบนำทางพร้อมกับตัวควบคุมของโปรแกรมเล่นแบบเต็มหน้าจอ</string>
 </resources>

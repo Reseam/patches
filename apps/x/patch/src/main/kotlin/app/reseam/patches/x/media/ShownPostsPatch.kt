@@ -15,6 +15,7 @@ import app.reseam.patch.points
 import app.reseam.patches.x.core.FUNCTION1
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.availablePost
+import app.reseam.patches.x.core.mediaVideo
 import app.reseam.patches.x.core.postHeader
 import app.reseam.patches.x.core.postOptionsState
 import app.reseam.patches.x.core.xPosts
@@ -39,7 +40,7 @@ val shownPosts = patch {
             returnValue(bool(false))
         }
         XMedia.bestVariant.implement {
-            for (animated in listOf(gif, video)) {
+            for (animated in listOf(gif, mediaVideo)) {
                 whenInstanceOf(param(0), animated.descriptor) {
                     returnValue(call(bestVariantOf, param(0).cast(animated.descriptor).fieldOfType(immutableList)))
                 }
@@ -54,7 +55,6 @@ val shownPosts = patch {
 private val immutableList get() = bestVariantOf.parameterTypes.single()
 
 private val gif = klass("mediaGif") { strings("MediaContentGif(mediaId=") }
-private val video = klass("mediaVideo") { strings("MediaContentVideo(mediaId=") }
 private val variant = klass("mediaVariant") { strings("MediaVariant(url=") }
 
 private val isStreamVariant = method("isStreamVariant") {

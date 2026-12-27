@@ -4,8 +4,6 @@
 package app.reseam.patches.x.timeline
 
 import app.reseam.patch.Type
-import app.reseam.patch.dex.fieldRef
-import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.point
@@ -14,6 +12,8 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
+import app.reseam.patches.x.core.canonicalPost
+import app.reseam.patches.x.core.labelledField
 import app.reseam.patches.x.core.xSettings
 import app.reseam.x.settings.TimelineSettings
 import app.reseam.x.settings.XStrings
@@ -30,14 +30,7 @@ val hideDislike = patch(XPatchStrings.hideDislike) {
     }
 }
 
-private const val IS_DOWNVOTED = ", isDownvoted="
-
-private val post = klass("post") { strings("CanonicalPost(id=", IS_DOWNVOTED) }
-
-private val isDownvoted = post.method("toString")
-    .point { string(IS_DOWNVOTED) }
-    .next { where { fieldRef != null } }
-    .field("isDownvoted")
+private val isDownvoted = canonicalPost.labelledField("isDownvoted")
 
 private val actionBarEntries = method("actionBarEntries") {
     returns(actionBarState.descriptor)

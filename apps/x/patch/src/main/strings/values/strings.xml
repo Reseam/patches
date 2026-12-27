@@ -27,7 +27,7 @@
     <string name="open_post_links">Open post links</string>
     <string name="open_post_links_description">Opens a post link on the post instead of over the For You timeline.</string>
     <string name="login_transfer">Import and export login</string>
-    <string name="login_transfer_description">Copies your login to the clipboard and lets you sign in by pasting one.</string>
+    <string name="login_transfer_description">Copies your login to the clipboard and lets you sign in or add an account by pasting one.</string>
     <string name="download_button">Download button</string>
     <string name="download_button_description">Adds a download button to posts with photos, GIFs or videos.</string>
     <string name="download_videos">Download videos</string>
@@ -36,6 +36,8 @@
     <string name="photo_picker_description">Lets you pick photos and videos in X\'s own gallery or the phone\'s photo picker.</string>
     <string name="save_all_media">Save all media</string>
     <string name="save_all_media_description">Offers to save all the media of a post when you save one.</string>
+    <string name="continue_thread_media">Continue photos through threads</string>
+    <string name="continue_thread_media_description">Opens the photos of the next post in a thread when you swipe past the last photo of a post.</string>
     <string name="save_media">Save media</string>
     <string name="save_media_description">Saves photos, videos and GIFs to a folder you choose, named after their post.</string>
     <string name="show_sensitive_media">Show sensitive media</string>
@@ -130,4 +132,22 @@
     <string name="show_withheld_posts_description">Shows posts and profiles withheld in your country.</string>
     <string name="translate_posts">Translate posts</string>
     <string name="translate_posts_description">Lets you choose who translates posts, or turn translations off. The service you pick receives the text.</string>
+    <string name="all_media_tab">All media view on profiles</string>
+    <string name="all_media_tab_description">Adds All to the Media tab of profiles: photos and videos together.</string>
+    <string name="hide_media_items">Hide replies and GIFs in the Media tab</string>
+    <string name="hide_media_items_description">Hides replies or posts with only GIFs in a profile\'s Media tab.</string>
+    <string name="play_profile_videos">Play profile videos in order</string>
+    <string name="play_profile_videos_description">Plays the videos of a profile in the order of the tab you opened, including ones you have seen.</string>
+    <string name="media_filter_buttons">Show media filter buttons on profiles</string>
+    <string name="media_filter_buttons_description">Adds buttons that hide or show replies and GIFs in the Media tab to a profile\'s three-dot menu.</string>
+    <string name="hide_profile_top_bar">Hide top bar when scrolling profiles</string>
+    <string name="hide_profile_top_bar_description">Hides the bar at the top of a profile when you scroll down, and shows it again when you scroll up.</string>
+    <string name="full_size_videos">Show full-size profile videos</string>
+    <string name="full_size_videos_description">Shows the videos in a profile\'s Media tab as whole posts, not as small thumbnails.</string>
+    <string name="keep_video_overlay_hidden">Keep video overlay hidden</string>
+    <string name="keep_video_overlay_hidden_description">Keeps the full-screen player\'s overlay hidden when you swipe to another video.</string>
+    <string name="center_full_screen_videos">Center full-screen videos</string>
+    <string name="center_full_screen_videos_description">Centers videos on the whole screen in the full-screen player, with no black bar kept free for the controls.</string>
+    <string name="hide_system_bars">Hide system bars over videos</string>
+    <string name="hide_system_bars_description">Hides the status and navigation bars together with the full-screen player\'s overlay.</string>
 </resources>

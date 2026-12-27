@@ -27,7 +27,7 @@
     <string name="open_post_links">Apri i link ai post</string>
     <string name="open_post_links_description">Apre il link di un post sul post stesso invece che sopra la cronologia Per te.</string>
     <string name="login_transfer">Importa ed esporta l’accesso</string>
-    <string name="login_transfer_description">Copia il tuo accesso negli appunti e ti permette di accedere incollandone uno.</string>
+    <string name="login_transfer_description">Copia il tuo accesso negli appunti e ti permette di accedere o aggiungere un account incollandone uno.</string>
     <string name="download_button">Pulsante di download</string>
     <string name="download_button_description">Aggiunge un pulsante di download ai post con foto, GIF o video.</string>
     <string name="download_videos">Scarica i video</string>
@@ -36,6 +36,8 @@
     <string name="photo_picker_description">Ti permette di scegliere foto e video nella galleria di X o nel selettore foto del telefono.</string>
     <string name="save_all_media">Salva tutti i contenuti</string>
     <string name="save_all_media_description">Propone di salvare tutti i contenuti di un post quando ne salvi uno.</string>
+    <string name="continue_thread_media">Continua le foto nei thread</string>
+    <string name="continue_thread_media_description">Apre le foto del post successivo di un thread quando scorri oltre l’ultima foto di un post.</string>
     <string name="save_media">Salva i contenuti</string>
     <string name="save_media_description">Salva foto, video e GIF in una cartella a tua scelta, con il nome del loro post.</string>
     <string name="show_sensitive_media">Mostra i contenuti sensibili</string>
@@ -130,4 +132,22 @@
     <string name="show_withheld_posts_description">Mostra i post e i profili oscurati nel tuo paese.</string>
     <string name="translate_posts">Traduci i post</string>
     <string name="translate_posts_description">Ti permette di scegliere chi traduce i post, o di disattivare le traduzioni. Il servizio che scegli riceve il testo.</string>
+    <string name="all_media_tab">Vista Tutto dei contenuti nei profili</string>
+    <string name="all_media_tab_description">Aggiunge Tutto alla scheda Contenuti dei profili: foto e video insieme.</string>
+    <string name="hide_media_items">Nascondi risposte e GIF nella scheda Contenuti</string>
+    <string name="hide_media_items_description">Nasconde le risposte o i post con solo GIF nella scheda Contenuti di un profilo.</string>
+    <string name="play_profile_videos">Riproduci i video del profilo in ordine</string>
+    <string name="play_profile_videos_description">Riproduce i video di un profilo nell’ordine della scheda aperta, compresi quelli già visti.</string>
+    <string name="media_filter_buttons">Mostra i pulsanti per filtrare i contenuti sui profili</string>
+    <string name="media_filter_buttons_description">Aggiunge al menu con tre puntini di un profilo pulsanti che nascondono o mostrano le risposte e le GIF nella scheda Contenuti.</string>
+    <string name="hide_profile_top_bar">Nascondi la barra superiore quando scorri i profili</string>
+    <string name="hide_profile_top_bar_description">Nasconde la barra in cima a un profilo quando scorri verso il basso e la mostra di nuovo quando scorri verso l’alto.</string>
+    <string name="full_size_videos">Mostra i video del profilo a grandezza intera</string>
+    <string name="full_size_videos_description">Mostra i video nella scheda Contenuti di un profilo come post interi, non come piccole miniature.</string>
+    <string name="keep_video_overlay_hidden">Mantieni nascosti i controlli del video</string>
+    <string name="keep_video_overlay_hidden_description">Mantiene nascosti i controlli del player a schermo intero quando scorri a un altro video.</string>
+    <string name="center_full_screen_videos">Centra i video a schermo intero</string>
+    <string name="center_full_screen_videos_description">Centra i video su tutto lo schermo nel player a schermo intero, senza una barra nera riservata ai controlli.</string>
+    <string name="hide_system_bars">Nascondi le barre di sistema sui video</string>
+    <string name="hide_system_bars_description">Nasconde le barre di stato e di navigazione insieme ai controlli del player a schermo intero.</string>
 </resources>

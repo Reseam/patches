@@ -6,9 +6,13 @@ package app.reseam.patches.x.timeline
 import app.reseam.patch.CodeScope
 import app.reseam.patch.Type
 import app.reseam.patch.ValueRef
+import app.reseam.patch.dex.parameterTypes
+import app.reseam.patch.dex.returnType
 import app.reseam.patch.klass
 import app.reseam.patch.method
+import app.reseam.patch.methodTarget
 import app.reseam.patch.point
+import app.reseam.patches.x.core.labelledField
 
 internal val timeline = klass("timeline") { strings("paginationSessionId", "paginationStarted") }
 
@@ -20,7 +24,9 @@ internal val loadedTimelineType = loadedTimeline.method("toString")
     .next { field { owner(loadedTimeline.descriptor) } }
     .field()
 
-private val timelineRefreshEvent = klass("timelineRefreshEvent") { strings("RefreshTimeline") }
+internal val timelineItems = loadedTimeline.labelledField("timelineItems")
+
+internal val timelineRefreshEvent = klass("timelineRefreshEvent") { strings("RefreshTimeline") }
 
 /** Takes everything the UI tells a timeline. */
 internal val timelineEvents = method("timelineEvents") {
@@ -34,5 +40,17 @@ internal val timelineState = timelineEvents
     .field()
 
 /** What the timeline shows now, inside a hook of [timeline]'s own method. */
-internal fun CodeScope.currentState(): ValueRef =
-    thisObject.field(timelineState).callInterface(timelineState.type, "getValue", "()${Type.Object}")
+internal fun CodeScope.currentState(): ValueRef = thisObject.timelineState()
+
+internal fun ValueRef.timelineState(): ValueRef =
+    field(timelineState).callInterface(timelineState.type, "getValue", "()${Type.Object}")
+
+internal val timelineInit = timeline.method("<init>")
+
+/** Tells which timeline it is, even while it is empty. The source of its posts has it. */
+internal val timelineKind = methodTarget("timelineKind") {
+    timeline.classDef.instanceFields
+        .mapNotNull { bytecode.findClass(it.fieldType) }
+        .flatMap { it.virtualMethods }
+        .single { it.returnType == timelineType.descriptor && it.parameterTypes.isEmpty() }
+}

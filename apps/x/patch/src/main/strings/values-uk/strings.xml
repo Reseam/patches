@@ -27,7 +27,7 @@
     <string name="open_post_links">Відкривати посилання на дописи</string>
     <string name="open_post_links_description">Відкриває посилання на допис просто в дописі, а не поверх стрічки «Для вас».</string>
     <string name="login_transfer">Імпорт і експорт входу</string>
-    <string name="login_transfer_description">Копіює ваші дані входу в буфер обміну й дає змогу увійти, вставивши їх.</string>
+    <string name="login_transfer_description">Копіює ваші дані входу в буфер обміну й дає змогу увійти або додати обліковий запис, вставивши їх.</string>
     <string name="download_button">Кнопка завантаження</string>
     <string name="download_button_description">Додає кнопку завантаження до дописів із фото, GIF або відео.</string>
     <string name="download_videos">Завантажувати відео</string>
@@ -36,6 +36,8 @@
     <string name="photo_picker_description">Дає змогу вибирати фото й відео в галереї X або в системному вікні вибору фото.</string>
     <string name="save_all_media">Зберігати всі медіа</string>
     <string name="save_all_media_description">Пропонує зберегти всі медіа допису, коли ви зберігаєте одне.</string>
+    <string name="continue_thread_media">Продовжувати перегляд фото в ланцюжках</string>
+    <string name="continue_thread_media_description">Відкриває фото наступного допису в ланцюжку, коли ви гортаєте далі за останнє фото допису.</string>
     <string name="save_media">Зберігати медіа</string>
     <string name="save_media_description">Зберігає фото, відео й GIF у вибрану вами папку з назвами за їхнім дописом.</string>
     <string name="show_sensitive_media">Показувати делікатні медіа</string>
@@ -130,4 +132,22 @@
     <string name="show_withheld_posts_description">Показує дописи й профілі, приховані у вашій країні.</string>
     <string name="translate_posts">Перекладати дописи</string>
     <string name="translate_posts_description">Дає змогу вибрати, хто перекладає дописи, або вимкнути переклади. Вибраний сервіс отримує текст.</string>
+    <string name="all_media_tab">Розділ «Усі» для медіа у профілях</string>
+    <string name="all_media_tab_description">Додає «Усі» на вкладку «Медіа» у профілях: фото й відео разом.</string>
+    <string name="hide_media_items">Приховати відповіді та GIF на вкладці «Медіа»</string>
+    <string name="hide_media_items_description">Приховує відповіді або дописи лише з GIF на вкладці «Медіа» у профілі.</string>
+    <string name="play_profile_videos">Відтворювати відео профілю по черзі</string>
+    <string name="play_profile_videos_description">Відтворює відео профілю в порядку відкритої вкладки, зокрема вже переглянуті.</string>
+    <string name="media_filter_buttons">Показувати кнопки фільтра медіа в профілях</string>
+    <string name="media_filter_buttons_description">Додає в меню з трьома крапками в профілі кнопки, що приховують або показують відповіді та GIF на вкладці «Медіа».</string>
+    <string name="hide_profile_top_bar">Приховувати верхню панель під час прокручування профілів</string>
+    <string name="hide_profile_top_bar_description">Приховує панель угорі профілю під час прокручування вниз і знову показує її під час прокручування вгору.</string>
+    <string name="full_size_videos">Показувати відео профілю в повному розмірі</string>
+    <string name="full_size_videos_description">Показує відео на вкладці «Медіа» у профілі цілими дописами, а не маленькими мініатюрами.</string>
+    <string name="keep_video_overlay_hidden">Залишати керування відео прихованим</string>
+    <string name="keep_video_overlay_hidden_description">Елементи керування повноекранного програвача лишаються прихованими, коли ви гортаєте до іншого відео.</string>
+    <string name="center_full_screen_videos">Центрувати повноекранні відео</string>
+    <string name="center_full_screen_videos_description">Центрує відео на всьому екрані в повноекранному програвачі, без чорної смуги для елементів керування.</string>
+    <string name="hide_system_bars">Приховати системні панелі над відео</string>
+    <string name="hide_system_bars_description">Приховує рядок стану й панель навігації разом з елементами керування повноекранного програвача.</string>
 </resources>

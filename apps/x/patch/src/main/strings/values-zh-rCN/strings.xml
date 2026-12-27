@@ -27,7 +27,7 @@
     <string name="open_post_links">打开帖子链接</string>
     <string name="open_post_links_description">直接在帖子中打开帖子链接，而不是在“为你推荐”时间线上方打开。</string>
     <string name="login_transfer">导入和导出登录信息</string>
-    <string name="login_transfer_description">将你的登录信息复制到剪贴板，也可以粘贴登录信息来登录。</string>
+    <string name="login_transfer_description">将你的登录信息复制到剪贴板，也可以粘贴登录信息来登录或添加账号。</string>
     <string name="download_button">下载按钮</string>
     <string name="download_button_description">为含有照片、GIF 或视频的帖子添加下载按钮。</string>
     <string name="download_videos">下载视频</string>
@@ -36,6 +36,8 @@
     <string name="photo_picker_description">让你在 X 自带的图库或手机的照片选择器中选取照片和视频。</string>
     <string name="save_all_media">保存所有媒体</string>
     <string name="save_all_media_description">保存帖子中的一项媒体时，提供保存全部媒体的选项。</string>
+    <string name="continue_thread_media">在帖子串中连续浏览照片</string>
+    <string name="continue_thread_media_description">滑过帖子的最后一张照片后，打开帖子串中下一条帖子的照片。</string>
     <string name="save_media">保存媒体</string>
     <string name="save_media_description">将照片、视频和 GIF 以所属帖子命名，保存到你选择的文件夹。</string>
     <string name="show_sensitive_media">显示敏感媒体</string>
@@ -130,4 +132,22 @@
     <string name="show_withheld_posts_description">显示在你所在国家/地区被限制的帖子和个人资料。</string>
     <string name="translate_posts">翻译帖子</string>
     <string name="translate_posts_description">让你选择由谁翻译帖子，或关闭翻译。你选择的服务会收到文本。</string>
+    <string name="all_media_tab">个人资料媒体的“全部”视图</string>
+    <string name="all_media_tab_description">在个人资料的“媒体”标签页中添加“全部”：照片和视频一起显示。</string>
+    <string name="hide_media_items">隐藏“媒体”标签页中的回复和 GIF</string>
+    <string name="hide_media_items_description">在个人资料的“媒体”标签页中隐藏回复或仅含 GIF 的帖子。</string>
+    <string name="play_profile_videos">按顺序播放个人资料视频</string>
+    <string name="play_profile_videos_description">按你打开的标签页中的顺序播放个人资料的视频，包括已看过的视频。</string>
+    <string name="media_filter_buttons">在个人资料上显示媒体筛选按钮</string>
+    <string name="media_filter_buttons_description">在个人资料的三点菜单中添加按钮，用于隐藏或显示“媒体”标签页中的回复和 GIF。</string>
+    <string name="hide_profile_top_bar">滚动个人资料时隐藏顶部栏</string>
+    <string name="hide_profile_top_bar_description">向下滚动时隐藏个人资料顶部的栏，向上滚动时重新显示。</string>
+    <string name="full_size_videos">以完整尺寸显示个人资料视频</string>
+    <string name="full_size_videos_description">将个人资料“媒体”标签页中的视频显示为完整帖子，而不是小缩略图。</string>
+    <string name="keep_video_overlay_hidden">保持视频控件隐藏</string>
+    <string name="keep_video_overlay_hidden_description">滑动到其他视频时，全屏播放器的控件保持隐藏。</string>
+    <string name="center_full_screen_videos">居中显示全屏视频</string>
+    <string name="center_full_screen_videos_description">在全屏播放器中让视频在整个屏幕上居中，不为控件留出黑条。</string>
+    <string name="hide_system_bars">隐藏视频上的系统栏</string>
+    <string name="hide_system_bars_description">将状态栏和导航栏随全屏播放器的控件一起隐藏。</string>
 </resources>

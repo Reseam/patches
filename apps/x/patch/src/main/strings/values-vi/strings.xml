@@ -27,7 +27,7 @@
     <string name="open_post_links">Mở đường liên kết bài đăng</string>
     <string name="open_post_links_description">Mở đường liên kết bài đăng ngay trên bài đăng thay vì phía trên dòng thời gian Dành cho bạn.</string>
     <string name="login_transfer">Nhập và xuất thông tin đăng nhập</string>
-    <string name="login_transfer_description">Sao chép thông tin đăng nhập của bạn vào bộ nhớ đệm và cho phép đăng nhập bằng cách dán thông tin đó.</string>
+    <string name="login_transfer_description">Sao chép thông tin đăng nhập của bạn vào bộ nhớ đệm và cho phép đăng nhập hoặc thêm tài khoản bằng cách dán thông tin đó.</string>
     <string name="download_button">Nút tải xuống</string>
     <string name="download_button_description">Thêm nút tải xuống vào bài đăng có ảnh, GIF hoặc video.</string>
     <string name="download_videos">Tải xuống video</string>
@@ -36,6 +36,8 @@
     <string name="photo_picker_description">Cho phép chọn ảnh và video trong thư viện của X hoặc trình chọn ảnh của điện thoại.</string>
     <string name="save_all_media">Lưu tất cả nội dung</string>
     <string name="save_all_media_description">Đề nghị lưu toàn bộ nội dung của bài đăng khi bạn lưu một mục.</string>
+    <string name="continue_thread_media">Xem tiếp ảnh trong chuỗi bài đăng</string>
+    <string name="continue_thread_media_description">Mở ảnh của bài đăng tiếp theo trong chuỗi khi bạn vuốt qua ảnh cuối cùng của một bài đăng.</string>
     <string name="save_media">Lưu nội dung</string>
     <string name="save_media_description">Lưu ảnh, video và GIF vào thư mục bạn chọn, đặt tên theo bài đăng.</string>
     <string name="show_sensitive_media">Hiện nội dung nhạy cảm</string>
@@ -130,4 +132,22 @@
     <string name="show_withheld_posts_description">Hiện bài đăng và hồ sơ bị giữ lại ở quốc gia của bạn.</string>
     <string name="translate_posts">Dịch bài đăng</string>
     <string name="translate_posts_description">Cho phép chọn ai dịch bài đăng, hoặc tắt bản dịch. Dịch vụ bạn chọn sẽ nhận văn bản.</string>
+    <string name="all_media_tab">Chế độ xem Tất cả cho nội dung trên hồ sơ</string>
+    <string name="all_media_tab_description">Thêm Tất cả vào tab Nội dung trên hồ sơ: ảnh và video cùng một chỗ.</string>
+    <string name="hide_media_items">Ẩn trả lời và GIF trong tab Nội dung</string>
+    <string name="hide_media_items_description">Ẩn câu trả lời hoặc bài đăng chỉ có GIF trong tab Nội dung của hồ sơ.</string>
+    <string name="play_profile_videos">Phát video trên hồ sơ theo thứ tự</string>
+    <string name="play_profile_videos_description">Phát video của hồ sơ theo thứ tự trong tab bạn đã mở, kể cả video đã xem.</string>
+    <string name="media_filter_buttons">Hiện nút lọc nội dung trên hồ sơ</string>
+    <string name="media_filter_buttons_description">Thêm vào menu ba chấm của hồ sơ các nút ẩn hoặc hiện câu trả lời và GIF trong tab Nội dung.</string>
+    <string name="hide_profile_top_bar">Ẩn thanh trên cùng khi cuộn hồ sơ</string>
+    <string name="hide_profile_top_bar_description">Ẩn thanh trên cùng của hồ sơ khi bạn cuộn xuống và hiện lại khi bạn cuộn lên.</string>
+    <string name="full_size_videos">Hiện video trên hồ sơ ở kích thước đầy đủ</string>
+    <string name="full_size_videos_description">Hiện video trong tab Nội dung của hồ sơ dưới dạng bài đăng đầy đủ, không phải hình thu nhỏ.</string>
+    <string name="keep_video_overlay_hidden">Giữ ẩn các nút điều khiển video</string>
+    <string name="keep_video_overlay_hidden_description">Giữ ẩn các nút điều khiển của trình phát toàn màn hình khi bạn vuốt sang video khác.</string>
+    <string name="center_full_screen_videos">Căn giữa video toàn màn hình</string>
+    <string name="center_full_screen_videos_description">Căn giữa video trên cả màn hình trong trình phát toàn màn hình, không chừa dải đen cho các nút điều khiển.</string>
+    <string name="hide_system_bars">Ẩn thanh hệ thống trên video</string>
+    <string name="hide_system_bars_description">Ẩn thanh trạng thái và thanh điều hướng cùng các nút điều khiển của trình phát toàn màn hình.</string>
 </resources>

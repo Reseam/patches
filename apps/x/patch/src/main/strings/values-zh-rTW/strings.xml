@@ -27,7 +27,7 @@
     <string name="open_post_links">開啟貼文連結</string>
     <string name="open_post_links_description">直接在貼文中開啟貼文連結，而不是在「為你推薦」時間軸上方開啟。</string>
     <string name="login_transfer">匯入和匯出登入資訊</string>
-    <string name="login_transfer_description">將你的登入資訊複製到剪貼簿，也可以貼上登入資訊來登入。</string>
+    <string name="login_transfer_description">將你的登入資訊複製到剪貼簿，也可以貼上登入資訊來登入或新增帳號。</string>
     <string name="download_button">下載按鈕</string>
     <string name="download_button_description">為含有相片、GIF 或影片的貼文新增下載按鈕。</string>
     <string name="download_videos">下載影片</string>
@@ -36,6 +36,8 @@
     <string name="photo_picker_description">讓你在 X 內建的圖庫或手機的相片選擇器中選取相片和影片。</string>
     <string name="save_all_media">儲存所有媒體</string>
     <string name="save_all_media_description">儲存貼文中的一項媒體時，提供儲存全部媒體的選項。</string>
+    <string name="continue_thread_media">在討論串中連續瀏覽照片</string>
+    <string name="continue_thread_media_description">滑過貼文的最後一張照片後，開啟討論串中下一則貼文的照片。</string>
     <string name="save_media">儲存媒體</string>
     <string name="save_media_description">將相片、影片和 GIF 以所屬貼文命名，儲存到你選擇的資料夾。</string>
     <string name="show_sensitive_media">顯示敏感媒體</string>
@@ -130,4 +132,22 @@
     <string name="show_withheld_posts_description">顯示在你所在國家/地區受限制的貼文和個人檔案。</string>
     <string name="translate_posts">翻譯貼文</string>
     <string name="translate_posts_description">讓你選擇由誰翻譯貼文，或關閉翻譯。你選擇的服務會收到文字。</string>
+    <string name="all_media_tab">個人檔案媒體的「全部」檢視</string>
+    <string name="all_media_tab_description">在個人檔案的「媒體」分頁中新增「全部」：相片和影片一起顯示。</string>
+    <string name="hide_media_items">隱藏「媒體」分頁中的回覆和 GIF</string>
+    <string name="hide_media_items_description">在個人檔案的「媒體」分頁中隱藏回覆或只有 GIF 的貼文。</string>
+    <string name="play_profile_videos">依序播放個人檔案影片</string>
+    <string name="play_profile_videos_description">依你開啟的分頁中的順序播放個人檔案的影片，包括已看過的影片。</string>
+    <string name="media_filter_buttons">在個人檔案上顯示媒體篩選按鈕</string>
+    <string name="media_filter_buttons_description">在個人檔案的三點選單中加入按鈕，用來隱藏或顯示「媒體」分頁中的回覆和 GIF。</string>
+    <string name="hide_profile_top_bar">捲動個人檔案時隱藏頂端列</string>
+    <string name="hide_profile_top_bar_description">向下捲動時隱藏個人檔案頂端的列，向上捲動時重新顯示。</string>
+    <string name="full_size_videos">以完整大小顯示個人檔案影片</string>
+    <string name="full_size_videos_description">將個人檔案「媒體」分頁中的影片顯示為完整貼文，而不是小縮圖。</string>
+    <string name="keep_video_overlay_hidden">讓影片控制項保持隱藏</string>
+    <string name="keep_video_overlay_hidden_description">滑動到其他影片時，全螢幕播放器的控制項會保持隱藏。</string>
+    <string name="center_full_screen_videos">將全螢幕影片置中</string>
+    <string name="center_full_screen_videos_description">在全螢幕播放器中讓影片在整個螢幕上置中，不為控制項保留黑邊。</string>
+    <string name="hide_system_bars">隱藏影片上的系統列</string>
+    <string name="hide_system_bars_description">將狀態列和導覽列隨全螢幕播放器的控制項一起隱藏。</string>
 </resources>

@@ -27,7 +27,7 @@
     <string name="open_post_links">Ouvrir les liens de posts</string>
     <string name="open_post_links_description">Ouvre un lien de post sur le post lui-même plutôt que par-dessus le fil Pour vous.</string>
     <string name="login_transfer">Importer et exporter la connexion</string>
-    <string name="login_transfer_description">Copie votre connexion dans le presse-papiers et permet de se connecter en en collant une.</string>
+    <string name="login_transfer_description">Copie votre connexion dans le presse-papiers et permet de se connecter ou d’ajouter un compte en en collant une.</string>
     <string name="download_button">Bouton de téléchargement</string>
     <string name="download_button_description">Ajoute un bouton de téléchargement aux posts contenant des photos, des GIF ou des vidéos.</string>
     <string name="download_videos">Télécharger les vidéos</string>
@@ -36,6 +36,8 @@
     <string name="photo_picker_description">Permet de choisir des photos et vidéos dans la galerie de X ou dans le sélecteur de photos du téléphone.</string>
     <string name="save_all_media">Enregistrer tous les médias</string>
     <string name="save_all_media_description">Propose d’enregistrer tous les médias d’un post quand vous en enregistrez un.</string>
+    <string name="continue_thread_media">Continuer les photos dans les fils</string>
+    <string name="continue_thread_media_description">Ouvre les photos du post suivant d’un fil quand vous balayez au-delà de la dernière photo d’un post.</string>
     <string name="save_media">Enregistrer les médias</string>
     <string name="save_media_description">Enregistre les photos, vidéos et GIF dans le dossier de votre choix, nommés d’après leur post.</string>
     <string name="show_sensitive_media">Afficher les médias sensibles</string>
@@ -130,4 +132,22 @@
     <string name="show_withheld_posts_description">Affiche les posts et les profils retenus dans votre pays.</string>
     <string name="translate_posts">Traduire les posts</string>
     <string name="translate_posts_description">Permet de choisir qui traduit les posts, ou de désactiver les traductions. Le service choisi reçoit le texte.</string>
+    <string name="all_media_tab">Vue Tous des médias sur les profils</string>
+    <string name="all_media_tab_description">Ajoute Tous à l’onglet Médias des profils : photos et vidéos réunies.</string>
+    <string name="hide_media_items">Masquer les réponses et les GIF dans l’onglet Médias</string>
+    <string name="hide_media_items_description">Masque les réponses ou les posts ne contenant que des GIF dans l’onglet Médias d’un profil.</string>
+    <string name="play_profile_videos">Lire les vidéos du profil dans l’ordre</string>
+    <string name="play_profile_videos_description">Lit les vidéos d’un profil dans l’ordre de l’onglet ouvert, y compris celles que vous avez déjà vues.</string>
+    <string name="media_filter_buttons">Afficher des boutons de filtre des médias sur les profils</string>
+    <string name="media_filter_buttons_description">Ajoute au menu à trois points d’un profil des boutons qui masquent ou affichent les réponses et les GIF dans l’onglet Médias.</string>
+    <string name="hide_profile_top_bar">Masquer la barre supérieure en faisant défiler les profils</string>
+    <string name="hide_profile_top_bar_description">Masque la barre en haut d’un profil quand vous faites défiler vers le bas, et la réaffiche quand vous remontez.</string>
+    <string name="full_size_videos">Afficher les vidéos du profil en grand</string>
+    <string name="full_size_videos_description">Affiche les vidéos de l’onglet Médias d’un profil sous forme de posts entiers, et non de petites miniatures.</string>
+    <string name="keep_video_overlay_hidden">Garder les commandes vidéo masquées</string>
+    <string name="keep_video_overlay_hidden_description">Garde les commandes du lecteur plein écran masquées quand vous balayez vers une autre vidéo.</string>
+    <string name="center_full_screen_videos">Centrer les vidéos en plein écran</string>
+    <string name="center_full_screen_videos_description">Centre les vidéos sur tout l’écran dans le lecteur plein écran, sans bande noire réservée aux commandes.</string>
+    <string name="hide_system_bars">Masquer les barres système sur les vidéos</string>
+    <string name="hide_system_bars_description">Masque les barres d’état et de navigation en même temps que les commandes du lecteur plein écran.</string>
 </resources>

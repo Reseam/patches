@@ -27,7 +27,7 @@
     <string name="open_post_links">पोस्ट के लिंक खोलें</string>
     <string name="open_post_links_description">पोस्ट का लिंक For You टाइमलाइन के ऊपर खोलने के बजाय सीधे पोस्ट पर खोलता है।</string>
     <string name="login_transfer">लॉगिन इंपोर्ट और एक्सपोर्ट करें</string>
-    <string name="login_transfer_description">आपका लॉगिन क्लिपबोर्ड पर कॉपी करता है और किसी लॉगिन को पेस्ट करके साइन इन करने देता है।</string>
+    <string name="login_transfer_description">आपका लॉगिन क्लिपबोर्ड पर कॉपी करता है और किसी लॉगिन को पेस्ट करके साइन इन करने या खाता जोड़ने देता है।</string>
     <string name="download_button">डाउनलोड बटन</string>
     <string name="download_button_description">फ़ोटो, GIF या वीडियो वाली पोस्ट में डाउनलोड बटन जोड़ता है।</string>
     <string name="download_videos">वीडियो डाउनलोड करें</string>
@@ -36,6 +36,8 @@
     <string name="photo_picker_description">आपको X की अपनी गैलरी या फ़ोन के फ़ोटो पिकर से फ़ोटो और वीडियो चुनने देता है।</string>
     <string name="save_all_media">सारा मीडिया सेव करें</string>
     <string name="save_all_media_description">जब आप एक मीडिया सेव करते हैं, तो पोस्ट का सारा मीडिया सेव करने का विकल्प देता है।</string>
+    <string name="continue_thread_media">थ्रेड में फ़ोटो देखना जारी रखें</string>
+    <string name="continue_thread_media_description">किसी पोस्ट की आख़िरी फ़ोटो से आगे स्वाइप करने पर थ्रेड की अगली पोस्ट की फ़ोटो खोलता है।</string>
     <string name="save_media">मीडिया सेव करें</string>
     <string name="save_media_description">फ़ोटो, वीडियो और GIF को उनकी पोस्ट के नाम से आपके चुने फ़ोल्डर में सेव करता है।</string>
     <string name="show_sensitive_media">संवेदनशील मीडिया दिखाएँ</string>
@@ -130,4 +132,22 @@
     <string name="show_withheld_posts_description">आपके देश में रोकी गई पोस्ट और प्रोफ़ाइल दिखाता है।</string>
     <string name="translate_posts">पोस्ट का अनुवाद करें</string>
     <string name="translate_posts_description">आपको चुनने देता है कि पोस्ट का अनुवाद कौन करे, या अनुवाद बंद करने देता है। आप जो सेवा चुनते हैं, उसे टेक्स्ट मिलता है।</string>
+    <string name="all_media_tab">प्रोफ़ाइल पर मीडिया का All व्यू</string>
+    <string name="all_media_tab_description">प्रोफ़ाइल के Media टैब में All जोड़ता है: फ़ोटो और वीडियो एक साथ।</string>
+    <string name="hide_media_items">Media टैब में जवाब और GIF छिपाएँ</string>
+    <string name="hide_media_items_description">प्रोफ़ाइल के Media टैब में जवाब या सिर्फ़ GIF वाली पोस्ट छिपाता है।</string>
+    <string name="play_profile_videos">प्रोफ़ाइल के वीडियो क्रम से चलाएँ</string>
+    <string name="play_profile_videos_description">प्रोफ़ाइल के वीडियो आपके खोले गए टैब के क्रम में चलाता है, देखे हुए वीडियो भी।</string>
+    <string name="media_filter_buttons">प्रोफ़ाइल पर मीडिया फ़िल्टर बटन दिखाएँ</string>
+    <string name="media_filter_buttons_description">प्रोफ़ाइल के तीन बिंदु वाले मेन्यू में ऐसे बटन जोड़ता है जो Media टैब में जवाब और GIF छिपाते या दिखाते हैं।</string>
+    <string name="hide_profile_top_bar">प्रोफ़ाइल स्क्रोल करते समय ऊपर का बार छिपाएँ</string>
+    <string name="hide_profile_top_bar_description">नीचे स्क्रोल करने पर प्रोफ़ाइल के ऊपर का बार छिपाता है और ऊपर स्क्रोल करने पर फिर दिखाता है।</string>
+    <string name="full_size_videos">प्रोफ़ाइल के वीडियो पूरे आकार में दिखाएँ</string>
+    <string name="full_size_videos_description">प्रोफ़ाइल के Media टैब के वीडियो छोटे थंबनेल के बजाय पूरी पोस्ट के रूप में दिखाता है।</string>
+    <string name="keep_video_overlay_hidden">वीडियो के कंट्रोल छिपे रखें</string>
+    <string name="keep_video_overlay_hidden_description">दूसरे वीडियो पर स्वाइप करने पर फ़ुल-स्क्रीन प्लेयर के कंट्रोल छिपे रखता है।</string>
+    <string name="center_full_screen_videos">फ़ुल-स्क्रीन वीडियो बीच में रखें</string>
+    <string name="center_full_screen_videos_description">फ़ुल-स्क्रीन प्लेयर में वीडियो को पूरी स्क्रीन के बीच में रखता है, कंट्रोल के लिए काली पट्टी छोड़े बिना।</string>
+    <string name="hide_system_bars">वीडियो पर सिस्टम बार छिपाएँ</string>
+    <string name="hide_system_bars_description">फ़ुल-स्क्रीन प्लेयर के कंट्रोल के साथ स्टेटस और नेविगेशन बार भी छिपाता है।</string>
 </resources>

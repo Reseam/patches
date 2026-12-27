@@ -28,3 +28,5 @@ fun hidePaidCheckMarks() {
     register(OwnAccounts)
     register(PaidCheckMarkFilter)
 }
+
+@Export fun hideMediaItems() = register(MediaTabFilter)

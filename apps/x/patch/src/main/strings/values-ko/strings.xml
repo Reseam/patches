@@ -27,7 +27,7 @@
     <string name="open_post_links">게시물 링크 열기</string>
     <string name="open_post_links_description">게시물 링크를 추천 타임라인 위가 아닌 게시물에서 바로 엽니다.</string>
     <string name="login_transfer">로그인 가져오기 및 내보내기</string>
-    <string name="login_transfer_description">로그인 정보를 클립보드에 복사하고, 붙여넣어 로그인할 수 있게 합니다.</string>
+    <string name="login_transfer_description">로그인 정보를 클립보드에 복사하고, 붙여넣어 로그인하거나 계정을 추가할 수 있게 합니다.</string>
     <string name="download_button">다운로드 버튼</string>
     <string name="download_button_description">사진, GIF, 동영상이 있는 게시물에 다운로드 버튼을 추가합니다.</string>
     <string name="download_videos">동영상 다운로드</string>
@@ -36,6 +36,8 @@
     <string name="photo_picker_description">X 자체 갤러리나 휴대전화의 사진 선택 도구에서 사진과 동영상을 고를 수 있습니다.</string>
     <string name="save_all_media">모든 미디어 저장</string>
     <string name="save_all_media_description">하나를 저장할 때 게시물의 모든 미디어를 저장하도록 제안합니다.</string>
+    <string name="continue_thread_media">스레드에서 사진 이어 보기</string>
+    <string name="continue_thread_media_description">게시물의 마지막 사진에서 더 넘기면 스레드에 있는 다음 게시물의 사진을 엽니다.</string>
     <string name="save_media">미디어 저장</string>
     <string name="save_media_description">사진, 동영상, GIF를 게시물 이름으로 선택한 폴더에 저장합니다.</string>
     <string name="show_sensitive_media">민감한 미디어 표시</string>
@@ -130,4 +132,22 @@
     <string name="show_withheld_posts_description">내 국가에서 제한된 게시물과 프로필을 표시합니다.</string>
     <string name="translate_posts">게시물 번역</string>
     <string name="translate_posts_description">게시물을 번역할 서비스를 고르거나 번역을 끌 수 있습니다. 선택한 서비스는 텍스트를 받습니다.</string>
+    <string name="all_media_tab">프로필의 미디어 전체 보기</string>
+    <string name="all_media_tab_description">프로필의 미디어 탭에 전체를 추가해 사진과 동영상을 함께 보여 줍니다.</string>
+    <string name="hide_media_items">미디어 탭에서 답글과 GIF 숨기기</string>
+    <string name="hide_media_items_description">프로필의 미디어 탭에서 답글이나 GIF만 있는 게시물을 숨깁니다.</string>
+    <string name="play_profile_videos">프로필 동영상을 순서대로 재생</string>
+    <string name="play_profile_videos_description">이미 본 동영상을 포함해 프로필의 동영상을 열어 둔 탭의 순서대로 재생합니다.</string>
+    <string name="media_filter_buttons">프로필에 미디어 필터 버튼 표시</string>
+    <string name="media_filter_buttons_description">미디어 탭의 답글과 GIF를 숨기거나 표시하는 버튼을 프로필의 점 3개 메뉴에 추가합니다.</string>
+    <string name="hide_profile_top_bar">프로필 스크롤 시 상단 바 숨기기</string>
+    <string name="hide_profile_top_bar_description">아래로 스크롤하면 프로필 상단의 바를 숨기고 위로 스크롤하면 다시 표시합니다.</string>
+    <string name="full_size_videos">프로필 동영상을 전체 크기로 표시</string>
+    <string name="full_size_videos_description">프로필의 미디어 탭에 있는 동영상을 작은 썸네일이 아닌 전체 게시물로 보여 줍니다.</string>
+    <string name="keep_video_overlay_hidden">동영상 컨트롤 숨김 유지</string>
+    <string name="keep_video_overlay_hidden_description">다른 동영상으로 스와이프해도 전체 화면 플레이어의 컨트롤을 숨긴 상태로 유지합니다.</string>
+    <string name="center_full_screen_videos">전체 화면 동영상 가운데 맞추기</string>
+    <string name="center_full_screen_videos_description">전체 화면 플레이어에서 컨트롤용 검은색 막대 없이 동영상을 화면 전체의 가운데에 맞춥니다.</string>
+    <string name="hide_system_bars">동영상 위의 시스템 표시줄 숨기기</string>
+    <string name="hide_system_bars_description">전체 화면 플레이어의 컨트롤과 함께 상태 표시줄과 탐색 메뉴를 숨깁니다.</string>
 </resources>

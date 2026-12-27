@@ -30,6 +30,7 @@ import app.reseam.patches.x.core.captureArguments
 import app.reseam.patches.x.core.capturedArguments
 import app.reseam.patches.x.core.drawableId
 import app.reseam.patches.x.core.modifierCompanion
+import app.reseam.patches.x.core.newIcon
 import app.reseam.patches.x.core.singleton
 import app.reseam.patches.x.core.stringId
 import app.reseam.patches.x.core.unitInstance
@@ -66,7 +67,7 @@ val notInterestedButton = patch(XPatchStrings.notInterestedButton) {
                 val spaced = call(padding, staticField(modifierCompanion), float(0f), float(0f), float(GAP_DP), float(0f), int(PADDING_MASK_ALL_BUT_END))
                 val arguments = capturedArguments(drawButton)
                     .with(drawButton, Type.String, call(stringResource, composer, int(label)))
-                    .with(drawButton, xIcon.descriptor, newInstance(xIcon.descriptor, "(IZ)V", int(icon), bool(false)))
+                    .with(drawButton, xIcon.descriptor, newIcon(int(icon)))
                     .with(drawButton, MODIFIER, spaced)
                     .toMutableList()
                 // The first Function0 shows the player's controls again; the second is the click.

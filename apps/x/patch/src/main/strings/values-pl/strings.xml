@@ -27,7 +27,7 @@
     <string name="open_post_links">Otwieraj linki do postów</string>
     <string name="open_post_links_description">Otwiera link do posta bezpośrednio w poście, a nie nad osią czasu Dla Ciebie.</string>
     <string name="login_transfer">Import i eksport logowania</string>
-    <string name="login_transfer_description">Kopiuje dane logowania do schowka i pozwala zalogować się, wklejając je.</string>
+    <string name="login_transfer_description">Kopiuje dane logowania do schowka i pozwala zalogować się lub dodać konto, wklejając je.</string>
     <string name="download_button">Przycisk pobierania</string>
     <string name="download_button_description">Dodaje przycisk pobierania do postów ze zdjęciami, GIF-ami lub filmami.</string>
     <string name="download_videos">Pobieraj filmy</string>
@@ -36,6 +36,8 @@
     <string name="photo_picker_description">Pozwala wybierać zdjęcia i filmy w galerii X lub w selektorze zdjęć telefonu.</string>
     <string name="save_all_media">Zapisuj wszystkie multimedia</string>
     <string name="save_all_media_description">Proponuje zapisanie wszystkich multimediów posta, gdy zapisujesz jedno.</string>
+    <string name="continue_thread_media">Kontynuuj zdjęcia w wątkach</string>
+    <string name="continue_thread_media_description">Otwiera zdjęcia następnego posta w wątku, gdy przesuniesz palcem poza ostatnie zdjęcie posta.</string>
     <string name="save_media">Zapisuj multimedia</string>
     <string name="save_media_description">Zapisuje zdjęcia, filmy i GIF-y w wybranym folderze, z nazwą od ich wpisu.</string>
     <string name="show_sensitive_media">Pokazuj multimedia poufne</string>
@@ -130,4 +132,22 @@
     <string name="show_withheld_posts_description">Pokazuje posty i profile wstrzymane w twoim kraju.</string>
     <string name="translate_posts">Tłumacz posty</string>
     <string name="translate_posts_description">Pozwala wybrać, kto tłumaczy posty, lub wyłączyć tłumaczenia. Wybrana usługa otrzymuje tekst.</string>
+    <string name="all_media_tab">Widok Wszystko dla multimediów na profilach</string>
+    <string name="all_media_tab_description">Dodaje Wszystko do karty Multimedia na profilach: zdjęcia i filmy razem.</string>
+    <string name="hide_media_items">Ukryj odpowiedzi i GIF-y na karcie Multimedia</string>
+    <string name="hide_media_items_description">Ukrywa odpowiedzi lub posty zawierające tylko GIF-y na karcie Multimedia profilu.</string>
+    <string name="play_profile_videos">Odtwarzaj filmy z profilu po kolei</string>
+    <string name="play_profile_videos_description">Odtwarza filmy z profilu w kolejności z otwartej karty, także te już obejrzane.</string>
+    <string name="media_filter_buttons">Pokazuj przyciski filtrowania multimediów w profilach</string>
+    <string name="media_filter_buttons_description">Dodaje do menu z trzema kropkami w profilu przyciski, które ukrywają lub pokazują odpowiedzi i GIF-y na karcie Multimedia.</string>
+    <string name="hide_profile_top_bar">Ukryj górny pasek podczas przewijania profili</string>
+    <string name="hide_profile_top_bar_description">Ukrywa pasek u góry profilu podczas przewijania w dół i pokazuje go ponownie podczas przewijania w górę.</string>
+    <string name="full_size_videos">Pokazuj filmy z profilu w pełnym rozmiarze</string>
+    <string name="full_size_videos_description">Pokazuje filmy na karcie Multimedia profilu jako całe posty, a nie małe miniatury.</string>
+    <string name="keep_video_overlay_hidden">Pozostaw elementy sterujące filmu ukryte</string>
+    <string name="keep_video_overlay_hidden_description">Elementy sterujące pełnoekranowego odtwarzacza pozostają ukryte po przesunięciu do innego filmu.</string>
+    <string name="center_full_screen_videos">Wyśrodkuj filmy pełnoekranowe</string>
+    <string name="center_full_screen_videos_description">Wyśrodkowuje filmy na całym ekranie w pełnoekranowym odtwarzaczu, bez czarnego paska na elementy sterujące.</string>
+    <string name="hide_system_bars">Ukryj paski systemowe nad filmami</string>
+    <string name="hide_system_bars_description">Ukrywa paski stanu i nawigacji razem z elementami sterującymi pełnoekranowego odtwarzacza.</string>
 </resources>

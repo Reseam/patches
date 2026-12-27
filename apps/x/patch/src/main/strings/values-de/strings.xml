@@ -27,7 +27,7 @@
     <string name="open_post_links">Beitragslinks öffnen</string>
     <string name="open_post_links_description">Öffnet einen Beitragslink direkt beim Beitrag statt über der Timeline Für dich.</string>
     <string name="login_transfer">Login importieren und exportieren</string>
-    <string name="login_transfer_description">Kopiert deinen Login in die Zwischenablage und lässt dich durch Einfügen eines Logins anmelden.</string>
+    <string name="login_transfer_description">Kopiert deinen Login in die Zwischenablage und lässt dich durch Einfügen eines Logins anmelden oder ein Konto hinzufügen.</string>
     <string name="download_button">Download-Schaltfläche</string>
     <string name="download_button_description">Fügt Beiträgen mit Fotos, GIFs oder Videos eine Download-Schaltfläche hinzu.</string>
     <string name="download_videos">Videos herunterladen</string>
@@ -36,6 +36,8 @@
     <string name="photo_picker_description">Lässt dich Fotos und Videos in der Galerie von X oder in der Fotoauswahl des Telefons auswählen.</string>
     <string name="save_all_media">Alle Medien speichern</string>
     <string name="save_all_media_description">Bietet an, alle Medien eines Beitrags zu speichern, wenn du eines speicherst.</string>
+    <string name="continue_thread_media">Fotos über Threads hinweg weiter ansehen</string>
+    <string name="continue_thread_media_description">Öffnet die Fotos des nächsten Beitrags in einem Thread, wenn du über das letzte Foto eines Beitrags hinaus wischst.</string>
     <string name="save_media">Medien speichern</string>
     <string name="save_media_description">Speichert Fotos, Videos und GIFs in einem Ordner deiner Wahl, benannt nach ihrem Post.</string>
     <string name="show_sensitive_media">Sensible Medien anzeigen</string>
@@ -130,4 +132,22 @@
     <string name="show_withheld_posts_description">Zeigt Beiträge und Profile, die in deinem Land zurückgehalten werden.</string>
     <string name="translate_posts">Beiträge übersetzen</string>
     <string name="translate_posts_description">Lässt dich wählen, wer Beiträge übersetzt, oder Übersetzungen abschalten. Der gewählte Dienst erhält den Text.</string>
+    <string name="all_media_tab">Ansicht „Alle“ für Medien in Profilen</string>
+    <string name="all_media_tab_description">Fügt dem Tab „Medien“ in Profilen „Alle“ hinzu: Fotos und Videos zusammen.</string>
+    <string name="hide_media_items">Antworten und GIFs im Tab „Medien“ ausblenden</string>
+    <string name="hide_media_items_description">Blendet im Tab „Medien“ eines Profils Antworten oder Beiträge aus, die nur GIFs enthalten.</string>
+    <string name="play_profile_videos">Profilvideos der Reihe nach abspielen</string>
+    <string name="play_profile_videos_description">Spielt die Videos eines Profils in der Reihenfolge des geöffneten Tabs ab, auch bereits gesehene.</string>
+    <string name="media_filter_buttons">Schaltflächen zum Filtern von Medien in Profilen anzeigen</string>
+    <string name="media_filter_buttons_description">Fügt dem Dreipunkt-Menü eines Profils Schaltflächen hinzu, die Antworten und GIFs im Medien-Tab aus- oder einblenden.</string>
+    <string name="hide_profile_top_bar">Obere Leiste beim Scrollen in Profilen ausblenden</string>
+    <string name="hide_profile_top_bar_description">Blendet die Leiste oben in einem Profil beim Herunterscrollen aus und beim Hochscrollen wieder ein.</string>
+    <string name="full_size_videos">Profilvideos in voller Größe anzeigen</string>
+    <string name="full_size_videos_description">Zeigt die Videos im Tab „Medien“ eines Profils als ganze Beiträge statt als kleine Vorschaubilder.</string>
+    <string name="keep_video_overlay_hidden">Video-Bedienelemente ausgeblendet lassen</string>
+    <string name="keep_video_overlay_hidden_description">Lässt die Bedienelemente des Vollbild-Players ausgeblendet, wenn du zu einem anderen Video wischst.</string>
+    <string name="center_full_screen_videos">Vollbildvideos zentrieren</string>
+    <string name="center_full_screen_videos_description">Zentriert Videos im Vollbild-Player auf dem ganzen Bildschirm, ohne schwarzen Balken für die Bedienelemente.</string>
+    <string name="hide_system_bars">Systemleisten über Videos ausblenden</string>
+    <string name="hide_system_bars_description">Blendet Status- und Navigationsleiste zusammen mit den Bedienelementen des Vollbild-Players aus.</string>
 </resources>

@@ -38,6 +38,8 @@ private val androidViewComposable = method("androidView") {
     custom { owner.startsWith("Landroidx/compose/ui/viewinterop/") }
 }
 
+fun CodeScope.newIcon(drawable: ValueRef): ValueRef = newInstance(xIcon.descriptor, "(IZ)V", drawable, bool(false))
+
 /** The instance of a Kotlin object. */
 fun ClassTarget.singleton(name: String): FieldTarget =
     fieldTarget(name) { classDef.staticFields.single { it.fieldType == descriptor }.ref }

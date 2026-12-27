@@ -27,7 +27,7 @@
     <string name="open_post_links">Buka link postingan</string>
     <string name="open_post_links_description">Membuka link postingan langsung di postingan, bukan di atas timeline Untuk Anda.</string>
     <string name="login_transfer">Impor dan ekspor login</string>
-    <string name="login_transfer_description">Menyalin login Anda ke papan klip dan memungkinkan Anda login dengan menempelkannya.</string>
+    <string name="login_transfer_description">Menyalin login Anda ke papan klip dan memungkinkan Anda login atau menambahkan akun dengan menempelkannya.</string>
     <string name="download_button">Tombol download</string>
     <string name="download_button_description">Menambahkan tombol download ke postingan dengan foto, GIF, atau video.</string>
     <string name="download_videos">Download video</string>
@@ -36,6 +36,8 @@
     <string name="photo_picker_description">Memungkinkan Anda memilih foto dan video di galeri X sendiri atau pemilih foto ponsel.</string>
     <string name="save_all_media">Simpan semua media</string>
     <string name="save_all_media_description">Menawarkan untuk menyimpan semua media postingan saat Anda menyimpan salah satunya.</string>
+    <string name="continue_thread_media">Lanjutkan foto di seluruh utas</string>
+    <string name="continue_thread_media_description">Membuka foto postingan berikutnya dalam utas saat Anda menggeser melewati foto terakhir sebuah postingan.</string>
     <string name="save_media">Simpan media</string>
     <string name="save_media_description">Menyimpan foto, video, dan GIF ke folder pilihan Anda, dinamai sesuai postingannya.</string>
     <string name="show_sensitive_media">Tampilkan media sensitif</string>
@@ -130,4 +132,22 @@
     <string name="show_withheld_posts_description">Menampilkan postingan dan profil yang ditahan di negara Anda.</string>
     <string name="translate_posts">Terjemahkan postingan</string>
     <string name="translate_posts_description">Memungkinkan Anda memilih siapa yang menerjemahkan postingan, atau menonaktifkan terjemahan. Layanan yang Anda pilih menerima teksnya.</string>
+    <string name="all_media_tab">Tampilan Semua untuk media di profil</string>
+    <string name="all_media_tab_description">Menambahkan Semua ke tab Media di profil: foto dan video sekaligus.</string>
+    <string name="hide_media_items">Sembunyikan balasan dan GIF di tab Media</string>
+    <string name="hide_media_items_description">Menyembunyikan balasan atau postingan yang hanya berisi GIF di tab Media profil.</string>
+    <string name="play_profile_videos">Putar video profil secara berurutan</string>
+    <string name="play_profile_videos_description">Memutar video profil sesuai urutan tab yang Anda buka, termasuk yang sudah ditonton.</string>
+    <string name="media_filter_buttons">Tampilkan tombol filter media di profil</string>
+    <string name="media_filter_buttons_description">Menambahkan tombol untuk menyembunyikan atau menampilkan balasan dan GIF di tab Media ke menu tiga titik profil.</string>
+    <string name="hide_profile_top_bar">Sembunyikan bilah atas saat menggulir profil</string>
+    <string name="hide_profile_top_bar_description">Menyembunyikan bilah di bagian atas profil saat Anda menggulir ke bawah, dan menampilkannya lagi saat menggulir ke atas.</string>
+    <string name="full_size_videos">Tampilkan video profil ukuran penuh</string>
+    <string name="full_size_videos_description">Menampilkan video di tab Media profil sebagai postingan utuh, bukan thumbnail kecil.</string>
+    <string name="keep_video_overlay_hidden">Tetap sembunyikan kontrol video</string>
+    <string name="keep_video_overlay_hidden_description">Kontrol pemutar layar penuh tetap tersembunyi saat Anda menggeser ke video lain.</string>
+    <string name="center_full_screen_videos">Pusatkan video layar penuh</string>
+    <string name="center_full_screen_videos_description">Memusatkan video di seluruh layar pada pemutar layar penuh, tanpa bilah hitam untuk kontrol.</string>
+    <string name="hide_system_bars">Sembunyikan bilah sistem di atas video</string>
+    <string name="hide_system_bars_description">Menyembunyikan bilah status dan navigasi bersama kontrol pemutar layar penuh.</string>
 </resources>

@@ -4,6 +4,8 @@
 package app.reseam.patches.x.login
 
 import app.reseam.patch.after
+import app.reseam.patch.appEntry
+import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.settings.onAction
 import app.reseam.patch.settings.section
@@ -23,8 +25,12 @@ val loginTransfer = patch(XPatchStrings.loginTransfer) {
     settings(xSettings, section(XSettingsPages.Advanced, XStrings.sectionLogin, AdvancedSettings.showImportOnLaunch, AdvancedSettings.exportLogin))
 
     execute {
+        appEntry { LoginTransfer.init(application) }
         onAction(AdvancedSettings.exportLogin) { LoginTransfer.copyLogin(activity) }
         // Import belongs where you land when signed out; settings need a login.
         mainActivityOnCreate.after { LoginTransfer.offerImport(thisObject) }
+        addExistingAccount.after { LoginTransfer.offerAnotherAccount() }
     }
 }
+
+private val addExistingAccount = method("addExistingAccount") { strings("account_switcher", "add_account") }

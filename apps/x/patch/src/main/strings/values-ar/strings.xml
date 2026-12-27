@@ -27,7 +27,7 @@
     <string name="open_post_links">فتح روابط المنشورات</string>
     <string name="open_post_links_description">يفتح رابط المنشور على المنشور نفسه بدلًا من فتحه فوق الخط الزمني «لك».</string>
     <string name="login_transfer">استيراد بيانات الدخول وتصديرها</string>
-    <string name="login_transfer_description">ينسخ بيانات دخولك إلى الحافظة ويتيح لك تسجيل الدخول بلصق بيانات منسوخة.</string>
+    <string name="login_transfer_description">ينسخ بيانات دخولك إلى الحافظة ويتيح لك تسجيل الدخول أو إضافة حساب بلصق بيانات منسوخة.</string>
     <string name="download_button">زر التنزيل</string>
     <string name="download_button_description">يضيف زر تنزيل إلى المنشورات التي تحتوي على صور أو صور GIF أو فيديوهات.</string>
     <string name="download_videos">تنزيل الفيديوهات</string>
@@ -36,6 +36,8 @@
     <string name="photo_picker_description">يتيح لك اختيار الصور ومقاطع الفيديو من معرض X أو من أداة اختيار الصور في الهاتف.</string>
     <string name="save_all_media">حفظ كل الوسائط</string>
     <string name="save_all_media_description">يعرض حفظ كل وسائط المنشور عند حفظ أحدها.</string>
+    <string name="continue_thread_media">متابعة الصور عبر سلاسل المنشورات</string>
+    <string name="continue_thread_media_description">يفتح صور المنشور التالي في السلسلة عند التمرير بعد آخر صورة في المنشور.</string>
     <string name="save_media">حفظ الوسائط</string>
     <string name="save_media_description">يحفظ الصور والفيديوهات وصور GIF في مجلد تختاره، باسم منشورها.</string>
     <string name="show_sensitive_media">إظهار الوسائط الحساسة</string>
@@ -130,4 +132,22 @@
     <string name="show_withheld_posts_description">يعرض المنشورات والملفات الشخصية المحجوبة في بلدك.</string>
     <string name="translate_posts">ترجمة المنشورات</string>
     <string name="translate_posts_description">يتيح لك اختيار مَن يترجم المنشورات أو إيقاف الترجمة. تتلقى الخدمة التي تختارها النص.</string>
+    <string name="all_media_tab">عرض «الكل» للوسائط في الملفات الشخصية</string>
+    <string name="all_media_tab_description">يضيف «الكل» إلى علامة تبويب «الوسائط» في الملفات الشخصية: الصور والفيديوهات معًا.</string>
+    <string name="hide_media_items">إخفاء الردود وصور GIF في علامة التبويب «الوسائط»</string>
+    <string name="hide_media_items_description">يُخفي الردود أو المنشورات التي لا تحتوي إلا على صور GIF في علامة تبويب «الوسائط» في الملف الشخصي.</string>
+    <string name="play_profile_videos">تشغيل فيديوهات الملف الشخصي بالترتيب</string>
+    <string name="play_profile_videos_description">يشغّل فيديوهات الملف الشخصي بترتيب علامة التبويب التي فتحتها، بما فيها التي شاهدتها.</string>
+    <string name="media_filter_buttons">إظهار أزرار تصفية الوسائط في الملفات الشخصية</string>
+    <string name="media_filter_buttons_description">يضيف إلى قائمة النقاط الثلاث في الملف الشخصي أزرارًا لإخفاء الردود وصور GIF في علامة تبويب «الوسائط» أو إظهارها.</string>
+    <string name="hide_profile_top_bar">إخفاء الشريط العلوي عند التمرير في الملفات الشخصية</string>
+    <string name="hide_profile_top_bar_description">يُخفي الشريط أعلى الملف الشخصي عند التمرير لأسفل، ويُظهره مجددًا عند التمرير لأعلى.</string>
+    <string name="full_size_videos">إظهار فيديوهات الملف الشخصي بالحجم الكامل</string>
+    <string name="full_size_videos_description">يعرض الفيديوهات في علامة تبويب «الوسائط» في الملف الشخصي كمنشورات كاملة، لا كصور مصغّرة.</string>
+    <string name="keep_video_overlay_hidden">إبقاء عناصر التحكم في الفيديو مخفية</string>
+    <string name="keep_video_overlay_hidden_description">يُبقي عناصر التحكم في المشغّل بملء الشاشة مخفية عند التمرير إلى فيديو آخر.</string>
+    <string name="center_full_screen_videos">توسيط الفيديوهات بملء الشاشة</string>
+    <string name="center_full_screen_videos_description">يضع الفيديوهات في منتصف الشاشة كلها في المشغّل بملء الشاشة، دون ترك شريط أسود لعناصر التحكم.</string>
+    <string name="hide_system_bars">إخفاء أشرطة النظام فوق الفيديوهات</string>
+    <string name="hide_system_bars_description">يُخفي شريطي الحالة والتنقل مع عناصر التحكم في المشغّل بملء الشاشة.</string>
 </resources>

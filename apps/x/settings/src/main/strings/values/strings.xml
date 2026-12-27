@@ -33,6 +33,8 @@
     <string name="download_file_name_summary">Names saved media after its post with {username}, {name}, {post_id}, {date}, {time}, {n} (its place in the post) and {media_id}. Leave it empty to keep X\'s names.</string>
     <string name="save_all_media">Ask which media to save</string>
     <string name="save_all_media_summary">When a post has several photos, GIFs or videos, asks which to save.</string>
+    <string name="continue_thread_media">Continue photos through threads</string>
+    <string name="continue_thread_media_summary">Swipe past a post\'s last photo to see the next post\'s, if it is by the same author.</string>
     <string name="download_button">Download button on posts</string>
     <string name="photo_picker">Photo picker</string>
     <string name="photo_picker_summary">Where you pick photos and videos for posts and chats. X\'s gallery needs access to your photos.</string>
@@ -59,8 +61,8 @@
     <string name="login_export_empty">No account to export</string>
     <string name="export_login">Export login</string>
     <string name="export_login_summary">Copies this account\'s login to the clipboard.</string>
-    <string name="show_import_on_launch">Import login on the welcome screen</string>
-    <string name="show_import_on_launch_summary">When signed out, offers to sign in with a login exported from another device.</string>
+    <string name="show_import_on_launch">Offer to import a login</string>
+    <string name="show_import_on_launch_summary">On the welcome screen and when you add an account, offers to sign in with a login exported from another device.</string>
     <string name="login_import">Import login</string>
     <string name="login_import_title">Import login</string>
     <string name="login_import_prompt">Paste a login exported from another device to sign in with it.</string>
@@ -355,4 +357,30 @@
     <string name="translation_language_unknown">No language has this code.</string>
     <string name="post_translator_deepl" translatable="false">DeepL</string>
     <string name="post_translator_libretranslate" translatable="false">LibreTranslate</string>
+    <string name="all_media_tab">All media view on profiles</string>
+    <string name="all_media_tab_summary">Media on a profile opens on All, with photos and videos together. Tap it again to pick Photos or Videos.</string>
+    <string name="hide_media_replies">Hide replies in Media</string>
+    <string name="hide_media_replies_summary">Hides replies to other accounts.</string>
+    <string name="hide_own_media_replies">Hide self-replies in Media</string>
+    <string name="hide_own_media_replies_summary">Also hides replies to the account\'s own posts.</string>
+    <string name="hide_media_gifs">Hide GIFs in Media</string>
+    <string name="hide_media_gifs_summary">Hides posts with only GIFs.</string>
+    <string name="play_profile_videos">Play profile videos in order</string>
+    <string name="play_profile_videos_summary">Swipe through the videos loaded in the tab you opened, including ones you have seen.</string>
+    <string name="media_filter_buttons">Show media filters in the profile menu</string>
+    <string name="media_filter_buttons_summary">Hide or show replies and GIFs from a profile\'s three-dot menu.</string>
+    <string name="show_media_replies">Show replies in Media</string>
+    <string name="show_media_gifs">Show GIFs in Media</string>
+    <string name="hide_profile_top_bar">Hide top bar when scrolling profiles</string>
+    <string name="hide_profile_top_bar_summary">It returns when you scroll up.</string>
+    <string name="hide_profile_tabs">Hide tabs when scrolling profiles</string>
+    <string name="hide_profile_tabs_summary">Posts, Replies, Media and the other tabs follow the top bar.</string>
+    <string name="full_size_videos">Show full-size videos</string>
+    <string name="full_size_videos_summary">A profile\'s videos show as whole posts, not as small thumbnails.</string>
+    <string name="keep_video_overlay_hidden">Keep video overlay hidden</string>
+    <string name="keep_video_overlay_hidden_summary">After you hide the full-screen player\'s overlay, it stays hidden when you swipe to another video.</string>
+    <string name="center_full_screen_videos">Center full-screen videos</string>
+    <string name="center_full_screen_videos_summary">Videos use the whole screen, and show through behind the controls.</string>
+    <string name="hide_system_bars">Hide status and navigation bars</string>
+    <string name="hide_system_bars_summary">They hide and return with the full-screen player\'s overlay. Swipe from the edge to see them for a moment.</string>
 </resources>

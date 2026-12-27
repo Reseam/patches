@@ -8,6 +8,7 @@ package app.reseam.x.login
 import android.accounts.Account
 import android.accounts.AccountManager
 import android.app.Activity
+import android.app.Application
 import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
@@ -16,7 +17,9 @@ import android.util.Base64
 import android.widget.Toast
 import app.reseam.bundle.Logger
 import app.reseam.bundle.ReseamPatches
+import app.reseam.bundle.resumedActivity
 import app.reseam.bundle.showToast
+import app.reseam.bundle.trackResumedActivity
 import app.reseam.runtime.Export
 import app.reseam.x.settings.AdvancedSettings
 import app.reseam.x.settings.XStrings
@@ -38,6 +41,8 @@ private fun Context.appPrefs() = getSharedPreferences("${packageName}_preference
 
 private fun Context.clipboard() = getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager
 
+@Export fun init(application: Application) = trackResumedActivity(application)
+
 @Export
 fun copyLogin(context: Context) {
     val blob = export(context)
@@ -54,6 +59,15 @@ fun offerImport(activity: Activity?) {
     activity ?: return
     if (!AdvancedSettings.showImportOnLaunch.value) return
     if (AccountManager.get(activity).getAccountsByType(activity.accountType()).isNotEmpty()) return
+    askForLogin(activity)
+}
+
+@Export
+fun offerAnotherAccount() {
+    if (AdvancedSettings.showImportOnLaunch.value) askForLogin(resumedActivity() ?: return)
+}
+
+private fun askForLogin(activity: Activity) {
     val ui = ReseamPatches.bundle().ui(activity)
     val login = ui.textField(XStrings.loginImportField)
     ui.dialog()

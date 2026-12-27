@@ -24,19 +24,21 @@ private val overrides = ConcurrentHashMap<String, () -> Any?>()
 fun force(key: String, value: String, toggleKey: String, toggleDefault: Boolean) {
     val toggle = ToggleValue(ReseamPatches.NAME, toggleKey, toggleDefault)
     val forced = typed(value)
-    overrides[key] = { forced.takeIf { toggle.value } }
+    override(key) { forced.takeIf { toggle.value } }
 }
 
 /** Forces the switch [key] to the choice's value, written as in the user overrides, unless its default is chosen. */
 @Export
 fun forceChoice(key: String, choiceKey: String, choiceDefault: String) {
     val choice = ChoiceValue(ReseamPatches.NAME, choiceKey, choiceDefault)
-    overrides[key] = { choice.value.takeIf { it != choiceDefault }?.let(::typed) }
+    override(key) { choice.value.takeIf { it != choiceDefault }?.let(::typed) }
 }
 
 /** Forces the switch [key] off while [condition] holds. */
-fun disableWhile(key: String, condition: () -> Boolean) {
-    overrides[key] = { false.takeIf { condition() } }
+fun disableWhile(key: String, condition: () -> Boolean) = override(key) { false.takeIf { condition() } }
+
+private fun override(key: String, value: () -> Any?) {
+    overrides.merge(key, value) { first, second -> { first() ?: second() } }
 }
 
 @Export

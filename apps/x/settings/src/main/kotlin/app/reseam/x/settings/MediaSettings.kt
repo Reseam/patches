@@ -37,6 +37,7 @@ object MediaSettings : SettingsGroup(XStrings, X_KEYS) {
             takesEffect = TakesEffect.IMMEDIATELY,
         )
     val downloadButton by toggle(default = true, icon = Vector.lucide("download"))
+    val continueThreadMedia by toggle(default = true, icon = Vector.lucide("gallery-horizontal-end"))
     val showSensitiveMedia by toggle(default = false, icon = Vector.lucide("eye"))
     val hideMediaMenuPost by toggle(default = false, icon = Vector.lucide("square-pen"))
     val hideMediaMenuOfflineVideos by toggle(default = false, icon = Vector.lucide("cloud-off"))

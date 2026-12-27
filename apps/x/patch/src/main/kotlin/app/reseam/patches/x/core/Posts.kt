@@ -17,12 +17,20 @@ import app.reseam.patch.points
 // The Compose model every post on every screen becomes before it is drawn.
 val availablePost = klass("availablePost") { strings("AvailablePost(entryId=") }
 
+/** A post as X stores it. */
+val canonicalPost = klass("canonicalPost") { strings("CanonicalPost(id=") }
+
+/** A post as timelines show it. It passes on the getters of its [canonicalPost], or of the post that one reposts. */
+val contextualPost = klass("contextualPost") { strings("ContextualPost(canonicalPost=") }
+
 val postOptionsState = klass("postOptionsState") { strings("PostOptionsState(showOptionsDialog=") }
 
 /** What a post's buttons and options do: reply, like, report and the rest. */
 val actionType = klass("actionType") { enumConstants("ViewCount", "UndoRetweet") }
 
 val mediaPhoto = klass("mediaPhoto") { strings("MediaContentImage(mediaId=") }
+
+val mediaVideo = klass("mediaVideo") { strings("MediaContentVideo(mediaId=") }
 
 /** The composables that draw a post's header, and the options button each one ends with. */
 data class PostHeader(val optionsButton: MethodTarget, val headers: MethodsTarget)

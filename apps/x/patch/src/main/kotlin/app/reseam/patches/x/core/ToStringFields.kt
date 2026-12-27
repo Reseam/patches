@@ -3,6 +3,8 @@
 
 package app.reseam.patches.x.core
 
+import app.reseam.patch.ClassTarget
+import app.reseam.patch.FieldTarget
 import app.reseam.patch.MethodTarget
 import app.reseam.patch.PatchRuntime
 import app.reseam.patch.dex.Opcode
@@ -14,10 +16,16 @@ import app.reseam.patch.dex.opcode
 import app.reseam.patch.dex.regA
 import app.reseam.patch.dex.regB
 import app.reseam.patch.dex.stringValue
+import app.reseam.patch.fieldTarget
+import app.reseam.patch.method
 import app.reseam.patch.types.FieldRef
 import app.reseam.patch.types.Instruction
 
 private const val STRING_BUILDER = "Ljava/lang/StringBuilder;"
+
+/** The field that a data class labels [label] in its `toString`. */
+internal fun ClassTarget.labelledField(label: String): FieldTarget =
+    fieldTarget(label) { fieldsByLabel(method("toString")).getValue(label) }
 
 /**
  * The fields of a data class by their labels in its [toString]. R8 builds it by reading fields into registers,

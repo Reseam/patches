@@ -40,7 +40,7 @@ val drawerEntry = patch(XPatchStrings.drawerEntry) {
             whenEqual(local(item), staticField(settingsItem)) {
                 val reseamRow = capturedArguments(row)
                     .with(row, Type.String, string(RESEAM_SETTINGS))
-                    .with(row, xIcon.descriptor, newInstance(xIcon.descriptor, "(IZ)V", int(logoId), bool(false)))
+                    .with(row, xIcon.descriptor, newIcon(int(logoId)))
                     .with(row, FUNCTION0, newInstance(OpenReseamSettings.descriptor))
                 call(row, *reseamRow.toTypedArray())
             }

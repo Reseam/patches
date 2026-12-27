@@ -27,7 +27,7 @@
     <string name="open_post_links">Открывать ссылки на посты</string>
     <string name="open_post_links_description">Открывает ссылку на пост на самом посте, а не поверх ленты «Для вас».</string>
     <string name="login_transfer">Импорт и экспорт входа</string>
-    <string name="login_transfer_description">Копирует данные входа в буфер обмена и позволяет войти, вставив их.</string>
+    <string name="login_transfer_description">Копирует данные входа в буфер обмена и позволяет войти или добавить аккаунт, вставив их.</string>
     <string name="download_button">Кнопка скачивания</string>
     <string name="download_button_description">Добавляет кнопку скачивания к постам с фото, GIF или видео.</string>
     <string name="download_videos">Скачивать видео</string>
@@ -36,6 +36,8 @@
     <string name="photo_picker_description">Позволяет выбирать фото и видео в галерее X или в системном окне выбора фото.</string>
     <string name="save_all_media">Сохранять все медиа</string>
     <string name="save_all_media_description">Предлагает сохранить все медиа поста, когда вы сохраняете одно.</string>
+    <string name="continue_thread_media">Продолжать просмотр фото в ветках</string>
+    <string name="continue_thread_media_description">Открывает фото следующего поста ветки, когда вы листаете дальше последнего фото поста.</string>
     <string name="save_media">Сохранять медиа</string>
     <string name="save_media_description">Сохраняет фото, видео и GIF в выбранную вами папку с именами по их посту.</string>
     <string name="show_sensitive_media">Показывать деликатные медиа</string>
@@ -130,4 +132,22 @@
     <string name="show_withheld_posts_description">Показывает посты и профили, скрытые в вашей стране.</string>
     <string name="translate_posts">Переводить посты</string>
     <string name="translate_posts_description">Позволяет выбрать, кто переводит посты, или отключить переводы. Выбранный сервис получает текст.</string>
+    <string name="all_media_tab">Раздел «Все» для медиа в профилях</string>
+    <string name="all_media_tab_description">Добавляет «Все» на вкладку «Медиа» в профилях: фото и видео вместе.</string>
+    <string name="hide_media_items">Скрыть ответы и GIF на вкладке «Медиа»</string>
+    <string name="hide_media_items_description">Скрывает ответы или посты только с GIF на вкладке «Медиа» в профиле.</string>
+    <string name="play_profile_videos">Воспроизводить видео профиля по порядку</string>
+    <string name="play_profile_videos_description">Воспроизводит видео профиля в порядке открытой вкладки, включая уже просмотренные.</string>
+    <string name="media_filter_buttons">Показывать кнопки фильтра медиа в профилях</string>
+    <string name="media_filter_buttons_description">Добавляет в меню с тремя точками в профиле кнопки, которые скрывают или показывают ответы и GIF на вкладке «Медиа».</string>
+    <string name="hide_profile_top_bar">Скрывать верхнюю панель при прокрутке профилей</string>
+    <string name="hide_profile_top_bar_description">Скрывает панель вверху профиля при прокрутке вниз и снова показывает её при прокрутке вверх.</string>
+    <string name="full_size_videos">Показывать видео профиля в полном размере</string>
+    <string name="full_size_videos_description">Показывает видео на вкладке «Медиа» в профиле целыми постами, а не маленькими миниатюрами.</string>
+    <string name="keep_video_overlay_hidden">Оставлять управление видео скрытым</string>
+    <string name="keep_video_overlay_hidden_description">Элементы управления полноэкранного плеера остаются скрытыми, когда вы листаете к другому видео.</string>
+    <string name="center_full_screen_videos">Центрировать полноэкранные видео</string>
+    <string name="center_full_screen_videos_description">Центрирует видео по всему экрану в полноэкранном плеере, без чёрной полосы под элементы управления.</string>
+    <string name="hide_system_bars">Скрыть системные панели над видео</string>
+    <string name="hide_system_bars_description">Скрывает строку состояния и панель навигации вместе с элементами управления полноэкранного плеера.</string>
 </resources>

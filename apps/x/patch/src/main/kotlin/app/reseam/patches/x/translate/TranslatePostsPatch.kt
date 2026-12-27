@@ -25,6 +25,7 @@ import app.reseam.patches.x.core.availablePost
 import app.reseam.patches.x.core.captureArguments
 import app.reseam.patches.x.core.capturedArguments
 import app.reseam.patches.x.core.drawableId
+import app.reseam.patches.x.core.newIcon
 import app.reseam.patches.x.core.postHeader
 import app.reseam.patches.x.core.postOptionsState
 import app.reseam.patches.x.core.singleton
@@ -101,7 +102,7 @@ private fun PatchRuntime.addTranslateOption() {
             val composer = capture("argument${row.parameterTypes.indexOf(COMPOSER)}")
             val arguments = capturedArguments(row)
                 .with(row, Type.String, call(stringResource, composer, int(label)))
-                .with(row, xIcon.descriptor, newInstance(xIcon.descriptor, "(IZ)V", int(icon), bool(false)))
+                .with(row, xIcon.descriptor, newIcon(int(icon)))
                 .with(row, FUNCTION0, newInstance(TranslateClick.descriptor, "($FUNCTION1${Type.Object})V", paramOfType(FUNCTION1), options))
             call(row, *arguments.toTypedArray())
         }

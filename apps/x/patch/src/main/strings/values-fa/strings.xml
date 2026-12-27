@@ -27,7 +27,7 @@
     <string name="open_post_links">باز کردن پیوندهای پست</string>
     <string name="open_post_links_description">پیوند پست را روی خود پست باز می‌کند، نه روی خط زمانی «برای شما».</string>
     <string name="login_transfer">وارد کردن و صدور اطلاعات ورود</string>
-    <string name="login_transfer_description">اطلاعات ورودتان را در بریده‌دان کپی می‌کند و امکان می‌دهد با جای‌گذاری آن وارد شوید.</string>
+    <string name="login_transfer_description">اطلاعات ورودتان را در بریده‌دان کپی می‌کند و امکان می‌دهد با جای‌گذاری آن وارد شوید یا حساب اضافه کنید.</string>
     <string name="download_button">دکمهٔ بارگیری</string>
     <string name="download_button_description">دکمهٔ بارگیری را به پست‌های دارای عکس، GIF یا ویدیو اضافه می‌کند.</string>
     <string name="download_videos">بارگیری ویدیوها</string>
@@ -36,6 +36,8 @@
     <string name="photo_picker_description">به شما امکان می‌دهد عکس و ویدیو را از گالری خود X یا انتخابگر عکس تلفن انتخاب کنید.</string>
     <string name="save_all_media">ذخیرهٔ همهٔ رسانه‌ها</string>
     <string name="save_all_media_description">وقتی یکی از رسانه‌های پست را ذخیره می‌کنید، پیشنهاد می‌دهد همه را ذخیره کنید.</string>
+    <string name="continue_thread_media">ادامهٔ عکس‌ها در رشته‌پست‌ها</string>
+    <string name="continue_thread_media_description">وقتی از آخرین عکس یک پست رد می‌شوید، عکس‌های پست بعدی رشته را باز می‌کند.</string>
     <string name="save_media">ذخیرهٔ رسانه</string>
     <string name="save_media_description">عکس‌ها، ویدیوها و GIFها را با نامی برگرفته از پستشان در پوشه‌ای که انتخاب می‌کنید ذخیره می‌کند.</string>
     <string name="show_sensitive_media">نمایش رسانه‌های حساس</string>
@@ -130,4 +132,22 @@
     <string name="show_withheld_posts_description">پست‌ها و نمایه‌هایی را که در کشور شما محدود شده‌اند نشان می‌دهد.</string>
     <string name="translate_posts">ترجمهٔ پست‌ها</string>
     <string name="translate_posts_description">به شما امکان می‌دهد مترجم پست‌ها را انتخاب کنید یا ترجمه را خاموش کنید. سرویسی که انتخاب می‌کنید متن را دریافت می‌کند.</string>
+    <string name="all_media_tab">نمای «همه» برای رسانه در نمایه‌ها</string>
+    <string name="all_media_tab_description">«همه» را به برگهٔ «رسانه» در نمایه‌ها اضافه می‌کند: عکس‌ها و ویدیوها با هم.</string>
+    <string name="hide_media_items">پنهان کردن پاسخ‌ها و GIFها در برگهٔ «رسانه»</string>
+    <string name="hide_media_items_description">پاسخ‌ها یا پست‌هایی را که فقط GIF دارند در برگهٔ «رسانه» نمایه پنهان می‌کند.</string>
+    <string name="play_profile_videos">پخش ویدیوهای نمایه به‌ترتیب</string>
+    <string name="play_profile_videos_description">ویدیوهای نمایه را به‌ترتیب برگه‌ای که باز کرده‌اید پخش می‌کند، حتی آن‌هایی را که دیده‌اید.</string>
+    <string name="media_filter_buttons">نمایش دکمه‌های فیلتر رسانه در نمایه‌ها</string>
+    <string name="media_filter_buttons_description">دکمه‌هایی به منوی سه‌نقطهٔ نمایه اضافه می‌کند که پاسخ‌ها و GIFها را در برگهٔ «رسانه» پنهان می‌کنند یا نمایش می‌دهند.</string>
+    <string name="hide_profile_top_bar">پنهان کردن نوار بالا هنگام پیمایش نمایه‌ها</string>
+    <string name="hide_profile_top_bar_description">نوار بالای نمایه را هنگام پیمایش به پایین پنهان می‌کند و هنگام پیمایش به بالا دوباره نشان می‌دهد.</string>
+    <string name="full_size_videos">نمایش ویدیوهای نمایه در اندازهٔ کامل</string>
+    <string name="full_size_videos_description">ویدیوهای برگهٔ «رسانه» نمایه را به‌صورت پست کامل نشان می‌دهد، نه تصویر کوچک.</string>
+    <string name="keep_video_overlay_hidden">پنهان نگه داشتن کنترل‌های ویدیو</string>
+    <string name="keep_video_overlay_hidden_description">وقتی به ویدیوی دیگری می‌روید، کنترل‌های پخش‌کنندهٔ تمام‌صفحه را پنهان نگه می‌دارد.</string>
+    <string name="center_full_screen_videos">قرار دادن ویدیوهای تمام‌صفحه در وسط</string>
+    <string name="center_full_screen_videos_description">در پخش‌کنندهٔ تمام‌صفحه، ویدیو را در وسط کل صفحه قرار می‌دهد، بدون نوار سیاه برای کنترل‌ها.</string>
+    <string name="hide_system_bars">پنهان کردن نوارهای سیستم روی ویدیوها</string>
+    <string name="hide_system_bars_description">نوار وضعیت و نوار پیمایش را همراه با کنترل‌های پخش‌کنندهٔ تمام‌صفحه پنهان می‌کند.</string>
 </resources>

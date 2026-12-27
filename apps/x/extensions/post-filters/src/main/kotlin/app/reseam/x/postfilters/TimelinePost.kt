@@ -46,10 +46,16 @@ internal class TimelinePost(private val result: JSONObject) {
     private val noteText: String?
         get() = post.optJSONObject("note_tweet")?.optJSONObject("note_tweet_results")?.optJSONObject("result")?.optString("text")
 
-    private val mediaDescriptions: List<String>
+    private val media: List<JSONObject>
         get() = post.optJSONArray("media_entities")?.objects().orEmpty().mapNotNull {
-            it.optJSONObject("media_results")?.optJSONObject("result")?.optJSONObject("media_info")?.optString("alt_text")
+            it.optJSONObject("media_results")?.optJSONObject("result")?.optJSONObject("media_info")
         }
+
+    private val mediaDescriptions: List<String> get() = media.map { it.optString("alt_text") }
+
+    val mediaTypes: List<String> get() = media.map { it.optString("__typename") }
+
+    val isInOwnThread: Boolean get() = post.optJSONObject("self_thread_metadata") != null
 
     /** A repost shows the post it reposts. */
     val shown: TimelinePost

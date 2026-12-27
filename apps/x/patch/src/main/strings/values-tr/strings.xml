@@ -27,7 +27,7 @@
     <string name="open_post_links">Gönderi bağlantılarını aç</string>
     <string name="open_post_links_description">Gönderi bağlantısını Sana özel zaman akışının üstünde değil, doğrudan gönderide açar.</string>
     <string name="login_transfer">Girişi içe ve dışa aktar</string>
-    <string name="login_transfer_description">Giriş bilgilerinizi panoya kopyalar ve bir tanesini yapıştırarak oturum açmanızı sağlar.</string>
+    <string name="login_transfer_description">Giriş bilgilerinizi panoya kopyalar ve bir tanesini yapıştırarak oturum açmanızı veya hesap eklemenizi sağlar.</string>
     <string name="download_button">İndirme düğmesi</string>
     <string name="download_button_description">Fotoğraf, GIF veya video içeren gönderilere bir indirme düğmesi ekler.</string>
     <string name="download_videos">Videoları indir</string>
@@ -36,6 +36,8 @@
     <string name="photo_picker_description">Fotoğraf ve videoları X\'in kendi galerisinden veya telefonun fotoğraf seçicisinden seçmenizi sağlar.</string>
     <string name="save_all_media">Tüm medyayı kaydet</string>
     <string name="save_all_media_description">Bir gönderinin bir medyasını kaydettiğinizde tümünü kaydetmeyi önerir.</string>
+    <string name="continue_thread_media">Fotoğraflara mesaj dizisi boyunca devam et</string>
+    <string name="continue_thread_media_description">Bir gönderinin son fotoğrafından sonra kaydırdığınızda dizideki sonraki gönderinin fotoğraflarını açar.</string>
     <string name="save_media">Medyayı kaydet</string>
     <string name="save_media_description">Fotoğrafları, videoları ve GIF\'leri, gönderilerine göre adlandırarak seçtiğiniz bir klasöre kaydeder.</string>
     <string name="show_sensitive_media">Hassas medyayı göster</string>
@@ -130,4 +132,22 @@
     <string name="show_withheld_posts_description">Ülkenizde kısıtlanan gönderileri ve profilleri gösterir.</string>
     <string name="translate_posts">Gönderileri çevir</string>
     <string name="translate_posts_description">Gönderileri kimin çevireceğini seçmenizi veya çevirileri kapatmanızı sağlar. Seçtiğiniz hizmet metni alır.</string>
+    <string name="all_media_tab">Profillerde medya için Tümü görünümü</string>
+    <string name="all_media_tab_description">Profillerin Medya sekmesine Tümü\'nü ekler: fotoğraflar ve videolar bir arada.</string>
+    <string name="hide_media_items">Medya sekmesinde yanıtları ve GIF\'leri gizle</string>
+    <string name="hide_media_items_description">Bir profilin Medya sekmesinde yanıtları veya yalnızca GIF içeren gönderileri gizler.</string>
+    <string name="play_profile_videos">Profil videolarını sırayla oynat</string>
+    <string name="play_profile_videos_description">Bir profilin videolarını, izledikleriniz dahil, açtığınız sekmedeki sırayla oynatır.</string>
+    <string name="media_filter_buttons">Profillerde medya filtresi düğmelerini göster</string>
+    <string name="media_filter_buttons_description">Profilin üç nokta menüsüne, Medya sekmesindeki yanıtları ve GIF\'leri gizleyen veya gösteren düğmeler ekler.</string>
+    <string name="hide_profile_top_bar">Profilleri kaydırırken üst çubuğu gizle</string>
+    <string name="hide_profile_top_bar_description">Aşağı kaydırdığınızda profilin üstündeki çubuğu gizler, yukarı kaydırdığınızda yeniden gösterir.</string>
+    <string name="full_size_videos">Profil videolarını tam boyutta göster</string>
+    <string name="full_size_videos_description">Bir profilin Medya sekmesindeki videoları küçük resimler yerine tam gönderiler olarak gösterir.</string>
+    <string name="keep_video_overlay_hidden">Video kontrollerini gizli tut</string>
+    <string name="keep_video_overlay_hidden_description">Başka bir videoya kaydırdığınızda tam ekran oynatıcının kontrollerini gizli tutar.</string>
+    <string name="center_full_screen_videos">Tam ekran videoları ortala</string>
+    <string name="center_full_screen_videos_description">Tam ekran oynatıcıda videoları, kontroller için siyah bir çubuk ayırmadan tüm ekranda ortalar.</string>
+    <string name="hide_system_bars">Videoların üzerindeki sistem çubuklarını gizle</string>
+    <string name="hide_system_bars_description">Durum ve gezinme çubuklarını tam ekran oynatıcının kontrolleriyle birlikte gizler.</string>
 </resources>

@@ -27,7 +27,7 @@
     <string name="open_post_links">Abrir enlaces de publicaciones</string>
     <string name="open_post_links_description">Abre el enlace de una publicación en la propia publicación y no sobre la cronología Para ti.</string>
     <string name="login_transfer">Importar y exportar inicio de sesión</string>
-    <string name="login_transfer_description">Copia tu inicio de sesión al portapapeles y te permite iniciar sesión pegando uno.</string>
+    <string name="login_transfer_description">Copia tu inicio de sesión al portapapeles y te permite iniciar sesión o añadir una cuenta pegando uno.</string>
     <string name="download_button">Botón de descarga</string>
     <string name="download_button_description">Añade un botón de descarga a las publicaciones con fotos, GIF o videos.</string>
     <string name="download_videos">Descargar videos</string>
@@ -36,6 +36,8 @@
     <string name="photo_picker_description">Permite elegir fotos y videos en la galería de X o en el selector de fotos del teléfono.</string>
     <string name="save_all_media">Guardar todo el contenido</string>
     <string name="save_all_media_description">Te ofrece guardar todo el contenido de una publicación cuando guardas uno.</string>
+    <string name="continue_thread_media">Continuar las fotos a través de los hilos</string>
+    <string name="continue_thread_media_description">Abre las fotos de la siguiente publicación de un hilo al deslizar más allá de la última foto de una publicación.</string>
     <string name="save_media">Guardar contenido</string>
     <string name="save_media_description">Guarda fotos, videos y GIF en la carpeta que elijas, con el nombre de su post.</string>
     <string name="show_sensitive_media">Mostrar contenido sensible</string>
@@ -130,4 +132,22 @@
     <string name="show_withheld_posts_description">Muestra las publicaciones y los perfiles retenidos en tu país.</string>
     <string name="translate_posts">Traducir publicaciones</string>
     <string name="translate_posts_description">Permite elegir quién traduce las publicaciones o desactivar las traducciones. El servicio que elijas recibe el texto.</string>
+    <string name="all_media_tab">Vista Todo de Multimedia en los perfiles</string>
+    <string name="all_media_tab_description">Añade Todo a la pestaña Multimedia de los perfiles: fotos y videos juntos.</string>
+    <string name="hide_media_items">Ocultar respuestas y GIF en la pestaña Multimedia</string>
+    <string name="hide_media_items_description">Oculta las respuestas o las publicaciones que solo tienen GIF en la pestaña Multimedia de un perfil.</string>
+    <string name="play_profile_videos">Reproducir los videos del perfil en orden</string>
+    <string name="play_profile_videos_description">Reproduce los videos de un perfil en el orden de la pestaña que abriste, incluidos los que ya viste.</string>
+    <string name="media_filter_buttons">Mostrar botones para filtrar multimedia en los perfiles</string>
+    <string name="media_filter_buttons_description">Agrega al menú de tres puntos de un perfil botones que ocultan o muestran las respuestas y los GIF en la pestaña Multimedia.</string>
+    <string name="hide_profile_top_bar">Ocultar la barra superior al desplazarse por los perfiles</string>
+    <string name="hide_profile_top_bar_description">Oculta la barra superior de un perfil al desplazarte hacia abajo y la vuelve a mostrar al desplazarte hacia arriba.</string>
+    <string name="full_size_videos">Mostrar los videos del perfil a tamaño completo</string>
+    <string name="full_size_videos_description">Muestra los videos de la pestaña Multimedia de un perfil como publicaciones completas, no como miniaturas pequeñas.</string>
+    <string name="keep_video_overlay_hidden">Mantener ocultos los controles del video</string>
+    <string name="keep_video_overlay_hidden_description">Mantiene ocultos los controles del reproductor a pantalla completa al deslizar a otro video.</string>
+    <string name="center_full_screen_videos">Centrar videos a pantalla completa</string>
+    <string name="center_full_screen_videos_description">Centra los videos en toda la pantalla en el reproductor a pantalla completa, sin una barra negra reservada para los controles.</string>
+    <string name="hide_system_bars">Ocultar las barras del sistema sobre los videos</string>
+    <string name="hide_system_bars_description">Oculta las barras de estado y de navegación junto con los controles del reproductor a pantalla completa.</string>
 </resources>

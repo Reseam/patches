@@ -44,8 +44,7 @@ val disableAutoRefresh = patch(XPatchStrings.disableAutoRefresh) {
                 .next { calls(shouldRefresh) }
                 .next { resultOf(Type.Boolean) }.captureAs("refresh")
                 .after {
-                    val state = capture("timeline").field(timelineState)
-                        .callInterface(timelineState.type, "getValue", "()${Type.Object}")
+                    val state = capture("timeline").timelineState()
                     whenInstanceOf(state, loadedTimeline.descriptor) {
                         val type = state.cast(loadedTimeline.descriptor).field(loadedTimelineType)
                         for (home in HOME_TIMELINES) {
@@ -76,4 +75,4 @@ private val resumeRefresh = method("timelineResumeRefresh") {
     calls(shouldRefresh)
 }
 
-private val timelineType = klass("timelineType") { enumConstants(*HOME_TIMELINES.toTypedArray()) }
+internal val timelineType = klass("timelineType") { enumConstants(*HOME_TIMELINES.toTypedArray()) }

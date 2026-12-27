@@ -27,7 +27,7 @@
     <string name="open_post_links">ポストのリンクを開く</string>
     <string name="open_post_links_description">ポストのリンクを、「おすすめ」タイムラインの上ではなくポストそのもので開きます。</string>
     <string name="login_transfer">ログインのインポートとエクスポート</string>
-    <string name="login_transfer_description">ログイン情報をクリップボードにコピーし、貼り付けてログインできるようにします。</string>
+    <string name="login_transfer_description">ログイン情報をクリップボードにコピーし、貼り付けてログインやアカウントの追加ができるようにします。</string>
     <string name="download_button">ダウンロードボタン</string>
     <string name="download_button_description">写真、GIF、動画のあるポストにダウンロードボタンを追加します。</string>
     <string name="download_videos">動画をダウンロード</string>
@@ -36,6 +36,8 @@
     <string name="photo_picker_description">写真や動画を X のギャラリーとスマートフォンの写真選択画面のどちらで選ぶかを決められます。</string>
     <string name="save_all_media">すべてのメディアを保存</string>
     <string name="save_all_media_description">1 つ保存するときに、ポストのすべてのメディアを保存するか確認します。</string>
+    <string name="continue_thread_media">スレッド内の写真を続けて表示</string>
+    <string name="continue_thread_media_description">ポストの最後の写真からさらにスワイプすると、スレッド内の次のポストの写真を開きます。</string>
     <string name="save_media">メディアを保存</string>
     <string name="save_media_description">写真、動画、GIF をポストにちなんだ名前で、選んだフォルダに保存します。</string>
     <string name="show_sensitive_media">センシティブなメディアを表示</string>
@@ -130,4 +132,22 @@
     <string name="show_withheld_posts_description">あなたの国で表示制限されているポストとプロフィールを表示します。</string>
     <string name="translate_posts">ポストを翻訳</string>
     <string name="translate_posts_description">ポストを翻訳するサービスを選ぶか、翻訳をオフにできます。選んだサービスにはテキストが送られます。</string>
+    <string name="all_media_tab">プロフィールのメディアの「すべて」表示</string>
+    <string name="all_media_tab_description">プロフィールのメディアタブに「すべて」を追加し、画像と動画をまとめて表示します。</string>
+    <string name="hide_media_items">メディアタブの返信とGIFを非表示</string>
+    <string name="hide_media_items_description">プロフィールのメディアタブで、返信やGIFのみのポストを非表示にします。</string>
+    <string name="play_profile_videos">プロフィールの動画を順番に再生</string>
+    <string name="play_profile_videos_description">プロフィールの動画を、開いたタブの順番どおりに再生します。視聴済みの動画も含まれます。</string>
+    <string name="media_filter_buttons">プロフィールにメディアの絞り込みボタンを表示</string>
+    <string name="media_filter_buttons_description">メディアタブの返信とGIFの表示を切り替えるボタンを、プロフィールの三点メニューに追加します。</string>
+    <string name="hide_profile_top_bar">プロフィールのスクロール時に上部のバーを非表示</string>
+    <string name="hide_profile_top_bar_description">下にスクロールするとプロフィール上部のバーを隠し、上にスクロールすると再び表示します。</string>
+    <string name="full_size_videos">プロフィールの動画をフルサイズで表示</string>
+    <string name="full_size_videos_description">プロフィールのメディアタブの動画を、小さなサムネイルではなくポスト全体で表示します。</string>
+    <string name="keep_video_overlay_hidden">動画の操作ボタンを非表示のままにする</string>
+    <string name="keep_video_overlay_hidden_description">別の動画にスワイプしても、全画面プレーヤーの操作ボタンを非表示のままにします。</string>
+    <string name="center_full_screen_videos">全画面動画を中央に表示</string>
+    <string name="center_full_screen_videos_description">全画面プレーヤーで、操作ボタン用の黒い帯を空けずに動画を画面全体の中央に表示します。</string>
+    <string name="hide_system_bars">動画再生中にシステムバーを非表示</string>
+    <string name="hide_system_bars_description">全画面プレーヤーの操作ボタンと一緒に、ステータスバーとナビゲーションバーを非表示にします。</string>
 </resources>

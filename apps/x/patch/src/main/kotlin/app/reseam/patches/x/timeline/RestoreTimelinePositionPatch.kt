@@ -20,6 +20,7 @@ import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.fieldsByLabel
+import app.reseam.patches.x.core.labelledField
 import app.reseam.patches.x.core.userId
 import app.reseam.patches.x.core.userIdType
 import app.reseam.patches.x.core.xSettings
@@ -44,19 +45,18 @@ val restoreTimelinePosition = patch(XPatchStrings.restoreTimelinePosition) {
         )
 
         val position = fieldsByLabel(scrollPosition.method("toString"))
-        val entries = fieldsByLabel(loadedTimeline.method("toString")).getValue("timelineItems")
 
         ReadingPosition.entryId.implement { returnValue(param(0).cast(entryId.owner).callInterface(entryId.owner, entryId.name, entryId.proto)) }
         ReadingPosition.scrollPosition.implement { returnValue(newInstance(scrollPosition.descriptor, "(II)V", param(0), param(1))) }
         ReadingPosition.instructionType.implement { returnValue(param(0).cast(pageInstruction.descriptor).field(pageInstructionType)) }
         ReadingPosition.addedEntries.implement {
-            val added = param(0).cast(pageInstruction.descriptor).field(fieldsByLabel(pageInstruction.method("toString")).getValue("onTimelineAddEntries"))
+            val added = param(0).cast(pageInstruction.descriptor).field(pageInstruction.labelledField("onTimelineAddEntries"))
             whenNotNull(added) { returnValue(added.fieldOfType(ARRAY_LIST)) }
             returnNull()
         }
         ReadingPosition.addedEntryId.implement {
             val entry = param(0).cast(addedEntry.descriptor).fieldOfType(timelineEntry.descriptor)
-            returnValue(entry.field(fieldsByLabel(timelineEntry.method("toString")).getValue("entry_id")))
+            returnValue(entry.field(timelineEntry.labelledField("entry_id")))
         }
         appEntry { ReadingPosition.init(application) }
 
@@ -70,7 +70,7 @@ val restoreTimelinePosition = patch(XPatchStrings.restoreTimelinePosition) {
                         ReadingPosition.keep(
                             thisObject.fieldOfType(userIdType).field(userId),
                             loaded.field(loadedTimelineType),
-                            loaded.field(entries),
+                            loaded.field(timelineItems),
                             shown.field(position.getValue("firstVisibleItemIndex")),
                             shown.field(position.getValue("firstVisibleItemScrollOffset")),
                         )
@@ -85,7 +85,7 @@ val restoreTimelinePosition = patch(XPatchStrings.restoreTimelinePosition) {
                     val found = ReadingPosition.find(
                         thisObject.fieldOfType(userIdType).field(userId),
                         loaded.field(loadedTimelineType),
-                        loaded.field(entries),
+                        loaded.field(timelineItems),
                     )
                     whenNotNull(found) { returnValue(found.cast(scrollPosition.descriptor)) }
                 }
@@ -147,7 +147,7 @@ private val shownState = methodTarget("shownState") {
     }
 }
 
-private val timelinePost = klass("timelinePost") { strings("UrtTimelinePost(postResult=") }
+internal val timelinePost = klass("timelinePost") { strings("UrtTimelinePost(postResult=") }
 
 // Every kind of entry has an id. A post's other interfaces have text of their own, so its labelled id picks the getter.
 private val entryId = methodTarget("entryId") {

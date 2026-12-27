@@ -14,6 +14,7 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
+import app.reseam.patches.x.core.contextualPost
 import app.reseam.patches.x.core.xSettings
 import app.reseam.x.settings.MediaSettings
 import app.reseam.x.settings.XStrings
@@ -34,8 +35,6 @@ val showSensitiveMedia = patch(XPatchStrings.showSensitiveMedia) {
         }
     }
 }
-
-private val contextualPost = klass("contextualPost") { strings("ContextualPost(canonicalPost=", ", quotedPost=") }
 
 private val mediaVisibilityResults = klass("mediaVisibilityResults") { strings("MediaVisibilityResults(blurImageInterstitial=") }
 
