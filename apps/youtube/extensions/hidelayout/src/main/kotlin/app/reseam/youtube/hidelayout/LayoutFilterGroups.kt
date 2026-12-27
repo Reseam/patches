@@ -115,12 +115,10 @@ internal class LayoutFilterGroups(private val filtering: LayoutFiltering) {
                 }
             },
             FilterRule(PlayerSettings.hideNotifyMeButton, "set_reminder_button"),
-            // Related videos use the feeds' components; only the open watch page tells them apart.
             FilterRule(PlayerSettings.hideRelatedVideos, "video_lockup_with_attachment.e", "compact_video.e") {
-                it.index == 0 &&
-                    PlayerType.current == PlayerType.WATCH_WHILE_MAXIMIZED &&
-                    EngagementPanel.openPanelId.isEmpty()
+                it.index == 0 && isWatchPage()
             },
+            FilterRule(PlayerSettings.hideRelatedVideos, *communityPosts) { isWatchPage() },
             feedRule(AdsSettings.hidePaidPromotionLabel, "paid_content_overlay"),
             feedRule(FeedSettings.hidePlayables, "horizontal_gaming_shelf.e", "mini_game_card.e"),
             feedRule(PlayerSettings.hideFullscreenQuickActions, "quick_actions"),
@@ -153,14 +151,11 @@ internal class LayoutFilterGroups(private val filtering: LayoutFiltering) {
         FilterRule(setting, *patterns) { filtering.allowsFeedPath(it.path) && accepts(it) }
 }
 
-// A plain button can represent several header actions. Every kind present must be hidden.
-private fun hideHeaderActionButton(content: LithoComponent): Boolean {
-    val row = content.path.indexOf("channel_action_buttons_phone.e")
-    if (row < 0 || content.path.indexOf("|button.e", row) < 0) return false
-    val present =
-        headerActions.asSequence().filter { it.marker.check(content.buffer).isFiltered }.iterator()
-    return present.hasNext() && present.asSequence().all { it.setting.value }
-}
+// The buttons share the header's buffer; only a button's own element tells which one it is.
+private fun hideHeaderActionButton(content: LithoComponent): Boolean =
+    "channel_action_buttons_phone.e" in content.path &&
+        content.endsAt("button.e") &&
+        headerActions.any { it.setting.value && it.marker.check(content.elementBuffer).isFiltered }
 
 private val shelfHeaderPath = intArrayOf(1, 168777401, 5, 312131490, 20, 1)
 private const val SHELF_HEADER_COMMAND = 4
@@ -180,6 +175,10 @@ private fun isChannelBrowsePage(): Boolean =
     NavigationBar.isBackButtonVisible &&
         !NavigationBar.isSearchBarActive &&
         PlayerType.current != PlayerType.WATCH_WHILE_MAXIMIZED
+
+// Related videos and the posts between them use the feeds' components; only the open watch page tells them apart.
+private fun isWatchPage(): Boolean =
+    PlayerType.current == PlayerType.WATCH_WHILE_MAXIMIZED && EngagementPanel.openPanelId.isEmpty()
 
 private data class HeaderAction(val marker: ByteArrayFilterGroup, val setting: ToggleValue)
 

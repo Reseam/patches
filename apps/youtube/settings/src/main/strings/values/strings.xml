@@ -450,13 +450,14 @@
     <string name="hide_player_control_buttons_background">Hide player control button background</string>
     <string name="hide_player_previous_next_buttons">Hide previous and next buttons</string>
     <string name="hide_autoplay_preview">Hide autoplay preview</string>
-    <string name="hide_autoplay_preview_summary">Stops the autoplay preview from appearing over the player.</string>
+    <string name="hide_autoplay_preview_summary">Hides the small Up next card at the top of the player when a video ends.</string>
     <string name="hide_end_screen_cards">Hide end-screen cards</string>
     <string name="hide_end_screen_suggested_video">Hide end-screen suggested video</string>
-    <string name="hide_end_screen_suggested_video_summary">Hides the video suggested at the end when autoplay is off.</string>
+    <string name="hide_end_screen_suggested_video_summary">Hides the suggestion that fills the player at the end when autoplay is off. Hide autoplay preview hides the small Up next card.</string>
     <string name="hide_related_videos">Hide related videos</string>
     <string name="hide_related_videos_summary">Hides the videos listed below the player and comments.</string>
     <string name="hide_related_video_overlay">Hide related-video overlay</string>
+    <string name="hide_related_video_overlay_summary">Hides the related videos you can open over a fullscreen video. The More videos button then does nothing.</string>
     <string name="hide_timestamp">Hide timestamp</string>
     <string name="disable_player_popup_panels">Disable player popup panels</string>
     <string name="disable_player_popup_panels_summary">Stops panels such as live chat from opening by themselves. Panels you open still work.</string>

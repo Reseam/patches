@@ -6,6 +6,7 @@ package app.reseam.patches.youtube.internal
 
 import app.reseam.patch.ExtMethod
 import app.reseam.patch.PatchRuntime
+import app.reseam.patch.PointTarget
 import app.reseam.patch.ResourceScope
 import app.reseam.patch.RunList
 import app.reseam.patch.Type
@@ -67,21 +68,24 @@ internal fun bottomControlsInflate(bottomStub: Long) = method("bottom player con
     calls { params(); returns(Type.View) }
 }
 
+/** Where the row with the time and the fullscreen button is inflated, captured as `bottomControls`. */
+internal fun ResourceScope.bottomControls(): PointTarget =
+    bottomControlsInflate(id(BOTTOM_CONTROLS_STUB))
+        .point("bottom controls inflate result") {
+            invoke { params(); returns(Type.View) }
+        }
+        .next { opcode(Opcode.MOVE_RESULT_OBJECT) }
+        .captureAs("bottomControls", Type.View)
+
 /** Adds the registered buttons and their icons to both of YouTube's bottom control layouts. */
 internal fun PatchRuntime.addPlayerControlButtons() {
     val initializers = bottomInitializers.values
     val layouts = bottomLayouts.values.sortedBy { it.position }
     if (initializers.isNotEmpty()) {
-        bottomControlsInflate(resources.id(BOTTOM_CONTROLS_STUB))
-            .point("bottom controls inflate result") {
-                invoke { params(); returns(Type.View) }
-            }
-            .next { opcode(Opcode.MOVE_RESULT_OBJECT) }
-            .captureAs("bottomControls", Type.View)
-            .after {
-                initializers.forEach { call(it, capture("bottomControls")) }
-                PlayerControls.fitButtonRow(capture("bottomControls"))
-            }
+        resources.bottomControls().after {
+            initializers.forEach { call(it, capture("bottomControls")) }
+            PlayerControls.fitButtonRow(capture("bottomControls"))
+        }
     }
 
     val bold = boldPlayerButtons()

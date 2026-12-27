@@ -4,8 +4,10 @@
 package app.reseam.patches.youtube.layout
 
 import app.reseam.patch.Type
+import app.reseam.patch.after
 import app.reseam.patch.before
 import app.reseam.patch.classTarget
+import app.reseam.patch.dex.AccessFlags
 import app.reseam.patch.dex.Opcode
 import app.reseam.patch.dex.ref
 import app.reseam.patch.klass
@@ -31,7 +33,11 @@ val disableLayoutExperiments = patch(YouTubePatchStrings.disableLayoutExperiment
     settings(youTubeSettings, section(YouTubeSettingsPages.Advanced, YouTubeStrings.sectionLayout, AdvancedSettings.disableLayoutExperiments))
 
     execute {
-        bytecode.redirectCalls("org.chromium.net.UrlRequest\$Builder", "addHeader", LayoutExperiments.addHeader)
+        stateHeaders.after {
+            whenEnabled(AdvancedSettings.disableLayoutExperiments) {
+                LayoutExperiments.removeStateHeaders(result, thisObject.call(requestUrl))
+            }
+        }
 
         // A request whose body is built before its headers carries the same state in the body's client info.
         val body = methods("request body") { inClass(request); accesses { owner(CLIENT_INFO) } }
@@ -40,7 +46,7 @@ val disableLayoutExperiments = patch(YouTubePatchStrings.disableLayoutExperiment
         val configInfo = klass(body.field().ref.fieldType)
         body.captureAs("configInfo", configInfo.descriptor).before {
             whenEnabled(AdvancedSettings.disableLayoutExperiments) {
-                val reported = LayoutExperiments.withoutExperimentState(protobufBytes(capture("configInfo")))
+                val reported = LayoutExperiments.withoutExperimentState(protobufBytes(capture("configInfo")), thisObject.call(requestUrl))
                 capture("configInfo").assign(parseProtobuf(configInfo, "config info", reported))
             }
         }
@@ -49,6 +55,15 @@ val disableLayoutExperiments = patch(YouTubePatchStrings.disableLayoutExperiment
 
 private const val CLIENT_INFO = "com.google.protos.youtube.api.innertube.InnertubeContext\$ClientInfo"
 
+private val stateHeaders = method("experiment state headers") { strings("X-Youtube-Cold-Config-Data") }
+
 private val request = classTarget("request") {
-    bytecode.findClass(method("experiment state headers") { strings("X-Youtube-Cold-Config-Data") }.owner) ?: error("The request class is missing")
+    bytecode.findClass(stateHeaders.owner) ?: error("The request class is missing")
+}
+
+private val requestUrl = method("request url") {
+    inClass(request)
+    flags(AccessFlags.PUBLIC or AccessFlags.FINAL or AccessFlags.DECLARED_SYNCHRONIZED)
+    params()
+    returns(Type.String)
 }
