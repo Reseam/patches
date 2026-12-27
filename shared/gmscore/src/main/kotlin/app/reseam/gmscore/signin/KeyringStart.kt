@@ -11,7 +11,8 @@ import android.content.ServiceConnection
 import android.os.IBinder
 import app.reseam.bundle.mainThreadHandler
 
-private const val START_TIMEOUT_MILLIS = 3_000L
+private const val START_CHECK_MILLIS = 500L
+private const val START_CHECKS = 12
 
 private var checked = false
 
@@ -33,12 +34,19 @@ internal class KeyringStart(context: Context, private val onStarted: () -> Unit)
     }
 
     /** Runs [onBlocked] instead when there is no answer in time. */
-    fun orBlocked(onBlocked: () -> Unit): KeyringStart = apply {
+    fun orBlocked(onBlocked: () -> Unit): KeyringStart = apply { awaitAnswer(START_CHECKS, onBlocked) }
+
+    // The app's start can hold the main thread, where the answer arrives, for seconds. Counting checks leaves that time out.
+    private fun awaitAnswer(checksLeft: Int, onBlocked: () -> Unit) {
         handler.postDelayed({
-            stop()
-            keyringBlocked = true
-            onBlocked()
-        }, START_TIMEOUT_MILLIS)
+            if (checksLeft > 1) {
+                awaitAnswer(checksLeft - 1, onBlocked)
+            } else {
+                stop()
+                keyringBlocked = true
+                onBlocked()
+            }
+        }, START_CHECK_MILLIS)
     }
 
     fun stop() {

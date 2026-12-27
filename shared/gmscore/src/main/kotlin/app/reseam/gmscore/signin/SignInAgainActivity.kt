@@ -25,12 +25,14 @@ internal fun askToSignInAgain(activity: Activity) {
     activity.startActivity(Intent(activity, SignInAgainActivity::class.java))
 }
 
-/** Asks for a new sign-in to an account the app kept itself before Reseam Keyring. */
+/** Asks for a new sign-in to an account the app kept itself before Reseam Keyring, or that Google no longer accepts. */
 @Export
 class SignInAgainActivity : Activity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         clearSystemBars()
+        // Google's apps explain a refused account themselves before they open this.
+        if (!isSignedOut(this)) return signIn()
         var signingIn = false
         ReseamPatches.bundle().ui(this).dialog()
             .title(GmsCoreStrings.signInAgainTitle)

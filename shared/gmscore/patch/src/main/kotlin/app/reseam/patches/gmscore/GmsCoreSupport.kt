@@ -116,6 +116,13 @@ fun gmsCoreSupportFor(
         replaceAppLogins(newPackage)
         // Play services checks stop reporting it missing only while GmsCore stands in for it.
         playServicesChecks.forEach { before { whenTrue(PlayServicesProvider.usesGmsCore()) { returnVoid() } } }
+        PlayServicesProvider.playServicesStatus.implement {
+            // An instance check is GoogleApiAvailabilityLight's, which has a public constructor.
+            returnValue(
+                if (availabilityCheck.method.isStatic) call(availabilityCheck, param(0), int(0))
+                else newInstance(availabilityCheck.owner).call(availabilityCheck, param(0), int(0)),
+            )
+        }
         availabilityCheck.before { whenTrue(PlayServicesProvider.usesGmsCore()) { returnValue(int(0)) } }
         mainActivityOnCreate.after { GmsCoreSupport.check(activity()) }
         manifest.addActivity(className(SignInChoiceActivity.descriptor)) {

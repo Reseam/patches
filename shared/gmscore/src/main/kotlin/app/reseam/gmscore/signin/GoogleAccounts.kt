@@ -7,11 +7,13 @@ import android.accounts.Account
 import android.accounts.AccountManager
 import android.accounts.AccountsException
 import android.content.Context
+import android.content.Intent
 import android.os.Bundle
 import java.io.IOException
 
 private const val KEY_ERROR = "Error"
 private const val NETWORK_ERROR = "NetworkError"
+private const val KEY_RECOVERY = "userRecoveryIntent"
 private const val OPTION_NONCE = "nonce"
 private const val RESULT_EXPIRES_AT = "expiresAt"
 private const val RESULT_SCOPES = "scopes"
@@ -68,6 +70,7 @@ internal class GoogleAccounts(private val context: Context) {
             putString(KEY_ERROR, "OK")
         } catch (exception: AuthException) {
             putString(KEY_ERROR, exception.error)
+            putParcelable(KEY_RECOVERY, Intent(context, SignInAgainActivity::class.java))
         } catch (_: IOException) {
             putString(KEY_ERROR, NETWORK_ERROR)
         }
