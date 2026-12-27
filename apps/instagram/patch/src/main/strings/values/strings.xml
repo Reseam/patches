@@ -94,4 +94,6 @@
     <string name="hide_story_tray_description">Hides the stories at the top of Home.</string>
     <string name="story_ring_size">Story ring size</string>
     <string name="story_ring_size_description">Changes the size of the story circles at the top of Home.</string>
+    <string name="keep_app_modules">Keep app modules</string>
+    <string name="keep_app_modules_description">Stops Instagram from removing parts of itself through the Play Store. After that, Android asks before every update from Reseam Manager.</string>
 </resources>
