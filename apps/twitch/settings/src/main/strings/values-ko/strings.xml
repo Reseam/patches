@@ -4,9 +4,9 @@
     <string name="block_embedded_ads">삽입 광고 차단</string>
     <string name="block_embedded_ads_summary">광고 없는 방송이 재생되는 동안에는 드롭스가 집계되지 않을 수 있습니다.</string>
     <string name="embedded_ads_method">광고 없는 방송</string>
-    <string name="embedded_ads_method_summary">프록시는 방송 전체를 제공하고, 스왑은 광고 시간에만 Twitch 팝아웃 플레이어의 방송을 재생합니다.</string>
-    <string name="embedded_ads_method_proxy">프록시</string>
+    <string name="embedded_ads_method_summary">프록시는 방송 전체를 제공하고, 스왑은 광고 시간에만 Twitch의 방송 녹화본이나 다른 Twitch 플레이어의 방송을 재생합니다.</string>
     <string name="embedded_ads_method_swap">스왑</string>
+    <string name="embedded_ads_method_proxy">프록시</string>
     <string name="embedded_ads_proxy">광고 없는 프록시</string>
     <string name="embedded_ads_proxy_summary">프록시는 사용자의 IP 주소와 시청하는 채널을 알 수 있습니다.</string>
     <string name="embedded_ads_proxy_custom">사용자 지정</string>

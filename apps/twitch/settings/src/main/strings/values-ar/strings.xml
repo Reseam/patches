@@ -4,9 +4,9 @@
     <string name="block_embedded_ads">حظر الإعلانات المضمَّنة</string>
     <string name="block_embedded_ads_summary">قد لا تُحتسب المكافآت (Drops) أثناء تشغيل بث خالٍ من الإعلانات.</string>
     <string name="embedded_ads_method">بث بلا إعلانات</string>
-    <string name="embedded_ads_method_summary">يقدّم الخادم الوكيل البث بأكمله، بينما يشغّل التبديل بث مشغّل Twitch المنبثق أثناء فواصل الإعلانات.</string>
-    <string name="embedded_ads_method_proxy">خادم وكيل</string>
+    <string name="embedded_ads_method_summary">يقدّم الخادم الوكيل البث بأكمله، بينما يشغّل التبديل أثناء فواصل الإعلانات تسجيل Twitch للبث، أو بث مشغّل آخر من Twitch.</string>
     <string name="embedded_ads_method_swap">تبديل</string>
+    <string name="embedded_ads_method_proxy">خادم وكيل</string>
     <string name="embedded_ads_proxy">خادم وكيل بلا إعلانات</string>
     <string name="embedded_ads_proxy_summary">يرى الخادم الوكيل عنوان IP الخاص بك والقنوات التي تشاهدها.</string>
     <string name="embedded_ads_proxy_custom">مخصص</string>

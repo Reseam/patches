@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">Блокировать встроенную рекламу</string>
-    <string name="block_embedded_ads_description">Воспроизводит прямые трансляции без встроенной в них рекламы — через сторонний прокси или всплывающий плеер Twitch.</string>
+    <string name="block_embedded_ads_description">Воспроизводит прямые трансляции без встроенной в них рекламы — через сторонний прокси либо из записи самого Twitch и других его плееров.</string>
     <string name="block_video_ads">Блокировать видеорекламу</string>
     <string name="block_video_ads_description">Блокирует рекламу, которую Twitch запрашивает сам, но для рекламы внутри прямых трансляций нужна «Блокировать встроенную рекламу».</string>
     <string name="ignore_ad_events">Игнорировать рекламные события</string>

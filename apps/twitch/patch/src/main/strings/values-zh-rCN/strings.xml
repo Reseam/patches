@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">阻止嵌入式广告</string>
-    <string name="block_embedded_ads_description">通过第三方代理或 Twitch 的弹出播放器播放直播，去除其中内嵌的广告。</string>
+    <string name="block_embedded_ads_description">通过第三方代理，或 Twitch 自己的录像和其他播放器播放直播，去除其中内嵌的广告。</string>
     <string name="block_video_ads">阻止视频广告</string>
     <string name="block_video_ads_description">阻止 Twitch 自己请求的广告，但直播中的广告需要“阻止嵌入式广告”。</string>
     <string name="ignore_ad_events">忽略广告事件</string>

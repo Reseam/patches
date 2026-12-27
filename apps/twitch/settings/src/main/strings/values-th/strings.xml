@@ -4,9 +4,9 @@
     <string name="block_embedded_ads">บล็อกโฆษณาที่ฝังไว้</string>
     <string name="block_embedded_ads_summary">Drops อาจไม่ถูกนับขณะที่เล่นสตรีมแบบไม่มีโฆษณา</string>
     <string name="embedded_ads_method">สตรีมไร้โฆษณา</string>
-    <string name="embedded_ads_method_summary">พร็อกซีจะส่งสตรีมทั้งหมด ส่วนการสลับจะเล่นสตรีมจากเครื่องเล่นป็อปเอาต์ของ Twitch เฉพาะช่วงพักโฆษณา</string>
-    <string name="embedded_ads_method_proxy">พร็อกซี</string>
+    <string name="embedded_ads_method_summary">พร็อกซีจะส่งสตรีมทั้งหมด ส่วนการสลับจะเล่นการบันทึกสตรีมของ Twitch หรือสตรีมจากเครื่องเล่นอื่นของ Twitch เฉพาะช่วงพักโฆษณา</string>
     <string name="embedded_ads_method_swap">สลับ</string>
+    <string name="embedded_ads_method_proxy">พร็อกซี</string>
     <string name="embedded_ads_proxy">พร็อกซีไม่มีโฆษณา</string>
     <string name="embedded_ads_proxy_summary">พร็อกซีจะเห็นที่อยู่ IP ของคุณและช่องที่คุณรับชม</string>
     <string name="embedded_ads_proxy_custom">กำหนดเอง</string>

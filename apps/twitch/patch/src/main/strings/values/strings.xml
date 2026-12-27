@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">Block embedded ads</string>
-    <string name="block_embedded_ads_description">Plays live streams without the ads inside them, from a third-party proxy or from Twitch\'s popout player.</string>
+    <string name="block_embedded_ads_description">Plays live streams without the ads inside them, from a third-party proxy or from Twitch\'s own recording and other players.</string>
     <string name="block_video_ads">Block video ads</string>
     <string name="block_video_ads_description">Blocks the ads Twitch requests itself, but ads inside live streams need Block embedded ads.</string>
     <string name="ignore_ad_events">Ignore ad events</string>

@@ -4,9 +4,9 @@
     <string name="block_embedded_ads">Blocca gli annunci incorporati</string>
     <string name="block_embedded_ads_summary">I drop potrebbero non essere conteggiati mentre è in riproduzione uno stream senza pubblicità.</string>
     <string name="embedded_ads_method">Stream senza pubblicità</string>
-    <string name="embedded_ads_method_summary">Un proxy fornisce l\'intero stream, mentre lo scambio riproduce lo stream del lettore a comparsa di Twitch durante le pause pubblicitarie.</string>
-    <string name="embedded_ads_method_proxy">Proxy</string>
+    <string name="embedded_ads_method_summary">Un proxy fornisce l\'intero stream, mentre lo scambio riproduce la registrazione dello stream fatta da Twitch, o lo stream di un altro lettore Twitch, durante le pause pubblicitarie.</string>
     <string name="embedded_ads_method_swap">Scambio</string>
+    <string name="embedded_ads_method_proxy">Proxy</string>
     <string name="embedded_ads_proxy">Proxy senza annunci</string>
     <string name="embedded_ads_proxy_summary">Il proxy vede il tuo indirizzo IP e i canali che guardi.</string>
     <string name="embedded_ads_proxy_custom">Personalizzato</string>

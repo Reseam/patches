@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">Gömülü reklamları engelle</string>
-    <string name="block_embedded_ads_description">Canlı yayınları içindeki reklamlar olmadan oynatır; üçüncü taraf bir proxy veya Twitch\'in açılır oynatıcısı üzerinden.</string>
+    <string name="block_embedded_ads_description">Canlı yayınları içindeki reklamlar olmadan oynatır; üçüncü taraf bir proxy veya Twitch\'in kendi kaydı ve diğer oynatıcıları üzerinden.</string>
     <string name="block_video_ads">Video reklamlarını engelle</string>
     <string name="block_video_ads_description">Twitch\'in kendisinin istediği reklamları engeller, ancak canlı yayınların içindeki reklamlar için Gömülü reklamları engelle gerekir.</string>
     <string name="ignore_ad_events">Reklam olaylarını yok say</string>

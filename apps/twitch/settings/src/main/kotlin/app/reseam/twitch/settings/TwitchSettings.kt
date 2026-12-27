@@ -12,7 +12,7 @@ import app.reseam.patch.settings.toggle
 
 object AdsSettings : SettingsGroup(TwitchStrings) {
     val blockVideoAds by toggle(default = true, icon = Vector.lucide("megaphone-off"))
-    val blockEmbeddedAds by toggle(default = false, icon = Vector.lucide("monitor-off"))
+    val blockEmbeddedAds by toggle(default = true, icon = Vector.lucide("monitor-off"))
     val embeddedAdsMethod by
         choice(
             default = "swap",
