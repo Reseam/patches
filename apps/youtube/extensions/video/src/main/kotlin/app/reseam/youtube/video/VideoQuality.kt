@@ -8,7 +8,6 @@ import app.reseam.bundle.Logger
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.debug
 import app.reseam.youtube.player.Event
-import app.reseam.youtube.player.ShortsPlayer
 
 @Export
 object VideoQuality {
@@ -77,19 +76,24 @@ object VideoQuality {
             Logger.debug { "Video qualities: ${qualities.contentToString()}" }
         }
         val index = originalIndex.coerceIn(qualities.indices)
-        qualities[index]?.takeIf { it.patch_getResolution() != AUTOMATIC }?.let { current = it }
+        val selected = qualities[index]
+        if (selected != null && selected.patch_getResolution() != AUTOMATIC) {
+            current = selected
+            needsUpdating = false
+            return index
+        }
         if (needsUpdating) needsUpdating = false else if (!changed) return index
         val desiredResolution = desiredResolution()
         if (desiredResolution == AUTOMATIC) return index
-        Logger.debug { "Desired video resolution: $desiredResolution" }
 
+        // The video already plays at this quality, but the menu still says Auto.
         val desired =
             qualities.indices.firstOrNull { i ->
                 val resolution = qualities[i]?.patch_getResolution() ?: return@firstOrNull false
                 (resolution != AUTOMATIC && resolution <= desiredResolution) ||
                     i == qualities.lastIndex
             } ?: return index
-        if (desired != index || !ShortsPlayer.isOpen) change(qualities[desired])
+        current = qualities[desired]
         return desired
     }
 

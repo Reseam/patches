@@ -60,7 +60,7 @@ internal object SponsorBlockPlayback {
             SponsorBlockSettings.sbEnabled.value &&
                 !adPlaying &&
                 !VideoInformation.lastVideoIdIsShort &&
-                !ShortsPlayer.isOpen &&
+                !ShortsPlayer.isActive &&
                 SponsorBlockSession.isCurrent
 
     val estimatedTime: Long

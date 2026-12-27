@@ -8,6 +8,7 @@ package app.reseam.youtube.quality
 
 import android.net.ConnectivityManager
 import android.net.NetworkCapabilities
+import android.util.LruCache
 import app.reseam.bundle.Logger
 import app.reseam.runtime.ChoiceValue
 import app.reseam.runtime.Export
@@ -28,24 +29,43 @@ private val onMobileData: Boolean
             ?.hasTransport(NetworkCapabilities.TRANSPORT_CELLULAR) == true
     }
 
-private val wifiQualitySetting: ChoiceValue
-    get() = if (ShortsPlayer.isActive) VideoSettings.shortsQualityDefault else VideoSettings.videoQualityDefault
+private fun wifiQualitySetting(isShort: Boolean): ChoiceValue =
+    if (isShort) VideoSettings.shortsQualityDefault else VideoSettings.videoQualityDefault
 
-private val networkQualitySetting: ChoiceValue
-    get() =
-        when {
-            !onMobileData -> wifiQualitySetting
-            ShortsPlayer.isActive -> VideoSettings.shortsQualityDefaultMobile
-            else -> VideoSettings.videoQualityDefaultMobile
-        }
-
-val defaultQualityResolution: Int
-    get() {
-        val resolution =
-            networkQualitySetting.value.takeUnless { it == SAME_AS_WIFI }
-                ?: wifiQualitySetting.value
-        return resolution.toIntOrNull() ?: VideoQuality.AUTOMATIC
+private fun networkQualitySetting(isShort: Boolean): ChoiceValue =
+    when {
+        !onMobileData -> wifiQualitySetting(isShort)
+        isShort -> VideoSettings.shortsQualityDefaultMobile
+        else -> VideoSettings.videoQualityDefaultMobile
     }
+
+private fun defaultResolution(isShort: Boolean): Int {
+    val resolution =
+        networkQualitySetting(isShort).value.takeUnless { it == SAME_AS_WIFI }
+            ?: wifiQualitySetting(isShort).value
+    return resolution.toIntOrNull() ?: VideoQuality.AUTOMATIC
+}
+
+internal val defaultQualityResolution: Int
+    get() = defaultResolution(ShortsPlayer.isActive)
+
+private const val REMEMBERED_PLAYBACKS = 32
+private val started = LruCache<String, Boolean>(REMEMBERED_PLAYBACKS)
+
+/**
+ * Stores the default quality for [playback] before YouTube picks its first stream. Changed once it plays,
+ * YouTube drops what it loaded and a Short starts over.
+ */
+@Export
+fun choosingStream(store: Any, playback: String?) {
+    if (playback.isNullOrEmpty() || started.put(playback, true) != null) return
+    val resolution = defaultResolution(VideoInformation.lastVideoIdIsShort)
+    if (resolution == VideoQuality.AUTOMATIC) return
+    Logger.debug { "Starting $playback at $resolution" }
+    storeQuality(store, resolution, playback)
+}
+
+@Export external fun storeQuality(store: Any, resolution: Int, playback: String)
 
 @Export
 fun newVideoStarted(controller: VideoInformation.PlaybackController) {
@@ -55,7 +75,7 @@ fun newVideoStarted(controller: VideoInformation.PlaybackController) {
 @Export
 fun userChangedQuality(resolution: Int) {
     if (!VideoSettings.rememberVideoQuality.value) return
-    networkQualitySetting.value = resolution.toString()
+    networkQualitySetting(ShortsPlayer.isActive).value = resolution.toString()
     Logger.debug { "Remembered video quality: $resolution" }
 }
 

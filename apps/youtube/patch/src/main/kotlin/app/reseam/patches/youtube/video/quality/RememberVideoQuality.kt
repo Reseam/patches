@@ -6,6 +6,7 @@ package app.reseam.patches.youtube.video.quality
 
 import app.reseam.patch.Type
 import app.reseam.patch.before
+import app.reseam.patch.classTarget
 import app.reseam.patch.dex.AccessFlags
 import app.reseam.patch.dex.parameterTypes
 import app.reseam.patch.klass
@@ -19,7 +20,10 @@ import app.reseam.patches.youtube.core.YouTubeSettingsPages
 import app.reseam.patches.youtube.core.youTubeSettings
 import app.reseam.patches.youtube.internal.onCreateHook
 import app.reseam.patches.youtube.internal.playerTypeHook
+import app.reseam.patches.youtube.internal.qualityStore
 import app.reseam.patches.youtube.internal.setPlaybackSpeedMethod
+import app.reseam.patches.youtube.internal.storePickedQuality
+import app.reseam.patches.youtube.internal.streamChoice
 import app.reseam.patches.youtube.internal.videoInformationHook
 import app.reseam.patches.youtube.internal.videoQualityClass
 import app.reseam.youtube.quality.bindings.RememberVideoQuality
@@ -31,7 +35,7 @@ private val qualityMenuParent = method("video quality menu parent") {
     returns(Type.Void)
 }
 
-private val qualityMenuClass = app.reseam.patch.classTarget("video quality menu class") {
+private val qualityMenuClass = classTarget("video quality menu class") {
     bytecode.findClass(qualityMenuParent.owner) ?: error("The video quality menu class is missing")
 }
 
@@ -70,6 +74,13 @@ val rememberVideoQuality = patch(YouTubePatchStrings.rememberVideoQuality) {
 
     execute {
         onCreateHook(RememberVideoQuality.newVideoStarted)
+        streamChoice.before {
+            RememberVideoQuality.choosingStream(thisObject.fieldOfType(qualityStore.descriptor), param(2))
+        }
+        RememberVideoQuality.storeQuality.implement {
+            storePickedQuality(store = param(0), resolution = param(1), playback = param(2))
+            returnVoid()
+        }
         qualityChangedValue.before { RememberVideoQuality.userChangedQuality(capture("quality")) }
         qualityItemClick.before { RememberVideoQuality.userChangedShortsQuality(param(2)) }
     }

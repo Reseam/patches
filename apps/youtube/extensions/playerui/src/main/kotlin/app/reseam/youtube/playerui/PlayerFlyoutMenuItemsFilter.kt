@@ -117,6 +117,6 @@ class PlayerFlyoutMenuItemsFilter : Filter() {
 
     private fun hideFlyoutItem(content: LithoComponent): Boolean =
         content.index == 0 &&
-            !ShortsPlayer.isOpen &&
+            !ShortsPlayer.isActive &&
             flyoutGroups.check(content.buffer).isFiltered
 }
