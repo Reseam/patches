@@ -27,6 +27,8 @@
     <string name="download_folder_summary">محل ذخیرهٔ عکس‌ها، ویدیوها و GIFها. پیش‌فرض گالری را نگه دارید یا پوشه‌ای انتخاب کنید.</string>
     <string name="download_file_name">نام فایل</string>
     <string name="download_file_name_summary">رسانه‌های ذخیره‌شده را بر اساس پستشان با {username}، {name}، {post_id}، {date}، {time}، {n} (جایگاهش در پست) و {media_id} نام‌گذاری می‌کند. برای نگه داشتن نام‌های X خالی بگذارید.</string>
+    <string name="gif_format">ذخیرهٔ GIFها به‌صورت</string>
+    <string name="gif_format_summary">GIFهای X ویدیوی MP4 هستند. GIF واقعی حجم بیشتر و رنگ‌های کمتری دارد و ذخیرهٔ آن بیشتر طول می‌کشد.</string>
     <string name="save_all_media">پرسش برای انتخاب رسانه</string>
     <string name="save_all_media_summary">وقتی پستی چند عکس، GIF یا ویدیو دارد، می‌پرسد کدام ذخیره شود.</string>
     <string name="continue_thread_media">ادامهٔ عکس‌ها در رشته‌پست‌ها</string>
@@ -67,6 +69,8 @@
     <string name="hide_grok_tab">پنهان کردن برگهٔ Grok</string>
     <string name="hide_grok_post_button">پنهان کردن Grok در پست‌ها و نمایه‌ها</string>
     <string name="hide_grok_post_button_summary">دکمه‌های «توضیح این پست» و «از Grok بپرسید» را پنهان می‌کند.</string>
+    <string name="keep_view_counts">نگه داشتن تعداد بازدید در پست‌ها</string>
+    <string name="keep_view_counts_summary">X به‌جای آن Grok را می‌گذارد. این گزینه Grok را به بالای پست می‌برد.</string>
     <string name="hide_grok_drawer_entry">پنهان کردن Grok در منوی کناری</string>
     <string name="hide_grok_drawer_entry_summary">«دریافت Grok» و ربات Grok را پنهان می‌کند.</string>
     <string name="hide_grok_prompts">پنهان کردن درخواست‌های Grok و Imagine</string>

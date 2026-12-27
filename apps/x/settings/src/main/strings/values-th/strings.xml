@@ -27,6 +27,8 @@
     <string name="download_folder_summary">ตำแหน่งที่จัดเก็บรูปภาพ วิดีโอ และ GIF ที่บันทึก ใช้แกลเลอรีที่เป็นค่าเริ่มต้นหรือเลือกโฟลเดอร์</string>
     <string name="download_file_name">ชื่อไฟล์</string>
     <string name="download_file_name_summary">ตั้งชื่อสื่อที่บันทึกตามโพสต์ด้วย {username}, {name}, {post_id}, {date}, {time}, {n} (ลำดับในโพสต์) และ {media_id} เว้นว่างไว้เพื่อใช้ชื่อของ X</string>
+    <string name="gif_format">บันทึก GIF เป็น</string>
+    <string name="gif_format_summary">GIF ของ X เป็นวิดีโอ MP4 ส่วน GIF จริงมีขนาดใหญ่กว่า มีสีน้อยกว่า และใช้เวลาบันทึกนานกว่า</string>
     <string name="save_all_media">ถามว่าจะบันทึกสื่อใด</string>
     <string name="save_all_media_summary">เมื่อโพสต์มีรูปภาพ GIF หรือวิดีโอหลายรายการ ระบบจะถามว่าจะบันทึกรายการใด</string>
     <string name="continue_thread_media">ดูรูปภาพต่อเนื่องในเธรด</string>
@@ -66,6 +68,8 @@
     <string name="hide_grok_tab">ซ่อนแท็บ Grok</string>
     <string name="hide_grok_post_button">ซ่อน Grok ในโพสต์และโปรไฟล์</string>
     <string name="hide_grok_post_button_summary">ซ่อนปุ่ม \"อธิบายโพสต์นี้\" และ \"ถาม Grok\"</string>
+    <string name="keep_view_counts">คงยอดดูไว้ในโพสต์</string>
+    <string name="keep_view_counts_summary">X วาง Grok ไว้แทนยอดดู ตัวเลือกนี้จะย้าย Grok ไปไว้ด้านบนของโพสต์</string>
     <string name="hide_grok_drawer_entry">ซ่อน Grok ในลิ้นชัก</string>
     <string name="hide_grok_drawer_entry_summary">ซ่อน \"รับ Grok\" และบอต Grok</string>
     <string name="hide_grok_prompts">ซ่อนข้อความชวนของ Grok และ Imagine</string>

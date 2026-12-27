@@ -27,6 +27,8 @@
     <string name="download_folder_summary">Nơi lưu ảnh, video và GIF. Giữ thư viện ảnh mặc định hoặc chọn một thư mục.</string>
     <string name="download_file_name">Tên tệp</string>
     <string name="download_file_name_summary">Đặt tên cho nội dung đã lưu theo bài đăng bằng {username}, {name}, {post_id}, {date}, {time}, {n} (vị trí trong bài đăng) và {media_id}. Để trống để giữ tên của X.</string>
+    <string name="gif_format">Lưu GIF dưới dạng</string>
+    <string name="gif_format_summary">GIF của X là video MP4. GIF thật có dung lượng lớn hơn, ít màu hơn và lưu lâu hơn.</string>
     <string name="save_all_media">Hỏi nên lưu nội dung nào</string>
     <string name="save_all_media_summary">Khi một bài đăng có nhiều ảnh, GIF hoặc video, hỏi bạn muốn lưu những mục nào.</string>
     <string name="continue_thread_media">Xem tiếp ảnh trong chuỗi bài đăng</string>
@@ -66,6 +68,8 @@
     <string name="hide_grok_tab">Ẩn tab Grok</string>
     <string name="hide_grok_post_button">Ẩn Grok trên bài đăng và hồ sơ</string>
     <string name="hide_grok_post_button_summary">Ẩn các nút Giải thích bài đăng này và Hỏi Grok.</string>
+    <string name="keep_view_counts">Giữ số lượt xem trên bài đăng</string>
+    <string name="keep_view_counts_summary">X đặt Grok vào chỗ đó. Tùy chọn này chuyển Grok lên đầu bài đăng.</string>
     <string name="hide_grok_drawer_entry">Ẩn Grok trong ngăn</string>
     <string name="hide_grok_drawer_entry_summary">Ẩn Tải Grok và bot Grok.</string>
     <string name="hide_grok_prompts">Ẩn lời nhắc Grok và Imagine</string>

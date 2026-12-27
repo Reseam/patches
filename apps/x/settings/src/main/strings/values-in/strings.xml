@@ -27,6 +27,8 @@
     <string name="download_folder_summary">Tempat foto, video, dan GIF yang disimpan. Biarkan galeri default atau pilih folder.</string>
     <string name="download_file_name">Nama file</string>
     <string name="download_file_name_summary">Menamai media yang disimpan sesuai postingannya dengan {username}, {name}, {post_id}, {date}, {time}, {n} (urutannya di postingan), dan {media_id}. Kosongkan untuk mempertahankan nama dari X.</string>
+    <string name="gif_format">Simpan GIF sebagai</string>
+    <string name="gif_format_summary">GIF di X adalah video MP4. GIF asli berukuran lebih besar, warnanya lebih sedikit, dan lebih lama disimpan.</string>
     <string name="save_all_media">Tanyakan media mana yang disimpan</string>
     <string name="save_all_media_summary">Jika sebuah postingan memiliki beberapa foto, GIF, atau video, menanyakan mana yang akan disimpan.</string>
     <string name="continue_thread_media">Lanjutkan foto di seluruh utas</string>
@@ -66,6 +68,8 @@
     <string name="hide_grok_tab">Sembunyikan tab Grok</string>
     <string name="hide_grok_post_button">Sembunyikan Grok di postingan dan profil</string>
     <string name="hide_grok_post_button_summary">Menyembunyikan tombol Jelaskan postingan ini dan Tanya Grok.</string>
+    <string name="keep_view_counts">Pertahankan jumlah tayangan di postingan</string>
+    <string name="keep_view_counts_summary">X menaruh Grok di tempatnya. Opsi ini memindahkan Grok ke bagian atas postingan.</string>
     <string name="hide_grok_drawer_entry">Sembunyikan Grok di laci</string>
     <string name="hide_grok_drawer_entry_summary">Menyembunyikan Dapatkan Grok dan bot Grok.</string>
     <string name="hide_grok_prompts">Sembunyikan ajakan Grok dan Imagine</string>

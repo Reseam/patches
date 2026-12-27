@@ -27,6 +27,8 @@
     <string name="download_folder_summary">保存した写真、動画、GIF の保存先。ギャラリーのデフォルトのままにするか、フォルダを選びます。</string>
     <string name="download_file_name">ファイル名</string>
     <string name="download_file_name_summary">保存したメディアに {username}、{name}、{post_id}、{date}、{time}、{n}（ポスト内の順番）、{media_id} を使ってポストにちなんだ名前を付けます。空欄にすると X の名前のままです。</string>
+    <string name="gif_format">GIFの保存形式</string>
+    <string name="gif_format_summary">X の GIF は MP4 動画です。本物の GIF はサイズが大きく、色数が少なく、保存に時間がかかります。</string>
     <string name="save_all_media">保存するメディアを確認する</string>
     <string name="save_all_media_summary">ポストに複数の写真、GIF、動画があるとき、どれを保存するか確認します。</string>
     <string name="continue_thread_media">スレッド内の写真を続けて表示</string>
@@ -66,6 +68,8 @@
     <string name="hide_grok_tab">Grok タブを非表示</string>
     <string name="hide_grok_post_button">ポストとプロフィールの Grok を非表示</string>
     <string name="hide_grok_post_button_summary">「このポストを説明」と「Grok に質問」ボタンを非表示にします。</string>
+    <string name="keep_view_counts">ポストの表示回数を残す</string>
+    <string name="keep_view_counts_summary">X は表示回数の代わりに Grok を表示します。オンにすると、Grok はポストの上部に移動します。</string>
     <string name="hide_grok_drawer_entry">ドロワーの Grok を非表示</string>
     <string name="hide_grok_drawer_entry_summary">「Grok を入手」と Grok ボットを非表示にします。</string>
     <string name="hide_grok_prompts">Grok と Imagine の案内を非表示</string>

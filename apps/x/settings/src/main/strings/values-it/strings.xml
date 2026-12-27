@@ -27,6 +27,8 @@
     <string name="download_folder_summary">Dove finiscono foto, video e GIF salvati. Mantieni la galleria predefinita o scegli una cartella.</string>
     <string name="download_file_name">Nome del file</string>
     <string name="download_file_name_summary">Dà ai media salvati il nome del loro post con {username}, {name}, {post_id}, {date}, {time}, {n} (la posizione nel post) e {media_id}. Lascia vuoto per mantenere i nomi di X.</string>
+    <string name="gif_format">Salva le GIF come</string>
+    <string name="gif_format_summary">Le GIF di X sono video MP4. Una vera GIF è più pesante, ha meno colori e richiede più tempo per il salvataggio.</string>
     <string name="save_all_media">Chiedi quali contenuti salvare</string>
     <string name="save_all_media_summary">Quando un post ha più foto, GIF o video, chiede quali salvare.</string>
     <string name="continue_thread_media">Continua le foto nei thread</string>
@@ -67,6 +69,8 @@
     <string name="hide_grok_tab">Nascondi la scheda Grok</string>
     <string name="hide_grok_post_button">Nascondi Grok su post e profili</string>
     <string name="hide_grok_post_button_summary">Nasconde i pulsanti Spiega questo post e Chiedi a Grok.</string>
+    <string name="keep_view_counts">Mantieni il numero di visualizzazioni sui post</string>
+    <string name="keep_view_counts_summary">X mette Grok al suo posto. Così Grok si sposta in cima al post.</string>
     <string name="hide_grok_drawer_entry">Nascondi Grok nel menu laterale</string>
     <string name="hide_grok_drawer_entry_summary">Nasconde Ottieni Grok e il bot Grok.</string>
     <string name="hide_grok_prompts">Nascondi gli inviti di Grok e Imagine</string>

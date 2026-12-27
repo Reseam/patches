@@ -27,6 +27,8 @@
     <string name="download_folder_summary">Kaydedilen fotoğrafların, videoların ve GIF\'lerin gideceği yer. Varsayılan galeriyi koruyun veya bir klasör seçin.</string>
     <string name="download_file_name">Dosya adı</string>
     <string name="download_file_name_summary">Kaydedilen medyayı gönderisine göre {username}, {name}, {post_id}, {date}, {time}, {n} (gönderideki sırası) ve {media_id} ile adlandırır. X\'in adlarını korumak için boş bırakın.</string>
+    <string name="gif_format">GIF\'leri şu biçimde kaydet</string>
+    <string name="gif_format_summary">X\'in GIF\'leri MP4 videolarıdır. Gerçek bir GIF daha büyüktür, daha az renk içerir ve kaydedilmesi daha uzun sürer.</string>
     <string name="save_all_media">Hangi medyanın kaydedileceğini sor</string>
     <string name="save_all_media_summary">Bir gönderide birden fazla fotoğraf, GIF veya video olduğunda hangilerinin kaydedileceğini sorar.</string>
     <string name="continue_thread_media">Fotoğraflara mesaj dizisi boyunca devam et</string>
@@ -67,6 +69,8 @@
     <string name="hide_grok_tab">Grok sekmesini gizle</string>
     <string name="hide_grok_post_button">Gönderilerde ve profillerde Grok\'u gizle</string>
     <string name="hide_grok_post_button_summary">Bu gönderiyi açıkla ve Grok\'a sor düğmelerini gizler.</string>
+    <string name="keep_view_counts">Gönderilerde görüntülenme sayılarını koru</string>
+    <string name="keep_view_counts_summary">X bunların yerine Grok\'u koyar. Bu seçenek Grok\'u gönderinin üstüne taşır.</string>
     <string name="hide_grok_drawer_entry">Çekmecede Grok\'u gizle</string>
     <string name="hide_grok_drawer_entry_summary">Grok\'u edin seçeneğini ve Grok botunu gizler.</string>
     <string name="hide_grok_prompts">Grok ve Imagine istemlerini gizle</string>

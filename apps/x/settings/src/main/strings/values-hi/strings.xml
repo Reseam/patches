@@ -27,6 +27,8 @@
     <string name="download_folder_summary">सेव की गई फ़ोटो, वीडियो और GIF कहाँ जाएँ। गैलरी का डिफ़ॉल्ट रखें या कोई फ़ोल्डर चुनें।</string>
     <string name="download_file_name">फ़ाइल का नाम</string>
     <string name="download_file_name_summary">सेव किए मीडिया को उसकी पोस्ट के हिसाब से {username}, {name}, {post_id}, {date}, {time}, {n} (पोस्ट में उसकी जगह) और {media_id} से नाम देता है। X के नाम रखने के लिए खाली छोड़ें।</string>
+    <string name="gif_format">GIF इस रूप में सेव करें</string>
+    <string name="gif_format_summary">X के GIF असल में MP4 वीडियो होते हैं। असली GIF बड़ा होता है, उसमें रंग कम होते हैं और सेव होने में ज़्यादा समय लगता है।</string>
     <string name="save_all_media">पूछें कि कौन-सा मीडिया सेव करना है</string>
     <string name="save_all_media_summary">जब किसी पोस्ट में कई फ़ोटो, GIF या वीडियो हों, तो पूछता है कि कौन-से सेव करने हैं।</string>
     <string name="continue_thread_media">थ्रेड में फ़ोटो देखना जारी रखें</string>
@@ -67,6 +69,8 @@
     <string name="hide_grok_tab">Grok टैब छिपाएँ</string>
     <string name="hide_grok_post_button">पोस्ट और प्रोफ़ाइल पर Grok छिपाएँ</string>
     <string name="hide_grok_post_button_summary">Explain this post और Ask Grok बटन छिपाता है।</string>
+    <string name="keep_view_counts">पोस्ट पर व्यू की गिनती बनाए रखें</string>
+    <string name="keep_view_counts_summary">X इसकी जगह Grok दिखाता है। इससे Grok पोस्ट के ऊपर चला जाता है।</string>
     <string name="hide_grok_drawer_entry">ड्रॉअर में Grok छिपाएँ</string>
     <string name="hide_grok_drawer_entry_summary">Get Grok और Grok बॉट छिपाता है।</string>
     <string name="hide_grok_prompts">Grok और Imagine के सुझाव छिपाएँ</string>

@@ -30,6 +30,14 @@ object MediaSettings : SettingsGroup(XStrings, X_KEYS) {
             takesEffect = TakesEffect.IMMEDIATELY,
         )
 
+    val gifFormat by
+        choice(
+            default = "mp4",
+            choices = listOf(Choice("mp4", XStrings.gifFormatMp4), Choice("gif", XStrings.gifFormatGif)),
+            icon = Vector.lucide("image-play"),
+            takesEffect = TakesEffect.IMMEDIATELY,
+        )
+
     val saveAllMedia by
         toggle(
             default = true,

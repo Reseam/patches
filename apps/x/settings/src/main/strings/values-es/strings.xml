@@ -27,6 +27,8 @@
     <string name="download_folder_summary">Adónde van las fotos, los videos y los GIF guardados. Deja la galería por defecto o elige una carpeta.</string>
     <string name="download_file_name">Nombre de archivo</string>
     <string name="download_file_name_summary">Nombra los archivos guardados según su post con {username}, {name}, {post_id}, {date}, {time}, {n} (su posición en el post) y {media_id}. Déjalo vacío para mantener los nombres de X.</string>
+    <string name="gif_format">Guardar GIF como</string>
+    <string name="gif_format_summary">Los GIF de X son videos MP4. Un GIF real ocupa más, tiene menos colores y tarda más en guardarse.</string>
     <string name="save_all_media">Preguntar qué contenido guardar</string>
     <string name="save_all_media_summary">Cuando una publicación tiene varias fotos, GIF o videos, pregunta cuáles guardar.</string>
     <string name="continue_thread_media">Continuar las fotos a través de los hilos</string>
@@ -67,6 +69,8 @@
     <string name="hide_grok_tab">Ocultar pestaña Grok</string>
     <string name="hide_grok_post_button">Ocultar Grok en publicaciones y perfiles</string>
     <string name="hide_grok_post_button_summary">Oculta los botones Explicar esta publicación y Preguntar a Grok.</string>
+    <string name="keep_view_counts">Mantener el número de visualizaciones en las publicaciones</string>
+    <string name="keep_view_counts_summary">X pone Grok en su lugar. Con esto, Grok pasa a la parte superior de la publicación.</string>
     <string name="hide_grok_drawer_entry">Ocultar Grok en el menú lateral</string>
     <string name="hide_grok_drawer_entry_summary">Oculta Obtener Grok y el bot de Grok.</string>
     <string name="hide_grok_prompts">Ocultar sugerencias de Grok e Imagine</string>

@@ -31,6 +31,10 @@
     <string name="download_folder_summary">Where saved photos, videos and GIFs go. Keep the gallery default or pick a folder.</string>
     <string name="download_file_name">File name</string>
     <string name="download_file_name_summary">Names saved media after its post with {username}, {name}, {post_id}, {date}, {time}, {n} (its place in the post) and {media_id}. Leave it empty to keep X\'s names.</string>
+    <string name="gif_format">Save GIFs as</string>
+    <string name="gif_format_summary">X\'s GIFs are MP4 videos. A real GIF is larger, has fewer colors and takes longer to save.</string>
+    <string name="gif_format_mp4" translatable="false">MP4</string>
+    <string name="gif_format_gif" translatable="false">GIF</string>
     <string name="save_all_media">Ask which media to save</string>
     <string name="save_all_media_summary">When a post has several photos, GIFs or videos, asks which to save.</string>
     <string name="continue_thread_media">Continue photos through threads</string>
@@ -71,6 +75,8 @@
     <string name="hide_grok_tab">Hide Grok tab</string>
     <string name="hide_grok_post_button">Hide Grok on posts and profiles</string>
     <string name="hide_grok_post_button_summary">Hides the Explain this post and Ask Grok buttons.</string>
+    <string name="keep_view_counts">Keep view counts on posts</string>
+    <string name="keep_view_counts_summary">X puts Grok in their place. This moves Grok to the top of the post.</string>
     <string name="hide_grok_drawer_entry">Hide Grok in drawer</string>
     <string name="hide_grok_drawer_entry_summary">Hides Get Grok and the Grok bot.</string>
     <string name="hide_grok_prompts">Hide Grok and Imagine prompts</string>

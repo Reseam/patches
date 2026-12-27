@@ -27,6 +27,8 @@
     <string name="download_folder_summary">儲存的相片、影片和 GIF 存放的位置。可保留預設的相簿，或選擇一個資料夾。</string>
     <string name="download_file_name">檔案名稱</string>
     <string name="download_file_name_summary">用 {username}、{name}、{post_id}、{date}、{time}、{n}（在貼文中的位置）和 {media_id} 依所屬貼文命名儲存的媒體。留空則保留 X 的名稱。</string>
+    <string name="gif_format">GIF 儲存格式</string>
+    <string name="gif_format_summary">X 的 GIF 其實是 MP4 影片。真正的 GIF 檔案較大、顏色較少，儲存時間也較長。</string>
     <string name="save_all_media">詢問要儲存哪些媒體</string>
     <string name="save_all_media_summary">當貼文含有多張相片、多個 GIF 或多部影片時，詢問要儲存哪些。</string>
     <string name="continue_thread_media">在討論串中連續瀏覽照片</string>
@@ -66,6 +68,8 @@
     <string name="hide_grok_tab">隱藏 Grok 分頁</string>
     <string name="hide_grok_post_button">隱藏貼文和個人檔案中的 Grok</string>
     <string name="hide_grok_post_button_summary">隱藏「解釋這則貼文」和「詢問 Grok」按鈕。</string>
+    <string name="keep_view_counts">保留貼文的觀看次數</string>
+    <string name="keep_view_counts_summary">X 會用 Grok 取代觀看次數。此選項會把 Grok 移到貼文頂端。</string>
     <string name="hide_grok_drawer_entry">隱藏側邊選單中的 Grok</string>
     <string name="hide_grok_drawer_entry_summary">隱藏「取得 Grok」和 Grok 機器人。</string>
     <string name="hide_grok_prompts">隱藏 Grok 和 Imagine 提示</string>

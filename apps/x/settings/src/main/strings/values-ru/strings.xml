@@ -27,6 +27,8 @@
     <string name="download_folder_summary">Куда сохраняются фото, видео и GIF. Оставьте галерею по умолчанию или выберите папку.</string>
     <string name="download_file_name">Имя файла</string>
     <string name="download_file_name_summary">Называет сохранённые медиа по их посту с помощью {username}, {name}, {post_id}, {date}, {time}, {n} (их место в посте) и {media_id}. Оставьте пустым, чтобы сохранить имена X.</string>
+    <string name="gif_format">Сохранять GIF как</string>
+    <string name="gif_format_summary">GIF в X — это видео MP4. Настоящий GIF больше по размеру, в нём меньше цветов, и сохраняется он дольше.</string>
     <string name="save_all_media">Спрашивать, какие медиа сохранять</string>
     <string name="save_all_media_summary">Если в посте несколько фото, GIF или видео, спрашивает, какие сохранить.</string>
     <string name="continue_thread_media">Продолжать просмотр фото в ветках</string>
@@ -69,6 +71,8 @@
     <string name="hide_grok_tab">Скрыть вкладку Grok</string>
     <string name="hide_grok_post_button">Скрыть Grok в постах и профилях</string>
     <string name="hide_grok_post_button_summary">Скрывает кнопки «Объяснить этот пост» и «Спросить Grok».</string>
+    <string name="keep_view_counts">Оставить число просмотров в постах</string>
+    <string name="keep_view_counts_summary">X ставит на его место Grok. С этой настройкой Grok переходит в верхнюю часть поста.</string>
     <string name="hide_grok_drawer_entry">Скрыть Grok в боковом меню</string>
     <string name="hide_grok_drawer_entry_summary">Скрывает «Получить Grok» и бота Grok.</string>
     <string name="hide_grok_prompts">Скрыть подсказки Grok и Imagine</string>

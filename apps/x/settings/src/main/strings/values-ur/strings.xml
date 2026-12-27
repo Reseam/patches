@@ -27,6 +27,8 @@
     <string name="download_folder_summary">محفوظ کردہ تصاویر، ویڈیوز اور GIFs کہاں جائیں۔ گیلری کا ڈیفالٹ رکھیں یا کوئی فولڈر منتخب کریں۔</string>
     <string name="download_file_name">فائل کا نام</string>
     <string name="download_file_name_summary">محفوظ کردہ میڈیا کو اس کی پوسٹ کے مطابق {username}، {name}، {post_id}، {date}، {time}، {n} (پوسٹ میں اس کی جگہ) اور {media_id} سے نام دیتا ہے۔ X کے نام رکھنے کے لیے خالی چھوڑ دیں۔</string>
+    <string name="gif_format">GIFs اس فارمیٹ میں محفوظ کریں</string>
+    <string name="gif_format_summary">X کے GIFs دراصل MP4 ویڈیوز ہیں۔ اصل GIF کا سائز بڑا ہوتا ہے، رنگ کم ہوتے ہیں اور محفوظ ہونے میں زیادہ وقت لگتا ہے۔</string>
     <string name="save_all_media">پوچھیں کہ کون سا میڈیا محفوظ کرنا ہے</string>
     <string name="save_all_media_summary">جب پوسٹ میں کئی تصاویر، GIFs یا ویڈیوز ہوں تو پوچھتا ہے کہ کون سی محفوظ کرنی ہیں۔</string>
     <string name="continue_thread_media">تھریڈز میں تصاویر جاری رکھیں</string>
@@ -67,6 +69,8 @@
     <string name="hide_grok_tab">Grok ٹیب چھپائیں</string>
     <string name="hide_grok_post_button">پوسٹس اور پروفائلز پر Grok چھپائیں</string>
     <string name="hide_grok_post_button_summary">“اس پوسٹ کی وضاحت کریں” اور “Grok سے پوچھیں” بٹن چھپاتا ہے۔</string>
+    <string name="keep_view_counts">پوسٹس پر ویوز کی تعداد برقرار رکھیں</string>
+    <string name="keep_view_counts_summary">X اس کی جگہ Grok دکھاتا ہے۔ اس سے Grok پوسٹ کے اوپر چلا جاتا ہے۔</string>
     <string name="hide_grok_drawer_entry">سائیڈ مینو میں Grok چھپائیں</string>
     <string name="hide_grok_drawer_entry_summary">“Grok حاصل کریں” اور Grok بوٹ چھپاتا ہے۔</string>
     <string name="hide_grok_prompts">Grok اور Imagine کے پرامپٹس چھپائیں</string>

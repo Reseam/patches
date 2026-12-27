@@ -31,7 +31,7 @@ val saveMedia = patch(XPatchStrings.saveMedia) {
     description(XPatchStrings.saveMediaDescription)
     compatibleWith(X)
     dependsOn(shownPosts)
-    settings(xSettings, section(XSettingsPages.Media, XStrings.sectionMedia, MediaSettings.downloadFolder, MediaSettings.downloadFileName))
+    settings(xSettings, section(XSettingsPages.Media, XStrings.sectionMedia, MediaSettings.downloadFolder, MediaSettings.downloadFileName, MediaSettings.gifFormat))
 
     execute {
         // The media viewer sends videos and GIFs to Offline Videos unless its args allow a free download.

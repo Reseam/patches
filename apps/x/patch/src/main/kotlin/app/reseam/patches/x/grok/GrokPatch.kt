@@ -19,6 +19,7 @@ import app.reseam.patches.x.core.stringId
 import app.reseam.patches.x.core.xSettings
 import app.reseam.patches.x.featureswitches.disableFeatureSwitches
 import app.reseam.patches.x.featureswitches.featureSwitchOverrides
+import app.reseam.patches.x.featureswitches.forceFeatureSwitches
 import app.reseam.patches.x.profile.profileMenuItems
 import app.reseam.patches.x.profile.profileMenuItemsInit
 import app.reseam.x.navigation.bindings.Drawer
@@ -36,6 +37,7 @@ val grok = patch(XPatchStrings.grok) {
             XStrings.sectionGrok,
             GrokSettings.hideGrokTab,
             GrokSettings.hideGrokPostButton,
+            GrokSettings.keepViewCounts,
             GrokSettings.hideGrokPrompts,
             GrokSettings.hideGrokImageTools,
             GrokSettings.hideGrokComposer,
@@ -55,6 +57,12 @@ val grok = patch(XPatchStrings.grok) {
             "grok_android_analyze_timelines_enabled",
             "grok_android_analyze_ads_enabled",
             "android_grok_replaces_view_count_enabled",
+        )
+        // X moved Grok from a post's header to the place of its views. Hiding Grok wins, since its values are set first.
+        forceFeatureSwitches(
+            GrokSettings.keepViewCounts,
+            "android_grok_replaces_view_count_enabled" to "false",
+            "grok_android_analyze_timelines_enabled" to "true",
         )
         // The profile header leaves out any menu item that is null. The constructor taking a defaults mask delegates here.
         gate(GrokSettings.hideGrokPostButton) {

@@ -27,6 +27,8 @@
     <string name="download_folder_summary">Miejsce zapisu zdjęć, filmów i GIF-ów. Zostaw domyślną galerię lub wybierz folder.</string>
     <string name="download_file_name">Nazwa pliku</string>
     <string name="download_file_name_summary">Nazywa zapisane multimedia według ich wpisu za pomocą {username}, {name}, {post_id}, {date}, {time}, {n} (ich miejsce we wpisie) i {media_id}. Zostaw puste, aby zachować nazwy X.</string>
+    <string name="gif_format">Zapisuj GIF-y jako</string>
+    <string name="gif_format_summary">GIF-y w X to filmy MP4. Prawdziwy GIF jest większy, ma mniej kolorów i dłużej się zapisuje.</string>
     <string name="save_all_media">Pytaj, które multimedia zapisać</string>
     <string name="save_all_media_summary">Gdy post ma kilka zdjęć, GIF-ów lub filmów, pyta, które zapisać.</string>
     <string name="continue_thread_media">Kontynuuj zdjęcia w wątkach</string>
@@ -69,6 +71,8 @@
     <string name="hide_grok_tab">Ukryj kartę Grok</string>
     <string name="hide_grok_post_button">Ukryj Groka w postach i profilach</string>
     <string name="hide_grok_post_button_summary">Ukrywa przyciski Wyjaśnij ten post i Zapytaj Groka.</string>
+    <string name="keep_view_counts">Zachowaj liczbę wyświetleń w postach</string>
+    <string name="keep_view_counts_summary">X umieszcza w jej miejscu Groka. Ta opcja przenosi Groka na górę posta.</string>
     <string name="hide_grok_drawer_entry">Ukryj Groka w panelu bocznym</string>
     <string name="hide_grok_drawer_entry_summary">Ukrywa Pobierz Groka i bota Grok.</string>
     <string name="hide_grok_prompts">Ukryj zachęty Groka i Imagine</string>

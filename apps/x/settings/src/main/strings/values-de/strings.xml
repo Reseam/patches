@@ -27,6 +27,8 @@
     <string name="download_folder_summary">Wohin gespeicherte Fotos, Videos und GIFs kommen. Behalte den Galerie-Standard oder wähle einen Ordner.</string>
     <string name="download_file_name">Dateiname</string>
     <string name="download_file_name_summary">Benennt gespeicherte Medien nach ihrem Post mit {username}, {name}, {post_id}, {date}, {time}, {n} (ihre Stelle im Post) und {media_id}. Leer lassen, um die Namen von X zu behalten.</string>
+    <string name="gif_format">GIFs speichern als</string>
+    <string name="gif_format_summary">GIFs auf X sind MP4-Videos. Ein echtes GIF ist größer, hat weniger Farben und braucht länger zum Speichern.</string>
     <string name="save_all_media">Fragen, welche Medien gespeichert werden</string>
     <string name="save_all_media_summary">Fragt bei einem Beitrag mit mehreren Fotos, GIFs oder Videos, welche gespeichert werden sollen.</string>
     <string name="continue_thread_media">Fotos über Threads hinweg weiter ansehen</string>
@@ -67,6 +69,8 @@
     <string name="hide_grok_tab">Grok-Tab ausblenden</string>
     <string name="hide_grok_post_button">Grok an Beiträgen und Profilen ausblenden</string>
     <string name="hide_grok_post_button_summary">Blendet die Schaltflächen „Diesen Beitrag erklären“ und „Grok fragen“ aus.</string>
+    <string name="keep_view_counts">Aufrufzahlen an Beiträgen behalten</string>
+    <string name="keep_view_counts_summary">X zeigt an ihrer Stelle Grok. Damit rückt Grok nach oben in den Beitrag.</string>
     <string name="hide_grok_drawer_entry">Grok im Seitenmenü ausblenden</string>
     <string name="hide_grok_drawer_entry_summary">Blendet „Grok holen“ und den Grok-Bot aus.</string>
     <string name="hide_grok_prompts">Hinweise zu Grok und Imagine ausblenden</string>
