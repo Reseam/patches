@@ -748,6 +748,7 @@
     <string name="section_casting">Трансляция</string>
     <string name="section_miniplayer">Мини-плеер</string>
     <string name="section_navigation_bar">Панель навигации</string>
+    <string name="section_ai_labels">Метки ИИ</string>
     <string name="section_return_youtube_dislike">Return YouTube Dislike</string>
     <string name="section_sponsorblock_colors">Цвета SponsorBlock</string>
     <string name="section_alternative_thumbnails">Альтернативные значки видео</string>

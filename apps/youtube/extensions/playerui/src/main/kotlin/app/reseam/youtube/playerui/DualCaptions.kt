@@ -9,6 +9,10 @@ import android.net.Uri
 import android.util.Xml
 import app.reseam.bundle.Logger
 import app.reseam.runtime.Export
+import app.reseam.youtube.captions.CUE
+import app.reseam.youtube.captions.Cue
+import app.reseam.youtube.captions.cues
+import app.reseam.youtube.captions.readCue
 import app.reseam.youtube.core.debug
 import app.reseam.youtube.settings.PlayerOverlaySettings
 import java.io.ByteArrayOutputStream

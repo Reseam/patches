@@ -248,4 +248,5 @@
     <string name="playback_speed_dialog_button_description">يضيف زرًا إلى المشغّل يفتح قائمة السرعة.</string>
     <string name="remember_playback_speed">تذكُّر سرعة التشغيل</string>
     <string name="remember_playback_speed_description">يشغّل الفيديوهات بالسرعة الافتراضية التي حدّدتها، والفيديوهات الموسيقية بالسرعة العادية إن أردت، ويتذكر السرعة التي تختارها.</string>
+    <string name="show_ai_labels_description">يصنّف الفيديوهات بحسب ما إذا كان الذكاء الاصطناعي قد كتب ما يُقال فيها، باستخدام أداة كشف ترى النصوص التي تفحصها، ويشارك النتائج عبر Reseam.</string>
 </resources>

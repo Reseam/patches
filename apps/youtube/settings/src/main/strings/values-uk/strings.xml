@@ -748,6 +748,7 @@
     <string name="section_casting">Трансляція</string>
     <string name="section_miniplayer">Мініплеєр</string>
     <string name="section_navigation_bar">Панель навігації</string>
+    <string name="section_ai_labels">Мітки ШІ</string>
     <string name="section_return_youtube_dislike">Return YouTube Dislike</string>
     <string name="section_sponsorblock_colors">Кольори SponsorBlock</string>
     <string name="section_alternative_thumbnails">Альтернативні мініатюри</string>

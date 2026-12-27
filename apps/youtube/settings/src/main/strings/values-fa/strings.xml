@@ -748,6 +748,7 @@
     <string name="section_casting">ارسال محتوا</string>
     <string name="section_miniplayer">پخش‌کنندهٔ کوچک</string>
     <string name="section_navigation_bar">نوار پیمایش</string>
+    <string name="section_ai_labels">برچسب‌های هوش مصنوعی</string>
     <string name="section_return_youtube_dislike">Return YouTube Dislike</string>
     <string name="section_sponsorblock_colors">رنگ‌های SponsorBlock</string>
     <string name="section_alternative_thumbnails">تصاویر کوچک جایگزین</string>

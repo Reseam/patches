@@ -748,6 +748,7 @@
     <string name="section_casting">Truyền</string>
     <string name="section_miniplayer">Trình phát thu nhỏ</string>
     <string name="section_navigation_bar">Thanh điều hướng</string>
+    <string name="section_ai_labels">Nhãn AI</string>
     <string name="section_return_youtube_dislike">Return YouTube Dislike</string>
     <string name="section_sponsorblock_colors">Màu SponsorBlock</string>
     <string name="section_alternative_thumbnails">Hình thu nhỏ thay thế</string>

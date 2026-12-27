@@ -248,4 +248,5 @@
     <string name="playback_speed_dialog_button_description">प्लेयर में एक बटन जोड़ता है जो स्पीड मेन्यू खोलता है।</string>
     <string name="remember_playback_speed">स्पीड याद रखें</string>
     <string name="remember_playback_speed_description">वीडियो आपकी डिफ़ॉल्ट स्पीड पर और आप चाहें तो म्यूज़िक वीडियो सामान्य स्पीड पर चलाता है, और आपकी चुनी स्पीड याद रखता है।</string>
+    <string name="show_ai_labels_description">वीडियो पर लेबल लगाता है कि उसमें बोली गई बातें AI ने लिखी हैं या नहीं। इसके लिए ऐसा डिटेक्टर इस्तेमाल होता है जो जाँची गई ट्रांसक्रिप्ट देखता है, और नतीजे Reseam के ज़रिए शेयर होते हैं।</string>
 </resources>

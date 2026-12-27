@@ -748,6 +748,7 @@
     <string name="section_casting">Przesyłanie</string>
     <string name="section_miniplayer">Miniodtwarzacz</string>
     <string name="section_navigation_bar">Pasek nawigacji</string>
+    <string name="section_ai_labels">Etykiety AI</string>
     <string name="section_return_youtube_dislike">Return YouTube Dislike</string>
     <string name="section_sponsorblock_colors">Kolory SponsorBlock</string>
     <string name="section_alternative_thumbnails">Alternatywne miniatury</string>

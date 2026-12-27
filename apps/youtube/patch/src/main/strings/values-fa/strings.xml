@@ -248,4 +248,5 @@
     <string name="playback_speed_dialog_button_description">دکمه‌ای به پخش‌کننده اضافه می‌کند که منوی سرعت را باز می‌کند.</string>
     <string name="remember_playback_speed">به خاطر سپردن سرعت پخش</string>
     <string name="remember_playback_speed_description">ویدیوها را با سرعت پیش‌فرض شما و در صورت تمایل، موزیک‌ویدیوها را با سرعت عادی پخش می‌کند و سرعتی را که انتخاب می‌کنید به خاطر می‌سپارد.</string>
+    <string name="show_ai_labels_description">با آشکارسازی که رونوشت‌های بررسی‌شده را می‌بیند، ویدیوها را بر اساس اینکه گفته‌هایشان نوشتهٔ هوش مصنوعی است یا نه برچسب می‌زند و نتایج را از طریق Reseam هم‌رسانی می‌کند.</string>
 </resources>

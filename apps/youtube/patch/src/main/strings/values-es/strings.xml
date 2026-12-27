@@ -248,4 +248,5 @@
     <string name="playback_speed_dialog_button_description">Añade al reproductor un botón que abre el menú de velocidad.</string>
     <string name="remember_playback_speed">Recordar velocidad de reproducción</string>
     <string name="remember_playback_speed_description">Reproduce los videos a tu velocidad predeterminada, los videos musicales a velocidad normal si quieres, y recuerda la velocidad que elijas.</string>
+    <string name="show_ai_labels_description">Etiqueta los videos según si la IA escribió lo que se dice en ellos, con un detector que ve las transcripciones que revisa, y comparte los resultados a través de Reseam.</string>
 </resources>

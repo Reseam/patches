@@ -1,13 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="ai_labels">Etykiety AI</string>
-    <string name="ai_labels_summary">Oznacza posty jako napisane przez człowieka lub AI, a wyniki są udostępniane przez Reseam.</string>
+    <string name="ai_labels_summary">Oznacza posty i filmy jako stworzone przez człowieka lub AI, a wyniki są udostępniane przez Reseam.</string>
     <string name="ai_label_images">Oznaczaj obrazy</string>
     <string name="ai_label_images_summary">Sprawdza też obrazy w postach.</string>
+    <string name="ai_check_videos">Automatyczne sprawdzanie filmów</string>
+    <string name="ai_check_videos_summary">Zużywa kredyty detektora na każdy otwarty film. Gdy wyłączone, sprawdzasz dotknięciem.</string>
+    <string name="ai_transcript_word_limit">Limit słów transkrypcji</string>
+    <string name="ai_transcript_word_limit_summary">Sprawdza tylko tyle słów od początku filmu, co jest mniej dokładne. Zostaw puste, aby sprawdzić całą transkrypcję.</string>
     <string name="ai_detector">Detektor</string>
-    <string name="ai_detector_summary">Sprawdza nowe posty i widzi ich tekst, autora oraz linki do obrazów.</string>
+    <string name="ai_detector_summary">Sprawdza nowe posty i filmy oraz widzi ich tekst, autora i linki do obrazów.</string>
     <string name="ai_detector_account">Konto detektora</string>
-    <string name="ai_detector_account_summary">Zaloguj się, aby sprawdzać nowe posty.</string>
+    <string name="ai_detector_account_summary">Zaloguj się, aby sprawdzać nowe posty i filmy.</string>
     <string name="ai_label_human">Człowiek</string>
     <string name="ai_label_ai">AI</string>
     <string name="ai_label_mixed">Mieszany</string>
@@ -18,6 +22,14 @@
     <string name="ai_label_allow_images">Zezwól na obrazy</string>
     <string name="ai_label_not_ai">Nie AI</string>
     <string name="ai_label_unsure">Niepewne</string>
+    <plurals name="ai_label_check_transcript">
+        <item quantity="one">Sprawdź transkrypcję (<xliff:g id="count">%1$d</xliff:g> kredyt)</item>
+        <item quantity="few">Sprawdź transkrypcję (<xliff:g id="count">%1$d</xliff:g> kredyty)</item>
+        <item quantity="many">Sprawdź transkrypcję (<xliff:g id="count">%1$d</xliff:g> kredytów)</item>
+        <item quantity="other">Sprawdź transkrypcję (<xliff:g id="count">%1$d</xliff:g> kredytu)</item>
+    </plurals>
+    <string name="ai_label_out_of_credits">Za mało kredytów <xliff:g id="detector">%1$s</xliff:g></string>
+    <string name="ai_label_transcript_verdict">Transkrypcja: <xliff:g id="verdict">%1$s</xliff:g></string>
     <string name="ai_label_short_text">Krótki tekst</string>
     <string name="ai_label_percent_ai"><xliff:g id="percent">%1$s</xliff:g> AI</string>
     <plurals name="ai_label_words">
@@ -29,6 +41,12 @@
     <string name="ai_label_share_human">tego tekstu napisał człowiek</string>
     <string name="ai_label_share_ai">tego tekstu wygenerowała AI</string>
     <string name="ai_label_confidence_limited">Mniej pewne przy krótkim tekście</string>
+    <plurals name="ai_label_excerpt">
+        <item quantity="one">Sprawdzono tylko pierwsze <xliff:g id="count">%1$d</xliff:g> słowo, co jest mniej dokładne</item>
+        <item quantity="few">Sprawdzono tylko pierwsze <xliff:g id="count">%1$d</xliff:g> słowa, co jest mniej dokładne</item>
+        <item quantity="many">Sprawdzono tylko pierwszych <xliff:g id="count">%1$d</xliff:g> słów, co jest mniej dokładne</item>
+        <item quantity="other">Sprawdzono tylko pierwsze <xliff:g id="count">%1$d</xliff:g> słowa, co jest mniej dokładne</item>
+    </plurals>
     <string name="ai_label_learn_more">Więcej informacji</string>
     <string name="ai_label_confidence">Pewność: <xliff:g id="level">%1$s</xliff:g></string>
     <string name="ai_label_share_result">Udostępnij wynik</string>

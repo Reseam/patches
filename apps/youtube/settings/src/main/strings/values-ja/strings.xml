@@ -748,6 +748,7 @@
     <string name="section_casting">キャスト</string>
     <string name="section_miniplayer">ミニプレーヤー</string>
     <string name="section_navigation_bar">ナビゲーションバー</string>
+    <string name="section_ai_labels">AI ラベル</string>
     <string name="section_return_youtube_dislike">Return YouTube Dislike</string>
     <string name="section_sponsorblock_colors">SponsorBlock の色</string>
     <string name="section_alternative_thumbnails">代替サムネイル</string>

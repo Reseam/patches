@@ -248,4 +248,5 @@
     <string name="playback_speed_dialog_button_description">Hız menüsünü açan bir oynatıcı düğmesi ekler.</string>
     <string name="remember_playback_speed">Oynatma hızını hatırla</string>
     <string name="remember_playback_speed_description">Videoları varsayılan hızınızda, isterseniz müzik videolarını normal hızda oynatır ve seçtiğiniz hızı hatırlar.</string>
+    <string name="show_ai_labels_description">Videoları, içinde söylenenleri yapay zekânın yazıp yazmadığına göre, kontrol ettiği transkriptleri gören bir algılayıcıyla etiketler ve sonuçları Reseam üzerinden paylaşır.</string>
 </resources>

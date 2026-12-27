@@ -16,6 +16,14 @@ val aiLabelSettings = listOf(
     AiLabelsSettings.aiDetectorAccount,
 )
 
+val aiVideoLabelSettings = listOf(
+    AiLabelsSettings.aiLabels,
+    AiLabelsSettings.aiCheckVideos,
+    AiLabelsSettings.aiTranscriptWordLimit,
+    AiLabelsSettings.aiDetector,
+    AiLabelsSettings.aiDetectorAccount,
+)
+
 /** The app-independent half of an app's AI labels patch. Each detector's own support adds itself. */
 fun PatchRuntime.aiLabelsSupport() {
     appEntry { AiLabels.init(application) }

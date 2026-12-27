@@ -748,6 +748,7 @@
     <string name="section_casting">Cast</string>
     <string name="section_miniplayer">Miniplayer</string>
     <string name="section_navigation_bar">Bilah navigasi</string>
+    <string name="section_ai_labels">Label AI</string>
     <string name="section_return_youtube_dislike">Return YouTube Dislike</string>
     <string name="section_sponsorblock_colors">Warna SponsorBlock</string>
     <string name="section_alternative_thumbnails">Thumbnail alternatif</string>

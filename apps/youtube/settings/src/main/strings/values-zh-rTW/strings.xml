@@ -748,6 +748,7 @@
     <string name="section_casting">投放</string>
     <string name="section_miniplayer">迷你播放器</string>
     <string name="section_navigation_bar">導覽列</string>
+    <string name="section_ai_labels">AI 標籤</string>
     <string name="section_return_youtube_dislike">Return YouTube Dislike</string>
     <string name="section_sponsorblock_colors">SponsorBlock 顏色</string>
     <string name="section_alternative_thumbnails">替代縮圖</string>

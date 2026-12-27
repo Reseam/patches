@@ -1,13 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="ai_labels">AI ラベル</string>
-    <string name="ai_labels_summary">ポストに人間か AI かのラベルを付け、結果を Reseam で共有します。</string>
+    <string name="ai_labels_summary">ポストと動画に人間か AI かのラベルを付け、結果を Reseam で共有します。</string>
     <string name="ai_label_images">画像にラベルを付ける</string>
     <string name="ai_label_images_summary">ポスト内の画像もチェックします。</string>
+    <string name="ai_check_videos">動画を自動でチェック</string>
+    <string name="ai_check_videos_summary">動画を開くたびに検出サービスのクレジットを使います。オフの場合は、タップしてチェックします。</string>
+    <string name="ai_transcript_word_limit">文字起こしの語数制限</string>
+    <string name="ai_transcript_word_limit_summary">動画の最初からこの語数だけをチェックします。精度は下がります。空欄にすると文字起こし全体をチェックします。</string>
     <string name="ai_detector">検出サービス</string>
-    <string name="ai_detector_summary">新しいポストをチェックし、そのテキスト、投稿者、画像のリンクを参照します。</string>
+    <string name="ai_detector_summary">新しいポストと動画をチェックし、そのテキスト、投稿者、画像のリンクを参照します。</string>
     <string name="ai_detector_account">検出サービスのアカウント</string>
-    <string name="ai_detector_account_summary">新しいポストをチェックするにはログインしてください。</string>
+    <string name="ai_detector_account_summary">新しいポストと動画をチェックするにはログインしてください。</string>
     <string name="ai_label_human">人間</string>
     <string name="ai_label_ai">AI</string>
     <string name="ai_label_mixed">混在</string>
@@ -18,6 +22,11 @@
     <string name="ai_label_allow_images">画像を許可</string>
     <string name="ai_label_not_ai">AI ではない</string>
     <string name="ai_label_unsure">不明</string>
+    <plurals name="ai_label_check_transcript">
+        <item quantity="other">文字起こしをチェック（<xliff:g id="count">%1$d</xliff:g> クレジット）</item>
+    </plurals>
+    <string name="ai_label_out_of_credits"><xliff:g id="detector">%1$s</xliff:g> のクレジットが足りません</string>
+    <string name="ai_label_transcript_verdict">文字起こし: <xliff:g id="verdict">%1$s</xliff:g></string>
     <string name="ai_label_short_text">短いテキスト</string>
     <string name="ai_label_percent_ai">AI <xliff:g id="percent">%1$s</xliff:g></string>
     <plurals name="ai_label_words">
@@ -26,6 +35,9 @@
     <string name="ai_label_share_human">このテキストのうち人間が書いた割合</string>
     <string name="ai_label_share_ai">このテキストのうち AI が生成した割合</string>
     <string name="ai_label_confidence_limited">短いテキストでは精度が下がります</string>
+    <plurals name="ai_label_excerpt">
+        <item quantity="other">最初の <xliff:g id="count">%1$d</xliff:g> 語だけをチェックしたため、精度は下がります</item>
+    </plurals>
     <string name="ai_label_learn_more">詳細</string>
     <string name="ai_label_confidence">信頼度: <xliff:g id="level">%1$s</xliff:g></string>
     <string name="ai_label_share_result">結果を共有</string>

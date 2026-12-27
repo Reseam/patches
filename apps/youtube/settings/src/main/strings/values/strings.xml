@@ -758,6 +758,7 @@
     <string name="section_casting">Casting</string>
     <string name="section_miniplayer">Miniplayer</string>
     <string name="section_navigation_bar">Navigation bar</string>
+    <string name="section_ai_labels">AI labels</string>
     <string name="section_return_youtube_dislike">Return YouTube Dislike</string>
     <string name="section_sponsorblock_colors">SponsorBlock colors</string>
     <string name="section_alternative_thumbnails">Alternative thumbnails</string>

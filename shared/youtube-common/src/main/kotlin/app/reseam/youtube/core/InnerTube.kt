@@ -7,6 +7,7 @@ import app.reseam.bundle.Logger
 import app.reseam.bundle.openHttp
 import app.reseam.bundle.postToMainThread
 import app.reseam.bundle.send
+import app.reseam.youtube.captions.VideoCaptions
 import java.io.IOException
 import java.net.HttpURLConnection
 import java.util.concurrent.Executors
@@ -23,8 +24,7 @@ private const val WEB = """"clientName":"WEB","clientVersion":"2.20250101.00.00"
 private const val CLIENT = """{"client":{$WEB}}"""
 
 // The server times auto-generated captions by the line for later app versions, and by the word for this one.
-private const val WORD_CAPTIONS_CLIENT = """{"client":{"clientName":"ANDROID","clientVersion":"20.26.46","androidSdkVersion":34}}"""
-private const val CAPTION_TRACKS = "captions.playerCaptionsTracklistRenderer.captionTracks"
+private const val CAPTIONS_CLIENT = """{"client":{"clientName":"ANDROID","clientVersion":"20.26.46","androidSdkVersion":34}}"""
 
 // The label for AI comes only as text.
 private const val ENGLISH_CLIENT = """{"client":{$WEB,"hl":"en"}}"""
@@ -76,15 +76,13 @@ object InnerTube {
             ?.optString("publishDate")
             ?.ifEmpty { null }
 
+    /** Blocks until they arrive, and throws when they cannot be asked for. */
+    fun captions(videoId: String): VideoCaptions =
+        VideoCaptions.of(request("player", VideoCaptions.FIELDS, JSONObject().put("videoId", videoId), CAPTIONS_CLIENT))
+
     /** Where to download the video's auto-generated captions with the time of each word. Blocks until it arrives. */
     fun wordCaptionsUrl(videoId: String, language: String): String? = readOrNull {
-        request("player", CAPTION_TRACKS, JSONObject().put("videoId", videoId), WORD_CAPTIONS_CLIENT)
-            .optJSONObject("captions")
-            ?.optJSONObject("playerCaptionsTracklistRenderer")
-            ?.optJSONArray("captionTracks")
-            ?.let { tracks -> (0 until tracks.length()).map(tracks::getJSONObject) }
-            ?.find { it.optString("kind") == "asr" && it.getString("languageCode") == language }
-            ?.getString("baseUrl")
+        captions(videoId).tracks.find { it.isAutomatic && it.language == language }?.url
     }
 
     /** The channel's handle with its @. */

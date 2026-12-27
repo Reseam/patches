@@ -248,4 +248,5 @@
     <string name="playback_speed_dialog_button_description">Добавляет в плеер кнопку, открывающую меню скорости.</string>
     <string name="remember_playback_speed">Запоминать скорость воспроизведения</string>
     <string name="remember_playback_speed_description">Воспроизводит видео с вашей скоростью по умолчанию, музыкальные клипы при желании с обычной, и запоминает выбранную вами скорость.</string>
+    <string name="show_ai_labels_description">Отмечает видео по тому, написал ли ИИ то, что в них говорится, с помощью детектора, который видит проверяемые расшифровки, и делится результатами через Reseam.</string>
 </resources>

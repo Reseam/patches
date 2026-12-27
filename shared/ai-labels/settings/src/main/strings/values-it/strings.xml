@@ -1,13 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="ai_labels">Etichette IA</string>
-    <string name="ai_labels_summary">Etichetta i post come umani o IA, con risultati condivisi tramite Reseam.</string>
+    <string name="ai_labels_summary">Etichetta i post e i video come umani o IA, con risultati condivisi tramite Reseam.</string>
     <string name="ai_label_images">Etichetta le immagini</string>
     <string name="ai_label_images_summary">Controlla anche le immagini nei post.</string>
+    <string name="ai_check_videos">Controlla i video automaticamente</string>
+    <string name="ai_check_videos_summary">Usa i crediti del rilevatore per ogni video che apri. Se disattivato, tocchi per controllare.</string>
+    <string name="ai_transcript_word_limit">Limite di parole della trascrizione</string>
+    <string name="ai_transcript_word_limit_summary">Controlla solo questo numero di parole dall’inizio del video, con minore precisione. Lascia vuoto per controllare tutta la trascrizione.</string>
     <string name="ai_detector">Rilevatore</string>
-    <string name="ai_detector_summary">Controlla i nuovi post e ne vede testo, autore e link delle immagini.</string>
+    <string name="ai_detector_summary">Controlla i nuovi post e video e ne vede testo, autore e link delle immagini.</string>
     <string name="ai_detector_account">Account del rilevatore</string>
-    <string name="ai_detector_account_summary">Accedi per controllare i nuovi post.</string>
+    <string name="ai_detector_account_summary">Accedi per controllare i nuovi post e video.</string>
     <string name="ai_label_human">Umano</string>
     <string name="ai_label_ai">IA</string>
     <string name="ai_label_mixed">Misto</string>
@@ -18,6 +22,12 @@
     <string name="ai_label_allow_images">Consenti immagini</string>
     <string name="ai_label_not_ai">Non IA</string>
     <string name="ai_label_unsure">Incerto</string>
+    <plurals name="ai_label_check_transcript">
+        <item quantity="one">Controlla trascrizione (<xliff:g id="count">%1$d</xliff:g> credito)</item>
+        <item quantity="other">Controlla trascrizione (<xliff:g id="count">%1$d</xliff:g> crediti)</item>
+    </plurals>
+    <string name="ai_label_out_of_credits">Crediti <xliff:g id="detector">%1$s</xliff:g> insufficienti</string>
+    <string name="ai_label_transcript_verdict">Trascrizione: <xliff:g id="verdict">%1$s</xliff:g></string>
     <string name="ai_label_short_text">Testo breve</string>
     <string name="ai_label_percent_ai"><xliff:g id="percent">%1$s</xliff:g> IA</string>
     <plurals name="ai_label_words">
@@ -27,6 +37,10 @@
     <string name="ai_label_share_human">di questo testo è scritto da umani</string>
     <string name="ai_label_share_ai">di questo testo è generato da IA</string>
     <string name="ai_label_confidence_limited">Meno affidabile sui testi brevi</string>
+    <plurals name="ai_label_excerpt">
+        <item quantity="one">È stata controllata solo la prima <xliff:g id="count">%1$d</xliff:g> parola, con minore precisione</item>
+        <item quantity="other">Sono state controllate solo le prime <xliff:g id="count">%1$d</xliff:g> parole, con minore precisione</item>
+    </plurals>
     <string name="ai_label_learn_more">Scopri di più</string>
     <string name="ai_label_confidence">Affidabilità: <xliff:g id="level">%1$s</xliff:g></string>
     <string name="ai_label_share_result">Condividi risultato</string>

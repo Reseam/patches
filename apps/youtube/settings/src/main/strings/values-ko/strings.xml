@@ -748,6 +748,7 @@
     <string name="section_casting">전송</string>
     <string name="section_miniplayer">미니 플레이어</string>
     <string name="section_navigation_bar">내비게이션 바</string>
+    <string name="section_ai_labels">AI 라벨</string>
     <string name="section_return_youtube_dislike">Return YouTube Dislike</string>
     <string name="section_sponsorblock_colors">SponsorBlock 색상</string>
     <string name="section_alternative_thumbnails">대체 썸네일</string>

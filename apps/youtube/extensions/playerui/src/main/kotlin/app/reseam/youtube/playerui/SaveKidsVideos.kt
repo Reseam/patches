@@ -6,7 +6,7 @@ package app.reseam.youtube.playerui
 import android.net.Uri
 import android.util.Base64
 import app.reseam.runtime.Export
-import app.reseam.youtube.core.Endpoints
+import app.reseam.youtube.core.LikeCommand
 import app.reseam.youtube.core.Proto
 import app.reseam.youtube.core.ProtoTree
 import app.reseam.youtube.core.bytes
@@ -41,8 +41,7 @@ class SaveKidsVideos : Filter() {
 
 private fun withSaveRow(tree: ByteArray): ByteArray {
     if (ProtoTree.messageWith(tree, SAVE) != null) return tree
-    val videoId = ProtoTree.messageWith(tree, Endpoints.LIKE)
-        ?.let { ProtoTree.bytesAt(it, listOf(Endpoints.LIKE, 2, 1)) }?.decodeToString() ?: return tree
+    val videoId = LikeCommand.find(tree)?.let(LikeCommand::videoId) ?: return tree
     return ProtoTree.rewriteAt(tree, ACTION_BAR + BUTTON + MORE_ACTIONS) { menu ->
         val report = Proto.fields(menu).filter { it.number == ROW }.mapNotNull { it.bytes }.firstOrNull { row ->
             ProtoTree.bytesAt(row, listOf(ROW_BUTTON) + ROW_COMMAND + REPORT) != null

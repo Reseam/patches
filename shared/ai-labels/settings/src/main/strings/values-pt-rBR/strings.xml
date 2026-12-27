@@ -1,13 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="ai_labels">Rótulos de IA</string>
-    <string name="ai_labels_summary">Rotula os posts como humanos ou de IA, com resultados compartilhados pelo Reseam.</string>
+    <string name="ai_labels_summary">Rotula os posts e vídeos como humanos ou de IA, com resultados compartilhados pelo Reseam.</string>
     <string name="ai_label_images">Rotular imagens</string>
     <string name="ai_label_images_summary">Também verifica as imagens dos posts.</string>
+    <string name="ai_check_videos">Verificar vídeos automaticamente</string>
+    <string name="ai_check_videos_summary">Gasta créditos do seu detector em cada vídeo que você abre. Se desativado, você toca para verificar.</string>
+    <string name="ai_transcript_word_limit">Limite de palavras da transcrição</string>
+    <string name="ai_transcript_word_limit_summary">Verifica só esta quantidade de palavras a partir do início do vídeo, o que é menos preciso. Deixe vazio para verificar a transcrição inteira.</string>
     <string name="ai_detector">Detector</string>
-    <string name="ai_detector_summary">Verifica posts novos e vê o texto, o autor e os links das imagens deles.</string>
+    <string name="ai_detector_summary">Verifica posts e vídeos novos e vê o texto, o autor e os links das imagens deles.</string>
     <string name="ai_detector_account">Conta do detector</string>
-    <string name="ai_detector_account_summary">Entre para verificar posts novos.</string>
+    <string name="ai_detector_account_summary">Entre para verificar posts e vídeos novos.</string>
     <string name="ai_label_human">Humano</string>
     <string name="ai_label_ai">IA</string>
     <string name="ai_label_mixed">Misto</string>
@@ -18,6 +22,12 @@
     <string name="ai_label_allow_images">Permitir imagens</string>
     <string name="ai_label_not_ai">Não é IA</string>
     <string name="ai_label_unsure">Incerto</string>
+    <plurals name="ai_label_check_transcript">
+        <item quantity="one">Verificar transcrição (<xliff:g id="count">%1$d</xliff:g> crédito)</item>
+        <item quantity="other">Verificar transcrição (<xliff:g id="count">%1$d</xliff:g> créditos)</item>
+    </plurals>
+    <string name="ai_label_out_of_credits">Créditos insuficientes do <xliff:g id="detector">%1$s</xliff:g></string>
+    <string name="ai_label_transcript_verdict">Transcrição: <xliff:g id="verdict">%1$s</xliff:g></string>
     <string name="ai_label_short_text">Texto curto</string>
     <string name="ai_label_percent_ai"><xliff:g id="percent">%1$s</xliff:g> IA</string>
     <plurals name="ai_label_words">
@@ -27,6 +37,10 @@
     <string name="ai_label_share_human">deste texto foi escrito por humanos</string>
     <string name="ai_label_share_ai">deste texto foi gerado por IA</string>
     <string name="ai_label_confidence_limited">Menos preciso em textos curtos</string>
+    <plurals name="ai_label_excerpt">
+        <item quantity="one">Só a primeira <xliff:g id="count">%1$d</xliff:g> palavra foi verificada, o que é menos preciso</item>
+        <item quantity="other">Só as primeiras <xliff:g id="count">%1$d</xliff:g> palavras foram verificadas, o que é menos preciso</item>
+    </plurals>
     <string name="ai_label_learn_more">Saiba mais</string>
     <string name="ai_label_confidence">Confiança: <xliff:g id="level">%1$s</xliff:g></string>
     <string name="ai_label_share_result">Compartilhar resultado</string>

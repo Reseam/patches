@@ -248,4 +248,5 @@
     <string name="playback_speed_dialog_button_description">پلیئر میں ایک بٹن شامل کرتا ہے جو رفتار کا مینو کھولتا ہے۔</string>
     <string name="remember_playback_speed">پلے بیک کی رفتار یاد رکھیں</string>
     <string name="remember_playback_speed_description">ویڈیوز آپ کی ڈیفالٹ رفتار پر اور آپ چاہیں تو میوزک ویڈیوز عام رفتار پر چلاتا ہے، اور آپ کی چنی ہوئی رفتار یاد رکھتا ہے۔</string>
+    <string name="show_ai_labels_description">ویڈیوز پر لیبل لگاتا ہے کہ ان میں کہی گئی باتیں AI نے لکھی ہیں یا نہیں۔ اس کے لیے ایک ڈیٹیکٹر استعمال ہوتا ہے جو جانچی جانے والی ٹرانسکرپٹس دیکھتا ہے، اور نتائج Reseam کے ذریعے شیئر ہوتے ہیں۔</string>
 </resources>

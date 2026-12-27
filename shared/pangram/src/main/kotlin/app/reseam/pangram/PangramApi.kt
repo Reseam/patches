@@ -49,6 +49,10 @@ internal object PangramApi {
             "source_date" to post.createdAtMillis?.let { Instant.ofEpochMilli(it).toString() },
         )
 
+    /** Checks text of any site for credits, where [predictText] takes a few platforms only. */
+    fun classifyText(session: String, post: Post): JSONObject =
+        call(session, "/chrome/classify-text-sliding-window/", "text" to post.text, "source" to "chrome-extension", "source_url" to post.url)
+
     /** The full result of a feed scan, with everything a repeat scan's summary leaves out. */
     fun feedResult(session: String, uuid: String): JSONObject = call(session, "/feed/$uuid").getJSONObject("response")
 
@@ -163,6 +167,7 @@ internal object PangramApi {
             val error = json?.let { it.optString("error").ifEmpty { it.optString("reason") } }
             throw when {
                 code == HttpURLConnection.HTTP_UNAUTHORIZED -> DetectorException.SignedOut()
+                code == HttpURLConnection.HTTP_PAYMENT_REQUIRED -> DetectorException.OutOfCredits()
                 code == TOO_MANY_REQUESTS && error?.contains("daily", ignoreCase = true) == true -> DetectorException.DailyLimit()
                 code == TOO_MANY_REQUESTS -> DetectorException.TooFast()
                 else -> PangramHttpException(code, error)

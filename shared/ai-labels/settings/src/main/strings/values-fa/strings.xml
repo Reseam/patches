@@ -1,13 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="ai_labels">برچسب‌های هوش مصنوعی</string>
-    <string name="ai_labels_summary">پست‌ها را به‌عنوان انسانی یا هوش مصنوعی برچسب می‌زند و نتایج را از طریق Reseam هم‌رسانی می‌کند.</string>
+    <string name="ai_labels_summary">پست‌ها و ویدیوها را به‌عنوان انسانی یا هوش مصنوعی برچسب می‌زند و نتایج را از طریق Reseam هم‌رسانی می‌کند.</string>
     <string name="ai_label_images">برچسب‌گذاری تصاویر</string>
     <string name="ai_label_images_summary">تصاویر پست‌ها را هم بررسی می‌کند.</string>
+    <string name="ai_check_videos">بررسی خودکار ویدیوها</string>
+    <string name="ai_check_videos_summary">برای هر ویدیویی که باز می‌کنید از اعتبار آشکارساز مصرف می‌کند. اگر خاموش باشد، برای بررسی ضربه می‌زنید.</string>
+    <string name="ai_transcript_word_limit">محدودیت کلمه‌های رونوشت</string>
+    <string name="ai_transcript_word_limit_summary">فقط همین تعداد کلمه را از ابتدای ویدیو بررسی می‌کند که دقت کمتری دارد. برای بررسی کل رونوشت خالی بگذارید.</string>
     <string name="ai_detector">آشکارساز</string>
-    <string name="ai_detector_summary">پست‌های جدید را بررسی می‌کند و متن، نویسنده و پیوند تصاویر آن‌ها را می‌بیند.</string>
+    <string name="ai_detector_summary">پست‌ها و ویدیوهای جدید را بررسی می‌کند و متن، نویسنده و پیوند تصاویر آن‌ها را می‌بیند.</string>
     <string name="ai_detector_account">حساب آشکارساز</string>
-    <string name="ai_detector_account_summary">برای بررسی پست‌های جدید وارد شوید.</string>
+    <string name="ai_detector_account_summary">برای بررسی پست‌ها و ویدیوهای جدید وارد شوید.</string>
     <string name="ai_label_human">انسان</string>
     <string name="ai_label_ai">هوش مصنوعی</string>
     <string name="ai_label_mixed">ترکیبی</string>
@@ -18,6 +22,12 @@
     <string name="ai_label_allow_images">مجاز کردن تصاویر</string>
     <string name="ai_label_not_ai">هوش مصنوعی نیست</string>
     <string name="ai_label_unsure">نامطمئن</string>
+    <plurals name="ai_label_check_transcript">
+        <item quantity="one">بررسی رونوشت (<xliff:g id="count">%1$d</xliff:g> اعتبار)</item>
+        <item quantity="other">بررسی رونوشت (<xliff:g id="count">%1$d</xliff:g> اعتبار)</item>
+    </plurals>
+    <string name="ai_label_out_of_credits">اعتبار <xliff:g id="detector">%1$s</xliff:g> کافی نیست</string>
+    <string name="ai_label_transcript_verdict">رونوشت: <xliff:g id="verdict">%1$s</xliff:g></string>
     <string name="ai_label_short_text">متن کوتاه</string>
     <string name="ai_label_percent_ai"><xliff:g id="percent">%1$s</xliff:g> هوش مصنوعی</string>
     <plurals name="ai_label_words">
@@ -27,6 +37,10 @@
     <string name="ai_label_share_human">از این متن را انسان نوشته است</string>
     <string name="ai_label_share_ai">از این متن را هوش مصنوعی تولید کرده است</string>
     <string name="ai_label_confidence_limited">در متن کوتاه اطمینان کمتر است</string>
+    <plurals name="ai_label_excerpt">
+        <item quantity="one">فقط <xliff:g id="count">%1$d</xliff:g> کلمهٔ اول بررسی شد که دقت کمتری دارد</item>
+        <item quantity="other">فقط <xliff:g id="count">%1$d</xliff:g> کلمهٔ اول بررسی شد که دقت کمتری دارد</item>
+    </plurals>
     <string name="ai_label_learn_more">بیشتر بدانید</string>
     <string name="ai_label_confidence">اطمینان <xliff:g id="level">%1$s</xliff:g></string>
     <string name="ai_label_share_result">هم‌رسانی نتیجه</string>

@@ -248,4 +248,5 @@
     <string name="playback_speed_dialog_button_description">Ajoute au lecteur un bouton qui ouvre le menu de vitesse.</string>
     <string name="remember_playback_speed">Mémoriser la vitesse de lecture</string>
     <string name="remember_playback_speed_description">Lit les vidéos à votre vitesse par défaut, les clips musicaux à vitesse normale si vous le souhaitez, et mémorise la vitesse que vous choisissez.</string>
+    <string name="show_ai_labels_description">Étiquette les vidéos selon que l’IA a écrit ou non ce qui y est dit, à l’aide d’un détecteur qui voit les transcriptions qu’il vérifie, et partage les résultats via Reseam.</string>
 </resources>

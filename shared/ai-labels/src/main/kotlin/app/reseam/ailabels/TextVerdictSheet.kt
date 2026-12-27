@@ -13,13 +13,14 @@ import android.view.Gravity
 import android.view.View
 import android.view.ViewGroup.LayoutParams.WRAP_CONTENT
 import android.widget.FrameLayout
+import android.widget.TextView
 import app.reseam.ailabels.settings.AiLabelsStrings
 import app.reseam.bundle.openUrl
 import app.reseam.runtime.ui.Icons
 import app.reseam.runtime.ui.Tokens
 
-/** A post's text verdict, laid out like the detector's browser extension shows it. */
-internal fun showTextVerdict(activity: Activity, detector: Detector, post: Post, verdict: TextVerdict) {
+/** The verdict [checks] gave [post], laid out like the detector's browser extension shows it. */
+internal fun showTextVerdict(activity: Activity, detector: Detector, checks: Checks<Post, TextVerdict>, post: Post, verdict: TextVerdict) {
     val shortText = verdict.wordCount < detector.shortTextWords
     val subtitle = listOfNotNull(AiLabelsStrings.aiLabelWords(verdict.wordCount), AiLabelsStrings.aiLabelShortText.takeIf { shortText })
     with(Sheet(activity)) {
@@ -31,8 +32,9 @@ internal fun showTextVerdict(activity: Activity, detector: Detector, post: Post,
             add(legend(it), top = Tokens.SPACE_SM)
         }
         verdict.distribution?.let { add(distributionCard(it, verdict.segments), top = Tokens.SPACE_XXL) }
+        if (verdict.excerpt) add(note(AiLabelsStrings.aiLabelExcerpt(verdict.wordCount)), top = Tokens.SPACE_LG)
         if (shortText) detector.shortTextUrl?.let { add(shortTextNote(it), top = Tokens.SPACE_LG) }
-        if (verdict.hasPage) add(actions({ detector.text.share(post, verdict) }, { detector.text.fullAnalysis(post, verdict) }), top = Tokens.SPACE_XXL)
+        if (verdict.hasPage) add(actions({ checks.share(post, verdict) }, { checks.fullAnalysis(post, verdict) }), top = Tokens.SPACE_XXL)
         show()
     }
 }
@@ -129,14 +131,16 @@ private fun Sheet.distributionCard(distribution: Distribution, segments: List<Se
     }
 }
 
+private fun Sheet.note(text: CharSequence): TextView =
+    ui.text(text, ui.type.labelMedium, colors.secondaryText).apply { gravity = Gravity.CENTER }
+
 private fun Sheet.shortTextNote(url: String): View {
     val link = object : ClickableSpan() {
         override fun onClick(widget: View) = widget.context.openUrl(url)
     }
     val text = SpannableStringBuilder("${AiLabelsStrings.aiLabelConfidenceLimited} · ")
         .append(AiLabelsStrings.aiLabelLearnMore, link, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
-    return ui.text(text, ui.type.labelMedium, colors.secondaryText).apply {
-        gravity = Gravity.CENTER
+    return note(text).apply {
         movementMethod = LinkMovementMethod.getInstance()
         setLinkTextColor(colors.accent)
     }

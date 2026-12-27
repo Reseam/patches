@@ -748,6 +748,7 @@
     <string name="section_casting">Yayınlama</string>
     <string name="section_miniplayer">Mini oynatıcı</string>
     <string name="section_navigation_bar">Gezinme çubuğu</string>
+    <string name="section_ai_labels">Yapay zekâ etiketleri</string>
     <string name="section_return_youtube_dislike">Return YouTube Dislike</string>
     <string name="section_sponsorblock_colors">SponsorBlock renkleri</string>
     <string name="section_alternative_thumbnails">Alternatif küçük resimler</string>

@@ -248,4 +248,5 @@
     <string name="playback_speed_dialog_button_description">속도 메뉴를 여는 플레이어 버튼을 추가합니다.</string>
     <string name="remember_playback_speed">재생 속도 기억</string>
     <string name="remember_playback_speed_description">동영상을 기본 속도로, 원하면 뮤직비디오는 보통 속도로 재생하고 선택한 속도를 기억합니다.</string>
+    <string name="show_ai_labels_description">확인하는 스크립트를 볼 수 있는 감지 서비스로 동영상에서 말하는 내용을 AI가 썼는지 라벨을 붙이고, 결과를 Reseam으로 공유합니다.</string>
 </resources>

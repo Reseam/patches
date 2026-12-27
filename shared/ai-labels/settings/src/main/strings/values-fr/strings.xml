@@ -1,13 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="ai_labels">Étiquettes IA</string>
-    <string name="ai_labels_summary">Étiquette les posts comme humains ou IA, avec des résultats partagés via Reseam.</string>
+    <string name="ai_labels_summary">Étiquette les posts et les vidéos comme humains ou IA, avec des résultats partagés via Reseam.</string>
     <string name="ai_label_images">Étiqueter les images</string>
     <string name="ai_label_images_summary">Vérifie aussi les images des posts.</string>
+    <string name="ai_check_videos">Vérifier les vidéos automatiquement</string>
+    <string name="ai_check_videos_summary">Dépense les crédits de votre détecteur à chaque vidéo ouverte. Si désactivé, vous appuyez pour vérifier.</string>
+    <string name="ai_transcript_word_limit">Limite de mots de la transcription</string>
+    <string name="ai_transcript_word_limit_summary">Vérifie seulement ce nombre de mots depuis le début de la vidéo, ce qui est moins précis. Laissez vide pour vérifier toute la transcription.</string>
     <string name="ai_detector">Détecteur</string>
-    <string name="ai_detector_summary">Vérifie les nouveaux posts, et voit leur texte, leur auteur et les liens de leurs images.</string>
+    <string name="ai_detector_summary">Vérifie les nouveaux posts et vidéos, et voit leur texte, leur auteur et les liens de leurs images.</string>
     <string name="ai_detector_account">Compte du détecteur</string>
-    <string name="ai_detector_account_summary">Connectez-vous pour vérifier les nouveaux posts.</string>
+    <string name="ai_detector_account_summary">Connectez-vous pour vérifier les nouveaux posts et vidéos.</string>
     <string name="ai_label_human">Humain</string>
     <string name="ai_label_ai">IA</string>
     <string name="ai_label_mixed">Mixte</string>
@@ -18,6 +22,12 @@
     <string name="ai_label_allow_images">Autoriser les images</string>
     <string name="ai_label_not_ai">Pas d’IA</string>
     <string name="ai_label_unsure">Incertain</string>
+    <plurals name="ai_label_check_transcript">
+        <item quantity="one">Vérifier la transcription (<xliff:g id="count">%1$d</xliff:g> crédit)</item>
+        <item quantity="other">Vérifier la transcription (<xliff:g id="count">%1$d</xliff:g> crédits)</item>
+    </plurals>
+    <string name="ai_label_out_of_credits">Pas assez de crédits <xliff:g id="detector">%1$s</xliff:g></string>
+    <string name="ai_label_transcript_verdict">Transcription : <xliff:g id="verdict">%1$s</xliff:g></string>
     <string name="ai_label_short_text">Texte court</string>
     <string name="ai_label_percent_ai"><xliff:g id="percent">%1$s</xliff:g> IA</string>
     <plurals name="ai_label_words">
@@ -27,6 +37,10 @@
     <string name="ai_label_share_human">de ce texte est écrit par un humain</string>
     <string name="ai_label_share_ai">de ce texte est généré par IA</string>
     <string name="ai_label_confidence_limited">Moins fiable sur un texte court</string>
+    <plurals name="ai_label_excerpt">
+        <item quantity="one">Seul le premier <xliff:g id="count">%1$d</xliff:g> mot a été vérifié, ce qui est moins précis</item>
+        <item quantity="other">Seuls les <xliff:g id="count">%1$d</xliff:g> premiers mots ont été vérifiés, ce qui est moins précis</item>
+    </plurals>
     <string name="ai_label_learn_more">En savoir plus</string>
     <string name="ai_label_confidence">Confiance : <xliff:g id="level">%1$s</xliff:g></string>
     <string name="ai_label_share_result">Partager le résultat</string>

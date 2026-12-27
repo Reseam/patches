@@ -21,9 +21,19 @@ internal val detector: Detector? get() = detectors[AiLabelsSettings.aiDetector.v
 
 val labelsEnabled: Boolean get() = AiLabelsSettings.aiLabels.value
 
+/** Whether videos are checked as they open, which costs credits. */
+val checksVideosAutomatically: Boolean get() = AiLabelsSettings.aiCheckVideos.value
+
+/** How many words of a transcript to check, null for all of them. */
+val transcriptWordLimit: Int? get() = AiLabelsSettings.aiTranscriptWordLimit.value.filter(Char::isDigit).toIntOrNull()
+
 /** The checks [post]'s text gets, when labels are on and it is long enough to check. */
-internal fun textChecks(post: Post): Checks<Post, TextVerdict>? =
-    detector?.takeIf { labelsEnabled && post.wordCount >= it.minWords }?.text
+internal fun textChecks(post: Post): Checks<Post, TextVerdict>? = detectorFor(post)?.text
+
+/** [textChecks] for what is said in a video. */
+internal fun transcriptChecks(transcript: Post): Checks<Post, TextVerdict>? = detectorFor(transcript)?.transcripts
+
+private fun detectorFor(post: Post): Detector? = detector?.takeIf { labelsEnabled && post.wordCount >= it.minWords }
 
 internal fun imageChecks(): Checks<PostImage, ImageVerdict>? =
     detector?.takeIf { labelsEnabled && AiLabelsSettings.aiLabelImages.value }?.images

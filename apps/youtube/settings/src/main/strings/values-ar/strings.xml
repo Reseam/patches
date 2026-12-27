@@ -748,6 +748,7 @@
     <string name="section_casting">البث</string>
     <string name="section_miniplayer">المشغّل المصغّر</string>
     <string name="section_navigation_bar">شريط التنقل</string>
+    <string name="section_ai_labels">تصنيفات الذكاء الاصطناعي</string>
     <string name="section_return_youtube_dislike">Return YouTube Dislike</string>
     <string name="section_sponsorblock_colors">ألوان SponsorBlock</string>
     <string name="section_alternative_thumbnails">صور مصغّرة بديلة</string>

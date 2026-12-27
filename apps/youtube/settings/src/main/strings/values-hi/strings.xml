@@ -748,6 +748,7 @@
     <string name="section_casting">कास्टिंग</string>
     <string name="section_miniplayer">मिनीप्लेयर</string>
     <string name="section_navigation_bar">नेविगेशन बार</string>
+    <string name="section_ai_labels">AI लेबल</string>
     <string name="section_return_youtube_dislike">Return YouTube Dislike</string>
     <string name="section_sponsorblock_colors">SponsorBlock के रंग</string>
     <string name="section_alternative_thumbnails">वैकल्पिक थंबनेल</string>

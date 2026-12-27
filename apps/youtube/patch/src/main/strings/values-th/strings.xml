@@ -248,4 +248,5 @@
     <string name="playback_speed_dialog_button_description">เพิ่มปุ่มในโปรแกรมเล่นที่เปิดเมนูความเร็ว</string>
     <string name="remember_playback_speed">จดจำความเร็วในการเล่น</string>
     <string name="remember_playback_speed_description">เล่นวิดีโอด้วยความเร็วเริ่มต้นของคุณ เล่นมิวสิกวิดีโอด้วยความเร็วปกติหากต้องการ และจดจำความเร็วที่คุณเลือก</string>
+    <string name="show_ai_labels_description">ติดป้ายวิดีโอว่าสิ่งที่พูดในวิดีโอเขียนโดย AI หรือไม่ โดยใช้ตัวตรวจจับที่เห็นข้อความถอดเสียงที่ตรวจ และแชร์ผลผ่าน Reseam</string>
 </resources>

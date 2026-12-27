@@ -248,4 +248,5 @@
     <string name="playback_speed_dialog_button_description">Dodaje przycisk odtwarzacza otwierający menu szybkości.</string>
     <string name="remember_playback_speed">Zapamiętuj szybkość odtwarzania</string>
     <string name="remember_playback_speed_description">Odtwarza filmy z domyślną szybkością, a teledyski na życzenie z normalną, i zapamiętuje wybraną szybkość.</string>
+    <string name="show_ai_labels_description">Oznacza filmy według tego, czy wypowiadany w nich tekst napisała AI, za pomocą detektora, który widzi sprawdzane transkrypcje, i udostępnia wyniki przez Reseam.</string>
 </resources>

@@ -248,4 +248,5 @@
     <string name="playback_speed_dialog_button_description">添加一个打开速度菜单的播放器按钮。</string>
     <string name="remember_playback_speed">记住播放速度</string>
     <string name="remember_playback_speed_description">以你的默认速度播放视频，也可以正常速度播放音乐视频，并记住你选择的速度。</string>
+    <string name="show_ai_labels_description">使用检测器标明视频中所说的内容是否由 AI 撰写，检测器能看到它检查的文字稿，结果通过 Reseam 共享。</string>
 </resources>

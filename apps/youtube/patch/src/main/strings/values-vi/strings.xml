@@ -248,4 +248,5 @@
     <string name="playback_speed_dialog_button_description">Thêm nút trên trình phát để mở trình đơn tốc độ.</string>
     <string name="remember_playback_speed">Ghi nhớ tốc độ phát</string>
     <string name="remember_playback_speed_description">Phát video ở tốc độ mặc định của bạn, video nhạc ở tốc độ bình thường nếu bạn muốn, và ghi nhớ tốc độ bạn chọn.</string>
+    <string name="show_ai_labels_description">Gắn nhãn video theo việc AI có viết những gì được nói trong đó hay không, bằng một công cụ phát hiện thấy các bản chép lời mà nó kiểm tra, và chia sẻ kết quả qua Reseam.</string>
 </resources>

@@ -5,8 +5,10 @@ reseamStrings { objectName = "app.reseam.patches.youtube.YouTubePatchStrings" }
 
 dependencies {
     compileOnly(project(":shared:bundle:patch"))
+    compileOnly(project(":shared:ai-labels:patch"))
     compileOnly(project(":shared:fonts:patch"))
     compileOnly(project(":shared:gmscore:patch"))
+    compileOnly(project(":shared:pangram:patch"))
     compileOnly(project(":shared:save-to-device:patch"))
     compileOnly(project(":shared:youtube-cast:patch"))
     compileOnly(project(":shared:youtube-common:patch"))
