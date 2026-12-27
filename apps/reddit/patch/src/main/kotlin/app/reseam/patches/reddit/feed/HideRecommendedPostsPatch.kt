@@ -11,6 +11,7 @@ import app.reseam.patches.reddit.RedditPatchStrings
 import app.reseam.patches.reddit.core.REDDIT
 import app.reseam.patches.reddit.core.cellGroupMapper
 import app.reseam.patches.reddit.core.feedElementClassNames
+import app.reseam.patches.reddit.core.fieldAfter
 import app.reseam.patches.reddit.core.redditSettings
 import app.reseam.reddit.feed.bindings.FeedElements
 import app.reseam.reddit.settings.RedditSettings
@@ -23,11 +24,13 @@ val hideRecommendedPosts = patch(RedditPatchStrings.hideRecommendedPosts) {
 
     execute {
         val postElement = feedElementClassNames(listOf("PostElement(linkId="))
-        // A cell group carries a recommendation context only when Reddit picked it for you.
         gate(RedditSettings.hideRecommendedPosts) {
             cellGroupMapper.after {
-                whenNotNull(paramOfType(recommendationContext.descriptor)) {
-                    whenTrue(FeedElements.isAny(result, string(postElement))) { returnNull() }
+                val context = paramOfType(recommendationContext.descriptor)
+                whenNotNull(context) {
+                    whenFalse(context.field(isSubscribed)) {
+                        whenTrue(FeedElements.isAny(result, string(postElement))) { returnNull() }
+                    }
                 }
             }
         }
@@ -35,3 +38,6 @@ val hideRecommendedPosts = patch(RedditPatchStrings.hideRecommendedPosts) {
 }
 
 private val recommendationContext = klass("recommendationContext") { strings("CellGroupRecommendationContext(name=") }
+
+// Reddit gives posts from communities you follow a context too.
+private val isSubscribed = fieldAfter(recommendationContext, ", isSubscribed=")

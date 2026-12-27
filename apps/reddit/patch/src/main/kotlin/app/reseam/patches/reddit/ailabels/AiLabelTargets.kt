@@ -3,12 +3,10 @@
 
 package app.reseam.patches.reddit.ailabels
 
-import app.reseam.patch.ClassTarget
 import app.reseam.patch.MethodTarget
 import app.reseam.patch.Type
 import app.reseam.patch.classTarget
 import app.reseam.patch.dex.descriptor
-import app.reseam.patch.dex.fieldRef
 import app.reseam.patch.dex.methodRef
 import app.reseam.patch.dex.ref
 import app.reseam.patch.dex.returnType
@@ -16,9 +14,9 @@ import app.reseam.patch.fieldTarget
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.methods
-import app.reseam.patch.point
 import app.reseam.patches.reddit.core.composer
 import app.reseam.patches.reddit.core.feedSectionContent
+import app.reseam.patches.reddit.core.fieldAfter
 import app.reseam.patches.reddit.core.metadataHeaderSection
 import app.reseam.patches.reddit.core.ownerOfCoroutine
 
@@ -135,10 +133,3 @@ internal val postPageGalleryItemUrl: Int
 
 private fun MethodTarget.callsMethod(target: MethodTarget) =
     method.instructions.any { it.methodRef?.descriptor == target.descriptor }
-
-/** The field [owner]'s toString prints after [label]; R8 can fold a constant field into the label before it. */
-private fun fieldAfter(owner: ClassTarget, label: String) =
-    method("toString after $label") {
-        inClass(owner)
-        name("toString")
-    }.point { stringContains(label) }.next { where { fieldRef != null } }.field()
