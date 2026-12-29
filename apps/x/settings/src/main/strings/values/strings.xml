@@ -313,6 +313,9 @@
     <string name="show_likes_count_summary">Next to Likes in History.</string>
     <string name="hide_likes_tab">Hide Likes tab</string>
     <string name="hide_likes_tab_summary">On your own profile.</string>
+    <string name="bookmark_folders">Bookmark folders</string>
+    <string name="bookmark_folders_summary">Hold the bookmark button to pick a folder. Folders stay on this phone and don\'t show on x.com.</string>
+    <string name="saved_bookmark_folders">Saved bookmark folders</string>
     <string name="hide_verified_notifications_tab">Hide Verified tab</string>
     <string name="hide_mentions_notifications_tab">Hide Mentions tab</string>
     <string name="hide_priority_notifications_tab">Hide Priority tab</string>

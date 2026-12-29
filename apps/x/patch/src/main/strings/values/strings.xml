@@ -94,6 +94,8 @@
     <string name="all_posts_tab_description">Adds All to the Posts tab of profiles, with posts, reposts and replies together, and can open profiles on it.</string>
     <string name="show_likes_count">Show your likes count</string>
     <string name="show_likes_count_description">Shows how many posts you have liked, next to Likes in History.</string>
+    <string name="bookmark_folders">Bookmark folders</string>
+    <string name="bookmark_folders_description">Adds folders for bookmarks without Premium, kept on your phone.</string>
     <string name="default_media_tab">Default media tab</string>
     <string name="default_media_tab_description">Opens a profile\'s Media tab on Photos or Videos.</string>
     <string name="share_links">Clean share links</string>

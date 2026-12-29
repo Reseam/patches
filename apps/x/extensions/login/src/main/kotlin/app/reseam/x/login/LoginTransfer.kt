@@ -21,6 +21,8 @@ import app.reseam.bundle.resumedActivity
 import app.reseam.bundle.showToast
 import app.reseam.bundle.trackResumedActivity
 import app.reseam.runtime.Export
+import app.reseam.x.api.CURRENT_USER
+import app.reseam.x.api.appPreferences
 import app.reseam.x.settings.AdvancedSettings
 import app.reseam.x.settings.XStrings
 import org.json.JSONObject
@@ -32,12 +34,9 @@ private const val NAME = "com.twitter.android.name"
 private const val TOKEN = "com.twitter.android.oauth.token"
 private const val SECRET = "com.twitter.android.oauth.token.secret"
 private const val LITE_VERSION = "com.x.android.lite.version"
-private const val CURRENT_USER = "current_user_id"
 private const val PREFIX = "reseam-x:"
 
 private fun Context.accountType() = "$packageName.auth.login"
-
-private fun Context.appPrefs() = getSharedPreferences("${packageName}_preferences", Context.MODE_PRIVATE)
 
 private fun Context.clipboard() = getSystemService(Context.CLIPBOARD_SERVICE) as? ClipboardManager
 
@@ -93,7 +92,7 @@ private fun export(context: Context): String? {
     val manager = AccountManager.get(context)
     val accounts = manager.getAccountsByType(context.accountType())
     if (accounts.isEmpty()) return null
-    val current = context.appPrefs().getLong(CURRENT_USER, 0L)
+    val current = context.appPreferences().getLong(CURRENT_USER, 0L)
     val account = accounts.firstOrNull { manager.getUserData(it, USER_ID)?.toLongOrNull() == current } ?: accounts.first()
     val userId = manager.getUserData(account, USER_ID) ?: return null
     val token = manager.peekAuthToken(account, TOKEN) ?: return null
@@ -134,6 +133,6 @@ private fun import(context: Context, blob: String?): Boolean {
     }
     manager.setAuthToken(account, TOKEN, token)
     manager.setAuthToken(account, SECRET, secret)
-    context.appPrefs().edit().putLong(CURRENT_USER, userId).apply()
+    context.appPreferences().edit().putLong(CURRENT_USER, userId).apply()
     return true
 }

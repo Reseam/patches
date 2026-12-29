@@ -7,6 +7,7 @@ import app.reseam.patch.settings.Choice
 import app.reseam.patch.settings.SettingsGroup
 import app.reseam.patch.settings.Vector
 import app.reseam.patch.settings.choice
+import app.reseam.patch.settings.text
 import app.reseam.patch.settings.toggle
 
 object ProfileSettings : SettingsGroup(XStrings, X_KEYS) {
@@ -22,6 +23,8 @@ object ProfileSettings : SettingsGroup(XStrings, X_KEYS) {
     val openOnAllPosts by toggle(default = false, icon = Vector.lucide("layers-2"))
     val showLikesCount by toggle(default = false, icon = Vector.lucide("heart"))
     val hideLikesTab by toggle(default = false, icon = Vector.lucide("heart-off"))
+    val bookmarkFolders by toggle(default = false, icon = Vector.lucide("folder"))
+    val savedBookmarkFolders by text(default = "")
 
     val allMediaTab by toggle(default = true, icon = Vector.lucide("images"))
     val fullSizeVideos by toggle(default = true, icon = Vector.lucide("maximize-2"))
