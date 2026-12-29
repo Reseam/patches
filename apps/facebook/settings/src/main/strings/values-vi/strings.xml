@@ -245,8 +245,11 @@
     <string name="disable_double_tap_like">Tắt nhấn đúp để thích</string>
     <string name="disable_double_tap_like_summary">Trên Reels cùng ảnh và video trong bảng feed. Nút Thích vẫn hoạt động.</string>
     <string name="hide_shortcuts">Ẩn Lối tắt của bạn</string>
-    <string name="download_videos">Tải video trong bảng feed</string>
-    <string name="download_videos_summary">Thêm Tải video xuống của Facebook vào menu video trong bảng feed.</string>
+    <string name="download_videos">Tải xuống bài viết và reels</string>
+    <string name="download_videos_summary">Thêm Tải xuống vào menu của video, reels và ảnh.</string>
+    <string name="download">Tải xuống</string>
+    <string name="download_folder">Thư mục tải xuống</string>
+    <string name="download_folder_summary">Nơi lưu video, reels và ảnh đã tải xuống. Giữ thư viện ảnh mặc định hoặc chọn một thư mục.</string>
     <string name="section_profile">Trang cá nhân</string>
     <string name="hide_verified_rows">Ẩn ưu đãi xác minh và chế độ chuyên nghiệp</string>
     <string name="hide_verified_rows_summary">Trong menu ở đầu trang cá nhân của bạn.</string>
@@ -342,6 +345,11 @@
     <string name="following_count">Số đang theo dõi</string>
     <string name="posts_and_videos_tabs">Bộ lọc Bài viết và Video</string>
     <string name="posts_and_videos_tabs_summary">Thêm Bài viết và Video vào bộ lọc phía trên kết quả tìm kiếm khi Facebook bỏ qua chúng.</string>
+    <string name="section_notifications">Thông báo</string>
+    <string name="mark_all_as_read">Hiện Đánh dấu tất cả là đã đọc</string>
+    <string name="mark_all_as_read_summary">Trong tab Thông báo.</string>
+    <string name="clear_all_notifications">Hiện Xóa tất cả</string>
+    <string name="clear_all_notifications_summary">Giữ tab Thông báo kiểu cũ. Facebook có thể cấm tài khoản của bạn.</string>
     <string name="page_home">Trang chủ</string>
     <string name="page_home_summary">Bảng feed, bài viết, tin và bộ lọc bảng feed</string>
     <string name="page_video">Video</string>

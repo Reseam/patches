@@ -82,6 +82,8 @@
     <string name="hide_story_tray">اسٹوری ٹرے چھپائیں</string>
     <string name="hide_create_story">اسٹوری بنائیں چھپائیں</string>
     <string name="hide_create_story_summary">آپ کی اپنی اسٹوری اور نوٹ بھی ساتھ چھپ جاتے ہیں۔</string>
+    <string name="hide_online_status">چھپائیں کہ کون آن لائن ہے</string>
+    <string name="hide_online_status_summary">آپ کا اپنا اسٹیٹس نہیں بدلتا۔</string>
     <string name="hide_inbox_tabs">ان باکس ٹیبز چھپائیں</string>
     <string name="hide_recent_reels">تلاش میں حالیہ ریلز چھپائیں</string>
     <string name="hide_instants">Instants چھپائیں</string>
@@ -244,6 +246,10 @@
     <string name="quiet_from">خاموشی کا آغاز</string>
     <string name="quiet_from_summary">22:00 جیسا کوئی وقت۔</string>
     <string name="quiet_until">خاموشی کا اختتام</string>
+    <string name="mark_all_as_read">“سب کو پڑھا ہوا نشان زد کریں” دکھائیں</string>
+    <string name="mark_all_as_read_summary">اطلاعات کے ٹیب میں۔</string>
+    <string name="clear_all_notifications">“سب صاف کریں” دکھائیں</string>
+    <string name="clear_all_notifications_summary">اطلاعات کے ٹیب میں۔ ہر اطلاع کے لیے ایک درخواست بھیجتا ہے۔ Messenger آپ کے اکاؤنٹ پر پابندی لگا سکتا ہے۔</string>
     <string name="quiet_calls">خاموش آنے والی کالز</string>
     <string name="quiet_calls_summary">کالز پھر بھی اطلاعاتی شیڈ اور چیٹ میں نظر آتی ہیں۔</string>
     <string name="sounds_folder">آوازوں کا فولڈر</string>

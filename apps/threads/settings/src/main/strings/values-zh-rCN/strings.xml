@@ -5,4 +5,13 @@
     <string name="disable_video_autoplay">停用视频自动播放</string>
     <string name="disable_video_autoplay_summary">动态中的视频只在你点击时播放。</string>
     <string name="section_playback">播放</string>
+    <string name="section_downloads">下载</string>
+    <string name="save_videos">保存视频</string>
+    <string name="save_videos_summary">长按视频时添加“保存视频”。</string>
+    <string name="save_video">保存视频</string>
+    <string name="download_folder">下载文件夹</string>
+    <string name="download_folder_summary">保存的视频存放的位置。可保留默认的相册，或选择一个文件夹。</string>
+    <string name="section_links">链接</string>
+    <string name="open_links_externally">在浏览器中打开链接</string>
+    <string name="open_links_externally_summary">Threads 和 Instagram 的页面仍在应用内打开。</string>
 </resources>

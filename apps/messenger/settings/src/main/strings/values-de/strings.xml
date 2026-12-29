@@ -82,6 +82,8 @@
     <string name="hide_story_tray">Story-Leiste ausblenden</string>
     <string name="hide_create_story">„Story erstellen“ ausblenden</string>
     <string name="hide_create_story_summary">Deine eigene Story und Notiz verschwinden mit.</string>
+    <string name="hide_online_status">Verbergen, wer online ist</string>
+    <string name="hide_online_status_summary">Dein eigener Status ändert sich nicht.</string>
     <string name="hide_inbox_tabs">Posteingangs-Tabs ausblenden</string>
     <string name="hide_recent_reels">Kürzliche Reels in der Suche ausblenden</string>
     <string name="hide_instants">Instants ausblenden</string>
@@ -244,6 +246,10 @@
     <string name="quiet_from">Still ab</string>
     <string name="quiet_from_summary">Eine Uhrzeit wie 22:00.</string>
     <string name="quiet_until">Still bis</string>
+    <string name="mark_all_as_read">„Alle als gelesen markieren“ anzeigen</string>
+    <string name="mark_all_as_read_summary">Im Tab „Benachrichtigungen“.</string>
+    <string name="clear_all_notifications">„Alle löschen“ anzeigen</string>
+    <string name="clear_all_notifications_summary">Im Tab „Benachrichtigungen“. Sendet eine Anfrage pro Benachrichtigung. Messenger kann dein Konto sperren.</string>
     <string name="quiet_calls">Leise eingehende Anrufe</string>
     <string name="quiet_calls_summary">Anrufe erscheinen weiterhin in der Benachrichtigungsleiste und im Chat.</string>
     <string name="sounds_folder">Ordner für Töne</string>

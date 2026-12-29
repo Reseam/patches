@@ -245,8 +245,11 @@
     <string name="disable_double_tap_like">Отключить лайк двойным касанием</string>
     <string name="disable_double_tap_like_summary">В Reels и в фото и видео в ленте. Кнопка «Нравится» по-прежнему работает.</string>
     <string name="hide_shortcuts">Скрыть «Ваши ярлыки»</string>
-    <string name="download_videos">Скачивать видео в ленте</string>
-    <string name="download_videos_summary">Добавляет «Скачать видео» Facebook в меню видео в ленте.</string>
+    <string name="download_videos">Скачивать публикации и Reels</string>
+    <string name="download_videos_summary">Добавляет «Скачать» в меню видео, Reels и фото.</string>
+    <string name="download">Скачать</string>
+    <string name="download_folder">Папка для скачивания</string>
+    <string name="download_folder_summary">Куда сохраняются скачанные видео, Reels и фото. Оставьте галерею по умолчанию или выберите папку.</string>
     <string name="section_profile">Профиль</string>
     <string name="hide_verified_rows">Скрыть предложения верификации и профессионального режима</string>
     <string name="hide_verified_rows_summary">В меню вверху вашего профиля.</string>
@@ -342,6 +345,11 @@
     <string name="following_count">Число подписок</string>
     <string name="posts_and_videos_tabs">Фильтры «Публикации» и «Видео»</string>
     <string name="posts_and_videos_tabs_summary">Добавляет «Публикации» и «Видео» к фильтрам над результатами поиска, когда Facebook их не показывает.</string>
+    <string name="section_notifications">Уведомления</string>
+    <string name="mark_all_as_read">Показывать «Отметить всё прочитанным»</string>
+    <string name="mark_all_as_read_summary">На вкладке «Уведомления».</string>
+    <string name="clear_all_notifications">Показывать «Очистить всё»</string>
+    <string name="clear_all_notifications_summary">Оставляет классическую вкладку «Уведомления». Facebook может заблокировать ваш аккаунт.</string>
     <string name="page_home">Главная</string>
     <string name="page_home_summary">Лента, публикации, истории и фильтры ленты</string>
     <string name="page_video">Видео</string>

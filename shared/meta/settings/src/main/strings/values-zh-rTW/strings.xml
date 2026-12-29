@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="clear_all">全部清除</string>
+    <string name="mark_all_as_read">全部標示為已讀</string>
+    <string name="clear_title">要清除通知嗎？</string>
+    <plurals name="clear_message">
+        <item quantity="other">將逐一移除 <xliff:g id="count">%d</xliff:g> 則通知。</item>
+    </plurals>
+    <string name="remove">移除</string>
+    <string name="cancel">取消</string>
+    <string name="nothing_to_remove">沒有可移除的通知</string>
+    <plurals name="removed">
+        <item quantity="other">已移除 <xliff:g id="count">%d</xliff:g> 則通知</item>
+    </plurals>
+    <plurals name="stopped">
+        <item quantity="other">已停止。已移除 <xliff:g id="count">%d</xliff:g> 則通知</item>
+    </plurals>
+</resources>

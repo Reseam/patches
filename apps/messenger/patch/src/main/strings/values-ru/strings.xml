@@ -26,6 +26,8 @@
     <string name="hide_suggestions_description">Скрывает рекомендуемых людей в «Чатах», поиске, историях и на вкладках «Люди» и «Уведомления».</string>
     <string name="hide_story_tray">Скрыть ленту историй</string>
     <string name="hide_story_tray_description">Скрывает истории и заметки над вашими чатами.</string>
+    <string name="hide_online_status">Скрывать, кто в сети</string>
+    <string name="hide_online_status_description">Скрывает зелёные точки, время последней активности и активных людей во всём Messenger.</string>
     <string name="hide_inbox_tabs">Скрыть вкладки входящих</string>
     <string name="hide_inbox_tabs_description">Скрывает вкладки «Все», «Непрочитанные» и «Группы» над вашими чатами.</string>
     <string name="hide_recent_reels">Скрыть недавние reels в поиске</string>
@@ -90,6 +92,10 @@
     <string name="screen_refresh_rate_description">Задаёт частоту обновления, которую Messenger запрашивает у экрана.</string>
     <string name="quiet_mode">Тихий режим</string>
     <string name="quiet_mode_description">Отключает звук уведомлений о сообщениях на время перерыва или каждую ночь.</string>
+    <string name="mark_notifications_read">Отмечать все уведомления прочитанными</string>
+    <string name="mark_notifications_read_description">Добавляет на вкладку «Уведомления» кнопку, которая отмечает всё прочитанным.</string>
+    <string name="clear_notifications">Очистка всех уведомлений</string>
+    <string name="clear_notifications_description">Добавляет на вкладку «Уведомления» кнопку, которая удаляет до 50 уведомлений за раз. Messenger может заблокировать аккаунты, которые это используют.</string>
     <string name="keep_chat_popups">Оставить всплывающие окна чатов</string>
     <string name="keep_chat_popups_description">Не даёт Messenger отключать свои всплывающие окна сообщений.</string>
     <string name="download_voice_messages">Скачивать голосовые сообщения</string>

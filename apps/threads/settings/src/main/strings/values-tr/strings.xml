@@ -5,4 +5,13 @@
     <string name="disable_video_autoplay">Video otomatik oynatmayı kapat</string>
     <string name="disable_video_autoplay_summary">Akıştaki videolar yalnızca dokunduğunuzda oynar.</string>
     <string name="section_playback">Oynatma</string>
+    <string name="section_downloads">İndirilenler</string>
+    <string name="save_videos">Videoları kaydet</string>
+    <string name="save_videos_summary">Bir videoya basılı tuttuğunuzda Videoyu kaydet\'i ekler.</string>
+    <string name="save_video">Videoyu kaydet</string>
+    <string name="download_folder">İndirme klasörü</string>
+    <string name="download_folder_summary">Kaydedilen videoların gideceği yer. Varsayılan galeriyi koruyun veya bir klasör seçin.</string>
+    <string name="section_links">Bağlantılar</string>
+    <string name="open_links_externally">Bağlantıları tarayıcıda aç</string>
+    <string name="open_links_externally_summary">Threads ve Instagram sayfaları uygulamada kalır.</string>
 </resources>

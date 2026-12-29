@@ -26,6 +26,8 @@
     <string name="hide_suggestions_description">افراد پیشنهادی را در «گفتگوها»، جستجو، استوری‌ها و برگه‌های «افراد» و «اعلان‌ها» پنهان می‌کند.</string>
     <string name="hide_story_tray">پنهان کردن ردیف استوری‌ها</string>
     <string name="hide_story_tray_description">استوری‌ها و یادداشت‌های بالای گفتگوهایتان را پنهان می‌کند.</string>
+    <string name="hide_online_status">پنهان کردن افراد آنلاین</string>
+    <string name="hide_online_status_description">نقطه‌های سبز، زمان آخرین فعالیت و افراد فعال را در همه‌جای Messenger پنهان می‌کند.</string>
     <string name="hide_inbox_tabs">پنهان کردن برگه‌های صندوق ورودی</string>
     <string name="hide_inbox_tabs_description">برگه‌های «همه»، «خوانده‌نشده» و «گروه‌ها» را بالای گفتگوهایتان پنهان می‌کند.</string>
     <string name="hide_recent_reels">پنهان کردن ریلز اخیر در جستجو</string>
@@ -90,6 +92,10 @@
     <string name="screen_refresh_rate_description">نرخ بازآوری‌ای را که Messenger از صفحه می‌خواهد تعیین می‌کند.</string>
     <string name="quiet_mode">حالت آرام</string>
     <string name="quiet_mode_description">اعلان‌های پیام را برای مدتی استراحت یا هر شب بی‌صدا می‌کند.</string>
+    <string name="mark_notifications_read">علامت زدن همهٔ اعلان‌ها به‌عنوان خوانده‌شده</string>
+    <string name="mark_notifications_read_description">دکمه‌ای به زبانهٔ «اعلان‌ها» اضافه می‌کند که همه را خوانده‌شده علامت می‌زند.</string>
+    <string name="clear_notifications">پاک کردن همهٔ اعلان‌ها</string>
+    <string name="clear_notifications_description">دکمه‌ای به زبانهٔ «اعلان‌ها» اضافه می‌کند که هر بار تا ۵۰ اعلان را برمی‌دارد. ممکن است Messenger حساب‌هایی را که از آن استفاده می‌کنند مسدود کند.</string>
     <string name="keep_chat_popups">نگه داشتن پنجره‌های بازشوی گفتگو</string>
     <string name="keep_chat_popups_description">نمی‌گذارد Messenger پنجره‌های بازشوی پیامش را خاموش کند.</string>
     <string name="download_voice_messages">بارگیری پیام‌های صوتی</string>

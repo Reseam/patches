@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="clear_all">Wyczyść wszystko</string>
+    <string name="mark_all_as_read">Oznacz wszystko jako przeczytane</string>
+    <string name="clear_title">Wyczyścić powiadomienia?</string>
+    <plurals name="clear_message">
+        <item quantity="one"><xliff:g id="count">%d</xliff:g> powiadomienie zostanie usunięte.</item>
+        <item quantity="few"><xliff:g id="count">%d</xliff:g> powiadomienia zostaną usunięte, jedno po drugim.</item>
+        <item quantity="many"><xliff:g id="count">%d</xliff:g> powiadomień zostanie usuniętych, jedno po drugim.</item>
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> powiadomienia zostanie usunięte, jedno po drugim.</item>
+    </plurals>
+    <string name="remove">Usuń</string>
+    <string name="cancel">Anuluj</string>
+    <string name="nothing_to_remove">Brak powiadomień do usunięcia</string>
+    <plurals name="removed">
+        <item quantity="one">Usunięto <xliff:g id="count">%d</xliff:g> powiadomienie</item>
+        <item quantity="few">Usunięto <xliff:g id="count">%d</xliff:g> powiadomienia</item>
+        <item quantity="many">Usunięto <xliff:g id="count">%d</xliff:g> powiadomień</item>
+        <item quantity="other">Usunięto <xliff:g id="count">%d</xliff:g> powiadomienia</item>
+    </plurals>
+    <plurals name="stopped">
+        <item quantity="one">Zatrzymano. Usunięto <xliff:g id="count">%d</xliff:g> powiadomienie</item>
+        <item quantity="few">Zatrzymano. Usunięto <xliff:g id="count">%d</xliff:g> powiadomienia</item>
+        <item quantity="many">Zatrzymano. Usunięto <xliff:g id="count">%d</xliff:g> powiadomień</item>
+        <item quantity="other">Zatrzymano. Usunięto <xliff:g id="count">%d</xliff:g> powiadomienia</item>
+    </plurals>
+</resources>

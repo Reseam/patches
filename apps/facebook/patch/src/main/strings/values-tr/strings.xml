@@ -103,7 +103,7 @@
     <string name="save_files_to_downloads">Dosyaları İndirilenler\'e kaydet</string>
     <string name="save_files_to_downloads_description">Gönderilerden indirdiğiniz dosyaları İndirilenler klasörüne kaydeder.</string>
     <string name="download_media">Medyayı indir</string>
-    <string name="download_media_description">Her hikayenin menüsüne Kaydet\'i, akış videolarına İndir\'i ekler.</string>
+    <string name="download_media_description">Her hikayenin menüsüne Kaydet\'i, videolara, reels\'lara ve fotoğraflara İndir\'i ekler.</string>
     <string name="remember_playback_speed">Oynatma hızını hatırla</string>
     <string name="remember_playback_speed_description">Seçtiğiniz hızı sonraki Reels\'lar ve videolar için korur.</string>
     <string name="hide_get_messenger_card">Messenger\'ı edinin kartını gizle</string>
@@ -150,4 +150,8 @@
     <string name="custom_profile_counts_description">Kendi profilinizde yazdığınız sayıları gösterir, yalnızca bu telefonda.</string>
     <string name="search_filter_tabs">Arama filtresi sekmeleri</string>
     <string name="search_filter_tabs_description">Arama sonuçlarının üstündeki filtrelere Gönderiler ve Videolar\'ı ekler.</string>
+    <string name="mark_notifications_read">Tüm bildirimleri okundu olarak işaretle</string>
+    <string name="mark_notifications_read_description">Bildirimler sekmesine her şeyi okundu olarak işaretleyen bir düğme ekler.</string>
+    <string name="clear_notifications">Tüm bildirimleri temizle</string>
+    <string name="clear_notifications_description">Bildirimler sekmesine tek seferde en fazla 50 bildirimi kaldıran bir düğme ekler. Facebook bunu kullanan hesapları yasaklayabilir.</string>
 </resources>

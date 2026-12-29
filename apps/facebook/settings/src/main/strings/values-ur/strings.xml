@@ -245,8 +245,11 @@
     <string name="disable_double_tap_like">ڈبل ٹیپ سے پسند کرنا غیر فعال کریں</string>
     <string name="disable_double_tap_like_summary">Reels پر اور فیڈ کی تصاویر اور ویڈیوز پر۔ پسند کریں بٹن پھر بھی کام کرتا ہے۔</string>
     <string name="hide_shortcuts">آپ کے شارٹ کٹس چھپائیں</string>
-    <string name="download_videos">فیڈ کی ویڈیوز ڈاؤن لوڈ کریں</string>
-    <string name="download_videos_summary">فیڈ ویڈیوز کے مینو میں Facebook کا ویڈیو ڈاؤن لوڈ کریں شامل کرتا ہے۔</string>
+    <string name="download_videos">پوسٹس اور ریلز ڈاؤن لوڈ کریں</string>
+    <string name="download_videos_summary">ویڈیوز، ریلز اور تصاویر کے مینو میں ڈاؤن لوڈ کریں شامل کرتا ہے۔</string>
+    <string name="download">ڈاؤن لوڈ کریں</string>
+    <string name="download_folder">ڈاؤن لوڈ فولڈر</string>
+    <string name="download_folder_summary">ڈاؤن لوڈ کی گئی ویڈیوز، ریلز اور تصاویر کہاں جائیں۔ گیلری کا ڈیفالٹ رکھیں یا کوئی فولڈر منتخب کریں۔</string>
     <string name="section_profile">پروفائل</string>
     <string name="hide_verified_rows">تصدیق اور پروفیشنل موڈ کی آفرز چھپائیں</string>
     <string name="hide_verified_rows_summary">آپ کی پروفائل کے اوپر کے مینو میں۔</string>
@@ -342,6 +345,11 @@
     <string name="following_count">فالو کیے گئے کی تعداد</string>
     <string name="posts_and_videos_tabs">پوسٹس اور ویڈیوز فلٹرز</string>
     <string name="posts_and_videos_tabs_summary">جب Facebook انہیں چھوڑ دے تو تلاش کے نتائج کے اوپر فلٹرز میں پوسٹس اور ویڈیوز شامل کرتا ہے۔</string>
+    <string name="section_notifications">اطلاعات</string>
+    <string name="mark_all_as_read">“سب کو پڑھا ہوا نشان زد کریں” دکھائیں</string>
+    <string name="mark_all_as_read_summary">اطلاعات کے ٹیب میں۔</string>
+    <string name="clear_all_notifications">“سب صاف کریں” دکھائیں</string>
+    <string name="clear_all_notifications_summary">اطلاعات کا پرانا ٹیب برقرار رکھتا ہے۔ Facebook آپ کے اکاؤنٹ پر پابندی لگا سکتا ہے۔</string>
     <string name="page_home">ہوم</string>
     <string name="page_home_summary">فیڈ، پوسٹس، اسٹوریز اور فیڈ فلٹرز</string>
     <string name="page_video">ویڈیو</string>

@@ -26,6 +26,8 @@
     <string name="hide_suggestions_description">चैट, खोज, स्टोरी और लोग व नोटिफ़िकेशन टैब में सुझाए गए लोग छिपाता है।</string>
     <string name="hide_story_tray">स्टोरी ट्रे छिपाएँ</string>
     <string name="hide_story_tray_description">आपकी चैट के ऊपर स्टोरी और नोट छिपाता है।</string>
+    <string name="hide_online_status">छिपाएँ कि कौन ऑनलाइन है</string>
+    <string name="hide_online_status_description">Messenger में हर जगह हरे डॉट, पिछली बार एक्टिव रहने का समय और एक्टिव लोग छिपाता है।</string>
     <string name="hide_inbox_tabs">इनबॉक्स टैब छिपाएँ</string>
     <string name="hide_inbox_tabs_description">आपकी चैट के ऊपर सभी, बिना पढ़े और समूह टैब छिपाता है।</string>
     <string name="hide_recent_reels">खोज में हाल की रील छिपाएँ</string>
@@ -90,6 +92,10 @@
     <string name="screen_refresh_rate_description">Messenger स्क्रीन से जो रिफ़्रेश रेट माँगता है, उसे सेट करता है।</string>
     <string name="quiet_mode">शांत मोड</string>
     <string name="quiet_mode_description">ब्रेक के दौरान या हर रात मैसेज नोटिफ़िकेशन म्यूट करता है।</string>
+    <string name="mark_notifications_read">सभी नोटिफ़िकेशन को पढ़ा हुआ मार्क करें</string>
+    <string name="mark_notifications_read_description">नोटिफ़िकेशन टैब में एक बटन जोड़ता है, जो सब कुछ पढ़ा हुआ मार्क करता है।</string>
+    <string name="clear_notifications">सभी नोटिफ़िकेशन हटाएँ</string>
+    <string name="clear_notifications_description">नोटिफ़िकेशन टैब में एक बटन जोड़ता है, जो एक बार में 50 तक नोटिफ़िकेशन हटाता है। इसे इस्तेमाल करने वाले अकाउंट Messenger बैन कर सकता है।</string>
     <string name="keep_chat_popups">चैट पॉप-अप बनाए रखें</string>
     <string name="keep_chat_popups_description">Messenger को अपने मैसेज पॉप-अप बंद करने से रोकता है।</string>
     <string name="download_voice_messages">वॉइस मैसेज डाउनलोड करें</string>

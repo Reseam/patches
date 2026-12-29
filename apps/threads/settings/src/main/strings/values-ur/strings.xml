@@ -5,4 +5,13 @@
     <string name="disable_video_autoplay">ویڈیو آٹو پلے غیر فعال کریں</string>
     <string name="disable_video_autoplay_summary">فیڈ کی ویڈیوز صرف آپ کے تھپتھپانے پر چلتی ہیں۔</string>
     <string name="section_playback">پلے بیک</string>
+    <string name="section_downloads">ڈاؤن لوڈز</string>
+    <string name="save_videos">ویڈیوز محفوظ کریں</string>
+    <string name="save_videos_summary">ویڈیو کو دبائے رکھنے پر ویڈیو محفوظ کریں شامل کرتا ہے۔</string>
+    <string name="save_video">ویڈیو محفوظ کریں</string>
+    <string name="download_folder">ڈاؤن لوڈ فولڈر</string>
+    <string name="download_folder_summary">محفوظ کردہ ویڈیوز کہاں جائیں۔ گیلری کا ڈیفالٹ رکھیں یا کوئی فولڈر منتخب کریں۔</string>
+    <string name="section_links">لنکس</string>
+    <string name="open_links_externally">لنکس براؤزر میں کھولیں</string>
+    <string name="open_links_externally_summary">Threads اور Instagram کے صفحات ایپ میں ہی کھلتے ہیں۔</string>
 </resources>

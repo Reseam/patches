@@ -6,4 +6,8 @@
     <string name="disable_autoplay_description">Zapobiega samoczynnemu odtwarzaniu filmów w kanale.</string>
     <string name="settings_entry">Wpis ustawień Reseam</string>
     <string name="settings_entry_description">Dodaje Ustawienia Reseam do ustawień Threads.</string>
+    <string name="download_videos">Pobieraj filmy</string>
+    <string name="download_videos_description">Dodaje Zapisz film do menu, które pojawia się po przytrzymaniu filmu.</string>
+    <string name="open_links_externally">Otwieraj linki w przeglądarce</string>
+    <string name="open_links_externally_description">Otwiera linki w twojej przeglądarce zamiast w przeglądarce Threads, bez śledzenia kliknięć przez Metę.</string>
 </resources>

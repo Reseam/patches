@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="clear_all">مسح الكل</string>
+    <string name="mark_all_as_read">تعليم الكل كمقروء</string>
+    <string name="clear_title">هل تريد مسح الإشعارات؟</string>
+    <plurals name="clear_message">
+        <item quantity="zero">ستتم إزالة <xliff:g id="count">%d</xliff:g> إشعار.</item>
+        <item quantity="one">ستتم إزالة <xliff:g id="count">%d</xliff:g> إشعار.</item>
+        <item quantity="two">ستتم إزالة <xliff:g id="count">%d</xliff:g> إشعار، واحدًا تلو الآخر.</item>
+        <item quantity="few">ستتم إزالة <xliff:g id="count">%d</xliff:g> إشعارات، واحدًا تلو الآخر.</item>
+        <item quantity="many">ستتم إزالة <xliff:g id="count">%d</xliff:g> إشعارًا، واحدًا تلو الآخر.</item>
+        <item quantity="other">ستتم إزالة <xliff:g id="count">%d</xliff:g> إشعار، واحدًا تلو الآخر.</item>
+    </plurals>
+    <string name="remove">إزالة</string>
+    <string name="cancel">إلغاء</string>
+    <string name="nothing_to_remove">لا توجد إشعارات لإزالتها</string>
+    <plurals name="removed">
+        <item quantity="zero">تمت إزالة <xliff:g id="count">%d</xliff:g> إشعار</item>
+        <item quantity="one">تمت إزالة <xliff:g id="count">%d</xliff:g> إشعار</item>
+        <item quantity="two">تمت إزالة <xliff:g id="count">%d</xliff:g> إشعار</item>
+        <item quantity="few">تمت إزالة <xliff:g id="count">%d</xliff:g> إشعارات</item>
+        <item quantity="many">تمت إزالة <xliff:g id="count">%d</xliff:g> إشعارًا</item>
+        <item quantity="other">تمت إزالة <xliff:g id="count">%d</xliff:g> إشعار</item>
+    </plurals>
+    <plurals name="stopped">
+        <item quantity="zero">توقّف. تمت إزالة <xliff:g id="count">%d</xliff:g> إشعار</item>
+        <item quantity="one">توقّف. تمت إزالة <xliff:g id="count">%d</xliff:g> إشعار</item>
+        <item quantity="two">توقّف. تمت إزالة <xliff:g id="count">%d</xliff:g> إشعار</item>
+        <item quantity="few">توقّف. تمت إزالة <xliff:g id="count">%d</xliff:g> إشعارات</item>
+        <item quantity="many">توقّف. تمت إزالة <xliff:g id="count">%d</xliff:g> إشعارًا</item>
+        <item quantity="other">توقّف. تمت إزالة <xliff:g id="count">%d</xliff:g> إشعار</item>
+    </plurals>
+</resources>

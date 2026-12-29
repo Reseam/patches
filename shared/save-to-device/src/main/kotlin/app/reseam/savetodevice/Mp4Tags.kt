@@ -1,9 +1,8 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-package app.reseam.youtube.savetodevice
+package app.reseam.savetodevice
 
-import app.reseam.savetodevice.Tags
 import java.nio.ByteBuffer
 
 // iTunes metadata well-known data types.

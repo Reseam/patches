@@ -6,4 +6,8 @@
     <string name="disable_autoplay_description">阻止動態中的影片自動播放。</string>
     <string name="settings_entry">Reseam 設定入口</string>
     <string name="settings_entry_description">在 Threads 的設定中新增 Reseam 設定。</string>
+    <string name="download_videos">下載影片</string>
+    <string name="download_videos_description">在長按影片時出現的選單中新增「儲存影片」。</string>
+    <string name="open_links_externally">在瀏覽器中開啟連結</string>
+    <string name="open_links_externally_description">在你的瀏覽器而非 Threads 的瀏覽器中開啟連結，不經過 Meta 的點擊追蹤。</string>
 </resources>

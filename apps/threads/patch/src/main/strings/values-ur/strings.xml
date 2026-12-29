@@ -6,4 +6,8 @@
     <string name="disable_autoplay_description">فیڈ کی ویڈیوز کو خود بخود چلنے سے روکتا ہے۔</string>
     <string name="settings_entry">Reseam ترتیبات کا اندراج</string>
     <string name="settings_entry_description">Threads کی ترتیبات میں Reseam ترتیبات شامل کرتا ہے۔</string>
+    <string name="download_videos">ویڈیوز ڈاؤن لوڈ کریں</string>
+    <string name="download_videos_description">ویڈیو کو دبائے رکھنے پر کھلنے والے مینو میں ویڈیو محفوظ کریں شامل کرتا ہے۔</string>
+    <string name="open_links_externally">لنکس براؤزر میں کھولیں</string>
+    <string name="open_links_externally_description">لنکس Threads کے براؤزر کے بجائے آپ کے براؤزر میں کھولتا ہے، Meta کی کلک ٹریکنگ کے بغیر۔</string>
 </resources>

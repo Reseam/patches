@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="clear_all">پاک کردن همه</string>
+    <string name="mark_all_as_read">علامت زدن همه به‌عنوان خوانده‌شده</string>
+    <string name="clear_title">اعلان‌ها پاک شوند؟</string>
+    <plurals name="clear_message">
+        <item quantity="one"><xliff:g id="count">%d</xliff:g> اعلان برداشته می‌شود.</item>
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> اعلان یکی پس از دیگری برداشته می‌شوند.</item>
+    </plurals>
+    <string name="remove">برداشتن</string>
+    <string name="cancel">لغو</string>
+    <string name="nothing_to_remove">اعلانی برای برداشتن نیست</string>
+    <plurals name="removed">
+        <item quantity="one"><xliff:g id="count">%d</xliff:g> اعلان برداشته شد</item>
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> اعلان برداشته شد</item>
+    </plurals>
+    <plurals name="stopped">
+        <item quantity="one">متوقف شد. <xliff:g id="count">%d</xliff:g> اعلان برداشته شد</item>
+        <item quantity="other">متوقف شد. <xliff:g id="count">%d</xliff:g> اعلان برداشته شد</item>
+    </plurals>
+</resources>

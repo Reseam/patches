@@ -82,6 +82,8 @@
     <string name="hide_story_tray">Nascondi la barra delle storie</string>
     <string name="hide_create_story">Nascondi Crea una storia</string>
     <string name="hide_create_story_summary">La tua storia e la tua nota se ne vanno insieme.</string>
+    <string name="hide_online_status">Nascondi chi è online</string>
+    <string name="hide_online_status_summary">Il tuo stato non cambia.</string>
     <string name="hide_inbox_tabs">Nascondi le schede della posta in arrivo</string>
     <string name="hide_recent_reels">Nascondi i reel recenti nella ricerca</string>
     <string name="hide_instants">Nascondi gli Instants</string>
@@ -246,6 +248,10 @@
     <string name="quiet_from">Silenzio dalle</string>
     <string name="quiet_from_summary">Un orario come 22:00.</string>
     <string name="quiet_until">Silenzio fino alle</string>
+    <string name="mark_all_as_read">Mostra Segna tutto come letto</string>
+    <string name="mark_all_as_read_summary">Nella scheda Notifiche.</string>
+    <string name="clear_all_notifications">Mostra Cancella tutto</string>
+    <string name="clear_all_notifications_summary">Nella scheda Notifiche. Invia una richiesta per ogni notifica. Messenger può bloccare il tuo account.</string>
     <string name="quiet_calls">Chiamate in arrivo silenziose</string>
     <string name="quiet_calls_summary">Le chiamate compaiono comunque nell’area notifiche e nella chat.</string>
     <string name="sounds_folder">Cartella dei suoni</string>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="clear_all">Очистити все</string>
+    <string name="mark_all_as_read">Позначити все прочитаним</string>
+    <string name="clear_title">Очистити сповіщення?</string>
+    <plurals name="clear_message">
+        <item quantity="one">Буде видалено <xliff:g id="count">%d</xliff:g> сповіщення.</item>
+        <item quantity="few">Буде видалено <xliff:g id="count">%d</xliff:g> сповіщення, одне за одним.</item>
+        <item quantity="many">Буде видалено <xliff:g id="count">%d</xliff:g> сповіщень, одне за одним.</item>
+        <item quantity="other">Буде видалено <xliff:g id="count">%d</xliff:g> сповіщення, одне за одним.</item>
+    </plurals>
+    <string name="remove">Видалити</string>
+    <string name="cancel">Скасувати</string>
+    <string name="nothing_to_remove">Немає сповіщень для видалення</string>
+    <plurals name="removed">
+        <item quantity="one">Видалено <xliff:g id="count">%d</xliff:g> сповіщення</item>
+        <item quantity="few">Видалено <xliff:g id="count">%d</xliff:g> сповіщення</item>
+        <item quantity="many">Видалено <xliff:g id="count">%d</xliff:g> сповіщень</item>
+        <item quantity="other">Видалено <xliff:g id="count">%d</xliff:g> сповіщення</item>
+    </plurals>
+    <plurals name="stopped">
+        <item quantity="one">Зупинено. Видалено <xliff:g id="count">%d</xliff:g> сповіщення</item>
+        <item quantity="few">Зупинено. Видалено <xliff:g id="count">%d</xliff:g> сповіщення</item>
+        <item quantity="many">Зупинено. Видалено <xliff:g id="count">%d</xliff:g> сповіщень</item>
+        <item quantity="other">Зупинено. Видалено <xliff:g id="count">%d</xliff:g> сповіщення</item>
+    </plurals>
+</resources>

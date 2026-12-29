@@ -26,6 +26,8 @@
     <string name="hide_suggestions_description">Hides suggested people in Chats, search, stories and the People and Notifications tabs.</string>
     <string name="hide_story_tray">Hide story tray</string>
     <string name="hide_story_tray_description">Hides the stories and notes above your chats.</string>
+    <string name="hide_online_status">Hide who\'s online</string>
+    <string name="hide_online_status_description">Hides green dots, last active times and active people everywhere in Messenger.</string>
     <string name="hide_inbox_tabs">Hide inbox tabs</string>
     <string name="hide_inbox_tabs_description">Hides the All, Unread and Groups tabs above your chats.</string>
     <string name="hide_recent_reels">Hide recent reels in search</string>
@@ -90,6 +92,10 @@
     <string name="screen_refresh_rate_description">Sets the refresh rate Messenger asks the screen for.</string>
     <string name="quiet_mode">Quiet mode</string>
     <string name="quiet_mode_description">Silences message notifications for a break or every night.</string>
+    <string name="mark_notifications_read">Mark all notifications as read</string>
+    <string name="mark_notifications_read_description">Adds a button to the Notifications tab that marks everything as read.</string>
+    <string name="clear_notifications">Clear all notifications</string>
+    <string name="clear_notifications_description">Adds a button to the Notifications tab that removes up to 50 notifications at a time. Messenger may ban accounts that use it.</string>
     <string name="keep_chat_popups">Keep chat pop-ups</string>
     <string name="keep_chat_popups_description">Stops Messenger from turning off its message pop-ups.</string>
     <string name="download_voice_messages">Download voice messages</string>

@@ -103,7 +103,7 @@
     <string name="save_files_to_downloads">Lưu tệp vào Tải xuống</string>
     <string name="save_files_to_downloads_description">Lưu các tệp bạn tải từ bài viết vào thư mục Tải xuống.</string>
     <string name="download_media">Tải xuống nội dung</string>
-    <string name="download_media_description">Thêm Lưu vào menu của mọi tin và Tải xuống vào video trong bảng feed.</string>
+    <string name="download_media_description">Thêm Lưu vào menu của mọi tin và Tải xuống vào video, reels và ảnh.</string>
     <string name="remember_playback_speed">Ghi nhớ tốc độ phát</string>
     <string name="remember_playback_speed_description">Giữ tốc độ bạn chọn cho các Reels và video tiếp theo.</string>
     <string name="hide_get_messenger_card">Ẩn thẻ Tải Messenger</string>
@@ -150,4 +150,8 @@
     <string name="custom_profile_counts_description">Hiện số bạn nhập trên trang cá nhân của bạn, chỉ trên điện thoại này.</string>
     <string name="search_filter_tabs">Tab bộ lọc tìm kiếm</string>
     <string name="search_filter_tabs_description">Thêm Bài viết và Video vào bộ lọc phía trên kết quả tìm kiếm.</string>
+    <string name="mark_notifications_read">Đánh dấu tất cả thông báo là đã đọc</string>
+    <string name="mark_notifications_read_description">Thêm vào tab Thông báo một nút đánh dấu tất cả là đã đọc.</string>
+    <string name="clear_notifications">Xóa tất cả thông báo</string>
+    <string name="clear_notifications_description">Thêm vào tab Thông báo một nút gỡ tối đa 50 thông báo mỗi lần. Facebook có thể cấm tài khoản dùng tính năng này.</string>
 </resources>

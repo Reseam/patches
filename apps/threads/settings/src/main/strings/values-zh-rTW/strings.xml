@@ -5,4 +5,13 @@
     <string name="disable_video_autoplay">停用影片自動播放</string>
     <string name="disable_video_autoplay_summary">動態消息中的影片只在你輕觸時播放。</string>
     <string name="section_playback">播放</string>
+    <string name="section_downloads">下載</string>
+    <string name="save_videos">儲存影片</string>
+    <string name="save_videos_summary">長按影片時新增「儲存影片」。</string>
+    <string name="save_video">儲存影片</string>
+    <string name="download_folder">下載資料夾</string>
+    <string name="download_folder_summary">儲存的影片存放的位置。可保留預設的相簿，或選擇一個資料夾。</string>
+    <string name="section_links">連結</string>
+    <string name="open_links_externally">在瀏覽器中開啟連結</string>
+    <string name="open_links_externally_summary">Threads 和 Instagram 的頁面仍在應用程式內開啟。</string>
 </resources>

@@ -103,7 +103,7 @@
     <string name="save_files_to_downloads">Simpan file ke Download</string>
     <string name="save_files_to_downloads_description">Menyimpan file yang Anda unduh dari postingan ke folder Download.</string>
     <string name="download_media">Download media</string>
-    <string name="download_media_description">Menambahkan Simpan ke menu cerita mana pun dan Unduh ke video feed.</string>
+    <string name="download_media_description">Menambahkan Simpan ke menu cerita mana pun dan Unduh ke video, reels, dan foto.</string>
     <string name="remember_playback_speed">Ingat kecepatan putar</string>
     <string name="remember_playback_speed_description">Mempertahankan kecepatan yang Anda pilih untuk Reels dan video berikutnya.</string>
     <string name="hide_get_messenger_card">Sembunyikan kartu Dapatkan Messenger</string>
@@ -150,4 +150,8 @@
     <string name="custom_profile_counts_description">Menampilkan angka yang Anda ketik di profil sendiri, hanya di ponsel ini.</string>
     <string name="search_filter_tabs">Tab filter pencarian</string>
     <string name="search_filter_tabs_description">Menambahkan Postingan dan Video ke filter di atas hasil pencarian.</string>
+    <string name="mark_notifications_read">Tandai semua notifikasi telah dibaca</string>
+    <string name="mark_notifications_read_description">Menambahkan tombol ke tab Notifikasi yang menandai semuanya telah dibaca.</string>
+    <string name="clear_notifications">Hapus semua notifikasi</string>
+    <string name="clear_notifications_description">Menambahkan tombol ke tab Notifikasi yang menghapus hingga 50 notifikasi sekaligus. Facebook dapat memblokir akun yang menggunakannya.</string>
 </resources>

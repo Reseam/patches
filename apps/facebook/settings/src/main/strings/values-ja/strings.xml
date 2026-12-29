@@ -245,8 +245,11 @@
     <string name="disable_double_tap_like">ダブルタップでのいいねを無効にする</string>
     <string name="disable_double_tap_like_summary">リールとフィードの写真と動画。いいね！ボタンは引き続き使えます。</string>
     <string name="hide_shortcuts">「ショートカット」を非表示</string>
-    <string name="download_videos">フィードの動画をダウンロード</string>
-    <string name="download_videos_summary">フィードの動画のメニューに Facebook の「動画をダウンロード」を追加します。</string>
+    <string name="download_videos">投稿とリールをダウンロード</string>
+    <string name="download_videos_summary">動画、リール、写真のメニューに「ダウンロード」を追加します。</string>
+    <string name="download">ダウンロード</string>
+    <string name="download_folder">ダウンロードフォルダ</string>
+    <string name="download_folder_summary">ダウンロードした動画、リール、写真の保存先。ギャラリーのデフォルトのままにするか、フォルダを選びます。</string>
     <string name="section_profile">プロフィール</string>
     <string name="hide_verified_rows">認証とプロフェッショナルモードの案内を非表示</string>
     <string name="hide_verified_rows_summary">プロフィール上部のメニュー内。</string>
@@ -342,6 +345,11 @@
     <string name="following_count">フォロー中の数</string>
     <string name="posts_and_videos_tabs">「投稿」と「動画」のフィルター</string>
     <string name="posts_and_videos_tabs_summary">Facebook が省いたとき、検索結果の上のフィルターに「投稿」と「動画」を追加します。</string>
+    <string name="section_notifications">お知らせ</string>
+    <string name="mark_all_as_read">「すべて既読にする」を表示</string>
+    <string name="mark_all_as_read_summary">お知らせタブに表示します。</string>
+    <string name="clear_all_notifications">「すべて消去」を表示</string>
+    <string name="clear_all_notifications_summary">従来のお知らせタブのままにします。Facebook にアカウントを停止されることがあります。</string>
     <string name="page_home">ホーム</string>
     <string name="page_home_summary">フィード、投稿、ストーリーズ、フィードのフィルター</string>
     <string name="page_video">動画</string>

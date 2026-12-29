@@ -3,13 +3,12 @@
 
 package app.reseam.youtube.savetodevice
 
+import app.reseam.savetodevice.ByteSource
 import java.io.BufferedInputStream
 import java.io.Closeable
 import java.io.DataInputStream
-import java.io.EOFException
 import java.io.File
 import java.io.IOException
-import java.io.OutputStream
 import java.io.RandomAccessFile
 import java.nio.ByteBuffer
 import javax.crypto.Cipher
@@ -23,8 +22,6 @@ private const val INDEX = "cached_content_index.exi"
 private const val INDEX_VERSION = 2
 private const val INDEX_FLAG_ENCRYPTED = 1
 private const val BLOCK = 16
-internal const val COPY_BUFFER = 1 shl 20
-
 internal class StreamCacheException(val reason: Reason) : IOException(reason.name) {
     enum class Reason { MISSING, INCOMPLETE }
 }
@@ -99,36 +96,15 @@ internal class CachedStream(
     private val spans: List<Span>,
     cacheKey: String,
     private val key: SecretKey,
-    val length: Long,
-) : Closeable {
+    override val length: Long,
+) : ByteSource(), Closeable {
     private val nonce = cacheKey.fold(0L) { hash, char -> (hash xor char.code.toLong()) * 0x100000001b3L }
     private var file: RandomAccessFile? = null
     private var span: Span? = null
     private var cipher: Cipher? = null
     private var next = -1L
 
-    fun read(position: Long, size: Int): ByteArray = ByteArray(size).also { readFully(position, it, 0, size) }
-
-    fun readFully(position: Long, buffer: ByteArray, offset: Int, size: Int) {
-        var done = 0
-        while (done < size) {
-            val count = readAt(position + done, buffer, offset + done, size - done)
-            if (count <= 0) throw EOFException("Read past the end of the cached stream")
-            done += count
-        }
-    }
-
-    fun copyTo(output: OutputStream, position: Long, size: Long, buffer: ByteArray) {
-        var done = 0L
-        while (done < size) {
-            val count = minOf(buffer.size.toLong(), size - done).toInt()
-            readFully(position + done, buffer, 0, count)
-            output.write(buffer, 0, count)
-            done += count
-        }
-    }
-
-    private fun readAt(position: Long, buffer: ByteArray, offset: Int, size: Int): Int {
+    override fun readAt(position: Long, buffer: ByteArray, offset: Int, size: Int): Int {
         if (position >= length) return -1
         if (position != next) seek(position)
         val span = checkNotNull(span)

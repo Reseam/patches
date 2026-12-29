@@ -6,4 +6,8 @@
     <string name="disable_autoplay_description">フィードの動画が自動で再生されないようにします。</string>
     <string name="settings_entry">Reseam 設定の項目</string>
     <string name="settings_entry_description">Threads の設定に Reseam 設定を追加します。</string>
+    <string name="download_videos">動画をダウンロード</string>
+    <string name="download_videos_description">動画を長押しすると開くメニューに「動画を保存」を追加します。</string>
+    <string name="open_links_externally">リンクをブラウザで開く</string>
+    <string name="open_links_externally_description">Threads のブラウザではなく、お使いのブラウザでリンクを開きます。Meta のクリック追跡はありません。</string>
 </resources>

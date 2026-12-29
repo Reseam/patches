@@ -245,8 +245,11 @@
     <string name="disable_double_tap_like">두 번 탭하여 좋아요 사용 중지</string>
     <string name="disable_double_tap_like_summary">릴스와 피드의 사진, 동영상. 좋아요 버튼은 계속 작동합니다.</string>
     <string name="hide_shortcuts">내 바로가기 숨기기</string>
-    <string name="download_videos">피드 동영상 다운로드</string>
-    <string name="download_videos_summary">피드 동영상 메뉴에 Facebook의 동영상 다운로드를 추가합니다.</string>
+    <string name="download_videos">게시물 및 릴스 다운로드</string>
+    <string name="download_videos_summary">동영상, 릴스, 사진의 메뉴에 다운로드를 추가합니다.</string>
+    <string name="download">다운로드</string>
+    <string name="download_folder">다운로드 폴더</string>
+    <string name="download_folder_summary">다운로드한 동영상, 릴스, 사진이 저장되는 위치입니다. 기본 갤러리를 유지하거나 폴더를 선택하세요.</string>
     <string name="section_profile">프로필</string>
     <string name="hide_verified_rows">인증 및 프로페셔널 모드 안내 숨기기</string>
     <string name="hide_verified_rows_summary">내 프로필 상단의 메뉴에서.</string>
@@ -342,6 +345,11 @@
     <string name="following_count">팔로잉 수</string>
     <string name="posts_and_videos_tabs">게시물 및 동영상 필터</string>
     <string name="posts_and_videos_tabs_summary">Facebook이 빠뜨린 경우 검색 결과 위 필터에 게시물과 동영상을 추가합니다.</string>
+    <string name="section_notifications">알림</string>
+    <string name="mark_all_as_read">모두 읽음으로 표시 보이기</string>
+    <string name="mark_all_as_read_summary">알림 탭에 있습니다.</string>
+    <string name="clear_all_notifications">모두 지우기 보이기</string>
+    <string name="clear_all_notifications_summary">기존 알림 탭을 유지합니다. Facebook이 계정을 정지할 수 있습니다.</string>
     <string name="page_home">홈</string>
     <string name="page_home_summary">피드, 게시물, 스토리, 피드 필터</string>
     <string name="page_video">동영상</string>

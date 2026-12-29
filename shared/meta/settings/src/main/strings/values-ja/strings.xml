@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="clear_all">すべて消去</string>
+    <string name="mark_all_as_read">すべて既読にする</string>
+    <string name="clear_title">お知らせを消去しますか？</string>
+    <plurals name="clear_message">
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> 件のお知らせを 1 件ずつ削除します。</item>
+    </plurals>
+    <string name="remove">削除</string>
+    <string name="cancel">キャンセル</string>
+    <string name="nothing_to_remove">削除するお知らせはありません</string>
+    <plurals name="removed">
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> 件のお知らせを削除しました</item>
+    </plurals>
+    <plurals name="stopped">
+        <item quantity="other">停止しました。<xliff:g id="count">%d</xliff:g> 件のお知らせを削除しました</item>
+    </plurals>
+</resources>

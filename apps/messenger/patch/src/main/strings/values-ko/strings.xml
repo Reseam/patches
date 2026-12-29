@@ -26,6 +26,8 @@
     <string name="hide_suggestions_description">채팅, 검색, 스토리, 사람 탭과 알림 탭의 추천 사람을 숨깁니다.</string>
     <string name="hide_story_tray">스토리 트레이 숨기기</string>
     <string name="hide_story_tray_description">채팅 위의 스토리와 노트를 숨깁니다.</string>
+    <string name="hide_online_status">온라인 상태인 사람 숨기기</string>
+    <string name="hide_online_status_description">Messenger 전체에서 초록색 점, 마지막 활동 시간, 활동 중인 사람을 숨깁니다.</string>
     <string name="hide_inbox_tabs">받은편지함 탭 숨기기</string>
     <string name="hide_inbox_tabs_description">채팅 위의 전체, 읽지 않음, 그룹 탭을 숨깁니다.</string>
     <string name="hide_recent_reels">검색의 최근 릴스 숨기기</string>
@@ -90,6 +92,10 @@
     <string name="screen_refresh_rate_description">Messenger가 화면에 요청하는 주사율을 설정합니다.</string>
     <string name="quiet_mode">조용 모드</string>
     <string name="quiet_mode_description">휴식 중이나 매일 밤 메시지 알림을 무음으로 합니다.</string>
+    <string name="mark_notifications_read">모든 알림을 읽음으로 표시</string>
+    <string name="mark_notifications_read_description">알림 탭에 모두 읽음으로 표시하는 버튼을 추가합니다.</string>
+    <string name="clear_notifications">모든 알림 지우기</string>
+    <string name="clear_notifications_description">알림 탭에 한 번에 알림을 최대 50개까지 삭제하는 버튼을 추가합니다. Messenger가 이 기능을 사용하는 계정을 정지할 수 있습니다.</string>
     <string name="keep_chat_popups">채팅 팝업 유지</string>
     <string name="keep_chat_popups_description">Messenger가 메시지 팝업을 끄지 못하게 합니다.</string>
     <string name="download_voice_messages">음성 메시지 다운로드</string>

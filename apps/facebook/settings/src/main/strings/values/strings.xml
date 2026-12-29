@@ -249,8 +249,11 @@
     <string name="disable_double_tap_like">Disable double tap to like</string>
     <string name="disable_double_tap_like_summary">On Reels and on photos and videos in the feed. The Like button still works.</string>
     <string name="hide_shortcuts">Hide Your shortcuts</string>
-    <string name="download_videos">Download videos in the feed</string>
-    <string name="download_videos_summary">Adds Facebook\'s Download video to the menu of feed videos.</string>
+    <string name="download_videos">Download posts and reels</string>
+    <string name="download_videos_summary">Adds Download to the menu of videos, reels and photos.</string>
+    <string name="download">Download</string>
+    <string name="download_folder">Download folder</string>
+    <string name="download_folder_summary">Where downloaded videos, reels and photos go. Keep the gallery default or pick a folder.</string>
     <string name="section_profile">Profile</string>
     <string name="hide_verified_rows">Hide verified and professional mode offers</string>
     <string name="hide_verified_rows_summary">In the menu at the top of your profile.</string>
@@ -346,6 +349,11 @@
     <string name="following_count">Following count</string>
     <string name="posts_and_videos_tabs">Posts and Videos filters</string>
     <string name="posts_and_videos_tabs_summary">Adds Posts and Videos to the filters above search results when Facebook leaves them out.</string>
+    <string name="section_notifications">Notifications</string>
+    <string name="mark_all_as_read">Show Mark all as read</string>
+    <string name="mark_all_as_read_summary">In the Notifications tab.</string>
+    <string name="clear_all_notifications">Show Clear all</string>
+    <string name="clear_all_notifications_summary">Keeps the classic Notifications tab. Facebook may ban your account.</string>
     <string name="page_home">Home</string>
     <string name="page_home_summary">Feed, posts, stories and feed filters</string>
     <string name="page_video">Video</string>

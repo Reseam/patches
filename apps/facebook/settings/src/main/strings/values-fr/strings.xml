@@ -245,8 +245,11 @@
     <string name="disable_double_tap_like">Désactiver le double appui pour aimer</string>
     <string name="disable_double_tap_like_summary">Sur les Reels et sur les photos et vidéos du fil. Le bouton J’aime fonctionne toujours.</string>
     <string name="hide_shortcuts">Masquer Vos raccourcis</string>
-    <string name="download_videos">Télécharger les vidéos du fil</string>
-    <string name="download_videos_summary">Ajoute Télécharger la vidéo de Facebook au menu des vidéos du fil.</string>
+    <string name="download_videos">Télécharger les publications et les reels</string>
+    <string name="download_videos_summary">Ajoute Télécharger au menu des vidéos, des reels et des photos.</string>
+    <string name="download">Télécharger</string>
+    <string name="download_folder">Dossier de téléchargement</string>
+    <string name="download_folder_summary">Où vont les vidéos, reels et photos téléchargés. Gardez la galerie par défaut ou choisissez un dossier.</string>
     <string name="section_profile">Profil</string>
     <string name="hide_verified_rows">Masquer les offres de vérification et du mode professionnel</string>
     <string name="hide_verified_rows_summary">Dans le menu en haut de votre profil.</string>
@@ -342,6 +345,11 @@
     <string name="following_count">Nombre d’abonnements</string>
     <string name="posts_and_videos_tabs">Filtres Publications et Vidéos</string>
     <string name="posts_and_videos_tabs_summary">Ajoute Publications et Vidéos aux filtres au-dessus des résultats de recherche quand Facebook les omet.</string>
+    <string name="section_notifications">Notifications</string>
+    <string name="mark_all_as_read">Afficher Tout marquer comme lu</string>
+    <string name="mark_all_as_read_summary">Dans l’onglet Notifications.</string>
+    <string name="clear_all_notifications">Afficher Tout effacer</string>
+    <string name="clear_all_notifications_summary">Garde l’onglet Notifications classique. Facebook peut bannir votre compte.</string>
     <string name="page_home">Accueil</string>
     <string name="page_home_summary">Fil, publications, stories et filtres du fil</string>
     <string name="page_video">Vidéo</string>

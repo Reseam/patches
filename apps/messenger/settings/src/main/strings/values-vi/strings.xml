@@ -82,6 +82,8 @@
     <string name="hide_story_tray">Ẩn khay tin</string>
     <string name="hide_create_story">Ẩn Tạo tin</string>
     <string name="hide_create_story_summary">Tin và ghi chú của chính bạn cũng bị ẩn theo.</string>
+    <string name="hide_online_status">Ẩn ai đang online</string>
+    <string name="hide_online_status_summary">Trạng thái của chính bạn không thay đổi.</string>
     <string name="hide_inbox_tabs">Ẩn tab hộp thư</string>
     <string name="hide_recent_reels">Ẩn reels gần đây trong tìm kiếm</string>
     <string name="hide_instants">Ẩn Instants</string>
@@ -242,6 +244,10 @@
     <string name="quiet_from">Yên lặng từ</string>
     <string name="quiet_from_summary">Thời gian như 22:00.</string>
     <string name="quiet_until">Yên lặng đến</string>
+    <string name="mark_all_as_read">Hiện Đánh dấu tất cả là đã đọc</string>
+    <string name="mark_all_as_read_summary">Trong tab Thông báo.</string>
+    <string name="clear_all_notifications">Hiện Xóa tất cả</string>
+    <string name="clear_all_notifications_summary">Trong tab Thông báo. Gửi một yêu cầu cho mỗi thông báo. Messenger có thể cấm tài khoản của bạn.</string>
     <string name="quiet_calls">Cuộc gọi đến im lặng</string>
     <string name="quiet_calls_summary">Cuộc gọi vẫn hiện trong ngăn thông báo và trong đoạn chat.</string>
     <string name="sounds_folder">Thư mục âm thanh</string>

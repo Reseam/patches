@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="clear_all">سب صاف کریں</string>
+    <string name="mark_all_as_read">سب کو پڑھا ہوا نشان زد کریں</string>
+    <string name="clear_title">اطلاعات صاف کریں؟</string>
+    <plurals name="clear_message">
+        <item quantity="one"><xliff:g id="count">%d</xliff:g> اطلاع ہٹا دی جائے گی۔</item>
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> اطلاعات ایک ایک کر کے ہٹا دی جائیں گی۔</item>
+    </plurals>
+    <string name="remove">ہٹائیں</string>
+    <string name="cancel">منسوخ کریں</string>
+    <string name="nothing_to_remove">ہٹانے کے لیے کوئی اطلاع نہیں</string>
+    <plurals name="removed">
+        <item quantity="one"><xliff:g id="count">%d</xliff:g> اطلاع ہٹا دی گئی</item>
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> اطلاعات ہٹا دی گئیں</item>
+    </plurals>
+    <plurals name="stopped">
+        <item quantity="one">رک گیا۔ <xliff:g id="count">%d</xliff:g> اطلاع ہٹا دی گئی</item>
+        <item quantity="other">رک گیا۔ <xliff:g id="count">%d</xliff:g> اطلاعات ہٹا دی گئیں</item>
+    </plurals>
+</resources>

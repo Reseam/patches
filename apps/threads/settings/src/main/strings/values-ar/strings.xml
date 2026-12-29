@@ -5,4 +5,13 @@
     <string name="disable_video_autoplay">تعطيل التشغيل التلقائي للفيديو</string>
     <string name="disable_video_autoplay_summary">يشغّل فيديوهات الخلاصة فقط عند النقر عليها.</string>
     <string name="section_playback">التشغيل</string>
+    <string name="section_downloads">التنزيلات</string>
+    <string name="save_videos">حفظ الفيديوهات</string>
+    <string name="save_videos_summary">يضيف «حفظ الفيديو» عند الضغط مع الاستمرار على فيديو.</string>
+    <string name="save_video">حفظ الفيديو</string>
+    <string name="download_folder">مجلد التنزيل</string>
+    <string name="download_folder_summary">مكان حفظ الفيديوهات. أبقِ المعرض الافتراضي أو اختر مجلدًا.</string>
+    <string name="section_links">الروابط</string>
+    <string name="open_links_externally">فتح الروابط في المتصفح</string>
+    <string name="open_links_externally_summary">تبقى صفحات Threads وInstagram داخل التطبيق.</string>
 </resources>

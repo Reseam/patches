@@ -13,11 +13,18 @@ import android.net.Uri
 import app.reseam.runtime.Export
 import java.util.Locale
 
-private val linkShims = listOf("l.facebook.com", "lm.facebook.com", "l.messenger.com", "l.instagram.com")
+private val linkShims = listOf("l.facebook.com", "lm.facebook.com", "l.messenger.com", "l.instagram.com", "l.threads.com", "l.threads.net")
 private val trackingParameters = listOf("fbclid")
 // Checkout, login, Bloks forms and chat links need the in-app browser's JS bridge or the app itself.
 private val inAppDomains = listOf("facebook.com", "fb.com", "fb.me", "fb.watch", "meta.com", "messenger.com", "m.me", "instagram.com")
 private val webSchemes = listOf("http", "https")
+private val ownDomains = mutableListOf<String>()
+
+/** Keeps pages on [domain] in this app, where the user is signed in. */
+@Export
+fun keepInApp(domain: String) {
+    ownDomains += domain
+}
 
 @Export
 fun open(context: Context, intent: Intent?): Boolean = open(context, intent?.data)
@@ -46,7 +53,7 @@ private fun external(uri: Uri?): Uri? {
     if (uri == null || webSchemes.none { it.equals(uri.scheme, ignoreCase = true) }) return null
     val host = uri.host?.lowercase(Locale.ROOT) ?: return null
     if (host in linkShims) return external(uri.getQueryParameter("u")?.let(Uri::parse))
-    if (inAppDomains.any { host == it || host.endsWith(".$it") }) return null
+    if ((inAppDomains + ownDomains).any { host == it || host.endsWith(".$it") }) return null
     return withoutTracking(uri)
 }
 

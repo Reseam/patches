@@ -26,6 +26,8 @@
     <string name="hide_suggestions_description">يُخفي الأشخاص المقترحين في «الدردشات» والبحث والقصص وعلامتي التبويب «الأشخاص» و«الإشعارات».</string>
     <string name="hide_story_tray">إخفاء شريط القصص</string>
     <string name="hide_story_tray_description">يُخفي القصص والملاحظات أعلى دردشاتك.</string>
+    <string name="hide_online_status">إخفاء المتصلين الآن</string>
+    <string name="hide_online_status_description">يُخفي النقاط الخضراء وأوقات آخر نشاط والأشخاص النشطين في كل أنحاء Messenger.</string>
     <string name="hide_inbox_tabs">إخفاء علامات تبويب صندوق الوارد</string>
     <string name="hide_inbox_tabs_description">يُخفي علامات التبويب «الكل» و«غير المقروءة» و«المجموعات» أعلى دردشاتك.</string>
     <string name="hide_recent_reels">إخفاء Reels الحديثة في البحث</string>
@@ -90,6 +92,10 @@
     <string name="screen_refresh_rate_description">يحدد معدّل التحديث الذي يطلبه Messenger من الشاشة.</string>
     <string name="quiet_mode">الوضع الهادئ</string>
     <string name="quiet_mode_description">يكتم إشعارات الرسائل خلال استراحة أو كل ليلة.</string>
+    <string name="mark_notifications_read">تعليم كل الإشعارات كمقروءة</string>
+    <string name="mark_notifications_read_description">يضيف إلى تبويب «الإشعارات» زرًا يُعلِّم كل شيء كمقروء.</string>
+    <string name="clear_notifications">مسح كل الإشعارات</string>
+    <string name="clear_notifications_description">يضيف إلى تبويب «الإشعارات» زرًا يزيل حتى ٥٠ إشعارًا في المرة الواحدة. قد يحظر Messenger الحسابات التي تستخدمه.</string>
     <string name="keep_chat_popups">إبقاء النوافذ المنبثقة للدردشة</string>
     <string name="keep_chat_popups_description">يمنع Messenger من إيقاف النوافذ المنبثقة لرسائله.</string>
     <string name="download_voice_messages">تنزيل الرسائل الصوتية</string>

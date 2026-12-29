@@ -1,9 +1,8 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-package app.reseam.youtube.savetodevice
+package app.reseam.savetodevice
 
-import app.reseam.savetodevice.Tags
 import java.io.ByteArrayOutputStream
 import java.io.IOException
 import java.io.OutputStream
@@ -31,15 +30,15 @@ private const val SAMPLE_COMPOSITION_OFFSET = 0x800
 
 private const val NON_SYNC_SAMPLE = 0x10000
 
-internal class Node(val type: String, val payload: ByteArray, val children: MutableList<Node>? = null) {
+class Node(val type: String, val payload: ByteArray, val children: MutableList<Node>? = null) {
     fun child(type: String): Node? = children?.firstOrNull { it.type == type }
 
     fun require(type: String): Node = child(type) ?: throw IOException("No $type box")
 }
 
-internal fun container(type: String, children: List<Node>): Node = Node(type, ByteArray(0), children.toMutableList())
+fun container(type: String, children: List<Node>): Node = Node(type, ByteArray(0), children.toMutableList())
 
-internal fun serialize(node: Node): ByteArray {
+fun serialize(node: Node): ByteArray {
     val body =
         node.children?.fold(ByteArrayOutputStream()) { out, child -> out.apply { write(serialize(child)) } }
             ?.toByteArray() ?: node.payload
@@ -68,12 +67,12 @@ private fun parse(type: String, payload: ByteArray): Node {
     return Node(type, ByteArray(0), children)
 }
 
-internal class Sample(val size: Int, val duration: Long, val sync: Boolean, val compositionOffset: Int)
+class Sample(val size: Int, val duration: Long, val sync: Boolean, val compositionOffset: Int)
 
-internal class Run(val position: Long, val size: Long)
+class Run(val position: Long, val size: Long)
 
 // Samples written together; [runs] are where they sit in the track's stream, apart when a container frames each one.
-internal class Chunk(val track: Track, val runs: List<Run>, val samples: Int, val decodeTime: Long) {
+class Chunk(val track: Track, val runs: List<Run>, val samples: Int, val decodeTime: Long) {
     val size = runs.sumOf { it.size }
 
     val seconds
@@ -88,7 +87,7 @@ internal class Chunk(val track: Track, val runs: List<Run>, val samples: Int, va
     }
 }
 
-internal class Track(val stream: CachedStream, val trak: Node, val movieHeader: ByteArray) {
+class Track(val stream: ByteSource, val trak: Node, val movieHeader: ByteArray) {
     val id = ByteBuffer.wrap(trak.require("tkhd").payload).let { it.getInt(if (it.get(0).toInt() == 1) 20 else 12) }
     val timescale = timescale(trak.require("mdia").require("mdhd").payload)
     val samples = mutableListOf<Sample>()
@@ -167,10 +166,7 @@ internal class Track(val stream: CachedStream, val trak: Node, val movieHeader: 
     }
 }
 
-// A stream's tracks: a DASH stream carries one, a progressive file its video and audio together.
-private fun tracks(stream: CachedStream): List<Track> = if (isWebm(stream)) listOf(webmTrack(stream)) else mp4Tracks(stream)
-
-private fun mp4Tracks(stream: CachedStream): List<Track> {
+fun mp4Tracks(stream: ByteSource): List<Track> {
     var tracks: List<Track>? = null
     var defaults = emptyMap<Int, ByteBuffer>()
     var position = 0L
@@ -220,14 +216,13 @@ private fun <T> entries(payload: ByteArray, entrySize: Int, read: (ByteBuffer) -
 private fun expandRuns(payload: ByteArray): List<Long> =
     entries(payload, 8) { it.int to it.int.toLong() }.flatMap { (count, value) -> List(count) { value } }
 
-internal fun writeMp4(
-    streams: List<CachedStream>,
+fun writeMp4(
+    tracks: List<Track>,
     output: OutputStream,
-    tags: Tags,
+    tags: Tags?,
     audioOnly: Boolean,
     onProgress: (Float) -> Unit,
 ) {
-    val tracks = streams.flatMap(::tracks)
     val chunks = tracks.flatMap { it.chunks }.sortedBy { it.seconds }
     val dataSize = chunks.sumOf { it.size }
     val ftyp = serialize(Node("ftyp", fileType(audioOnly)))
@@ -240,7 +235,7 @@ internal fun writeMp4(
         val traks = tracks.mapIndexed { index, track -> trak(track, index + 1, movieTimescale, offsets, wide) }
         val header = movieHeader(tracks.first().movieHeader, traks.maxOf { it.second }, tracks.size + 1)
         val moov = container("moov", listOf(Node("mvhd", header)) + traks.map { it.first })
-        addTags(moov, tags)
+        tags?.let { addTags(moov, it) }
         return serialize(moov)
     }
 

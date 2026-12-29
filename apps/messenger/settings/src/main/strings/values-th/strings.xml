@@ -82,6 +82,8 @@
     <string name="hide_story_tray">ซ่อนแถบสตอรี่</string>
     <string name="hide_create_story">ซ่อน \"สร้างสตอรี่\"</string>
     <string name="hide_create_story_summary">สตอรี่และโน้ตของคุณเองจะหายไปด้วย</string>
+    <string name="hide_online_status">ซ่อนว่าใครออนไลน์อยู่</string>
+    <string name="hide_online_status_summary">สถานะของคุณเองไม่เปลี่ยน</string>
     <string name="hide_inbox_tabs">ซ่อนแท็บกล่องข้อความ</string>
     <string name="hide_recent_reels">ซ่อนรีลล่าสุดในการค้นหา</string>
     <string name="hide_instants">ซ่อน Instants</string>
@@ -242,6 +244,10 @@
     <string name="quiet_from">เริ่มเงียบเวลา</string>
     <string name="quiet_from_summary">เวลา เช่น 22:00</string>
     <string name="quiet_until">เงียบจนถึง</string>
+    <string name="mark_all_as_read">แสดง \"ทำเครื่องหมายว่าอ่านทั้งหมดแล้ว\"</string>
+    <string name="mark_all_as_read_summary">ในแท็บการแจ้งเตือน</string>
+    <string name="clear_all_notifications">แสดง \"ล้างทั้งหมด\"</string>
+    <string name="clear_all_notifications_summary">ในแท็บการแจ้งเตือน ส่งคำขอหนึ่งครั้งต่อการแจ้งเตือนหนึ่งรายการ Messenger อาจแบนบัญชีของคุณ</string>
     <string name="quiet_calls">สายเรียกเข้าแบบเงียบ</string>
     <string name="quiet_calls_summary">สายเรียกเข้ายังแสดงในแผงการแจ้งเตือนและในแชท</string>
     <string name="sounds_folder">โฟลเดอร์เสียง</string>

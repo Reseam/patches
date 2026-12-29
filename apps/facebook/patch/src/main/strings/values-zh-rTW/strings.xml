@@ -103,7 +103,7 @@
     <string name="save_files_to_downloads">將檔案儲存到「下載」</string>
     <string name="save_files_to_downloads_description">將你從貼文下載的檔案儲存到「下載」資料夾。</string>
     <string name="download_media">下載媒體</string>
-    <string name="download_media_description">在所有限時動態的選單中新增「儲存」，在動態消息影片中新增「下載」。</string>
+    <string name="download_media_description">在所有限時動態的選單中新增「儲存」，在影片、Reels 和相片中新增「下載」。</string>
     <string name="remember_playback_speed">記住播放速度</string>
     <string name="remember_playback_speed_description">為接下來的 Reels 和影片沿用你選擇的速度。</string>
     <string name="hide_get_messenger_card">隱藏「取得 Messenger」卡片</string>
@@ -150,4 +150,8 @@
     <string name="custom_profile_counts_description">在你自己的個人檔案上顯示你輸入的數字，僅限這支手機。</string>
     <string name="search_filter_tabs">搜尋篩選分頁</string>
     <string name="search_filter_tabs_description">在搜尋結果上方的篩選條件中新增「貼文」和「影片」。</string>
+    <string name="mark_notifications_read">將所有通知標示為已讀</string>
+    <string name="mark_notifications_read_description">在「通知」分頁中新增一個按鈕，可將全部內容標示為已讀。</string>
+    <string name="clear_notifications">清除所有通知</string>
+    <string name="clear_notifications_description">在「通知」分頁中新增一個按鈕，一次最多可移除 50 則通知。Facebook 可能會將使用此功能的帳號停權。</string>
 </resources>

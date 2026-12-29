@@ -26,6 +26,8 @@
     <string name="hide_suggestions_description">チャット、検索、ストーリーズ、連絡先タブ、お知らせタブのおすすめの人を非表示にします。</string>
     <string name="hide_story_tray">ストーリーズトレイを非表示</string>
     <string name="hide_story_tray_description">チャットの上のストーリーズとノートを非表示にします。</string>
+    <string name="hide_online_status">オンラインの人を非表示</string>
+    <string name="hide_online_status_description">緑の点、最後にアクティブだった時間、アクティブな人を Messenger 全体で非表示にします。</string>
     <string name="hide_inbox_tabs">受信トレイのタブを非表示</string>
     <string name="hide_inbox_tabs_description">チャットの上の「すべて」「未読」「グループ」タブを非表示にします。</string>
     <string name="hide_recent_reels">検索の最近のリールを非表示</string>
@@ -90,6 +92,10 @@
     <string name="screen_refresh_rate_description">Messenger が画面に要求するリフレッシュレートを設定します。</string>
     <string name="quiet_mode">おやすみモード</string>
     <string name="quiet_mode_description">休憩中や毎晩、メッセージの通知を消音にします。</string>
+    <string name="mark_notifications_read">すべてのお知らせを既読にする</string>
+    <string name="mark_notifications_read_description">お知らせタブに、すべてを既読にするボタンを追加します。</string>
+    <string name="clear_notifications">すべてのお知らせを消去</string>
+    <string name="clear_notifications_description">お知らせタブに、一度に最大 50 件のお知らせを削除するボタンを追加します。使用しているアカウントは Messenger に停止されることがあります。</string>
     <string name="keep_chat_popups">チャットのポップアップを残す</string>
     <string name="keep_chat_popups_description">Messenger がメッセージのポップアップをオフにするのを防ぎます。</string>
     <string name="download_voice_messages">ボイスメッセージをダウンロード</string>

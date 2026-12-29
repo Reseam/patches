@@ -15,6 +15,7 @@ object ChatsSettings : SettingsGroup(MessengerStrings) {
     val hideStrangersInSearch by toggle(default = false, icon = Vector.lucide("user-search"))
     val hideStoryTray by toggle(default = false, icon = Vector.lucide("circle-dot-dashed"))
     val hideCreateStory by toggle(default = false, icon = Vector.lucide("circle-plus"))
+    val hideOnlineStatus by toggle(default = false, icon = Vector.lucide("circle-user-round"))
     val hideInboxTabs by toggle(default = false, icon = Vector.lucide("panel-top-close"))
     val hideRecentReels by toggle(default = false, icon = Vector.lucide("clapperboard"))
     val hideInstants by toggle(default = false, icon = Vector.lucide("camera-off"))

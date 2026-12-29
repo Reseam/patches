@@ -26,6 +26,8 @@
     <string name="hide_suggestions_description">Sohbetler\'de, aramada, hikayelerde ve Kişiler ile Bildirimler sekmelerinde önerilen kişileri gizler.</string>
     <string name="hide_story_tray">Hikaye şeridini gizle</string>
     <string name="hide_story_tray_description">Sohbetlerinizin üstündeki hikayeleri ve notları gizler.</string>
+    <string name="hide_online_status">Kimin çevrimiçi olduğunu gizle</string>
+    <string name="hide_online_status_description">Yeşil noktaları, son etkinlik zamanlarını ve etkin kişileri Messenger\'ın her yerinde gizler.</string>
     <string name="hide_inbox_tabs">Gelen kutusu sekmelerini gizle</string>
     <string name="hide_inbox_tabs_description">Sohbetlerinizin üstündeki Tümü, Okunmamış ve Gruplar sekmelerini gizler.</string>
     <string name="hide_recent_reels">Aramada son reel\'leri gizle</string>
@@ -90,6 +92,10 @@
     <string name="screen_refresh_rate_description">Messenger\'ın ekrandan istediği yenileme hızını ayarlar.</string>
     <string name="quiet_mode">Sessiz mod</string>
     <string name="quiet_mode_description">Mesaj bildirimlerini bir mola için veya her gece sessize alır.</string>
+    <string name="mark_notifications_read">Tüm bildirimleri okundu olarak işaretle</string>
+    <string name="mark_notifications_read_description">Bildirimler sekmesine her şeyi okundu olarak işaretleyen bir düğme ekler.</string>
+    <string name="clear_notifications">Tüm bildirimleri temizle</string>
+    <string name="clear_notifications_description">Bildirimler sekmesine tek seferde en fazla 50 bildirimi kaldıran bir düğme ekler. Messenger bunu kullanan hesapları yasaklayabilir.</string>
     <string name="keep_chat_popups">Sohbet açılır pencerelerini koru</string>
     <string name="keep_chat_popups_description">Messenger\'ın mesaj açılır pencerelerini kapatmasını engeller.</string>
     <string name="download_voice_messages">Sesli mesajları indir</string>

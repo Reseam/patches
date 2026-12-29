@@ -6,4 +6,8 @@
     <string name="disable_autoplay_description">Ngăn video trong bảng tin tự phát.</string>
     <string name="settings_entry">Mục cài đặt Reseam</string>
     <string name="settings_entry_description">Thêm Cài đặt Reseam vào phần cài đặt của Threads.</string>
+    <string name="download_videos">Tải xuống video</string>
+    <string name="download_videos_description">Thêm Lưu video vào menu xuất hiện khi bạn nhấn giữ video.</string>
+    <string name="open_links_externally">Mở đường liên kết trong trình duyệt</string>
+    <string name="open_links_externally_description">Mở đường liên kết trong trình duyệt của bạn thay vì trình duyệt của Threads, không qua tính năng theo dõi lượt nhấp của Meta.</string>
 </resources>

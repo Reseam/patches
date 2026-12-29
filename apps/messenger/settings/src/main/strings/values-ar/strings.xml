@@ -82,6 +82,8 @@
     <string name="hide_story_tray">إخفاء شريط القصص</string>
     <string name="hide_create_story">إخفاء «إنشاء قصة»</string>
     <string name="hide_create_story_summary">تُخفى قصتك وملاحظتك معها.</string>
+    <string name="hide_online_status">إخفاء المتصلين الآن</string>
+    <string name="hide_online_status_summary">حالتك أنت لا تتغير.</string>
     <string name="hide_inbox_tabs">إخفاء علامات تبويب صندوق الوارد</string>
     <string name="hide_recent_reels">إخفاء Reels الحديثة في البحث</string>
     <string name="hide_instants">إخفاء Instants</string>
@@ -252,6 +254,10 @@
     <string name="quiet_from">بدء الهدوء</string>
     <string name="quiet_from_summary">وقت مثل ٢٢:٠٠.</string>
     <string name="quiet_until">انتهاء الهدوء</string>
+    <string name="mark_all_as_read">إظهار «تعليم الكل كمقروء»</string>
+    <string name="mark_all_as_read_summary">في تبويب «الإشعارات».</string>
+    <string name="clear_all_notifications">إظهار «مسح الكل»</string>
+    <string name="clear_all_notifications_summary">في تبويب «الإشعارات». يرسل طلبًا واحدًا لكل إشعار. قد يحظر Messenger حسابك.</string>
     <string name="quiet_calls">مكالمات واردة هادئة</string>
     <string name="quiet_calls_summary">تظل المكالمات تظهر في مركز الإشعارات وفي الدردشة.</string>
     <string name="sounds_folder">مجلد الأصوات</string>

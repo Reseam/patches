@@ -103,7 +103,7 @@
     <string name="save_files_to_downloads">फ़ाइलें डाउनलोड में सेव करें</string>
     <string name="save_files_to_downloads_description">पोस्ट से डाउनलोड की गई फ़ाइलें डाउनलोड फ़ोल्डर में सेव करता है।</string>
     <string name="download_media">मीडिया डाउनलोड करें</string>
-    <string name="download_media_description">हर स्टोरी के मेनू में सेव करें और फ़ीड वीडियो में डाउनलोड करें जोड़ता है।</string>
+    <string name="download_media_description">हर स्टोरी के मेनू में सेव करें और वीडियो, रील और फ़ोटो में डाउनलोड करें जोड़ता है।</string>
     <string name="remember_playback_speed">स्पीड याद रखें</string>
     <string name="remember_playback_speed_description">आपकी चुनी स्पीड अगली Reels और वीडियो के लिए बनाए रखता है।</string>
     <string name="hide_get_messenger_card">Messenger पाएँ कार्ड छिपाएँ</string>
@@ -150,4 +150,8 @@
     <string name="custom_profile_counts_description">आपकी अपनी प्रोफ़ाइल पर आपकी टाइप की गई गिनती दिखाता है, सिर्फ़ इस फ़ोन पर।</string>
     <string name="search_filter_tabs">खोज फ़िल्टर टैब</string>
     <string name="search_filter_tabs_description">खोज के नतीजों के ऊपर के फ़िल्टर में पोस्ट और वीडियो जोड़ता है।</string>
+    <string name="mark_notifications_read">सभी नोटिफ़िकेशन को पढ़ा हुआ मार्क करें</string>
+    <string name="mark_notifications_read_description">नोटिफ़िकेशन टैब में एक बटन जोड़ता है, जो सब कुछ पढ़ा हुआ मार्क करता है।</string>
+    <string name="clear_notifications">सभी नोटिफ़िकेशन हटाएँ</string>
+    <string name="clear_notifications_description">नोटिफ़िकेशन टैब में एक बटन जोड़ता है, जो एक बार में 50 तक नोटिफ़िकेशन हटाता है। इसे इस्तेमाल करने वाले अकाउंट Facebook बैन कर सकता है।</string>
 </resources>

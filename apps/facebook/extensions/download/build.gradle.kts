@@ -3,4 +3,5 @@
 
 dependencies {
     compileOnly(project(":shared:bundle"))
+    compileOnly(project(":shared:save-to-device"))
 }

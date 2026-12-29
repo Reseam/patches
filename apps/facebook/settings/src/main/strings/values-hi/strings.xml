@@ -245,8 +245,11 @@
     <string name="disable_double_tap_like">डबल टैप से लाइक बंद करें</string>
     <string name="disable_double_tap_like_summary">Reels पर और फ़ीड की फ़ोटो व वीडियो पर। लाइक बटन फिर भी काम करता है।</string>
     <string name="hide_shortcuts">आपके शॉर्टकट छिपाएँ</string>
-    <string name="download_videos">फ़ीड के वीडियो डाउनलोड करें</string>
-    <string name="download_videos_summary">फ़ीड वीडियो के मेनू में Facebook का वीडियो डाउनलोड करें जोड़ता है।</string>
+    <string name="download_videos">पोस्ट और रील डाउनलोड करें</string>
+    <string name="download_videos_summary">वीडियो, रील और फ़ोटो के मेनू में डाउनलोड करें जोड़ता है।</string>
+    <string name="download">डाउनलोड करें</string>
+    <string name="download_folder">डाउनलोड फ़ोल्डर</string>
+    <string name="download_folder_summary">डाउनलोड किए गए वीडियो, रील और फ़ोटो कहाँ जाएँ। गैलरी का डिफ़ॉल्ट रखें या कोई फ़ोल्डर चुनें।</string>
     <string name="section_profile">प्रोफ़ाइल</string>
     <string name="hide_verified_rows">वेरिफ़िकेशन और प्रोफ़ेशनल मोड के ऑफ़र छिपाएँ</string>
     <string name="hide_verified_rows_summary">आपकी प्रोफ़ाइल के ऊपर के मेनू में।</string>
@@ -342,6 +345,11 @@
     <string name="following_count">फ़ॉलोइंग की संख्या</string>
     <string name="posts_and_videos_tabs">पोस्ट और वीडियो फ़िल्टर</string>
     <string name="posts_and_videos_tabs_summary">जब Facebook इन्हें छोड़ देता है, तो खोज के नतीजों के ऊपर के फ़िल्टर में पोस्ट और वीडियो जोड़ता है।</string>
+    <string name="section_notifications">नोटिफ़िकेशन</string>
+    <string name="mark_all_as_read">“सभी को पढ़ा हुआ मार्क करें” दिखाएँ</string>
+    <string name="mark_all_as_read_summary">नोटिफ़िकेशन टैब में।</string>
+    <string name="clear_all_notifications">“सभी हटाएँ” दिखाएँ</string>
+    <string name="clear_all_notifications_summary">पुराना नोटिफ़िकेशन टैब बनाए रखता है। Facebook आपका अकाउंट बैन कर सकता है।</string>
     <string name="page_home">होम</string>
     <string name="page_home_summary">फ़ीड, पोस्ट, स्टोरी और फ़ीड फ़िल्टर</string>
     <string name="page_video">वीडियो</string>

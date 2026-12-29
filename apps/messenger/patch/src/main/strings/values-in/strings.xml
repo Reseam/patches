@@ -26,6 +26,8 @@
     <string name="hide_suggestions_description">Menyembunyikan orang yang disarankan di Chat, pencarian, cerita, serta tab Orang dan Notifikasi.</string>
     <string name="hide_story_tray">Sembunyikan baris cerita</string>
     <string name="hide_story_tray_description">Menyembunyikan cerita dan catatan di atas chat Anda.</string>
+    <string name="hide_online_status">Sembunyikan siapa yang online</string>
+    <string name="hide_online_status_description">Menyembunyikan titik hijau, waktu terakhir aktif, dan orang yang aktif di seluruh Messenger.</string>
     <string name="hide_inbox_tabs">Sembunyikan tab kotak masuk</string>
     <string name="hide_inbox_tabs_description">Menyembunyikan tab Semua, Belum dibaca, dan Grup di atas chat Anda.</string>
     <string name="hide_recent_reels">Sembunyikan reels terbaru di pencarian</string>
@@ -90,6 +92,10 @@
     <string name="screen_refresh_rate_description">Mengatur kecepatan refresh yang diminta Messenger dari layar.</string>
     <string name="quiet_mode">Mode senyap</string>
     <string name="quiet_mode_description">Menyenyapkan notifikasi pesan selama istirahat atau setiap malam.</string>
+    <string name="mark_notifications_read">Tandai semua notifikasi telah dibaca</string>
+    <string name="mark_notifications_read_description">Menambahkan tombol ke tab Notifikasi yang menandai semuanya telah dibaca.</string>
+    <string name="clear_notifications">Hapus semua notifikasi</string>
+    <string name="clear_notifications_description">Menambahkan tombol ke tab Notifikasi yang menghapus hingga 50 notifikasi sekaligus. Messenger dapat memblokir akun yang menggunakannya.</string>
     <string name="keep_chat_popups">Pertahankan pop-up chat</string>
     <string name="keep_chat_popups_description">Mencegah Messenger menonaktifkan pop-up pesannya.</string>
     <string name="download_voice_messages">Download pesan suara</string>

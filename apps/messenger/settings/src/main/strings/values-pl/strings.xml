@@ -82,6 +82,8 @@
     <string name="hide_story_tray">Ukryj pasek relacji</string>
     <string name="hide_create_story">Ukryj Utwórz relację</string>
     <string name="hide_create_story_summary">Twoja relacja i notatka znikają razem z tym.</string>
+    <string name="hide_online_status">Ukryj, kto jest online</string>
+    <string name="hide_online_status_summary">Twój własny status się nie zmienia.</string>
     <string name="hide_inbox_tabs">Ukryj karty skrzynki odbiorczej</string>
     <string name="hide_recent_reels">Ukryj ostatnie rolki w wyszukiwaniu</string>
     <string name="hide_instants">Ukryj Instants</string>
@@ -248,6 +250,10 @@
     <string name="quiet_from">Cisza od</string>
     <string name="quiet_from_summary">Godzina, np. 22:00.</string>
     <string name="quiet_until">Cisza do</string>
+    <string name="mark_all_as_read">Pokaż Oznacz wszystko jako przeczytane</string>
+    <string name="mark_all_as_read_summary">Na karcie Powiadomienia.</string>
+    <string name="clear_all_notifications">Pokaż Wyczyść wszystko</string>
+    <string name="clear_all_notifications_summary">Na karcie Powiadomienia. Wysyła jedno żądanie na powiadomienie. Messenger może zablokować twoje konto.</string>
     <string name="quiet_calls">Ciche połączenia przychodzące</string>
     <string name="quiet_calls_summary">Połączenia nadal pojawiają się w obszarze powiadomień i w czacie.</string>
     <string name="sounds_folder">Folder dźwięków</string>

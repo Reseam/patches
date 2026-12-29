@@ -82,6 +82,8 @@
     <string name="hide_story_tray">ストーリーズトレイを非表示</string>
     <string name="hide_create_story">「ストーリーズを作成」を非表示</string>
     <string name="hide_create_story_summary">自分のストーリーズとノートも一緒に非表示になります。</string>
+    <string name="hide_online_status">オンラインの人を非表示</string>
+    <string name="hide_online_status_summary">自分のステータスは変わりません。</string>
     <string name="hide_inbox_tabs">受信トレイのタブを非表示</string>
     <string name="hide_recent_reels">検索の最近のリールを非表示</string>
     <string name="hide_instants">Instants を非表示</string>
@@ -242,6 +244,10 @@
     <string name="quiet_from">おやすみの開始</string>
     <string name="quiet_from_summary">22:00 のような時刻。</string>
     <string name="quiet_until">おやすみの終了</string>
+    <string name="mark_all_as_read">「すべて既読にする」を表示</string>
+    <string name="mark_all_as_read_summary">お知らせタブに表示します。</string>
+    <string name="clear_all_notifications">「すべて消去」を表示</string>
+    <string name="clear_all_notifications_summary">お知らせタブに表示します。お知らせ 1 件ごとにリクエストを 1 回送信します。Messenger にアカウントを停止されることがあります。</string>
     <string name="quiet_calls">着信を静かにする</string>
     <string name="quiet_calls_summary">着信は通知シェードとチャットに引き続き表示されます。</string>
     <string name="sounds_folder">サウンドのフォルダ</string>

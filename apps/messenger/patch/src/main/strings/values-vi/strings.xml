@@ -26,6 +26,8 @@
     <string name="hide_suggestions_description">Ẩn người được đề xuất trong Đoạn chat, tìm kiếm, tin và tab Mọi người cùng Thông báo.</string>
     <string name="hide_story_tray">Ẩn khay tin</string>
     <string name="hide_story_tray_description">Ẩn tin và ghi chú phía trên đoạn chat của bạn.</string>
+    <string name="hide_online_status">Ẩn ai đang online</string>
+    <string name="hide_online_status_description">Ẩn chấm xanh, thời gian hoạt động gần nhất và những người đang hoạt động ở mọi nơi trong Messenger.</string>
     <string name="hide_inbox_tabs">Ẩn tab hộp thư</string>
     <string name="hide_inbox_tabs_description">Ẩn các tab Tất cả, Chưa đọc và Nhóm phía trên đoạn chat của bạn.</string>
     <string name="hide_recent_reels">Ẩn reels gần đây trong tìm kiếm</string>
@@ -90,6 +92,10 @@
     <string name="screen_refresh_rate_description">Đặt tốc độ làm mới mà Messenger yêu cầu màn hình.</string>
     <string name="quiet_mode">Chế độ yên lặng</string>
     <string name="quiet_mode_description">Tắt tiếng thông báo tin nhắn trong lúc nghỉ hoặc mỗi đêm.</string>
+    <string name="mark_notifications_read">Đánh dấu tất cả thông báo là đã đọc</string>
+    <string name="mark_notifications_read_description">Thêm vào tab Thông báo một nút đánh dấu tất cả là đã đọc.</string>
+    <string name="clear_notifications">Xóa tất cả thông báo</string>
+    <string name="clear_notifications_description">Thêm vào tab Thông báo một nút gỡ tối đa 50 thông báo mỗi lần. Messenger có thể cấm tài khoản dùng tính năng này.</string>
     <string name="keep_chat_popups">Giữ cửa sổ bật lên của đoạn chat</string>
     <string name="keep_chat_popups_description">Ngăn Messenger tắt cửa sổ bật lên tin nhắn của ứng dụng.</string>
     <string name="download_voice_messages">Tải xuống tin nhắn thoại</string>

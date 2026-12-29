@@ -82,6 +82,8 @@
     <string name="hide_story_tray">स्टोरी ट्रे छिपाएँ</string>
     <string name="hide_create_story">स्टोरी बनाएँ छिपाएँ</string>
     <string name="hide_create_story_summary">आपकी अपनी स्टोरी और नोट भी साथ में छिप जाते हैं।</string>
+    <string name="hide_online_status">छिपाएँ कि कौन ऑनलाइन है</string>
+    <string name="hide_online_status_summary">आपका अपना स्टेटस नहीं बदलता।</string>
     <string name="hide_inbox_tabs">इनबॉक्स टैब छिपाएँ</string>
     <string name="hide_recent_reels">खोज में हाल की रील छिपाएँ</string>
     <string name="hide_instants">Instants छिपाएँ</string>
@@ -244,6 +246,10 @@
     <string name="quiet_from">शांत शुरू होने का समय</string>
     <string name="quiet_from_summary">22:00 जैसा कोई समय।</string>
     <string name="quiet_until">शांत खत्म होने का समय</string>
+    <string name="mark_all_as_read">“सभी को पढ़ा हुआ मार्क करें” दिखाएँ</string>
+    <string name="mark_all_as_read_summary">नोटिफ़िकेशन टैब में।</string>
+    <string name="clear_all_notifications">“सभी हटाएँ” दिखाएँ</string>
+    <string name="clear_all_notifications_summary">नोटिफ़िकेशन टैब में। हर नोटिफ़िकेशन के लिए एक अनुरोध भेजता है। Messenger आपका अकाउंट बैन कर सकता है।</string>
     <string name="quiet_calls">शांत इनकमिंग कॉल</string>
     <string name="quiet_calls_summary">कॉल फिर भी नोटिफ़िकेशन शेड और चैट में दिखती हैं।</string>
     <string name="sounds_folder">आवाज़ों का फ़ोल्डर</string>

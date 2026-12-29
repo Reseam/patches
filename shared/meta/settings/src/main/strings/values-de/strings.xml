@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="clear_all">Alle löschen</string>
+    <string name="mark_all_as_read">Alle als gelesen markieren</string>
+    <string name="clear_title">Benachrichtigungen löschen?</string>
+    <plurals name="clear_message">
+        <item quantity="one"><xliff:g id="count">%d</xliff:g> Benachrichtigung wird entfernt.</item>
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> Benachrichtigungen werden nacheinander entfernt.</item>
+    </plurals>
+    <string name="remove">Entfernen</string>
+    <string name="cancel">Abbrechen</string>
+    <string name="nothing_to_remove">Keine Benachrichtigungen zum Entfernen</string>
+    <plurals name="removed">
+        <item quantity="one"><xliff:g id="count">%d</xliff:g> Benachrichtigung entfernt</item>
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> Benachrichtigungen entfernt</item>
+    </plurals>
+    <plurals name="stopped">
+        <item quantity="one">Angehalten. <xliff:g id="count">%d</xliff:g> Benachrichtigung entfernt</item>
+        <item quantity="other">Angehalten. <xliff:g id="count">%d</xliff:g> Benachrichtigungen entfernt</item>
+    </plurals>
+</resources>

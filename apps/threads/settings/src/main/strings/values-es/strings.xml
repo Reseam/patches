@@ -5,4 +5,13 @@
     <string name="disable_video_autoplay">Desactivar reproducción automática de videos</string>
     <string name="disable_video_autoplay_summary">Reproduce los videos del feed solo cuando los tocas.</string>
     <string name="section_playback">Reproducción</string>
+    <string name="section_downloads">Descargas</string>
+    <string name="save_videos">Guardar videos</string>
+    <string name="save_videos_summary">Añade Guardar video cuando mantienes pulsado un video.</string>
+    <string name="save_video">Guardar video</string>
+    <string name="download_folder">Carpeta de descargas</string>
+    <string name="download_folder_summary">Adónde van los videos guardados. Deja la galería por defecto o elige una carpeta.</string>
+    <string name="section_links">Enlaces</string>
+    <string name="open_links_externally">Abrir enlaces en el navegador</string>
+    <string name="open_links_externally_summary">Las páginas de Threads e Instagram se quedan en la app.</string>
 </resources>

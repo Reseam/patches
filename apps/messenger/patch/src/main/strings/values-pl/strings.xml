@@ -26,6 +26,8 @@
     <string name="hide_suggestions_description">Ukrywa proponowane osoby w Czatach, wyszukiwaniu, relacjach oraz kartach Osoby i Powiadomienia.</string>
     <string name="hide_story_tray">Ukryj pasek relacji</string>
     <string name="hide_story_tray_description">Ukrywa relacje i notatki nad twoimi czatami.</string>
+    <string name="hide_online_status">Ukryj, kto jest online</string>
+    <string name="hide_online_status_description">Ukrywa zielone kropki, czas ostatniej aktywności i aktywne osoby w całym Messengerze.</string>
     <string name="hide_inbox_tabs">Ukryj karty skrzynki odbiorczej</string>
     <string name="hide_inbox_tabs_description">Ukrywa karty Wszystkie, Nieprzeczytane i Grupy nad twoimi czatami.</string>
     <string name="hide_recent_reels">Ukryj ostatnie rolki w wyszukiwaniu</string>
@@ -90,6 +92,10 @@
     <string name="screen_refresh_rate_description">Określa częstotliwość odświeżania, o którą Messenger prosi ekran.</string>
     <string name="quiet_mode">Tryb cichy</string>
     <string name="quiet_mode_description">Wycisza powiadomienia o wiadomościach na czas przerwy lub co noc.</string>
+    <string name="mark_notifications_read">Oznacz wszystkie powiadomienia jako przeczytane</string>
+    <string name="mark_notifications_read_description">Dodaje do karty Powiadomienia przycisk, który oznacza wszystko jako przeczytane.</string>
+    <string name="clear_notifications">Wyczyść wszystkie powiadomienia</string>
+    <string name="clear_notifications_description">Dodaje do karty Powiadomienia przycisk, który usuwa do 50 powiadomień naraz. Messenger może zablokować konta, które z tego korzystają.</string>
     <string name="keep_chat_popups">Zachowaj wyskakujące okna czatu</string>
     <string name="keep_chat_popups_description">Nie pozwala Messengerowi wyłączać swoich wyskakujących okien wiadomości.</string>
     <string name="download_voice_messages">Pobieraj wiadomości głosowe</string>

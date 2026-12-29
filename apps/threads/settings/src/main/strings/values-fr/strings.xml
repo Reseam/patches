@@ -5,4 +5,13 @@
     <string name="disable_video_autoplay">Désactiver la lecture automatique des vidéos</string>
     <string name="disable_video_autoplay_summary">Ne lit les vidéos du fil que lorsque vous les touchez.</string>
     <string name="section_playback">Lecture</string>
+    <string name="section_downloads">Téléchargements</string>
+    <string name="save_videos">Enregistrer les vidéos</string>
+    <string name="save_videos_summary">Ajoute Enregistrer la vidéo quand vous maintenez le doigt sur une vidéo.</string>
+    <string name="save_video">Enregistrer la vidéo</string>
+    <string name="download_folder">Dossier de téléchargement</string>
+    <string name="download_folder_summary">Où vont les vidéos enregistrées. Gardez la galerie par défaut ou choisissez un dossier.</string>
+    <string name="section_links">Liens</string>
+    <string name="open_links_externally">Ouvrir les liens dans le navigateur</string>
+    <string name="open_links_externally_summary">Les pages de Threads et d’Instagram restent dans l’application.</string>
 </resources>

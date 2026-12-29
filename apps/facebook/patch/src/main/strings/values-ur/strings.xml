@@ -103,7 +103,7 @@
     <string name="save_files_to_downloads">فائلیں ڈاؤن لوڈز میں محفوظ کریں</string>
     <string name="save_files_to_downloads_description">پوسٹس سے ڈاؤن لوڈ کی گئی فائلیں ڈاؤن لوڈز فولڈر میں محفوظ کرتا ہے۔</string>
     <string name="download_media">میڈیا ڈاؤن لوڈ کریں</string>
-    <string name="download_media_description">ہر اسٹوری کے مینو میں محفوظ کریں اور فیڈ ویڈیوز میں ڈاؤن لوڈ کریں شامل کرتا ہے۔</string>
+    <string name="download_media_description">ہر اسٹوری کے مینو میں محفوظ کریں اور ویڈیوز، ریلز اور تصاویر میں ڈاؤن لوڈ کریں شامل کرتا ہے۔</string>
     <string name="remember_playback_speed">پلے بیک کی رفتار یاد رکھیں</string>
     <string name="remember_playback_speed_description">آپ کی منتخب رفتار اگلی Reels اور ویڈیوز کے لیے برقرار رکھتا ہے۔</string>
     <string name="hide_get_messenger_card">Messenger حاصل کریں کارڈ چھپائیں</string>
@@ -150,4 +150,8 @@
     <string name="custom_profile_counts_description">آپ کی اپنی پروفائل پر آپ کی ٹائپ کردہ تعداد دکھاتا ہے، صرف اس فون پر۔</string>
     <string name="search_filter_tabs">تلاش فلٹر ٹیبز</string>
     <string name="search_filter_tabs_description">تلاش کے نتائج کے اوپر فلٹرز میں پوسٹس اور ویڈیوز شامل کرتا ہے۔</string>
+    <string name="mark_notifications_read">سبھی اطلاعات کو پڑھا ہوا نشان زد کریں</string>
+    <string name="mark_notifications_read_description">اطلاعات کے ٹیب میں ایک بٹن شامل کرتا ہے جو سب کچھ پڑھا ہوا نشان زد کرتا ہے۔</string>
+    <string name="clear_notifications">سبھی اطلاعات صاف کریں</string>
+    <string name="clear_notifications_description">اطلاعات کے ٹیب میں ایک بٹن شامل کرتا ہے جو ایک بار میں 50 تک اطلاعات ہٹاتا ہے۔ اسے استعمال کرنے والے اکاؤنٹس پر Facebook پابندی لگا سکتا ہے۔</string>
 </resources>

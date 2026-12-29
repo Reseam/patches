@@ -5,4 +5,13 @@
     <string name="disable_video_autoplay">Automatische Videowiedergabe deaktivieren</string>
     <string name="disable_video_autoplay_summary">Spielt Feed-Videos nur ab, wenn du sie antippst.</string>
     <string name="section_playback">Wiedergabe</string>
+    <string name="section_downloads">Downloads</string>
+    <string name="save_videos">Videos speichern</string>
+    <string name="save_videos_summary">Fügt „Video speichern“ hinzu, wenn du ein Video gedrückt hältst.</string>
+    <string name="save_video">Video speichern</string>
+    <string name="download_folder">Download-Ordner</string>
+    <string name="download_folder_summary">Wohin gespeicherte Videos kommen. Behalte den Galerie-Standard oder wähle einen Ordner.</string>
+    <string name="section_links">Links</string>
+    <string name="open_links_externally">Links im Browser öffnen</string>
+    <string name="open_links_externally_summary">Seiten von Threads und Instagram bleiben in der App.</string>
 </resources>

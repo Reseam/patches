@@ -5,4 +5,13 @@
     <string name="disable_video_autoplay">Tắt tự động phát video</string>
     <string name="disable_video_autoplay_summary">Chỉ phát video trong bảng feed khi bạn nhấn vào.</string>
     <string name="section_playback">Phát lại</string>
+    <string name="section_downloads">Tải xuống</string>
+    <string name="save_videos">Lưu video</string>
+    <string name="save_videos_summary">Thêm Lưu video khi bạn nhấn giữ video.</string>
+    <string name="save_video">Lưu video</string>
+    <string name="download_folder">Thư mục tải xuống</string>
+    <string name="download_folder_summary">Nơi lưu video. Giữ thư viện ảnh mặc định hoặc chọn một thư mục.</string>
+    <string name="section_links">Đường liên kết</string>
+    <string name="open_links_externally">Mở đường liên kết trong trình duyệt</string>
+    <string name="open_links_externally_summary">Các trang của Threads và Instagram vẫn mở trong ứng dụng.</string>
 </resources>

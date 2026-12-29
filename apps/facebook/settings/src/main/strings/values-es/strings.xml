@@ -245,8 +245,11 @@
     <string name="disable_double_tap_like">Desactivar doble toque para dar Me gusta</string>
     <string name="disable_double_tap_like_summary">En Reels y en fotos y videos del feed. El botón Me gusta sigue funcionando.</string>
     <string name="hide_shortcuts">Ocultar Tus accesos directos</string>
-    <string name="download_videos">Descargar videos del feed</string>
-    <string name="download_videos_summary">Añade Descargar video de Facebook al menú de los videos del feed.</string>
+    <string name="download_videos">Descargar publicaciones y reels</string>
+    <string name="download_videos_summary">Añade Descargar al menú de los videos, los reels y las fotos.</string>
+    <string name="download">Descargar</string>
+    <string name="download_folder">Carpeta de descargas</string>
+    <string name="download_folder_summary">Adónde van los videos, los reels y las fotos descargados. Deja la galería por defecto o elige una carpeta.</string>
     <string name="section_profile">Perfil</string>
     <string name="hide_verified_rows">Ocultar ofertas de verificación y modo profesional</string>
     <string name="hide_verified_rows_summary">En el menú de la parte superior de tu perfil.</string>
@@ -342,6 +345,11 @@
     <string name="following_count">Número de seguidos</string>
     <string name="posts_and_videos_tabs">Filtros Publicaciones y Videos</string>
     <string name="posts_and_videos_tabs_summary">Añade Publicaciones y Videos a los filtros encima de los resultados de búsqueda cuando Facebook los omite.</string>
+    <string name="section_notifications">Notificaciones</string>
+    <string name="mark_all_as_read">Mostrar Marcar todo como leído</string>
+    <string name="mark_all_as_read_summary">En la pestaña Notificaciones.</string>
+    <string name="clear_all_notifications">Mostrar Borrar todo</string>
+    <string name="clear_all_notifications_summary">Mantiene la pestaña Notificaciones clásica. Facebook puede suspender tu cuenta.</string>
     <string name="page_home">Inicio</string>
     <string name="page_home_summary">Feed, publicaciones, historias y filtros del feed</string>
     <string name="page_video">Video</string>

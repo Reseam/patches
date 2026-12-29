@@ -82,6 +82,8 @@
     <string name="hide_story_tray">隐藏快拍栏</string>
     <string name="hide_create_story">隐藏“创建快拍”</string>
     <string name="hide_create_story_summary">你自己的快拍和便签也会一并隐藏。</string>
+    <string name="hide_online_status">隐藏谁在线</string>
+    <string name="hide_online_status_summary">你自己的状态不会改变。</string>
     <string name="hide_inbox_tabs">隐藏收件箱标签页</string>
     <string name="hide_recent_reels">隐藏搜索中最近看过的 Reels</string>
     <string name="hide_instants">隐藏 Instants</string>
@@ -242,6 +244,10 @@
     <string name="quiet_from">安静开始时间</string>
     <string name="quiet_from_summary">时间，例如 22:00。</string>
     <string name="quiet_until">安静结束时间</string>
+    <string name="mark_all_as_read">显示“全部标记为已读”</string>
+    <string name="mark_all_as_read_summary">位于“通知”标签页中。</string>
+    <string name="clear_all_notifications">显示“全部清除”</string>
+    <string name="clear_all_notifications_summary">位于“通知”标签页中。每条通知发送一次请求。Messenger 可能会封禁你的帐户。</string>
     <string name="quiet_calls">静音来电</string>
     <string name="quiet_calls_summary">来电仍会显示在通知栏和聊天中。</string>
     <string name="sounds_folder">提示音文件夹</string>

@@ -5,4 +5,13 @@
     <string name="disable_video_autoplay">Nonaktifkan putar otomatis video</string>
     <string name="disable_video_autoplay_summary">Video feed hanya diputar saat Anda mengetuknya.</string>
     <string name="section_playback">Pemutaran</string>
+    <string name="section_downloads">Download</string>
+    <string name="save_videos">Simpan video</string>
+    <string name="save_videos_summary">Menambahkan Simpan video saat Anda menahan video.</string>
+    <string name="save_video">Simpan video</string>
+    <string name="download_folder">Folder download</string>
+    <string name="download_folder_summary">Tempat video yang disimpan. Biarkan galeri default atau pilih folder.</string>
+    <string name="section_links">Link</string>
+    <string name="open_links_externally">Buka link di browser</string>
+    <string name="open_links_externally_summary">Halaman Threads dan Instagram tetap di aplikasi.</string>
 </resources>

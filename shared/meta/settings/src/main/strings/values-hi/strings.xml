@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="clear_all">सभी हटाएँ</string>
+    <string name="mark_all_as_read">सभी को पढ़ा हुआ मार्क करें</string>
+    <string name="clear_title">नोटिफ़िकेशन हटाएँ?</string>
+    <plurals name="clear_message">
+        <item quantity="one"><xliff:g id="count">%d</xliff:g> नोटिफ़िकेशन हटाया जाएगा।</item>
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> नोटिफ़िकेशन एक-एक करके हटाए जाएँगे।</item>
+    </plurals>
+    <string name="remove">हटाएँ</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="nothing_to_remove">हटाने के लिए कोई नोटिफ़िकेशन नहीं है</string>
+    <plurals name="removed">
+        <item quantity="one"><xliff:g id="count">%d</xliff:g> नोटिफ़िकेशन हटाया गया</item>
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> नोटिफ़िकेशन हटाए गए</item>
+    </plurals>
+    <plurals name="stopped">
+        <item quantity="one">रुक गया। <xliff:g id="count">%d</xliff:g> नोटिफ़िकेशन हटाया गया</item>
+        <item quantity="other">रुक गया। <xliff:g id="count">%d</xliff:g> नोटिफ़िकेशन हटाए गए</item>
+    </plurals>
+</resources>

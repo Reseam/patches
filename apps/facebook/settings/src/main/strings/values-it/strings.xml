@@ -245,8 +245,11 @@
     <string name="disable_double_tap_like">Disattiva il doppio tocco per mettere Mi piace</string>
     <string name="disable_double_tap_like_summary">Nei Reels e nelle foto e nei video del feed. Il pulsante Mi piace funziona comunque.</string>
     <string name="hide_shortcuts">Nascondi Le tue scorciatoie</string>
-    <string name="download_videos">Scarica i video nel feed</string>
-    <string name="download_videos_summary">Aggiunge Scarica video di Facebook al menu dei video del feed.</string>
+    <string name="download_videos">Scarica post e reel</string>
+    <string name="download_videos_summary">Aggiunge Scarica al menu di video, reel e foto.</string>
+    <string name="download">Scarica</string>
+    <string name="download_folder">Cartella dei download</string>
+    <string name="download_folder_summary">Dove finiscono video, reel e foto scaricati. Mantieni la galleria predefinita o scegli una cartella.</string>
     <string name="section_profile">Profilo</string>
     <string name="hide_verified_rows">Nascondi le offerte di verifica e della modalità professionale</string>
     <string name="hide_verified_rows_summary">Nel menu in cima al tuo profilo.</string>
@@ -342,6 +345,11 @@
     <string name="following_count">Numero di persone seguite</string>
     <string name="posts_and_videos_tabs">Filtri Post e Video</string>
     <string name="posts_and_videos_tabs_summary">Aggiunge Post e Video ai filtri sopra i risultati di ricerca quando Facebook li omette.</string>
+    <string name="section_notifications">Notifiche</string>
+    <string name="mark_all_as_read">Mostra Segna tutto come letto</string>
+    <string name="mark_all_as_read_summary">Nella scheda Notifiche.</string>
+    <string name="clear_all_notifications">Mostra Cancella tutto</string>
+    <string name="clear_all_notifications_summary">Mantiene la scheda Notifiche classica. Facebook può bloccare il tuo account.</string>
     <string name="page_home">Home</string>
     <string name="page_home_summary">Feed, post, storie e filtri del feed</string>
     <string name="page_video">Video</string>

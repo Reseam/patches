@@ -245,8 +245,11 @@
     <string name="disable_double_tap_like">Beğenmek için çift dokunmayı kapat</string>
     <string name="disable_double_tap_like_summary">Reels\'larda ve akıştaki fotoğraf ve videolarda. Beğen düğmesi yine çalışır.</string>
     <string name="hide_shortcuts">Kısayolların\'ı gizle</string>
-    <string name="download_videos">Akıştaki videoları indir</string>
-    <string name="download_videos_summary">Akış videolarının menüsüne Facebook\'un Videoyu indir seçeneğini ekler.</string>
+    <string name="download_videos">Gönderileri ve reels\'ları indir</string>
+    <string name="download_videos_summary">Videoların, reels\'ların ve fotoğrafların menüsüne İndir\'i ekler.</string>
+    <string name="download">İndir</string>
+    <string name="download_folder">İndirme klasörü</string>
+    <string name="download_folder_summary">İndirilen videoların, reels\'ların ve fotoğrafların gideceği yer. Varsayılan galeriyi koruyun veya bir klasör seçin.</string>
     <string name="section_profile">Profil</string>
     <string name="hide_verified_rows">Doğrulama ve profesyonel mod tekliflerini gizle</string>
     <string name="hide_verified_rows_summary">Profilinizin üstündeki menüde.</string>
@@ -342,6 +345,11 @@
     <string name="following_count">Takip edilen sayısı</string>
     <string name="posts_and_videos_tabs">Gönderiler ve Videolar filtreleri</string>
     <string name="posts_and_videos_tabs_summary">Facebook bunları atladığında arama sonuçlarının üstündeki filtrelere Gönderiler ve Videolar\'ı ekler.</string>
+    <string name="section_notifications">Bildirimler</string>
+    <string name="mark_all_as_read">Tümünü okundu olarak işaretle\'yi göster</string>
+    <string name="mark_all_as_read_summary">Bildirimler sekmesinde.</string>
+    <string name="clear_all_notifications">Tümünü temizle\'yi göster</string>
+    <string name="clear_all_notifications_summary">Klasik Bildirimler sekmesini korur. Facebook hesabınızı yasaklayabilir.</string>
     <string name="page_home">Ana Sayfa</string>
     <string name="page_home_summary">Akış, gönderiler, hikayeler ve akış filtreleri</string>
     <string name="page_video">Video</string>

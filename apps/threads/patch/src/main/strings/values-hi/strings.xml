@@ -6,4 +6,8 @@
     <string name="disable_autoplay_description">फ़ीड के वीडियो को अपने-आप चलने से रोकता है।</string>
     <string name="settings_entry">Reseam सेटिंग का विकल्प</string>
     <string name="settings_entry_description">Threads की सेटिंग में Reseam सेटिंग जोड़ता है।</string>
+    <string name="download_videos">वीडियो डाउनलोड करें</string>
+    <string name="download_videos_description">वीडियो को दबाए रखने पर खुलने वाले मेनू में वीडियो सेव करें जोड़ता है।</string>
+    <string name="open_links_externally">लिंक ब्राउज़र में खोलें</string>
+    <string name="open_links_externally_description">लिंक Threads के ब्राउज़र के बजाय आपके ब्राउज़र में खोलता है, Meta की क्लिक ट्रैकिंग के बिना।</string>
 </resources>

@@ -103,7 +103,7 @@
     <string name="save_files_to_downloads">ذخیرهٔ فایل‌ها در «بارگیری‌ها»</string>
     <string name="save_files_to_downloads_description">فایل‌هایی را که از پست‌ها بارگیری می‌کنید در پوشهٔ «بارگیری‌ها» ذخیره می‌کند.</string>
     <string name="download_media">بارگیری رسانه</string>
-    <string name="download_media_description">«ذخیره» را به منوی هر استوری و «بارگیری» را به ویدیوهای فید اضافه می‌کند.</string>
+    <string name="download_media_description">«ذخیره» را به منوی هر استوری و «بارگیری» را به ویدیوها، ریلزها و عکس‌ها اضافه می‌کند.</string>
     <string name="remember_playback_speed">به خاطر سپردن سرعت پخش</string>
     <string name="remember_playback_speed_description">سرعتی را که انتخاب می‌کنید برای ریلز و ویدیوهای بعدی نگه می‌دارد.</string>
     <string name="hide_get_messenger_card">پنهان کردن کارت «دریافت Messenger»</string>
@@ -150,4 +150,8 @@
     <string name="custom_profile_counts_description">عددهایی را که وارد می‌کنید روی نمایهٔ خودتان نشان می‌دهد، فقط روی همین تلفن.</string>
     <string name="search_filter_tabs">برگه‌های پالایهٔ جستجو</string>
     <string name="search_filter_tabs_description">«پست‌ها» و «ویدیوها» را به پالایه‌های بالای نتایج جستجو اضافه می‌کند.</string>
+    <string name="mark_notifications_read">علامت زدن همهٔ اعلان‌ها به‌عنوان خوانده‌شده</string>
+    <string name="mark_notifications_read_description">دکمه‌ای به زبانهٔ «اعلان‌ها» اضافه می‌کند که همه را خوانده‌شده علامت می‌زند.</string>
+    <string name="clear_notifications">پاک کردن همهٔ اعلان‌ها</string>
+    <string name="clear_notifications_description">دکمه‌ای به زبانهٔ «اعلان‌ها» اضافه می‌کند که هر بار تا ۵۰ اعلان را برمی‌دارد. ممکن است Facebook حساب‌هایی را که از آن استفاده می‌کنند مسدود کند.</string>
 </resources>

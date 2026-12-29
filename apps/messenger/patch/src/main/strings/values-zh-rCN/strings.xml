@@ -26,6 +26,8 @@
     <string name="hide_suggestions_description">隐藏聊天、搜索、快拍以及“联系人”和“通知”标签页中的推荐用户。</string>
     <string name="hide_story_tray">隐藏快拍栏</string>
     <string name="hide_story_tray_description">隐藏聊天上方的快拍和便签。</string>
+    <string name="hide_online_status">隐藏谁在线</string>
+    <string name="hide_online_status_description">在 Messenger 各处隐藏绿点、上次在线时间和在线的人。</string>
     <string name="hide_inbox_tabs">隐藏收件箱标签页</string>
     <string name="hide_inbox_tabs_description">隐藏聊天上方的“全部”“未读”和“群组”标签页。</string>
     <string name="hide_recent_reels">隐藏搜索中最近看过的 Reels</string>
@@ -90,6 +92,10 @@
     <string name="screen_refresh_rate_description">设置 Messenger 向屏幕请求的刷新率。</string>
     <string name="quiet_mode">安静模式</string>
     <string name="quiet_mode_description">在休息时或每晚将消息通知静音。</string>
+    <string name="mark_notifications_read">将所有通知标记为已读</string>
+    <string name="mark_notifications_read_description">在“通知”标签页中添加一个按钮，可将全部内容标记为已读。</string>
+    <string name="clear_notifications">清除所有通知</string>
+    <string name="clear_notifications_description">在“通知”标签页中添加一个按钮，一次最多可移除 50 条通知。Messenger 可能会封禁使用此功能的帐户。</string>
     <string name="keep_chat_popups">保留聊天弹窗</string>
     <string name="keep_chat_popups_description">防止 Messenger 关闭其消息弹窗。</string>
     <string name="download_voice_messages">下载语音消息</string>

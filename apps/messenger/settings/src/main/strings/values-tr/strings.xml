@@ -82,6 +82,8 @@
     <string name="hide_story_tray">Hikaye şeridini gizle</string>
     <string name="hide_create_story">Hikaye oluştur\'u gizle</string>
     <string name="hide_create_story_summary">Kendi hikayeniz ve notunuz da onunla gider.</string>
+    <string name="hide_online_status">Kimin çevrimiçi olduğunu gizle</string>
+    <string name="hide_online_status_summary">Kendi durumunuz değişmez.</string>
     <string name="hide_inbox_tabs">Gelen kutusu sekmelerini gizle</string>
     <string name="hide_recent_reels">Aramada son reel\'leri gizle</string>
     <string name="hide_instants">Instants\'ı gizle</string>
@@ -244,6 +246,10 @@
     <string name="quiet_from">Sessizlik başlangıcı</string>
     <string name="quiet_from_summary">22:00 gibi bir saat.</string>
     <string name="quiet_until">Sessizlik bitişi</string>
+    <string name="mark_all_as_read">Tümünü okundu olarak işaretle\'yi göster</string>
+    <string name="mark_all_as_read_summary">Bildirimler sekmesinde.</string>
+    <string name="clear_all_notifications">Tümünü temizle\'yi göster</string>
+    <string name="clear_all_notifications_summary">Bildirimler sekmesinde. Her bildirim için bir istek gönderir. Messenger hesabınızı yasaklayabilir.</string>
     <string name="quiet_calls">Sessiz gelen aramalar</string>
     <string name="quiet_calls_summary">Aramalar bildirim panelinde ve sohbette yine görünür.</string>
     <string name="sounds_folder">Sesler klasörü</string>

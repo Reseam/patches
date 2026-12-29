@@ -6,4 +6,8 @@
     <string name="disable_autoplay_description">Не даёт видео в ленте воспроизводиться самостоятельно.</string>
     <string name="settings_entry">Пункт «Настройки Reseam»</string>
     <string name="settings_entry_description">Добавляет «Настройки Reseam» в настройки Threads.</string>
+    <string name="download_videos">Скачивать видео</string>
+    <string name="download_videos_description">Добавляет «Сохранить видео» в меню, которое открывается при удержании видео.</string>
+    <string name="open_links_externally">Открывать ссылки в браузере</string>
+    <string name="open_links_externally_description">Открывает ссылки в вашем браузере вместо браузера Threads, без отслеживания нажатий Meta.</string>
 </resources>

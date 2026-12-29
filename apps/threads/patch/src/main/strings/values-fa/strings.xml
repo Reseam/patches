@@ -6,4 +6,8 @@
     <string name="disable_autoplay_description">نمی‌گذارد ویدیوهای فید خودبه‌خود پخش شوند.</string>
     <string name="settings_entry">ورودی تنظیمات Reseam</string>
     <string name="settings_entry_description">گزینهٔ «تنظیمات Reseam» را به تنظیمات Threads اضافه می‌کند.</string>
+    <string name="download_videos">بارگیری ویدیوها</string>
+    <string name="download_videos_description">«ذخیرهٔ ویدیو» را به منویی اضافه می‌کند که با نگه داشتن ویدیو باز می‌شود.</string>
+    <string name="open_links_externally">باز کردن پیوندها در مرورگر</string>
+    <string name="open_links_externally_description">پیوندها را به‌جای مرورگر Threads در مرورگر خودتان باز می‌کند، بدون ردیابی کلیک Meta.</string>
 </resources>

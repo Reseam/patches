@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="clear_all">Borrar todo</string>
+    <string name="mark_all_as_read">Marcar todo como leído</string>
+    <string name="clear_title">¿Borrar notificaciones?</string>
+    <plurals name="clear_message">
+        <item quantity="one">Se quitará <xliff:g id="count">%d</xliff:g> notificación.</item>
+        <item quantity="many">Se quitarán <xliff:g id="count">%d</xliff:g> de notificaciones, una tras otra.</item>
+        <item quantity="other">Se quitarán <xliff:g id="count">%d</xliff:g> notificaciones, una tras otra.</item>
+    </plurals>
+    <string name="remove">Quitar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="nothing_to_remove">No hay notificaciones que quitar</string>
+    <plurals name="removed">
+        <item quantity="one"><xliff:g id="count">%d</xliff:g> notificación quitada</item>
+        <item quantity="many"><xliff:g id="count">%d</xliff:g> de notificaciones quitadas</item>
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> notificaciones quitadas</item>
+    </plurals>
+    <plurals name="stopped">
+        <item quantity="one">Detenido. <xliff:g id="count">%d</xliff:g> notificación quitada</item>
+        <item quantity="many">Detenido. <xliff:g id="count">%d</xliff:g> de notificaciones quitadas</item>
+        <item quantity="other">Detenido. <xliff:g id="count">%d</xliff:g> notificaciones quitadas</item>
+    </plurals>
+</resources>

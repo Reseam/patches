@@ -103,7 +103,7 @@
     <string name="save_files_to_downloads">Salvar arquivos em Downloads</string>
     <string name="save_files_to_downloads_description">Salva na pasta Downloads os arquivos que você baixa de publicações.</string>
     <string name="download_media">Baixar mídia</string>
-    <string name="download_media_description">Adiciona Salvar ao menu de qualquer story e Baixar aos vídeos do feed.</string>
+    <string name="download_media_description">Adiciona Salvar ao menu de qualquer story e Baixar aos vídeos, reels e fotos.</string>
     <string name="remember_playback_speed">Lembrar velocidade de reprodução</string>
     <string name="remember_playback_speed_description">Mantém a velocidade escolhida para os próximos Reels e vídeos.</string>
     <string name="hide_get_messenger_card">Ocultar cartão Baixar o Messenger</string>
@@ -150,4 +150,8 @@
     <string name="custom_profile_counts_description">Mostra no seu próprio perfil os números que você digitar, somente neste celular.</string>
     <string name="search_filter_tabs">Abas de filtro da pesquisa</string>
     <string name="search_filter_tabs_description">Adiciona Publicações e Vídeos aos filtros acima dos resultados da pesquisa.</string>
+    <string name="mark_notifications_read">Marcar todas as notificações como lidas</string>
+    <string name="mark_notifications_read_description">Adiciona à aba Notificações um botão que marca tudo como lido.</string>
+    <string name="clear_notifications">Limpar todas as notificações</string>
+    <string name="clear_notifications_description">Adiciona à aba Notificações um botão que remove até 50 notificações por vez. O Facebook pode banir contas que usam isso.</string>
 </resources>

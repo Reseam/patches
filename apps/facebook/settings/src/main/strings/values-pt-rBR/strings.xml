@@ -245,8 +245,11 @@
     <string name="disable_double_tap_like">Desativar toque duplo para curtir</string>
     <string name="disable_double_tap_like_summary">Em Reels e em fotos e vídeos do feed. O botão Curtir continua funcionando.</string>
     <string name="hide_shortcuts">Ocultar Seus atalhos</string>
-    <string name="download_videos">Baixar vídeos do feed</string>
-    <string name="download_videos_summary">Adiciona Baixar vídeo do Facebook ao menu dos vídeos do feed.</string>
+    <string name="download_videos">Baixar posts e reels</string>
+    <string name="download_videos_summary">Adiciona Baixar ao menu de vídeos, reels e fotos.</string>
+    <string name="download">Baixar</string>
+    <string name="download_folder">Pasta de downloads</string>
+    <string name="download_folder_summary">Onde os vídeos, reels e fotos baixados ficam. Mantenha o padrão da galeria ou escolha uma pasta.</string>
     <string name="section_profile">Perfil</string>
     <string name="hide_verified_rows">Ocultar ofertas de verificação e modo profissional</string>
     <string name="hide_verified_rows_summary">No menu no topo do seu perfil.</string>
@@ -342,6 +345,11 @@
     <string name="following_count">Número de seguindo</string>
     <string name="posts_and_videos_tabs">Filtros Publicações e Vídeos</string>
     <string name="posts_and_videos_tabs_summary">Adiciona Publicações e Vídeos aos filtros acima dos resultados da pesquisa quando o Facebook os deixa de fora.</string>
+    <string name="section_notifications">Notificações</string>
+    <string name="mark_all_as_read">Mostrar Marcar tudo como lido</string>
+    <string name="mark_all_as_read_summary">Na aba Notificações.</string>
+    <string name="clear_all_notifications">Mostrar Limpar tudo</string>
+    <string name="clear_all_notifications_summary">Mantém a aba Notificações clássica. O Facebook pode banir sua conta.</string>
     <string name="page_home">Página inicial</string>
     <string name="page_home_summary">Feed, publicações, stories e filtros do feed</string>
     <string name="page_video">Vídeo</string>

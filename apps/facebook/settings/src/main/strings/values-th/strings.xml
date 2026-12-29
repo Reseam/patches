@@ -245,8 +245,11 @@
     <string name="disable_double_tap_like">ปิดการแตะสองครั้งเพื่อถูกใจ</string>
     <string name="disable_double_tap_like_summary">ใน Reels และรูปภาพกับวิดีโอในฟีด ปุ่มถูกใจยังใช้ได้</string>
     <string name="hide_shortcuts">ซ่อน \"ทางลัดของคุณ\"</string>
-    <string name="download_videos">ดาวน์โหลดวิดีโอในฟีด</string>
-    <string name="download_videos_summary">เพิ่ม \"ดาวน์โหลดวิดีโอ\" ของ Facebook ในเมนูวิดีโอฟีด</string>
+    <string name="download_videos">ดาวน์โหลดโพสต์และรีล</string>
+    <string name="download_videos_summary">เพิ่ม \"ดาวน์โหลด\" ในเมนูของวิดีโอ รีล และรูปภาพ</string>
+    <string name="download">ดาวน์โหลด</string>
+    <string name="download_folder">โฟลเดอร์ดาวน์โหลด</string>
+    <string name="download_folder_summary">ตำแหน่งที่จัดเก็บวิดีโอ รีล และรูปภาพที่ดาวน์โหลด ใช้แกลเลอรีที่เป็นค่าเริ่มต้นหรือเลือกโฟลเดอร์</string>
     <string name="section_profile">โปรไฟล์</string>
     <string name="hide_verified_rows">ซ่อนข้อเสนอการยืนยันตัวตนและโหมดมืออาชีพ</string>
     <string name="hide_verified_rows_summary">ในเมนูด้านบนโปรไฟล์ของคุณ</string>
@@ -342,6 +345,11 @@
     <string name="following_count">จำนวนที่กำลังติดตาม</string>
     <string name="posts_and_videos_tabs">ตัวกรอง \"โพสต์\" และ \"วิดีโอ\"</string>
     <string name="posts_and_videos_tabs_summary">เพิ่ม \"โพสต์\" และ \"วิดีโอ\" ในตัวกรองเหนือผลการค้นหาเมื่อ Facebook ไม่แสดง</string>
+    <string name="section_notifications">การแจ้งเตือน</string>
+    <string name="mark_all_as_read">แสดง \"ทำเครื่องหมายว่าอ่านทั้งหมดแล้ว\"</string>
+    <string name="mark_all_as_read_summary">ในแท็บการแจ้งเตือน</string>
+    <string name="clear_all_notifications">แสดง \"ล้างทั้งหมด\"</string>
+    <string name="clear_all_notifications_summary">คงแท็บการแจ้งเตือนแบบเดิมไว้ Facebook อาจแบนบัญชีของคุณ</string>
     <string name="page_home">หน้าหลัก</string>
     <string name="page_home_summary">ฟีด โพสต์ สตอรี่ และตัวกรองฟีด</string>
     <string name="page_video">วิดีโอ</string>

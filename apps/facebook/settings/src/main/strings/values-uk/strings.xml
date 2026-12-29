@@ -245,8 +245,11 @@
     <string name="disable_double_tap_like">Вимкнути вподобання подвійним дотиком</string>
     <string name="disable_double_tap_like_summary">У Reels і у фото й відео в стрічці. Кнопка «Подобається» все одно працює.</string>
     <string name="hide_shortcuts">Приховати «Ваші ярлики»</string>
-    <string name="download_videos">Завантажувати відео в стрічці</string>
-    <string name="download_videos_summary">Додає «Завантажити відео» Facebook до меню відео в стрічці.</string>
+    <string name="download_videos">Завантажувати дописи й Reels</string>
+    <string name="download_videos_summary">Додає «Завантажити» до меню відео, Reels і фото.</string>
+    <string name="download">Завантажити</string>
+    <string name="download_folder">Папка завантажень</string>
+    <string name="download_folder_summary">Куди зберігаються завантажені відео, Reels і фото. Залиште стандартну галерею або виберіть папку.</string>
     <string name="section_profile">Профіль</string>
     <string name="hide_verified_rows">Приховати пропозиції верифікації й професійного режиму</string>
     <string name="hide_verified_rows_summary">У меню вгорі вашого профілю.</string>
@@ -342,6 +345,11 @@
     <string name="following_count">Кількість підписок</string>
     <string name="posts_and_videos_tabs">Фільтри «Дописи» й «Відео»</string>
     <string name="posts_and_videos_tabs_summary">Додає «Дописи» й «Відео» до фільтрів над результатами пошуку, коли Facebook їх не показує.</string>
+    <string name="section_notifications">Сповіщення</string>
+    <string name="mark_all_as_read">Показувати «Позначити все прочитаним»</string>
+    <string name="mark_all_as_read_summary">На вкладці «Сповіщення».</string>
+    <string name="clear_all_notifications">Показувати «Очистити все»</string>
+    <string name="clear_all_notifications_summary">Залишає класичну вкладку «Сповіщення». Facebook може заблокувати ваш акаунт.</string>
     <string name="page_home">Головна</string>
     <string name="page_home_summary">Стрічка, дописи, історії й фільтри стрічки</string>
     <string name="page_video">Відео</string>

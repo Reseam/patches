@@ -26,6 +26,8 @@
     <string name="hide_suggestions_description">Oculta pessoas sugeridas em Conversas, na pesquisa, nos stories e nas abas Pessoas e Notificações.</string>
     <string name="hide_story_tray">Ocultar bandeja de stories</string>
     <string name="hide_story_tray_description">Oculta os stories e notas acima das suas conversas.</string>
+    <string name="hide_online_status">Ocultar quem está on-line</string>
+    <string name="hide_online_status_description">Oculta pontos verdes, a última atividade e as pessoas ativas em todo o Messenger.</string>
     <string name="hide_inbox_tabs">Ocultar abas da caixa de entrada</string>
     <string name="hide_inbox_tabs_description">Oculta as abas Todas, Não lidas e Grupos acima das suas conversas.</string>
     <string name="hide_recent_reels">Ocultar reels recentes na pesquisa</string>
@@ -90,6 +92,10 @@
     <string name="screen_refresh_rate_description">Define a taxa de atualização que o Messenger pede à tela.</string>
     <string name="quiet_mode">Modo silencioso</string>
     <string name="quiet_mode_description">Silencia as notificações de mensagens durante uma pausa ou toda noite.</string>
+    <string name="mark_notifications_read">Marcar todas as notificações como lidas</string>
+    <string name="mark_notifications_read_description">Adiciona à aba Notificações um botão que marca tudo como lido.</string>
+    <string name="clear_notifications">Limpar todas as notificações</string>
+    <string name="clear_notifications_description">Adiciona à aba Notificações um botão que remove até 50 notificações por vez. O Messenger pode banir contas que usam isso.</string>
     <string name="keep_chat_popups">Manter pop-ups de conversa</string>
     <string name="keep_chat_popups_description">Impede o Messenger de desativar os pop-ups de mensagens dele.</string>
     <string name="download_voice_messages">Baixar mensagens de voz</string>

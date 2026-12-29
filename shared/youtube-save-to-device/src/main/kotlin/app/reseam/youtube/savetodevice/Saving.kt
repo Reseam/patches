@@ -8,15 +8,19 @@ import android.net.Uri
 import android.provider.DocumentsContract
 import app.reseam.bundle.Logger
 import app.reseam.bundle.ProgressNotifications
+import app.reseam.savetodevice.COPY_BUFFER
 import app.reseam.savetodevice.Tags
+import app.reseam.savetodevice.Track
 import app.reseam.savetodevice.coverOf
 import app.reseam.savetodevice.failureReason
+import app.reseam.savetodevice.mp4Tracks
 import app.reseam.savetodevice.safeFileName
 import app.reseam.savetodevice.saveFailed
 import app.reseam.savetodevice.saveNotifications
 import app.reseam.savetodevice.saved
 import app.reseam.savetodevice.settings.SaveToDeviceStrings
 import app.reseam.savetodevice.treeRoot
+import app.reseam.savetodevice.writeMp4
 import app.reseam.youtubesavetodevice.settings.SaveFormatSettings
 import app.reseam.youtubesavetodevice.settings.YouTubeSaveToDeviceStrings
 import java.io.FileNotFoundException
@@ -116,7 +120,7 @@ internal fun save(
         val output = resolver.openOutputStream(created, "w") ?: throw FileNotFoundException("No output stream")
         output.buffered(COPY_BUFFER).use { stream ->
             when (container) {
-                Container.MP4 -> writeMp4(streams, stream, tags(), audioOnly, onProgress)
+                Container.MP4 -> writeMp4(streams.flatMap(::tracks), stream, tags(), audioOnly, onProgress)
                 Container.WEBM -> writeWebm(streams, stream, onProgress)
                 Container.MP3 -> writeMp3(streams.single(), stream, tags(), onProgress)
             }
@@ -145,3 +149,6 @@ internal fun ProgressNotifications.failure(id: Int, title: String, reason: Strin
     saveFailed(id, title, reason)
     return SaveResult(saved = false, SaveToDeviceStrings.saveFailed(title))
 }
+
+// A stream's tracks: a DASH stream carries one, a progressive file its video and audio together.
+private fun tracks(stream: CachedStream): List<Track> = if (isWebm(stream)) listOf(webmTrack(stream)) else mp4Tracks(stream)
