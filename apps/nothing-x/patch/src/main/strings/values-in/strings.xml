@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Entri setelan Reseam</string>
+    <string name="settings_entry_description">Menambahkan Setelan Reseam ke menu yang terbuka saat Anda menekan lama ikon Nothing X.</string>
+    <string name="show_k1_tokens">Tampilkan token K1</string>
+    <string name="show_k1_tokens_description">Menampilkan token K1 setiap jam tangan yang disandingkan, yang diminta aplikasi seperti Gadgetbridge.</string>
+    <string name="sign_in_with_google">Login dengan Google</string>
+    <string name="sign_in_with_google_description">Membuat login dengan Google berfungsi lagi. Menggunakan Reseam Keyring, aplikasi pendukung kecil yang diinstal saat login pertama.</string>
+</resources>

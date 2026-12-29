@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_watches">Saatler</string>
+    <string name="show_k1_tokens">K1 belirteçlerini göster</string>
+    <string name="k1_tokens">K1 belirteçleri</string>
+    <string name="k1_tokens_copy">Kopyalamak için bir belirtece dokunun.</string>
+    <string name="k1_tokens_empty">Önce saatinizi Nothing X\'te bağlayın.</string>
+    <string name="k1_tokens_failed">Kayıtlı belirteçler okunamıyor.</string>
+    <string name="k1_token_copied">K1 belirteci kopyalandı</string>
+    <string name="close">Kapat</string>
+</resources>

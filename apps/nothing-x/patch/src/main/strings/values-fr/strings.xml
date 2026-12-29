@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Entrée Paramètres Reseam</string>
+    <string name="settings_entry_description">Ajoute Paramètres Reseam au menu qui s’ouvre quand vous maintenez l’icône de Nothing X appuyée.</string>
+    <string name="show_k1_tokens">Afficher les jetons K1</string>
+    <string name="show_k1_tokens_description">Affiche le jeton K1 de chaque montre associée, que demandent des applications comme Gadgetbridge.</string>
+    <string name="sign_in_with_google">Se connecter avec Google</string>
+    <string name="sign_in_with_google_description">Fait de nouveau fonctionner la connexion avec Google. Utilise Reseam Keyring, une petite application auxiliaire installée lors de la première connexion.</string>
+</resources>

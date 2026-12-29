@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Reseam 設定の項目</string>
+    <string name="settings_entry_description">Nothing X のアイコンを長押しすると開くメニューに Reseam 設定を追加します。</string>
+    <string name="show_k1_tokens">K1 トークンを表示</string>
+    <string name="show_k1_tokens_description">ペア設定した各ウォッチの K1 トークンを表示します。Gadgetbridge などのアプリで必要になります。</string>
+    <string name="sign_in_with_google">Google でログイン</string>
+    <string name="sign_in_with_google_description">Google でのログインを再び使えるようにします。初回ログイン時にインストールされる小さな補助アプリ Reseam Keyring を使用します。</string>
+</resources>

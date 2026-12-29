@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">ورودی تنظیمات Reseam</string>
+    <string name="settings_entry_description">«تنظیمات Reseam» را به منویی اضافه می‌کند که با نگه داشتن نماد Nothing X باز می‌شود.</string>
+    <string name="show_k1_tokens">نمایش توکن‌های K1</string>
+    <string name="show_k1_tokens_description">توکن K1 هر ساعت جفت‌شده را نشان می‌دهد که برنامه‌هایی مانند Gadgetbridge آن را می‌خواهند.</string>
+    <string name="sign_in_with_google">ورود با Google</string>
+    <string name="sign_in_with_google_description">ورود با Google را دوباره ممکن می‌کند. از Reseam Keyring استفاده می‌کند، برنامهٔ کمکی کوچکی که در نخستین ورود نصب می‌شود.</string>
+</resources>

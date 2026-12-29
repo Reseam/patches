@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_watches">Годинники</string>
+    <string name="show_k1_tokens">Показувати токени K1</string>
+    <string name="k1_tokens">Токени K1</string>
+    <string name="k1_tokens_copy">Торкніться токена, щоб скопіювати його.</string>
+    <string name="k1_tokens_empty">Спершу підключіть годинник у Nothing X.</string>
+    <string name="k1_tokens_failed">Не вдається прочитати збережені токени.</string>
+    <string name="k1_token_copied">Токен K1 скопійовано</string>
+    <string name="close">Закрити</string>
+</resources>

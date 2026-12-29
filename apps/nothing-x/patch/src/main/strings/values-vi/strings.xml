@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Mục cài đặt Reseam</string>
+    <string name="settings_entry_description">Thêm Cài đặt Reseam vào menu mở ra khi bạn nhấn giữ biểu tượng Nothing X.</string>
+    <string name="show_k1_tokens">Hiện mã K1</string>
+    <string name="show_k1_tokens_description">Hiện mã K1 của từng đồng hồ đã ghép nối, mã mà các ứng dụng như Gadgetbridge yêu cầu.</string>
+    <string name="sign_in_with_google">Đăng nhập bằng Google</string>
+    <string name="sign_in_with_google_description">Giúp đăng nhập bằng Google hoạt động trở lại. Dùng Reseam Keyring, một ứng dụng hỗ trợ nhỏ được cài đặt trong lần đăng nhập đầu tiên.</string>
+</resources>

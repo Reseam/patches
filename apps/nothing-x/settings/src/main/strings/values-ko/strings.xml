@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_watches">시계</string>
+    <string name="show_k1_tokens">K1 토큰 표시</string>
+    <string name="k1_tokens">K1 토큰</string>
+    <string name="k1_tokens_copy">토큰을 탭하면 복사됩니다.</string>
+    <string name="k1_tokens_empty">먼저 Nothing X에서 시계를 연결하세요.</string>
+    <string name="k1_tokens_failed">저장된 토큰을 읽을 수 없습니다.</string>
+    <string name="k1_token_copied">K1 토큰을 복사했습니다</string>
+    <string name="close">닫기</string>
+</resources>

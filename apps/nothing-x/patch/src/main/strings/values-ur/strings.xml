@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Reseam ترتیبات کا اندراج</string>
+    <string name="settings_entry_description">اس مینو میں Reseam ترتیبات شامل کرتا ہے جو Nothing X کے آئیکن کو دبائے رکھنے پر کھلتا ہے۔</string>
+    <string name="show_k1_tokens">K1 ٹوکنز دکھائیں</string>
+    <string name="show_k1_tokens_description">ہر جوڑی گئی گھڑی کا K1 ٹوکن دکھاتا ہے، جو Gadgetbridge جیسی ایپس مانگتی ہیں۔</string>
+    <string name="sign_in_with_google">Google سے سائن ان کریں</string>
+    <string name="sign_in_with_google_description">Google لاگ ان کو دوبارہ قابل استعمال بناتا ہے۔ Reseam Keyring استعمال کرتا ہے، جو پہلی بار سائن ان کرنے پر انسٹال ہونے والی ایک چھوٹی مددگار ایپ ہے۔</string>
+</resources>

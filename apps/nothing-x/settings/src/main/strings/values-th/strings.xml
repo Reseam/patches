@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_watches">นาฬิกา</string>
+    <string name="show_k1_tokens">แสดงโทเค็น K1</string>
+    <string name="k1_tokens">โทเค็น K1</string>
+    <string name="k1_tokens_copy">แตะโทเค็นเพื่อคัดลอก</string>
+    <string name="k1_tokens_empty">เชื่อมต่อนาฬิกาของคุณใน Nothing X ก่อน</string>
+    <string name="k1_tokens_failed">อ่านโทเค็นที่จัดเก็บไว้ไม่ได้</string>
+    <string name="k1_token_copied">คัดลอกโทเค็น K1 แล้ว</string>
+    <string name="close">ปิด</string>
+</resources>

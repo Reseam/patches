@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_watches">घड़ियाँ</string>
+    <string name="show_k1_tokens">K1 टोकन दिखाएँ</string>
+    <string name="k1_tokens">K1 टोकन</string>
+    <string name="k1_tokens_copy">कॉपी करने के लिए टोकन पर टैप करें।</string>
+    <string name="k1_tokens_empty">पहले Nothing X में अपनी घड़ी कनेक्ट करें।</string>
+    <string name="k1_tokens_failed">सेव किए गए टोकन पढ़े नहीं जा सकते।</string>
+    <string name="k1_token_copied">K1 टोकन कॉपी हो गया</string>
+    <string name="close">बंद करें</string>
+</resources>

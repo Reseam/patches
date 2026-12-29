@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_watches">Relógios</string>
+    <string name="show_k1_tokens">Mostrar tokens K1</string>
+    <string name="k1_tokens">Tokens K1</string>
+    <string name="k1_tokens_copy">Toque em um token para copiá-lo.</string>
+    <string name="k1_tokens_empty">Primeiro conecte seu relógio no Nothing X.</string>
+    <string name="k1_tokens_failed">Não foi possível ler os tokens armazenados.</string>
+    <string name="k1_token_copied">Token K1 copiado</string>
+    <string name="close">Fechar</string>
+</resources>

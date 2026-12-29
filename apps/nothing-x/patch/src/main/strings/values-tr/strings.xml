@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Reseam ayarları girişi</string>
+    <string name="settings_entry_description">Nothing X simgesine uzun basınca açılan menüye Reseam Ayarları\'nı ekler.</string>
+    <string name="show_k1_tokens">K1 belirteçlerini göster</string>
+    <string name="show_k1_tokens_description">Eşlenen her saatin K1 belirtecini gösterir. Gadgetbridge gibi uygulamalar bunu ister.</string>
+    <string name="sign_in_with_google">Google ile giriş yap</string>
+    <string name="sign_in_with_google_description">Google ile girişin yeniden çalışmasını sağlar. İlk girişte yüklenen küçük yardımcı uygulama Reseam Keyring\'i kullanır.</string>
+</resources>

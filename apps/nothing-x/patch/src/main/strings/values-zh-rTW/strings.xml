@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Reseam 設定入口</string>
+    <string name="settings_entry_description">在長按 Nothing X 圖示時開啟的選單中新增 Reseam 設定。</string>
+    <string name="show_k1_tokens">顯示 K1 權杖</string>
+    <string name="show_k1_tokens_description">顯示每支已配對手錶的 K1 權杖，Gadgetbridge 等應用程式會要求提供。</string>
+    <string name="sign_in_with_google">使用 Google 登入</string>
+    <string name="sign_in_with_google_description">讓 Google 登入恢復正常。使用 Reseam Keyring，這是首次登入時安裝的小型輔助應用程式。</string>
+</resources>

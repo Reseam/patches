@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">รายการการตั้งค่า Reseam</string>
+    <string name="settings_entry_description">เพิ่มการตั้งค่า Reseam ในเมนูที่เปิดขึ้นเมื่อกดไอคอน Nothing X ค้างไว้</string>
+    <string name="show_k1_tokens">แสดงโทเค็น K1</string>
+    <string name="show_k1_tokens_description">แสดงโทเค็น K1 ของนาฬิกาแต่ละเรือนที่จับคู่ไว้ ซึ่งแอปอย่าง Gadgetbridge จะขอ</string>
+    <string name="sign_in_with_google">ลงชื่อเข้าใช้ด้วย Google</string>
+    <string name="sign_in_with_google_description">ทำให้การเข้าสู่ระบบด้วย Google ใช้งานได้อีกครั้ง โดยใช้ Reseam Keyring ซึ่งเป็นแอปตัวช่วยขนาดเล็กที่ติดตั้งเมื่อลงชื่อเข้าใช้ครั้งแรก</string>
+</resources>
