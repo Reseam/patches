@@ -27,6 +27,16 @@ private class TwitterContext(base: Context) : ContextWrapper(base) {
         TwitterContext(super.createConfigurationContext(overrideConfiguration))
 }
 
+@Volatile private var applicationWording: TwitterResources? = null
+
+/** The application's [resources] with the wording. Android changes those in place, for a new language or a WebView. */
+@Export
+fun wrapResources(resources: Resources): Resources {
+    if (!started || !twitter()) return resources
+    return applicationWording?.takeIf { it.assets === resources.assets && it.configuration == resources.configuration }
+        ?: TwitterResources(resources).also { applicationWording = it }
+}
+
 @Suppress("DEPRECATION")
 private class TwitterResources(base: Resources) : Resources(base.assets, base.displayMetrics, base.configuration) {
     private val texts = SparseArray<CharSequence?>()

@@ -108,6 +108,114 @@ button_action_retweet	x	Repost
 button_action_retweet	zh-rCN	转推
 button_action_retweet	zh-rHK	轉推
 button_action_retweet	zh-rTW	轉推
+channel_ads_title	x	X for Professionals
+channel_ads_title	en	Twitter for Professionals
+channel_ads_title	ar	‏Twitter للمحترفين
+channel_ads_title	ar-rEH	‏Twitter للمحترفين
+channel_ads_title	de	Twitter für Professionelle
+channel_ads_title	es	Twitter para profesionales
+channel_ads_title	fi	Twitter ammattilaisille
+channel_ads_title	fr	Twitter pour les professionnels
+channel_ads_title	hi	प्रोफ़ेशनल्स के लिए Twitter
+channel_ads_title	hu	Twitter közszereplőknek
+channel_ads_title	in	Twitter untuk Profesional
+channel_ads_title	it	Twitter per professionisti
+channel_ads_title	ja	Twitter Pro
+channel_ads_title	ko	프로페셔널용 Twitter
+channel_ads_title	ms	Twitter untuk Profesional
+channel_ads_title	nl	Twitter voor professionals
+channel_ads_title	pl	Twitter dla profesjonalistów
+channel_ads_title	pt	Twitter para Profissionais
+channel_ads_title	ru	Twitter для профессионалов
+channel_ads_title	sv	Twitter för proffs
+channel_ads_title	th	Twitter สำหรับมืออาชีพ
+channel_ads_title	tr	Profesyoneller İçin Twitter
+channel_ads_title	uk	Twitter для професіоналів
+channel_ads_title	vi	Twitter dành cho chuyên gia
+channel_ads_title	zh-rCN	Twitter 专业版
+channel_ads_title	zh-rHK	Twitter 專業用戶版
+channel_ads_title	zh-rTW	Twitter 專業用戶版
+channel_generic_title	x	X notices
+channel_generic_title	en	Twitter notices
+channel_generic_title	ar	‏إشعارات Twitter
+channel_generic_title	ar-rEH	‏إشعارات Twitter
+channel_generic_title	de	Twitter Hinweise
+channel_generic_title	es	Avisos de Twitter
+channel_generic_title	fi	Twitterin ilmoitukset
+channel_generic_title	fr	Avis Twitter
+channel_generic_title	hi	Twitter नोटिस
+channel_generic_title	hu	Twitter megjegyzések
+channel_generic_title	in	Pemberitahuan Twitter
+channel_generic_title	it	Avvisi di Twitter
+channel_generic_title	ja	Twitterからのお知らせ
+channel_generic_title	ko	Twitter 공지사항
+channel_generic_title	ms	Notis Twitter
+channel_generic_title	nl	Berichten van Twitter
+channel_generic_title	pl	Informacje z serwisu Twitter
+channel_generic_title	pt	Notificações do Twitter
+channel_generic_title	ru	Уведомления от Twitter
+channel_generic_title	sv	Twitter-notiser
+channel_generic_title	th	ประกาศจาก Twitter
+channel_generic_title	tr	Twitter bildirimleri
+channel_generic_title	uk	Повідомлення Twitter
+channel_generic_title	vi	Thông báo trên Twitter
+channel_generic_title	zh-rCN	Twitter 通知
+channel_generic_title	zh-rHK	Twitter 通知
+channel_generic_title	zh-rTW	Twitter 通知
+channel_launcher_badge_description	x	Keeps the badge on the X app icon until you read your notifications, even after you clear them
+channel_launcher_badge_description	en	Keeps the badge on the Twitter app icon until you read your notifications, even after you clear them
+channel_launcher_badge_description	ar	‏يحتفظ بالشارة على أيقونة تطبيق Twitter إلى أن تقرأ التنبيهات، وحتى بعد مسحها من الشاشة
+channel_launcher_badge_description	ar-rEH	‏يحتفظ بالشارة على أيقونة تطبيق Twitter حتى تقرئي تنبيهاتكِ، وحتى بعد مسحها من الشاشة
+channel_launcher_badge_description	de	Zeigt das Badge auf dem Twitter App-Symbol weiter an, bis du deine Mitteilungen gelesen hast, auch wenn du sie gelöscht hast
+channel_launcher_badge_description	es	Mantiene la insignia en el icono de la app de Twitter hasta que leas tus notificaciones, incluso después de borrarlas
+channel_launcher_badge_description	fi	Pitää merkin Twitter-sovelluksen kuvakkeessa, kunnes luet ilmoituksesi, jopa niiden tyhjentämisen jälkeen
+channel_launcher_badge_description	fr	Conserve la pastille sur l'icône de l'application Twitter jusqu'à ce que vous lisiez vos notifications, même après les avoir effacées
+channel_launcher_badge_description	hi	जब तक आप नोटिफ़िकेशन पढ़ नहीं लेते, उन्हें क्लियर करने के बाद भी Twitter ऐप आइकन पर बैज बना रहता है
+channel_launcher_badge_description	hu	Ott marad a pötty a Twitter app ikonján, amíg el nem olvasod az értesítéseidet még, ha törölted is azokat
+channel_launcher_badge_description	in	Menjaga badge pada ikon Aplikasi Twitter hingga Anda membaca notifikasi Anda, bahkan setelah Anda menghapusnya
+channel_launcher_badge_description	it	Mantiene il badge sull'icona dell'App Twitter finché non leggi le tue notifiche, anche dopo averle cancellate
+channel_launcher_badge_description	ja	通知を既読にするまでTwitterアプリのアイコンにバッジを表示し続けます。通知をクリアした後でも同様です。
+channel_launcher_badge_description	ko	알림을 읽을 때까지 Twitter 앱 아이콘 배지를 유지합니다. 알림을 지운 후에도 마찬가지입니다.
+channel_launcher_badge_description	ms	Kekalkan lencana pada ikon aplikasi Twitter sehingga anda membaca pemberitahuan tersebut, walaupun selepas dikosongkan
+channel_launcher_badge_description	nl	Houdt de badge op het Twitter-appicoon tot je je meldingen hebt gelezen, zelfs nadat je ze hebt gewist
+channel_launcher_badge_description	pl	Utrzymuje plakietkę na ikonie aplikacji Twitter do czasu przeczytania powiadomień, nawet po ich wyczyszczeniu
+channel_launcher_badge_description	pt	Mantém o selo no ícone do aplicativo do Twitter até que você leia as suas notificações, mesmo depois de limpá-las
+channel_launcher_badge_description	ru	Сохраняет значок на иконке приложения Twitter, пока вы не прочитаете уведомления, даже если вы их очистили
+channel_launcher_badge_description	sv	Behåller märket på Twitter-appens ikon tills du läst dina notiser, även efter att du rensat dem
+channel_launcher_badge_description	th	ป้ายกำกับบนไอคอนแอป Twitter จะยังคงอยู่จนกว่าคุณจะอ่านการแจ้งเตือน แม้จะล้างการแจ้งเตือนไปแล้วก็ตาม
+channel_launcher_badge_description	tr	Bildirimlerini temizlesen bile, okuyana kadar Twitter uygulama simgesindeki rozeti korur
+channel_launcher_badge_description	uk	Зберігає позначку на значку додатка Twitter, доки ви не переглянете сповіщення, навіть після того, як ви їх очистите
+channel_launcher_badge_description	vi	Giữ huy hiệu trên biểu tượng ứng dụng Twitter cho đến khi bạn đọc thông báo của mình, ngay cả sau khi bạn xóa chúng
+channel_launcher_badge_description	zh-rCN	在你阅读通知前，即使已清除通知，也会保留 Twitter 应用图标上的角标
+channel_launcher_badge_description	zh-rHK	即使清除通知，Twitter App 圖示上的標記仍會保留，直到你閱讀通知為止
+channel_launcher_badge_description	zh-rTW	即使清除通知，Twitter App 圖示上的標記仍會保留，直到你閱讀通知為止
+channel_recommendations_title	x	Recommendations from X
+channel_recommendations_title	en	Recommendations from Twitter
+channel_recommendations_title	ar	‏التوصيات من Twitter
+channel_recommendations_title	ar-rEH	‏التوصيات من Twitter
+channel_recommendations_title	de	Empfehlungen von Twitter
+channel_recommendations_title	es	Recomendaciones de Twitter
+channel_recommendations_title	fi	Suosituksia Twitteriltä
+channel_recommendations_title	fr	Recommandations de Twitter
+channel_recommendations_title	hi	Twitter के सुझाव
+channel_recommendations_title	hu	Javaslatok a Twittertől
+channel_recommendations_title	in	Rekomendasi dari Twitter
+channel_recommendations_title	it	Suggerimenti da Twitter
+channel_recommendations_title	ja	Twitterからのおすすめ
+channel_recommendations_title	ko	Twitter 추천
+channel_recommendations_title	ms	Cadangan daripada Twitter
+channel_recommendations_title	nl	Aanbevelingen van Twitter
+channel_recommendations_title	pl	Rekomendacje z serwisu Twitter
+channel_recommendations_title	pt	Recomendações do Twitter
+channel_recommendations_title	ru	Рекомендации от Twitter
+channel_recommendations_title	sv	Rekommendationer från Twitter
+channel_recommendations_title	th	รายการแนะนำจาก Twitter
+channel_recommendations_title	tr	Twitter'dan Öneriler
+channel_recommendations_title	uk	Рекомендації від Twitter
+channel_recommendations_title	vi	Gợi ý từ Twitter
+channel_recommendations_title	zh-rCN	Twitter 推荐
+channel_recommendations_title	zh-rHK	來自 Twitter 的推薦
+channel_recommendations_title	zh-rTW	來自 Twitter 的推薦
 composer_hint_self_thread	ar	‏إضافة تغريدة جديدة
 composer_hint_self_thread	ar-rEH	‏إضافة تغريدة أخرى
 composer_hint_self_thread	de	Weiteren Tweet hinzufügen

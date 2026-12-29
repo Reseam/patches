@@ -19,6 +19,7 @@ object ProfileSettings : SettingsGroup(XStrings, X_KEYS) {
     val hideSubscriptionsTab by toggle(default = false, icon = Vector.lucide("hand-coins"))
     val hideExtraFollowerTabs by toggle(default = false, icon = Vector.lucide("users"))
     val allPostsTab by toggle(default = false, icon = Vector.lucide("layers"))
+    val openOnAllPosts by toggle(default = false, icon = Vector.lucide("layers-2"))
     val showLikesCount by toggle(default = false, icon = Vector.lucide("heart"))
     val hideLikesTab by toggle(default = false, icon = Vector.lucide("heart-off"))
 
@@ -31,6 +32,7 @@ object ProfileSettings : SettingsGroup(XStrings, X_KEYS) {
     val mediaFilterButtons by toggle(default = true, icon = Vector.lucide("ellipsis"))
     val hideProfileTopBar by toggle(default = false, icon = Vector.lucide("panel-top-close"))
     val hideProfileTabs by toggle(default = false, icon = Vector.lucide("panel-top"))
+    val selectBioText by toggle(default = false, icon = Vector.lucide("text-cursor-input"))
 
     val defaultMediaTab by
         choice(

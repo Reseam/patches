@@ -12,6 +12,7 @@ import app.reseam.patch.settings.toggle
 object VideoSettings : SettingsGroup(XStrings, X_KEYS) {
     val alwaysShowVideoTime by toggle(default = false, icon = Vector.lucide("timer"))
     val disableVideoFeed by toggle(default = false, icon = Vector.lucide("list-video"))
+    val stopVideosAtEnd by toggle(default = false, icon = Vector.lucide("circle-stop"))
     val keepVideoOverlayHidden by toggle(default = false, icon = Vector.lucide("eye-off"))
     val hideSystemBars by toggle(default = false, icon = Vector.lucide("maximize"))
     val centerFullScreenVideos by toggle(default = false, icon = Vector.lucide("align-center-vertical"))

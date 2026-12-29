@@ -29,16 +29,24 @@ fun init(application: Application) {
 
 @Export external fun twitterBlue(): Int
 
+/** Whether settings can be read: providers start before the application does. */
+internal val started get() = ::app.isInitialized
+
 @Export fun twitter(): Boolean = AppearanceSettings.twitterBranding.value
 
 @Export fun branded(id: Int): Int = if (twitter()) twitterResource(id) else id
 
-// The splash screen theme applies from the next launch.
 @Export
 fun applyLauncherBranding(activity: Activity?) {
     activity ?: return
     val prefix = "${activity.packageName}.reseam_"
     activity.selectLauncherAlias(prefix, prefix + if (twitter()) "twitter" else "x")
+}
+
+// The splash screen theme applies from the next launch.
+@Export
+fun applySplashBranding(activity: Activity?) {
+    activity ?: return
     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
         activity.splashScreen.setSplashScreenTheme(if (twitter()) twitterSplashTheme() else Resources.ID_NULL)
     }

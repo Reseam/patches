@@ -16,4 +16,5 @@ object ExploreSettings : SettingsGroup(XStrings, X_KEYS) {
     val hideNewsTab by toggle(default = false, icon = Vector.lucide("newspaper"))
     val hideSportsTab by toggle(default = false, icon = Vector.lucide("trophy"))
     val hideEntertainmentTab by toggle(default = false, icon = Vector.lucide("popcorn"))
+    val showEntertainmentTab by toggle(default = false, icon = Vector.lucide("clapperboard"))
 }
