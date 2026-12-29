@@ -5,7 +5,7 @@
     <string name="settings_entry">Пункт «Настройки Reseam»</string>
     <string name="settings_entry_description">Добавляет «Настройки Reseam» в настройки Pinterest.</string>
     <string name="download_board">Скачать доску</string>
-    <string name="download_board_description">Скачивает пины, которые доска уже загрузила.</string>
+    <string name="download_board_description">Скачивает пины, которые уже загрузила доска или обновление во входящих.</string>
     <string name="download_pins">Скачивать пины</string>
     <string name="download_pins_description">Скачивает пины в виде исходных изображений и видео.</string>
     <string name="hide_ads">Скрыть рекламу</string>
@@ -22,4 +22,6 @@
     <string name="hide_screenshot_share_description">Скрывает меню «Поделиться», которое открывается после скриншота.</string>
     <string name="disable_update_prompts">Отключить предложения обновиться</string>
     <string name="disable_update_prompts_description">Убирает предложения обновиться.</string>
+    <string name="theme">Тема</string>
+    <string name="theme_description">Добавляет чисто чёрный тёмный режим.</string>
 </resources>

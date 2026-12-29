@@ -55,6 +55,8 @@ val downloadBoard = patch(PinterestPatchStrings.downloadBoard) {
             returnVoid()
         }
 
+        addUpdateDownload()
+
         screens.forEach { screen ->
             screen.point { calls(boardMenu) }.next { resultOf() }.captureAs("menu").after {
                 val menu = capture("menu")

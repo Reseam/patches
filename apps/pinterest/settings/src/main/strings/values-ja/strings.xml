@@ -9,8 +9,6 @@
     <string name="show_posted_date">投稿日を表示</string>
     <string name="posted_on"><xliff:g id="date">%1$s</xliff:g> に投稿</string>
     <string name="hide_surveys">アンケートの案内を非表示</string>
-    <string name="download_started">ダウンロード中</string>
-    <string name="download_unavailable">ダウンロードするものがありません</string>
     <plurals name="download_board_started">
         <item quantity="other"><xliff:g id="count">%1$d</xliff:g> 件のピンをダウンロード中</item>
     </plurals>
@@ -23,11 +21,14 @@
     <string name="save_media_all">すべて保存</string>
     <string name="download_folder">ダウンロードフォルダ</string>
     <string name="download_folder_summary">保存したピンの保存先。ギャラリーのデフォルトのままにするか、フォルダを選びます。</string>
+    <string name="amoled">AMOLED ブラック</string>
+    <string name="amoled_summary">ダークモードの背景を真っ黒にします。</string>
     <string name="section_downloads">ダウンロード</string>
     <string name="section_feed">フィード</string>
     <string name="section_closeup">クローズアップ</string>
     <string name="section_images">画像</string>
     <string name="section_sharing">共有</string>
     <string name="section_prompts">案内</string>
+    <string name="section_theme">テーマ</string>
     <string name="section_updates">アップデート</string>
 </resources>

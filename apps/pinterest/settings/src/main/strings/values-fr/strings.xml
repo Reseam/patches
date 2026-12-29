@@ -9,8 +9,6 @@
     <string name="show_posted_date">Afficher la date de publication</string>
     <string name="posted_on">Publié le <xliff:g id="date">%1$s</xliff:g></string>
     <string name="hide_surveys">Masquer les invitations aux sondages</string>
-    <string name="download_started">Téléchargement</string>
-    <string name="download_unavailable">Rien à télécharger</string>
     <plurals name="download_board_started">
         <item quantity="one">Téléchargement de <xliff:g id="count">%1$d</xliff:g> épingle</item>
         <item quantity="other">Téléchargement de <xliff:g id="count">%1$d</xliff:g> épingles</item>
@@ -24,11 +22,14 @@
     <string name="save_media_all">Tout enregistrer</string>
     <string name="download_folder">Dossier de téléchargement</string>
     <string name="download_folder_summary">Où vont les épingles enregistrées. Gardez la galerie par défaut ou choisissez un dossier.</string>
+    <string name="amoled">Noir AMOLED</string>
+    <string name="amoled_summary">Les arrière-plans du mode sombre deviennent noir pur.</string>
     <string name="section_downloads">Téléchargements</string>
     <string name="section_feed">Fil</string>
     <string name="section_closeup">Vue détaillée</string>
     <string name="section_images">Images</string>
     <string name="section_sharing">Partage</string>
     <string name="section_prompts">Invites</string>
+    <string name="section_theme">Thème</string>
     <string name="section_updates">Mises à jour</string>
 </resources>

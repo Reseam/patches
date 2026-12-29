@@ -5,7 +5,7 @@
     <string name="settings_entry">Entrada das configurações do Reseam</string>
     <string name="settings_entry_description">Adiciona as Configurações do Reseam às configurações do Pinterest.</string>
     <string name="download_board">Baixar pasta</string>
-    <string name="download_board_description">Baixa os Pins que uma pasta já carregou.</string>
+    <string name="download_board_description">Baixa os Pins que uma pasta ou uma novidade na sua caixa de entrada já carregou.</string>
     <string name="download_pins">Baixar Pins</string>
     <string name="download_pins_description">Baixa Pins como imagens e vídeos originais.</string>
     <string name="hide_ads">Ocultar anúncios</string>
@@ -22,4 +22,6 @@
     <string name="hide_screenshot_share_description">Oculta o menu de compartilhamento que abre depois de uma captura de tela.</string>
     <string name="disable_update_prompts">Desativar avisos de atualização</string>
     <string name="disable_update_prompts_description">Impede os avisos de atualização.</string>
+    <string name="theme">Tema</string>
+    <string name="theme_description">Adiciona um modo escuro preto puro.</string>
 </resources>

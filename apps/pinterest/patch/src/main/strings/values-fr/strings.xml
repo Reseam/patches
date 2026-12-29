@@ -5,7 +5,7 @@
     <string name="settings_entry">Entrée Paramètres Reseam</string>
     <string name="settings_entry_description">Ajoute Paramètres Reseam aux paramètres de Pinterest.</string>
     <string name="download_board">Télécharger le tableau</string>
-    <string name="download_board_description">Télécharge les épingles que le tableau a déjà chargées.</string>
+    <string name="download_board_description">Télécharge les épingles déjà chargées par un tableau ou une nouveauté de votre boîte de réception.</string>
     <string name="download_pins">Télécharger les épingles</string>
     <string name="download_pins_description">Télécharge les épingles en images et vidéos d’origine.</string>
     <string name="hide_ads">Masquer les publicités</string>
@@ -22,4 +22,6 @@
     <string name="hide_screenshot_share_description">Masque le menu de partage qui s’ouvre après une capture d’écran.</string>
     <string name="disable_update_prompts">Désactiver les invites de mise à jour</string>
     <string name="disable_update_prompts_description">Arrête les invites de mise à jour.</string>
+    <string name="theme">Thème</string>
+    <string name="theme_description">Ajoute un mode sombre noir pur.</string>
 </resources>

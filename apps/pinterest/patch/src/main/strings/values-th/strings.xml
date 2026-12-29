@@ -5,7 +5,7 @@
     <string name="settings_entry">รายการการตั้งค่า Reseam</string>
     <string name="settings_entry_description">เพิ่มการตั้งค่า Reseam ในการตั้งค่าของ Pinterest</string>
     <string name="download_board">ดาวน์โหลดบอร์ด</string>
-    <string name="download_board_description">ดาวน์โหลดพินที่บอร์ดโหลดไว้แล้ว</string>
+    <string name="download_board_description">ดาวน์โหลดพินที่บอร์ดหรืออัปเดตในกล่องข้อความของคุณโหลดไว้แล้ว</string>
     <string name="download_pins">ดาวน์โหลดพิน</string>
     <string name="download_pins_description">ดาวน์โหลดพินเป็นรูปภาพและวิดีโอต้นฉบับ</string>
     <string name="hide_ads">ซ่อนโฆษณา</string>
@@ -22,4 +22,6 @@
     <string name="hide_screenshot_share_description">ซ่อนเมนูแชร์ที่เปิดขึ้นหลังจับภาพหน้าจอ</string>
     <string name="disable_update_prompts">ปิดข้อความชวนอัปเดต</string>
     <string name="disable_update_prompts_description">หยุดแสดงข้อความชวนอัปเดต</string>
+    <string name="theme">ธีม</string>
+    <string name="theme_description">เพิ่มโหมดมืดสีดำสนิท</string>
 </resources>

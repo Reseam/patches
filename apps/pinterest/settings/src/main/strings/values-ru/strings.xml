@@ -9,8 +9,6 @@
     <string name="show_posted_date">Показывать дату публикации</string>
     <string name="posted_on">Опубликовано <xliff:g id="date">%1$s</xliff:g></string>
     <string name="hide_surveys">Скрыть предложения пройти опрос</string>
-    <string name="download_started">Скачивание</string>
-    <string name="download_unavailable">Нечего скачивать</string>
     <plurals name="download_board_started">
         <item quantity="one">Скачивается <xliff:g id="count">%1$d</xliff:g> пин</item>
         <item quantity="few">Скачиваются <xliff:g id="count">%1$d</xliff:g> пина</item>
@@ -26,11 +24,14 @@
     <string name="save_media_all">Сохранить все</string>
     <string name="download_folder">Папка для скачивания</string>
     <string name="download_folder_summary">Куда сохраняются пины. Оставьте галерею по умолчанию или выберите папку.</string>
+    <string name="amoled">Чёрный AMOLED</string>
+    <string name="amoled_summary">Фон в тёмном режиме становится чисто чёрным.</string>
     <string name="section_downloads">Скачивание</string>
     <string name="section_feed">Лента</string>
     <string name="section_closeup">Крупный план</string>
     <string name="section_images">Изображения</string>
     <string name="section_sharing">Отправка</string>
     <string name="section_prompts">Подсказки</string>
+    <string name="section_theme">Тема</string>
     <string name="section_updates">Обновления</string>
 </resources>

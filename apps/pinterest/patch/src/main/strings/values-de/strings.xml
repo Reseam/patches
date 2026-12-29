@@ -5,7 +5,7 @@
     <string name="settings_entry">Eintrag für Reseam-Einstellungen</string>
     <string name="settings_entry_description">Fügt den Einstellungen von Pinterest die Reseam-Einstellungen hinzu.</string>
     <string name="download_board">Pinnwand herunterladen</string>
-    <string name="download_board_description">Lädt die Pins herunter, die eine Pinnwand bereits geladen hat.</string>
+    <string name="download_board_description">Lädt die Pins herunter, die eine Pinnwand oder eine Neuigkeit in deinem Posteingang bereits geladen hat.</string>
     <string name="download_pins">Pins herunterladen</string>
     <string name="download_pins_description">Lädt Pins als Originalbilder und -videos herunter.</string>
     <string name="hide_ads">Werbung ausblenden</string>
@@ -22,4 +22,6 @@
     <string name="hide_screenshot_share_description">Blendet das Teilen-Menü aus, das sich nach einem Screenshot öffnet.</string>
     <string name="disable_update_prompts">Update-Hinweise deaktivieren</string>
     <string name="disable_update_prompts_description">Stoppt Update-Hinweise.</string>
+    <string name="theme">Design</string>
+    <string name="theme_description">Fügt einen reinschwarzen Dunkelmodus hinzu.</string>
 </resources>

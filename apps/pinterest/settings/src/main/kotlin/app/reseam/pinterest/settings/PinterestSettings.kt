@@ -48,3 +48,7 @@ object CloseupSettings : SettingsGroup(PinterestStrings) {
 object PromptSettings : SettingsGroup(PinterestStrings) {
     val hideSurveys by toggle(default = true, icon = Vector.lucide("message-circle-off"))
 }
+
+object ThemeSettings : SettingsGroup(PinterestStrings) {
+    val amoled by toggle(default = false, icon = Vector.lucide("contrast"))
+}

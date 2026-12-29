@@ -5,7 +5,7 @@
     <string name="settings_entry">Mục cài đặt Reseam</string>
     <string name="settings_entry_description">Thêm Cài đặt Reseam vào phần cài đặt của Pinterest.</string>
     <string name="download_board">Tải xuống bảng</string>
-    <string name="download_board_description">Tải xuống các ghim mà bảng đã tải.</string>
+    <string name="download_board_description">Tải xuống các ghim mà bảng hoặc mục cập nhật trong hộp thư của bạn đã tải.</string>
     <string name="download_pins">Tải xuống ghim</string>
     <string name="download_pins_description">Tải xuống ghim dưới dạng hình ảnh và video gốc.</string>
     <string name="hide_ads">Ẩn quảng cáo</string>
@@ -22,4 +22,6 @@
     <string name="hide_screenshot_share_description">Ẩn trình đơn chia sẻ mở ra sau khi chụp màn hình.</string>
     <string name="disable_update_prompts">Tắt lời nhắc cập nhật</string>
     <string name="disable_update_prompts_description">Ngừng hiện lời nhắc cập nhật.</string>
+    <string name="theme">Giao diện</string>
+    <string name="theme_description">Thêm chế độ tối đen tuyền.</string>
 </resources>

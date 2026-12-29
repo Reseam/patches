@@ -9,8 +9,6 @@
     <string name="show_posted_date">게시 날짜 표시</string>
     <string name="posted_on"><xliff:g id="date">%1$s</xliff:g> 게시</string>
     <string name="hide_surveys">설문 안내 숨기기</string>
-    <string name="download_started">다운로드 중</string>
-    <string name="download_unavailable">다운로드할 항목이 없습니다</string>
     <plurals name="download_board_started">
         <item quantity="other">핀 <xliff:g id="count">%1$d</xliff:g>개 다운로드 중</item>
     </plurals>
@@ -23,11 +21,14 @@
     <string name="save_media_all">모두 저장</string>
     <string name="download_folder">다운로드 폴더</string>
     <string name="download_folder_summary">저장한 핀이 저장되는 위치입니다. 기본 갤러리를 유지하거나 폴더를 선택하세요.</string>
+    <string name="amoled">AMOLED 블랙</string>
+    <string name="amoled_summary">다크 모드 배경이 완전한 검은색이 됩니다.</string>
     <string name="section_downloads">다운로드</string>
     <string name="section_feed">피드</string>
     <string name="section_closeup">확대 보기</string>
     <string name="section_images">이미지</string>
     <string name="section_sharing">공유</string>
     <string name="section_prompts">안내</string>
+    <string name="section_theme">테마</string>
     <string name="section_updates">업데이트</string>
 </resources>

@@ -5,7 +5,7 @@
     <string name="settings_entry">Reseam ترتیبات کا اندراج</string>
     <string name="settings_entry_description">Pinterest کی ترتیبات میں Reseam ترتیبات شامل کرتا ہے۔</string>
     <string name="download_board">بورڈ ڈاؤن لوڈ کریں</string>
-    <string name="download_board_description">بورڈ میں لوڈ ہو چکی پنز ڈاؤن لوڈ کرتا ہے۔</string>
+    <string name="download_board_description">وہ پنز ڈاؤن لوڈ کرتا ہے جو بورڈ یا آپ کے ان باکس کی کسی اپ ڈیٹ میں لوڈ ہو چکی ہیں۔</string>
     <string name="download_pins">پنز ڈاؤن لوڈ کریں</string>
     <string name="download_pins_description">پنز کو اصل تصاویر اور ویڈیوز کے طور پر ڈاؤن لوڈ کرتا ہے۔</string>
     <string name="hide_ads">اشتہارات چھپائیں</string>
@@ -22,4 +22,6 @@
     <string name="hide_screenshot_share_description">اسکرین شاٹ کے بعد کھلنے والا شیئر مینو چھپاتا ہے۔</string>
     <string name="disable_update_prompts">اپ ڈیٹ پرامپٹس غیر فعال کریں</string>
     <string name="disable_update_prompts_description">اپ ڈیٹ پرامپٹس روکتا ہے۔</string>
+    <string name="theme">تھیم</string>
+    <string name="theme_description">بالکل سیاہ ڈارک موڈ شامل کرتا ہے۔</string>
 </resources>

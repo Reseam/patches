@@ -9,8 +9,6 @@
     <string name="show_posted_date">إظهار تاريخ النشر</string>
     <string name="posted_on">نُشر <xliff:g id="date">%1$s</xliff:g></string>
     <string name="hide_surveys">إخفاء دعوات الاستبيان</string>
-    <string name="download_started">جارٍ التنزيل</string>
-    <string name="download_unavailable">لا شيء للتنزيل</string>
     <plurals name="download_board_started">
         <item quantity="few">جارٍ تنزيل <xliff:g id="count">%1$d</xliff:g> دبابيس</item>
         <item quantity="many">جارٍ تنزيل <xliff:g id="count">%1$d</xliff:g> دبوسًا</item>
@@ -25,11 +23,14 @@
     <string name="save_media_all">حفظ الكل</string>
     <string name="download_folder">مجلد التنزيل</string>
     <string name="download_folder_summary">مكان حفظ الدبابيس. أبقِ المعرض الافتراضي أو اختر مجلدًا.</string>
+    <string name="amoled">أسود AMOLED</string>
+    <string name="amoled_summary">تصبح خلفيات الوضع الداكن سوداء تمامًا.</string>
     <string name="section_downloads">التنزيلات</string>
     <string name="section_feed">الخلاصة</string>
     <string name="section_closeup">عرض الدبوس</string>
     <string name="section_images">الصور</string>
     <string name="section_sharing">المشاركة</string>
     <string name="section_prompts">الدعوات</string>
+    <string name="section_theme">المظهر</string>
     <string name="section_updates">التحديثات</string>
 </resources>
