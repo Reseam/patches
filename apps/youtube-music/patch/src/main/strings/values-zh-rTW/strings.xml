@@ -102,4 +102,6 @@
     <string name="network_proxy_description">透過你選擇的 HTTP Proxy 傳送應用程式的流量。</string>
     <string name="kids_miniplayer">在迷你播放器中播放兒童影片</string>
     <string name="kids_miniplayer_description">讓為兒童打造的影片在迷你播放器中繼續播放。</string>
+    <string name="share_to_cloned_instagram">分享到 Instagram 分身</string>
+    <string name="share_to_cloned_instagram_description">讓你也能將歌曲分享到 Instagram 分身的限時動態。</string>
 </resources>

@@ -102,4 +102,6 @@
     <string name="network_proxy_description">Направляет трафик приложения через выбранный вами HTTP-прокси.</string>
     <string name="kids_miniplayer">Воспроизводить видео для детей в мини-плеере</string>
     <string name="kids_miniplayer_description">Видео для детей продолжают играть в мини-плеере.</string>
+    <string name="share_to_cloned_instagram">Поделиться в клоне Instagram</string>
+    <string name="share_to_cloned_instagram_description">Позволяет делиться песнями в истории и в клоне Instagram.</string>
 </resources>

@@ -102,4 +102,6 @@
     <string name="network_proxy_description">ऐप का ट्रैफ़िक आपके चुने हुए HTTP प्रॉक्सी से भेजता है।</string>
     <string name="kids_miniplayer">बच्चों के वीडियो मिनीप्लेयर में चलाएँ</string>
     <string name="kids_miniplayer_description">बच्चों के लिए बने वीडियो मिनीप्लेयर में चलते रहते हैं।</string>
+    <string name="share_to_cloned_instagram">क्लोन किए गए Instagram पर शेयर करें</string>
+    <string name="share_to_cloned_instagram_description">आपको Instagram के क्लोन में भी अपनी स्टोरी पर गाने शेयर करने देता है।</string>
 </resources>

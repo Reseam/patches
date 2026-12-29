@@ -249,4 +249,6 @@
     <string name="remember_playback_speed">تذكُّر سرعة التشغيل</string>
     <string name="remember_playback_speed_description">يشغّل الفيديوهات بالسرعة الافتراضية التي حدّدتها، والفيديوهات الموسيقية بالسرعة العادية إن أردت، ويتذكر السرعة التي تختارها.</string>
     <string name="show_ai_labels_description">يصنّف الفيديوهات بحسب ما إذا كان الذكاء الاصطناعي قد كتب ما يُقال فيها، باستخدام أداة كشف ترى النصوص التي تفحصها، ويشارك النتائج عبر Reseam.</string>
+    <string name="share_to_cloned_instagram">المشاركة إلى Instagram المستنسخ</string>
+    <string name="share_to_cloned_instagram_description">يتيح لك مشاركة الفيديوهات في قصتك على نسخة مستنسخة من Instagram أيضًا.</string>
 </resources>

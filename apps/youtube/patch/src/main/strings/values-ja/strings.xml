@@ -249,4 +249,6 @@
     <string name="remember_playback_speed">再生速度を記憶</string>
     <string name="remember_playback_speed_description">動画をデフォルトの速度で、ミュージック ビデオは必要に応じて標準の速度で再生し、選んだ速度を記憶します。</string>
     <string name="show_ai_labels_description">チェックする文字起こしを参照する検出サービスで、動画で話されている内容を AI が書いたかどうかのラベルを付け、結果を Reseam で共有します。</string>
+    <string name="share_to_cloned_instagram">複製した Instagram にシェア</string>
+    <string name="share_to_cloned_instagram_description">複製した Instagram のストーリーズにも動画をシェアできます。</string>
 </resources>

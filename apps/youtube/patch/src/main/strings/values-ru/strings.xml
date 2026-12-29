@@ -249,4 +249,6 @@
     <string name="remember_playback_speed">Запоминать скорость воспроизведения</string>
     <string name="remember_playback_speed_description">Воспроизводит видео с вашей скоростью по умолчанию, музыкальные клипы при желании с обычной, и запоминает выбранную вами скорость.</string>
     <string name="show_ai_labels_description">Отмечает видео по тому, написал ли ИИ то, что в них говорится, с помощью детектора, который видит проверяемые расшифровки, и делится результатами через Reseam.</string>
+    <string name="share_to_cloned_instagram">Поделиться в клоне Instagram</string>
+    <string name="share_to_cloned_instagram_description">Позволяет делиться видео в истории и в клоне Instagram.</string>
 </resources>

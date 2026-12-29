@@ -249,4 +249,6 @@
     <string name="remember_playback_speed">Lembrar velocidade de reprodução</string>
     <string name="remember_playback_speed_description">Reproduz os vídeos na sua velocidade padrão, os clipes em velocidade normal se você quiser, e lembra a velocidade que você escolhe.</string>
     <string name="show_ai_labels_description">Rotula os vídeos conforme a IA tenha escrito ou não o que é dito neles, com um detector que vê as transcrições que verifica, e compartilha os resultados pelo Reseam.</string>
+    <string name="share_to_cloned_instagram">Compartilhar com o Instagram clonado</string>
+    <string name="share_to_cloned_instagram_description">Permite compartilhar vídeos no seu story também em um clone do Instagram.</string>
 </resources>

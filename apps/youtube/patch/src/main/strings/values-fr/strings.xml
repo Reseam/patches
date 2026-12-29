@@ -249,4 +249,6 @@
     <string name="remember_playback_speed">Mémoriser la vitesse de lecture</string>
     <string name="remember_playback_speed_description">Lit les vidéos à votre vitesse par défaut, les clips musicaux à vitesse normale si vous le souhaitez, et mémorise la vitesse que vous choisissez.</string>
     <string name="show_ai_labels_description">Étiquette les vidéos selon que l’IA a écrit ou non ce qui y est dit, à l’aide d’un détecteur qui voit les transcriptions qu’il vérifie, et partage les résultats via Reseam.</string>
+    <string name="share_to_cloned_instagram">Partager vers l’Instagram cloné</string>
+    <string name="share_to_cloned_instagram_description">Vous permet de partager aussi des vidéos dans votre story sur un clone d’Instagram.</string>
 </resources>

@@ -102,4 +102,6 @@
     <string name="network_proxy_description">Fait passer le trafic de l’application par un proxy HTTP de votre choix.</string>
     <string name="kids_miniplayer">Lire les vidéos pour enfants dans le mini-lecteur</string>
     <string name="kids_miniplayer_description">Poursuit dans le mini-lecteur la lecture des vidéos conçues pour les enfants.</string>
+    <string name="share_to_cloned_instagram">Partager vers l’Instagram cloné</string>
+    <string name="share_to_cloned_instagram_description">Vous permet de partager aussi des chansons dans votre story sur un clone d’Instagram.</string>
 </resources>

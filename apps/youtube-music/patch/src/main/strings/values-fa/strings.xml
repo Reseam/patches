@@ -102,4 +102,6 @@
     <string name="network_proxy_description">داده‌های برنامه را از طریق پروکسی HTTP انتخابی شما می‌فرستد.</string>
     <string name="kids_miniplayer">پخش ویدیوهای کودکان در پخش‌کنندهٔ کوچک</string>
     <string name="kids_miniplayer_description">پخش ویدیوهای مخصوص کودکان را در پخش‌کنندهٔ کوچک ادامه می‌دهد.</string>
+    <string name="share_to_cloned_instagram">هم‌رسانی با Instagram کلون‌شده</string>
+    <string name="share_to_cloned_instagram_description">امکان می‌دهد آهنگ‌ها را در استوری‌تان در کلون Instagram هم هم‌رسانی کنید.</string>
 </resources>

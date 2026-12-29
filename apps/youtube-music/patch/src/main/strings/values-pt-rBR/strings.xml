@@ -102,4 +102,6 @@
     <string name="network_proxy_description">Envia o tráfego do app por um proxy HTTP escolhido por você.</string>
     <string name="kids_miniplayer">Reproduzir vídeos infantis no miniplayer</string>
     <string name="kids_miniplayer_description">Continua reproduzindo no miniplayer os vídeos feitos para crianças.</string>
+    <string name="share_to_cloned_instagram">Compartilhar com o Instagram clonado</string>
+    <string name="share_to_cloned_instagram_description">Permite compartilhar músicas no seu story também em um clone do Instagram.</string>
 </resources>

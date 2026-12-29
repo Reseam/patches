@@ -249,4 +249,6 @@
     <string name="remember_playback_speed">Wiedergabegeschwindigkeit merken</string>
     <string name="remember_playback_speed_description">Spielt Videos in deiner Standardgeschwindigkeit ab, Musikvideos auf Wunsch in normaler, und merkt sich die Geschwindigkeit, die du wählst.</string>
     <string name="show_ai_labels_description">Kennzeichnet Videos danach, ob KI das Gesagte geschrieben hat, mithilfe eines Detektors, der die geprüften Transkripte sieht, und teilt die Ergebnisse über Reseam.</string>
+    <string name="share_to_cloned_instagram">An geklontes Instagram teilen</string>
+    <string name="share_to_cloned_instagram_description">Damit kannst du Videos auch in deiner Story in einem Instagram-Klon teilen.</string>
 </resources>

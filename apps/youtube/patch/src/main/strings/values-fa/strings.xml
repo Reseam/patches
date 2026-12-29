@@ -249,4 +249,6 @@
     <string name="remember_playback_speed">به خاطر سپردن سرعت پخش</string>
     <string name="remember_playback_speed_description">ویدیوها را با سرعت پیش‌فرض شما و در صورت تمایل، موزیک‌ویدیوها را با سرعت عادی پخش می‌کند و سرعتی را که انتخاب می‌کنید به خاطر می‌سپارد.</string>
     <string name="show_ai_labels_description">با آشکارسازی که رونوشت‌های بررسی‌شده را می‌بیند، ویدیوها را بر اساس اینکه گفته‌هایشان نوشتهٔ هوش مصنوعی است یا نه برچسب می‌زند و نتایج را از طریق Reseam هم‌رسانی می‌کند.</string>
+    <string name="share_to_cloned_instagram">هم‌رسانی با Instagram کلون‌شده</string>
+    <string name="share_to_cloned_instagram_description">امکان می‌دهد ویدیوها را در استوری‌تان در کلون Instagram هم هم‌رسانی کنید.</string>
 </resources>

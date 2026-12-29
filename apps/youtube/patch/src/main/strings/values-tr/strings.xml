@@ -249,4 +249,6 @@
     <string name="remember_playback_speed">Oynatma hızını hatırla</string>
     <string name="remember_playback_speed_description">Videoları varsayılan hızınızda, isterseniz müzik videolarını normal hızda oynatır ve seçtiğiniz hızı hatırlar.</string>
     <string name="show_ai_labels_description">Videoları, içinde söylenenleri yapay zekânın yazıp yazmadığına göre, kontrol ettiği transkriptleri gören bir algılayıcıyla etiketler ve sonuçları Reseam üzerinden paylaşır.</string>
+    <string name="share_to_cloned_instagram">Klonlanmış Instagram\'da paylaş</string>
+    <string name="share_to_cloned_instagram_description">Videoları bir Instagram klonundaki hikayenizde de paylaşmanızı sağlar.</string>
 </resources>

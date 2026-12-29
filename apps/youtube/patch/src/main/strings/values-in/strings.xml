@@ -249,4 +249,6 @@
     <string name="remember_playback_speed">Ingat kecepatan putar</string>
     <string name="remember_playback_speed_description">Memutar video dengan kecepatan default Anda, video musik dengan kecepatan normal jika Anda mau, dan mengingat kecepatan yang Anda pilih.</string>
     <string name="show_ai_labels_description">Menandai video berdasarkan apakah AI yang menulis ucapan di dalamnya, dengan detektor yang melihat transkrip yang diperiksanya, dan membagikan hasilnya melalui Reseam.</string>
+    <string name="share_to_cloned_instagram">Bagikan ke Instagram kloning</string>
+    <string name="share_to_cloned_instagram_description">Memungkinkan Anda membagikan video ke cerita di kloning Instagram juga.</string>
 </resources>

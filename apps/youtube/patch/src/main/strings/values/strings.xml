@@ -249,4 +249,6 @@
     <string name="remember_playback_speed">Remember playback speed</string>
     <string name="remember_playback_speed_description">Plays videos at your default speed, music videos at normal speed if you want, and remembers the speed you pick.</string>
     <string name="show_ai_labels_description">Labels videos by whether AI wrote what is said in them, using a detector that sees the transcripts it checks, and shares results through Reseam.</string>
+    <string name="share_to_cloned_instagram">Share to cloned Instagram</string>
+    <string name="share_to_cloned_instagram_description">Lets you share videos to your story in an Instagram clone, too.</string>
 </resources>

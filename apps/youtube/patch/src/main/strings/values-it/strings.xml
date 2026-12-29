@@ -249,4 +249,6 @@
     <string name="remember_playback_speed">Ricorda la velocità di riproduzione</string>
     <string name="remember_playback_speed_description">Riproduce i video alla tua velocità predefinita, i video musicali a velocità normale se vuoi, e ricorda la velocità che scegli.</string>
     <string name="show_ai_labels_description">Etichetta i video in base al fatto che l’IA abbia scritto o meno ciò che viene detto, con un rilevatore che vede le trascrizioni che controlla, e condivide i risultati tramite Reseam.</string>
+    <string name="share_to_cloned_instagram">Condividi con l’Instagram clonato</string>
+    <string name="share_to_cloned_instagram_description">Ti permette di condividere i video nella tua storia anche in un clone di Instagram.</string>
 </resources>

@@ -102,4 +102,6 @@
     <string name="network_proxy_description">Uygulamanın trafiğini seçtiğiniz bir HTTP proxy üzerinden gönderir.</string>
     <string name="kids_miniplayer">Çocuk videolarını mini oynatıcıda oynat</string>
     <string name="kids_miniplayer_description">Çocuklara özel videolar mini oynatıcıda oynamaya devam eder.</string>
+    <string name="share_to_cloned_instagram">Klonlanmış Instagram\'da paylaş</string>
+    <string name="share_to_cloned_instagram_description">Şarkıları bir Instagram klonundaki hikayenizde de paylaşmanızı sağlar.</string>
 </resources>

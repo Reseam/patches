@@ -102,4 +102,6 @@
     <string name="network_proxy_description">Mengirim lalu lintas aplikasi melalui proxy HTTP pilihan Anda.</string>
     <string name="kids_miniplayer">Putar video anak-anak di miniplayer</string>
     <string name="kids_miniplayer_description">Tetap memutar video untuk anak-anak di miniplayer.</string>
+    <string name="share_to_cloned_instagram">Bagikan ke Instagram kloning</string>
+    <string name="share_to_cloned_instagram_description">Memungkinkan Anda membagikan lagu ke cerita di kloning Instagram juga.</string>
 </resources>

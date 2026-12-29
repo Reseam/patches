@@ -249,4 +249,6 @@
     <string name="remember_playback_speed">Zapamiętuj szybkość odtwarzania</string>
     <string name="remember_playback_speed_description">Odtwarza filmy z domyślną szybkością, a teledyski na życzenie z normalną, i zapamiętuje wybraną szybkość.</string>
     <string name="show_ai_labels_description">Oznacza filmy według tego, czy wypowiadany w nich tekst napisała AI, za pomocą detektora, który widzi sprawdzane transkrypcje, i udostępnia wyniki przez Reseam.</string>
+    <string name="share_to_cloned_instagram">Udostępniaj do sklonowanego Instagrama</string>
+    <string name="share_to_cloned_instagram_description">Pozwala udostępniać filmy w relacji także w klonie Instagrama.</string>
 </resources>

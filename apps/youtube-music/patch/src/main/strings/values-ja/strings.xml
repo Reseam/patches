@@ -102,4 +102,6 @@
     <string name="network_proxy_description">選んだ HTTP プロキシを通してアプリの通信を送ります。</string>
     <string name="kids_miniplayer">子ども向け動画をミニプレーヤーで再生</string>
     <string name="kids_miniplayer_description">子ども向け動画をミニプレーヤーでも再生し続けます。</string>
+    <string name="share_to_cloned_instagram">複製した Instagram にシェア</string>
+    <string name="share_to_cloned_instagram_description">複製した Instagram のストーリーズにも曲をシェアできます。</string>
 </resources>

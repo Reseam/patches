@@ -249,4 +249,6 @@
     <string name="remember_playback_speed">記住播放速度</string>
     <string name="remember_playback_speed_description">以你的預設速度播放影片，也可以正常速度播放音樂影片，並記住你選擇的速度。</string>
     <string name="show_ai_labels_description">使用偵測器標示影片中所說的內容是否由 AI 撰寫，偵測器看得到它檢查的轉錄稿，結果透過 Reseam 共享。</string>
+    <string name="share_to_cloned_instagram">分享到 Instagram 分身</string>
+    <string name="share_to_cloned_instagram_description">讓你也能將影片分享到 Instagram 分身的限時動態。</string>
 </resources>

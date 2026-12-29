@@ -102,4 +102,6 @@
     <string name="network_proxy_description">通过你选择的 HTTP 代理传输应用的流量。</string>
     <string name="kids_miniplayer">在迷你播放器中播放儿童视频</string>
     <string name="kids_miniplayer_description">让面向儿童的视频在迷你播放器中继续播放。</string>
+    <string name="share_to_cloned_instagram">分享到克隆的 Instagram</string>
+    <string name="share_to_cloned_instagram_description">让你也能将歌曲分享到克隆版 Instagram 的快拍。</string>
 </resources>

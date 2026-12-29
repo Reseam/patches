@@ -249,4 +249,6 @@
     <string name="remember_playback_speed">จดจำความเร็วในการเล่น</string>
     <string name="remember_playback_speed_description">เล่นวิดีโอด้วยความเร็วเริ่มต้นของคุณ เล่นมิวสิกวิดีโอด้วยความเร็วปกติหากต้องการ และจดจำความเร็วที่คุณเลือก</string>
     <string name="show_ai_labels_description">ติดป้ายวิดีโอว่าสิ่งที่พูดในวิดีโอเขียนโดย AI หรือไม่ โดยใช้ตัวตรวจจับที่เห็นข้อความถอดเสียงที่ตรวจ และแชร์ผลผ่าน Reseam</string>
+    <string name="share_to_cloned_instagram">แชร์ไปยัง Instagram ที่โคลน</string>
+    <string name="share_to_cloned_instagram_description">ให้คุณแชร์วิดีโอไปยังสตอรี่ใน Instagram ที่โคลนได้ด้วย</string>
 </resources>
