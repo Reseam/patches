@@ -6,8 +6,10 @@ package app.reseam.x.postfilters
 import app.reseam.x.api.GraphqlResponse
 import app.reseam.x.api.GraphqlRewriter
 
+internal val PROFILE_TIMELINES = listOf("UserProfile", "UserWithProfile")
+
 // Someone's own page, or a list the user made, shows everything in it.
-private val COMPLETE_TIMELINES = listOf("UserProfile", "Bookmark", "Viewer", "EditHistory")
+private val COMPLETE_TIMELINES = PROFILE_TIMELINES + listOf("Bookmark", "Viewer", "EditHistory")
 
 /** Leaves posts and accounts out of timelines, except the post a conversation opens on. */
 internal abstract class EntryFilter : GraphqlRewriter {
@@ -15,6 +17,8 @@ internal abstract class EntryFilter : GraphqlRewriter {
     protected abstract fun mayHide(body: String): Boolean
 
     protected open fun hides(post: TimelinePost): Boolean = false
+
+    protected open fun hides(post: TimelinePost, response: GraphqlResponse): Boolean = hides(post)
 
     protected open fun hides(account: TimelineAccount): Boolean = false
 
@@ -24,7 +28,7 @@ internal abstract class EntryFilter : GraphqlRewriter {
         if (!appliesTo(response.operation) || !mayHide(response.body)) return false
         val opened = response.variables?.optString("postId").orEmpty()
         return response.json.removeTimelineEntries { entry ->
-            entry.post?.shown?.let { it.id != opened && hides(it) } == true || entry.account?.let(::hides) == true
+            entry.post?.shown?.let { it.id != opened && hides(it, response) } == true || entry.account?.let(::hides) == true
         }
     }
 }

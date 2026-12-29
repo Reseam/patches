@@ -125,7 +125,7 @@
     <string name="hide_paid_check_mark_posts">Hide posts from Premium accounts</string>
     <string name="hide_paid_check_mark_posts_description">Hides posts from accounts with a paid check mark that you don\'t follow.</string>
     <string name="hide_muted_words">Always hide muted words</string>
-    <string name="hide_muted_words_description">Hides every post with a word you muted in X, including ones X lets through.</string>
+    <string name="hide_muted_words_description">Hides every post with a word you muted in X, including ones X lets through, and can look for them in photos.</string>
     <string name="show_account_location">Show account location</string>
     <string name="show_account_location_description">Shows a flag next to a post\'s author for the country X says the account is based in.</string>
     <string name="show_poll_results">Show poll results</string>

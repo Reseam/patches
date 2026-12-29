@@ -17,6 +17,7 @@ fun hideMutedWords() {
     register(OwnAccounts)
     register(MutedWords)
     register(MutedWordFilter)
+    register(NestedQuoteFilter)
 }
 
 @Export fun hideReplies() = register(ReplyFilter)
@@ -30,3 +31,5 @@ fun hidePaidCheckMarks() {
 }
 
 @Export fun hideMediaItems() = register(MediaTabFilter)
+
+@Export fun expectNestedQuote(postId: Long) = NestedQuoteFilter.expect(postId)

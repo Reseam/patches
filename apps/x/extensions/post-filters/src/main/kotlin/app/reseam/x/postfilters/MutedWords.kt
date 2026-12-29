@@ -3,13 +3,13 @@
 
 package app.reseam.x.postfilters
 
-import android.os.SystemClock
 import app.reseam.bundle.Logger
 import app.reseam.bundle.objects
 import app.reseam.bundle.strings
 import app.reseam.x.api.ApiObserver
 import app.reseam.x.api.account
 import app.reseam.x.api.fetch
+import app.reseam.x.api.retryAt
 import app.reseam.x.settings.TimelineSettings
 import java.util.WeakHashMap
 import org.json.JSONObject
@@ -32,7 +32,7 @@ internal class MutedWord(word: String, val sparesFollowed: Boolean) {
 internal object MutedWords : ApiObserver {
     private const val HOME = "home_timeline"
     private const val FOLLOWED_EXEMPT = "exclude_following_accounts"
-    private const val RETRY_MS = 60_000L
+    private const val RETRY_MS = 5_000L
 
     override val path = "/1.1/mutes/keywords/"
 
@@ -42,14 +42,13 @@ internal object MutedWords : ApiObserver {
     private val words = WeakHashMap<Any?, List<MutedWord>>()
 
     // Every timeline response asks for the words, so a failed fetch waits before it is tried again.
-    private val failedAt = WeakHashMap<Any?, Long>()
+    private val pausedUntil = WeakHashMap<Any?, Long>()
 
     @Synchronized
     fun get(): List<MutedWord> {
-        val waiting = failedAt[account]?.let { SystemClock.elapsedRealtime() - it < RETRY_MS } == true
-        if (account !in words && !waiting) {
+        if (account !in words && System.currentTimeMillis() >= (pausedUntil[account] ?: 0)) {
             runCatching { fetch("${path}list.json") }.onFailure {
-                failedAt[account] = SystemClock.elapsedRealtime()
+                pausedUntil[account] = it.retryAt(RETRY_MS)
                 Logger.warn(it) { "Muted words are unavailable" }
             }
         }

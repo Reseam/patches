@@ -57,16 +57,14 @@ private object XApiInterceptor : Interceptor {
         val request = chain.request()
         if (request.url.host != API_HOST) return chain.proceed(request)
         if (request.url.isGraphql) rememberAccount(chain.call())
-        val response = answer(request) ?: chain.proceed(request)
-        return if (request.url.isGraphql) rewrite(request, response) else watch(request, response)
+        val apiRequest = ApiRequest(request.url.encodedPath, request.url.queryParameter("variables")) { request.body?.let(::requestBytes) }
+        val response = answer(request, apiRequest) ?: chain.proceed(request)
+        return if (request.url.isGraphql) rewrite(apiRequest, response) else watch(request, response)
     }
 
-    private fun answer(request: Request): Response? {
-        val path = request.url.encodedPath
-        val enabled = responders.filter { it.isEnabled && it.path == path }
-        if (enabled.isEmpty()) return null
-        val apiRequest = ApiRequest(path) { request.body?.let(::requestBytes) }
-        val body = enabled.firstNotNullOfOrNull { it.guarded(path, null) { it.respond(apiRequest) } } ?: return null
+    private fun answer(request: Request, apiRequest: ApiRequest): Response? {
+        val enabled = responders.filter { it.isEnabled && it.answers(apiRequest) }
+        val body = enabled.firstNotNullOfOrNull { it.guarded(apiRequest.path, null) { it.respond(apiRequest) } } ?: return null
         return Response.Builder()
             .request(request)
             .protocol(Protocol.HTTP_1_1)
@@ -76,13 +74,12 @@ private object XApiInterceptor : Interceptor {
             .build()
     }
 
-    private fun rewrite(request: Request, response: Response): Response {
-        val enabled = rewriters.filter { it.isEnabled }
+    private fun rewrite(request: ApiRequest, response: Response): Response {
+        val enabled = rewriters.filter { it.isEnabled }.sortedBy { it.stage }
         val watching = observers.filter { it.isEnabled }
         if (enabled.isEmpty() && watching.isEmpty() || !response.isJson) return response
         val type = response.body.contentType()
-        val url = request.url
-        val graphql = GraphqlResponse(url.pathSegments.last(), url.queryParameter("variables"), response.body.string())
+        val graphql = GraphqlResponse(request, response.body.string())
         val changed = enabled.map { it.guarded(graphql.operation, false) { it.rewrite(graphql) } }.any { it }
         watching.forEach { it.guarded(graphql.operation, Unit) { it.observe(graphql) } }
         val body = if (changed) graphql.json.toString() else graphql.body
@@ -100,7 +97,10 @@ private object XApiInterceptor : Interceptor {
 
     private inline fun <T> Any.guarded(on: String, fallback: T, block: () -> T): T =
         runCatching(block)
-            .onFailure { Logger.error(it) { "${this::class.simpleName} failed on $on" } }
+            .onFailure {
+                Logger.error(it) { "${this::class.simpleName} failed on $on" }
+                if (it is RequestFailure) throw it
+            }
             .getOrDefault(fallback)
 
     private val HttpUrl.isGraphql: Boolean

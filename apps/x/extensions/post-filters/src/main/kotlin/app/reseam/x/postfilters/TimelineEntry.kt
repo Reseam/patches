@@ -10,6 +10,7 @@ import org.json.JSONObject
 
 private val MODULE_LISTS = listOf("items", "module_items")
 private const val SORT_INDEX = "sort_index"
+internal const val CONVERSATION = "VerticalConversation"
 
 /** One thing in a timeline response: a post, an account, a page cursor, or a module of these. */
 internal class TimelineEntry(private val json: JSONObject) {
@@ -43,15 +44,35 @@ internal class TimelineEntry(private val json: JSONObject) {
 /** Drops the entries that [hidden] picks from every timeline in this response, and returns whether it dropped any. */
 internal fun JSONObject.removeTimelineEntries(hidden: (TimelineEntry) -> Boolean): Boolean {
     val nodes = descendants().toList()
-    val inModules = MODULE_LISTS.flatMap { key -> nodes.mapNotNull { it.optJSONArray(key) } }.map { it.removeEntries(hidden) }
+    val inModules = MODULE_LISTS.flatMap { key -> nodes.mapNotNull { node -> node.optJSONArray(key)?.let { node to it } } }
+        .map { (node, items) -> items.removeEntries(if (node.optString("display_type") == CONVERSATION) withReplies(hidden) else hidden) }
     val inTimelines = nodes.mapNotNull { it.optJSONArray("entries") }
         .map { entries -> entries.removeEntries { hidden(it) || it.isEmptied } }
     return (inModules + inTimelines).any { it }
 }
 
+/** Also picks the replies under what [hidden] picks, which would stand there without the post they answer. */
+private fun withReplies(hidden: (TimelineEntry) -> Boolean): (TimelineEntry) -> Boolean {
+    val hiddenPosts = HashSet<String>()
+    return { entry ->
+        val post = entry.post?.shown
+        (hidden(entry) || post?.repliesTo in hiddenPosts).also { if (it && post != null) hiddenPosts += post.id }
+    }
+}
+
+/** The entries of every timeline in this response, modules as one. */
+internal fun JSONObject.timelineEntries(): Sequence<JSONObject> =
+    descendants().mapNotNull { it.optJSONArray("entries") }.flatMap { it.objects() }
+
+/** Every post in the timelines of this response, a reposted one instead of its repost. */
+internal fun JSONObject.timelinePosts(): Sequence<TimelinePost> =
+    descendants().flatMap { node -> (MODULE_LISTS + "entries").asSequence().mapNotNull(node::optJSONArray) }
+        .flatMap { it.objects() }
+        .mapNotNull { TimelineEntry(it).post?.shown }
+
 private fun JSONArray.removeEntries(hidden: (TimelineEntry) -> Boolean): Boolean {
-    val dropped = (length() - 1 downTo 0).filter { index -> optJSONObject(index)?.let { hidden(TimelineEntry(it)) } == true }
-    dropped.forEach(::remove)
+    val dropped = (0 until length()).filter { index -> optJSONObject(index)?.let { hidden(TimelineEntry(it)) } == true }
+    dropped.asReversed().forEach(::remove)
     return dropped.isNotEmpty()
 }
 

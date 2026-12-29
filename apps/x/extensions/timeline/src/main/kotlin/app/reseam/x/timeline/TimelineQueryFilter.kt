@@ -36,7 +36,10 @@ private val discoverMore = Filter { listOf("${it}entry_id NOT LIKE 'tweetdetailr
 private val exploreTrends = Filter {
     listOf("NOT (${it}timeline_id LIKE 'EXPLORE_FOR_YOU%' AND ${it}entry_id LIKE 'trend-%')")
 }
-private val sportsScores = Filter { listOf("${it}entry_id <> 'frame-JetfuelAllSportsCarousel'") }
+private val sportsScores = Filter { t ->
+    listOf("${t}entry_id <> 'frame-JetfuelAllSportsCarousel'") +
+        listOf("hubBanner", "leagueCarousel", "teamCarousel").map { "${t}entry_id NOT LIKE 'frame-JetfuelTopTabFrame-/cards/%/$it%'" }
+}
 // Posts For You starts as a module of posts and continues as every later page, so the bottom cursor
 // that loads those pages goes too.
 private val explorePosts = Filter {

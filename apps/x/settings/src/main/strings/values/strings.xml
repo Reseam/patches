@@ -104,7 +104,7 @@
     <string name="hide_paid_check_mark_posts">Hide posts from Premium accounts</string>
     <string name="hide_paid_check_mark_posts_summary">In Home, Explore, search and replies. Accounts you follow still show.</string>
     <string name="hide_muted_words">Always hide muted words</string>
-    <string name="hide_muted_words_summary">Hides every post with a word you muted in X, also in a photo\'s description or a quoted post.</string>
+    <string name="hide_muted_words_summary">Hides every post with a word you muted in X, in search too. Also looks in quoted posts, links and photo descriptions.</string>
     <string name="show_account_location">Show account location</string>
     <string name="show_account_location_summary">A flag by the author\'s name for the country X says the account is based in. Tap it for the name. Flags load from X-Posed\'s community cache, which sees your IP address and the accounts you scroll past. For an account it doesn\'t have, tap the pin to ask X. X\'s answer is shared with the cache.</string>
     <string name="account_based_in">Account based in <xliff:g id="place">%1$s</xliff:g></string>
@@ -283,7 +283,7 @@
     <string name="hide_explore_trends">Hide trends in For You</string>
     <string name="hide_explore_trends_summary">The Trending tab keeps them.</string>
     <string name="hide_sports_scores">Hide sports scores</string>
-    <string name="hide_sports_scores_summary">The row of games at the top of Explore.</string>
+    <string name="hide_sports_scores_summary">The games at the top of Explore and of search results.</string>
     <string name="hide_explore_posts">Hide Posts for you in For You</string>
     <string name="hide_explore_posts_summary">The posts X lists under the trends.</string>
     <string name="hide_trending_tab">Hide Trending tab</string>

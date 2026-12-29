@@ -4,6 +4,7 @@
 package app.reseam.patches.x.timeline
 
 import app.reseam.patch.CodeScope
+import app.reseam.patch.PatchRuntime
 import app.reseam.patch.Type
 import app.reseam.patch.ValueRef
 import app.reseam.patch.dex.parameterTypes
@@ -12,7 +13,10 @@ import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.methodTarget
 import app.reseam.patch.point
+import app.reseam.patch.settings.ToggleSetting
 import app.reseam.patches.x.core.labelledField
+import app.reseam.patches.x.featureswitches.featureSwitchOverrides
+import app.reseam.patches.x.featureswitches.forceFeatureSwitches
 
 internal val timeline = klass("timeline") { strings("paginationSessionId", "paginationStarted") }
 
@@ -54,3 +58,7 @@ internal val timelineKind = methodTarget("timelineKind") {
         .flatMap { it.virtualMethods }
         .single { it.returnType == timelineType.descriptor && it.parameterTypes.isEmpty() }
 }
+
+/** Makes X load the next page after one whose posts [setting] all hides. Requires [featureSwitchOverrides]. */
+internal fun PatchRuntime.keepLoadingPages(setting: ToggleSetting) =
+    forceFeatureSwitches(setting, "x_android_timeline_bottom_paging_recheck_after_page_enabled" to "true")

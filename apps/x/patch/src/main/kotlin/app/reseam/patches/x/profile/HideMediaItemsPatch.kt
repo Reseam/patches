@@ -13,7 +13,7 @@ import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.xApi
 import app.reseam.patches.x.core.xSettings
 import app.reseam.patches.x.featureswitches.featureSwitchOverrides
-import app.reseam.patches.x.featureswitches.forceFeatureSwitches
+import app.reseam.patches.x.timeline.keepLoadingPages
 import app.reseam.x.postfilters.bindings.PostFilters
 import app.reseam.x.settings.ProfileSettings
 import app.reseam.x.settings.XStrings
@@ -36,9 +36,6 @@ val hideMediaItems = patch(XPatchStrings.hideMediaItems) {
     execute {
         enabledWhile(ProfileSettings.hideOwnMediaReplies, ProfileSettings.hideMediaReplies)
         appEntry { PostFilters.hideMediaItems() }
-        // Without it, X stops loading after a page whose posts are all hidden.
-        for (setting in listOf(ProfileSettings.hideMediaReplies, ProfileSettings.hideMediaGifs)) {
-            forceFeatureSwitches(setting, "x_android_timeline_bottom_paging_recheck_after_page_enabled" to "true")
-        }
+        for (setting in listOf(ProfileSettings.hideMediaReplies, ProfileSettings.hideMediaGifs)) keepLoadingPages(setting)
     }
 }

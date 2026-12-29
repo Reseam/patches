@@ -4,7 +4,6 @@
 package app.reseam.patches.x.timeline
 
 import app.reseam.patch.Type
-import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patch.settings.gate
@@ -12,8 +11,6 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
-import app.reseam.patches.x.core.canonicalPost
-import app.reseam.patches.x.core.labelledField
 import app.reseam.patches.x.core.xSettings
 import app.reseam.x.settings.TimelineSettings
 import app.reseam.x.settings.XStrings
@@ -28,13 +25,6 @@ val hideDislike = patch(XPatchStrings.hideDislike) {
             inConversation.captureAs("inConversation", Type.Boolean).after { capture("inConversation").assign(bool(false)) }
         }
     }
-}
-
-private val isDownvoted = canonicalPost.labelledField("isDownvoted")
-
-private val actionBarEntries = method("actionBarEntries") {
-    returns(actionBarState.descriptor)
-    accesses { owner(isDownvoted.owner); name(isDownvoted.name) }
 }
 
 // X puts Dislike in a reply's view count slot only while the bar is in a conversation or notifications.

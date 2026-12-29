@@ -21,6 +21,8 @@ private const val MAX_ENTRIES = 1_000
 private val network =
     Executors.newFixedThreadPool(4) { runnable -> Thread(runnable, "Reseam-GraphQL").apply { isDaemon = true } }
 
+fun <K> eachAlone(keys: List<K>): List<List<K>> = keys.map(::listOf)
+
 /**
  * Values a rewriter fetches from another service, cached by key.
  *
@@ -29,7 +31,7 @@ private val network =
  */
 class RemoteLookup<K : Any, V : Any>(
     private val name: String,
-    private val batches: (List<K>) -> List<List<K>>,
+    private val batches: (List<K>) -> List<List<K>> = ::listOf,
     private val fetch: (List<K>) -> Map<K, V>,
 ) {
     private class Entry<V>(val value: V?, private val fetchedAt: Long) {
@@ -50,7 +52,7 @@ class RemoteLookup<K : Any, V : Any>(
                 val (fresh, stale) = keys.partition { entries[it]?.isFresh == true }
                 val cached = fresh.mapNotNull { key -> entries.getValue(key).value?.let { key to it } }
                 val (waiting, missing) = stale.partition { it in pending }
-                val started = batches(missing).flatMap(::start)
+                val started = if (missing.isEmpty()) emptyList() else batches(missing).flatMap(::start)
                 cached to (waiting.associateWith(pending::getValue) + started)
             }
         val loaded = loads.mapNotNull { (key, load) -> load.await(deadline)?.get(key)?.let { key to it } }

@@ -4,13 +4,24 @@
 package app.reseam.x.postfilters
 
 import app.reseam.bundle.objects
+import app.reseam.x.api.unwrappedPost
 import org.json.JSONObject
+
+private val CARD_TEXT = Regex("title|description|broadcast_title|choice\\d_label")
+
+internal const val PHOTO = "ApiImage"
 
 internal class TimelineAccount(private val user: JSONObject) {
     val id: String get() = user.optString("rest_id")
 
+    val names: List<String>
+        get() = user.optJSONObject("core")?.let { listOf(unescaped(it.optString("name")), "@${it.optString("screen_name")}") }.orEmpty()
+
     val isFollowed: Boolean
         get() = user.optJSONObject("relationship_perspectives")?.optBoolean("following") == true
+
+    val isBlocked: Boolean
+        get() = user.optJSONObject("relationship_perspectives")?.optBoolean("blocking") == true
 
     /** A check mark bought with Premium. Organizations and governments have a verified type. */
     val hasPaidCheckMark: Boolean
@@ -28,8 +39,7 @@ internal class TimelineAccount(private val user: JSONObject) {
 
 /** A post as a timeline shows it, from its GraphQL [result]. */
 internal class TimelinePost(private val result: JSONObject) {
-    /** A post with visibility results is wrapped, under `tweet`. */
-    private val post: JSONObject = result.optJSONObject("tweet") ?: result
+    val post: JSONObject = result.unwrappedPost
     private val details: JSONObject? get() = post.optJSONObject("details")
 
     val id: String get() = post.optString("rest_id")
@@ -41,17 +51,35 @@ internal class TimelinePost(private val result: JSONObject) {
         get() = post.optJSONObject("core")?.optJSONObject("user_results")?.optJSONObject("result")?.let(::TimelineAccount)
 
     val texts: List<String>
-        get() = listOfNotNull(noteText ?: details?.optString("full_text")) + mediaDescriptions
+        get() = (listOfNotNull(text, translation) + mediaDescriptions + links + cardTexts + articleTexts).map(::unescaped)
+
+    val textsWithAuthor: List<String> get() = texts + author?.names.orEmpty()
+
+    private val text: String? get() = noteText ?: (details?.optString("full_text") ?: post.optString("text")).ifEmpty { null }
 
     private val noteText: String?
         get() = post.optJSONObject("note_tweet")?.optJSONObject("note_tweet_results")?.optJSONObject("result")?.optString("text")
 
+    private val translation: String?
+        get() = post.optJSONObject("grok_translated_post_with_availability")?.optJSONObject("data")?.optString("translation")
+
+    private val links: List<String> get() = post.optJSONArray("url_entities")?.objects().orEmpty().map { it.optString("display_url") }
+
+    private val cardTexts: List<String>
+        get() = post.optJSONObject("card")?.optJSONObject("legacy")?.optJSONArray("binding_values")?.objects().orEmpty()
+            .filter { CARD_TEXT.matches(it.optString("key")) }
+            .mapNotNull { it.optJSONObject("value")?.optString("string_value") }
+
+    private val articleTexts: List<String>
+        get() = post.optJSONObject("article")?.optJSONObject("article_results")?.optJSONObject("result")
+            ?.let { listOf(it.optString("title"), it.optString("preview_text")) }.orEmpty()
+
     private val media: List<JSONObject>
-        get() = post.optJSONArray("media_entities")?.objects().orEmpty().mapNotNull {
-            it.optJSONObject("media_results")?.optJSONObject("result")?.optJSONObject("media_info")
-        }
+        get() = post.optJSONArray("media_entities")?.objects().orEmpty().mapNotNull { it.mediaInfo }
 
     private val mediaDescriptions: List<String> get() = media.map { it.optString("alt_text") }
+
+    val photoUrls: List<String> get() = media.filter { it.optString("__typename") == PHOTO }.map { it.getString("original_img_url") }
 
     val mediaTypes: List<String> get() = media.map { it.optString("__typename") }
 
@@ -62,7 +90,7 @@ internal class TimelinePost(private val result: JSONObject) {
         get() = post.optJSONObject("legacy")?.optJSONObject("repostedStatusResults")?.optJSONObject("result")?.let(::TimelinePost) ?: this
 
     val quoted: TimelinePost?
-        get() = post.optJSONObject("quotedPostResults")?.optJSONObject("result")?.let(::TimelinePost)
+        get() = post.optJSONObject("quotedPostResults")?.optJSONObject("result")?.let(::TimelinePost)?.shown
 
     /** Media X blurs, or a post its author marked. */
     val isSensitive: Boolean
@@ -73,3 +101,8 @@ internal class TimelinePost(private val result: JSONObject) {
         get() = post.optJSONObject("content_disclosure")?.optJSONObject("ai_generated_disclosure")
             ?.optBoolean("has_ai_generated_media") == true
 }
+
+private fun unescaped(text: String) = text.replace("&lt;", "<").replace("&gt;", ">").replace("&amp;", "&")
+
+internal val JSONObject.mediaInfo: JSONObject?
+    get() = optJSONObject("media_results")?.optJSONObject("result")?.optJSONObject("media_info")

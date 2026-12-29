@@ -5,14 +5,14 @@ package app.reseam.x.postfilters
 
 import app.reseam.x.settings.ProfileSettings
 
-private val MEDIA_TIMELINES = listOf("UserProfileMediaTimelineQuery", "UserProfilePhotosTimelineQuery", "UserProfileVideosTimelineQuery")
+internal val PROFILE_MEDIA_TIMELINES = listOf("UserProfileMediaTimelineQuery", "UserProfilePhotosTimelineQuery", "UserProfileVideosTimelineQuery")
 private const val GIF = "ApiGif"
 
 internal object MediaTabFilter : EntryFilter() {
     override val isEnabled: Boolean
         get() = ProfileSettings.hideMediaReplies.value || ProfileSettings.hideMediaGifs.value
 
-    override fun appliesTo(operation: String) = operation in MEDIA_TIMELINES
+    override fun appliesTo(operation: String) = operation in PROFILE_MEDIA_TIMELINES
 
     override fun mayHide(body: String) = "\"reply_to_results\":{" in body || "\"$GIF\"" in body
 

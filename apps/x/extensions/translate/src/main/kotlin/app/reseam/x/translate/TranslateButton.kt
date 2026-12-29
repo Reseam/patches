@@ -13,12 +13,13 @@ import java.util.Locale
  * other kinds of content, and posts it has no text for, still go to Grok.
  */
 internal object TranslateButton : ApiResponder {
+    private const val PATH = "/2/grok/translation.json"
     private const val REQUEST_WAIT_MS = 20_000L
-
-    override val path = "/2/grok/translation.json"
 
     override val isEnabled: Boolean
         get() = Translator.selected.service != null
+
+    override fun answers(request: ApiRequest) = request.path == PATH
 
     override fun respond(request: ApiRequest): String? {
         val translator = Translator.selected

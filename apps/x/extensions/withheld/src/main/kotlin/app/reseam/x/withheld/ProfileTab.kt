@@ -3,20 +3,21 @@
 
 package app.reseam.x.withheld
 
-internal enum class ProfileTab(val operation: String, val withReplies: Boolean) {
+internal enum class ProfileTab(val operation: String, val onlyMedia: Boolean) {
+    All("UserWithProfileTweetsQueryV2", false),
     Posts("UserProfileOriginalsTimelineQuery", false),
-    Replies("UserProfileRepliesTimelineQuery", true),
-    NewReplies("UserProfileNewRepliesTimelineQuery", true),
-    Media("UserProfileMediaTimelineQuery", false),
-    Photos("UserProfilePhotosTimelineQuery", false),
-    Videos("UserProfileVideosTimelineQuery", false),
+    Replies("UserProfileRepliesTimelineQuery", false),
+    NewReplies("UserProfileNewRepliesTimelineQuery", false),
+    Media("UserProfileMediaTimelineQuery", true),
+    Photos("UserProfilePhotosTimelineQuery", true),
+    Videos("UserProfileVideosTimelineQuery", true),
     ;
 
     fun includes(status: FxStatus): Boolean =
         !status.isRepost &&
             when (this) {
                 Posts -> status.replyTo == null
-                Replies, NewReplies -> true
+                All, Replies, NewReplies -> true
                 Media -> status.media.isNotEmpty()
                 Photos -> status.media.any { it is FxMedia.Photo }
                 Videos -> status.media.any { it is FxMedia.Video }
