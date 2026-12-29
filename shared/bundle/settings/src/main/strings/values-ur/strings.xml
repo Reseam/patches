@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="bundle_donate">عطیہ کریں</string>
     <string name="bundle_request_patch">پیچ کی درخواست کریں</string>
+    <string name="download_started">ڈاؤن لوڈ ہو رہا ہے</string>
+    <string name="download_unavailable">ڈاؤن لوڈ کے لیے کچھ نہیں</string>
+    <plurals name="download_finished">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> فائل ڈاؤن لوڈ ہو گئی</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> فائلیں ڈاؤن لوڈ ہو گئیں</item>
+    </plurals>
+    <plurals name="download_incomplete">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> میں سے <xliff:g id="saved">%2$d</xliff:g> فائل ڈاؤن لوڈ ہوئی</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> میں سے <xliff:g id="saved">%2$d</xliff:g> فائلیں ڈاؤن لوڈ ہوئیں</item>
+    </plurals>
+    <string name="download_failed">ڈاؤن لوڈ نہیں ہو سکا</string>
+    <string name="download_folder_unavailable">ڈاؤن لوڈ فولڈر استعمال نہیں ہو سکتا۔ Reseam ترتیبات میں کوئی اور منتخب کریں۔</string>
 </resources>

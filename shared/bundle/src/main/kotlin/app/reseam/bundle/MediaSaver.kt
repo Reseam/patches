@@ -27,6 +27,14 @@ enum class MediaKind(val publicDir: String) {
         }
 }
 
+enum class SaveResult {
+    SAVED,
+    /** The file could not be created: the picked folder is gone or closed to the app. */
+    FOLDER_UNAVAILABLE,
+    /** The download or the write failed, and the unfinished file is removed. */
+    FAILED,
+}
+
 /** Writes a downloaded body to its file, so a save can repair what the server sent. */
 typealias MediaCopy = (InputStream, OutputStream) -> Unit
 
@@ -66,6 +74,21 @@ fun Context.saveMedia(
     manager.enqueue(request)
     return true
 }
+
+/**
+ * Saves [url] where [saveMedia] would, but writes the file itself, on the calling thread, and returns how it went.
+ * Before Android 10 it can only write to a folder the user picked.
+ */
+fun Context.saveMediaNow(
+    folder: String,
+    url: String,
+    filename: String,
+    mimeType: String,
+    kind: MediaKind,
+    headers: Map<String, String> = emptyMap(),
+    subfolder: String? = null,
+    copy: MediaCopy? = null,
+): SaveResult = writeMedia(folder, filename, mimeType, kind, subfolder) { output -> download(url, headers, filename, output, copy ?: plainCopy) }
 
 private val plainCopy: MediaCopy = { input, output -> input.copyTo(output, 16 * 1024) }
 

@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="bundle_donate">寄付する</string>
     <string name="bundle_request_patch">パッチをリクエスト</string>
+    <string name="download_started">ダウンロード中</string>
+    <string name="download_unavailable">ダウンロードするものがありません</string>
+    <plurals name="download_finished">
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> 件のファイルをダウンロードしました</item>
+    </plurals>
+    <plurals name="download_incomplete">
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> 件中 <xliff:g id="saved">%2$d</xliff:g> 件のファイルをダウンロードしました</item>
+    </plurals>
+    <string name="download_failed">ダウンロードできませんでした</string>
+    <string name="download_folder_unavailable">ダウンロードフォルダを使用できません。Reseam 設定で別のフォルダを選んでください。</string>
 </resources>

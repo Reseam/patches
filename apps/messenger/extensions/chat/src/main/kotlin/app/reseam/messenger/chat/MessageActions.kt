@@ -18,17 +18,9 @@ private const val PREFERENCES = "reseam_message_actions"
 private const val ORDER = "order"
 private const val HIDDEN = "hidden"
 
+/** The action a row of the menu runs, a constant of Messenger's action enum. */
 @Export
-external fun actionsOf(menu: Any?): ImmutableList<Any?>?
-
-@Export
-external fun setActions(menu: Any?, actions: ImmutableList<Any?>)
-
-@Export
-external fun inlineCount(menu: Any?): Int
-
-@Export
-external fun setInlineCount(menu: Any?, count: Int)
+external fun actionOf(row: Any?): Enum<*>
 
 private fun preferences() = app.getSharedPreferences(PREFERENCES, Context.MODE_PRIVATE)
 
@@ -36,20 +28,16 @@ private fun order(): List<String> = preferences().getString(ORDER, "").orEmpty()
 
 private fun hidden(): Set<String> = preferences().getStringSet(HIDDEN, emptySet()).orEmpty()
 
-private val Any?.action get() = (this as Enum<*>).name
-
-/** Puts a message's actions in the chosen order without the hidden ones; the first ones stay in the row, the rest under More. */
+/** A message's rows in the chosen order without the hidden ones; Messenger shows the first ones and puts the rest under More. */
 @Export
-fun arrange(menu: Any?) {
-    if (!ConversationSettings.customizeMessageActions.value || !attached) return
-    val actions = actionsOf(menu) ?: return
+fun arrange(rows: ImmutableList<Any?>): ImmutableList<Any?> {
+    if (!ConversationSettings.customizeMessageActions.value || !attached) return rows
+    val actions = rows.associateWith { actionOf(it).name }
     val known = order()
-    val learned = known + actions.map { it.action }.filter { it !in known }
+    val learned = known + actions.values.filter { it !in known }
     if (learned.size != known.size) preferences().edit().putString(ORDER, learned.joinToString(",")).apply()
     val hidden = hidden()
-    val arranged = actions.filter { it.action !in hidden }.sortedBy { learned.indexOf(it.action) }
-    setActions(menu, ImmutableList.copyOf(arranged))
-    setInlineCount(menu, minOf(inlineCount(menu), arranged.size))
+    return ImmutableList.copyOf(rows.filter { actions[it] !in hidden }.sortedBy { learned.indexOf(actions[it]) })
 }
 
 @Export

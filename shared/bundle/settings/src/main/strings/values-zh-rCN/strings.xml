@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="bundle_donate">捐赠</string>
     <string name="bundle_request_patch">申请补丁</string>
+    <string name="download_started">正在下载</string>
+    <string name="download_unavailable">没有可下载的内容</string>
+    <plurals name="download_finished">
+        <item quantity="other">已下载 <xliff:g id="count">%1$d</xliff:g> 个文件</item>
+    </plurals>
+    <plurals name="download_incomplete">
+        <item quantity="other">已下载 <xliff:g id="saved">%2$d</xliff:g> 个文件，共 <xliff:g id="count">%1$d</xliff:g> 个</item>
+    </plurals>
+    <string name="download_failed">无法下载</string>
+    <string name="download_folder_unavailable">无法使用下载文件夹。请在 Reseam 设置中选择其他文件夹。</string>
 </resources>

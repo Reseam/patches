@@ -1,5 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="bundle_donate">Faire un don</string>
     <string name="bundle_request_patch">Demander un patch</string>
+    <string name="download_started">Téléchargement</string>
+    <string name="download_unavailable">Rien à télécharger</string>
+    <plurals name="download_finished">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> fichier téléchargé</item>
+        <item quantity="many"><xliff:g id="count">%1$d</xliff:g> de fichiers téléchargés</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> fichiers téléchargés</item>
+    </plurals>
+    <plurals name="download_incomplete">
+        <item quantity="one"><xliff:g id="saved">%2$d</xliff:g> fichier sur <xliff:g id="count">%1$d</xliff:g> téléchargé</item>
+        <item quantity="many"><xliff:g id="saved">%2$d</xliff:g> fichiers sur <xliff:g id="count">%1$d</xliff:g> téléchargés</item>
+        <item quantity="other"><xliff:g id="saved">%2$d</xliff:g> fichiers sur <xliff:g id="count">%1$d</xliff:g> téléchargés</item>
+    </plurals>
+    <string name="download_failed">Échec du téléchargement</string>
+    <string name="download_folder_unavailable">Le dossier de téléchargement est inutilisable. Choisissez-en un autre dans Paramètres Reseam.</string>
 </resources>

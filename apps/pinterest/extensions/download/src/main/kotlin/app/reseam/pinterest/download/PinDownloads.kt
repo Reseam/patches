@@ -11,12 +11,14 @@ import android.app.Dialog
 import android.content.Context
 import android.net.Uri
 import android.webkit.MimeTypeMap
+import app.reseam.bundle.MediaDownload
 import app.reseam.bundle.MediaKind
 import app.reseam.bundle.ReseamPatches
+import app.reseam.bundle.SaveResult
 import app.reseam.bundle.openHttp
 import app.reseam.bundle.resumedActivity
-import app.reseam.bundle.saveMedia
-import app.reseam.bundle.showToast
+import app.reseam.bundle.saveInBackground
+import app.reseam.bundle.saveMediaNow
 import app.reseam.bundle.trackResumedActivity
 import app.reseam.pinterest.refs.carousel
 import app.reseam.pinterest.refs.carouselSlots
@@ -41,7 +43,6 @@ import app.reseam.pinterest.refs.videos
 import app.reseam.pinterest.settings.DownloadSettings
 import app.reseam.pinterest.settings.PinterestStrings
 import app.reseam.runtime.Export
-import kotlin.concurrent.thread
 
 private const val ORIGINAL_SIZE = "orig"
 
@@ -50,7 +51,7 @@ private val sizedImage = Regex("""(https://i\.pinimg\.com/)(?!originals/)[^/]+(/
 
 internal lateinit var app: Context
 
-private class Media(val url: String, val video: Boolean)
+internal class Media(val url: String, val video: Boolean)
 
 @Export
 fun init(application: Application) {
@@ -67,25 +68,20 @@ fun withDownload(actions: List<Any?>, download: Any, copyLink: Any): List<Any?> 
 fun save(pin: Any) {
     val media = media(pin)
     val activity = resumedActivity()
-    if (media.size < 2 || activity == null || !DownloadSettings.askWhichMedia.value) saveAll(pin, media)
-    else choose(activity, pin, media)
+    if (media.size < 2 || activity == null || !DownloadSettings.askWhichMedia.value) app.saveInBackground { files(pin, media) }
+    else choose(activity, files(pin, media))
 }
 
-/** Makes network requests, so callers run it off the main thread. */
-internal fun enqueue(pin: Any): Boolean = media(pin).let { saveItems(pin, it, it.indices) }
-
-private fun saveAll(pin: Any, media: List<Media>) = saveInBackground(pin, media, media.indices)
-
-private fun choose(activity: Activity, pin: Any, media: List<Media>) {
+private fun choose(activity: Activity, files: List<PinFile>) {
     val ui = ReseamPatches.bundle().ui(activity)
     val list = ui.itemGroup()
     var dialog: Dialog? = null
-    media.forEachIndexed { index, item ->
-        val title = if (item.video) PinterestStrings.saveMediaVideo(index + 1) else PinterestStrings.saveMediaImage(index + 1)
+    files.forEachIndexed { index, file ->
+        val title = if (file.media.video) PinterestStrings.saveMediaVideo(index + 1) else PinterestStrings.saveMediaImage(index + 1)
         list.add(
             ui.listItem(title).onClick {
                 dialog?.dismiss()
-                saveInBackground(pin, media, listOf(index))
+                app.saveInBackground { listOf(file) }
             },
         )
     }
@@ -93,22 +89,19 @@ private fun choose(activity: Activity, pin: Any, media: List<Media>) {
         .title(PinterestStrings.saveMediaChoose)
         .view(list)
         .dismissAction(activity.getString(android.R.string.cancel))
-        .action(PinterestStrings.saveMediaAll) { saveAll(pin, media) }
+        .action(PinterestStrings.saveMediaAll) { app.saveInBackground { files } }
         .show()
 }
 
-private fun toast(started: Boolean) = app.showToast(if (started) PinterestStrings.downloadStarted else PinterestStrings.downloadUnavailable)
-
-private fun saveInBackground(pin: Any, media: List<Media>, indices: Iterable<Int>) {
-    thread(name = "reseam-pin-download") { toast(saveItems(pin, media, indices)) }
+internal class PinFile(val media: Media, private val name: String) : MediaDownload {
+    override fun save(context: Context): SaveResult = context.save(media.original(), name)
 }
 
+internal fun files(pin: Any): List<PinFile> = files(pin, media(pin))
+
 // Each file keeps its position in the pin, so saving one item names it the same as saving all.
-private fun saveItems(pin: Any, media: List<Media>, indices: Iterable<Int>): Boolean =
-    indices.count { index ->
-        val item = media[index]
-        app.save(item.original(), fileName(pin, extension(item.url), index.takeIf { media.size > 1 }))
-    } > 0
+private fun files(pin: Any, media: List<Media>): List<PinFile> =
+    media.mapIndexed { index, item -> PinFile(item, fileName(pin, extension(item.url), index.takeIf { media.size > 1 })) }
 
 // Carousel slots come only in small sizes, so a sized image is swapped for its original when the CDN has one.
 private fun Media.original(): Media {
@@ -128,10 +121,10 @@ private fun exists(url: String): Boolean =
         }
     }.getOrDefault(false)
 
-private fun Context.save(media: Media, name: String): Boolean {
+private fun Context.save(media: Media, name: String): SaveResult {
     val extension = extension(media.url)
     val mimeType = MimeTypeMap.getSingleton().getMimeTypeFromExtension(extension) ?: "image/jpeg"
-    return saveMedia(DownloadSettings.downloadFolder.value, media.url, name, mimeType, if (media.video) MediaKind.VIDEO else MediaKind.IMAGE)
+    return saveMediaNow(DownloadSettings.downloadFolder.value, media.url, name, mimeType, if (media.video) MediaKind.VIDEO else MediaKind.IMAGE)
 }
 
 private fun extension(url: String): String = Uri.parse(url).lastPathSegment?.substringAfterLast('.', "jpg") ?: "jpg"

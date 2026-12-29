@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="bundle_donate">후원</string>
     <string name="bundle_request_patch">패치 요청</string>
+    <string name="download_started">다운로드 중</string>
+    <string name="download_unavailable">다운로드할 항목이 없습니다</string>
+    <plurals name="download_finished">
+        <item quantity="other">파일 <xliff:g id="count">%1$d</xliff:g>개를 다운로드했습니다</item>
+    </plurals>
+    <plurals name="download_incomplete">
+        <item quantity="other">파일 <xliff:g id="count">%1$d</xliff:g>개 중 <xliff:g id="saved">%2$d</xliff:g>개를 다운로드했습니다</item>
+    </plurals>
+    <string name="download_failed">다운로드하지 못했습니다</string>
+    <string name="download_folder_unavailable">다운로드 폴더를 사용할 수 없습니다. Reseam 설정에서 다른 폴더를 선택하세요.</string>
 </resources>

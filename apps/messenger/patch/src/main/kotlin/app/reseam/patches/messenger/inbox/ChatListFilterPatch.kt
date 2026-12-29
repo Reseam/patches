@@ -27,6 +27,8 @@ private const val CHAT_SUPPLIER = "com.facebook.messaging.msys.threadlist.plugin
 // another list and still finds left-out chats.
 val chatListFilter = patch {
     compatibleWith(MESSENGER)
+    // Reads each chat's key.
+    dependsOn(chatMenu)
 
     execute {
         appEntry { Chat.init(application) }

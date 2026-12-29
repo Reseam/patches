@@ -1,5 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="bundle_donate">Пожертвовать</string>
     <string name="bundle_request_patch">Запросить патч</string>
+    <string name="download_started">Скачивание</string>
+    <string name="download_unavailable">Нечего скачивать</string>
+    <plurals name="download_finished">
+        <item quantity="one">Скачан <xliff:g id="count">%1$d</xliff:g> файл</item>
+        <item quantity="few">Скачано <xliff:g id="count">%1$d</xliff:g> файла</item>
+        <item quantity="many">Скачано <xliff:g id="count">%1$d</xliff:g> файлов</item>
+        <item quantity="other">Скачано <xliff:g id="count">%1$d</xliff:g> файла</item>
+    </plurals>
+    <plurals name="download_incomplete">
+        <item quantity="one">Скачано <xliff:g id="saved">%2$d</xliff:g> из <xliff:g id="count">%1$d</xliff:g> файла</item>
+        <item quantity="few">Скачано <xliff:g id="saved">%2$d</xliff:g> из <xliff:g id="count">%1$d</xliff:g> файлов</item>
+        <item quantity="many">Скачано <xliff:g id="saved">%2$d</xliff:g> из <xliff:g id="count">%1$d</xliff:g> файлов</item>
+        <item quantity="other">Скачано <xliff:g id="saved">%2$d</xliff:g> из <xliff:g id="count">%1$d</xliff:g> файла</item>
+    </plurals>
+    <string name="download_failed">Не удалось скачать</string>
+    <string name="download_folder_unavailable">Папку для скачивания нельзя использовать. Выберите другую в настройках Reseam.</string>
 </resources>

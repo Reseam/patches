@@ -1,5 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="bundle_donate">Підтримати</string>
     <string name="bundle_request_patch">Запропонувати патч</string>
+    <string name="download_started">Завантаження</string>
+    <string name="download_unavailable">Немає чого завантажувати</string>
+    <plurals name="download_finished">
+        <item quantity="one">Завантажено <xliff:g id="count">%1$d</xliff:g> файл</item>
+        <item quantity="few">Завантажено <xliff:g id="count">%1$d</xliff:g> файли</item>
+        <item quantity="many">Завантажено <xliff:g id="count">%1$d</xliff:g> файлів</item>
+        <item quantity="other">Завантажено <xliff:g id="count">%1$d</xliff:g> файлу</item>
+    </plurals>
+    <plurals name="download_incomplete">
+        <item quantity="one">Завантажено <xliff:g id="saved">%2$d</xliff:g> з <xliff:g id="count">%1$d</xliff:g> файлу</item>
+        <item quantity="few">Завантажено <xliff:g id="saved">%2$d</xliff:g> з <xliff:g id="count">%1$d</xliff:g> файлів</item>
+        <item quantity="many">Завантажено <xliff:g id="saved">%2$d</xliff:g> з <xliff:g id="count">%1$d</xliff:g> файлів</item>
+        <item quantity="other">Завантажено <xliff:g id="saved">%2$d</xliff:g> з <xliff:g id="count">%1$d</xliff:g> файлу</item>
+    </plurals>
+    <string name="download_failed">Не вдалося завантажити</string>
+    <string name="download_folder_unavailable">Папку завантажень не можна використати. Виберіть іншу в налаштуваннях Reseam.</string>
 </resources>

@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="bundle_donate">Spenden</string>
     <string name="bundle_request_patch">Patch anfragen</string>
+    <string name="download_started">Wird heruntergeladen</string>
+    <string name="download_unavailable">Nichts zum Herunterladen</string>
+    <plurals name="download_finished">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> Datei heruntergeladen</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> Dateien heruntergeladen</item>
+    </plurals>
+    <plurals name="download_incomplete">
+        <item quantity="one"><xliff:g id="saved">%2$d</xliff:g> von <xliff:g id="count">%1$d</xliff:g> Datei heruntergeladen</item>
+        <item quantity="other"><xliff:g id="saved">%2$d</xliff:g> von <xliff:g id="count">%1$d</xliff:g> Dateien heruntergeladen</item>
+    </plurals>
+    <string name="download_failed">Herunterladen fehlgeschlagen</string>
+    <string name="download_folder_unavailable">Der Download-Ordner kann nicht verwendet werden. Wähle in den Reseam-Einstellungen einen anderen.</string>
 </resources>

@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="bundle_donate">کمک مالی</string>
     <string name="bundle_request_patch">درخواست وصله</string>
+    <string name="download_started">در حال بارگیری</string>
+    <string name="download_unavailable">چیزی برای بارگیری نیست</string>
+    <plurals name="download_finished">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> فایل بارگیری شد</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> فایل بارگیری شد</item>
+    </plurals>
+    <plurals name="download_incomplete">
+        <item quantity="one"><xliff:g id="saved">%2$d</xliff:g> از <xliff:g id="count">%1$d</xliff:g> فایل بارگیری شد</item>
+        <item quantity="other"><xliff:g id="saved">%2$d</xliff:g> از <xliff:g id="count">%1$d</xliff:g> فایل بارگیری شد</item>
+    </plurals>
+    <string name="download_failed">بارگیری نشد</string>
+    <string name="download_folder_unavailable">نمی‌توان از پوشهٔ بارگیری استفاده کرد. پوشهٔ دیگری در تنظیمات Reseam انتخاب کنید.</string>
 </resources>

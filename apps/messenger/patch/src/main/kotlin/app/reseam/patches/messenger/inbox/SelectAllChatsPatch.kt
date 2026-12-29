@@ -10,13 +10,12 @@ import app.reseam.patch.Type
 import app.reseam.patch.ValueRef
 import app.reseam.patch.after
 import app.reseam.patch.before
-import app.reseam.patch.dex.Opcode
-import app.reseam.patch.field
 import app.reseam.patch.fieldOfType
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.point
+import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.messenger.MessengerPatchStrings
 import app.reseam.patches.messenger.core.IMMUTABLE_LIST
@@ -24,9 +23,10 @@ import app.reseam.patches.messenger.core.MESSENGER
 import app.reseam.patches.messenger.core.MessengerSettingsPages
 import app.reseam.patches.messenger.core.THREAD_KEY
 import app.reseam.patches.messenger.core.USER_SESSION
-import app.reseam.patches.messenger.core.icon
+import app.reseam.patches.messenger.core.addToolbarButton
 import app.reseam.patches.messenger.core.messengerSettings
 import app.reseam.patches.messenger.core.signatureCheck
+import app.reseam.patches.messenger.core.toolbarButtons
 
 val selectAllChats = patch(MessengerPatchStrings.selectAllChats) {
     description(MessengerPatchStrings.selectAllChatsDescription)
@@ -35,18 +35,15 @@ val selectAllChats = patch(MessengerPatchStrings.selectAllChats) {
     settings(messengerSettings, section(MessengerSettingsPages.Chats, MessengerStrings.sectionChats, ChatsSettings.selectAllChats))
 
     execute {
+        // Meta turns the button that starts selecting chats on per account.
+        gate(ChatsSettings.selectAllChats) { selectButtonChecks.forEach { it.after { capture("allowed").assign(bool(true)) } } }
         toolbarButtons.after { SelectAll.addButton(thisObject, result.cast("java.util.AbstractCollection")) }
         toolbarTap.before { whenTrue(SelectAll.tapped(param(1))) { returnVoid() } }
 
         val toolbar = klass(toolbarButtons.owner)
         SelectAll.newButton.implement {
             val bar = param(0).cast(toolbarButtons.owner)
-            val context = bar.field(toolbar.fieldOfType(Type.Context))
-            val session = bar.field(toolbar.fieldOfType(USER_SESSION))
-            val button = call(buttonBuilder, context, session)
-            button.set(buttonLabel, param(1))
-            call(buttonIcon, context, session, icon(param(2)), button)
-            call(buttonAdd, button, param(3), param(4))
+            addToolbarButton(bar.field(toolbar.fieldOfType(Type.Context)), bar.field(toolbar.fieldOfType(USER_SESSION)), param(1), param(2), param(3), param(4))
             returnVoid()
         }
 
@@ -74,25 +71,20 @@ val selectAllChats = patch(MessengerPatchStrings.selectAllChats) {
     }
 }
 
-private val toolbarButtons = method("toolbarButtons") {
-    strings("BulkArchiveThreadsButton")
-    returns(Type.List)
-    params()
+private val selectButton = method("selectButton") {
+    strings("com.facebook.messaging.inbox.tab.plugins.core.tabtoolbarbutton.multiselectbutton.multiselecttoolbarbutton.MultiSelectButtonTabButtonImplementation")
+    inClass(klass(toolbarButtons.owner))
+    returns(Type.Boolean)
 }
+
+// The account's capability, the button's flag and the flag of selecting chats.
+private val selectButtonChecks = listOf(
+    selectButton.point { invokeVirtual { params(USER_SESSION, Type.Int); returns(Type.Boolean) } },
+    selectButton.point { invokeInterface { params(Type.Long); returns(Type.Boolean) } },
+    selectButton.point { invokeVirtual { params(USER_SESSION); returns(Type.Boolean) } },
+).map { it.next { resultOf() }.captureAs("allowed") }
 
 private val toolbarTap = method("toolbarTap") {
     strings("BulkArchiveThreadsButton")
     params(Type.View, Type.String, Type.String, Type.Int)
 }
-
-// Every button is made by these four calls: builder, label, icon, then add to the list with its tag.
-private val buttonBuilder = toolbarButtons.point { invokeStatic { params(Type.Object, Type.Object) } }.callee("buttonBuilder")
-
-private val buttonLabel = toolbarButtons.point { invokeStatic { paramCount(3); hasParam(Type.Context); hasParam(Type.Int) } }
-    .callee("buttonLabelSetter")
-    .point { opcode(Opcode.IPUT_OBJECT) }
-    .field("buttonLabel")
-
-private val buttonIcon = toolbarButtons.point { invokeStatic { hasParam(USER_SESSION); paramCount(4) } }.callee("buttonIcon")
-
-private val buttonAdd = toolbarButtons.point { invokeStatic { hasParam(Type.String); hasParam("java.util.AbstractCollection") } }.callee("buttonAdd")

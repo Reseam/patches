@@ -55,6 +55,7 @@ val chatMenu = patch {
             row.set(pinRowId, param(0))
             row.call(method("menuRowIcon") { inClass(klass(builder)); params(iconEnum.descriptor); returns(Type.Void) }, icon(param(1)))
             row.call(method("menuRowTitle") { inClass(klass(builder)); params(Type.CharSequence); returns(Type.Void) }, param(2))
+            row.call(method("menuRowDescription") { inClass(klass(builder)); params(Type.String); returns(Type.Void) }, param(2))
             returnValue(call(method("buildMenuRow") { inClass(klass(builder)); params(builder, Type.String); returns(menuRowInit.owner) }, row, param(3)))
         }
         // Every composite holds exactly one ThreadSummary and one Context.
