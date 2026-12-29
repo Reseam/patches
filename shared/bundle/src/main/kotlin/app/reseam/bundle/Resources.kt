@@ -6,6 +6,7 @@ package app.reseam.bundle
 import android.content.Context
 import android.content.res.Configuration
 import android.content.res.Resources
+import android.util.TypedValue
 
 fun Resources.dpToPx(value: Number, rounded: Boolean = true): Int {
     val pixels = value.toFloat() * displayMetrics.density
@@ -21,6 +22,10 @@ fun Context.identifier(name: String, type: String): Int =
 
 /** The app's own text [name], in the user's language. */
 fun Context.appString(name: String): String = getString(identifier(name, "string"))
+
+/** The color the app's theme gives its own attribute [name]. */
+fun Context.themeColor(name: String): Int =
+    TypedValue().also { theme.resolveAttribute(identifier(name, "attr"), it, true) }.data
 
 // A renamed app keeps the package name its resources were compiled under.
 private val Context.resourcePackage: String

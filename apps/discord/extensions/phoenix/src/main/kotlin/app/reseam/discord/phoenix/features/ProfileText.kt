@@ -3,10 +3,7 @@
 
 package app.reseam.discord.phoenix.features
 
-import android.content.ClipData
-import android.content.ClipboardManager
-import android.os.Build
-import app.reseam.bundle.showToast
+import app.reseam.bundle.copyToClipboard
 import app.reseam.discord.phoenix.bridge.application
 import app.reseam.discord.phoenix.rest.GetUserProfile
 import app.reseam.discord.phoenix.rest.Rest
@@ -48,9 +45,7 @@ internal object ProfileText {
 
     private fun copy(text: String) {
         if (text.isEmpty()) return
-        application.getSystemService(ClipboardManager::class.java).setPrimaryClip(ClipData.newPlainText(null, text))
-        // Android 13 and later show the copied text themselves.
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) application.showToast(DiscordStrings.copied)
+        application.copyToClipboard(text, DiscordStrings.copied)
     }
 
     private val View.writtenText

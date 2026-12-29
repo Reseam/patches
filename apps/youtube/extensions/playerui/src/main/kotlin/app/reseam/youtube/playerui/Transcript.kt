@@ -6,14 +6,12 @@
 package app.reseam.youtube.playerui
 
 import android.app.AlertDialog
-import android.content.ClipData
-import android.content.ClipboardManager
 import android.content.Context
-import android.os.Build
 import android.text.format.DateUtils
 import android.view.View
 import android.widget.Toast
 import app.reseam.bundle.Logger
+import app.reseam.bundle.copyToClipboard
 import app.reseam.bundle.postToMainThread
 import app.reseam.bundle.saveToDownloads
 import app.reseam.bundle.showToast
@@ -38,8 +36,8 @@ private fun showMenu(context: Context) {
     val url = currentTrack(videoId)?.patch_getUrl() ?: return context.showToast(YouTubeStrings.transcriptUnavailable, Toast.LENGTH_SHORT)
     val actions =
         listOf<Pair<String, (List<Cue>) -> Unit>>(
-            YouTubeStrings.transcriptCopy to { context.copy(it.text()) },
-            YouTubeStrings.transcriptCopyWithTimes to { context.copy(it.textWithTimes()) },
+            YouTubeStrings.transcriptCopy to { context.copyToClipboard(it.text(), YouTubeStrings.transcriptCopied) },
+            YouTubeStrings.transcriptCopyWithTimes to { context.copyToClipboard(it.textWithTimes(), YouTubeStrings.transcriptCopied) },
             YouTubeStrings.transcriptSave to { context.save(videoId, it.textWithTimes()) },
         )
     AlertDialog.Builder(context)
@@ -66,11 +64,6 @@ private val Cue.line: String
 private fun List<Cue>.text() = joinToString("\n") { it.line }
 
 private fun List<Cue>.textWithTimes() = joinToString("\n") { "[${DateUtils.formatElapsedTime(it.start / 1000)}] ${it.line}" }
-
-private fun Context.copy(text: String) {
-    getSystemService(ClipboardManager::class.java).setPrimaryClip(ClipData.newPlainText(YouTubeStrings.transcriptTitle, text))
-    if (Build.VERSION.SDK_INT < 33) toast(YouTubeStrings.transcriptCopied)
-}
 
 private fun Context.save(videoId: String, text: String) {
     val name = "${safeFileName(InnerTube.title(videoId) ?: videoId)}.txt"

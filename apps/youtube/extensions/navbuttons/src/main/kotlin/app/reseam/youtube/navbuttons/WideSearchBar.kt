@@ -20,6 +20,7 @@ import android.widget.TextView
 import app.reseam.bundle.Logger
 import app.reseam.bundle.appString
 import app.reseam.bundle.identifier
+import app.reseam.bundle.themeColor
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.debug
 import app.reseam.youtube.core.dp
@@ -99,7 +100,7 @@ private class SearchBarView(context: Context, private val logo: View?) : LinearL
         setPaddingRelative(dp(12f), 0, dp(16f), 0)
         background = GradientDrawable().apply {
             cornerRadius = dp(18f).toFloat()
-            setColor(themeColor("ytAdditiveBackground"))
+            setColor(context.themeColor("ytAdditiveBackground"))
         }
         val ripple = context.obtainStyledAttributes(intArrayOf(android.R.attr.selectableItemBackground))
         foreground = ripple.getDrawable(0)
@@ -108,7 +109,7 @@ private class SearchBarView(context: Context, private val logo: View?) : LinearL
         contentDescription = hint
         isClickable = true
         isFocusable = true
-        val color = themeColor("ytTextSecondary")
+        val color = context.themeColor("ytTextSecondary")
         addView(
             ImageView(context).apply {
                 setImageResource(context.identifier("yt_outline_search_black_24", "drawable"))
@@ -141,12 +142,6 @@ private class SearchBarView(context: Context, private val logo: View?) : LinearL
         } ?: 0
         val width = (MeasureSpec.getSize(widthMeasureSpec) - logoEnd - dp(12f)).coerceAtLeast(0)
         super.onMeasure(MeasureSpec.makeMeasureSpec(width, MeasureSpec.EXACTLY), heightMeasureSpec)
-    }
-
-    private fun themeColor(attr: String): Int {
-        val value = TypedValue()
-        context.theme.resolveAttribute(context.identifier(attr, "attr"), value, true)
-        return value.data
     }
 
     companion object {
