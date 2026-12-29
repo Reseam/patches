@@ -17,6 +17,7 @@ import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
 import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.instagramSettings
+import app.reseam.patches.instagram.core.resourceId
 import app.reseam.patches.instagram.core.signatureCheck
 
 private const val VIEW_GONE = 8
@@ -28,7 +29,7 @@ val hideProfileSuggestions = patch(InstagramPatchStrings.hideProfileSuggestions)
     settings(instagramSettings, section(InstagramSettingsPages.Appearance, InstagramStrings.sectionAppearance, AppearanceSettings.hideProfileSuggestions))
 
     execute {
-        val containerId = resources.id("id", "similar_accounts_container")?.toLong() ?: error("id/similar_accounts_container missing")
+        val containerId = resourceId("id", "similar_accounts_container")
         val container = method("profileHeaderHolder") {
             name("<init>")
             literals(containerId)

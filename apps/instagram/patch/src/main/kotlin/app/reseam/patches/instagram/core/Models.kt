@@ -7,11 +7,15 @@ import app.reseam.patch.ClassTarget
 import app.reseam.patch.CodeScope
 import app.reseam.patch.Type
 import app.reseam.patch.ValueRef
+import app.reseam.patch.field
 import app.reseam.patch.klass
 import app.reseam.patch.method
 
 val mediaModel = model("mediaModel", "XDTMediaDict")
 val userModel = model("userModel", "XDTUserDict")
+val reelsConfig = klass(REELS_CONFIG)
+
+val userId = klass(USER_SESSION).field("userId")
 
 private val mediaFieldReader = fieldReader("mediaFieldReader", mediaModel)
 private val userFieldReader = fieldReader("userFieldReader", userModel)

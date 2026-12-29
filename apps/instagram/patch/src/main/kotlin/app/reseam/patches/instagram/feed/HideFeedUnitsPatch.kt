@@ -18,6 +18,7 @@ import app.reseam.patches.instagram.core.INSTAGRAM
 import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.instagramSettings
 import app.reseam.patches.instagram.core.signatureCheck
+import app.reseam.patches.instagram.internal.feedItemBuilder
 
 private val UNIT_KEYS: Map<ToggleSetting, List<String>> = mapOf(
     FeedSettings.hideSuggestedAccounts to listOf(
@@ -73,10 +74,6 @@ val hideFeedUnits = patch(InstagramPatchStrings.hideFeedUnits) {
         }
         feedItemKeyHash.redirectTo(FeedUnits.keyHash)
     }
-}
-
-private val feedItemBuilder = method("feedItemBuilder") {
-    strings("Unknown FeedItem Type. PLEASE FIX ASAP BECAUSE YOU ARE SENDING UNKNOWN FEED ITEM JSON TO CLIENT.")
 }
 
 // The parser switches on the hash of each key; one without a case is skipped with its value.

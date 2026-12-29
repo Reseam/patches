@@ -10,11 +10,22 @@
     <string name="hide_live_seen_summary">คุณจะไม่ปรากฏเป็นผู้ชมวิดีโอไลฟ์ Instagram อาจแบนบัญชีของคุณ</string>
     <string name="hide_screenshot_notifications">ซ่อนการแจ้งเตือนภาพหน้าจอ</string>
     <string name="hide_screenshot_notifications_summary">ผู้อื่นจะไม่ได้รับแจ้งเมื่อคุณจับภาพหน้าจอ Instagram อาจแบนบัญชีของคุณ</string>
+    <string name="quick_switch">สลับด่วน</string>
+    <string name="quick_switch_summary">กดชื่อของคุณเหนือแชทค้างไว้เพื่อปิดและเปิดโหมดล่องหน</string>
+    <string name="paused_options">ตัวเลือกที่สลับด่วนปิดไว้</string>
+    <string name="ghost_mode_on">เปิดโหมดล่องหนแล้ว</string>
+    <string name="ghost_mode_off">ปิดโหมดล่องหนแล้ว</string>
+    <string name="ghost_mode_unused">เปิดตัวเลือกใน Reseam Settings › โหมดล่องหน ก่อน</string>
     <string name="max_resolution">รูปภาพความละเอียดเต็ม</string>
     <string name="original_quality">คุณภาพรูปภาพต้นฉบับ</string>
     <string name="original_quality_summary">โหลดรูปภาพตามที่อัปโหลดไว้โดยรายงานว่ามีหน้าจอที่ใหญ่ขึ้น Instagram อาจแบนบัญชีของคุณ</string>
     <string name="best_upload_quality">คุณภาพการอัปโหลดที่ดีที่สุด</string>
     <string name="best_upload_quality_summary">อัปโหลดรูปภาพและวิดีโอโดยบีบอัดน้อยลง ไฟล์ที่อัปโหลดจะใหญ่ขึ้น และ Instagram จะยังบีบอัดอีกครั้งหลังจากนั้น</string>
+    <string name="instants_from_gallery">Instants จากแกลเลอรี</string>
+    <string name="instants_from_gallery_summary">เลือกรูปภาพก่อน แล้วปุ่มชัตเตอร์จะส่งรูปภาพนั้น</string>
+    <string name="instants_choose_photo">แกลเลอรี</string>
+    <string name="instants_remove_photo">ลบรูปภาพ</string>
+    <string name="instants_photo_unreadable">เปิดรูปภาพไม่ได้</string>
     <string name="disable_hdr">ปิด HDR</string>
     <string name="disable_hdr_summary">แสดงรูปภาพโดยไม่เพิ่มความสว่าง วิดีโออาจยังเล่นแบบ HDR</string>
     <string name="disable_video_autoplay">ปิดการเล่นวิดีโออัตโนมัติ</string>
@@ -25,10 +36,41 @@
     <string name="disable_reels_swiping_summary">อยู่ที่ Reel ที่คุณเปิดไว้</string>
     <string name="swipe_in_reels_tab">ปัดต่อได้ในแท็บ Reels</string>
     <string name="swipe_in_reels_tab_summary">จากนั้น ปิดการปัด Reels จะมีผลกับ Reels ที่คุณเปิดจากโพสต์ แชท และสำรวจเท่านั้น</string>
+    <string name="full_screen_reels">Reels แบบเต็มหน้าจอ</string>
+    <string name="full_screen_reels_summary">แสดงต่อเนื่องไปถึงหลังแถบสถานะและกล้อง</string>
     <string name="sort_reels_by_views">เรียง Reels ตามยอดดู</string>
     <string name="sort_reels_by_views_summary">แตะแท็บ Reels ของโปรไฟล์อีกครั้งเพื่อเรียงตามยอดดู Instagram อาจแบนบัญชีของคุณ</string>
     <string name="open_reels_on_following">เปิด Reels ที่ กำลังติดตาม</string>
     <string name="open_reels_on_following_summary">เปิดแท็บ Reels ที่ กำลังติดตาม ใช้ได้เฉพาะเมื่อแท็บ Reels ของคุณมี สำหรับคุณ และ กำลังติดตาม</string>
+    <string name="seek_bar_on_every_reel">แถบเลื่อนใน Reel ทุกรายการ</string>
+    <string name="seek_bar_on_every_reel_summary">Instagram ไม่แสดงแถบนี้ใน Reels สั้นๆ</string>
+    <string name="chat_reels_only">เฉพาะ Reels จากแชท</string>
+    <string name="chat_reels_only_summary">หลังจาก Reel ที่เปิดในแชท จะเป็น Reels ที่คุณได้รับในแชทนั้น</string>
+    <string name="reels_age">ซ่อน Reels เก่า</string>
+    <string name="reels_age_summary">ไม่รวม Reels ที่เก่ากว่าไว้ในรายการแนะนำของแท็บ Reels</string>
+    <string name="reels_age_off">ปิด</string>
+    <string name="reels_age_week">เก่ากว่าหนึ่งสัปดาห์</string>
+    <string name="reels_age_month">เก่ากว่าหนึ่งเดือน</string>
+    <string name="reels_age_half_year">เก่ากว่า 6 เดือน</string>
+    <string name="reels_age_year">เก่ากว่าหนึ่งปี</string>
+    <string name="pin_people">ปักหมุดผู้คนใน Reels</string>
+    <string name="pin_people_summary">เพิ่มปุ่มในแต่ละ Reel สำหรับส่งให้คนที่ปักหมุดไว้</string>
+    <string name="pinned_people">คนที่ปักหมุดไว้</string>
+    <string name="send_to">ส่งให้ <xliff:g id="username">%1$s</xliff:g></string>
+    <string name="pin_people_logged_out">เข้าสู่ระบบเพื่อปักหมุดผู้คน</string>
+    <string name="pinned_count">ปักหมุดแล้ว <xliff:g id="pinned">%1$d</xliff:g> จาก <xliff:g id="limit">%2$d</xliff:g></string>
+    <string name="suggested_people">แนะนำ</string>
+    <string name="close">ปิด</string>
+    <string name="search_people">ค้นหาผู้คน</string>
+    <string name="search_results">ผลการค้นหา</string>
+    <string name="search_to_pin">ค้นหาคนที่จะปักหมุด</string>
+    <string name="searching_people">กำลังค้นหา…</string>
+    <string name="search_failed">ค้นหาไม่สำเร็จ ตรวจสอบการเชื่อมต่อของคุณ</string>
+    <string name="nobody_found">ไม่พบใคร</string>
+    <string name="move_up">เลื่อน <xliff:g id="username">%1$s</xliff:g> ขึ้น</string>
+    <string name="pin">ปักหมุด <xliff:g id="username">%1$s</xliff:g></string>
+    <string name="unpin">เลิกปักหมุด <xliff:g id="username">%1$s</xliff:g></string>
+    <string name="reel_not_sent">ส่ง Reel นี้ไม่ได้</string>
     <string name="disable_auto_advance">ปิดการเลื่อนสตอรี่อัตโนมัติ</string>
     <string name="disable_auto_advance_summary">ค้างสตอรี่ที่เล่นจบไว้บนหน้าจอจนกว่าคุณจะแตะ</string>
     <string name="hide_suggested_users">ซ่อนสตอรี่แนะนำ</string>
@@ -59,9 +101,16 @@
     <string name="custom_share_link_host_summary">ใช้เมื่อผู้ให้บริการเป็น กำหนดเอง เช่น kkinstagram.com</string>
     <string name="allow_screenshots">อนุญาตให้จับภาพหน้าจอ</string>
     <string name="allow_screenshots_summary">รวมถึงแชท สื่อแบบดูครั้งเดียว และโหมดหายไป</string>
-    <string name="hide_reseam_settings">ซ่อน Reseam Settings</string>
-    <string name="hide_reseam_settings_summary">นำออกจากโปรไฟล์ของคุณจนกว่าจะรีสตาร์ท Instagram</string>
-    <string name="reseam_settings_hidden">Reseam Settings จะถูกซ่อนจนกว่าจะรีสตาร์ท Instagram</string>
+    <string name="hide_chats">ซ่อนแชท</string>
+    <string name="hide_chats_summary">กดแชทค้างไว้เพื่อซ่อน แชทจะยังแสดงในการค้นหาและการแจ้งเตือน</string>
+    <string name="hide_all_chats">ซ่อนแชททั้งหมด</string>
+    <string name="hide_all_chats_summary">แตะชื่อของคุณเหนือแชทสองครั้งเพื่อดูแชทที่ซ่อนอยู่</string>
+    <string name="hide_from_chat_list">ซ่อนจากรายการแชท</string>
+    <string name="show_in_chat_list">แสดงในรายการแชท</string>
+    <string name="material_you">สี Material You</string>
+    <string name="material_you_summary">ใช้สีจากวอลเปเปอร์ของคุณ</string>
+    <string name="settings_as_gear">Reseam Settings เป็นรูปเฟือง</string>
+    <string name="settings_as_gear_summary">ย้ายปุ่มในโปรไฟล์ของคุณไปที่แถบด้านบน</string>
     <string name="unlock_developer_options">เปิดเมนูนักพัฒนาซอฟต์แวร์</string>
     <string name="unlock_developer_options_summary">กดหน้าหลักค้างไว้เพื่อเปิดเมนูนักพัฒนาซอฟต์แวร์ของแอป Instagram อาจแบนบัญชีของคุณ</string>
     <string name="copy_comment">คัดลอกความคิดเห็น</string>
@@ -71,22 +120,37 @@
     <string name="follows_you_indicator_summary">แสดง \"ติดตามคุณ\" ในโปรไฟล์ของบัญชีที่ติดตามคุณ</string>
     <string name="disable_double_tap_like">ปิดการแตะสองครั้งเพื่อถูกใจ</string>
     <string name="disable_double_tap_like_summary">มีผลกับโพสต์ Reels ความคิดเห็น และข้อความ</string>
+    <string name="longer_search_history">ประวัติการค้นหาที่ยาวขึ้น</string>
+    <string name="longer_search_history_summary">เก็บการค้นหาล่าสุดบนโทรศัพท์เครื่องนี้ไว้สูงสุด 100 รายการ Instagram เก็บไว้ประมาณ 15 รายการ</string>
     <string name="keep_chat_position">คงตำแหน่งของคุณในแชท</string>
     <string name="keep_chat_position_summary">การตอบกลับข้อความเก่าจะไม่เลื่อนไปที่ข้อความล่าสุด</string>
+    <string name="emoji_folder">โฟลเดอร์อีโมจิที่กำหนดเอง</string>
+    <string name="emoji_folder_summary">party.png จะแทนที่ :party: ในแชท คนอื่นก็ต้องมีแพตช์และรูปภาพด้วย</string>
+    <string name="like_animation">ภาพเคลื่อนไหวการถูกใจ</string>
+    <string name="like_animation_summary">ดีไซน์ที่ Instagram ทำขึ้นสำหรับผู้ชนะรางวัลของตน</string>
+    <string name="like_animation_default">ค่าเริ่มต้น</string>
     <string name="hide_repost_buttons">ซ่อนปุ่มรีโพสต์</string>
+    <string name="hide_reposts">ซ่อนการรีโพสต์ของคนอื่น</string>
+    <string name="hide_reposts_summary">ซ่อนว่าใครรีโพสต์โพสต์หรือ Reel การถูกใจและความคิดเห็นของเพื่อนยังคงอยู่</string>
     <string name="hide_engagement_counts">ซ่อนจำนวนการมีส่วนร่วม</string>
     <string name="hide_engagement_counts_summary">ซ่อนจำนวนถูกใจ ความคิดเห็น การแชร์ และการรีโพสต์ในฟีด</string>
     <string name="hide_explore_grid">ซ่อนตารางสำรวจ</string>
     <string name="hide_explore_grid_summary">เหลือไว้แค่การค้นหาในแท็บสำรวจ</string>
     <string name="hide_instants">ซ่อน Instants</string>
     <string name="hide_instants_summary">ซ่อนกอง Instants ในกล่องข้อความ</string>
+    <string name="hide_inbox_suggestions">ซ่อนบัญชีที่น่าติดตามในกล่องข้อความ</string>
+    <string name="hide_inbox_suggestions_summary">ลบส่วนที่อยู่ใต้แชทของคุณ</string>
     <string name="hide_threads_badge">ซ่อนป้าย Threads</string>
+    <string name="hide_threads_icon">ซ่อนไอคอน Threads</string>
+    <string name="hide_threads_icon_summary">ซ่อนปุ่มที่ด้านบนของโปรไฟล์คุณ</string>
     <string name="hide_profile_suggestions">ซ่อนบัญชีแนะนำบนโปรไฟล์</string>
     <string name="hide_profile_suggestions_summary">ซ่อน ค้นพบผู้คน บนโปรไฟล์ของคุณ และ แนะนำสำหรับคุณ บนโปรไฟล์อื่นและในรายชื่อผู้ติดตาม</string>
     <string name="hide_follow_button">ซ่อนปุ่มติดตามบนโพสต์</string>
     <string name="hide_follow_button_summary">ซ่อนปุ่มติดตามที่ด้านบนของโพสต์ ปุ่มบนโปรไฟล์และใน Reels ยังคงอยู่</string>
     <string name="hide_activity_badge">ซ่อนป้ายกิจกรรม</string>
     <string name="hide_activity_badge_summary">ซ่อนป้ายสีแดงของการถูกใจ การติดตาม และความคิดเห็น ป้ายของข้อความยังคงอยู่</string>
+    <string name="hide_save_popup">ซ่อนป๊อปอัปหลังบันทึก</string>
+    <string name="hide_save_popup_summary">บันทึกโดยไม่ถามถึงคอลเลกชัน กด \"บันทึก\" ค้างไว้เพื่อเลือกคอลเลกชัน</string>
     <string name="hide_new_group_button">ซ่อนปุ่มกลุ่มใหม่</string>
     <string name="hide_new_group_button_summary">ซ่อนปุ่มในชีตแชร์ที่ใช้ส่งไปยังกลุ่มใหม่</string>
     <string name="first_tab">แท็บแรก</string>
@@ -94,6 +158,11 @@
     <string name="third_tab">แท็บที่สาม</string>
     <string name="fourth_tab">แท็บที่สี่</string>
     <string name="fifth_tab">แท็บที่ห้า</string>
+    <string name="bar_style">รูปแบบแถบนำทาง</string>
+    <string name="bar_style_instagram">ตามที่ Instagram เลือก</string>
+    <string name="bar_style_floating">แบบลอย</string>
+    <string name="bar_style_glass">แบบกระจก</string>
+    <string name="bar_style_fixed">แบบคงที่</string>
     <string name="remove_space_below">ลบช่องว่างใต้แถบนำทาง</string>
     <string name="remove_space_below_summary">ย้ายแถบไปที่ขอบล่างของหน้าจอ ใต้แถบท่าทาง ใช้ได้เฉพาะกับการนำทางด้วยท่าทาง</string>
     <string name="navigation_tab_home">หน้าหลัก</string>
@@ -116,6 +185,8 @@
     <string name="hide_muse_units">ซ่อนส่วน Muse</string>
     <string name="hide_muse_units_summary">อาจเหลือพื้นที่ว่างในหน้าหลัก</string>
     <string name="hide_suggested_reels">ซ่อน Reels แนะนำ</string>
+    <string name="hide_live_videos">ซ่อนวิดีโอไลฟ์</string>
+    <string name="hide_live_videos_summary">ในหน้าหลักและใน Reels ส่วนไลฟ์ในแถบสตอรี่ยังคงอยู่</string>
     <string name="liked_posts_feed">เลื่อนดูโพสต์ที่ถูกใจ</string>
     <string name="liked_posts_feed_summary">โพสต์และ Reels ใน กิจกรรมของคุณ › ถูกใจ จะเปิดในฟีดของทุกอย่างที่คุณถูกใจ</string>
     <string name="home_post_limit">หยุดการเลื่อนแบบไม่สิ้นสุด</string>
@@ -128,6 +199,14 @@
     <string name="subfolder_per_profile">โฟลเดอร์ย่อยสำหรับแต่ละโปรไฟล์</string>
     <string name="subfolder_per_profile_summary">บันทึกไฟล์ดาวน์โหลดของแต่ละโปรไฟล์ไว้ในโฟลเดอร์ของตัวเอง</string>
     <string name="show_toast">แสดงข้อความการดาวน์โหลด</string>
+    <string name="feed_button">ปุ่มดาวน์โหลดบนโพสต์</string>
+    <string name="feed_button_summary">ข้างปุ่มบุ๊กมาร์ก หากมีหลายรูปภาพ ให้เลือกหนึ่งรูปหรือทั้งหมด</string>
+    <string name="copy_media_link">คัดลอกลิงก์สื่อ</string>
+    <string name="copy_media_link_summary">ในเมนูของโพสต์และ Reels ลิงก์จะหมดอายุหลังจากผ่านไประยะหนึ่ง</string>
+    <string name="media_link_copied">คัดลอกลิงก์สื่อแล้ว</string>
+    <string name="media_link_missing">ไม่พบลิงก์สื่อ</string>
+    <string name="visual_messages">ดาวน์โหลดสื่อแบบดูครั้งเดียว</string>
+    <string name="visual_messages_summary">ข้างช่องตอบกลับ รวมถึงสื่อแบบเล่นซ้ำได้</string>
     <string name="section_social">โซเชียล</string>
     <string name="section_comments">ความคิดเห็น</string>
     <string name="section_appearance">ลักษณะที่ปรากฏ</string>
@@ -148,7 +227,7 @@
     <plurals name="download_carousel_all">
         <item quantity="other">ทั้งหมด <xliff:g id="count">%1$d</xliff:g> รายการ</item>
     </plurals>
-    <string name="download_cancel">ยกเลิก</string>
+    <string name="cancel">ยกเลิก</string>
     <string name="download_started">กำลังดาวน์โหลด</string>
     <string name="download_media_url_missing">ไม่พบสื่อที่จะดาวน์โหลด</string>
     <string name="download_failed">ดาวน์โหลดไม่สำเร็จ</string>
@@ -160,6 +239,14 @@
     </plurals>
     <string name="download_carousel_urls_missing">ไม่พบสื่อในภาพสไลด์</string>
     <string name="download_notification_description">กำลังดาวน์โหลดสื่อจาก Instagram</string>
+    <string name="remember_followers">จำผู้ติดตามของคุณ</string>
+    <string name="remember_followers_summary">เปรียบเทียบเมื่อคุณเลื่อนรายชื่อจนสุด</string>
+    <string name="former_followers">ไม่ได้ติดตามคุณแล้ว</string>
+    <string name="former_followers_summary">คนเหล่านี้เลิกติดตามคุณ บล็อกคุณ หรือออกจาก Instagram</string>
+    <string name="former_followers_none">ไม่มีใครหายไปตั้งแต่การเปรียบเทียบครั้งล่าสุด</string>
+    <string name="former_followers_no_list">เปิด \"จำผู้ติดตามของคุณ\" แล้วเลื่อนรายชื่อผู้ติดตามจนสุด</string>
+    <string name="former_followers_clear">ล้างผู้ติดตามที่จำไว้</string>
+    <string name="former_followers_clear_warning">การดำเนินการนี้จะล้างรายชื่อคนที่ไม่ได้ติดตามคุณแล้วด้วย</string>
+    <string name="former_followers_clear_confirm">ล้าง</string>
     <string name="follows_you_label">ติดตามคุณ</string>
-    <string name="follows_you_suffix">· ติดตามคุณ</string>
 </resources>

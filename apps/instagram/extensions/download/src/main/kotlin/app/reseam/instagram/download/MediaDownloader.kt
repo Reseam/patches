@@ -25,15 +25,11 @@ fun appendStoryDownload(items: Array<out CharSequence?>?): Array<out CharSequenc
     return (items.asList() + label).toTypedArray()
 }
 
-@Export
-fun handleFeedMenuClick(media: Any?, option: Any?, context: Context?, currentIndex: Int): Boolean {
-    if (!isDownload(option)) return false
-    if (media != null) download(media, context, currentIndex)
-    else showToast(context, InstagramStrings.downloadMediaUrlMissing)
-    return true
-}
+@Export fun downloadLabel(): String = InstagramStrings.downloadLabel
 
 @Export fun downloadMedia(media: Any?, context: Context?) = download(media, context)
+
+@Export fun downloadSlide(media: Any?, context: Context?, currentIndex: Int) = download(media, context, currentIndex)
 
 @Export fun downloadStory(owner: Any?) = downloadStoryFromOwner(owner)
 
@@ -42,34 +38,3 @@ fun hasReelsDownload(menu: Any): Boolean = menu in reelsMenus
 
 @Export
 fun addReelsDownload(menu: Any): Boolean = reelsMenus.add(menu)
-
-@Export
-fun hasDownloadOption(options: List<*>?, option: Any?): Boolean {
-    if (options == null || option == null) return false
-    return options.any { it === option || it != null && rowOption(it) === option }
-}
-
-@Export
-fun labelDownloadOption(options: List<*>?, downloadOption: Any?) {
-    if (options == null || downloadOption == null) return
-    options.forEach { row ->
-        try {
-            if (row != null && option(row) === downloadOption) {
-                setLabel(row, InstagramStrings.downloadLabel)
-            }
-        } catch (_: ClassCastException) {}
-    }
-}
-
-@Export
-fun withDownloadOption(options: List<*>?, option: Any?): List<*>? {
-    if (options == null || option == null || options.contains(option)) return options
-    return options + option
-}
-
-private fun rowOption(row: Any): Any? =
-    try {
-        option(row)
-    } catch (_: ClassCastException) {
-        null
-    }

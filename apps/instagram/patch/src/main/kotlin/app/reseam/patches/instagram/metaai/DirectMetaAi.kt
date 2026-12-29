@@ -17,6 +17,7 @@ import app.reseam.patch.point
 import app.reseam.patch.points
 import app.reseam.patch.settings.gate
 import app.reseam.patches.instagram.core.USER_SESSION
+import app.reseam.patches.instagram.core.resourceId
 
 private const val SEARCH_CONTROLLER = "com.instagram.ui.widget.search.SearchController"
 private const val META_AI_ARGUMENT = 12
@@ -24,7 +25,7 @@ private const val PLATFORM_SEARCH_HINT = 0x0104000c // android.R.string.search_g
 private const val VIEW_GONE = 8
 
 internal fun PatchRuntime.hideMetaAiInDirect() {
-    val shareButtonId = resources.id("id", "meta_ai_share_button")?.toLong() ?: error("id/meta_ai_share_button missing")
+    val shareButtonId = resourceId("id", "meta_ai_share_button")
     val controllerCreated = method("searchControllerCreated") {
         inClass(klass(SEARCH_CONTROLLER))
         literals(shareButtonId)

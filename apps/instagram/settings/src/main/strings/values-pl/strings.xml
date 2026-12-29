@@ -10,11 +10,22 @@
     <string name="hide_live_seen_summary">Nie pojawiasz się jako widz transmisji na żywo. Instagram może zablokować twoje konto.</string>
     <string name="hide_screenshot_notifications">Ukryj powiadomienia o zrzutach ekranu</string>
     <string name="hide_screenshot_notifications_summary">Inni nie są powiadamiani, gdy robisz zrzut ekranu. Instagram może zablokować twoje konto.</string>
+    <string name="quick_switch">Szybki przełącznik</string>
+    <string name="quick_switch_summary">Przytrzymaj swoją nazwę nad czatami, aby wyłączyć i włączyć Tryb ducha.</string>
+    <string name="paused_options">Opcje wyłączone szybkim przełącznikiem</string>
+    <string name="ghost_mode_on">Tryb ducha włączony</string>
+    <string name="ghost_mode_off">Tryb ducha wyłączony</string>
+    <string name="ghost_mode_unused">Najpierw włącz opcję w Reseam Settings › Tryb ducha</string>
     <string name="max_resolution">Zdjęcia w pełnej rozdzielczości</string>
     <string name="original_quality">Oryginalna jakość zdjęć</string>
     <string name="original_quality_summary">Wczytuje zdjęcia w takiej postaci, w jakiej zostały przesłane, zgłaszając większy ekran. Instagram może zablokować twoje konto.</string>
     <string name="best_upload_quality">Najlepsza jakość przesyłania</string>
     <string name="best_upload_quality_summary">Przesyła zdjęcia i filmy z mniejszą kompresją. Przesyłane pliki są większe, a Instagram i tak je później kompresuje.</string>
+    <string name="instants_from_gallery">Instants z galerii</string>
+    <string name="instants_from_gallery_summary">Najpierw wybierz zdjęcie. Spust migawki wyśle to zdjęcie.</string>
+    <string name="instants_choose_photo">Galeria</string>
+    <string name="instants_remove_photo">Usuń zdjęcie</string>
+    <string name="instants_photo_unreadable">Nie udało się otworzyć zdjęcia</string>
     <string name="disable_hdr">Wyłącz HDR</string>
     <string name="disable_hdr_summary">Pokazuje zdjęcia bez dodatkowej jasności. Filmy mogą nadal być odtwarzane w HDR.</string>
     <string name="disable_video_autoplay">Wyłącz autoodtwarzanie filmów</string>
@@ -25,10 +36,41 @@
     <string name="disable_reels_swiping_summary">Pozostaje przy otwartej rolce.</string>
     <string name="swipe_in_reels_tab">Przesuwaj dalej na karcie Rolki</string>
     <string name="swipe_in_reels_tab_summary">Wyłącz przesuwanie Rolek dotyczy wtedy tylko Rolek otwieranych z postów, czatów i Odkrywaj.</string>
+    <string name="full_screen_reels">Rolki na pełnym ekranie</string>
+    <string name="full_screen_reels_summary">Sięgają za pasek stanu i aparat.</string>
     <string name="sort_reels_by_views">Sortuj Rolki według wyświetleń</string>
     <string name="sort_reels_by_views_summary">Dotknij ponownie karty Rolki na profilu, aby posortować według wyświetleń. Instagram może zablokować twoje konto.</string>
     <string name="open_reels_on_following">Otwieraj Rolki na karcie Obserwowani</string>
     <string name="open_reels_on_following_summary">Otwiera Rolki na karcie Obserwowani. Działa tylko, jeśli w Rolkach masz karty Dla ciebie i Obserwowani.</string>
+    <string name="seek_bar_on_every_reel">Pasek przewijania w każdej rolce</string>
+    <string name="seek_bar_on_every_reel_summary">Instagram pomija go w krótkich.</string>
+    <string name="chat_reels_only">Tylko Rolki z czatu</string>
+    <string name="chat_reels_only_summary">Po rolce otwartej w czacie wyświetlają się kolejne, które w nim otrzymałeś.</string>
+    <string name="reels_age">Ukryj stare Rolki</string>
+    <string name="reels_age_summary">Pomija starsze Rolki w rekomendacjach na karcie Rolki.</string>
+    <string name="reels_age_off">Wyłączone</string>
+    <string name="reels_age_week">Starsze niż tydzień</string>
+    <string name="reels_age_month">Starsze niż miesiąc</string>
+    <string name="reels_age_half_year">Starsze niż 6 miesięcy</string>
+    <string name="reels_age_year">Starsze niż rok</string>
+    <string name="pin_people">Przypinaj osoby w Rolkach</string>
+    <string name="pin_people_summary">Dodaje do każdej rolki przycisk, który wysyła ją do przypiętej osoby.</string>
+    <string name="pinned_people">Przypięte osoby</string>
+    <string name="send_to">Wyślij do <xliff:g id="username">%1$s</xliff:g></string>
+    <string name="pin_people_logged_out">Zaloguj się, aby przypinać osoby.</string>
+    <string name="pinned_count">Przypięto, <xliff:g id="pinned">%1$d</xliff:g> z <xliff:g id="limit">%2$d</xliff:g></string>
+    <string name="suggested_people">Proponowane</string>
+    <string name="close">Zamknij</string>
+    <string name="search_people">Szukaj osób</string>
+    <string name="search_results">Wyniki</string>
+    <string name="search_to_pin">Wyszukaj osobę do przypięcia.</string>
+    <string name="searching_people">Wyszukiwanie…</string>
+    <string name="search_failed">Wyszukiwanie nie powiodło się. Sprawdź połączenie.</string>
+    <string name="nobody_found">Nikogo nie znaleziono.</string>
+    <string name="move_up">Przenieś <xliff:g id="username">%1$s</xliff:g> w górę</string>
+    <string name="pin">Przypnij <xliff:g id="username">%1$s</xliff:g></string>
+    <string name="unpin">Odepnij <xliff:g id="username">%1$s</xliff:g></string>
+    <string name="reel_not_sent">Nie udało się wysłać tej rolki</string>
     <string name="disable_auto_advance">Wyłącz automatyczne przechodzenie relacji</string>
     <string name="disable_auto_advance_summary">Zatrzymuje zakończoną relację na ekranie, dopóki jej nie dotkniesz.</string>
     <string name="hide_suggested_users">Ukryj proponowane relacje</string>
@@ -59,9 +101,16 @@
     <string name="custom_share_link_host_summary">Używany, gdy dostawca to Własny, na przykład kkinstagram.com.</string>
     <string name="allow_screenshots">Zezwalaj na zrzuty ekranu</string>
     <string name="allow_screenshots_summary">Obejmuje czaty, multimedia do jednorazowego wyświetlenia i tryb znikania.</string>
-    <string name="hide_reseam_settings">Ukryj Reseam Settings</string>
-    <string name="hide_reseam_settings_summary">Usuwa je z twojego profilu do ponownego uruchomienia Instagrama.</string>
-    <string name="reseam_settings_hidden">Reseam Settings są ukryte do ponownego uruchomienia Instagrama</string>
+    <string name="hide_chats">Ukrywaj czaty</string>
+    <string name="hide_chats_summary">Przytrzymaj czat, aby go ukryć. Nadal widać go w wyszukiwaniu i powiadomieniach.</string>
+    <string name="hide_all_chats">Ukryj wszystkie czaty</string>
+    <string name="hide_all_chats_summary">Dotknij dwukrotnie swojej nazwy nad czatami, aby zobaczyć ukryte.</string>
+    <string name="hide_from_chat_list">Ukryj z listy czatów</string>
+    <string name="show_in_chat_list">Pokaż na liście czatów</string>
+    <string name="material_you">Kolory Material You</string>
+    <string name="material_you_summary">Używa kolorów z twojej tapety.</string>
+    <string name="settings_as_gear">Reseam Settings jako koło zębate</string>
+    <string name="settings_as_gear_summary">Przenosi przycisk w twoim profilu na górny pasek.</string>
     <string name="unlock_developer_options">Włącz menu dewelopera</string>
     <string name="unlock_developer_options_summary">Przytrzymaj „Strona główna”, aby otworzyć menu dewelopera Instagrama. Instagram może zablokować twoje konto.</string>
     <string name="copy_comment">Kopiuj komentarz</string>
@@ -71,22 +120,37 @@
     <string name="follows_you_indicator_summary">Pokazuje Obserwuje cię w profilach kont, które cię obserwują.</string>
     <string name="disable_double_tap_like">Wyłącz polubienie podwójnym dotknięciem</string>
     <string name="disable_double_tap_like_summary">Dotyczy postów, Rolek, komentarzy i wiadomości.</string>
+    <string name="longer_search_history">Dłuższa historia wyszukiwania</string>
+    <string name="longer_search_history_summary">Przechowuje do 100 ostatnich wyszukiwań z tego telefonu. Instagram przechowuje około 15.</string>
     <string name="keep_chat_position">Zachowaj miejsce w czatach</string>
     <string name="keep_chat_position_summary">Odpowiedź na starszą wiadomość nie przenosi już do najnowszej.</string>
+    <string name="emoji_folder">Folder własnych emoji</string>
+    <string name="emoji_folder_summary">party.png zastępuje :party: w czatach. Inni też potrzebują łatki i obrazka.</string>
+    <string name="like_animation">Animacja polubienia</string>
+    <string name="like_animation_summary">Projekty stworzone przez Instagram dla laureatów jego nagrody.</string>
+    <string name="like_animation_default">Domyślne</string>
     <string name="hide_repost_buttons">Ukryj przyciski ponownej publikacji</string>
+    <string name="hide_reposts">Ukryj ponowne publikacje innych</string>
+    <string name="hide_reposts_summary">Ukrywa, kto ponownie opublikował post lub rolkę. Polubienia i komentarze znajomych zostają.</string>
     <string name="hide_engagement_counts">Ukryj liczniki interakcji</string>
     <string name="hide_engagement_counts_summary">Ukrywa liczbę polubień, komentarzy, udostępnień i ponownych publikacji w aktualnościach.</string>
     <string name="hide_explore_grid">Ukryj siatkę Odkrywaj</string>
     <string name="hide_explore_grid_summary">Pozostawia tylko wyszukiwanie na karcie Odkrywaj.</string>
     <string name="hide_instants">Ukryj Instants</string>
     <string name="hide_instants_summary">Ukrywa stos Instants w skrzynce odbiorczej.</string>
+    <string name="hide_inbox_suggestions">Ukryj konta do obserwowania w skrzynce odbiorczej</string>
+    <string name="hide_inbox_suggestions_summary">Usuwa sekcję pod twoimi czatami.</string>
     <string name="hide_threads_badge">Ukryj odznakę Threads</string>
+    <string name="hide_threads_icon">Ukryj ikonę Threads</string>
+    <string name="hide_threads_icon_summary">Ukrywa przycisk u góry twojego profilu.</string>
     <string name="hide_profile_suggestions">Ukryj proponowane konta na profilach</string>
     <string name="hide_profile_suggestions_summary">Ukrywa Odkrywaj osoby na twoim profilu oraz Propozycje dla ciebie na innych profilach i listach obserwujących.</string>
     <string name="hide_follow_button">Ukryj przycisk Obserwuj w postach</string>
     <string name="hide_follow_button_summary">Ukrywa przycisk Obserwuj u góry postów. Na profilach i w Rolkach pozostaje.</string>
     <string name="hide_activity_badge">Ukryj odznakę aktywności</string>
     <string name="hide_activity_badge_summary">Ukrywa czerwoną odznakę polubień, nowych obserwujących i komentarzy. Odznaka wiadomości pozostaje.</string>
+    <string name="hide_save_popup">Ukryj okienko po zapisaniu</string>
+    <string name="hide_save_popup_summary">Zapisuje bez pytania o kolekcję. Przytrzymaj Zapisz, aby ją wybrać.</string>
     <string name="hide_new_group_button">Ukryj przycisk nowej grupy</string>
     <string name="hide_new_group_button_summary">Ukrywa w arkuszu udostępniania przycisk wysyłania do nowej grupy.</string>
     <string name="first_tab">Pierwsza karta</string>
@@ -94,6 +158,11 @@
     <string name="third_tab">Trzecia karta</string>
     <string name="fourth_tab">Czwarta karta</string>
     <string name="fifth_tab">Piąta karta</string>
+    <string name="bar_style">Styl paska nawigacji</string>
+    <string name="bar_style_instagram">Wybór Instagrama</string>
+    <string name="bar_style_floating">Pływający</string>
+    <string name="bar_style_glass">Szkło</string>
+    <string name="bar_style_fixed">Stały</string>
     <string name="remove_space_below">Usuń miejsce pod paskiem nawigacji</string>
     <string name="remove_space_below_summary">Przesuwa go do dolnej krawędzi ekranu, pod pasek gestów. Działa tylko przy nawigacji gestami.</string>
     <string name="navigation_tab_home">Strona główna</string>
@@ -116,6 +185,8 @@
     <string name="hide_muse_units">Ukryj sekcje Muse</string>
     <string name="hide_muse_units_summary">Może pozostawić puste miejsce na stronie głównej.</string>
     <string name="hide_suggested_reels">Ukryj proponowane Rolki</string>
+    <string name="hide_live_videos">Ukryj transmisje na żywo</string>
+    <string name="hide_live_videos_summary">Na stronie głównej i w Rolkach. Transmisje na żywo zostają na pasku relacji.</string>
     <string name="liked_posts_feed">Przewijaj polubione posty</string>
     <string name="liked_posts_feed_summary">Posty i Rolki z Twoja aktywność › Polubienia otwierają się w aktualnościach ze wszystkim, co polubiłeś.</string>
     <string name="home_post_limit">Zatrzymaj przewijanie bez końca</string>
@@ -128,6 +199,14 @@
     <string name="subfolder_per_profile">Podfolder dla każdego profilu</string>
     <string name="subfolder_per_profile_summary">Zapisuje pliki pobrane z każdego profilu w osobnym folderze.</string>
     <string name="show_toast">Pokazuj komunikat o pobieraniu</string>
+    <string name="feed_button">Przycisk pobierania przy postach</string>
+    <string name="feed_button_summary">Obok zakładki. Przy kilku zdjęciach wybierz jedno lub wszystkie.</string>
+    <string name="copy_media_link">Kopiuj link do multimediów</string>
+    <string name="copy_media_link_summary">W menu postów i Rolek. Link po pewnym czasie wygasa.</string>
+    <string name="media_link_copied">Skopiowano link do multimediów</string>
+    <string name="media_link_missing">Nie znaleziono linku do multimediów</string>
+    <string name="visual_messages">Pobieraj multimedia do jednorazowego wyświetlenia</string>
+    <string name="visual_messages_summary">Obok pola odpowiedzi, także przy multimediach do ponownego odtworzenia.</string>
     <string name="section_social">Społeczność</string>
     <string name="section_comments">Komentarze</string>
     <string name="section_appearance">Wygląd</string>
@@ -151,7 +230,7 @@
         <item quantity="many">Wszystkie <xliff:g id="count">%1$d</xliff:g> elementów</item>
         <item quantity="other">Wszystkie <xliff:g id="count">%1$d</xliff:g> elementu</item>
     </plurals>
-    <string name="download_cancel">Anuluj</string>
+    <string name="cancel">Anuluj</string>
     <string name="download_started">Pobieranie</string>
     <string name="download_media_url_missing">Nie znaleziono multimediów do pobrania</string>
     <string name="download_failed">Nie udało się pobrać</string>
@@ -166,6 +245,14 @@
     </plurals>
     <string name="download_carousel_urls_missing">Nie znaleziono multimediów karuzeli</string>
     <string name="download_notification_description">Pobieranie multimediów z Instagrama</string>
+    <string name="remember_followers">Zapamiętuj obserwujących</string>
+    <string name="remember_followers_summary">Porównuje ich, gdy przewiniesz listę do końca.</string>
+    <string name="former_followers">Już cię nie obserwuje</string>
+    <string name="former_followers_summary">Przestali cię obserwować, zablokowali cię lub opuścili Instagram.</string>
+    <string name="former_followers_none">Od ostatniego porównania nikogo nie ubyło.</string>
+    <string name="former_followers_no_list">Włącz „Zapamiętuj obserwujących”, a potem przewiń listę obserwujących do końca.</string>
+    <string name="former_followers_clear">Wyczyść zapamiętanych obserwujących</string>
+    <string name="former_followers_clear_warning">To czyści też listę osób, które już cię nie obserwują.</string>
+    <string name="former_followers_clear_confirm">Wyczyść</string>
     <string name="follows_you_label">Obserwuje cię</string>
-    <string name="follows_you_suffix">· Obserwuje cię</string>
 </resources>

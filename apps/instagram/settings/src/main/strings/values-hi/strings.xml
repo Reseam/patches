@@ -10,11 +10,22 @@
     <string name="hide_live_seen_summary">आप लाइव वीडियो के दर्शकों में नहीं दिखते। Instagram आपका अकाउंट बैन कर सकता है।</string>
     <string name="hide_screenshot_notifications">स्क्रीनशॉट की सूचना छिपाएँ</string>
     <string name="hide_screenshot_notifications_summary">आपके स्क्रीनशॉट लेने पर दूसरों को पता नहीं चलता। Instagram आपका अकाउंट बैन कर सकता है।</string>
+    <string name="quick_switch">झटपट स्विच</string>
+    <string name="quick_switch_summary">घोस्ट मोड बंद और चालू करने के लिए अपनी चैट के ऊपर अपने नाम को दबाकर रखें।</string>
+    <string name="paused_options">झटपट स्विच से बंद किए गए विकल्प</string>
+    <string name="ghost_mode_on">घोस्ट मोड चालू है</string>
+    <string name="ghost_mode_off">घोस्ट मोड बंद है</string>
+    <string name="ghost_mode_unused">पहले Reseam Settings › घोस्ट मोड में कोई विकल्प चालू करें</string>
     <string name="max_resolution">पूरे रिज़ॉल्यूशन की फ़ोटो</string>
     <string name="original_quality">फ़ोटो की मूल क्वालिटी</string>
     <string name="original_quality_summary">बड़ी स्क्रीन बताकर फ़ोटो वैसे ही लोड करता है जैसे वे अपलोड हुई थीं। Instagram आपका अकाउंट बैन कर सकता है।</string>
     <string name="best_upload_quality">सबसे अच्छी अपलोड क्वालिटी</string>
     <string name="best_upload_quality_summary">फ़ोटो और वीडियो कम कंप्रेशन के साथ अपलोड करता है। अपलोड का साइज़ बढ़ जाता है और Instagram बाद में उन्हें फिर भी कंप्रेस करता है।</string>
+    <string name="instants_from_gallery">गैलरी से Instants</string>
+    <string name="instants_from_gallery_summary">पहले फ़ोटो चुनें। फिर शटर वही फ़ोटो भेजता है।</string>
+    <string name="instants_choose_photo">गैलरी</string>
+    <string name="instants_remove_photo">फ़ोटो हटाएँ</string>
+    <string name="instants_photo_unreadable">फ़ोटो नहीं खुल सकी</string>
     <string name="disable_hdr">HDR बंद करें</string>
     <string name="disable_hdr_summary">फ़ोटो बिना अतिरिक्त ब्राइटनेस के दिखाता है। वीडियो फिर भी HDR में चल सकते हैं।</string>
     <string name="disable_video_autoplay">वीडियो का अपने-आप चलना बंद करें</string>
@@ -25,10 +36,41 @@
     <string name="disable_reels_swiping_summary">Reels को उसी रील पर रखता है जो आपने खोली थी।</string>
     <string name="swipe_in_reels_tab">Reels टैब में स्वाइप चालू रखें</string>
     <string name="swipe_in_reels_tab_summary">तब Reels में स्वाइप बंद करें सिर्फ़ उन Reels पर लागू होता है जिन्हें आप पोस्ट, चैट और Explore से खोलते हैं।</string>
+    <string name="full_screen_reels">फ़ुल-स्क्रीन Reels</string>
+    <string name="full_screen_reels_summary">ये स्टेटस बार और कैमरे के पीछे तक दिखती हैं।</string>
     <string name="sort_reels_by_views">Reels को व्यूज़ के हिसाब से लगाएँ</string>
     <string name="sort_reels_by_views_summary">व्यूज़ के हिसाब से लगाने के लिए प्रोफ़ाइल के Reels टैब पर फिर से टैप करें। Instagram आपका अकाउंट बैन कर सकता है।</string>
     <string name="open_reels_on_following">Reels को \"फ़ॉलोइंग\" पर खोलें</string>
     <string name="open_reels_on_following_summary">Reels टैब को \"फ़ॉलोइंग\" पर खोलता है। यह तभी काम करता है जब आपके Reels टैब में \"आपके लिए\" और \"फ़ॉलोइंग\" हों।</string>
+    <string name="seek_bar_on_every_reel">हर रील पर प्रोग्रेस बार</string>
+    <string name="seek_bar_on_every_reel_summary">Instagram छोटी Reels पर इसे नहीं दिखाता।</string>
+    <string name="chat_reels_only">सिर्फ़ चैट की Reels</string>
+    <string name="chat_reels_only_summary">चैट में खोली गई रील के बाद वहाँ मिली Reels चलती हैं।</string>
+    <string name="reels_age">पुरानी Reels छिपाएँ</string>
+    <string name="reels_age_summary">Reels टैब के सुझावों से पुरानी Reels हटाता है।</string>
+    <string name="reels_age_off">बंद</string>
+    <string name="reels_age_week">एक हफ़्ते से पुरानी</string>
+    <string name="reels_age_month">एक महीने से पुरानी</string>
+    <string name="reels_age_half_year">6 महीने से पुरानी</string>
+    <string name="reels_age_year">एक साल से पुरानी</string>
+    <string name="pin_people">Reels में लोगों को पिन करें</string>
+    <string name="pin_people_summary">हर रील में एक बटन जोड़ता है जो उसे पिन किए गए व्यक्ति को भेजता है।</string>
+    <string name="pinned_people">पिन किए गए लोग</string>
+    <string name="send_to"><xliff:g id="username">%1$s</xliff:g> को भेजें</string>
+    <string name="pin_people_logged_out">लोगों को पिन करने के लिए लॉग इन करें।</string>
+    <string name="pinned_count">पिन किया गया, <xliff:g id="limit">%2$d</xliff:g> में से <xliff:g id="pinned">%1$d</xliff:g></string>
+    <string name="suggested_people">सुझाए गए</string>
+    <string name="close">बंद करें</string>
+    <string name="search_people">लोगों को खोजें</string>
+    <string name="search_results">नतीजे</string>
+    <string name="search_to_pin">पिन करने के लिए किसी को खोजें।</string>
+    <string name="searching_people">खोजा जा रहा है…</string>
+    <string name="search_failed">खोज नहीं हो सकी। अपना कनेक्शन देखें।</string>
+    <string name="nobody_found">कोई नहीं मिला।</string>
+    <string name="move_up"><xliff:g id="username">%1$s</xliff:g> को ऊपर ले जाएँ</string>
+    <string name="pin"><xliff:g id="username">%1$s</xliff:g> को पिन करें</string>
+    <string name="unpin"><xliff:g id="username">%1$s</xliff:g> को अनपिन करें</string>
+    <string name="reel_not_sent">यह रील नहीं भेजी जा सकी</string>
     <string name="disable_auto_advance">स्टोरी का अपने-आप आगे बढ़ना बंद करें</string>
     <string name="disable_auto_advance_summary">पूरी हो चुकी स्टोरी को तब तक स्क्रीन पर रखता है जब तक आप टैप न करें।</string>
     <string name="hide_suggested_users">सुझाई गई स्टोरी छिपाएँ</string>
@@ -59,9 +101,16 @@
     <string name="custom_share_link_host_summary">प्रोवाइडर कस्टम होने पर इस्तेमाल होता है, जैसे kkinstagram.com।</string>
     <string name="allow_screenshots">स्क्रीनशॉट की अनुमति दें</string>
     <string name="allow_screenshots_summary">इसमें चैट, एक बार देखे जाने वाला मीडिया और वैनिश मोड शामिल हैं।</string>
-    <string name="hide_reseam_settings">Reseam Settings छिपाएँ</string>
-    <string name="hide_reseam_settings_summary">Instagram रीस्टार्ट करने तक इसे आपकी प्रोफ़ाइल से हटाता है।</string>
-    <string name="reseam_settings_hidden">Instagram रीस्टार्ट करने तक Reseam Settings छिपी रहेगी</string>
+    <string name="hide_chats">चैट छिपाएँ</string>
+    <string name="hide_chats_summary">चैट छिपाने के लिए उसे दबाकर रखें। वह खोज और नोटिफ़िकेशन में फिर भी दिखती है।</string>
+    <string name="hide_all_chats">सभी चैट छिपाएँ</string>
+    <string name="hide_all_chats_summary">छिपी हुई चैट देखने के लिए अपनी चैट के ऊपर अपने नाम पर डबल टैप करें।</string>
+    <string name="hide_from_chat_list">चैट सूची से छिपाएँ</string>
+    <string name="show_in_chat_list">चैट सूची में दिखाएँ</string>
+    <string name="material_you">Material You के रंग</string>
+    <string name="material_you_summary">आपके वॉलपेपर के रंग इस्तेमाल करता है।</string>
+    <string name="settings_as_gear">Reseam Settings गियर के रूप में</string>
+    <string name="settings_as_gear_summary">आपकी प्रोफ़ाइल के बटन को ऊपरी बार में ले जाता है।</string>
     <string name="unlock_developer_options">डेवलपर मेन्यू चालू करें</string>
     <string name="unlock_developer_options_summary">Instagram का डेवलपर मेन्यू खोलने के लिए होम को दबाकर रखें। Instagram आपका अकाउंट बैन कर सकता है।</string>
     <string name="copy_comment">कमेंट कॉपी करें</string>
@@ -71,22 +120,37 @@
     <string name="follows_you_indicator_summary">जो अकाउंट आपको फ़ॉलो करते हैं, उनकी प्रोफ़ाइल पर \"आपको फ़ॉलो करते हैं\" दिखाता है।</string>
     <string name="disable_double_tap_like">डबल टैप से लाइक बंद करें</string>
     <string name="disable_double_tap_like_summary">पोस्ट, Reels, कमेंट और मैसेज पर लागू होता है।</string>
+    <string name="longer_search_history">खोज का लंबा इतिहास</string>
+    <string name="longer_search_history_summary">इस फ़ोन पर की गई हाल की 100 खोजें तक रखता है। Instagram करीब 15 रखता है।</string>
     <string name="keep_chat_position">चैट में अपनी जगह बनाए रखें</string>
     <string name="keep_chat_position_summary">पुराने मैसेज का जवाब देने पर चैट सबसे नए मैसेज पर नहीं जाती।</string>
+    <string name="emoji_folder">कस्टम इमोजी फ़ोल्डर</string>
+    <string name="emoji_folder_summary">चैट में :party: की जगह party.png दिखती है। दूसरों को भी पैच और तस्वीर चाहिए।</string>
+    <string name="like_animation">लाइक ऐनिमेशन</string>
+    <string name="like_animation_summary">वे डिज़ाइन जो Instagram ने अपने अवॉर्ड विजेताओं के लिए बनाए।</string>
+    <string name="like_animation_default">डिफ़ॉल्ट</string>
     <string name="hide_repost_buttons">रीपोस्ट बटन छिपाएँ</string>
+    <string name="hide_reposts">दूसरों के रीपोस्ट छिपाएँ</string>
+    <string name="hide_reposts_summary">किसी पोस्ट या रील को किसने रीपोस्ट किया, यह छिपाता है। दोस्तों के लाइक और कमेंट दिखते रहते हैं।</string>
     <string name="hide_engagement_counts">एंगेजमेंट की गिनती छिपाएँ</string>
     <string name="hide_engagement_counts_summary">फ़ीड में लाइक, कमेंट, शेयर और रीपोस्ट की गिनती छिपाता है।</string>
     <string name="hide_explore_grid">Explore ग्रिड छिपाएँ</string>
     <string name="hide_explore_grid_summary">Explore टैब में सिर्फ़ खोज रहने देता है।</string>
     <string name="hide_instants">Instants छिपाएँ</string>
     <string name="hide_instants_summary">इनबॉक्स में Instants का ढेर छिपाता है।</string>
+    <string name="hide_inbox_suggestions">इनबॉक्स में फ़ॉलो करने लायक अकाउंट छिपाएँ</string>
+    <string name="hide_inbox_suggestions_summary">आपकी चैट के नीचे का सेक्शन हटाता है।</string>
     <string name="hide_threads_badge">Threads बैज छिपाएँ</string>
+    <string name="hide_threads_icon">Threads आइकन छिपाएँ</string>
+    <string name="hide_threads_icon_summary">आपकी प्रोफ़ाइल में सबसे ऊपर का बटन छिपाता है।</string>
     <string name="hide_profile_suggestions">प्रोफ़ाइल पर सुझाए गए अकाउंट छिपाएँ</string>
     <string name="hide_profile_suggestions_summary">आपकी प्रोफ़ाइल पर लोगों को खोजें और दूसरों की प्रोफ़ाइल व फ़ॉलोअर की सूचियों में आपके लिए सुझाव छिपाता है।</string>
     <string name="hide_follow_button">पोस्ट पर फ़ॉलो करें बटन छिपाएँ</string>
     <string name="hide_follow_button_summary">पोस्ट में सबसे ऊपर का फ़ॉलो करें बटन छिपाता है। प्रोफ़ाइल और Reels में यह बना रहता है।</string>
     <string name="hide_activity_badge">गतिविधि बैज छिपाएँ</string>
     <string name="hide_activity_badge_summary">लाइक, फ़ॉलो और कमेंट का लाल बैज छिपाता है। मैसेज का बैज बना रहता है।</string>
+    <string name="hide_save_popup">सेव करने के बाद का पॉप-अप छिपाएँ</string>
+    <string name="hide_save_popup_summary">कलेक्शन पूछे बिना सेव करता है। कलेक्शन चुनने के लिए सेव करें को दबाकर रखें।</string>
     <string name="hide_new_group_button">नए ग्रुप का बटन छिपाएँ</string>
     <string name="hide_new_group_button_summary">शेयर शीट में नए ग्रुप को भेजने वाला बटन छिपाता है।</string>
     <string name="first_tab">पहला टैब</string>
@@ -94,6 +158,11 @@
     <string name="third_tab">तीसरा टैब</string>
     <string name="fourth_tab">चौथा टैब</string>
     <string name="fifth_tab">पाँचवाँ टैब</string>
+    <string name="bar_style">नेविगेशन बार की स्टाइल</string>
+    <string name="bar_style_instagram">Instagram की पसंद</string>
+    <string name="bar_style_floating">तैरता हुआ</string>
+    <string name="bar_style_glass">ग्लास</string>
+    <string name="bar_style_fixed">स्थिर</string>
     <string name="remove_space_below">नेविगेशन बार के नीचे की जगह हटाएँ</string>
     <string name="remove_space_below_summary">इसे स्क्रीन के निचले किनारे पर, जेस्चर बार के नीचे ले जाता है। सिर्फ़ जेस्चर नेविगेशन के साथ काम करता है।</string>
     <string name="navigation_tab_home">होम</string>
@@ -116,6 +185,8 @@
     <string name="hide_muse_units">Muse यूनिट छिपाएँ</string>
     <string name="hide_muse_units_summary">होम में खाली जगह रह सकती है।</string>
     <string name="hide_suggested_reels">सुझाई गई Reels छिपाएँ</string>
+    <string name="hide_live_videos">लाइव वीडियो छिपाएँ</string>
+    <string name="hide_live_videos_summary">होम और Reels में। स्टोरी ट्रे में लाइव बने रहते हैं।</string>
     <string name="liked_posts_feed">लाइक की गई पोस्ट स्क्रॉल करें</string>
     <string name="liked_posts_feed_summary">आपकी गतिविधि › लाइक में पोस्ट और Reels आपकी लाइक की गई हर चीज़ की फ़ीड में खुलते हैं।</string>
     <string name="home_post_limit">लगातार स्क्रोल होना रोकें</string>
@@ -128,6 +199,14 @@
     <string name="subfolder_per_profile">हर प्रोफ़ाइल के लिए सबफ़ोल्डर</string>
     <string name="subfolder_per_profile_summary">हर प्रोफ़ाइल के डाउनलोड उसके अपने फ़ोल्डर में सेव करता है।</string>
     <string name="show_toast">डाउनलोड का मैसेज दिखाएँ</string>
+    <string name="feed_button">पोस्ट पर डाउनलोड बटन</string>
+    <string name="feed_button_summary">बुकमार्क के बगल में। कई फ़ोटो हों, तो एक या सभी चुनें।</string>
+    <string name="copy_media_link">मीडिया का लिंक कॉपी करें</string>
+    <string name="copy_media_link_summary">पोस्ट और Reels के मेन्यू में। लिंक कुछ समय बाद काम करना बंद कर देता है।</string>
+    <string name="media_link_copied">मीडिया का लिंक कॉपी हो गया</string>
+    <string name="media_link_missing">मीडिया का लिंक नहीं मिला</string>
+    <string name="visual_messages">एक बार देखे जाने वाला मीडिया डाउनलोड करें</string>
+    <string name="visual_messages_summary">जवाब लिखने के बॉक्स के बगल में, दोबारा चलाए जा सकने वाले मीडिया के लिए भी।</string>
     <string name="section_social">सोशल</string>
     <string name="section_comments">कमेंट</string>
     <string name="section_appearance">दिखावट</string>
@@ -149,7 +228,7 @@
         <item quantity="one">पूरा <xliff:g id="count">%1$d</xliff:g> आइटम</item>
         <item quantity="other">सभी <xliff:g id="count">%1$d</xliff:g> आइटम</item>
     </plurals>
-    <string name="download_cancel">रद्द करें</string>
+    <string name="cancel">रद्द करें</string>
     <string name="download_started">डाउनलोड हो रहा है</string>
     <string name="download_media_url_missing">डाउनलोड करने के लिए मीडिया नहीं मिला</string>
     <string name="download_failed">डाउनलोड नहीं हो सका</string>
@@ -162,6 +241,14 @@
     </plurals>
     <string name="download_carousel_urls_missing">कैरोसेल का मीडिया नहीं मिला</string>
     <string name="download_notification_description">Instagram मीडिया डाउनलोड हो रहा है</string>
+    <string name="remember_followers">अपने फ़ॉलोअर याद रखें</string>
+    <string name="remember_followers_summary">जब आप अपनी सूची को आखिर तक स्क्रोल करते हैं, तब उनकी तुलना करता है।</string>
+    <string name="former_followers">अब आपको फ़ॉलो नहीं करते</string>
+    <string name="former_followers_summary">इन्होंने आपको अनफ़ॉलो किया, ब्लॉक किया या Instagram छोड़ दिया।</string>
+    <string name="former_followers_none">पिछली तुलना के बाद से कोई नहीं गया।</string>
+    <string name="former_followers_no_list">\"अपने फ़ॉलोअर याद रखें\" चालू करें, फिर अपनी फ़ॉलोअर सूची को आखिर तक स्क्रोल करें।</string>
+    <string name="former_followers_clear">याद रखे गए फ़ॉलोअर मिटाएँ</string>
+    <string name="former_followers_clear_warning">इससे उन लोगों की सूची भी मिट जाती है जो अब आपको फ़ॉलो नहीं करते।</string>
+    <string name="former_followers_clear_confirm">मिटाएँ</string>
     <string name="follows_you_label">आपको फ़ॉलो करते हैं</string>
-    <string name="follows_you_suffix">· आपको फ़ॉलो करते हैं</string>
 </resources>

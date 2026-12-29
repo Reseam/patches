@@ -5,7 +5,11 @@
 
 package app.reseam.instagram.follows
 
+import android.content.Context
+import android.text.SpannableString
+import android.text.Spanned
 import android.text.TextUtils
+import android.widget.TextView
 import app.reseam.instagram.settings.FollowSettings
 import app.reseam.instagram.settings.InstagramStrings
 import app.reseam.runtime.Export
@@ -17,13 +21,12 @@ private val profileUsers = Collections.synchronizedMap(WeakHashMap<Any, Any>())
 
 @Export external fun followedBy(user: Any): Boolean?
 
-private fun withFollowsYou(name: CharSequence?): CharSequence {
-    val label = InstagramStrings.followsYouLabel
-    return when {
-        name.isNullOrEmpty() -> label
-        name.endsWith(InstagramStrings.followsYouSuffix) || name.contentEquals(label) -> name
-        else -> TextUtils.concat(name, " ", InstagramStrings.followsYouSuffix)
-    }
+private fun CharSequence.hasPill() = this is Spanned && getSpans(0, length, FollowsYouPill::class.java).isNotEmpty()
+
+private fun withFollowsYou(name: CharSequence?, context: Context): CharSequence {
+    val pill = SpannableString(InstagramStrings.followsYouLabel)
+    pill.setSpan(FollowsYouPill(context), 0, pill.length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
+    return if (name.isNullOrEmpty()) pill else TextUtils.concat(name, "  ", pill)
 }
 
 @Export
@@ -32,8 +35,8 @@ fun rememberProfileUser(viewModel: Any, user: Any?) {
 }
 
 @Export
-fun profileName(name: CharSequence?, viewModel: Any?): CharSequence? {
-    if (!FollowSettings.followsYouIndicator.value) return name
+fun profileName(name: CharSequence?, viewModel: Any?, nameView: TextView): CharSequence? {
+    if (!FollowSettings.followsYouIndicator.value || name?.hasPill() == true) return name
     val user = viewModel?.let(profileUsers::get) ?: return name
-    return if (followedBy(user) == true) withFollowsYou(name) else name
+    return if (followedBy(user) == true) withFollowsYou(name, nameView.context) else name
 }

@@ -10,11 +10,22 @@
     <string name="hide_live_seen_summary">Bạn không xuất hiện là người xem video trực tiếp. Instagram có thể cấm tài khoản của bạn.</string>
     <string name="hide_screenshot_notifications">Ẩn thông báo chụp màn hình</string>
     <string name="hide_screenshot_notifications_summary">Người khác không được thông báo khi bạn chụp màn hình. Instagram có thể cấm tài khoản của bạn.</string>
+    <string name="quick_switch">Chuyển nhanh</string>
+    <string name="quick_switch_summary">Nhấn giữ tên bạn phía trên các đoạn chat để tắt và bật Chế độ ẩn danh.</string>
+    <string name="paused_options">Các tùy chọn bị tắt bởi Chuyển nhanh</string>
+    <string name="ghost_mode_on">Đã bật Chế độ ẩn danh</string>
+    <string name="ghost_mode_off">Đã tắt Chế độ ẩn danh</string>
+    <string name="ghost_mode_unused">Trước tiên, hãy bật một tùy chọn trong Reseam Settings › Chế độ ẩn danh</string>
     <string name="max_resolution">Ảnh độ phân giải đầy đủ</string>
     <string name="original_quality">Chất lượng ảnh gốc</string>
     <string name="original_quality_summary">Tải ảnh đúng như khi được tải lên bằng cách báo cáo màn hình lớn hơn. Instagram có thể cấm tài khoản của bạn.</string>
     <string name="best_upload_quality">Chất lượng tải lên tốt nhất</string>
     <string name="best_upload_quality_summary">Tải ảnh và video lên với mức nén thấp hơn. Tệp tải lên lớn hơn và sau đó Instagram vẫn nén lại.</string>
+    <string name="instants_from_gallery">Instants từ thư viện</string>
+    <string name="instants_from_gallery_summary">Hãy chọn ảnh trước. Sau đó nút chụp sẽ gửi ảnh đó.</string>
+    <string name="instants_choose_photo">Thư viện</string>
+    <string name="instants_remove_photo">Gỡ ảnh</string>
+    <string name="instants_photo_unreadable">Không mở được ảnh</string>
     <string name="disable_hdr">Tắt HDR</string>
     <string name="disable_hdr_summary">Hiển thị ảnh mà không tăng thêm độ sáng. Video vẫn có thể phát ở chế độ HDR.</string>
     <string name="disable_video_autoplay">Tắt tự động phát video</string>
@@ -25,10 +36,41 @@
     <string name="disable_reels_swiping_summary">Giữ nguyên thước phim bạn đã mở.</string>
     <string name="swipe_in_reels_tab">Vẫn vuốt trong tab Reels</string>
     <string name="swipe_in_reels_tab_summary">Khi đó, Tắt vuốt Reels chỉ áp dụng cho thước phim bạn mở từ bài viết, đoạn chat và Khám phá.</string>
+    <string name="full_screen_reels">Reels toàn màn hình</string>
+    <string name="full_screen_reels_summary">Thước phim kéo dài ra phía sau thanh trạng thái và camera.</string>
     <string name="sort_reels_by_views">Sắp xếp Reels theo lượt xem</string>
     <string name="sort_reels_by_views_summary">Nhấn lại vào tab Reels của một trang cá nhân để sắp xếp theo lượt xem. Instagram có thể cấm tài khoản của bạn.</string>
     <string name="open_reels_on_following">Mở Reels ở Đang theo dõi</string>
     <string name="open_reels_on_following_summary">Mở tab Reels ở Đang theo dõi. Chỉ hoạt động nếu tab Reels của bạn có Dành cho bạn và Đang theo dõi.</string>
+    <string name="seek_bar_on_every_reel">Thanh tiến trình trên mọi thước phim</string>
+    <string name="seek_bar_on_every_reel_summary">Instagram không hiển thị thanh này trên thước phim ngắn.</string>
+    <string name="chat_reels_only">Chỉ thước phim trong đoạn chat</string>
+    <string name="chat_reels_only_summary">Sau thước phim mở trong đoạn chat là những thước phim bạn nhận được tại đó.</string>
+    <string name="reels_age">Ẩn thước phim cũ</string>
+    <string name="reels_age_summary">Loại thước phim cũ khỏi phần đề xuất trong tab Reels.</string>
+    <string name="reels_age_off">Tắt</string>
+    <string name="reels_age_week">Cũ hơn một tuần</string>
+    <string name="reels_age_month">Cũ hơn một tháng</string>
+    <string name="reels_age_half_year">Cũ hơn 6 tháng</string>
+    <string name="reels_age_year">Cũ hơn một năm</string>
+    <string name="pin_people">Ghim người trong Reels</string>
+    <string name="pin_people_summary">Thêm vào mỗi thước phim một nút để gửi cho người đã ghim.</string>
+    <string name="pinned_people">Người đã ghim</string>
+    <string name="send_to">Gửi cho <xliff:g id="username">%1$s</xliff:g></string>
+    <string name="pin_people_logged_out">Đăng nhập để ghim người.</string>
+    <string name="pinned_count">Đã ghim, <xliff:g id="pinned">%1$d</xliff:g> trên <xliff:g id="limit">%2$d</xliff:g></string>
+    <string name="suggested_people">Đề xuất</string>
+    <string name="close">Đóng</string>
+    <string name="search_people">Tìm người</string>
+    <string name="search_results">Kết quả</string>
+    <string name="search_to_pin">Tìm người để ghim.</string>
+    <string name="searching_people">Đang tìm…</string>
+    <string name="search_failed">Tìm kiếm không thành công. Hãy kiểm tra kết nối.</string>
+    <string name="nobody_found">Không tìm thấy ai.</string>
+    <string name="move_up">Chuyển <xliff:g id="username">%1$s</xliff:g> lên</string>
+    <string name="pin">Ghim <xliff:g id="username">%1$s</xliff:g></string>
+    <string name="unpin">Bỏ ghim <xliff:g id="username">%1$s</xliff:g></string>
+    <string name="reel_not_sent">Không gửi được thước phim này</string>
     <string name="disable_auto_advance">Tắt tự chuyển tin</string>
     <string name="disable_auto_advance_summary">Giữ tin đã phát xong trên màn hình cho đến khi bạn nhấn.</string>
     <string name="hide_suggested_users">Ẩn tin đề xuất</string>
@@ -59,9 +101,16 @@
     <string name="custom_share_link_host_summary">Dùng khi nhà cung cấp là Tùy chỉnh, ví dụ kkinstagram.com.</string>
     <string name="allow_screenshots">Cho phép chụp màn hình</string>
     <string name="allow_screenshots_summary">Bao gồm cuộc trò chuyện, nội dung xem một lần và chế độ tạm thời.</string>
-    <string name="hide_reseam_settings">Ẩn Reseam Settings</string>
-    <string name="hide_reseam_settings_summary">Xóa khỏi trang cá nhân của bạn cho đến khi khởi động lại Instagram.</string>
-    <string name="reseam_settings_hidden">Reseam Settings được ẩn cho đến khi bạn khởi động lại Instagram</string>
+    <string name="hide_chats">Ẩn đoạn chat</string>
+    <string name="hide_chats_summary">Nhấn giữ đoạn chat để ẩn. Đoạn chat vẫn hiện trong tìm kiếm và thông báo.</string>
+    <string name="hide_all_chats">Ẩn tất cả đoạn chat</string>
+    <string name="hide_all_chats_summary">Nhấn đúp vào tên bạn phía trên các đoạn chat để xem những đoạn chat đã ẩn.</string>
+    <string name="hide_from_chat_list">Ẩn khỏi danh sách đoạn chat</string>
+    <string name="show_in_chat_list">Hiện trong danh sách đoạn chat</string>
+    <string name="material_you">Màu Material You</string>
+    <string name="material_you_summary">Dùng màu hình nền của bạn.</string>
+    <string name="settings_as_gear">Reseam Settings dạng bánh răng</string>
+    <string name="settings_as_gear_summary">Chuyển nút trên trang cá nhân của bạn lên thanh trên cùng.</string>
     <string name="unlock_developer_options">Bật trình đơn nhà phát triển</string>
     <string name="unlock_developer_options_summary">Nhấn giữ Trang chủ để mở trình đơn nhà phát triển của Instagram. Instagram có thể cấm tài khoản của bạn.</string>
     <string name="copy_comment">Sao chép bình luận</string>
@@ -71,22 +120,37 @@
     <string name="follows_you_indicator_summary">Hiển thị Theo dõi bạn trên hồ sơ của các tài khoản đang theo dõi bạn.</string>
     <string name="disable_double_tap_like">Tắt nhấn đúp để thích</string>
     <string name="disable_double_tap_like_summary">Áp dụng cho bài viết, thước phim, bình luận và tin nhắn.</string>
+    <string name="longer_search_history">Lịch sử tìm kiếm dài hơn</string>
+    <string name="longer_search_history_summary">Lưu tối đa 100 lượt tìm kiếm gần đây trên điện thoại này. Instagram lưu khoảng 15 lượt.</string>
     <string name="keep_chat_position">Giữ vị trí trong cuộc trò chuyện</string>
     <string name="keep_chat_position_summary">Trả lời tin nhắn cũ không còn nhảy đến tin nhắn mới nhất.</string>
+    <string name="emoji_folder">Thư mục biểu tượng cảm xúc tùy chỉnh</string>
+    <string name="emoji_folder_summary">party.png thay cho :party: trong đoạn chat. Người khác cũng cần có bản vá và hình ảnh.</string>
+    <string name="like_animation">Hiệu ứng thích</string>
+    <string name="like_animation_summary">Các thiết kế Instagram tạo cho những người thắng giải thưởng của mình.</string>
+    <string name="like_animation_default">Mặc định</string>
     <string name="hide_repost_buttons">Ẩn nút đăng lại</string>
+    <string name="hide_reposts">Ẩn lượt đăng lại của người khác</string>
+    <string name="hide_reposts_summary">Ẩn người đã đăng lại bài viết hoặc thước phim. Lượt thích và bình luận của bạn bè vẫn còn.</string>
     <string name="hide_engagement_counts">Ẩn số lượt tương tác</string>
     <string name="hide_engagement_counts_summary">Ẩn số lượt thích, bình luận, chia sẻ và đăng lại trong bảng feed.</string>
     <string name="hide_explore_grid">Ẩn lưới Khám phá</string>
     <string name="hide_explore_grid_summary">Chỉ giữ lại tìm kiếm trên tab Khám phá.</string>
     <string name="hide_instants">Ẩn Instants</string>
     <string name="hide_instants_summary">Ẩn ngăn xếp Instants trong hộp thư.</string>
+    <string name="hide_inbox_suggestions">Ẩn tài khoản nên theo dõi trong hộp thư</string>
+    <string name="hide_inbox_suggestions_summary">Xóa phần bên dưới đoạn chat của bạn.</string>
     <string name="hide_threads_badge">Ẩn huy hiệu Threads</string>
+    <string name="hide_threads_icon">Ẩn biểu tượng Threads</string>
+    <string name="hide_threads_icon_summary">Ẩn nút ở đầu trang cá nhân của bạn.</string>
     <string name="hide_profile_suggestions">Ẩn tài khoản đề xuất trên trang cá nhân</string>
     <string name="hide_profile_suggestions_summary">Ẩn Khám phá mọi người trên trang cá nhân của bạn, và Gợi ý cho bạn trên trang của người khác và trong danh sách người theo dõi.</string>
     <string name="hide_follow_button">Ẩn nút Theo dõi trên bài viết</string>
     <string name="hide_follow_button_summary">Ẩn nút Theo dõi ở đầu bài viết. Nút này vẫn còn trên trang cá nhân và Reels.</string>
     <string name="hide_activity_badge">Ẩn huy hiệu hoạt động</string>
     <string name="hide_activity_badge_summary">Ẩn huy hiệu đỏ của lượt thích, lượt theo dõi và bình luận. Huy hiệu tin nhắn vẫn còn.</string>
+    <string name="hide_save_popup">Ẩn cửa sổ bật lên sau khi lưu</string>
+    <string name="hide_save_popup_summary">Lưu mà không hỏi về bộ sưu tập. Nhấn giữ Lưu để chọn bộ sưu tập.</string>
     <string name="hide_new_group_button">Ẩn nút nhóm mới</string>
     <string name="hide_new_group_button_summary">Ẩn nút gửi đến nhóm mới trong bảng chia sẻ.</string>
     <string name="first_tab">Tab thứ nhất</string>
@@ -94,6 +158,11 @@
     <string name="third_tab">Tab thứ ba</string>
     <string name="fourth_tab">Tab thứ tư</string>
     <string name="fifth_tab">Tab thứ năm</string>
+    <string name="bar_style">Kiểu thanh điều hướng</string>
+    <string name="bar_style_instagram">Theo lựa chọn của Instagram</string>
+    <string name="bar_style_floating">Nổi</string>
+    <string name="bar_style_glass">Kính</string>
+    <string name="bar_style_fixed">Cố định</string>
     <string name="remove_space_below">Xóa khoảng trống dưới thanh điều hướng</string>
     <string name="remove_space_below_summary">Chuyển thanh này xuống mép dưới màn hình, bên dưới thanh cử chỉ. Chỉ hoạt động với điều hướng bằng cử chỉ.</string>
     <string name="navigation_tab_home">Trang chủ</string>
@@ -116,6 +185,8 @@
     <string name="hide_muse_units">Ẩn mục Muse</string>
     <string name="hide_muse_units_summary">Có thể để lại khoảng trống trên Trang chủ.</string>
     <string name="hide_suggested_reels">Ẩn Reels đề xuất</string>
+    <string name="hide_live_videos">Ẩn video trực tiếp</string>
+    <string name="hide_live_videos_summary">Trên Trang chủ và trong Reels. Video trực tiếp vẫn còn trong khay tin.</string>
     <string name="liked_posts_feed">Lướt các bài viết đã thích</string>
     <string name="liked_posts_feed_summary">Bài viết và thước phim trong Hoạt động của bạn › Lượt thích mở trong bảng feed gồm mọi thứ bạn đã thích.</string>
     <string name="home_post_limit">Dừng cuộn vô tận</string>
@@ -128,6 +199,14 @@
     <string name="subfolder_per_profile">Thư mục con cho mỗi trang cá nhân</string>
     <string name="subfolder_per_profile_summary">Lưu nội dung tải xuống của mỗi trang cá nhân vào thư mục riêng.</string>
     <string name="show_toast">Hiển thị thông báo tải xuống</string>
+    <string name="feed_button">Nút tải xuống trên bài viết</string>
+    <string name="feed_button_summary">Bên cạnh dấu trang. Nếu có nhiều ảnh, hãy chọn một hoặc tất cả.</string>
+    <string name="copy_media_link">Sao chép liên kết nội dung</string>
+    <string name="copy_media_link_summary">Trong trình đơn của bài viết và thước phim. Liên kết sẽ hết hạn sau một thời gian.</string>
+    <string name="media_link_copied">Đã sao chép liên kết nội dung</string>
+    <string name="media_link_missing">Không tìm thấy liên kết nội dung</string>
+    <string name="visual_messages">Tải xuống nội dung xem một lần</string>
+    <string name="visual_messages_summary">Bên cạnh ô trả lời, cho cả nội dung có thể phát lại.</string>
     <string name="section_social">Mạng xã hội</string>
     <string name="section_comments">Bình luận</string>
     <string name="section_appearance">Giao diện</string>
@@ -148,7 +227,7 @@
     <plurals name="download_carousel_all">
         <item quantity="other">Tất cả <xliff:g id="count">%1$d</xliff:g> mục</item>
     </plurals>
-    <string name="download_cancel">Hủy</string>
+    <string name="cancel">Hủy</string>
     <string name="download_started">Đang tải xuống</string>
     <string name="download_media_url_missing">Không tìm thấy nội dung để tải xuống</string>
     <string name="download_failed">Tải xuống không thành công</string>
@@ -160,6 +239,14 @@
     </plurals>
     <string name="download_carousel_urls_missing">Không tìm thấy nội dung của băng chuyền</string>
     <string name="download_notification_description">Đang tải xuống nội dung Instagram</string>
+    <string name="remember_followers">Ghi nhớ người theo dõi bạn</string>
+    <string name="remember_followers_summary">So sánh khi bạn cuộn danh sách đến cuối.</string>
+    <string name="former_followers">Không còn theo dõi bạn</string>
+    <string name="former_followers_summary">Họ đã bỏ theo dõi, chặn bạn hoặc rời Instagram.</string>
+    <string name="former_followers_none">Không có ai rời đi kể từ lần so sánh trước.</string>
+    <string name="former_followers_no_list">Bật “Ghi nhớ người theo dõi bạn”, rồi cuộn danh sách người theo dõi đến cuối.</string>
+    <string name="former_followers_clear">Xóa người theo dõi đã ghi nhớ</string>
+    <string name="former_followers_clear_warning">Thao tác này cũng xóa danh sách những người không còn theo dõi bạn.</string>
+    <string name="former_followers_clear_confirm">Xóa</string>
     <string name="follows_you_label">Theo dõi bạn</string>
-    <string name="follows_you_suffix">· Theo dõi bạn</string>
 </resources>

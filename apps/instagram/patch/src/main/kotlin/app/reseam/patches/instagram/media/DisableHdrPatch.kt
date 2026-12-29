@@ -3,6 +3,7 @@
 
 package app.reseam.patches.instagram.media
 
+import app.reseam.instagram.hdr.bindings.HdrVideo
 import app.reseam.instagram.settings.InstagramStrings
 import app.reseam.instagram.settings.MediaSettings
 import app.reseam.patch.Type
@@ -33,6 +34,7 @@ val disableHdr = patch(InstagramPatchStrings.disableHdr) {
             hdrSupported.after { capture("hdrSupported").assign(bool(false)) }
             // Instagram only changes the color mode to switch a window to HDR and back.
             colorModeChanges.forEach { it.skip() }
+            videoSurfaceCreated.after { HdrVideo.limitBrightness(result) }
         }
     }
 }
@@ -41,6 +43,11 @@ private val hdrSupported = method("screenCapabilities") { strings("isHdrSupporte
     .point { string("isHdrSupported") }
     .previous { resultOf(Type.Boolean) }
     .captureAs("hdrSupported")
+
+private val videoSurfaceCreated = method("videoSurfaceCreated") {
+    calls { owner("android.view.SurfaceView"); name("setDesiredHdrHeadroom") }
+    returns(Type.View)
+}
 
 private val windowColorModeChanges = methods("windowColorModeChanges") { calls { owner(WINDOW); name("setColorMode") } }
     .points("windowColorModeChanges") { invokeVirtual { owner(WINDOW); name("setColorMode") } }

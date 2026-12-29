@@ -25,3 +25,5 @@ fun videoUrl(media: Any): String? = videoVersions(media)?.firstOrNull()?.let(::v
 @Export external fun videoVersionUrl(version: Any): String?
 
 @Export external fun children(media: Any): List<*>?
+
+@Export external fun mediaId(media: Any?): String?

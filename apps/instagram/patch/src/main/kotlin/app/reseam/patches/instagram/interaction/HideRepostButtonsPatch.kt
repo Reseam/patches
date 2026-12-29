@@ -3,21 +3,25 @@
 
 package app.reseam.patches.instagram.interaction
 
+import app.reseam.instagram.settings.AppearanceSettings
 import app.reseam.instagram.settings.InstagramStrings
-import app.reseam.patch.MethodTarget
 import app.reseam.patch.Type
 import app.reseam.patch.after
+import app.reseam.patch.dex.Opcode
+import app.reseam.patch.dex.opcode
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
-import app.reseam.instagram.settings.AppearanceSettings
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
 import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.instagramSettings
+import app.reseam.patches.instagram.core.labelledBoolean
+import app.reseam.patches.instagram.core.reelsRepostIcon
+import app.reseam.patches.instagram.core.resourceId
 import app.reseam.patches.instagram.core.signatureCheck
 
 val hideRepostButtons = patch(InstagramPatchStrings.hideRepostButtons) {
@@ -27,18 +31,32 @@ val hideRepostButtons = patch(InstagramPatchStrings.hideRepostButtons) {
     settings(instagramSettings, section(InstagramSettingsPages.Appearance, InstagramStrings.sectionAppearance, AppearanceSettings.hideRepostButtons))
 
     execute {
+        val repostCount = resourceId("id", "repost_count")
+        val previewButton = resourceId("id", "row_feed_button_repost")
+        val repostIcon = resourceId("drawable", "instagram_reshare_outline_24")
+        val sheetButton = resourceId("id", "repost_button_container")
+        val reelsRepostCountFactory = method("reelsRepostCountFactory") {
+            inClass(klass(reelsRepostButtonFactory.owner))
+            literals(repostCount)
+        }
+        val previewShowsRepost = method("postPreview") { literals(previewButton) }
+            .point { literal(repostIcon) }
+            .previous { invokeVirtual { owner(Type.Object); name("equals") } }
+            .next { opcode(Opcode.MOVE_RESULT) }
+            .captureAs("showsRepost", Type.Boolean)
+        val sheetShowsRepost = method("repostersSheet") { literals(sheetButton) }
+            .point { literal(sheetButton) }
+            .previous { opcode(Opcode.IGET_BOOLEAN) }
+            .captureAs("showsRepost", Type.Boolean)
         gate(AppearanceSettings.hideRepostButtons) {
             feedUfiConfig.method("<init>").after {
                 thisObject.set(feedRepostEnabled, bool(false))
             }
             reelsRepostButtonFactory.alwaysReturnNull()
-        }
-        val repostCount = resources.id("id", "repost_count")?.toLong() ?: error("id/repost_count missing")
-        gate(AppearanceSettings.hideRepostButtons) {
-            method("reelsRepostCountFactory") {
-                inClass(klass(reelsRepostButtonFactory.owner))
-                literals(repostCount)
-            }.alwaysReturnNull()
+            reelsRepostCountFactory.alwaysReturnNull()
+            listOf(previewShowsRepost, sheetShowsRepost).forEach { shown ->
+                shown.after { capture("showsRepost").assign(bool(false)) }
+            }
         }
     }
 }
@@ -46,8 +64,6 @@ val hideRepostButtons = patch(InstagramPatchStrings.hideRepostButtons) {
 internal val feedUfiConfig = klass("feedUfiConfig") { strings(", isRepostButtonEnabled=") }
 
 private val feedRepostEnabled = labelledBoolean(feedUfiConfig.method("toString"), ", isRepostButtonEnabled=")
-
-private val reelsRepostIcon = method("reelsRepostIcon") { strings("clips_ufi_repost_button_component") }
 
 private val reelsRepostButton = method("reelsRepostButton") { calls(klass(reelsRepostIcon.owner).method("<init>")) }
 
@@ -57,8 +73,3 @@ private val reelsRepostButtonFactory = method("reelsRepostButtonFactory") {
     calls(klass(reelsRepostButton.owner).method("<init>"))
     returns(reelsRepostButton.owner)
 }
-
-internal fun labelledBoolean(toString: MethodTarget, label: String) =
-    toString.point { string(label); then(within = 6) { invokeVirtual { name("append"); params(Type.Boolean) } } }
-        .writer(1)
-        .field(label.trim(',', ' ', '='))

@@ -17,6 +17,7 @@ import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
 import app.reseam.patches.instagram.core.mediaField
 import app.reseam.patches.instagram.core.mediaModel
+import app.reseam.patches.instagram.core.resourceId
 import app.reseam.patches.instagram.core.signatureCheck
 
 private const val ACTIVITY = "android.app.Activity"
@@ -28,7 +29,7 @@ val downloadVoiceMessages = patch(InstagramPatchStrings.downloadVoiceMessages) {
     dependsOn(signatureCheck, downloadMedia)
 
     execute {
-        val icon = resources.id("drawable", "instagram_download_outline_24")?.toLong() ?: error("drawable/instagram_download_outline_24 missing")
+        val icon = resourceId("drawable", "instagram_download_outline_24")
         val saveItem = method("saveMediaAction") { name("<init>"); paramCount(0); literals(icon) }
         val contentType = method("messageContentType") {
             inClass(klass(showMessageActions.parameterTypes[1]))

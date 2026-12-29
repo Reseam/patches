@@ -3,11 +3,9 @@
 
 package app.reseam.patches.instagram.media.download
 
-import app.reseam.instagram.comments.bindings.DownloadCommentClick
 import app.reseam.instagram.download.bindings.CommentDownloads
 import app.reseam.instagram.download.bindings.CommentMedia
 import app.reseam.instagram.refs.bindings.User
-import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.appEntry
 import app.reseam.patch.dex.Opcode
@@ -34,14 +32,10 @@ val downloadCommentMedia = patch(InstagramPatchStrings.downloadCommentMedia) {
         val save = menuAction("instagram_download_outline_24")
 
         appEntry { CommentDownloads.init(application) }
-        DownloadCommentClick.invoke.implement {
-            CommentDownloads.download(thisObject.fieldOfType(Type.Object))
-            returnNull()
-        }
         commentMenu.after {
             val comment = capture("comment")
             whenTrue(CommentDownloads.hasMedia(comment)) {
-                addCommentMenuItem(save, newInstance(DownloadCommentClick.descriptor, "(${Type.Object})V", comment))
+                addCommentMenuItem(save, CommentDownloads.downloadClick(comment))
             }
         }
         CommentMedia.photo.implement {

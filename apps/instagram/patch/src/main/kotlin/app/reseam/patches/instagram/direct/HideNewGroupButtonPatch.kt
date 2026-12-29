@@ -16,6 +16,7 @@ import app.reseam.patches.instagram.core.INSTAGRAM
 import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.USER_SESSION
 import app.reseam.patches.instagram.core.instagramSettings
+import app.reseam.patches.instagram.core.resourceId
 import app.reseam.patches.instagram.core.signatureCheck
 
 val hideNewGroupButton = patch(InstagramPatchStrings.hideNewGroupButton) {
@@ -25,7 +26,7 @@ val hideNewGroupButton = patch(InstagramPatchStrings.hideNewGroupButton) {
     settings(instagramSettings, section(InstagramSettingsPages.Appearance, InstagramStrings.sectionAppearance, AppearanceSettings.hideNewGroupButton))
 
     execute {
-        val buttonId = resources.id("id", "direct_send_to_group_button_vertical")?.toLong() ?: error("id/direct_send_to_group_button_vertical missing")
+        val buttonId = resourceId("id", "direct_send_to_group_button_vertical")
         val shareComposer = method("shareComposerCreated") { literals(buttonId) }
         gate(AppearanceSettings.hideNewGroupButton) {
             // Labels the button and shows it once several people are picked; until then it stays hidden.
