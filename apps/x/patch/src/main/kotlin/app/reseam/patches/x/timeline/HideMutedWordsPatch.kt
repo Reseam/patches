@@ -8,6 +8,7 @@ import app.reseam.patch.appEntry
 import app.reseam.patch.before
 import app.reseam.patch.method
 import app.reseam.patch.patch
+import app.reseam.patch.settings.enabledWhile
 import app.reseam.patch.settings.section
 import app.reseam.patches.x.XPatchStrings
 import app.reseam.patches.x.core.X
@@ -23,15 +24,17 @@ val hideMutedWords = patch(XPatchStrings.hideMutedWords) {
     description(XPatchStrings.hideMutedWordsDescription)
     compatibleWith(X)
     dependsOn(xApi, featureSwitchOverrides)
-    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, TimelineSettings.hideMutedWords))
+    settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, TimelineSettings.hideMutedWords, TimelineSettings.readPhotoText))
 
     execute {
-        appEntry { PostFilters.hideMutedWords() }
+        enabledWhile(TimelineSettings.readPhotoText, TimelineSettings.hideMutedWords)
+        appEntry { PostFilters.hideMutedWords(application) }
         keepLoadingPages(TimelineSettings.hideMutedWords)
         // It has no parameters when its coroutine goes on.
         loadNestedQuote.before {
             whenNotNull(param(2)) { PostFilters.expectNestedQuote(param(2).fieldOfType(Type.Long)) }
         }
+        implementPhotoText()
     }
 }
 

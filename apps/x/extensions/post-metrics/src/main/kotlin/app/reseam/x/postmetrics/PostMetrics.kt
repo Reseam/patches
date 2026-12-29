@@ -7,20 +7,7 @@ package app.reseam.x.postmetrics
 
 import app.reseam.runtime.Export
 import app.reseam.x.settings.TimelineSettings
-import java.text.NumberFormat
 import java.util.WeakHashMap
-
-// X's names for the action buttons.
-private val hideToggles =
-    mapOf(
-        "Reply" to TimelineSettings.hideReplyCounts,
-        "Retweet" to TimelineSettings.hideRepostCounts,
-        "UndoRetweet" to TimelineSettings.hideRepostCounts,
-        "Favorite" to TimelineSettings.hideLikeCounts,
-        "Unfavorite" to TimelineSettings.hideLikeCounts,
-        "AddToBookmarks" to TimelineSettings.hideBookmarkCounts,
-        "RemoveFromBookmarks" to TimelineSettings.hideBookmarkCounts,
-    )
 
 private val openedActionBars = WeakHashMap<Any, Unit>()
 
@@ -35,10 +22,8 @@ fun markOpened(actionBar: Any) {
 /** The count an action button shows: null for a hidden one, which X draws like a count of zero. */
 @Export
 fun visibleCount(action: Any, count: String?, actionBar: Any?): String? {
-    val hidden = hideToggles[(action as Enum<*>).name]?.value == true
+    val hidden = metricOf(action as Enum<*>)?.hidden?.value == true
     return count.takeUnless { hidden && !(TimelineSettings.showOpenedPostCounts.value && actionBar in openedActionBars) }
 }
 
 @Export fun hidesOpenedPostViews(): Boolean = TimelineSettings.hideViewCounts.value && !TimelineSettings.showOpenedPostCounts.value
-
-@Export fun exactCount(count: Long): String = NumberFormat.getIntegerInstance().format(count)
