@@ -32,8 +32,58 @@
     <string name="choose_theme_summary">Sceglie il tema usato da entrambi i client di Discord.</string>
     <string name="import_theme">Importa tema</string>
     <string name="import_theme_summary">Aggiunge un tema da un file .reseam-theme.json e lo applica.</string>
+    <string name="themes">Temi</string>
+    <string name="themes_summary">Scegli, crea, modifica, condividi e importa temi.</string>
+    <string name="search_themes">Cerca temi</string>
+    <string name="themes_unreadable">Non è stato possibile leggere i temi salvati, quindi sono rimasti com’erano.</string>
+    <string name="discord_theme">Tema di Discord</string>
+    <string name="discord_theme_summary">Il tema scelto in Aspetto</string>
+    <string name="theme_in_use">In uso</string>
+    <string name="built_in_theme">Integrato</string>
+    <string name="new_theme">Nuovo tema</string>
+    <string name="theme_import_failed">Questo file non è un tema Reseam.</string>
+    <string name="theme_options">Opzioni per <xliff:g id="theme">%1$s</xliff:g></string>
+    <string name="edit_theme">Modifica tema</string>
+    <string name="duplicate_theme">Duplica</string>
+    <string name="theme_copy"><xliff:g id="theme">%1$s</xliff:g> (copia)</string>
+    <string name="share_theme">Condividi tema</string>
+    <string name="delete_theme">Elimina tema</string>
+    <string name="delete_theme_question">Eliminare <xliff:g id="theme">%1$s</xliff:g>?</string>
+    <string name="theme_name">Nome</string>
+    <string name="base_theme">Tema di base</string>
+    <string name="base_theme_note">Phoenix segue sempre il tema scelto in Aspetto. La base determina l’anteprima mostrata qui e il tema da cui parte React Native.</string>
+    <string name="base_dark">Scuro</string>
+    <string name="base_midnight">Mezzanotte</string>
+    <string name="base_light">Chiaro</string>
+    <string name="theme_react_native_only">Questo tema ha anche colori o uno sfondo che solo React Native mostra. Restano nel tema.</string>
+    <string name="search_colors">Cerca colori</string>
+    <string name="palettes">Tavolozze</string>
+    <string name="palette_note">Una tavolozza sostituisce una famiglia di colori di Discord, tono per tono.</string>
+    <string name="palette_neutral">Neutro</string>
+    <string name="palette_brand">Colore del marchio</string>
+    <string name="palette_red">Rosso</string>
+    <string name="palette_green">Verde</string>
+    <string name="palette_yellow">Giallo</string>
+    <string name="palette_blue">Blu</string>
+    <string name="discord_colors">Colori di Discord</string>
+    <string name="use_discord_colors">Usa i colori di Discord</string>
+    <string name="use_palette_color">Usa il colore della tavolozza</string>
+    <string name="palette_colors">Colori: <xliff:g id="palette">%1$s</xliff:g></string>
+    <string name="edited_color"><xliff:g id="color">%1$s</xliff:g> · Modificato</string>
+    <string name="color_code">Codice colore</string>
+    <string name="color_hue">Tonalità</string>
+    <string name="color_saturation">Saturazione</string>
+    <string name="color_brightness">Luminosità</string>
+    <string name="save_theme">Salva</string>
+    <string name="theme_cancel">Annulla</string>
+    <string name="theme_close">Chiudi</string>
+    <string name="preview_message">Un messaggio con questo tema</string>
+    <string name="preview_muted">Testo meno importante</string>
+    <string name="preview_link">Un link</string>
+    <string name="preview_button">Pulsante</string>
     <string name="default_to_phoenix">Phoenix come predefinito</string>
     <string name="default_to_phoenix_summary">Avvia il client nativo Phoenix di Discord invece di quello React Native.</string>
+    <string name="phoenix_kept_crashing">Phoenix continuava ad arrestarsi, quindi «Phoenix come predefinito» ora è disattivato.</string>
     <string name="delete_without_confirmation">Elimina senza conferma</string>
     <string name="developer_menu">Menu sviluppatore</string>
     <string name="developer_menu_summary">Mostra gli strumenti per sviluppatori di Discord nelle impostazioni.</string>
@@ -44,7 +94,7 @@
     <string name="disable_message_swipes">Disattiva gli scorrimenti sui messaggi</string>
     <string name="disable_message_swipes_summary">Impedisce che scorrere su un messaggio avvii una risposta o una modifica.</string>
     <string name="draft_preview">Anteprima della bozza</string>
-    <string name="draft_preview_summary">Tieni premuto il pulsante di invio per vedere il messaggio prima di inviarlo.</string>
+    <string name="draft_preview_summary">Tieni premuto il pulsante di invio per 2 secondi per vedere il messaggio prima di inviarlo.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">Invia le emoji personalizzate bloccate come link a immagini.</string>
     <string name="allow_region_blocked_video">Consenti fotocamera e condivisione schermo nelle regioni bloccate</string>

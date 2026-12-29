@@ -32,8 +32,58 @@
     <string name="choose_theme_summary">選擇兩個 Discord 用戶端共用的佈景主題。</string>
     <string name="import_theme">匯入佈景主題</string>
     <string name="import_theme_summary">從 .reseam-theme.json 檔案新增佈景主題並套用。</string>
+    <string name="themes">主題</string>
+    <string name="themes_summary">選擇、建立、編輯、分享和匯入主題。</string>
+    <string name="search_themes">搜尋主題</string>
+    <string name="themes_unreadable">無法讀取已儲存的主題，因此已保持原樣。</string>
+    <string name="discord_theme">Discord 的主題</string>
+    <string name="discord_theme_summary">在「外觀」中選擇的主題</string>
+    <string name="theme_in_use">使用中</string>
+    <string name="built_in_theme">內建</string>
+    <string name="new_theme">新增主題</string>
+    <string name="theme_import_failed">此檔案不是 Reseam 主題。</string>
+    <string name="theme_options"><xliff:g id="theme">%1$s</xliff:g> 的選項</string>
+    <string name="edit_theme">編輯主題</string>
+    <string name="duplicate_theme">建立複本</string>
+    <string name="theme_copy"><xliff:g id="theme">%1$s</xliff:g> 複本</string>
+    <string name="share_theme">分享主題</string>
+    <string name="delete_theme">刪除主題</string>
+    <string name="delete_theme_question">要刪除 <xliff:g id="theme">%1$s</xliff:g> 嗎？</string>
+    <string name="theme_name">名稱</string>
+    <string name="base_theme">基礎主題</string>
+    <string name="base_theme_note">Phoenix 一律使用在「外觀」中選擇的主題。基礎主題決定此處的預覽，以及 React Native 所依據的主題。</string>
+    <string name="base_dark">深色</string>
+    <string name="base_midnight">午夜</string>
+    <string name="base_light">淺色</string>
+    <string name="theme_react_native_only">此主題還包含只有 React Native 會顯示的顏色或背景。它們會保留在主題中。</string>
+    <string name="search_colors">搜尋顏色</string>
+    <string name="palettes">調色盤</string>
+    <string name="palette_note">調色盤會逐一色調取代 Discord 的一個色系。</string>
+    <string name="palette_neutral">中性</string>
+    <string name="palette_brand">品牌色</string>
+    <string name="palette_red">紅色</string>
+    <string name="palette_green">綠色</string>
+    <string name="palette_yellow">黃色</string>
+    <string name="palette_blue">藍色</string>
+    <string name="discord_colors">Discord 的顏色</string>
+    <string name="use_discord_colors">使用 Discord 的顏色</string>
+    <string name="use_palette_color">使用調色盤的顏色</string>
+    <string name="palette_colors">顏色：<xliff:g id="palette">%1$s</xliff:g></string>
+    <string name="edited_color"><xliff:g id="color">%1$s</xliff:g> · 已編輯</string>
+    <string name="color_code">顏色代碼</string>
+    <string name="color_hue">色相</string>
+    <string name="color_saturation">飽和度</string>
+    <string name="color_brightness">亮度</string>
+    <string name="save_theme">儲存</string>
+    <string name="theme_cancel">取消</string>
+    <string name="theme_close">關閉</string>
+    <string name="preview_message">使用此主題的訊息</string>
+    <string name="preview_muted">次要文字</string>
+    <string name="preview_link">連結</string>
+    <string name="preview_button">按鈕</string>
     <string name="default_to_phoenix">預設使用 Phoenix</string>
     <string name="default_to_phoenix_summary">啟動 Discord 的原生 Phoenix 用戶端，而非 React Native 用戶端。</string>
+    <string name="phoenix_kept_crashing">Phoenix 不斷當機，因此「預設使用 Phoenix」現已關閉。</string>
     <string name="delete_without_confirmation">刪除時不需確認</string>
     <string name="developer_menu">開發人員選單</string>
     <string name="developer_menu_summary">在設定中顯示 Discord 的開發人員工具。</string>
@@ -44,7 +94,7 @@
     <string name="disable_message_swipes">停用訊息滑動</string>
     <string name="disable_message_swipes_summary">在訊息上滑動時不再開始回覆或編輯。</string>
     <string name="draft_preview">草稿預覽</string>
-    <string name="draft_preview_summary">長按傳送按鈕，即可在傳送前預覽訊息。</string>
+    <string name="draft_preview_summary">長按傳送按鈕 2 秒，即可在傳送前預覽訊息。</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">將鎖定的自訂表情符號以圖片連結傳送。</string>
     <string name="allow_region_blocked_video">在受限地區允許攝影機和螢幕分享</string>

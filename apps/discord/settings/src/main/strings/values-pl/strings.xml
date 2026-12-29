@@ -32,8 +32,58 @@
     <string name="choose_theme_summary">Wybiera motyw używany przez obu klientów Discorda.</string>
     <string name="import_theme">Importuj motyw</string>
     <string name="import_theme_summary">Dodaje motyw z pliku .reseam-theme.json i go stosuje.</string>
+    <string name="themes">Motywy</string>
+    <string name="themes_summary">Wybieraj, twórz, edytuj, udostępniaj i importuj motywy.</string>
+    <string name="search_themes">Szukaj motywów</string>
+    <string name="themes_unreadable">Nie udało się odczytać zapisanych motywów, więc pozostawiono je bez zmian.</string>
+    <string name="discord_theme">Motyw Discorda</string>
+    <string name="discord_theme_summary">Motyw wybrany w sekcji Wygląd</string>
+    <string name="theme_in_use">W użyciu</string>
+    <string name="built_in_theme">Wbudowany</string>
+    <string name="new_theme">Nowy motyw</string>
+    <string name="theme_import_failed">Ten plik nie jest motywem Reseam.</string>
+    <string name="theme_options">Opcje: <xliff:g id="theme">%1$s</xliff:g></string>
+    <string name="edit_theme">Edytuj motyw</string>
+    <string name="duplicate_theme">Duplikuj</string>
+    <string name="theme_copy"><xliff:g id="theme">%1$s</xliff:g> (kopia)</string>
+    <string name="share_theme">Udostępnij motyw</string>
+    <string name="delete_theme">Usuń motyw</string>
+    <string name="delete_theme_question">Usunąć <xliff:g id="theme">%1$s</xliff:g>?</string>
+    <string name="theme_name">Nazwa</string>
+    <string name="base_theme">Motyw bazowy</string>
+    <string name="base_theme_note">Phoenix zawsze używa motywu wybranego w sekcji Wygląd. Motyw bazowy określa podgląd tutaj oraz motyw, od którego zaczyna React Native.</string>
+    <string name="base_dark">Ciemny</string>
+    <string name="base_midnight">Północ</string>
+    <string name="base_light">Jasny</string>
+    <string name="theme_react_native_only">Ten motyw ma też kolory lub tło, które pokazuje tylko React Native. Pozostają one w motywie.</string>
+    <string name="search_colors">Szukaj kolorów</string>
+    <string name="palettes">Palety</string>
+    <string name="palette_note">Paleta zastępuje jedną rodzinę kolorów Discorda, ton po tonie.</string>
+    <string name="palette_neutral">Neutralny</string>
+    <string name="palette_brand">Kolor marki</string>
+    <string name="palette_red">Czerwony</string>
+    <string name="palette_green">Zielony</string>
+    <string name="palette_yellow">Żółty</string>
+    <string name="palette_blue">Niebieska</string>
+    <string name="discord_colors">Kolory Discorda</string>
+    <string name="use_discord_colors">Użyj kolorów Discorda</string>
+    <string name="use_palette_color">Użyj koloru z palety</string>
+    <string name="palette_colors">Kolory: <xliff:g id="palette">%1$s</xliff:g></string>
+    <string name="edited_color"><xliff:g id="color">%1$s</xliff:g> · Zmieniony</string>
+    <string name="color_code">Kod koloru</string>
+    <string name="color_hue">Odcień</string>
+    <string name="color_saturation">Nasycenie</string>
+    <string name="color_brightness">Jasność</string>
+    <string name="save_theme">Zapisz</string>
+    <string name="theme_cancel">Anuluj</string>
+    <string name="theme_close">Zamknij</string>
+    <string name="preview_message">Wiadomość w tym motywie</string>
+    <string name="preview_muted">Mniej ważny tekst</string>
+    <string name="preview_link">Link</string>
+    <string name="preview_button">Przycisk</string>
     <string name="default_to_phoenix">Domyślnie Phoenix</string>
     <string name="default_to_phoenix_summary">Uruchamia natywnego klienta Phoenix w Discordzie zamiast klienta React Native.</string>
+    <string name="phoenix_kept_crashing">Phoenix ciągle ulegał awarii, więc opcja „Domyślnie Phoenix” jest teraz wyłączona.</string>
     <string name="delete_without_confirmation">Usuwanie bez potwierdzenia</string>
     <string name="developer_menu">Menu dewelopera</string>
     <string name="developer_menu_summary">Pokazuje narzędzia deweloperskie Discorda w ustawieniach.</string>
@@ -44,7 +94,7 @@
     <string name="disable_message_swipes">Wyłącz przesuwanie wiadomości</string>
     <string name="disable_message_swipes_summary">Przesunięcie wiadomości nie rozpoczyna już odpowiedzi ani edycji.</string>
     <string name="draft_preview">Podgląd wersji roboczej</string>
-    <string name="draft_preview_summary">Przytrzymaj przycisk wysyłania, aby zobaczyć podgląd wiadomości przed wysłaniem.</string>
+    <string name="draft_preview_summary">Przytrzymaj przycisk wysyłania przez 2 sekundy, aby zobaczyć podgląd wiadomości przed wysłaniem.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">Wysyła zablokowane własne emoji jako linki do obrazów.</string>
     <string name="allow_region_blocked_video">Zezwalaj na kamerę i udostępnianie ekranu w zablokowanych regionach</string>

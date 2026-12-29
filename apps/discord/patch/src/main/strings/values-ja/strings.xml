@@ -19,7 +19,7 @@
     <string name="disable_message_swipes">メッセージのスワイプを無効にする</string>
     <string name="disable_message_swipes_description">メッセージをスワイプしても返信や編集が始まらないようにします。</string>
     <string name="draft_preview">下書きのプレビュー</string>
-    <string name="draft_preview_description">送信ボタンを長押しすると、送信前にメッセージを確認できます。</string>
+    <string name="draft_preview_description">送信ボタンを 2 秒間長押しすると、送信前にメッセージをプレビューできます。</string>
     <string name="allow_region_blocked_video">ブロックされた地域でカメラと画面共有を許可</string>
     <string name="allow_region_blocked_video_description">ブラジルなど、Discord が地域によってブロックしている場所でカメラと画面共有を再び有効にします。利用は Discord の規約や現地の法律に反する場合があります。</string>
     <string name="favorite_any_media">どのメディアでもお気に入りに追加</string>
@@ -126,6 +126,8 @@
     <string name="grant_phoenix_access_description">アクセス実験では対象外となるアカウントでも Phoenix を開けるようにします。</string>
     <string name="log_phoenix_bridge">Phoenix ブリッジをログに記録</string>
     <string name="log_phoenix_bridge_description">Phoenix パッチの開発用に、Phoenix のビュー更新とホスト呼び出しを logcat に書き込みます。</string>
+    <string name="local_favorites">ローカルのお気に入り</string>
+    <string name="local_favorites_description">Nitro なしでお気に入りのチャンネルを 200 件まで追加できます。新しく追加したものはこのスマートフォンに残り、Discord には送信されません。</string>
     <string name="local_themes">ローカルテーマ</string>
     <string name="local_themes_description">このスマートフォンで Nitro のテーマをロック解除します。</string>
     <string name="premium_app_icons">プレミアムアプリアイコン</string>

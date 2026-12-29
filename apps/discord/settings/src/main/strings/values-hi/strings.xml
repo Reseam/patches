@@ -32,8 +32,58 @@
     <string name="choose_theme_summary">वह थीम चुनता है जिसे Discord के दोनों क्लाइंट इस्तेमाल करते हैं।</string>
     <string name="import_theme">थीम इंपोर्ट करें</string>
     <string name="import_theme_summary">.reseam-theme.json फ़ाइल से थीम जोड़ता है और लागू करता है।</string>
+    <string name="themes">थीम</string>
+    <string name="themes_summary">थीम चुनें, बनाएं, बदलें, शेयर करें और इंपोर्ट करें।</string>
+    <string name="search_themes">थीम खोजें</string>
+    <string name="themes_unreadable">आपकी सेव की गई थीम पढ़ी नहीं जा सकीं, इसलिए उन्हें वैसे ही छोड़ दिया गया।</string>
+    <string name="discord_theme">Discord की थीम</string>
+    <string name="discord_theme_summary">दिखावट में चुनी गई थीम</string>
+    <string name="theme_in_use">इस्तेमाल में</string>
+    <string name="built_in_theme">पहले से मौजूद</string>
+    <string name="new_theme">नई थीम</string>
+    <string name="theme_import_failed">यह फ़ाइल Reseam थीम नहीं है।</string>
+    <string name="theme_options"><xliff:g id="theme">%1$s</xliff:g> के विकल्प</string>
+    <string name="edit_theme">थीम बदलें</string>
+    <string name="duplicate_theme">डुप्लीकेट बनाएं</string>
+    <string name="theme_copy"><xliff:g id="theme">%1$s</xliff:g> की कॉपी</string>
+    <string name="share_theme">थीम शेयर करें</string>
+    <string name="delete_theme">थीम मिटाएं</string>
+    <string name="delete_theme_question"><xliff:g id="theme">%1$s</xliff:g> को मिटाएं?</string>
+    <string name="theme_name">नाम</string>
+    <string name="base_theme">बेस थीम</string>
+    <string name="base_theme_note">Phoenix हमेशा दिखावट में चुनी गई थीम का इस्तेमाल करता है। बेस थीम से यहां की झलक और वह थीम तय होती है जिससे React Native शुरू होता है।</string>
+    <string name="base_dark">डार्क</string>
+    <string name="base_midnight">मिडनाइट</string>
+    <string name="base_light">लाइट</string>
+    <string name="theme_react_native_only">इस थीम में ऐसे रंग या बैकग्राउंड भी हैं जिन्हें सिर्फ़ React Native दिखाता है। वे थीम में बने रहते हैं।</string>
+    <string name="search_colors">रंग खोजें</string>
+    <string name="palettes">पैलेट</string>
+    <string name="palette_note">पैलेट Discord के रंगों के एक समूह को, हर शेड के हिसाब से, बदल देता है।</string>
+    <string name="palette_neutral">न्यूट्रल</string>
+    <string name="palette_brand">ब्रैंड</string>
+    <string name="palette_red">लाल</string>
+    <string name="palette_green">हरा</string>
+    <string name="palette_yellow">पीला</string>
+    <string name="palette_blue">नीला</string>
+    <string name="discord_colors">Discord के रंग</string>
+    <string name="use_discord_colors">Discord के रंग इस्तेमाल करें</string>
+    <string name="use_palette_color">पैलेट का रंग इस्तेमाल करें</string>
+    <string name="palette_colors">रंग: <xliff:g id="palette">%1$s</xliff:g></string>
+    <string name="edited_color"><xliff:g id="color">%1$s</xliff:g> · बदला गया</string>
+    <string name="color_code">रंग कोड</string>
+    <string name="color_hue">ह्यू</string>
+    <string name="color_saturation">सैचुरेशन</string>
+    <string name="color_brightness">ब्राइटनेस</string>
+    <string name="save_theme">सेव करें</string>
+    <string name="theme_cancel">रद्द करें</string>
+    <string name="theme_close">बंद करें</string>
+    <string name="preview_message">इस थीम में एक मैसेज</string>
+    <string name="preview_muted">कम ज़रूरी टेक्स्ट</string>
+    <string name="preview_link">एक लिंक</string>
+    <string name="preview_button">बटन</string>
     <string name="default_to_phoenix">डिफ़ॉल्ट रूप से Phoenix</string>
     <string name="default_to_phoenix_summary">Discord के React Native क्लाइंट के बजाय उसका नेटिव Phoenix क्लाइंट शुरू करता है।</string>
+    <string name="phoenix_kept_crashing">Phoenix बार-बार क्रैश हो रहा था, इसलिए \"डिफ़ॉल्ट रूप से Phoenix\" अब बंद है।</string>
     <string name="delete_without_confirmation">बिना पुष्टि के हटाएँ</string>
     <string name="developer_menu">डेवलपर मेन्यू</string>
     <string name="developer_menu_summary">सेटिंग में Discord के डेवलपर टूल दिखाता है।</string>
@@ -44,7 +94,7 @@
     <string name="disable_message_swipes">मैसेज पर स्वाइप बंद करें</string>
     <string name="disable_message_swipes_summary">मैसेज पर स्वाइप करने से जवाब या बदलाव शुरू नहीं होता।</string>
     <string name="draft_preview">ड्राफ़्ट की झलक</string>
-    <string name="draft_preview_summary">भेजने से पहले अपना मैसेज देखने के लिए भेजें बटन को देर तक दबाएँ।</string>
+    <string name="draft_preview_summary">भेजने से पहले अपने मैसेज की झलक देखने के लिए भेजें बटन को 2 सेकंड तक दबाए रखें।</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">लॉक किए गए कस्टम इमोजी को तस्वीर के लिंक के रूप में भेजता है।</string>
     <string name="allow_region_blocked_video">ब्लॉक किए गए क्षेत्रों में कैमरा और स्क्रीन शेयर की अनुमति दें</string>

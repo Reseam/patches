@@ -32,8 +32,58 @@
     <string name="choose_theme_summary">Вибирає тему, яку використовують обидва клієнти Discord.</string>
     <string name="import_theme">Імпортувати тему</string>
     <string name="import_theme_summary">Додає тему з файлу .reseam-theme.json і застосовує її.</string>
+    <string name="themes">Теми</string>
+    <string name="themes_summary">Вибирайте, створюйте, редагуйте, поширюйте й імпортуйте теми.</string>
+    <string name="search_themes">Пошук тем</string>
+    <string name="themes_unreadable">Не вдалося прочитати збережені теми, тому їх залишено без змін.</string>
+    <string name="discord_theme">Тема Discord</string>
+    <string name="discord_theme_summary">Тема, вибрана в розділі «Вигляд»</string>
+    <string name="theme_in_use">Використовується</string>
+    <string name="built_in_theme">Вбудована</string>
+    <string name="new_theme">Нова тема</string>
+    <string name="theme_import_failed">Цей файл не є темою Reseam.</string>
+    <string name="theme_options">Параметри теми «<xliff:g id="theme">%1$s</xliff:g>»</string>
+    <string name="edit_theme">Редагувати тему</string>
+    <string name="duplicate_theme">Дублювати</string>
+    <string name="theme_copy"><xliff:g id="theme">%1$s</xliff:g> (копія)</string>
+    <string name="share_theme">Поділитися темою</string>
+    <string name="delete_theme">Видалити тему</string>
+    <string name="delete_theme_question">Видалити тему «<xliff:g id="theme">%1$s</xliff:g>»?</string>
+    <string name="theme_name">Назва</string>
+    <string name="base_theme">Базова тема</string>
+    <string name="base_theme_note">Phoenix завжди використовує тему, вибрану в розділі «Вигляд». Базова тема визначає попередній перегляд тут і тему, від якої відштовхується React Native.</string>
+    <string name="base_dark">Темна</string>
+    <string name="base_midnight">Північ</string>
+    <string name="base_light">Світла</string>
+    <string name="theme_react_native_only">У цій темі також є кольори або тло, які показує лише React Native. Вони залишаються в темі.</string>
+    <string name="search_colors">Пошук кольорів</string>
+    <string name="palettes">Палітри</string>
+    <string name="palette_note">Палітра замінює одну родину кольорів Discord, тон за тоном.</string>
+    <string name="palette_neutral">Нейтральний</string>
+    <string name="palette_brand">Фірмовий</string>
+    <string name="palette_red">Червоний</string>
+    <string name="palette_green">Зелений</string>
+    <string name="palette_yellow">Жовтий</string>
+    <string name="palette_blue">Синій</string>
+    <string name="discord_colors">Кольори Discord</string>
+    <string name="use_discord_colors">Використовувати кольори Discord</string>
+    <string name="use_palette_color">Використовувати колір палітри</string>
+    <string name="palette_colors">Кольори: <xliff:g id="palette">%1$s</xliff:g></string>
+    <string name="edited_color"><xliff:g id="color">%1$s</xliff:g> · Змінено</string>
+    <string name="color_code">Код кольору</string>
+    <string name="color_hue">Відтінок</string>
+    <string name="color_saturation">Насиченість</string>
+    <string name="color_brightness">Яскравість</string>
+    <string name="save_theme">Зберегти</string>
+    <string name="theme_cancel">Скасувати</string>
+    <string name="theme_close">Закрити</string>
+    <string name="preview_message">Повідомлення в цій темі</string>
+    <string name="preview_muted">Менш важливий текст</string>
+    <string name="preview_link">Посилання</string>
+    <string name="preview_button">Кнопка</string>
     <string name="default_to_phoenix">Phoenix за замовчуванням</string>
     <string name="default_to_phoenix_summary">Запускає нативний клієнт Phoenix у Discord замість клієнта React Native.</string>
+    <string name="phoenix_kept_crashing">Phoenix постійно аварійно завершував роботу, тому параметр «Phoenix за замовчуванням» тепер вимкнено.</string>
     <string name="delete_without_confirmation">Видалення без підтвердження</string>
     <string name="developer_menu">Меню розробника</string>
     <string name="developer_menu_summary">Показує інструменти розробника Discord у налаштуваннях.</string>
@@ -44,7 +94,7 @@
     <string name="disable_message_swipes">Вимкнути свайпи повідомлень</string>
     <string name="disable_message_swipes_summary">Свайп по повідомленню більше не починає відповідь чи редагування.</string>
     <string name="draft_preview">Попередній перегляд чернетки</string>
-    <string name="draft_preview_summary">Утримуйте кнопку надсилання, щоб переглянути повідомлення перед надсиланням.</string>
+    <string name="draft_preview_summary">Утримуйте кнопку надсилання 2 секунди, щоб переглянути повідомлення перед надсиланням.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">Надсилає заблоковані власні емодзі як посилання на зображення.</string>
     <string name="allow_region_blocked_video">Дозволити камеру й демонстрацію екрана в заблокованих регіонах</string>

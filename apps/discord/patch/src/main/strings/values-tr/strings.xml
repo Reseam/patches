@@ -19,7 +19,7 @@
     <string name="disable_message_swipes">Mesaj kaydırmayı kapat</string>
     <string name="disable_message_swipes_description">Mesajları kaydırınca yanıt veya düzenleme başlamaz.</string>
     <string name="draft_preview">Taslak önizlemesi</string>
-    <string name="draft_preview_description">Mesajınızı göndermeden önce önizlemek için gönder düğmesine uzun basın.</string>
+    <string name="draft_preview_description">Mesajınızı göndermeden önce önizlemek için gönder düğmesini 2 saniye basılı tutun.</string>
     <string name="allow_region_blocked_video">Engellenen bölgelerde kamera ve ekran paylaşımına izin ver</string>
     <string name="allow_region_blocked_video_description">Discord\'un bölgeye göre engellediği yerlerde, örneğin Brezilya\'da, kamerayı ve ekran paylaşımını yeniden açar. Kullanmak Discord\'un şartlarını veya yerel yasaları ihlal edebilir.</string>
     <string name="favorite_any_media">Her medyayı favorilere ekle</string>
@@ -126,6 +126,8 @@
     <string name="grant_phoenix_access_description">Erişim denemesinin normalde dışarıda bırakacağı bir hesaba Phoenix\'i açar.</string>
     <string name="log_phoenix_bridge">Phoenix köprüsünü günlüğe yaz</string>
     <string name="log_phoenix_bridge_description">Phoenix yamaları geliştirmek için Phoenix\'in görünüm güncellemelerini ve host çağrılarını logcat\'e yazar.</string>
+    <string name="local_favorites">Yerel favoriler</string>
+    <string name="local_favorites_description">Nitro olmadan 200 adede kadar favori kanal eklemenizi sağlar. Yeni eklenenler bu telefonda kalır ve Discord\'a gönderilmez.</string>
     <string name="local_themes">Yerel temalar</string>
     <string name="local_themes_description">Nitro temalarının kilidini bu telefonda açar.</string>
     <string name="premium_app_icons">Premium uygulama simgeleri</string>

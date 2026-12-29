@@ -32,8 +32,58 @@
     <string name="choose_theme_summary">Memilih tema yang dipakai kedua klien Discord.</string>
     <string name="import_theme">Impor tema</string>
     <string name="import_theme_summary">Menambahkan tema dari file .reseam-theme.json lalu menerapkannya.</string>
+    <string name="themes">Tema</string>
+    <string name="themes_summary">Pilih, buat, edit, bagikan, dan impor tema.</string>
+    <string name="search_themes">Cari tema</string>
+    <string name="themes_unreadable">Tema tersimpan Anda tidak dapat dibaca, jadi dibiarkan apa adanya.</string>
+    <string name="discord_theme">Tema Discord</string>
+    <string name="discord_theme_summary">Tema yang dipilih di Tampilan</string>
+    <string name="theme_in_use">Sedang dipakai</string>
+    <string name="built_in_theme">Bawaan</string>
+    <string name="new_theme">Tema baru</string>
+    <string name="theme_import_failed">File ini bukan tema Reseam.</string>
+    <string name="theme_options">Opsi untuk <xliff:g id="theme">%1$s</xliff:g></string>
+    <string name="edit_theme">Edit tema</string>
+    <string name="duplicate_theme">Duplikatkan</string>
+    <string name="theme_copy">Salinan <xliff:g id="theme">%1$s</xliff:g></string>
+    <string name="share_theme">Bagikan tema</string>
+    <string name="delete_theme">Hapus tema</string>
+    <string name="delete_theme_question">Hapus <xliff:g id="theme">%1$s</xliff:g>?</string>
+    <string name="theme_name">Nama</string>
+    <string name="base_theme">Tema dasar</string>
+    <string name="base_theme_note">Phoenix selalu mengikuti tema yang dipilih di Tampilan. Tema dasar menentukan pratinjau di sini dan tema awal yang dipakai React Native.</string>
+    <string name="base_dark">Gelap</string>
+    <string name="base_midnight">Tengah malam</string>
+    <string name="base_light">Terang</string>
+    <string name="theme_react_native_only">Tema ini juga memiliki warna atau latar belakang yang hanya ditampilkan React Native. Semuanya tetap ada di tema.</string>
+    <string name="search_colors">Cari warna</string>
+    <string name="palettes">Palet</string>
+    <string name="palette_note">Palet mengganti satu kelompok warna Discord, rona demi rona.</string>
+    <string name="palette_neutral">Netral</string>
+    <string name="palette_brand">Merek</string>
+    <string name="palette_red">Merah</string>
+    <string name="palette_green">Hijau</string>
+    <string name="palette_yellow">Kuning</string>
+    <string name="palette_blue">Biru</string>
+    <string name="discord_colors">Warna Discord</string>
+    <string name="use_discord_colors">Gunakan warna Discord</string>
+    <string name="use_palette_color">Gunakan warna palet</string>
+    <string name="palette_colors">Warna: <xliff:g id="palette">%1$s</xliff:g></string>
+    <string name="edited_color"><xliff:g id="color">%1$s</xliff:g> · Diedit</string>
+    <string name="color_code">Kode warna</string>
+    <string name="color_hue">Rona</string>
+    <string name="color_saturation">Saturasi</string>
+    <string name="color_brightness">Kecerahan</string>
+    <string name="save_theme">Simpan</string>
+    <string name="theme_cancel">Batal</string>
+    <string name="theme_close">Tutup</string>
+    <string name="preview_message">Pesan dengan tema ini</string>
+    <string name="preview_muted">Teks yang kurang penting</string>
+    <string name="preview_link">Tautan</string>
+    <string name="preview_button">Tombol</string>
     <string name="default_to_phoenix">Default ke Phoenix</string>
     <string name="default_to_phoenix_summary">Menjalankan klien Phoenix asli Discord alih-alih yang React Native.</string>
+    <string name="phoenix_kept_crashing">Phoenix terus berhenti, jadi \"Default ke Phoenix\" sekarang nonaktif.</string>
     <string name="delete_without_confirmation">Hapus tanpa konfirmasi</string>
     <string name="developer_menu">Menu developer</string>
     <string name="developer_menu_summary">Menampilkan alat developer Discord di setelan.</string>
@@ -44,7 +94,7 @@
     <string name="disable_message_swipes">Nonaktifkan geser pesan</string>
     <string name="disable_message_swipes_summary">Menggeser pesan tidak lagi memulai balasan atau edit.</string>
     <string name="draft_preview">Pratinjau draf</string>
-    <string name="draft_preview_summary">Tekan lama tombol kirim untuk melihat pratinjau pesan sebelum mengirimnya.</string>
+    <string name="draft_preview_summary">Tahan tombol kirim selama 2 detik untuk melihat pratinjau pesan sebelum mengirimnya.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">Mengirim emoji kustom yang terkunci sebagai link gambar.</string>
     <string name="allow_region_blocked_video">Izinkan kamera dan berbagi layar di wilayah yang diblokir</string>

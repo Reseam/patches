@@ -32,8 +32,58 @@
     <string name="choose_theme_summary">Chọn giao diện mà cả hai ứng dụng Discord dùng chung.</string>
     <string name="import_theme">Nhập giao diện</string>
     <string name="import_theme_summary">Thêm một giao diện từ tệp .reseam-theme.json rồi áp dụng.</string>
+    <string name="themes">Giao diện</string>
+    <string name="themes_summary">Chọn, tạo, chỉnh sửa, chia sẻ và nhập giao diện.</string>
+    <string name="search_themes">Tìm giao diện</string>
+    <string name="themes_unreadable">Không đọc được các giao diện đã lưu nên chúng được giữ nguyên.</string>
+    <string name="discord_theme">Giao diện của Discord</string>
+    <string name="discord_theme_summary">Giao diện được chọn trong phần cài đặt Giao diện</string>
+    <string name="theme_in_use">Đang dùng</string>
+    <string name="built_in_theme">Có sẵn</string>
+    <string name="new_theme">Giao diện mới</string>
+    <string name="theme_import_failed">Tệp này không phải là giao diện Reseam.</string>
+    <string name="theme_options">Tùy chọn cho <xliff:g id="theme">%1$s</xliff:g></string>
+    <string name="edit_theme">Chỉnh sửa giao diện</string>
+    <string name="duplicate_theme">Nhân bản</string>
+    <string name="theme_copy">Bản sao của <xliff:g id="theme">%1$s</xliff:g></string>
+    <string name="share_theme">Chia sẻ giao diện</string>
+    <string name="delete_theme">Xóa giao diện</string>
+    <string name="delete_theme_question">Xóa <xliff:g id="theme">%1$s</xliff:g>?</string>
+    <string name="theme_name">Tên</string>
+    <string name="base_theme">Giao diện cơ sở</string>
+    <string name="base_theme_note">Phoenix luôn dùng giao diện được chọn trong phần cài đặt Giao diện. Giao diện cơ sở quyết định bản xem trước ở đây và giao diện mà React Native lấy làm nền.</string>
+    <string name="base_dark">Tối</string>
+    <string name="base_midnight">Nửa đêm</string>
+    <string name="base_light">Sáng</string>
+    <string name="theme_react_native_only">Giao diện này còn có màu hoặc hình nền mà chỉ React Native hiển thị. Chúng vẫn được giữ trong giao diện.</string>
+    <string name="search_colors">Tìm màu</string>
+    <string name="palettes">Bảng màu</string>
+    <string name="palette_note">Mỗi bảng màu thay thế một nhóm màu của Discord, theo từng tông.</string>
+    <string name="palette_neutral">Trung tính</string>
+    <string name="palette_brand">Thương hiệu</string>
+    <string name="palette_red">Đỏ</string>
+    <string name="palette_green">Xanh lục</string>
+    <string name="palette_yellow">Vàng</string>
+    <string name="palette_blue">Xanh</string>
+    <string name="discord_colors">Màu của Discord</string>
+    <string name="use_discord_colors">Dùng màu của Discord</string>
+    <string name="use_palette_color">Dùng màu của bảng màu</string>
+    <string name="palette_colors">Màu: <xliff:g id="palette">%1$s</xliff:g></string>
+    <string name="edited_color"><xliff:g id="color">%1$s</xliff:g> · Đã chỉnh sửa</string>
+    <string name="color_code">Mã màu</string>
+    <string name="color_hue">Sắc độ</string>
+    <string name="color_saturation">Độ bão hòa</string>
+    <string name="color_brightness">Độ sáng</string>
+    <string name="save_theme">Lưu</string>
+    <string name="theme_cancel">Hủy</string>
+    <string name="theme_close">Đóng</string>
+    <string name="preview_message">Một tin nhắn trong giao diện này</string>
+    <string name="preview_muted">Văn bản ít quan trọng hơn</string>
+    <string name="preview_link">Một liên kết</string>
+    <string name="preview_button">Nút</string>
     <string name="default_to_phoenix">Mặc định dùng Phoenix</string>
     <string name="default_to_phoenix_summary">Khởi động ứng dụng Phoenix gốc của Discord thay vì ứng dụng React Native.</string>
+    <string name="phoenix_kept_crashing">Phoenix liên tục gặp sự cố nên \"Mặc định dùng Phoenix\" hiện đã tắt.</string>
     <string name="delete_without_confirmation">Xóa không cần xác nhận</string>
     <string name="developer_menu">Trình đơn nhà phát triển</string>
     <string name="developer_menu_summary">Hiển thị công cụ dành cho nhà phát triển của Discord trong phần cài đặt.</string>
@@ -44,7 +94,7 @@
     <string name="disable_message_swipes">Tắt vuốt tin nhắn</string>
     <string name="disable_message_swipes_summary">Vuốt tin nhắn không còn bắt đầu trả lời hoặc chỉnh sửa.</string>
     <string name="draft_preview">Xem trước bản nháp</string>
-    <string name="draft_preview_summary">Nhấn giữ nút gửi để xem trước tin nhắn trước khi gửi.</string>
+    <string name="draft_preview_summary">Nhấn giữ nút gửi trong 2 giây để xem trước tin nhắn trước khi gửi.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">Gửi biểu tượng cảm xúc tùy chỉnh bị khóa dưới dạng đường liên kết hình ảnh.</string>
     <string name="allow_region_blocked_video">Cho phép camera và chia sẻ màn hình ở khu vực bị chặn</string>

@@ -19,7 +19,7 @@
     <string name="disable_message_swipes">Disattiva gli scorrimenti sui messaggi</string>
     <string name="disable_message_swipes_description">Impedisce che scorrere su un messaggio avvii una risposta o una modifica.</string>
     <string name="draft_preview">Anteprima della bozza</string>
-    <string name="draft_preview_description">Tieni premuto il pulsante di invio per vedere il messaggio prima di inviarlo.</string>
+    <string name="draft_preview_description">Tieni premuto il pulsante di invio per 2 secondi per vedere il messaggio prima di inviarlo.</string>
     <string name="allow_region_blocked_video">Consenti fotocamera e condivisione schermo nelle regioni bloccate</string>
     <string name="allow_region_blocked_video_description">Riattiva fotocamera e condivisione schermo dove Discord le blocca per regione, come in Brasile. Usarlo può violare i termini di Discord o la legge locale.</string>
     <string name="favorite_any_media">Aggiungi ai preferiti qualsiasi contenuto</string>
@@ -126,6 +126,8 @@
     <string name="grant_phoenix_access_description">Apre Phoenix per un account che l’esperimento di accesso escluderebbe altrimenti.</string>
     <string name="log_phoenix_bridge">Registra il bridge di Phoenix</string>
     <string name="log_phoenix_bridge_description">Scrive gli aggiornamenti delle viste e le chiamate host di Phoenix in logcat, per sviluppare patch per Phoenix.</string>
+    <string name="local_favorites">Preferiti locali</string>
+    <string name="local_favorites_description">Ti permette di aggiungere fino a 200 canali preferiti senza Nitro. Quelli nuovi restano su questo telefono e non vengono inviati a Discord.</string>
     <string name="local_themes">Temi locali</string>
     <string name="local_themes_description">Sblocca i temi Nitro su questo telefono.</string>
     <string name="premium_app_icons">Icone premium dell’app</string>

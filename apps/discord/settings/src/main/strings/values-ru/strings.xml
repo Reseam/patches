@@ -32,8 +32,58 @@
     <string name="choose_theme_summary">Выбирает тему, которую используют оба клиента Discord.</string>
     <string name="import_theme">Импортировать тему</string>
     <string name="import_theme_summary">Добавляет тему из файла .reseam-theme.json и применяет её.</string>
+    <string name="themes">Темы</string>
+    <string name="themes_summary">Выбирайте, создавайте, изменяйте, отправляйте и импортируйте темы.</string>
+    <string name="search_themes">Поиск тем</string>
+    <string name="themes_unreadable">Не удалось прочитать сохранённые темы, поэтому они оставлены без изменений.</string>
+    <string name="discord_theme">Тема Discord</string>
+    <string name="discord_theme_summary">Тема, выбранная в разделе «Внешний вид»</string>
+    <string name="theme_in_use">Используется</string>
+    <string name="built_in_theme">Встроенная</string>
+    <string name="new_theme">Новая тема</string>
+    <string name="theme_import_failed">Этот файл не является темой Reseam.</string>
+    <string name="theme_options">Параметры темы «<xliff:g id="theme">%1$s</xliff:g>»</string>
+    <string name="edit_theme">Изменить тему</string>
+    <string name="duplicate_theme">Дублировать</string>
+    <string name="theme_copy"><xliff:g id="theme">%1$s</xliff:g> (копия)</string>
+    <string name="share_theme">Поделиться темой</string>
+    <string name="delete_theme">Удалить тему</string>
+    <string name="delete_theme_question">Удалить тему «<xliff:g id="theme">%1$s</xliff:g>»?</string>
+    <string name="theme_name">Название</string>
+    <string name="base_theme">Базовая тема</string>
+    <string name="base_theme_note">Phoenix всегда использует тему, выбранную в разделе «Внешний вид». Базовая тема определяет предпросмотр здесь и тему, от которой отталкивается React Native.</string>
+    <string name="base_dark">Тёмная</string>
+    <string name="base_midnight">Полночь</string>
+    <string name="base_light">Светлая</string>
+    <string name="theme_react_native_only">В этой теме также есть цвета или фон, которые показывает только React Native. Они остаются в теме.</string>
+    <string name="search_colors">Поиск цветов</string>
+    <string name="palettes">Палитры</string>
+    <string name="palette_note">Палитра заменяет одно семейство цветов Discord, тон за тоном.</string>
+    <string name="palette_neutral">Нейтральный</string>
+    <string name="palette_brand">Фирменный</string>
+    <string name="palette_red">Красный</string>
+    <string name="palette_green">Зелёный</string>
+    <string name="palette_yellow">Жёлтый</string>
+    <string name="palette_blue">Синий</string>
+    <string name="discord_colors">Цвета Discord</string>
+    <string name="use_discord_colors">Использовать цвета Discord</string>
+    <string name="use_palette_color">Использовать цвет палитры</string>
+    <string name="palette_colors">Цвета: <xliff:g id="palette">%1$s</xliff:g></string>
+    <string name="edited_color"><xliff:g id="color">%1$s</xliff:g> · Изменён</string>
+    <string name="color_code">Код цвета</string>
+    <string name="color_hue">Оттенок</string>
+    <string name="color_saturation">Насыщенность</string>
+    <string name="color_brightness">Яркость</string>
+    <string name="save_theme">Сохранить</string>
+    <string name="theme_cancel">Отмена</string>
+    <string name="theme_close">Закрыть</string>
+    <string name="preview_message">Сообщение в этой теме</string>
+    <string name="preview_muted">Менее важный текст</string>
+    <string name="preview_link">Ссылка</string>
+    <string name="preview_button">Кнопка</string>
     <string name="default_to_phoenix">Phoenix по умолчанию</string>
     <string name="default_to_phoenix_summary">Запускает нативный клиент Phoenix в Discord вместо клиента на React Native.</string>
+    <string name="phoenix_kept_crashing">Phoenix постоянно вылетал, поэтому параметр «Phoenix по умолчанию» теперь выключен.</string>
     <string name="delete_without_confirmation">Удалять без подтверждения</string>
     <string name="developer_menu">Меню разработчика</string>
     <string name="developer_menu_summary">Показывает инструменты разработчика Discord в настройках.</string>
@@ -44,7 +94,7 @@
     <string name="disable_message_swipes">Отключить свайпы по сообщениям</string>
     <string name="disable_message_swipes_summary">Свайп по сообщению больше не начинает ответ или редактирование.</string>
     <string name="draft_preview">Предпросмотр черновика</string>
-    <string name="draft_preview_summary">Удерживайте кнопку отправки, чтобы посмотреть сообщение перед отправкой.</string>
+    <string name="draft_preview_summary">Удерживайте кнопку отправки 2 секунды, чтобы посмотреть сообщение перед отправкой.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">Отправляет недоступные пользовательские эмодзи как ссылки на изображения.</string>
     <string name="allow_region_blocked_video">Разрешить камеру и демонстрацию экрана в заблокированных регионах</string>

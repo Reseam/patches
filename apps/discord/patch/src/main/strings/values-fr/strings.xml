@@ -19,7 +19,7 @@
     <string name="disable_message_swipes">Désactiver les balayages sur les messages</string>
     <string name="disable_message_swipes_description">Empêche les balayages sur les messages de lancer une réponse ou une modification.</string>
     <string name="draft_preview">Aperçu du brouillon</string>
-    <string name="draft_preview_description">Maintenez le bouton d’envoi pour voir votre message avant de l’envoyer.</string>
+    <string name="draft_preview_description">Maintenez le bouton d’envoi pendant 2 secondes pour voir votre message avant de l’envoyer.</string>
     <string name="allow_region_blocked_video">Autoriser la caméra et le partage d’écran dans les régions bloquées</string>
     <string name="allow_region_blocked_video_description">Réactive la caméra et le partage d’écran là où Discord les bloque selon la région, comme au Brésil. Cette option peut enfreindre les conditions de Discord ou la loi locale.</string>
     <string name="favorite_any_media">Mettre n’importe quel média en favori</string>
@@ -126,6 +126,8 @@
     <string name="grant_phoenix_access_description">Ouvre Phoenix pour un compte que l’expérience d’accès exclurait autrement.</string>
     <string name="log_phoenix_bridge">Journaliser le pont Phoenix</string>
     <string name="log_phoenix_bridge_description">Écrit les mises à jour de vue et les appels hôte de Phoenix dans logcat, pour développer des patchs Phoenix.</string>
+    <string name="local_favorites">Favoris locaux</string>
+    <string name="local_favorites_description">Permet d’ajouter jusqu’à 200 salons favoris sans Nitro. Les nouveaux restent sur ce téléphone et ne sont pas envoyés à Discord.</string>
     <string name="local_themes">Thèmes locaux</string>
     <string name="local_themes_description">Débloque les thèmes Nitro sur ce téléphone.</string>
     <string name="premium_app_icons">Icônes d’application premium</string>

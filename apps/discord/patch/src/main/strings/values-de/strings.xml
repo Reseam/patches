@@ -19,7 +19,7 @@
     <string name="disable_message_swipes">Wischen auf Nachrichten deaktivieren</string>
     <string name="disable_message_swipes_description">Verhindert, dass Wischen auf Nachrichten eine Antwort oder Bearbeitung startet.</string>
     <string name="draft_preview">Entwurfsvorschau</string>
-    <string name="draft_preview_description">Halte die Senden-Schaltfläche gedrückt, um deine Nachricht vor dem Senden anzusehen.</string>
+    <string name="draft_preview_description">Halte die Senden-Schaltfläche 2 Sekunden lang gedrückt, um deine Nachricht vor dem Senden anzusehen.</string>
     <string name="allow_region_blocked_video">Kamera und Bildschirmübertragung in gesperrten Regionen erlauben</string>
     <string name="allow_region_blocked_video_description">Schaltet Kamera und Bildschirmübertragung wieder ein, wo Discord sie regional sperrt, etwa in Brasilien. Die Nutzung kann gegen die Bedingungen von Discord oder lokales Recht verstoßen.</string>
     <string name="favorite_any_media">Beliebige Medien favorisieren</string>
@@ -126,6 +126,8 @@
     <string name="grant_phoenix_access_description">Öffnet Phoenix für ein Konto, das das Zugriffsexperiment sonst ausschließen würde.</string>
     <string name="log_phoenix_bridge">Phoenix-Bridge protokollieren</string>
     <string name="log_phoenix_bridge_description">Schreibt Phoenix\' View-Updates und Host-Aufrufe ins Logcat, zum Entwickeln von Phoenix-Patches.</string>
+    <string name="local_favorites">Lokale Favoriten</string>
+    <string name="local_favorites_description">Lässt dich ohne Nitro bis zu 200 Lieblingskanäle hinzufügen. Neue bleiben auf diesem Handy und werden nicht an Discord gesendet.</string>
     <string name="local_themes">Lokale Designs</string>
     <string name="local_themes_description">Schaltet die Nitro-Designs auf diesem Handy frei.</string>
     <string name="premium_app_icons">Premium-App-Symbole</string>

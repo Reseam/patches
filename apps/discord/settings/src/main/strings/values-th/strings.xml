@@ -32,8 +32,58 @@
     <string name="choose_theme_summary">เลือกธีมที่ไคลเอนต์ Discord ทั้งสองใช้</string>
     <string name="import_theme">นำเข้าธีม</string>
     <string name="import_theme_summary">เพิ่มธีมจากไฟล์ .reseam-theme.json แล้วนำไปใช้</string>
+    <string name="themes">ธีม</string>
+    <string name="themes_summary">เลือก สร้าง แก้ไข แชร์ และนำเข้าธีม</string>
+    <string name="search_themes">ค้นหาธีม</string>
+    <string name="themes_unreadable">อ่านธีมที่บันทึกไว้ไม่ได้ จึงปล่อยไว้ตามเดิม</string>
+    <string name="discord_theme">ธีมของ Discord</string>
+    <string name="discord_theme_summary">ธีมที่เลือกไว้ในลักษณะที่ปรากฏ</string>
+    <string name="theme_in_use">ใช้อยู่</string>
+    <string name="built_in_theme">มีมาให้ในตัว</string>
+    <string name="new_theme">ธีมใหม่</string>
+    <string name="theme_import_failed">ไฟล์นี้ไม่ใช่ธีมของ Reseam</string>
+    <string name="theme_options">ตัวเลือกสำหรับ <xliff:g id="theme">%1$s</xliff:g></string>
+    <string name="edit_theme">แก้ไขธีม</string>
+    <string name="duplicate_theme">ทำซ้ำ</string>
+    <string name="theme_copy">สำเนาของ <xliff:g id="theme">%1$s</xliff:g></string>
+    <string name="share_theme">แชร์ธีม</string>
+    <string name="delete_theme">ลบธีม</string>
+    <string name="delete_theme_question">ลบ <xliff:g id="theme">%1$s</xliff:g> ใช่ไหม</string>
+    <string name="theme_name">ชื่อ</string>
+    <string name="base_theme">ธีมพื้นฐาน</string>
+    <string name="base_theme_note">Phoenix จะใช้ธีมที่เลือกไว้ในลักษณะที่ปรากฏเสมอ ธีมพื้นฐานจะกำหนดตัวอย่างที่แสดงตรงนี้และธีมตั้งต้นของ React Native</string>
+    <string name="base_dark">มืด</string>
+    <string name="base_midnight">มิดไนท์</string>
+    <string name="base_light">สว่าง</string>
+    <string name="theme_react_native_only">ธีมนี้ยังมีสีหรือพื้นหลังที่แสดงเฉพาะใน React Native ซึ่งจะยังคงอยู่ในธีม</string>
+    <string name="search_colors">ค้นหาสี</string>
+    <string name="palettes">ชุดสี</string>
+    <string name="palette_note">ชุดสีจะแทนที่สีของ Discord หนึ่งกลุ่ม โดยเทียบทีละโทน</string>
+    <string name="palette_neutral">เป็นกลาง</string>
+    <string name="palette_brand">สีแบรนด์</string>
+    <string name="palette_red">แดง</string>
+    <string name="palette_green">เขียว</string>
+    <string name="palette_yellow">เหลือง</string>
+    <string name="palette_blue">สีน้ำเงิน</string>
+    <string name="discord_colors">สีของ Discord</string>
+    <string name="use_discord_colors">ใช้สีของ Discord</string>
+    <string name="use_palette_color">ใช้สีของชุดสี</string>
+    <string name="palette_colors">สี: <xliff:g id="palette">%1$s</xliff:g></string>
+    <string name="edited_color"><xliff:g id="color">%1$s</xliff:g> · แก้ไขแล้ว</string>
+    <string name="color_code">รหัสสี</string>
+    <string name="color_hue">เฉดสี</string>
+    <string name="color_saturation">ความอิ่มตัวของสี</string>
+    <string name="color_brightness">ความสว่าง</string>
+    <string name="save_theme">บันทึก</string>
+    <string name="theme_cancel">ยกเลิก</string>
+    <string name="theme_close">ปิด</string>
+    <string name="preview_message">ข้อความในธีมนี้</string>
+    <string name="preview_muted">ข้อความที่สำคัญน้อยกว่า</string>
+    <string name="preview_link">ลิงก์</string>
+    <string name="preview_button">ปุ่ม</string>
     <string name="default_to_phoenix">ใช้ Phoenix เป็นค่าเริ่มต้น</string>
     <string name="default_to_phoenix_summary">เปิดไคลเอนต์ Phoenix ดั้งเดิมของ Discord แทนไคลเอนต์ React Native</string>
+    <string name="phoenix_kept_crashing">Phoenix ขัดข้องซ้ำๆ จึงปิด \"ใช้ Phoenix เป็นค่าเริ่มต้น\" แล้ว</string>
     <string name="delete_without_confirmation">ลบโดยไม่ต้องยืนยัน</string>
     <string name="developer_menu">เมนูนักพัฒนาซอฟต์แวร์</string>
     <string name="developer_menu_summary">แสดงเครื่องมือนักพัฒนาซอฟต์แวร์ของ Discord ในการตั้งค่า</string>
@@ -44,7 +94,7 @@
     <string name="disable_message_swipes">ปิดการปัดข้อความ</string>
     <string name="disable_message_swipes_summary">การปัดข้อความจะไม่เริ่มการตอบกลับหรือการแก้ไขอีก</string>
     <string name="draft_preview">ดูตัวอย่างฉบับร่าง</string>
-    <string name="draft_preview_summary">กดปุ่มส่งค้างไว้เพื่อดูตัวอย่างข้อความก่อนส่ง</string>
+    <string name="draft_preview_summary">กดปุ่มส่งค้างไว้ 2 วินาทีเพื่อดูตัวอย่างข้อความก่อนส่ง</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">ส่งอีโมจิที่กำหนดเองที่ถูกล็อกเป็นลิงก์รูปภาพ</string>
     <string name="allow_region_blocked_video">อนุญาตกล้องและการแชร์หน้าจอในภูมิภาคที่ถูกบล็อก</string>

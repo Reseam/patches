@@ -32,8 +32,58 @@
     <string name="choose_theme_summary">Discord の両方のクライアントが使うテーマを選びます。</string>
     <string name="import_theme">テーマをインポート</string>
     <string name="import_theme_summary">.reseam-theme.json ファイルからテーマを追加して適用します。</string>
+    <string name="themes">テーマ</string>
+    <string name="themes_summary">テーマを選択、作成、編集、共有、インポートできます。</string>
+    <string name="search_themes">テーマを検索</string>
+    <string name="themes_unreadable">保存したテーマを読み込めなかったため、そのまま残しました。</string>
+    <string name="discord_theme">Discord のテーマ</string>
+    <string name="discord_theme_summary">外観で選択したテーマ</string>
+    <string name="theme_in_use">使用中</string>
+    <string name="built_in_theme">内蔵</string>
+    <string name="new_theme">新しいテーマ</string>
+    <string name="theme_import_failed">このファイルは Reseam のテーマではありません。</string>
+    <string name="theme_options"><xliff:g id="theme">%1$s</xliff:g> のオプション</string>
+    <string name="edit_theme">テーマを編集</string>
+    <string name="duplicate_theme">複製</string>
+    <string name="theme_copy"><xliff:g id="theme">%1$s</xliff:g> のコピー</string>
+    <string name="share_theme">テーマを共有</string>
+    <string name="delete_theme">テーマを削除</string>
+    <string name="delete_theme_question"><xliff:g id="theme">%1$s</xliff:g> を削除しますか？</string>
+    <string name="theme_name">名前</string>
+    <string name="base_theme">ベーステーマ</string>
+    <string name="base_theme_note">Phoenix は常に外観で選択したテーマに従います。ベースは、ここでのプレビューと、React Native の元になるテーマを決めます。</string>
+    <string name="base_dark">ダーク</string>
+    <string name="base_midnight">ミッドナイト</string>
+    <string name="base_light">ライト</string>
+    <string name="theme_react_native_only">このテーマには、React Native でのみ表示される色や背景も含まれています。これらはテーマに残ります。</string>
+    <string name="search_colors">色を検索</string>
+    <string name="palettes">パレット</string>
+    <string name="palette_note">パレットは、Discord の色の 1 系統を階調ごとに置き換えます。</string>
+    <string name="palette_neutral">ニュートラル</string>
+    <string name="palette_brand">ブランド</string>
+    <string name="palette_red">赤</string>
+    <string name="palette_green">緑</string>
+    <string name="palette_yellow">黄</string>
+    <string name="palette_blue">ブルー</string>
+    <string name="discord_colors">Discord の色</string>
+    <string name="use_discord_colors">Discord の色を使用</string>
+    <string name="use_palette_color">パレットの色を使用</string>
+    <string name="palette_colors">色: <xliff:g id="palette">%1$s</xliff:g></string>
+    <string name="edited_color"><xliff:g id="color">%1$s</xliff:g> · 編集済み</string>
+    <string name="color_code">カラーコード</string>
+    <string name="color_hue">色相</string>
+    <string name="color_saturation">彩度</string>
+    <string name="color_brightness">明るさ</string>
+    <string name="save_theme">保存</string>
+    <string name="theme_cancel">キャンセル</string>
+    <string name="theme_close">閉じる</string>
+    <string name="preview_message">このテーマでのメッセージ</string>
+    <string name="preview_muted">重要度の低いテキスト</string>
+    <string name="preview_link">リンク</string>
+    <string name="preview_button">ボタン</string>
     <string name="default_to_phoenix">デフォルトで Phoenix</string>
     <string name="default_to_phoenix_summary">React Native クライアントではなく Discord のネイティブ Phoenix クライアントを起動します。</string>
+    <string name="phoenix_kept_crashing">Phoenix が繰り返しクラッシュしたため、「デフォルトで Phoenix」をオフにしました。</string>
     <string name="delete_without_confirmation">確認なしで削除</string>
     <string name="developer_menu">開発者メニュー</string>
     <string name="developer_menu_summary">設定に Discord の開発者ツールを表示します。</string>
@@ -44,7 +94,7 @@
     <string name="disable_message_swipes">メッセージのスワイプを無効にする</string>
     <string name="disable_message_swipes_summary">メッセージをスワイプしても返信や編集が始まらないようにします。</string>
     <string name="draft_preview">下書きのプレビュー</string>
-    <string name="draft_preview_summary">送信ボタンを長押しすると、送信前にメッセージを確認できます。</string>
+    <string name="draft_preview_summary">送信ボタンを 2 秒間長押しすると、送信前にメッセージをプレビューできます。</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">ロックされたカスタム絵文字を画像リンクとして送信します。</string>
     <string name="allow_region_blocked_video">ブロックされた地域でカメラと画面共有を許可</string>

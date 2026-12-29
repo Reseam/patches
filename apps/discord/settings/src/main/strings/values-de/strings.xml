@@ -32,8 +32,58 @@
     <string name="choose_theme_summary">Legt das Theme fest, das beide Discord-Clients verwenden.</string>
     <string name="import_theme">Theme importieren</string>
     <string name="import_theme_summary">Fügt ein Theme aus einer .reseam-theme.json-Datei hinzu und wendet es an.</string>
+    <string name="themes">Designs</string>
+    <string name="themes_summary">Designs auswählen, erstellen, bearbeiten, teilen und importieren.</string>
+    <string name="search_themes">Designs durchsuchen</string>
+    <string name="themes_unreadable">Deine gespeicherten Designs konnten nicht gelesen werden und wurden daher nicht verändert.</string>
+    <string name="discord_theme">Discords Design</string>
+    <string name="discord_theme_summary">Das unter Erscheinungsbild gewählte Design</string>
+    <string name="theme_in_use">In Verwendung</string>
+    <string name="built_in_theme">Integriert</string>
+    <string name="new_theme">Neues Design</string>
+    <string name="theme_import_failed">Diese Datei ist kein Reseam-Design.</string>
+    <string name="theme_options">Optionen für <xliff:g id="theme">%1$s</xliff:g></string>
+    <string name="edit_theme">Design bearbeiten</string>
+    <string name="duplicate_theme">Duplizieren</string>
+    <string name="theme_copy"><xliff:g id="theme">%1$s</xliff:g> (Kopie)</string>
+    <string name="share_theme">Design teilen</string>
+    <string name="delete_theme">Design löschen</string>
+    <string name="delete_theme_question"><xliff:g id="theme">%1$s</xliff:g> löschen?</string>
+    <string name="theme_name">Name</string>
+    <string name="base_theme">Basisdesign</string>
+    <string name="base_theme_note">Phoenix folgt immer dem unter Erscheinungsbild gewählten Design. Die Basis bestimmt die Vorschau hier und das Design, von dem React Native ausgeht.</string>
+    <string name="base_dark">Dunkel</string>
+    <string name="base_midnight">Mitternacht</string>
+    <string name="base_light">Hell</string>
+    <string name="theme_react_native_only">Dieses Design enthält auch Farben oder einen Hintergrund, die nur React Native anzeigt. Sie bleiben im Design erhalten.</string>
+    <string name="search_colors">Farben durchsuchen</string>
+    <string name="palettes">Paletten</string>
+    <string name="palette_note">Eine Palette ersetzt eine Farbfamilie von Discord, Ton für Ton.</string>
+    <string name="palette_neutral">Neutral</string>
+    <string name="palette_brand">Markenfarbe</string>
+    <string name="palette_red">Rot</string>
+    <string name="palette_green">Grün</string>
+    <string name="palette_yellow">Gelb</string>
+    <string name="palette_blue">Blau</string>
+    <string name="discord_colors">Discords Farben</string>
+    <string name="use_discord_colors">Discords Farben verwenden</string>
+    <string name="use_palette_color">Farbe der Palette verwenden</string>
+    <string name="palette_colors">Farben: <xliff:g id="palette">%1$s</xliff:g></string>
+    <string name="edited_color"><xliff:g id="color">%1$s</xliff:g> · Bearbeitet</string>
+    <string name="color_code">Farbcode</string>
+    <string name="color_hue">Farbton</string>
+    <string name="color_saturation">Sättigung</string>
+    <string name="color_brightness">Helligkeit</string>
+    <string name="save_theme">Speichern</string>
+    <string name="theme_cancel">Abbrechen</string>
+    <string name="theme_close">Schließen</string>
+    <string name="preview_message">Eine Nachricht in diesem Design</string>
+    <string name="preview_muted">Weniger wichtiger Text</string>
+    <string name="preview_link">Ein Link</string>
+    <string name="preview_button">Schaltfläche</string>
     <string name="default_to_phoenix">Standardmäßig Phoenix</string>
     <string name="default_to_phoenix_summary">Startet Discords nativen Phoenix-Client statt des React-Native-Clients.</string>
+    <string name="phoenix_kept_crashing">Phoenix ist wiederholt abgestürzt, daher ist „Standardmäßig Phoenix“ jetzt aus.</string>
     <string name="delete_without_confirmation">Ohne Bestätigung löschen</string>
     <string name="developer_menu">Entwicklermenü</string>
     <string name="developer_menu_summary">Zeigt die Entwicklertools von Discord in den Einstellungen.</string>
@@ -44,7 +94,7 @@
     <string name="disable_message_swipes">Wischen auf Nachrichten deaktivieren</string>
     <string name="disable_message_swipes_summary">Verhindert, dass Wischen auf Nachrichten eine Antwort oder Bearbeitung startet.</string>
     <string name="draft_preview">Entwurfsvorschau</string>
-    <string name="draft_preview_summary">Halte die Senden-Schaltfläche gedrückt, um deine Nachricht vor dem Senden anzusehen.</string>
+    <string name="draft_preview_summary">Halte die Senden-Schaltfläche 2 Sekunden lang gedrückt, um deine Nachricht vor dem Senden anzusehen.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">Sendet gesperrte eigene Emojis als Bildlinks.</string>
     <string name="allow_region_blocked_video">Kamera und Bildschirmübertragung in gesperrten Regionen erlauben</string>

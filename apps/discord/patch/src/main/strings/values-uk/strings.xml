@@ -19,7 +19,7 @@
     <string name="disable_message_swipes">Вимкнути свайпи повідомлень</string>
     <string name="disable_message_swipes_description">Свайп по повідомленню більше не починає відповідь чи редагування.</string>
     <string name="draft_preview">Попередній перегляд чернетки</string>
-    <string name="draft_preview_description">Утримуйте кнопку надсилання, щоб переглянути повідомлення перед надсиланням.</string>
+    <string name="draft_preview_description">Утримуйте кнопку надсилання 2 секунди, щоб переглянути повідомлення перед надсиланням.</string>
     <string name="allow_region_blocked_video">Дозволити камеру й демонстрацію екрана в заблокованих регіонах</string>
     <string name="allow_region_blocked_video_description">Знову вмикає камеру й демонстрацію екрана там, де Discord блокує їх за регіоном, наприклад у Бразилії. Це може порушувати умови Discord або місцеві закони.</string>
     <string name="favorite_any_media">Будь-які медіа в обране</string>
@@ -126,6 +126,8 @@
     <string name="grant_phoenix_access_description">Відкриває Phoenix для облікового запису, який експеримент доступу інакше не допустив би.</string>
     <string name="log_phoenix_bridge">Журналювати міст Phoenix</string>
     <string name="log_phoenix_bridge_description">Записує оновлення подань і виклики хоста Phoenix у logcat для розробки патчів Phoenix.</string>
+    <string name="local_favorites">Локальне обране</string>
+    <string name="local_favorites_description">Дає змогу додати до 200 обраних каналів без Nitro. Нові залишаються на цьому телефоні й не надсилаються до Discord.</string>
     <string name="local_themes">Локальні теми</string>
     <string name="local_themes_description">Відкриває теми Nitro на цьому телефоні.</string>
     <string name="premium_app_icons">Значки застосунку Premium</string>
