@@ -98,6 +98,8 @@
     <string name="disable_streak_animation_description">Stops the full-screen animation when a streak is unlocked.</string>
     <string name="hide_message_buttons">Hide buttons beside messages</string>
     <string name="hide_message_buttons_description">Hides Forward, Reply and the other buttons beside messages in chats.</string>
+    <string name="hide_new_group_share">Hide new group button</string>
+    <string name="hide_new_group_share_description">Hides the button in the share sheet that sends to a new group.</string>
     <string name="disable_hdr">Disable HDR</string>
     <string name="disable_hdr_description">Plays HDR videos as regular ones.</string>
     <string name="disable_looping">Disable looping</string>

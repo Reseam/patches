@@ -21,5 +21,6 @@ object MessageSettings : SettingsGroup(TikTokStrings) {
     val hideChatSuggestions by toggle(default = false, icon = Vector.lucide("lightbulb-off"))
     val hideStickerSuggestions by toggle(default = false, icon = Vector.lucide("sticker"))
     val hideMessageButtons by toggle(default = false, icon = Vector.lucide("reply"))
+    val hideNewGroupShare by toggle(default = false, icon = Vector.lucide("users-round"))
     val removeForwardLimit by toggle(default = false, icon = Vector.lucide("share-2"))
 }

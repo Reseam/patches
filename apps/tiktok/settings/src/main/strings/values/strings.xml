@@ -249,6 +249,8 @@
 
     <string name="remove_forward_limit">Remove forward limit</string>
     <string name="remove_forward_limit_summary">Lets you share a post to more chats at once.</string>
+    <string name="hide_new_group_share">Hide new group button</string>
+    <string name="hide_new_group_share_summary">Hides the button in the share sheet that sends to a new group.</string>
     <string name="hide_streak_messages">Hide streak messages</string>
     <string name="hide_streak_messages_summary">Includes Streak Pet and the reminders before a streak ends.</string>
     <string name="disable_streak_animation">Disable streak animation</string>
