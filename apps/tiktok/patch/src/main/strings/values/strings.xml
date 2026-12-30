@@ -66,6 +66,8 @@
     <string name="previous_like_animation_description">Brings back the like animation TikTok used before the colored hearts.</string>
     <string name="easier_photo_profile_swipe">Swipe to profile on photos</string>
     <string name="easier_photo_profile_swipe_description">Opens the author\'s profile with a quick swipe on photo posts, as on videos.</string>
+    <string name="hide_ai_features">Hide AI features</string>
+    <string name="hide_ai_features_description">Hides AI self, the AI cast on profiles and Remix.</string>
     <string name="disable_automatic_keyboard">Disable automatic keyboard</string>
     <string name="disable_automatic_keyboard_description">Stops the keyboard from opening with the comments of a video that has none.</string>
     <string name="hide_quick_comments">Hide quick comments</string>

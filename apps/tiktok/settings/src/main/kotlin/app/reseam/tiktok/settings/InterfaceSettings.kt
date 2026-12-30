@@ -52,6 +52,7 @@ object InterfaceSettings : SettingsGroup(TikTokStrings) {
             icon = Vector.lucide("message-square-off"),
             covers = listOf(hideTakoButton),
         )
+    val hideAiFeatures by toggle(default = false, icon = Vector.lucide("sparkles"))
     val removeAppShortcuts by toggle(default = false, icon = Vector.lucide("list-x"))
     val hideNotificationPrompts by toggle(default = true, icon = Vector.lucide("bell-off"))
     val hideRegionPopups by toggle(default = true, icon = Vector.lucide("triangle-alert"))
