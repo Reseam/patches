@@ -89,6 +89,8 @@
     <string name="remove_watermark">Remove watermark</string>
     <string name="download_any_post">Download any post</string>
     <string name="download_any_post_summary">Allows saving when the author turned it off.</string>
+    <string name="more_offline_videos">Allow more offline videos</string>
+    <string name="more_offline_videos_summary">Adds 240 and 480 videos to the choices in TikTok\'s offline videos.</string>
 
     <string name="disable_telemetry">Disable telemetry</string>
     <string name="disable_telemetry_summary">Stops usage events. Can make For You less accurate.</string>

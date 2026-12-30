@@ -10,4 +10,5 @@ import app.reseam.patch.settings.toggle
 object DownloadSettings : SettingsGroup(TikTokStrings) {
     val removeWatermark by toggle(default = true, icon = Vector.lucide("droplet-off"))
     val downloadAnyPost by toggle(default = true, icon = Vector.lucide("download"))
+    val moreOfflineVideos by toggle(default = true, icon = Vector.lucide("hard-drive-download"))
 }
