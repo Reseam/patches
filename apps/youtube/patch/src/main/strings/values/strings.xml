@@ -90,6 +90,7 @@
     <string name="continue_watching_description">Shows or hides the miniplayer with your last unfinished video when YouTube starts.</string>
     <string name="disable_ambient_mode">Disable ambient mode</string>
     <string name="disable_ambient_mode_description">Stops the glow behind the player.</string>
+    <string name="ambient_mode_in_light_theme_description">Lets the glow behind the player show in light theme too.</string>
     <string name="disable_fullscreen_ambient_mode">Disable fullscreen ambient mode</string>
     <string name="disable_fullscreen_ambient_mode_description">Stops the glow behind the video in fullscreen.</string>
     <string name="disable_sign_in_to_tv_popup">Hide TV sign-in prompt</string>
@@ -129,7 +130,7 @@
     <string name="spoof_app_version">Spoof app version</string>
     <string name="spoof_app_version_description">Reports an older app version, which brings back some older layouts.</string>
     <string name="theme">Theme</string>
-    <string name="theme_description">Changes the light and dark background colors.</string>
+    <string name="theme_description">Changes the background, text and icon colors of the light and dark theme.</string>
     <string name="theme_dark_theme_background_color">Dark background color</string>
     <string name="theme_light_theme_background_color">Light background color</string>
     <string name="theme_material_you">Material You</string>

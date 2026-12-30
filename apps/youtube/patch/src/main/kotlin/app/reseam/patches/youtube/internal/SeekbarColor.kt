@@ -71,7 +71,7 @@ val seekbarColor = patch {
         }
         hookResourceColor(playerColor, inlinePlayed)
         hookResourceColor(playerColor, inlineDark)
-        inlineBuffered.forEach { hookResourceColor(playerColor, it, SeekbarColor.getVideoPlayerUnplayedColor) }
+        inlineBuffered.forEach { hookResourceColor(playerColor, it, SeekbarColor.getVideoPlayerLoadedColor) }
 
         // The video's time bar and the colorized one.
         val unplayed = longArrayOf(0x33FFFFFFL, -0x668E8E8FL)

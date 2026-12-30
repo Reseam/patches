@@ -6,6 +6,7 @@ package app.reseam.patches.youtube.layout
 
 import app.reseam.patch.Type
 import app.reseam.patch.after
+import app.reseam.patch.appEntry
 import app.reseam.patch.dex.literal
 import app.reseam.patch.method
 import app.reseam.patch.methodTarget
@@ -13,15 +14,33 @@ import app.reseam.patch.methods
 import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patch.points
+import app.reseam.patch.settings.onShown
 import app.reseam.patch.settings.section
 import app.reseam.patches.youtube.YouTubePatchStrings
 import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.patches.youtube.core.YouTubeSettingsPages
+import app.reseam.patches.youtube.core.mainActivityOnCreate
 import app.reseam.patches.youtube.core.youTubeSettings
+import app.reseam.patches.youtube.internal.DARK
+import app.reseam.patches.youtube.internal.LIGHT
+import app.reseam.patches.youtube.internal.PALETTE_BACKGROUNDS
+import app.reseam.patches.youtube.internal.addLaunchScreens
+import app.reseam.patches.youtube.internal.addPlayerButtonColor
+import app.reseam.patches.youtube.internal.ambientColorReaders
+import app.reseam.patches.youtube.internal.hookPageBackgrounds
+import app.reseam.patches.youtube.internal.hookWhiteIcons
+import app.reseam.patches.youtube.internal.isLightColor
+import app.reseam.patches.youtube.internal.listBackgrounds
+import app.reseam.patches.youtube.internal.mainActivityHook
+import app.reseam.patches.youtube.internal.separateTextColors
+import app.reseam.patches.youtubecommon.hookLikeAnimation
 import app.reseam.patches.youtubecommon.lithoColorHook
 import app.reseam.patches.youtubecommon.registerLithoColorHook
 import app.reseam.patches.youtubecommon.registerLithoGradientHook
+import app.reseam.patches.youtubecommon.registerLithoTextColorHook
+import app.reseam.youtube.colors.bindings.ThemeColors
 import app.reseam.youtube.settings.AppearanceSettings
+import app.reseam.youtube.settings.ThemeSettings
 import app.reseam.youtube.settings.YouTubeStrings
 import app.reseam.youtube.theme.bindings.ThemePatch
 
@@ -34,9 +53,11 @@ private val LAUNCH_SCREENS = listOf("quantum_launchscreen_youtube", "quantum_lau
 val theme = patch(YouTubePatchStrings.theme) {
     description(YouTubePatchStrings.themeDescription)
     compatibleWith(YOUTUBE)
-    dependsOn(lithoColorHook)
+    dependsOn(lithoColorHook, mainActivityHook)
     settings(
         youTubeSettings,
+        section(YouTubeSettingsPages.Appearance, YouTubeStrings.sectionTheme, ThemeSettings.materialYou, ThemeSettings.darkBackground, ThemeSettings.customDarkBackground, ThemeSettings.darkTextColor,
+            ThemeSettings.lightBackground, ThemeSettings.customLightBackground, ThemeSettings.lightTextColor, ThemeSettings.playerButtonColor),
         section(YouTubeSettingsPages.Appearance, YouTubeStrings.sectionGeneral, AppearanceSettings.gradientLoadingScreen, AppearanceSettings.splashScreenAnimationStyle),
     )
 
@@ -58,6 +79,8 @@ val theme = patch(YouTubePatchStrings.theme) {
     )
 
     execute {
+        // Releases without the palette share colors between text and backgrounds, so text comes first.
+        separateTextColors()
         val materialYouColors = options[materialYou] == true
         mapOf(DARK to options[darkThemeBackgroundColor], LIGHT to options[lightThemeBackgroundColor])
             .forEach { (background, color) ->
@@ -70,6 +93,9 @@ val theme = patch(YouTubePatchStrings.theme) {
                 }
                 if (paletteStyles.isEmpty()) background.legacyColors.forEach { resources.addColor(it, "@color/${background.color}") }
             }
+        listBackgrounds()
+        addPlayerButtonColor()
+        addLaunchScreens()
 
         // File-backed color selectors let Android select the night variant before app startup.
         // A default-only splash color produces a white flash even when the app uses a dark theme.
@@ -105,7 +131,20 @@ val theme = patch(YouTubePatchStrings.theme) {
         }
 
         registerLithoColorHook(ThemePatch.getValue)
+        hookPageBackgrounds(ThemePatch.getValue)
         registerLithoGradientHook(ThemePatch.getGradient)
+        registerLithoTextColorHook(ThemePatch.getTextColor)
+        ambientColorReaders.all.forEach { it.after { result.assign(ThemePatch.getAmbientColor(result)) } }
+        isLightColor.after { result.assign(ThemePatch.isLightColor(param(0), result)) }
+        hookWhiteIcons(ThemePatch.getIconColor)
+        hookLikeAnimation(ThemePatch.colorLikeAnimation)
+        appEntry { ThemePatch.init(application) }
+        mainActivityOnCreate.after { ThemePatch.mainActivityCreated(thisObject) }
+        onShown(ThemeSettings.materialYou) { returnValue(ThemeColors.hasWallpaperColors()) }
+        listOf(ThemeSettings.darkBackground, ThemeSettings.lightBackground).forEach { onShown(it) { returnValue(ThemePatch.showsBackgrounds()) } }
+        onShown(ThemeSettings.customDarkBackground) { returnValue(ThemePatch.showsCustomDarkBackground()) }
+        onShown(ThemeSettings.customLightBackground) { returnValue(ThemePatch.showsCustomLightBackground()) }
+        listOf(ThemeSettings.darkTextColor, ThemeSettings.lightTextColor, ThemeSettings.playerButtonColor).forEach { onShown(it) { returnValue(ThemeColors.canReplaceColors()) } }
         useGradientLoadingScreen
             .point {
                 literal(GRADIENT_LOADING_SCREEN)
@@ -137,35 +176,6 @@ val theme = patch(YouTubePatchStrings.theme) {
         }
     }
 }
-
-private class Background(
-    val color: String,
-    val systemColor: String,
-    val paletteStyles: List<String>,
-    val legacyColors: List<String>,
-)
-
-// Releases without the palette use the legacy colors, whose values the extension also replaces.
-private val DARK = Background(
-    color = "reseam_theme_dark_background",
-    systemColor = "system_neutral1_900",
-    paletteStyles = listOf("yt.sys.color.baseline.dark", "yt.sys.color.baseline.dark.cooler"),
-    legacyColors = listOf("yt_black0", "yt_black1", "yt_black2", "yt_black3", "yt_black1_opacity98"),
-)
-
-private val LIGHT = Background(
-    color = "reseam_theme_light_background",
-    systemColor = "system_neutral1_50",
-    paletteStyles = listOf("yt.sys.color.baseline"),
-    legacyColors = listOf("yt_white1", "yt_white2", "yt_white1_opacity98"),
-)
-
-// The palette styles feed the theme's surface attributes.
-private val PALETTE_BACKGROUNDS = listOf(
-    "yt_sys_color_baseline_base_background",
-    "yt_sys_color_baseline_raised_background",
-    "yt_sys_color_baseline_menu_background",
-)
 
 // System dynamic colors exist from Android 12. A plain value, unlike a selector file, also reaches
 // views that read the theme attribute's raw color.

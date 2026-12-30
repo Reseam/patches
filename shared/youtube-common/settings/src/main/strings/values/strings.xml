@@ -18,6 +18,15 @@
     <string name="force_avc_codec">Force AVC codec</string>
     <string name="force_avc_codec_summary">Turns off VP9 and AV1, which saves battery and limits videos to 1080p.</string>
     <string name="custom_branding_icon_custom">Custom</string>
+    <string name="background_default">Default</string>
+    <string name="background_black">Pure black</string>
+    <string name="background_graphite">Graphite</string>
+    <string name="background_navy">Navy</string>
+    <string name="background_forest">Forest</string>
+    <string name="background_plum">Plum</string>
+    <string name="background_wine">Wine</string>
+    <string name="background_coffee">Coffee</string>
+    <string name="background_custom">Custom</string>
     <string name="experiment_flags_saved">Saved <xliff:g id="file_name">%1$s</xliff:g> to Downloads</string>
     <string name="experiment_flags_failed">Could not save the experiment flags</string>
     <string name="segment_behaviors_skip">Skip automatically</string>

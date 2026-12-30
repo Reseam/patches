@@ -16,6 +16,7 @@ import com.airbnb.lottie.LottieAnimationView
 
 private val originalColor = 0xFFFF0000.toInt()
 private const val UNPLAYED_COLOR = 0x33FFFFFF
+private val loadedColor = 0xB3FFFFFF.toInt()
 private val feedColor = 0xFFFF0033.toInt()
 private val feedColors = intArrayOf(feedColor, 0xFFFF2791.toInt())
 private val feedPositions = floatArrayOf(0.8f, 1.0f)
@@ -35,7 +36,6 @@ private val splashColors = SplashColors(customColor, customGradient)
 @Export
 fun setSplashAnimationLottie(view: LottieAnimationView, resourceId: Int) =
     setSeekbarSplashAnimation(view, resourceId, splashColors.takeIf { customEnabled })
-
 @Export fun hidesThumbnailProgress(): Boolean = hideThumbnail
 
 /** Whether the bar is drawn with the gradient, whose colors can be changed, or with YouTube's red drawable. */
@@ -87,6 +87,13 @@ fun getVideoPlayerUnplayedColor(original: Int): Int =
     if (customEnabled)
         transformedColor(original, UNPLAYED_COLOR, PlayerControlsSettings.seekbarCustomColorUnplayed.value)
     else original
+
+@Export
+fun getVideoPlayerLoadedColor(original: Int): Int {
+    val chosen = PlayerControlsSettings.seekbarCustomColorLoaded.chosen
+    return if (customEnabled && chosen != null) transformedColor(original, loadedColor, chosen)
+    else getVideoPlayerUnplayedColor(original)
+}
 
 private fun hsv(color: Int): FloatArray = FloatArray(3).also { Color.colorToHSV(color, it) }
 

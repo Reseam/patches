@@ -12,7 +12,7 @@
     android:longClickable="false"
     android:scaleType="center"
     android:src="@drawable/reseam_sponsorblock"
-    android:tint="@android:color/white"
+    android:tint="@color/reseam_player_button"
     yt:layout_constraintBottom_toBottomOf="@+id/fullscreen_button"
     yt:layout_constraintRight_toLeftOf="@+id/fullscreen_button"
     yt:layout_constraintTop_toTopOf="@+id/fullscreen_button" />

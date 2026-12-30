@@ -26,9 +26,14 @@ val hideSeekbar = patch {
             YouTubeStrings.sectionSeekbar,
             PlayerControlsSettings.hideSeekbar,
             PlayerControlsSettings.hideSeekbarThumbnail,
+        ),
+        section(
+            YouTubeSettingsPages.Appearance,
+            YouTubeStrings.sectionTheme,
             PlayerControlsSettings.seekbarCustomColor,
             PlayerControlsSettings.seekbarCustomColorPrimary,
             PlayerControlsSettings.seekbarCustomColorAccent,
+            PlayerControlsSettings.seekbarCustomColorLoaded,
             PlayerControlsSettings.seekbarCustomColorUnplayed,
         ),
     )

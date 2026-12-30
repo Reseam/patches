@@ -20,7 +20,7 @@
         android:longClickable="false"
         android:scaleType="center"
         android:src="@drawable/reseam_video_quality"
-        android:tint="@android:color/white" />
+        android:tint="@color/reseam_player_button" />
 
     <!-- Centered in the circle, which ends 12dp above the bottom. -->
     <TextView

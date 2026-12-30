@@ -6,54 +6,69 @@
 
 package app.reseam.youtube.theme
 
+import android.app.Activity
+import android.app.Application
+import android.graphics.Color
+import android.os.Build
+import android.view.View
+import android.widget.ImageView
 import app.reseam.bundle.Logger
-import app.reseam.bundle.identifier
 import app.reseam.runtime.Export
-import app.reseam.youtube.core.YouTubeContext
+import app.reseam.youtube.colors.LikeAnimation
+import app.reseam.youtube.colors.applyColors
+import app.reseam.youtube.colors.areColorsReplaced
+import app.reseam.youtube.colors.chosen
+import app.reseam.youtube.colors.playerButtonColors
+import app.reseam.youtube.colors.recolorFade
+import app.reseam.youtube.colors.solid
 import app.reseam.youtube.core.debug
 import app.reseam.youtube.settings.AppearanceSettings
+import app.reseam.youtube.settings.ThemeSettings
 
-private enum class ThemeColor(val resourceName: String, vararg val originals: Int) {
-    DARK(
-        "reseam_theme_dark_background",
-        0xFF282828.toInt(),
-        0xFF212121.toInt(),
-        0xFF181818.toInt(),
-        0xFF0F0F0F.toInt(),
-        0xFA212121.toInt(),
-    ),
-    LIGHT("reseam_theme_light_background", 0xFFFFFFFF.toInt(), 0xFFF9F9F9.toInt(), 0xFAFFFFFF.toInt());
-
-    @Volatile private var resourceId = 0
-
-    fun resolve(fallback: Int): Int =
-        try {
-            val context = YouTubeContext.applicationContext
-            val id =
-                resourceId.takeIf { it != 0 }
-                    ?: context.identifier(resourceName, "color").also { resourceId = it }
-            if (id == 0) fallback else context.resources.getColor(id)
-        } catch (_: Throwable) {
-            fallback
-        }
-}
+private val chosenButtonColor = ThemeSettings.playerButtonColor.chosen
 
 @Export
-fun getValue(originalValue: Int): Int =
-    ThemeColor.entries.firstOrNull { originalValue in it.originals }?.resolve(originalValue)
-        ?: originalValue
+fun init(application: Application) =
+    applyColors(application, Theme.DARK.changedColors(application) + Theme.LIGHT.changedColors(application) + playerButtonColors(application, chosenButtonColor))
 
-private const val ALPHA = 0xFF000000.toInt()
+@Export
+fun mainActivityCreated(activity: Activity) {
+    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) setLaunchScreen(activity)
+}
+
+// A player button has the chosen color as its tint, which YouTube then paints over.
+@Export
+fun getIconColor(icon: ImageView, original: Int): Int =
+    chosenButtonColor?.takeIf { areColorsReplaced && icon.imageTintList?.defaultColor == it } ?: original
+
+@Export
+fun colorLikeAnimation(view: View, animation: Any) {
+    if (areColorsReplaced) Theme.current?.chosenText?.let { LikeAnimation.color(view, animation, it) }
+}
+
+@Export fun showsBackgrounds(): Boolean = Theme.DARK.backgroundSetting.showsChoice
+
+@Export fun showsCustomDarkBackground(): Boolean = Theme.DARK.backgroundSetting.showsCustom
+
+@Export fun showsCustomLightBackground(): Boolean = Theme.LIGHT.backgroundSetting.showsCustom
+
+@Export fun getTextColor(original: Int): Int = if (areColorsReplaced) Theme.current?.text(original) ?: original else original
+
+@Export fun getValue(originalValue: Int): Int = themeWithBackground(originalValue)?.background() ?: originalValue
+
+// A theme's buttons have the other theme's background color.
+private fun themeWithBackground(color: Int): Theme? =
+    Theme.entries.firstOrNull { it.hasBackground(color) }?.takeIf { it == (Theme.current ?: it) }
 
 // Feed cards draw the row under the title as a fade out of the background, or into a tint that is not the theme's.
-@Export
-fun getGradient(colors: IntArray, positions: FloatArray?): IntArray =
-    if (colors.none { it and ALPHA == ALPHA }) colors else IntArray(colors.size) { themedStop(colors[it]) }
+@Export fun getGradient(colors: IntArray, positions: FloatArray?): IntArray = recolorFade(colors) { themeWithBackground(it)?.background() }
 
-private fun themedStop(stop: Int): Int {
-    val theme = ThemeColor.entries.firstOrNull { stop or ALPHA in it.originals } ?: return stop
-    return theme.resolve(stop) and ALPHA.inv() or (stop and ALPHA)
-}
+// In light theme the bar above a video asks for a black, which has to stay behind its white icons.
+@Export
+fun getAmbientColor(original: Int): Int =
+    Theme.current?.takeIf { it == Theme.DARK || Color.luminance(original.solid) > 0.5f }?.backgroundAsOpaqueAs(original) ?: original
+
+@Export fun isLightColor(color: Int, original: Boolean): Boolean = if (areColorsReplaced) Color.luminance(color) > 0.5f else original
 
 @Export
 fun gradientLoadingScreenEnabled(): Boolean = AppearanceSettings.gradientLoadingScreen.value

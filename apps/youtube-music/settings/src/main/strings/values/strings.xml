@@ -200,4 +200,11 @@
     <string name="section_network">Network</string>
     <string name="kids_miniplayer">Play kids videos in the miniplayer</string>
     <string name="kids_miniplayer_summary">YouTube Music pauses videos made for kids there.</string>
+    <string name="material_you">Material You</string>
+    <string name="material_you_summary">Takes the backgrounds from your wallpaper.</string>
+    <string name="background">Background</string>
+    <string name="custom_background">Custom background</string>
+    <string name="text_color">Text and icons</string>
+    <string name="player_button_color">Player buttons</string>
+    <string name="section_theme">Theme</string>
 </resources>

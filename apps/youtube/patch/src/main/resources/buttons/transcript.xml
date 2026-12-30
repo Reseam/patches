@@ -12,6 +12,6 @@
     android:paddingBottom="0dp"
     android:scaleType="center"
     android:src="@drawable/reseam_transcript"
-    android:tint="@android:color/white"
+    android:tint="@color/reseam_player_button"
     yt:layout_constraintBottom_toTopOf="@+id/quick_actions_container"
     yt:layout_constraintRight_toLeftOf="@+id/fullscreen_button" />

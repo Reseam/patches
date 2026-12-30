@@ -20,6 +20,9 @@ import app.reseam.patch.point
 import app.reseam.patch.resourceRef
 import app.reseam.youtube.controls.bindings.PlayerControls
 
+/** The white of icons on the player that have none of their own. The theme can give it another color. */
+internal const val BUTTON_COLOR = "reseam_player_button"
+internal fun PatchRuntime.addButtonColor() = resources.addColor(BUTTON_COLOR, "#FFFFFFFF")
 private const val AUTO_NS = "http://schemas.android.com/apk/res-auto"
 // Older releases inflate the support library's ConstraintLayout.
 private val CONSTRAINT_LAYOUTS = listOf(
@@ -88,6 +91,7 @@ internal fun PatchRuntime.addPlayerControlButtons() {
         }
     }
 
+    addButtonColor()
     val bold = boldPlayerButtons()
     buttonIcons.values.forEach { icon ->
         if (bold) {
