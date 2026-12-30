@@ -25,7 +25,7 @@ val disableLikeLongPress =
             tiktokSettings,
             section(
                 TikTokSettingsPages.Video,
-                TikTokStrings.sectionOverlay,
+                TikTokStrings.sectionVideoButtons,
                 InterfaceSettings.disableLikeLongPress,
             ),
         )
@@ -39,7 +39,7 @@ val disableLikeLongPress =
 
 private val likeLongPress =
     method("likeLongPress") {
-        inClass(klass("com.ss.android.ugc.aweme.feed.assem.digg.VideoDiggAssem"))
+        inClass(klass(LIKE_BUTTON))
         strings("filter disable long press")
         params(Type.View)
         returns(Type.Boolean)

@@ -33,20 +33,35 @@ val hideSearchSuggestions =
 
         execute {
             gate(InterfaceSettings.hideSearchSuggestions) {
-                suggestionsRequest.alwaysReturn()
+                suggestionsLoad.alwaysReturn()
                 searchPagePreload.alwaysReturn(false)
             }
         }
     }
 
-private val suggestionsRequest =
-    method("suggestionsRequest") {
-        inClass(klass("$MIDDLE_PAGE.core.viewmodel.SuggestWordsViewModel"))
+private val suggestWords = klass("$MIDDLE_PAGE.core.viewmodel.SuggestWordsViewModel")
+
+private val plainSuggestionsRequest =
+    method("plainSuggestionsRequest") {
+        inClass(suggestWords)
         calls {
             owner("com.ss.android.ugc.aweme.search.performance.metrics.SearchMiddleMonitor")
             name("recommendRequestStart")
         }
         returns(Type.Void)
+    }
+
+private val suggestionsRequest =
+    method("suggestionsRequest") {
+        inClass(suggestWords)
+        calls(plainSuggestionsRequest)
+    }
+
+// Shows cached suggestions before it requests new ones.
+private val suggestionsLoad =
+    method("suggestionsLoad") {
+        inClass(klass("com.ss.android.ugc.aweme.search.middle.DynamicSingleIntermediateFragmentNew"))
+        calls(suggestionsRequest)
     }
 
 private val searchPagePreload =

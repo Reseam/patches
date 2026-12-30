@@ -27,7 +27,7 @@ val showPollResults =
             tiktokSettings,
             section(
                 TikTokSettingsPages.Video,
-                TikTokStrings.sectionOverlay,
+                TikTokStrings.sectionComments,
                 InterfaceSettings.showPollResults,
             ),
         )

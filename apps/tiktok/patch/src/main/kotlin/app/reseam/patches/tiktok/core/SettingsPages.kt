@@ -32,6 +32,14 @@ internal object TikTokSettingsPages {
             summary = TikTokStrings.pagePlaybackSummary,
             icon = Vector.lucide("play"),
         )
+    val Navigation =
+        SettingsPage(
+            "navigation",
+            TikTokStrings.pageNavigation,
+            order = 25,
+            summary = TikTokStrings.pageNavigationSummary,
+            icon = Vector.lucide("panel-left"),
+        )
     val SearchAndApp =
         SettingsPage(
             "search_and_app",

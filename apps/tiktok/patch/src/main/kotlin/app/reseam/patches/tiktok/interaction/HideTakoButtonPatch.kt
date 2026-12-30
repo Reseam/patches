@@ -12,9 +12,12 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.tiktok.TikTokPatchStrings
 import app.reseam.patches.tiktok.core.TIKTOK
 import app.reseam.patches.tiktok.core.TikTokSettingsPages
+import app.reseam.patches.tiktok.core.VIDEO_ITEM_PARAMS
 import app.reseam.patches.tiktok.core.tiktokSettings
 import app.reseam.tiktok.settings.InterfaceSettings
 import app.reseam.tiktok.settings.TikTokStrings
+
+private const val FEED_ENTRANCE = "com.ss.android.ugc.aweme.tako.otherpage.feed.mainentrance"
 
 val hideTakoButton =
     patch(TikTokPatchStrings.hideTakoButton) {
@@ -24,23 +27,30 @@ val hideTakoButton =
             tiktokSettings,
             section(
                 TikTokSettingsPages.Video,
-                TikTokStrings.sectionOverlay,
+                TikTokStrings.sectionVideoButtons,
                 InterfaceSettings.hideTakoButton,
             ),
         )
 
         execute {
-            // Also frees the button's slot in the column of buttons on the right.
             gate(InterfaceSettings.hideTakoButton) {
-                takoVisibility.before { param(0).assign(bool(false)) }
+                takoSlotShown.alwaysReturn(false)
+                takoBottomEntrance.alwaysReturnNull()
             }
         }
     }
 
-private val takoVisibility =
-    method("takoVisibility") {
-        inClass(klass("com.ss.android.ugc.aweme.feed.assem.tikbot.TakoAssem"))
-        strings("right_container_chat_gpt")
-        params(Type.Boolean)
-        returns(Type.Void)
+private val takoSlotShown =
+    method("takoSlotShown") {
+        inClass(klass("com.ss.android.ugc.aweme.feed.assem.tikbot.TakoTrigger"))
+        params(VIDEO_ITEM_PARAMS)
+        returns(Type.Boolean)
+    }
+
+private val takoBottomEntrance =
+    method("takoBottomEntrance") {
+        calls {
+            owner("$FEED_ENTRANCE.ui.TakoRightBottomFixedEntrance")
+            name("<init>")
+        }
     }

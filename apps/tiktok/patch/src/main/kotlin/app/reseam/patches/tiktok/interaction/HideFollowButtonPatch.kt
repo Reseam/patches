@@ -12,13 +12,12 @@ import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.tiktok.TikTokPatchStrings
 import app.reseam.patches.tiktok.core.FEED_AVATAR
+import app.reseam.patches.tiktok.core.GONE
 import app.reseam.patches.tiktok.core.TIKTOK
 import app.reseam.patches.tiktok.core.TikTokSettingsPages
 import app.reseam.patches.tiktok.core.tiktokSettings
 import app.reseam.tiktok.settings.InterfaceSettings
 import app.reseam.tiktok.settings.TikTokStrings
-
-private const val GONE = 8
 
 val hideFollowButton =
     patch(TikTokPatchStrings.hideFollowButton) {
@@ -28,7 +27,7 @@ val hideFollowButton =
             tiktokSettings,
             section(
                 TikTokSettingsPages.Video,
-                TikTokStrings.sectionOverlay,
+                TikTokStrings.sectionVideoButtons,
                 InterfaceSettings.hideFollowButton,
             ),
         )

@@ -4,8 +4,8 @@
 package app.reseam.patches.tiktok.playback
 
 import app.reseam.patch.Type
-import app.reseam.patch.after
 import app.reseam.patch.before
+import app.reseam.patch.dex.parameterTypes
 import app.reseam.patch.enumConstant
 import app.reseam.patch.field
 import app.reseam.patch.klass
@@ -39,16 +39,15 @@ val disableQuic =
             val configure = klass("$LOADER.AVMDLDataLoaderConfigure")
             val quicLoader = configure.field("mEnableTTQuicHeLoader")
             val quicLoaderByNetwork = configure.field("mEnableTTQuicHeLoaderCheckWithNetworkType")
-            val transport = klass(transportMode.returnType)
-            val quic = transport.enumConstant("QUIC")
-            val tls = transport.enumConstant("TLS")
             gate(PlaybackSettings.disableQuic) {
                 applyLoaderConfig.before {
                     param(0).set(quicLoader, int(0))
                     param(0).set(quicLoaderByNetwork, int(0))
                 }
-                transportMode.after {
-                    whenEqual(result, staticField(quic)) { returnValue(staticField(tls)) }
+                frontierClient.before {
+                    whenEqual(param(0).field(transport), staticField(quic)) {
+                        param(0).set(transport, staticField(tls))
+                    }
                 }
                 uploaderQuic.alwaysReturn(false)
             }
@@ -57,8 +56,20 @@ val disableQuic =
 
 private val applyLoaderConfig = klass("$LOADER.AVMDLDataLoader").method("setConfigureInternal")
 
-private val transportMode =
-    klass("org.chromium.wschannel.CronetFrontierConnection").method("covertTransportMode")
+private val frontierClient =
+    klass("com.ttnet.org.chromium.net.impl.CronetFrontierClient").method("<init>")
+
+private val transports = klass("transports") { enumConstants("QUIC", "TLS") }
+
+private val quic = transports.enumConstant("QUIC")
+
+private val tls = transports.enumConstant("TLS")
+
+private val transport =
+    frontierClient.field("transport") {
+        owner(frontierClient.parameterTypes.single())
+        type(transports.descriptor)
+    }
 
 private val uploaderQuic =
     klass("com.ss.bduploader.BDUploadUtil").method("xquicAvalilable") { returns(Type.Boolean) }

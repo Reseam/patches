@@ -29,7 +29,7 @@ val settingsGear =
         dependsOn(tiktokSettings)
 
         execute {
-            val gear = resources.id("raw", "icon_gear")?.toInt() ?: error("raw/icon_gear missing")
+            val gear = resourceId("raw", "icon_gear")
             val menuButton =
                 signedOutMenuId.instruction.literal
                     ?: error("No menu button id before the settings route")

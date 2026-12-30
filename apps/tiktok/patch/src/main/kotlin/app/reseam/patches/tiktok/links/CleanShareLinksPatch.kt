@@ -38,7 +38,7 @@ val cleanShareLinks =
 
         execute {
             gate(LinkSettings.cleanShareLinks) {
-                mapOf(shareLink to 0, shareLinkTask to 2).forEach { (builder, url) ->
+                mapOf(shareLink to 0, shareLinkTask to 1).forEach { (builder, url) ->
                     builder.before { param(url).assign(call(ShareLinks.clean, param(url))) }
                     // The builder's first check returns the link as given, before parameters and
                     // shortening.
@@ -82,6 +82,8 @@ private val shareLinkTask =
         flags(AccessFlags.STATIC)
         hasParam(SHARE_PACKAGE)
         paramCount(7)
-        calls { owner(SHARE_SERVICE) }
-        custom { parameterTypes[0] == classDef.descriptor && parameterTypes[2] == Type.String }
+        calls(trackedLink)
     }
+
+private val trackedLink =
+    method("trackedLink") { strings("utm_campaign", "client_share", "share_link_id") }

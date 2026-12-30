@@ -51,7 +51,7 @@ val removeAppShortcuts =
 private val publishShortcuts =
     method("publishShortcuts") {
         inClass(shortcutManager)
-        params(Type.String, Type.Boolean, Type.List)
+        params(Type.String, Type.List, Type.Boolean)
         returns(Type.Void)
     }
 

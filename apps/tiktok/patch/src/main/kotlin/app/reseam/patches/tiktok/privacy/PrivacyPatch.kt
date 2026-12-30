@@ -21,8 +21,6 @@ import app.reseam.tiktok.settings.PrivacySettings
 import app.reseam.tiktok.settings.TikTokStrings
 
 private const val COROUTINE_CONTEXT = "Lkotlin/coroutines/CoroutineContext;"
-private val TELEMETRY_CALLS =
-    setOf("onEvent", "onEventV3", "onMiscEvent", "onInternalEventV3", "flush", "flushAsync")
 
 val privacy =
     patch(TikTokPatchStrings.privacy) {
@@ -41,11 +39,7 @@ val privacy =
         )
 
         execute {
-            gate(PrivacySettings.disableTelemetry) {
-                telemetry.all
-                    .also { check(it.isNotEmpty()) { "No AppLog event calls" } }
-                    .forEach { it.alwaysReturn() }
-            }
+            gate(PrivacySettings.disableTelemetry) { telemetry.alwaysReturn() }
             gate(PrivacySettings.disableWatchHistory) {
                 watchReports.all
                     .also {
@@ -54,19 +48,11 @@ val privacy =
                     .forEach { it.alwaysReturn() }
             }
             gate(PrivacySettings.hideTypingIndicator) { sendTyping.alwaysReturn() }
-            gate(PrivacySettings.disableSearchHistory) {
-                saveHistory.alwaysReturn()
-                recordSearch.alwaysReturn()
-            }
+            gate(PrivacySettings.disableSearchHistory) { saveHistory.alwaysReturn() }
         }
     }
 
-private val telemetry =
-    klass("com.bytedance.applog.AppLog").methods("telemetry") {
-        flags(AccessFlags.STATIC)
-        returns(Type.Void)
-        custom { name in TELEMETRY_CALLS }
-    }
+private val telemetry = method("telemetry") { strings("receive data too big (>1MB)") }
 
 private val watchReports =
     klass("com.ss.android.ugc.aweme.feed.api.AwemeStatsApi").methods("watchReports") {
@@ -87,15 +73,5 @@ private val saveHistory =
     method("saveHistory") {
         strings("block search history, source:")
         params("com.ss.android.ugc.aweme.search.model.SearchHistory", Type.String)
-        returns(Type.Void)
-    }
-
-private val recordSearch =
-    method("recordSearch") {
-        inClass(
-            klass("com.ss.android.ugc.aweme.search.pages.middlepage.history.ManualSearchPvStore")
-        )
-        flags(AccessFlags.STATIC)
-        params(Type.String, Type.String)
         returns(Type.Void)
     }

@@ -3,13 +3,15 @@
 
 package app.reseam.patches.tiktok.playback
 
+import app.reseam.patch.Type
+import app.reseam.patch.before
 import app.reseam.patch.dex.AccessFlags
 import app.reseam.patch.dex.fieldRef
+import app.reseam.patch.field
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.point
-import app.reseam.patch.redirectTo
 import app.reseam.patch.settings.section
 import app.reseam.patches.tiktok.TikTokPatchStrings
 import app.reseam.patches.tiktok.core.TIKTOK
@@ -35,14 +37,12 @@ val keepRefreshRate =
         )
 
         execute {
+            // Allow screenshots replaces the setAttributes calls, so the rate changes where it is
+            // set.
             listOf(playerRefreshRate, startupRefreshRate).forEach {
-                it.point {
-                        invokeVirtual {
-                            owner("android.view.Window")
-                            name("setAttributes")
-                        }
-                    }
-                    .redirectTo(RefreshRate.setAttributes)
+                it.point { field { name(PREFERRED_REFRESH_RATE) } }
+                    .captureArgumentAs("rate", 1, Type.Float)
+                    .before { capture("rate").assign(RefreshRate.preferredRate(capture("rate"))) }
             }
         }
     }

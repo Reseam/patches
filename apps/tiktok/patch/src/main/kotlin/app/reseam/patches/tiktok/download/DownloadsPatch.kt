@@ -5,6 +5,7 @@ package app.reseam.patches.tiktok.download
 
 import app.reseam.patch.Type
 import app.reseam.patch.dex.Opcode
+import app.reseam.patch.field
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.methods
@@ -17,12 +18,12 @@ import app.reseam.patches.tiktok.core.AWEME
 import app.reseam.patches.tiktok.core.TIKTOK
 import app.reseam.patches.tiktok.core.TikTokSettingsPages
 import app.reseam.patches.tiktok.core.tiktokSettings
+import app.reseam.tiktok.download.bindings.DownloadAddress
 import app.reseam.tiktok.download.bindings.DownloadPermission
 import app.reseam.tiktok.settings.DownloadSettings
 import app.reseam.tiktok.settings.TikTokStrings
 
 private const val URL_MODEL = "com.ss.android.ugc.aweme.base.model.UrlModel"
-private const val ACL_COMMON_SHARE = "com.ss.android.ugc.aweme.feed.model.ACLCommonShare"
 
 val downloads =
     patch(TikTokPatchStrings.downloads) {
@@ -58,11 +59,19 @@ val downloads =
                         }
                     }
                     .forEach { it.alwaysReturn() }
-                downloadPermission.after { returnValue(DownloadPermission.untranscoded(result)) }
+                downloadPermissions.forEach {
+                    it.after { returnValue(DownloadPermission.untranscoded(result)) }
+                }
+                commentPhotoWatermark.skip()
             }
             gate(DownloadSettings.downloadAnyPost) {
-                downloadPermission.after { returnValue(DownloadPermission.allow(result)) }
+                downloadPermissions.forEach {
+                    it.after { returnValue(DownloadPermission.allow(result)) }
+                }
                 preventDownload.alwaysReturn(false)
+                listOf(downloadAddress, cleanDownloadAddress).forEach {
+                    it.after { returnValue(DownloadAddress.orPlayAddress(result, thisObject)) }
+                }
             }
         }
     }
@@ -87,9 +96,25 @@ private val imageWatermarks =
         custom { name.startsWith("add") && name.endsWith("ToImage") }
     }
 
-private val downloadPermission =
-    klass("com.ss.android.ugc.aweme.feed.model.AwemeACLShare").method("getDownloadGeneral") {
-        returns(ACL_COMMON_SHARE)
-    }
+private val permissions = klass("com.ss.android.ugc.aweme.feed.model.AwemeACLShare")
+
+// For the share sheet, and for the menu on a long press.
+private val downloadPermissions =
+    listOf(permissions.method("getDownloadGeneral"), permissions.method("getDownloadMaskPanel"))
 
 private val preventDownload = klass(AWEME).method("isPreventDownload") { returns(Type.Boolean) }
+
+private val video = klass("com.ss.android.ugc.aweme.feed.model.Video")
+
+private val downloadAddress = video.method("getDownloadAddr")
+
+private val cleanDownloadAddress = video.method("getDownloadNoWatermarkAddr")
+
+private val commentPhotoWatermark =
+    method("commentPhotoWatermark") { strings("[tiktok_logo]") }
+        .point {
+            invokeVirtual {
+                owner("android.graphics.Canvas")
+                name("drawBitmap")
+            }
+        }

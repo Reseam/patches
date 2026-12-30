@@ -52,7 +52,7 @@ private val midFeedAd =
 private val profileFeedAdFetch =
     method("profileFeedAdFetch") {
         inClass(klass("profileFeedAds") { strings("don't insert: author is empty.") })
-        params(Type.Int, Type.String, Type.String, Type.Int, Type.List)
+        params(Type.Int, Type.String, Type.Int, Type.String, Type.List)
         returns(Type.Void)
     }
 

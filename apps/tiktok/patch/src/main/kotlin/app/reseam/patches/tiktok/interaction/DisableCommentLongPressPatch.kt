@@ -24,7 +24,7 @@ val disableCommentLongPress =
             tiktokSettings,
             section(
                 TikTokSettingsPages.Video,
-                TikTokStrings.sectionOverlay,
+                TikTokStrings.sectionVideoButtons,
                 InterfaceSettings.disableCommentLongPress,
             ),
         )
@@ -32,15 +32,34 @@ val disableCommentLongPress =
         execute {
             gate(InterfaceSettings.disableCommentLongPress) {
                 commentLongPress.alwaysReturn()
+                commentLongClick.alwaysReturn(false)
+                commentLongPressArea.alwaysReturn(false)
             }
         }
     }
 
-// Both the long-click listener and the timed touch listener TikTok uses instead call this to open the emoji options.
+private val videoCommentAssem = klass(COMMENT_BUTTON)
+
+// Both the long-click listener and the timed touch listener TikTok uses instead call this to open
+// the emoji options.
 private val commentLongPress =
     method("commentLongPress") {
-        inClass(klass("com.ss.android.ugc.aweme.feed.assem.videocomment.VideoCommentAssem"))
+        inClass(videoCommentAssem)
         strings("video_comment_button_long_click")
         params()
         returns(Type.Void)
+    }
+
+private val commentLongClick =
+    method("commentLongClick") {
+        name("onLongClick")
+        calls(commentLongPress)
+    }
+
+// The feed ignores its hold for 2x speed while the touch is inside this area.
+private val commentLongPressArea =
+    method("commentLongPressArea") {
+        inClass(videoCommentAssem)
+        params(Type.Float, Type.Float)
+        returns(Type.Boolean)
     }

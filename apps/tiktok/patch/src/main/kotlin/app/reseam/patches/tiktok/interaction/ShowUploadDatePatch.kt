@@ -12,6 +12,7 @@ import app.reseam.patch.points
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.tiktok.TikTokPatchStrings
+import app.reseam.patches.tiktok.core.AWEME
 import app.reseam.patches.tiktok.core.TIKTOK
 import app.reseam.patches.tiktok.core.TikTokSettingsPages
 import app.reseam.patches.tiktok.core.VIDEO_ITEM_PARAMS
@@ -28,7 +29,7 @@ val showUploadDate =
             tiktokSettings,
             section(
                 TikTokSettingsPages.Video,
-                TikTokStrings.sectionOverlay,
+                TikTokStrings.sectionCaptions,
                 InterfaceSettings.showUploadDate,
             ),
         )
@@ -41,20 +42,15 @@ val showUploadDate =
                     .parameterTypes
                     .lastIndexOf("Ljava/lang/String;") + 1
             gate(InterfaceSettings.showUploadDate) {
-                // TikTok's own time, where it shows one, would repeat the date.
+                // TikTok's own time would repeat the date; it shows none without a creation time.
                 authorInfo
                     .points {
-                        invokeStatic {
-                            owner(VIDEO_AUTHOR_INFO_VM)
-                            params(Type.String)
-                            returns(Type.String)
-                        }
+                        calls(createTime)
+                        then { resultOf(Type.Long) }
                     }
-                    .also { check(it.all.isNotEmpty()) { "No author info times" } }
+                    .also { check(it.all.isNotEmpty()) { "No creation time reads" } }
                     .forEach {
-                        next { resultOf(Type.String) }.captureAs("time", Type.String).after {
-                            capture("time").assign(string(""))
-                        }
+                        captureAs("createTime").after { capture("createTime").assign(long(0)) }
                     }
                 authorInfo
                     .points {
@@ -85,5 +81,7 @@ private const val VIDEO_AUTHOR_INFO_VM =
     "com.ss.android.ugc.aweme.feed.assem.videoauthorinfo.VideoAuthorInfoVM"
 
 private val authorInfo = klass(VIDEO_AUTHOR_INFO_VM).method("paramSync2StateAccept")
+
+private val createTime = klass(AWEME).method("getCreateTime")
 
 private val videoItemAweme = klass(VIDEO_ITEM_PARAMS).method("getAweme")

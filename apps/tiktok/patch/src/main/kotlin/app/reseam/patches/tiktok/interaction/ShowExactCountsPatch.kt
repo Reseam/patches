@@ -28,7 +28,7 @@ val showExactCounts =
             tiktokSettings,
             section(
                 TikTokSettingsPages.Video,
-                TikTokStrings.sectionOverlay,
+                TikTokStrings.sectionVideoButtons,
                 InterfaceSettings.showExactCounts,
             ),
         )
