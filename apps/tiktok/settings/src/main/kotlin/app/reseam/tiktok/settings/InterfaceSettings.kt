@@ -24,9 +24,21 @@ object InterfaceSettings : SettingsGroup(TikTokStrings) {
 
     val disableCommentLongPress by toggle(default = false, icon = Vector.lucide("message-circle-off"))
     val disableLikeLongPress by toggle(default = false, icon = Vector.lucide("hand"))
+    val hideEngagementCounts by toggle(default = false, icon = Vector.lucide("hash"))
     val hideFollowButton by toggle(default = false, icon = Vector.lucide("user-x"))
     val hideStoryRing by toggle(default = false, icon = Vector.lucide("circle-dot"))
     val hideTakoButton by toggle(default = false, icon = Vector.lucide("bot-off"))
+    val hideLikeButton by toggle(default = false, icon = Vector.lucide("heart-off"))
+    val hideAuthorPicture by
+        toggle(
+            default = false,
+            icon = Vector.lucide("circle-user"),
+            covers = listOf(hideFollowButton, hideStoryRing),
+        )
+    val hideCommentButton by toggle(default = false, icon = Vector.lucide("message-circle-x"))
+    val hideSaveButton by toggle(default = false, icon = Vector.lucide("bookmark-x"))
+    val hideShareButton by toggle(default = false, icon = Vector.lucide("share-2"))
+    val hideSoundDisc by toggle(default = false, icon = Vector.lucide("disc-3"))
     val showExactCounts by toggle(default = false, icon = Vector.lucide("chart-no-axes-column"))
 
     val disableTako by

@@ -134,6 +134,16 @@
     <string name="hide_follow_button">Hide follow button</string>
     <string name="hide_follow_button_summary">Hides the + under the author\'s picture.</string>
     <string name="hide_story_ring">Hide story rings</string>
+    <string name="hide_like_button">Hide like button</string>
+    <string name="hide_like_button_summary">You can still like a video by double-tapping it.</string>
+    <string name="hide_author_picture">Hide author\'s picture</string>
+    <string name="hide_author_picture_summary">Also hides its follow button and story ring.</string>
+    <string name="hide_comment_button">Hide comment button</string>
+    <string name="hide_save_button">Hide save button</string>
+    <string name="hide_share_button">Hide share button</string>
+    <string name="hide_sound_disc">Hide sound disc</string>
+    <string name="hide_engagement_counts">Hide engagement counts</string>
+    <string name="hide_engagement_counts_summary">Hides the numbers under Like, Comments, Save and Share.</string>
     <string name="hide_quick_comments">Hide quick comments</string>
     <string name="hide_quick_comments_summary">Hides the emoji bar under videos.</string>
     <string name="always_show_seek_bar">Always show the seekbar</string>
