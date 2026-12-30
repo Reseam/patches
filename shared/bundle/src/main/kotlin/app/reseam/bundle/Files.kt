@@ -19,14 +19,18 @@ fun File.readAtomically(): String =
 
 /** Replaces the file's text, so a reader sees the old or the new text but never part of it. */
 @Throws(IOException::class)
-fun File.writeAtomically(text: String) {
+fun File.writeAtomically(text: String) = writeAtomically(text.toByteArray(Charsets.UTF_8))
+
+/** Replaces the file's content, so a reader sees the old or the new content but never part of it. */
+@Throws(IOException::class)
+fun File.writeAtomically(content: ByteArray) {
     val parent = checkNotNull(parentFile) { "$this has no parent directory" }
     if (!parent.isDirectory && !parent.mkdirs()) throw IOException("Cannot create $parent")
     val atomic = AtomicFile(this)
     val output = atomic.startWrite()
     try {
         // Only IOExceptions roll back; other failures leave the pending atomic write in place.
-        output.write(text.toByteArray(Charsets.UTF_8))
+        output.write(content)
         atomic.finishWrite(output)
     } catch (exception: IOException) {
         atomic.failWrite(output)

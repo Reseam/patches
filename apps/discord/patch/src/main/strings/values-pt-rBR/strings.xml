@@ -96,6 +96,8 @@
     <string name="better_stream_quality_description">Transmite sua tela nas resoluções e taxas de quadros do Nitro.</string>
     <string name="better_video_quality">Melhor qualidade de vídeo</string>
     <string name="better_video_quality_description">Envia vídeos em qualidade mais alta. Os limites de envio continuam os mesmos.</string>
+    <string name="call_sounds">Sons de chamada</string>
+    <string name="call_sounds_description">Traz de volta os sons de entrada, saída, transmissões e outros, que o Google Play não entrega a apps modificados. Eles são baixados do Discord.</string>
     <string name="chat_animation_switch">Chave de animações do chat</string>
     <string name="chat_animation_switch_description">Faz a chave de reprodução automática de GIFs também parar as animações de emojis no chat.</string>
     <string name="disable_call_idle">Desativar inatividade em chamadas</string>

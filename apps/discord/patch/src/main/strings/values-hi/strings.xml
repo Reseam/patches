@@ -96,6 +96,8 @@
     <string name="better_stream_quality_description">आपकी स्क्रीन को Nitro वाले रिज़ॉल्यूशन और फ़्रेम रेट पर स्ट्रीम करता है।</string>
     <string name="better_video_quality">बेहतर वीडियो क्वालिटी</string>
     <string name="better_video_quality_description">वीडियो ज़्यादा अच्छी क्वालिटी में अपलोड करता है। अपलोड की सीमा वही रहती है।</string>
+    <string name="call_sounds">कॉल की आवाज़ें</string>
+    <string name="call_sounds_description">जुड़ने, छोड़ने, स्ट्रीम और दूसरी आवाज़ें वापस लाता है, जो Google Play पैच किए गए ऐप को नहीं देता। इन्हें Discord से लेता है।</string>
     <string name="chat_animation_switch">चैट ऐनिमेशन का स्विच</string>
     <string name="chat_animation_switch_description">GIF अपने-आप चलाने वाला स्विच चैट में इमोजी के ऐनिमेशन भी रोकता है।</string>
     <string name="disable_call_idle">कॉल का अपने-आप कटना बंद करें</string>

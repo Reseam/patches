@@ -96,6 +96,8 @@
     <string name="better_stream_quality_description">Streams your screen at the resolutions and frame rates of Nitro.</string>
     <string name="better_video_quality">Better video quality</string>
     <string name="better_video_quality_description">Uploads videos in higher quality. Upload limits stay the same.</string>
+    <string name="call_sounds">Call sounds</string>
+    <string name="call_sounds_description">Brings back the sounds for joining, leaving, streams and more, which Google Play doesn\'t deliver to patched apps. Gets them from Discord.</string>
     <string name="chat_animation_switch">Chat animation switch</string>
     <string name="chat_animation_switch_description">Makes the GIF autoplay switch also stop emoji animations in chat.</string>
     <string name="disable_call_idle">Disable call idle</string>

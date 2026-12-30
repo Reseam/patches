@@ -96,6 +96,8 @@
     <string name="better_stream_quality_description">Nitro의 해상도와 프레임 속도로 화면을 방송합니다.</string>
     <string name="better_video_quality">더 나은 동영상 화질</string>
     <string name="better_video_quality_description">동영상을 더 높은 화질로 업로드합니다. 업로드 한도는 그대로입니다.</string>
+    <string name="call_sounds">통화 소리</string>
+    <string name="call_sounds_description">Google Play가 패치된 앱에 제공하지 않는 참가, 퇴장, 방송 등의 소리를 되살립니다. Discord에서 가져옵니다.</string>
     <string name="chat_animation_switch">채팅 애니메이션 스위치</string>
     <string name="chat_animation_switch_description">GIF 자동 재생 스위치가 채팅의 이모지 애니메이션도 멈추게 합니다.</string>
     <string name="disable_call_idle">통화 대기 종료 사용 중지</string>

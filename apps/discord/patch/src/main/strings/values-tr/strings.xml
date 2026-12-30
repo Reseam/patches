@@ -96,6 +96,8 @@
     <string name="better_stream_quality_description">Ekranınızı Nitro\'nun çözünürlük ve kare hızlarında yayınlar.</string>
     <string name="better_video_quality">Daha iyi video kalitesi</string>
     <string name="better_video_quality_description">Videoları daha yüksek kalitede yükler. Yükleme sınırları aynı kalır.</string>
+    <string name="call_sounds">Arama sesleri</string>
+    <string name="call_sounds_description">Google Play\'in yamalanmış uygulamalara sunmadığı katılma, ayrılma, yayın ve diğer sesleri geri getirir. Sesleri Discord\'dan alır.</string>
     <string name="chat_animation_switch">Sohbet animasyonu anahtarı</string>
     <string name="chat_animation_switch_description">GIF otomatik oynatma anahtarının sohbetteki emoji animasyonlarını da durdurmasını sağlar.</string>
     <string name="disable_call_idle">Arama boşta kalmasını kapat</string>

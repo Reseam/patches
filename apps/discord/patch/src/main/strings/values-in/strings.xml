@@ -96,6 +96,8 @@
     <string name="better_stream_quality_description">Melakukan stream layar Anda dengan resolusi dan frame rate Nitro.</string>
     <string name="better_video_quality">Kualitas video lebih baik</string>
     <string name="better_video_quality_description">Mengupload video dengan kualitas lebih tinggi. Batas upload tetap sama.</string>
+    <string name="call_sounds">Suara panggilan</string>
+    <string name="call_sounds_description">Mengembalikan suara bergabung, keluar, streaming, dan lainnya, yang tidak dikirim Google Play ke aplikasi yang sudah di-patch. Mengambilnya dari Discord.</string>
     <string name="chat_animation_switch">Tombol animasi chat</string>
     <string name="chat_animation_switch_description">Membuat tombol putar otomatis GIF juga menghentikan animasi emoji di chat.</string>
     <string name="disable_call_idle">Nonaktifkan panggilan tidak aktif</string>

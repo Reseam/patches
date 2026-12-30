@@ -96,6 +96,8 @@
     <string name="better_stream_quality_description">Транслирует ваш экран с разрешением и частотой кадров Nitro.</string>
     <string name="better_video_quality">Лучшее качество видео</string>
     <string name="better_video_quality_description">Загружает видео в более высоком качестве. Ограничения на загрузку остаются прежними.</string>
+    <string name="call_sounds">Звуки звонков</string>
+    <string name="call_sounds_description">Возвращает звуки входа, выхода, трансляций и другие, которые Google Play не доставляет пропатченным приложениям. Загружает их с серверов Discord.</string>
     <string name="chat_animation_switch">Переключатель анимаций чата</string>
     <string name="chat_animation_switch_description">Переключатель автовоспроизведения GIF также останавливает анимацию эмодзи в чате.</string>
     <string name="disable_call_idle">Отключить простой в звонке</string>

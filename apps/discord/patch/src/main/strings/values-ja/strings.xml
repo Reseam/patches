@@ -96,6 +96,8 @@
     <string name="better_stream_quality_description">Nitro の解像度とフレームレートで画面を配信します。</string>
     <string name="better_video_quality">動画の画質を上げる</string>
     <string name="better_video_quality_description">動画をより高い画質でアップロードします。アップロードの上限は変わりません。</string>
+    <string name="call_sounds">通話の効果音</string>
+    <string name="call_sounds_description">Google Play がパッチ済みアプリに配信しない、参加、退出、配信などの効果音を元に戻します。Discord から取得します。</string>
     <string name="chat_animation_switch">チャットアニメーションのスイッチ</string>
     <string name="chat_animation_switch_description">GIF 自動再生のスイッチで、チャット内の絵文字アニメーションも止まるようにします。</string>
     <string name="disable_call_idle">通話の無操作切断を無効にする</string>

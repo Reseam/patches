@@ -96,6 +96,8 @@
     <string name="better_stream_quality_description">Streamt deinen Bildschirm in den Auflösungen und Bildraten von Nitro.</string>
     <string name="better_video_quality">Bessere Videoqualität</string>
     <string name="better_video_quality_description">Lädt Videos in höherer Qualität hoch. Die Upload-Limits bleiben gleich.</string>
+    <string name="call_sounds">Anruftöne</string>
+    <string name="call_sounds_description">Bringt die Töne für Beitreten, Verlassen, Streams und mehr zurück, die Google Play nicht an gepatchte Apps liefert. Lädt sie von Discord.</string>
     <string name="chat_animation_switch">Schalter für Chat-Animationen</string>
     <string name="chat_animation_switch_description">Der Schalter für die automatische GIF-Wiedergabe stoppt auch Emoji-Animationen im Chat.</string>
     <string name="disable_call_idle">Anruf-Leerlauf deaktivieren</string>

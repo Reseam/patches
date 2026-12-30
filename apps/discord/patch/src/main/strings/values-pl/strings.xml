@@ -96,6 +96,8 @@
     <string name="better_stream_quality_description">Transmituje ekran w rozdzielczościach i liczbie klatek dostępnych w Nitro.</string>
     <string name="better_video_quality">Lepsza jakość wideo</string>
     <string name="better_video_quality_description">Przesyła filmy w wyższej jakości. Limity przesyłania pozostają bez zmian.</string>
+    <string name="call_sounds">Dźwięki połączeń</string>
+    <string name="call_sounds_description">Przywraca dźwięki dołączania, wychodzenia, transmisji i inne, których Google Play nie dostarcza spatchowanym aplikacjom. Pobiera je z Discorda.</string>
     <string name="chat_animation_switch">Przełącznik animacji w czacie</string>
     <string name="chat_animation_switch_description">Sprawia, że przełącznik autoodtwarzania GIF-ów zatrzymuje też animacje emoji w czacie.</string>
     <string name="disable_call_idle">Wyłącz bezczynność połączenia</string>

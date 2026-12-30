@@ -96,6 +96,8 @@
     <string name="better_stream_quality_description">以 Nitro 的解析度和影格速率直播你的螢幕。</string>
     <string name="better_video_quality">更好的影片畫質</string>
     <string name="better_video_quality_description">以更高畫質上傳影片。上傳限制維持不變。</string>
+    <string name="call_sounds">通話提示音</string>
+    <string name="call_sounds_description">恢復加入、離開、直播等提示音，Google Play 不會向修補後的應用程式提供這些聲音。從 Discord 取得。</string>
     <string name="chat_animation_switch">聊天動畫開關</string>
     <string name="chat_animation_switch_description">讓 GIF 自動播放開關同時停止聊天中的表情符號動畫。</string>
     <string name="disable_call_idle">停用通話閒置</string>

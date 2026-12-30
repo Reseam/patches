@@ -96,6 +96,8 @@
     <string name="better_stream_quality_description">สตรีมหน้าจอด้วยความละเอียดและอัตราเฟรมของ Nitro</string>
     <string name="better_video_quality">คุณภาพวิดีโอดีขึ้น</string>
     <string name="better_video_quality_description">อัปโหลดวิดีโอด้วยคุณภาพที่สูงขึ้น ขีดจำกัดการอัปโหลดยังคงเท่าเดิม</string>
+    <string name="call_sounds">เสียงการโทร</string>
+    <string name="call_sounds_description">นำเสียงเข้าร่วม ออก สตรีม และอื่นๆ กลับมา ซึ่ง Google Play ไม่ส่งให้แอปที่แพตช์แล้ว โดยดึงมาจาก Discord</string>
     <string name="chat_animation_switch">สวิตช์ภาพเคลื่อนไหวในแชท</string>
     <string name="chat_animation_switch_description">ทำให้สวิตช์เล่น GIF อัตโนมัติหยุดภาพเคลื่อนไหวของอีโมจิในแชทด้วย</string>
     <string name="disable_call_idle">ปิดการวางสายเมื่อไม่มีใคร</string>

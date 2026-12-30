@@ -96,6 +96,8 @@
     <string name="better_stream_quality_description">آپ کی اسکرین کو Nitro کی ریزولوشنز اور فریم ریٹس پر اسٹریم کرتا ہے۔</string>
     <string name="better_video_quality">بہتر ویڈیو کوالٹی</string>
     <string name="better_video_quality_description">ویڈیوز کو زیادہ کوالٹی میں اپ لوڈ کرتا ہے۔ اپ لوڈ کی حدیں وہی رہتی ہیں۔</string>
+    <string name="call_sounds">کال کی آوازیں</string>
+    <string name="call_sounds_description">شامل ہونے، چھوڑنے، اسٹریم اور دیگر آوازیں واپس لاتا ہے، جو Google Play پیچ شدہ ایپس کو فراہم نہیں کرتا۔ انہیں Discord سے لیتا ہے۔</string>
     <string name="chat_animation_switch">چیٹ اینیمیشن سوئچ</string>
     <string name="chat_animation_switch_description">GIF آٹو پلے کا سوئچ چیٹ میں ایموجی کی اینیمیشنز بھی بند کر دیتا ہے۔</string>
     <string name="disable_call_idle">خالی کال سے نکالنا غیر فعال کریں</string>

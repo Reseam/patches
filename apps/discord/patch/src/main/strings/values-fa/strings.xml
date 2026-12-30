@@ -96,6 +96,8 @@
     <string name="better_stream_quality_description">صفحه‌نمایشتان را با وضوح و نرخ فریم Nitro استریم می‌کند.</string>
     <string name="better_video_quality">کیفیت بهتر ویدیو</string>
     <string name="better_video_quality_description">ویدیوها را با کیفیت بالاتر بارگذاری می‌کند. محدودیت‌های بارگذاری تغییری نمی‌کند.</string>
+    <string name="call_sounds">صداهای تماس</string>
+    <string name="call_sounds_description">صداهای پیوستن، خروج، پخش زنده و موارد دیگر را برمی‌گرداند که Google Play به برنامه‌های وصله‌شده نمی‌دهد. آن‌ها را از Discord می‌گیرد.</string>
     <string name="chat_animation_switch">کلید پویانمایی گفتگو</string>
     <string name="chat_animation_switch_description">کاری می‌کند که کلید پخش خودکار GIF، پویانمایی ایموجی‌ها را در گفتگو هم متوقف کند.</string>
     <string name="disable_call_idle">غیرفعال کردن قطع تماس بی‌فعالیت</string>
