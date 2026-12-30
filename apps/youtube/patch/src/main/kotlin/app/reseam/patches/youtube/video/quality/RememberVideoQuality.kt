@@ -5,6 +5,7 @@
 package app.reseam.patches.youtube.video.quality
 
 import app.reseam.patch.Type
+import app.reseam.patch.after
 import app.reseam.patch.before
 import app.reseam.patch.classTarget
 import app.reseam.patch.dex.AccessFlags
@@ -18,12 +19,16 @@ import app.reseam.patches.youtube.YouTubePatchStrings
 import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.patches.youtube.core.YouTubeSettingsPages
 import app.reseam.patches.youtube.core.youTubeSettings
+import app.reseam.patches.youtube.internal.highestResolution
+import app.reseam.patches.youtube.internal.implementStreamResolution
+import app.reseam.patches.youtube.internal.lowestResolution
 import app.reseam.patches.youtube.internal.onCreateHook
 import app.reseam.patches.youtube.internal.playerTypeHook
 import app.reseam.patches.youtube.internal.qualityStore
 import app.reseam.patches.youtube.internal.setPlaybackSpeedMethod
 import app.reseam.patches.youtube.internal.storePickedQuality
 import app.reseam.patches.youtube.internal.streamChoice
+import app.reseam.patches.youtube.internal.streamsWithinLimits
 import app.reseam.patches.youtube.internal.videoInformationHook
 import app.reseam.patches.youtube.internal.videoQualityClass
 import app.reseam.youtube.quality.bindings.RememberVideoQuality
@@ -76,6 +81,10 @@ val rememberVideoQuality = patch(YouTubePatchStrings.rememberVideoQuality) {
         onCreateHook(RememberVideoQuality.newVideoStarted)
         streamChoice.before {
             RememberVideoQuality.choosingStream(thisObject.fieldOfType(qualityStore.descriptor), param(2))
+        }
+        implementStreamResolution()
+        streamsWithinLimits.after {
+            result.assign(RememberVideoQuality.closestToPicked(result, thisObject.field(lowestResolution), thisObject.field(highestResolution)))
         }
         RememberVideoQuality.storeQuality.implement {
             storePickedQuality(store = param(0), resolution = param(1), playback = param(2))

@@ -14,6 +14,8 @@ import app.reseam.patch.patch
 import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.youtube.miniplayer.bindings.MiniplayerRect
 
+private const val SELF_PLACED_MINIPLAYER = 45866746L
+
 /** Lets the extension choose where the player goes when it is minimized. */
 val miniplayerRectHook = patch {
     compatibleWith(YOUTUBE)
@@ -26,6 +28,7 @@ val miniplayerRectHook = patch {
             param(0).cast(floatingRect.owner).call(floatingRect, param(1))
             returnVoid()
         }
+        overrideOptionalBooleanFeature(SELF_PLACED_MINIPLAYER, MiniplayerRect.placesItself)
     }
 }
 

@@ -9,6 +9,7 @@ package app.reseam.youtube.theme
 import android.graphics.Color
 import app.reseam.bundle.Logger
 import app.reseam.runtime.Export
+import app.reseam.youtube.colors.chosen
 import app.reseam.youtube.core.debug
 import app.reseam.youtube.settings.PlayerControlsSettings
 import com.airbnb.lottie.LottieAnimationView
@@ -25,7 +26,7 @@ private val customGradient =
     if (customEnabled)
         intArrayOf(
             PlayerControlsSettings.seekbarCustomColorPrimary.value,
-            PlayerControlsSettings.seekbarCustomColorAccent.value,
+            PlayerControlsSettings.seekbarCustomColorAccent.chosen ?: PlayerControlsSettings.seekbarCustomColorPrimary.value,
         )
     else intArrayOf(originalColor, 0xFFFF2791.toInt())
 private val customColor = customGradient[0]

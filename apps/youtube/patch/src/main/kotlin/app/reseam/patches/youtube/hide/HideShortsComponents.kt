@@ -7,7 +7,6 @@ package app.reseam.patches.youtube.hide
 import app.reseam.patch.PatchRuntime
 import app.reseam.patch.Type
 import app.reseam.patch.after
-import app.reseam.patch.method
 import app.reseam.patch.methods
 import app.reseam.patch.patch
 import app.reseam.patch.points
@@ -17,6 +16,7 @@ import app.reseam.patches.youtube.YouTubePatchStrings
 import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.patches.youtube.core.YouTubeSettingsPages
 import app.reseam.patches.youtube.core.youTubeSettings
+import app.reseam.patches.youtube.internal.browsePageHook
 import app.reseam.patches.youtube.internal.engagementPanelHook
 import app.reseam.patches.youtube.internal.navigationBarHook
 import app.reseam.patches.youtube.internal.pageTabsHook
@@ -48,7 +48,7 @@ val hideShortsComponents = patch(YouTubePatchStrings.hideShortsComponents) {
         default = false,
     )
 
-    dependsOn(lithoFilter, engagementPanelHook, playerTypeHook, navigationBarHook, pageTabsHook, youTubeSettings)
+    dependsOn(lithoFilter, browsePageHook, engagementPanelHook, playerTypeHook, navigationBarHook, pageTabsHook, youTubeSettings)
     settings(
         youTubeSettings,
         section(

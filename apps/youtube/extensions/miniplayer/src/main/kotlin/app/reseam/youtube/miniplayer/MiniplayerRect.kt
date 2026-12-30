@@ -23,6 +23,11 @@ fun place(sizing: Any, rect: Rect): Rect {
     return if (closesOnMinimize) placed.belowScreen() else placed
 }
 
+/** Whether YouTube uses its newer miniplayer, which has a size and place of its own and never asks for ours. */
+@Export
+fun placesItself(original: Boolean): Boolean =
+    original && !PlayerSettings.compactMiniplayer.value && !PlayerSettings.disableMiniplayer.value && customWidthDip == null
+
 @Export external fun moveTo(sizing: Any, rect: Rect)
 
 /** Asks for the place again after what it depends on changed; YouTube itself only asks when it moves the miniplayer. */

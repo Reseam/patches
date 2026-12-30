@@ -67,6 +67,22 @@ fun choosingStream(store: Any, playback: String?) {
 
 @Export external fun storeQuality(store: Any, resolution: Int, playback: String)
 
+/** Implemented on the app's streams by the patch. */
+@Export
+interface Stream {
+    @Export fun patch_getResolution(): Int
+}
+
+/** The best of [streams] when a video has none as high as the picked quality, for which both limits are the same. */
+@Export
+fun closestToPicked(streams: List<*>, lowest: Int, highest: Int): List<*> {
+    if (lowest != highest) return streams
+    val best = streams.maxOfOrNull { (it as Stream).patch_getResolution() } ?: return streams
+    if (best >= lowest) return streams
+    Logger.debug { "No stream at $lowest, playing $best" }
+    return streams.filter { (it as Stream).patch_getResolution() == best }
+}
+
 @Export
 fun newVideoStarted(controller: VideoInformation.PlaybackController) {
     VideoQuality.setDesiredResolution { defaultQualityResolution }

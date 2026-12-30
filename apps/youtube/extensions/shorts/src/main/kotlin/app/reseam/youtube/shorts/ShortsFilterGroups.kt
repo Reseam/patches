@@ -9,12 +9,13 @@ import app.reseam.youtube.core.Proto
 import app.reseam.youtube.litho.FilterGroup.ByteArrayFilterGroup
 import app.reseam.youtube.litho.FilterRule
 import app.reseam.youtube.litho.LithoComponent
+import app.reseam.youtube.litho.TreeFact
+import app.reseam.youtube.navigation.BrowsePage
 import app.reseam.youtube.navigation.NavigationBar
 import app.reseam.youtube.player.EngagementPanel
 import app.reseam.youtube.player.PlayerType
 import app.reseam.youtube.settings.AdsSettings
 import app.reseam.youtube.settings.ShortsSettings
-import java.util.WeakHashMap
 
 private val LithoComponent.isPlayerOverlay: Boolean
     get() = playerOverlayPrefixes.any(path::startsWith)
@@ -25,7 +26,15 @@ private val LithoComponent.isCarouselPill: Boolean
 
 private val SHORTS_CARDS = listOf("compact_video", "video_lockup_with_attachment", "video_card")
 
-private val cardDecisions = WeakHashMap<ByteArray, Boolean>()
+private val feedSettings =
+    listOf(
+        ShortsSettings.hideShortsHome,
+        ShortsSettings.hideShortsSubscriptions,
+        ShortsSettings.hideShortsChannel,
+        ShortsSettings.hideShortsSearch,
+        ShortsSettings.hideShortsVideoDescription,
+        ShortsSettings.hideShortsRelatedVideos,
+    )
 
 private val playerOverlayPrefixes =
     listOf("reel_channel_bar.e", "reel_metapanel.e", "reel_player_overlay.e")
@@ -71,29 +80,29 @@ internal class ShortsFilterGroups {
 
     // Every component of a card is hidden with it, since a hidden card alone comes back when the feed is laid out
     // again. A card that is its own tree shares that tree with its components, so it is read once.
+    private val cardIsShort = TreeFact(::opensShortsPlayer)
+
     private fun cardOpensShortsPlayer(component: LithoComponent): Boolean {
         if (SHORTS_CARDS.none { component.identifier.startsWith("$it.e") }) return opensShortsPlayer(component.elementBuffer)
-        val tree = component.buffer
-        return synchronized(cardDecisions) { cardDecisions[tree] }
-            ?: opensShortsPlayer(tree).also { synchronized(cardDecisions) { cardDecisions[tree] = it } }
+        return cardIsShort[component.buffer]
     }
 
     val identifierGroups =
         arrayOf(
             FilterRule(null, "shorts_shelf", "inline_shorts", "shorts_grid", "shorts_video_cell") {
-                shouldHideShortsFeedItems()
+                hidesShortsAround(it)
             },
             FilterRule(ShortsSettings.hideShortsChannel, "shorts_pivot_item"),
             FilterRule(null, "shelf_header.e") {
                 it.index == 0 &&
-                    (isChannelShortsShelfHeader(it) || isShortsShelfHeader(it) && shouldHideShortsFeedItems())
+                    (isChannelShortsShelfHeader(it) || isShortsShelfHeader(it) && hidesShortsAround(it))
             },
         )
 
     val pathGroups =
         arrayOf(
             FilterRule(null, *SHORTS_CARDS.map { "$it.e" }.toTypedArray()) {
-                shouldHideShortsFeedItems() && cardOpensShortsPlayer(it)
+                hidesShortsAround(it) && cardOpensShortsPlayer(it)
             },
             FilterRule(ShortsSettings.hideShortsJoinButton, "sponsor_button") {
                 it.isPlayerOverlay
@@ -153,23 +162,21 @@ internal class ShortsFilterGroups {
         )
 }
 
-internal fun shouldHideShortsFeedItems(): Boolean {
-    val hideHome = ShortsSettings.hideShortsHome.value
-    val hideSubscriptions = ShortsSettings.hideShortsSubscriptions.value
-    val hideSearch = ShortsSettings.hideShortsSearch.value
-    val hideDescription = ShortsSettings.hideShortsVideoDescription.value
-    val hideRelated = ShortsSettings.hideShortsRelatedVideos.value
-    if (!hideHome && !hideSubscriptions && !hideSearch && !hideDescription && !hideRelated) return false
+private fun hidesShortsAround(component: LithoComponent): Boolean {
+    if (feedSettings.none { it.value }) return false
+    component.originPage?.let { return hidesShortsOn(it) }
     if (PlayerType.current.isMaximizedOrFullscreen) {
         val descriptionOpen = EngagementPanel.openPanelId == "video-description-ep-identifier"
-        return if (descriptionOpen) hideDescription else hideRelated
+        return (if (descriptionOpen) ShortsSettings.hideShortsVideoDescription else ShortsSettings.hideShortsRelatedVideos).value
     }
-    if (NavigationBar.isSearchBarActive) return hideSearch
-    if (!hideHome && !hideSubscriptions) return false
-    return when (NavigationBar.NavigationButton.selectedNavigationButton) {
-        NavigationBar.NavigationButton.SUBSCRIPTIONS -> hideSubscriptions
-        // The watch history and playlists are the user's own lists.
-        NavigationBar.NavigationButton.LIBRARY -> false
-        else -> hideHome
-    }
+    if (NavigationBar.isSearchBarActive) return ShortsSettings.hideShortsSearch.value
+    return hidesShortsOn(BrowsePage.id ?: NavigationBar.NavigationButton.selectedNavigationButton?.page ?: BrowsePage.HOME)
 }
+
+private fun hidesShortsOn(page: String): Boolean =
+    when {
+        page == BrowsePage.SUBSCRIPTIONS -> ShortsSettings.hideShortsSubscriptions.value
+        page.startsWith(BrowsePage.CHANNEL_PREFIX) -> ShortsSettings.hideShortsChannel.value
+        BrowsePage.isOwnList(page) -> false
+        else -> ShortsSettings.hideShortsHome.value
+    }

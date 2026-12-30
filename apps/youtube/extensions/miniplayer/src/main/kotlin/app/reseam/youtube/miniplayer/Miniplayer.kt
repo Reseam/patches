@@ -17,10 +17,12 @@ import app.reseam.youtube.settings.PlayerSettings
 private const val DEFAULT_WIDTH_DIP = 192
 private const val SCREEN_MARGIN_DIP = 15
 
+internal val customWidthDip: Int?
+    get() = PlayerSettings.miniplayerWidthDip.value.toIntOrNull()?.takeIf { it != DEFAULT_WIDTH_DIP }
+
 @Export
 fun width(original: Int): Int {
-    val requested = PlayerSettings.miniplayerWidthDip.value.toIntOrNull() ?: return original
-    if (requested == DEFAULT_WIDTH_DIP) return original
+    val requested = customWidthDip ?: return original
     val resources = YouTubeContext.applicationContext.resources
     val metrics = resources.displayMetrics
     val maximum =
