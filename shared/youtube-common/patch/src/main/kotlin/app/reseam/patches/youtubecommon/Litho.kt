@@ -183,6 +183,13 @@ val componentWithNewId = method("componentWithNewId") {
     calls { owner("java.util.concurrent.atomic.AtomicInteger") }
 }
 
+internal const val COMPONENT_OBSERVER = "com.google.android.libraries.elements.interfaces.ComponentObserver"
+
+internal val componentObserved = method("component observed") {
+    stringsStartingWith("Error materializing ComponentType")
+    returns("io.grpc.Status")
+}
+
 // An element renders its component once and keeps it in its state until its builder changes. Elements that depend on
 // the space they get, as on a channel's Videos tab, have a class of their own.
 val elementRenders = methods("elementRenders") {

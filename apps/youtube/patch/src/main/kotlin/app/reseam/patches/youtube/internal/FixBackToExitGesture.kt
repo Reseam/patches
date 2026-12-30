@@ -18,7 +18,6 @@ import app.reseam.patches.youtube.core.MAIN_ACTIVITY
 import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.youtube.misc.bindings.FixBackToExitGesture
 
-private const val RECYCLER_VIEW = "android.support.v7.widget.RecyclerView"
 private const val ITERATOR = "java.util.Iterator"
 
 /**

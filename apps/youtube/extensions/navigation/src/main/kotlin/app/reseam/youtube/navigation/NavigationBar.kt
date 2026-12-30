@@ -151,14 +151,14 @@ object NavigationBar {
         val page: String?,
         vararg names: String,
     ) {
-        HOME("FEwhat_to_watch", "PIVOT_HOME", "TAB_HOME_CAIRO"),
+        HOME(BrowsePage.HOME, "PIVOT_HOME", "TAB_HOME_CAIRO"),
         SHORTS("FEshorts", "TAB_SHORTS", "TAB_SHORTS_CAIRO"),
         CREATE("FEuploads", "CREATION_TAB_LARGE", "CREATION_TAB_LARGE_CAIRO", "ADD_CIRCLE_OUTLINE"),
         EXPLORE(null, "TAB_EXPLORE"),
-        SUBSCRIPTIONS("FEsubscriptions", "PIVOT_SUBSCRIPTIONS", "TAB_SUBSCRIPTIONS_CAIRO"),
+        SUBSCRIPTIONS(BrowsePage.SUBSCRIPTIONS, "PIVOT_SUBSCRIPTIONS", "TAB_SUBSCRIPTIONS_CAIRO"),
         NOTIFICATIONS("FEactivity", "TAB_ACTIVITY", "TAB_ACTIVITY_CAIRO"),
         LIBRARY(
-            "FElibrary",
+            BrowsePage.LIBRARY,
             "YOU_LIBRARY_DUMMY_PLACEHOLDER_NAME",
             "ACCOUNT_CIRCLE",
             "ACCOUNT_CIRCLE_CAIRO",

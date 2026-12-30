@@ -9,7 +9,7 @@ import android.util.LruCache
 import app.reseam.bundle.Logger
 import app.reseam.bundle.mainThreadHandler
 import app.reseam.runtime.Export
-import app.reseam.youtube.core.InnerTube
+import app.reseam.youtube.core.Videos
 import app.reseam.youtube.core.debug
 import app.reseam.youtube.playback.PlayingVideo
 import java.util.concurrent.Executors
@@ -44,7 +44,7 @@ fun onQueue(response: ByteArray) {
 private fun lookUp(videoId: String) {
     songs.put(videoId, Verdict())
     lookups.execute {
-        val isAi = InnerTube.isMadeWithAi(videoId)
+        val isAi = Videos.isMadeWithAi(videoId)
         main.post {
             songs.get(videoId)?.isAi = isAi
             if (videoId == playing) skipIfAi(videoId)

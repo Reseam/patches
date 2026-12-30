@@ -5,13 +5,12 @@ package app.reseam.youtube.misc
 
 import android.text.format.DateFormat
 import app.reseam.runtime.Export
-import app.reseam.youtube.core.InnerTube
 import app.reseam.youtube.core.Proto
 import app.reseam.youtube.core.ProtoTree
+import app.reseam.youtube.core.Videos
 import app.reseam.youtube.litho.Card
 import app.reseam.youtube.litho.CardLines
 import app.reseam.youtube.litho.Filter
-import app.reseam.youtube.litho.VideoLockup
 import app.reseam.youtube.litho.VideoLookup
 import app.reseam.youtube.settings.FeedSettings
 import java.time.Duration
@@ -21,7 +20,7 @@ import java.time.ZoneId
 import java.time.format.DateTimeFormatter
 import java.util.Locale
 
-private val published = VideoLookup("UploadDate") { videoId -> InnerTube.publishDate(videoId)?.let { OffsetDateTime.parse(it).toInstant() } }
+private val published = VideoLookup("UploadDate") { videoId -> Videos.publishDate(videoId)?.let { OffsetDateTime.parse(it).toInstant() } }
 
 @Export
 class UploadDatesFilter : Filter() {
@@ -34,7 +33,7 @@ private fun withUploadDate(card: Card, tree: ByteArray): ByteArray {
     if (FeedSettings.uploadDates.value.isEmpty()) return tree
     val videoId = card.tap(tree)?.videoId ?: return tree
     // A live or upcoming video has no length, and says how many are watching where others say their age.
-    if ((card == Card.LOCKUP || card == Card.PLAYLIST_ROW) && VideoLockup.of(tree)?.durationSeconds == null) return tree
+    if ((card == Card.LOCKUP || card == Card.PLAYLIST_ROW) && card.lengthSeconds(tree) == null) return tree
     return card.withAge(tree) { published[videoId]?.let { label(it, card) } }
 }
 
@@ -49,8 +48,9 @@ private fun label(uploaded: Instant, card: Card): String? {
 }
 
 private val COMPACT_DETAILS = listOf(25, 1, 2)
-private const val COMPACT_PLAIN = 3
-private const val COMPACT_STYLED = 66
+private val SHELF_DETAILS = listOf(1, 1, 2)
+private const val DETAILS_PLAIN = 3
+private const val DETAILS_STYLED = 66
 private val SHORT_DETAILS = listOf(17, 23, 4, 1, 2)
 
 private const val TEXT = 1
@@ -61,17 +61,19 @@ private const val RUN_START = 1
 private fun Card.withAge(tree: ByteArray, date: () -> String?): ByteArray =
     when (this) {
         Card.NEW_LOCKUP -> ProtoTree.rewriteAt(tree, element + CardLines.NEW_LOCKUP + CardLines.LINE) { rowWithDate(it, date) }
-        Card.LOCKUP, Card.PLAYLIST_ROW -> ProtoTree.rewriteAt(tree, element + listOf(18, 1, 21) + CardLines.LINES + CardLines.LINE) { rowWithDate(it, date) }
-        Card.COMPACT_VIDEO -> ProtoTree.rewriteAt(tree, element + COMPACT_DETAILS) { details ->
-            Proto.rewriteLength(details) { number, value ->
-                when (number) {
-                    COMPACT_PLAIN -> value.decodeToString().let { text -> dated(text, date)?.encodeToByteArray() } ?: value
-                    COMPACT_STYLED -> textWithDate(value, date)
-                    else -> value
-                }
-            }
-        }
+        Card.LOCKUP, Card.PLAYLIST_ROW -> ProtoTree.rewriteAt(tree, element + Card.LOCKUP_LINES + CardLines.LINE) { rowWithDate(it, date) }
+        Card.COMPACT_VIDEO -> ProtoTree.rewriteAt(tree, element + COMPACT_DETAILS) { detailsWithDate(it, date) }
+        Card.SHELF_VIDEO -> ProtoTree.rewriteAt(tree, element + SHELF_DETAILS) { detailsWithDate(it, date) }
         Card.SHORT -> ProtoTree.rewriteAt(tree, element + SHORT_DETAILS) { textWithDate(it, date) }
+    }
+
+private fun detailsWithDate(details: ByteArray, date: () -> String?): ByteArray =
+    Proto.rewriteLength(details) { number, value ->
+        when (number) {
+            DETAILS_PLAIN -> value.decodeToString().let { text -> dated(text, date)?.encodeToByteArray() } ?: value
+            DETAILS_STYLED -> textWithDate(value, date)
+            else -> value
+        }
     }
 
 private fun rowWithDate(row: ByteArray, date: () -> String?): ByteArray {

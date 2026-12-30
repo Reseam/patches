@@ -5,7 +5,7 @@ package app.reseam.youtube.ailabels
 
 import app.reseam.ailabels.Post
 import app.reseam.youtube.captions.downloadCues
-import app.reseam.youtube.core.InnerTube
+import app.reseam.youtube.core.Videos
 import app.reseam.youtube.litho.VideoLookup
 
 private const val DOMAIN = "youtube"
@@ -18,7 +18,7 @@ private val SPACE = Regex("\\s+")
 internal val transcripts = VideoLookup("Transcript", ::transcript)
 
 private fun transcript(videoId: String): Post? {
-    val captions = InnerTube.captions(videoId)
+    val captions = Videos.captions(videoId)
     val spoken = captions.spoken ?: return null
     return Post(
         domain = DOMAIN,

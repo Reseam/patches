@@ -15,6 +15,7 @@ import app.reseam.youtube.core.YouTubeContext
 import app.reseam.youtube.core.bytes
 import app.reseam.youtube.core.string
 import app.reseam.youtube.navigation.Commands
+import app.reseam.youtube.navigation.addRow
 import app.reseam.youtube.savetodevice.OFFLINE_ENDPOINT_ID
 import app.reseam.youtube.savetodevice.OFFLINE_PLAYLIST_ENDPOINT
 import app.reseam.youtube.savetodevice.OFFLINE_VIDEO_ENDPOINT
@@ -128,11 +129,10 @@ fun onPageMenuItem(command: ByteArray) {
 fun addToPageMenu(menu: Menu, items: SparseArray<*>) {
     val playlistId = pagePlaylistId ?: return
     if (!DownloadSettings.unlockDownloads.value && !isPlaylistSaved(YouTubeContext.applicationContext, playlistId)) return
-    menu.add(Menu.NONE, Menu.NONE, items.size(), YouTubeSaveToDeviceStrings.saveToDevice).setOnMenuItemClickListener {
+    menu.addRow(YouTubeSaveToDeviceStrings.saveToDevice, order = items.size()) {
         YouTubeContext.mainActivity?.let { activity ->
             savePlaylist(activity, playlistId) { Commands.route(downloadPlaylist(playlistId)) }
         }
-        true
     }
 }
 

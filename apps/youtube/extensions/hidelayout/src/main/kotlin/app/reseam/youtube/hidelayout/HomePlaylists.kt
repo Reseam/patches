@@ -7,13 +7,14 @@ package app.reseam.youtube.hidelayout
 
 import app.reseam.runtime.Export
 import app.reseam.youtube.litho.Card
+import app.reseam.youtube.litho.CardFacts
+import app.reseam.youtube.navigation.BrowsePage
 
-private const val HOME = "FEwhat_to_watch"
 internal const val MIX = "RD"
 
 /** Whether [tree] is a card YouTube sent for Home that plays a playlist, which courses and podcasts are too. */
 @Export
 fun isHomePlaylist(tree: ByteArray?): Boolean {
-    val tap = tree?.let { Card.of(it)?.tap(it) } ?: return false
-    return tap.page == HOME && tap.playlistId?.startsWith(MIX) == false
+    if (tree == null || CardFacts.originPage[tree] != BrowsePage.HOME) return false
+    return Card.of(tree)?.tap(tree)?.playlistId?.startsWith(MIX) == false
 }

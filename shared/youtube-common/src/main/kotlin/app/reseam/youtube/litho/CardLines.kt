@@ -13,7 +13,7 @@ object CardLines {
     val NEW_LOCKUP = listOf(1, 8179, 3) + LINES
     const val LINE = 1
     const val ENTRY_TEXT = 2
-    private const val ENTRY = 1
+    const val ENTRY = 1
     private const val ENTRY_ICON = 6
 
     /** Which entry of [line] is the age, right after the views and their icon; null when one text holds them all. */

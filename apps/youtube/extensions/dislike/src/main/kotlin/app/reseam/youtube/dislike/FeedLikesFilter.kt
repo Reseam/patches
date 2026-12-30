@@ -9,8 +9,10 @@ import app.reseam.youtube.core.ProtoTree
 import app.reseam.youtube.core.formatCount
 import app.reseam.youtube.core.formatPercentage
 import app.reseam.youtube.core.string
+import app.reseam.youtube.litho.Card
+import app.reseam.youtube.litho.CardLines
 import app.reseam.youtube.litho.Filter
-import app.reseam.youtube.litho.VideoLockup
+import app.reseam.youtube.litho.bytesInElement
 import app.reseam.youtube.litho.valueOrRenderLater
 import app.reseam.youtube.settings.VideoSettings
 import app.reseam.youtube.settings.YouTubeStrings
@@ -28,15 +30,17 @@ private const val WORD_JOINER = "\u2060"
 @Export
 class FeedLikesFilter : Filter() {
     init {
-        addTreeRewrite(VideoLockup.TREE, ::withLikes)
+        addTreeRewrite(Card.LOCKUP.tree, ::withLikes)
     }
 }
 
+private val FIRST_ROW = Card.LOCKUP.element + Card.LOCKUP_LINES + listOf(CardLines.LINE, CardLines.ENTRY, CardLines.ENTRY_TEXT, TEXT)
+
 private fun withLikes(tree: ByteArray): ByteArray {
     if (!VideoSettings.rydEnabled.value || !VideoSettings.rydFeedLikes.value) return tree
-    val card = VideoLockup.of(tree) ?: return tree
-    val row = card.firstRow ?: return tree
-    val votes = getFetchForVideoId(card.videoId).votes.valueOrRenderLater()?.takeIf { it.likeCount + it.dislikeCount > 0 } ?: return tree
+    val videoId = Card.LOCKUP.tap(tree)?.videoId ?: return tree
+    val row = bytesInElement(tree, FIRST_ROW)?.decodeToString() ?: return tree
+    val votes = getFetchForVideoId(videoId).votes.valueOrRenderLater()?.takeIf { it.likeCount + it.dislikeCount > 0 } ?: return tree
     val likes = YouTubeStrings.rydFeedLikesText(formatCount(votes.likeCount), formatPercentage(1 - votes.dislikePercentage))
     return ProtoTree.rewriteDeep(tree) { _, value -> rowWithLikes(value, row, likes) }
 }

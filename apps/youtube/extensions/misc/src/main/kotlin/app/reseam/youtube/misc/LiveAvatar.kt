@@ -7,8 +7,8 @@ package app.reseam.youtube.misc
 
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.Endpoints
-import app.reseam.youtube.core.InnerTube
 import app.reseam.youtube.core.Proto
+import app.reseam.youtube.core.Videos
 import app.reseam.youtube.core.decodeUrlToken
 import app.reseam.youtube.navigation.Commands
 
@@ -30,7 +30,7 @@ fun openChannel(endpoint: ByteArray): Boolean {
     if (source != SOURCE_LIVE_RING) return false
     val videoId = Proto.string(watch, Endpoints.WATCH_VIDEO_ID) ?: return false
     // Without the channel, the tap does what YouTube would have done.
-    InnerTube.channelId(videoId) { channelId ->
+    Videos.channelId(videoId) { channelId ->
         if (channelId == null || !Commands.openChannel(channelId)) Commands.openVideo(videoId)
     }
     return true

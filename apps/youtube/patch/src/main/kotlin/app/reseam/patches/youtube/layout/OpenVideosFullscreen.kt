@@ -9,12 +9,12 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.youtube.YouTubePatchStrings
 import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.patches.youtube.core.YouTubeSettingsPages
-import app.reseam.patches.youtube.internal.mainActivityHook
 import app.reseam.patches.youtube.core.mainActivityOnCreate
 import app.reseam.patches.youtube.core.youTubeSettings
+import app.reseam.patches.youtube.internal.mainActivityHook
 import app.reseam.patches.youtube.internal.openVideosFullscreenHook
 import app.reseam.patches.youtube.internal.playerTypeHook
-import app.reseam.patches.youtube.player.videoViewLayout
+import app.reseam.patches.youtubecommon.videoViewLayout
 import app.reseam.youtube.playerui.bindings.OpenVideosFullscreen
 import app.reseam.youtube.settings.PlayerSettings
 import app.reseam.youtube.settings.YouTubeStrings

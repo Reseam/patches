@@ -17,8 +17,6 @@ import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patch.points
 import app.reseam.patch.redirectTo
-import app.reseam.patch.settings.ToggleSetting
-import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.youtube.YouTubePatchStrings
 import app.reseam.patches.youtube.core.YOUTUBE
@@ -26,38 +24,11 @@ import app.reseam.patches.youtube.core.YouTubeSettingsPages
 import app.reseam.patches.youtube.core.youTubeSettings
 import app.reseam.patches.youtube.internal.bottomControls
 import app.reseam.patches.youtube.internal.overrideBooleanFeature
+import app.reseam.patches.youtube.internal.playerLayoutInitializer
+import app.reseam.patches.youtube.internal.skipInflationWhen
 import app.reseam.youtube.playerui.bindings.HidePlayerOverlayButtons
 import app.reseam.youtube.settings.PlayerOverlaySettings
 import app.reseam.youtube.settings.YouTubeStrings
-
-/** The initializer is shared with HideAutoplayPreview; both patches must edit the same method. */
-val playerLayoutInitializer = methodTarget("player layout initializer") {
-    val previous = resources.id("id", "player_control_previous_button_touch_area")?.toLong()
-        ?: error("id/player_control_previous_button_touch_area is missing")
-    method("player layout initializer") {
-        flags(AccessFlags.PUBLIC or AccessFlags.FINAL)
-        params()
-        returns(Type.Void)
-        literals(previous)
-    }.method
-}
-
-/** Both overlay patches guard the ViewStub call in this shared initializer. */
-fun app.reseam.patch.MethodTarget.skipInflationWhen(
-    resourceId: Long,
-    setting: ToggleSetting,
-) {
-    gate(setting) {
-        point("ViewStub inflate for $resourceId") {
-            literal(resourceId)
-        }.next { checkCast("android.view.ViewStub") }.next {
-            invokeVirtual {
-                params("android.view.ViewStub", Type.Int)
-                returns(Type.Void)
-            }
-        }.skip()
-    }
-}
 
 internal val subtitleButtonController = methodTarget("subtitle button controller") {
     val label = resources.id("string", "accessibility_captions_button_name")?.toLong()

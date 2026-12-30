@@ -14,14 +14,12 @@ import app.reseam.patch.classTarget
 import app.reseam.patch.dex.Opcode
 import app.reseam.patch.dex.methodRef
 import app.reseam.patch.dex.opcode
-import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.methodTarget
 import app.reseam.patch.methods
 import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patch.points
-import app.reseam.patch.reserveLocal
 import app.reseam.patch.settings.section
 import app.reseam.patches.bundle.addNativeLibrary
 import app.reseam.patches.youtube.YouTubePatchStrings
@@ -29,12 +27,16 @@ import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.patches.youtube.core.YouTubeSettingsPages
 import app.reseam.patches.youtube.core.mainActivityOnCreate
 import app.reseam.patches.youtube.core.youTubeSettings
+import app.reseam.patches.youtube.internal.MENU
+import app.reseam.patches.youtube.internal.SPARSE_ARRAY
+import app.reseam.patches.youtube.internal.afterMenuItemClick
 import app.reseam.patches.youtube.internal.commandRouter
+import app.reseam.patches.youtube.internal.createPageMenu
 import app.reseam.patches.youtube.internal.intentResolverConstructor
 import app.reseam.patches.youtube.internal.mainActivityHook
-import app.reseam.patches.youtube.internal.menuSheetTap
+import app.reseam.patches.youtube.internal.menuItem
 import app.reseam.patches.youtube.internal.navigationEndpoint
-import app.reseam.patches.youtube.internal.routeEndpoint
+import app.reseam.patches.youtube.internal.pageMenuItemTitle
 import app.reseam.patches.youtubecommon.parseProtobuf
 import app.reseam.patches.youtubecommon.protobufBytes
 import app.reseam.patches.youtubesavetodevice.saveNewDownloads
@@ -45,12 +47,8 @@ import app.reseam.youtube.downloads.bindings.SaveToDeviceMenu
 import app.reseam.youtube.savetodevice.bindings.SaveToDevice
 import app.reseam.youtubesavetodevice.settings.SaveFormatSettings
 
-private const val LIST_POPUP_WINDOW = "android.widget.ListPopupWindow"
-
 // The kind of offline entity a video is.
 private const val VIDEO_ENTITY = 261
-private const val MENU = "android.view.Menu"
-private const val SPARSE_ARRAY = "android.util.SparseArray"
 
 val saveToDevice = patch(YouTubePatchStrings.saveToDevice) {
     description(YouTubePatchStrings.saveToDeviceDescription)
@@ -74,15 +72,10 @@ val saveToDevice = patch(YouTubePatchStrings.saveToDevice) {
 
         // Every menu for a downloaded video adds Delete from downloads, built from the menu's item for the video;
         // Save to device follows it, built from the Delete item.
-        val deleteAdds = menuItemAdds("remove_offline")
-        val deleteItem = deleteAdds.first().previous { invokeStatic { hasParam(Type.Context) } }
-        val menuItem = classTarget("menu item") {
-            bytecode.findClass(deleteItem.callee().returnType) ?: error("The menu item class is missing")
-        }
         SaveToDeviceMenu.itemBytes.implement { returnValue(protobufBytes(param(0).cast(menuItem.descriptor))) }
         SaveToDeviceMenu.parseItem.implement { returnValue(parseProtobuf(menuItem, "menu item", param(0))) }
 
-        deleteAdds.forEach { add -> add.addAfter { SaveToDeviceMenu.saveItem(it) } }
+        menuItemAdds("remove_offline").forEach { add -> add.addAfter { SaveToDeviceMenu.saveItem(it) } }
         // Menus for other videos have Download instead, under a label that newer releases replace.
         menuItemAdds("menu_add_to_offline", "add_video_to_offline").forEach { add -> add.addAfter { SaveToDeviceMenu.newSaveItem(it) } }
 
@@ -119,18 +112,7 @@ val saveToDevice = patch(YouTubePatchStrings.saveToDevice) {
         }
 
         // Menus close before a tapped item's command runs; Save to device runs after, in the menu's activity.
-        val rowItem = menuSheetTap.point { opcode(Opcode.IGET_OBJECT); field { type(menuItem.descriptor) } }.field("menu row item")
-        menuSheetTap.after {
-            whenInstanceOf(param(0), rowItem.owner) { SaveToDeviceMenu.onClick(param(0).cast(rowItem.owner).field(rowItem)) }
-        }
-        // Popup rows take the command from the item with one helper, whether they keep the item typed or not.
-        menuItemClicks.all.also { check(it.isNotEmpty()) { "No popup row routes its item" } }.forEach { click ->
-            val item = click.reserveLocal("saveToDeviceItem", Type.Object)
-            click.point { invokeStatic { params(menuItem.descriptor) } }.captureArgumentAs("item", 0).before {
-                local(item).assign(capture("item"))
-            }
-            click.after { SaveToDeviceMenu.onClick(local(item)) }
-        }
+        afterMenuItemClick { SaveToDeviceMenu.onClick(it) }
     }
 }
 
@@ -156,15 +138,6 @@ private fun PointTarget.addAfter(item: CodeScope.(ValueRef) -> ValueRef) {
         }
     }
 }
-
-// Fills a page's options menu with its items.
-private val createPageMenu = method("create page menu") {
-    strings("Unhandled menu item %s")
-    hasParam(MENU)
-    hasParam(SPARSE_ARRAY)
-}
-
-private val pageMenuItemTitle = createPageMenu.point { invokeInterface { params(); returns(Type.CharSequence) } }.callee()
 
 // Removes a download at once; the app's Delete from downloads waits for its Undo. The app's own controller extends the
 // library's, which logs the same.
@@ -200,24 +173,4 @@ private val removePlaylist = method("remove playlist") {
 private val offlinePlaylistAction = method("offline playlist action") {
     stringsStartingWith("Object is not an offlineable playlist: ")
     hasParam(Type.Map)
-}
-
-private val menuPopup = klass("menu popup") {
-    strings("anchor_view")
-    hasInstanceField(LIST_POPUP_WINDOW)
-}
-
-private val popupDismiss = method("menu popup dismiss") {
-    inClass(menuPopup)
-    params()
-    returns(Type.Void)
-    calls { owner(LIST_POPUP_WINDOW); name("dismiss") }
-}
-
-// The popup rows' tap handlers, the callers of the popup's dismiss that also route a command.
-private val menuItemClicks = methods("menu item clicks") {
-    calls(popupDismiss)
-    calls(routeEndpoint)
-    paramCount(1)
-    returns(Type.Void)
 }

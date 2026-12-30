@@ -17,12 +17,11 @@ private const val BUTTON_TITLE = 3
 private const val BUTTON_TAP = 4
 private const val BUTTON_STATE = 14
 private const val BUTTON_DISABLED_TAP = 38
-private const val COMMAND = 169495254
 
 private val LIKE_BUTTONS = ACTION_BAR + listOf(BUTTONS, BUTTON_ELEMENT, 484586709, 1, 484585818, 1, 479644279)
 // The like button before a tap; the other one is it after a tap.
 private const val NOT_LIKED = 1
-private val LIKED_VIDEO = listOf(NOT_LIKED, BUTTON, BUTTON_TAP, COMMAND, Endpoints.LIKE, 2, 1)
+private val LIKED_VIDEO = listOf(NOT_LIKED, BUTTON, BUTTON_TAP, Endpoints.COMMAND, Endpoints.LIKE, 2, 1)
 
 private const val LYRICS_ICON = "_quote_"
 private const val OPEN_PANEL = 138681778
@@ -67,7 +66,7 @@ object ActionBar {
     }
 
     private fun opensLyrics(button: ByteArray, panelParams: String): ByteArray {
-        val tap = Proto.Writer().message(COMMAND) { message(OPEN_PANEL, openLyricsPanel(panelParams)) }.toByteArray()
+        val tap = Proto.Writer().message(Endpoints.COMMAND) { message(OPEN_PANEL, openLyricsPanel(panelParams)) }.toByteArray()
         val enabled = Proto.rewriteNumber(button, BUTTON_STATE) { 1 }
         return Proto.replace(enabled, mapOf(BUTTON_TAP to tap, BUTTON_DISABLED_TAP to null))
     }

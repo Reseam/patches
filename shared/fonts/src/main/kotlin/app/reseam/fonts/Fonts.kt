@@ -33,7 +33,7 @@ fun init(application: Application) {
     app = application
 }
 
-@Export fun pickFont(activity: Activity) = FontRequest.start(activity)
+@Export fun pickFont(activity: Activity) = FontRequest().start(activity)
 
 @Export(name = "paintTypeface") fun setTypeface(paint: Paint, typeface: Typeface?): Typeface? = paint.setTypeface(typeface(typeface))
 

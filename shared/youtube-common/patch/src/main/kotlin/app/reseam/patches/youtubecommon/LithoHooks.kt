@@ -48,6 +48,15 @@ internal fun PatchRuntime.installLithoHooks() {
             .captureArgumentAs("cache", 0).before { local(outerElement).assign(LithoRenders.enterElement(capture("cache"))) }
         after { LithoRenders.exitElement(local(outerElement)) }
     }
+    val outerObserver = componentObserved.reserveLocal("outerObserver", Type.Object)
+    componentObserved.before { local(outerObserver).assign(LithoRenders.enterObserver(thisObject)) }
+    componentObserved.after { LithoRenders.exitObserver(local(outerObserver)) }
+    LithoRenders.observeAgain.implement {
+        // YouTube Music passes the component, which the observer does not read.
+        val arguments = componentObserved.parameterTypes.map { nullObject }.toTypedArray()
+        param(0).cast(COMPONENT_OBSERVER).callVirtual(COMPONENT_OBSERVER, componentObserved.name, componentObserved.proto, *arguments)
+        returnVoid()
+    }
     LithoRenders.renderAgain.implement {
         val tree = param(0).cast(componentTree.descriptor)
         val root = tree.call(componentTreeRoot)

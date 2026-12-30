@@ -18,7 +18,6 @@ private const val IMAGE_SOURCES = 1
 private const val SOURCE_URL = 1
 private const val IMAGE_POST = 24
 private const val IMAGE_TAP = 30
-private const val INNERTUBE_COMMAND = 169495254
 private const val IMAGE_OPENS_VIEWER = 31
 
 // Our own fields in the command that saves an image, which make it open the images instead.
@@ -57,7 +56,7 @@ private fun withOwnViewer(tree: ByteArray): ByteArray {
         val url = viewerUrl(image) ?: return@rewriteImages image
         val viewer = Proto.Writer().number(VIEWER_START, images.indexOf(url).toLong())
         images.forEach { viewer.string(VIEWER_IMAGE, it) }
-        ProtoTree.rewriteAt(image, listOf(IMAGE_TAP, INNERTUBE_COMMAND)) {
+        ProtoTree.rewriteAt(image, listOf(IMAGE_TAP, Endpoints.COMMAND)) {
             Proto.replace(it, mapOf(Endpoints.BROWSE to null, Endpoints.SAVE_IMAGE to viewer.toByteArray()))
         }
     }

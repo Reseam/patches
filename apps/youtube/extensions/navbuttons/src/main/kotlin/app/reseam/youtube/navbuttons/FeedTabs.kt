@@ -8,13 +8,14 @@ import app.reseam.youtube.core.Endpoints
 import app.reseam.youtube.core.Proto
 import app.reseam.youtube.core.YouTubeContext
 import app.reseam.youtube.core.toUrlToken
+import app.reseam.youtube.navigation.BrowsePage
+import app.reseam.youtube.navigation.CONTINUED_PAGE
 import app.reseam.youtube.navigation.PageTab
 import app.reseam.youtube.settings.YouTubeStrings
 
 private const val TABS = 1
 private const val SECTION_LIST = 49399797
 private const val CONTINUATION = 60487319
-private const val BROWSE_REQUEST = 80226972
 
 /** The tabs YouTube shows next to [home]. It has more, whose pages only its server can name. */
 internal fun homeWithFeedTabs(home: PageTab): ByteArray {
@@ -23,7 +24,7 @@ internal fun homeWithFeedTabs(home: PageTab): ByteArray {
     return Proto.Writer()
         .message(TABS) { bytes(PageTab.RENDERER, titled) }
         .message(TABS) {
-            feedTab(context.appString("subscriptions"), "FEsubscriptions", "BROWSE_FEED_SUBSCRIPTIONS") { message(109) { number(6, 1) } }
+            feedTab(context.appString("subscriptions"), BrowsePage.SUBSCRIPTIONS, "BROWSE_FEED_SUBSCRIPTIONS") { message(109) { number(6, 1) } }
         }
         .message(TABS) { feedTab(context.appString("lc_live_icon_text"), "FElive_mini_app", "BROWSE_FEED_LIVE") }
         .message(TABS) {
@@ -44,7 +45,7 @@ private fun Proto.Writer.feedTab(title: String, page: String, filter: String, op
         string(PageTab.TITLE, title)
         message(PageTab.CONTENT) {
             message(SECTION_LIST) {
-                message(2) { message(CONTINUATION) { string(1, Proto.Writer().message(BROWSE_REQUEST, request).toUrlToken()) } }
+                message(2) { message(CONTINUATION) { string(1, Proto.Writer().message(CONTINUED_PAGE, request).toUrlToken()) } }
             }
         }
         string(PageTab.ID, id)

@@ -10,8 +10,6 @@ import android.graphics.ColorFilter
 import android.graphics.Paint
 import android.graphics.PixelFormat
 import android.graphics.drawable.Drawable
-import android.graphics.drawable.ShapeDrawable
-import android.graphics.drawable.shapes.RoundRectShape
 import android.view.Gravity
 import android.view.View
 import android.widget.Button
@@ -20,7 +18,7 @@ import android.widget.GridLayout
 import android.widget.LinearLayout
 import android.widget.TextView
 import app.reseam.bundle.identifier
-import app.reseam.youtube.controls.roundedCorners
+import app.reseam.youtube.controls.roundedBackground
 import app.reseam.youtube.core.dp
 
 internal enum class SpeedAdjustment(val delta: Double) {
@@ -50,7 +48,7 @@ internal fun presetCell(
                 textSize = 12f
                 isAllCaps = false
                 gravity = Gravity.CENTER
-                background = rounded(buttonColor)
+                background = roundedBackground(buttonColor, 20f)
                 setPadding(dp(4f), dp(4f), dp(4f), dp(4f))
                 layoutParams =
                     FrameLayout.LayoutParams(
@@ -87,16 +85,13 @@ internal fun adjustButton(
 ): Button =
     Button(context, null, 0).apply {
         text = ""
-        this.background = rounded(background)
+        this.background = roundedBackground(background, 20f)
         this.foreground = SymbolDrawable(adjustment, foreground)
         layoutParams =
             LinearLayout.LayoutParams(dp(36f), dp(36f)).apply {
                 setMargins(dp(8f), 0, dp(8f), 0)
             }
     }
-
-private fun rounded(color: Int): ShapeDrawable =
-    ShapeDrawable(RoundRectShape(roundedCorners(20f), null, null)).apply { paint.color = color }
 
 private class SymbolDrawable(private val adjustment: SpeedAdjustment, color: Int) : Drawable() {
     private val paint =

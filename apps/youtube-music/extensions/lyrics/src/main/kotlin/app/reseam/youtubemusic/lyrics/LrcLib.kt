@@ -6,7 +6,7 @@ package app.reseam.youtubemusic.lyrics
 import android.net.Uri
 import app.reseam.bundle.Logger
 import app.reseam.bundle.openHttp
-import app.reseam.youtube.core.InnerTube
+import app.reseam.youtube.core.MusicCatalog
 import java.io.IOException
 import java.net.HttpURLConnection
 import java.util.concurrent.Callable
@@ -27,7 +27,7 @@ private val requests = Executors.newCachedThreadPool()
 
 /** Blocks until LRCLIB answers; null when it has no lyrics for the song or cannot be asked. */
 internal fun findLyrics(videoId: String): List<Line>? {
-    val song = InnerTube.song(videoId) ?: return null
+    val song = MusicCatalog.song(videoId) ?: return null
     val answers = listOf(
         { exact(song) },
         { search(song, "${song.artist} ${song.title}") },
@@ -36,7 +36,7 @@ internal fun findLyrics(videoId: String): List<Line>? {
     return answers.firstNotNullOfOrNull { it.get() }
 }
 
-private fun found(song: InnerTube.Song, find: () -> JSONObject?): List<Line>? =
+private fun found(song: MusicCatalog.Song, find: () -> JSONObject?): List<Line>? =
     try {
         find()?.let { lines(it, song) }
     } catch (e: IOException) {
@@ -47,17 +47,17 @@ private fun found(song: InnerTube.Song, find: () -> JSONObject?): List<Line>? =
         null
     }
 
-private fun exact(song: InnerTube.Song): JSONObject? =
+private fun exact(song: MusicCatalog.Song): JSONObject? =
     get("get", "artist_name" to song.artist, "track_name" to song.title, "duration" to "${song.seconds}")?.let(::JSONObject)
 
-private fun search(song: InnerTube.Song, query: String): JSONObject? {
+private fun search(song: MusicCatalog.Song, query: String): JSONObject? {
     val results = JSONArray(get("search", "q" to query) ?: return null)
     return (0 until results.length()).map(results::getJSONObject)
         .filter { abs(it.optDouble("duration") - song.seconds) <= LENGTH_TOLERANCE_SECONDS }
         .maxByOrNull { if (it.isNull("syncedLyrics")) 0 else 1 }
 }
 
-private fun lines(result: JSONObject, song: InnerTube.Song): List<Line>? =
+private fun lines(result: JSONObject, song: MusicCatalog.Song): List<Line>? =
     when {
         !result.isNull("syncedLyrics") -> timedLines(result.getString("syncedLyrics"), song.seconds * 1000)
         !result.isNull("plainLyrics") -> plainLines(result.getString("plainLyrics"))

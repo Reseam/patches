@@ -6,6 +6,7 @@
 package app.reseam.youtube.misc
 
 import app.reseam.runtime.Export
+import app.reseam.youtube.navigation.BrowsePage
 import app.reseam.youtube.settings.AppearanceSettings
 
 private const val NEW_CARDS = "21.51.370"
@@ -15,7 +16,7 @@ private const val OLD_CARDS = "21.30.216"
 @Export
 fun feedAppVersion(version: String, page: String?): String =
     when (AppearanceSettings.videoCards.value) {
-        "NEW" -> if (page == YOU) version else maxOf(version, NEW_CARDS)
+        "NEW" -> if (page == BrowsePage.LIBRARY) version else maxOf(version, NEW_CARDS)
         "OLD" -> minOf(version, OLD_CARDS)
         else -> version
     }

@@ -12,6 +12,7 @@ import java.util.concurrent.Executor
 import java.util.concurrent.atomic.AtomicReference
 
 private val layingOut = ThreadLocal<Any?>()
+private val observing = ThreadLocal<Any?>()
 private val rendering = ThreadLocal<AtomicReference<Any?>?>()
 @Volatile private var layoutPool: Executor? = null
 
@@ -35,18 +36,30 @@ fun exitElement(outer: Any?) {
     rendering.set(outer as AtomicReference<Any?>?)
 }
 
+/** An observer builds the card of a home feed whenever its data changes, before any layout. */
+@Export fun enterObserver(observer: Any): Any? = observing.get().also { observing.set(observer) }
+
+@Export
+fun exitObserver(outer: Any?) {
+    observing.set(outer)
+}
+
+/** Has [observer] build its card from the data it has. */
+@Export external fun observeAgain(observer: Any)
+
 /** Gives [tree]'s root a new identity, which makes litho lay it out again. */
 @Export external fun renderAgain(tree: Any)
 
+internal fun lithoRender(): Render? = layoutRender() ?: observing.get()?.let { observer -> Render(observer) { schedule { observeAgain(observer) } } }
+
 // An element keeps its component, so the one this thread renders drops it before its tree is laid out again.
-internal fun lithoRender(): Render? {
+private fun layoutRender(): Render? {
     val tree = layingOut.get() ?: return null
-    val element = WeakReference(rendering.get() ?: return null)
-    return Render(tree, { element.get()?.set(null) }) { schedule(tree) }
+    val part = WeakReference(rendering.get() ?: return null)
+    return Render(tree, part) { schedule { renderAgain(tree) } }
 }
 
 // Litho's own layout thread, so the main thread only mounts the result.
-private fun schedule(tree: Any) {
-    val render = Runnable { renderAgain(tree) }
+private fun schedule(render: Runnable) {
     layoutPool?.execute(render) ?: postToMainThread(render::run)
 }

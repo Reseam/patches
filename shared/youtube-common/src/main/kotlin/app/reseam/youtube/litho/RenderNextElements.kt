@@ -76,7 +76,7 @@ private inline fun <T> whilePreparing(element: Any, block: () -> T): T {
 /** The element this thread prepares for RenderNext, which its processors draw again when asked to. */
 internal fun renderNextRender(): Render? {
     val element = preparing.get() ?: return null
-    return Render(Identity(element), {}) { drawAgain(element) }
+    return Render(Identity(element)) { drawAgain(element) }
 }
 
 private fun drawAgain(element: Any) {

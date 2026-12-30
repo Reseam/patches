@@ -25,6 +25,7 @@ import app.reseam.patches.youtube.core.YouTubeSettingsPages
 import app.reseam.patches.youtube.core.youTubeSettings
 import app.reseam.patches.youtube.internal.ClientContextEndpoint
 import app.reseam.patches.youtube.internal.LOW_ICONS_WITHOUT_LABELS
+import app.reseam.patches.youtube.internal.RECYCLER_VIEW
 import app.reseam.patches.youtube.internal.bottomBarHook
 import app.reseam.patches.youtube.internal.clientContextHook
 import app.reseam.patches.youtube.internal.disableBooleanFeature
@@ -35,14 +36,11 @@ import app.reseam.patches.youtube.internal.overrideClientContextOsName
 import app.reseam.patches.youtube.internal.overrideOptionalBooleanFeature
 import app.reseam.patches.youtube.internal.toolbarButtonIdentified
 import app.reseam.youtube.navbuttons.bindings.NavigationButtons
-import app.reseam.youtube.navigation.bindings.NavigationBar
 import app.reseam.youtube.settings.AppearanceSettings
 import app.reseam.youtube.settings.YouTubeStrings
 
 private const val PIVOT_BAR = "com.google.android.libraries.youtube.rendering.ui.pivotbar.PivotBar"
 private const val TEXT_VIEW = "android.widget.TextView"
-private const val NAVIGATION_BUTTON =
-    "app.reseam.youtube.navigation.NavigationBar\$NavigationButton"
 
 private const val ANIMATED_NAVIGATION_TABS = 45680008L
 private const val TRANSLUCENT_STATUS_BAR = 45400535L
@@ -52,7 +50,6 @@ private const val TRANSLUCENT_NAVIGATION_BUTTONS = 45630927L
 private const val TRANSLUCENT_SYSTEM_BUTTONS = 45632194L
 private const val SCROLL_HIDES_HEADER = 45649805L
 private const val SCROLL_HIDES_PIVOT_BAR = 45677535L
-private const val RECYCLER_VIEW = "android.support.v7.widget.RecyclerView"
 
 // The icon of a navigation tab, its filled one when selected. Older releases pick between two lookups.
 private val tabIcons = methods("navigation tab icon") {

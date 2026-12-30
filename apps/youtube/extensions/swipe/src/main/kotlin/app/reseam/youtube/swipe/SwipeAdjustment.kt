@@ -6,6 +6,7 @@ package app.reseam.youtube.swipe
 import android.graphics.Color
 import android.text.format.DateUtils
 import android.view.KeyEvent
+import app.reseam.youtube.core.pressMediaKey
 import app.reseam.youtube.settings.PlayerControlsSettings
 import app.reseam.youtube.settings.YouTubeStrings
 import app.reseam.youtube.video.VideoInformation
@@ -82,6 +83,6 @@ internal sealed class SwipeAdjustment(val horizontal: Boolean) {
 
         // The player's next and previous buttons are not views; the media session takes the same keys.
         override fun finish(state: SwipeState, distance: Float) =
-            state.pressMediaKey(if (distance < 0) KeyEvent.KEYCODE_MEDIA_NEXT else KeyEvent.KEYCODE_MEDIA_PREVIOUS)
+            state.audio.pressMediaKey(if (distance < 0) KeyEvent.KEYCODE_MEDIA_NEXT else KeyEvent.KEYCODE_MEDIA_PREVIOUS)
     }
 }

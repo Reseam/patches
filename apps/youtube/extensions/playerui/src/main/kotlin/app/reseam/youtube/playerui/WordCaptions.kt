@@ -9,7 +9,7 @@ import android.net.Uri
 import app.reseam.bundle.Logger
 import app.reseam.bundle.openHttp
 import app.reseam.runtime.Export
-import app.reseam.youtube.core.InnerTube
+import app.reseam.youtube.core.Videos
 import app.reseam.youtube.core.debug
 import app.reseam.youtube.settings.PlayerOverlaySettings
 import java.io.InputStream
@@ -49,7 +49,7 @@ fun withWords(info: UrlResponseInfo, body: InputStream): InputStream {
 }
 
 private fun wordTrack(videoId: String, language: String): ByteArray? =
-    InnerTube.wordCaptionsUrl(videoId, language)?.let { url ->
+    Videos.wordCaptionsUrl(videoId, language)?.let { url ->
         openHttp("$url&fmt=srv3") {
             connectTimeout = TIMEOUT_MILLISECONDS
             readTimeout = TIMEOUT_MILLISECONDS

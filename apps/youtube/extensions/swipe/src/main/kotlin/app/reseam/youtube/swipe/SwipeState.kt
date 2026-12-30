@@ -7,7 +7,6 @@ import android.app.Activity
 import android.content.Context
 import android.media.AudioManager
 import android.os.Build
-import android.view.KeyEvent
 import android.view.MotionEvent
 import android.view.View
 import android.view.WindowManager.LayoutParams.BRIGHTNESS_OVERRIDE_NONE
@@ -78,9 +77,6 @@ internal class SwipeState(val activity: Activity) {
     fun verticalFraction(distance: Float): Float = distance / (activity.window.decorView.height * .6f).coerceAtLeast(1f)
 
     fun horizontalFraction(distance: Float): Float = distance / activity.window.decorView.width.coerceAtLeast(1)
-
-    fun pressMediaKey(key: Int) =
-        listOf(KeyEvent.ACTION_DOWN, KeyEvent.ACTION_UP).forEach { audio.dispatchMediaKeyEvent(KeyEvent(it, key)) }
 
     /** Steps past the stream's maximum raise the boost instead, up to its limit. */
     fun setVolumeLevel(level: Float) {

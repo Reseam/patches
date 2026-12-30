@@ -20,7 +20,7 @@ import app.reseam.savetodevice.safeFileName
 import app.reseam.youtube.captions.Cue
 import app.reseam.youtube.captions.downloadCues
 import app.reseam.youtube.controls.playerControlButton
-import app.reseam.youtube.core.InnerTube
+import app.reseam.youtube.core.Videos
 import app.reseam.youtube.settings.PlayerControlsSettings
 import app.reseam.youtube.settings.YouTubeStrings
 import app.reseam.youtube.video.VideoInformation
@@ -66,7 +66,7 @@ private fun List<Cue>.text() = joinToString("\n") { it.line }
 private fun List<Cue>.textWithTimes() = joinToString("\n") { "[${DateUtils.formatElapsedTime(it.start / 1000)}] ${it.line}" }
 
 private fun Context.save(videoId: String, text: String) {
-    val name = "${safeFileName(InnerTube.title(videoId) ?: videoId)}.txt"
+    val name = "${safeFileName(Videos.title(videoId) ?: videoId)}.txt"
     saveToDownloads(name, "text/plain", text.toByteArray())
     toast(YouTubeStrings.transcriptSaved(name))
 }

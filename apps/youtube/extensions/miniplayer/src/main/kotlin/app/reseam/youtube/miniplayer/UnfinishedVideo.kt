@@ -4,13 +4,8 @@
 package app.reseam.youtube.miniplayer
 
 import android.content.Context
-import android.content.SharedPreferences
+import app.reseam.youtube.core.ActiveAccount
 import app.reseam.youtube.core.YouTubeContext
-
-// Where YouTube keeps the active account.
-private const val YOUTUBE_PREFERENCES = "youtube"
-private const val ACCOUNT_ID = "user_identity_id"
-private const val IS_INCOGNITO = "IS_INCOGNITO_SESSION_IDENTITY"
 
 internal data class UnfinishedVideo(
     val id: String,
@@ -29,13 +24,12 @@ internal object UnfinishedVideoStore {
     private const val LENGTH = "length"
     private const val POSITION = "position"
 
-    private val preferences by lazy { preferences("reseam_unfinished_video") }
-    private val youTube by lazy { preferences(YOUTUBE_PREFERENCES) }
+    private val preferences by lazy { YouTubeContext.applicationContext.getSharedPreferences("reseam_unfinished_video", Context.MODE_PRIVATE) }
 
     var video: UnfinishedVideo?
         get() {
             val id = preferences.getString(ID, null) ?: return null
-            if (youTube.getBoolean(IS_INCOGNITO, false) || preferences.getString(ACCOUNT, null) != accountId) return null
+            if (ActiveAccount.isIncognito || preferences.getString(ACCOUNT, null) != ActiveAccount.id) return null
             return UnfinishedVideo(
                 id,
                 preferences.getString(TITLE, null).orEmpty(),
@@ -45,10 +39,10 @@ internal object UnfinishedVideoStore {
             )
         }
         set(value) {
-            if (youTube.getBoolean(IS_INCOGNITO, false)) return
+            if (ActiveAccount.isIncognito) return
             val edit = preferences.edit().clear()
             if (value != null) {
-                edit.putString(ACCOUNT, accountId)
+                edit.putString(ACCOUNT, ActiveAccount.id)
                     .putString(ID, value.id)
                     .putString(TITLE, value.title)
                     .putString(CHANNEL, value.channel)
@@ -57,10 +51,4 @@ internal object UnfinishedVideoStore {
             }
             edit.apply()
         }
-
-    private val accountId: String?
-        get() = youTube.getString(ACCOUNT_ID, null)
-
-    private fun preferences(name: String): SharedPreferences =
-        YouTubeContext.applicationContext.getSharedPreferences(name, Context.MODE_PRIVATE)
 }

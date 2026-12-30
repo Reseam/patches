@@ -14,7 +14,6 @@ import app.reseam.youtube.core.number
 import app.reseam.youtube.core.string
 import app.reseam.youtube.navigation.NavigationBar.NavigationButton
 
-private const val CHANNEL_ID_PREFIX = "UC"
 private const val CHANNEL_CONTENT = 2
 
 /** A tab at the top of a page. */
@@ -29,7 +28,7 @@ class PageTab(encoded: ByteArray) {
     /** What a channel's tab shows, such as "videos" or "shorts"; null on other pages. */
     val channelContent: String?
         get() = request.string(Endpoints.BROWSE_PARAMS)
-            ?.takeIf { page?.startsWith(CHANNEL_ID_PREFIX) == true }
+            ?.takeIf { page?.startsWith(BrowsePage.CHANNEL_PREFIX) == true }
             ?.let { Proto.string(it.decodeUrlToken(), CHANNEL_CONTENT) }
 
     companion object {

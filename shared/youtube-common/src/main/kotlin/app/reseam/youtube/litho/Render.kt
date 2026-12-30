@@ -3,8 +3,12 @@
 
 package app.reseam.youtube.litho
 
-/**
- * What a thread renders. [arrived] drops what the render keeps of the data it did without, and [again] renders once
- * more. Renders that share a [target] render together.
- */
-internal class Render(val target: Any, val arrived: () -> Unit, val again: () -> Unit)
+import java.lang.ref.WeakReference
+import java.util.concurrent.atomic.AtomicReference
+
+/** What a thread renders. A [part] keeps what it rendered until it is told to drop it. Renders that share a [target] render together. */
+internal class Render(val target: Any, val part: WeakReference<AtomicReference<Any?>>? = null, val again: () -> Unit) {
+    fun arrived() {
+        part?.get()?.set(null)
+    }
+}

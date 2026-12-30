@@ -6,6 +6,7 @@ package app.reseam.youtubemusic.queue
 import app.reseam.youtube.core.Endpoints
 import app.reseam.youtube.core.Proto
 import app.reseam.youtube.core.ProtoTree
+import app.reseam.youtube.core.bytes
 
 private val QUEUE = listOf(7, 125354411, 7, 91700600, 1, 58174010, 4, 278751218, 1, 50631000)
 private val NEXT_PAGE = listOf(8, 50631000)
@@ -57,6 +58,13 @@ class QueueTrack private constructor(renderer: ByteArray, watch: ByteArray) {
     val playlistId = Proto.string(watch, Endpoints.WATCH_PLAYLIST_ID)
     val position = Proto.number(watch, WATCH_POSITION, 0).toInt()
     val kind = ProtoTree.bytesAt(watch, WATCH_KIND)?.let { Proto.number(it, KIND, 0) }
+    val title = ProtoTree.bytesAt(renderer, TITLE)?.decodeToString()
+    val length = ProtoTree.bytesAt(renderer, LENGTH)?.decodeToString()
+    val artistId by lazy {
+        ProtoTree.messages(renderer)
+            .mapNotNull { message -> message.fields.bytes(Endpoints.BROWSE)?.let { Proto.string(it, Endpoints.BROWSE_ID) } }
+            .firstOrNull { it.startsWith(CHANNEL) }
+    }
 
     companion object {
         const val COVER = 3
@@ -67,12 +75,14 @@ class QueueTrack private constructor(renderer: ByteArray, watch: ByteArray) {
         val WATCH = listOf(7, Endpoints.WATCH)
         val WATCH_KIND = listOf(136656028, 136657325)
         private const val WATCH_POSITION = 3
+        private val TITLE = listOf(1, 1, 1)
+        private val LENGTH = listOf(4, 1, 1)
+        private const val CHANNEL = "UC"
 
         /** The track in an [entry], null for a pair. */
-        fun of(entry: ByteArray): QueueTrack? {
-            val renderer = Proto.bytes(entry, WatchQueue.TRACK) ?: return null
-            return ProtoTree.bytesAt(renderer, WATCH)?.let { QueueTrack(renderer, it) }
-        }
+        fun of(entry: ByteArray): QueueTrack? = Proto.bytes(entry, WatchQueue.TRACK)?.let(::read)
+
+        fun read(renderer: ByteArray): QueueTrack? = ProtoTree.bytesAt(renderer, WATCH)?.let { QueueTrack(renderer, it) }
 
         /** The track an [entry] starts with, a pair's first. */
         fun first(entry: ByteArray): QueueTrack? =

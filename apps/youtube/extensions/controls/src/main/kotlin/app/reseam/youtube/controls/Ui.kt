@@ -7,8 +7,13 @@
 package app.reseam.youtube.controls
 
 import android.content.Context
+import android.content.res.ColorStateList
 import android.content.res.Resources
 import android.graphics.Color
+import android.graphics.drawable.Drawable
+import android.graphics.drawable.RippleDrawable
+import android.graphics.drawable.ShapeDrawable
+import android.graphics.drawable.shapes.RoundRectShape
 import android.util.TypedValue
 import app.reseam.bundle.identifier
 import app.reseam.bundle.isNightMode
@@ -19,6 +24,12 @@ fun roundedCorners(dp: Float): FloatArray {
     val radius = dp(dp).toFloat()
     return FloatArray(8) { radius }
 }
+
+fun roundedBackground(color: Int, radius: Float) =
+    ShapeDrawable(RoundRectShape(roundedCorners(radius), null, null)).apply { paint.color = color }
+
+/** Answers touches on [fill] with a tint of [color], within [mask] where there is no fill. */
+fun ripple(color: Int, fill: Drawable? = null, mask: Drawable? = null) = RippleDrawable(ColorStateList.valueOf(color and 0x33FFFFFF), fill, mask)
 
 fun portraitWidth(percent: Int): Int =
     Resources.getSystem().displayMetrics.let {
@@ -43,11 +54,7 @@ fun dialogBackgroundColor(context: Context): Int {
 }
 
 fun foregroundColor(context: Context): Int =
-    if (isDarkMode(context)) {
-        appColor(context, "yt_white1", Color.WHITE)
-    } else {
-        appColor(context, "yt_black1", Color.BLACK)
-    }
+    themeColor(context, "ytTextPrimary") ?: if (isDarkMode(context)) Color.WHITE else Color.BLACK
 
 fun adjustBrightness(context: Context, color: Int, lightFactor: Float, darkFactor: Float): Int {
     val factor = if (isDarkMode(context)) darkFactor else lightFactor

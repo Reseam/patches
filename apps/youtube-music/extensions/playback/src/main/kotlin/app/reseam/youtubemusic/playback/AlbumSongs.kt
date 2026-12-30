@@ -10,18 +10,15 @@ import app.reseam.bundle.Logger
 import app.reseam.bundle.isMainThread
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.Endpoints
-import app.reseam.youtube.core.InnerTube
 import app.reseam.youtube.core.Proto
-import app.reseam.youtube.core.ProtoTree
+import app.reseam.youtube.core.PublicPlaylists
+import app.reseam.youtubemusic.queue.QueuePair
 import app.reseam.youtubemusic.queue.QueueTrack
 import app.reseam.youtubemusic.queue.WatchQueue
 import java.util.concurrent.ConcurrentHashMap
 
 private const val ALBUM_PLAYLIST = "OLAK5uy_"
 private const val REMEMBERED_ALBUMS = 16
-
-private const val SECOND_TRACK = 2
-private const val WATCH_PRELOAD = 79857908
 
 private val albums = LruCache<String, List<String>>(REMEMBERED_ALBUMS)
 private val replacedVideos = ConcurrentHashMap.newKeySet<String>()
@@ -58,7 +55,7 @@ fun withSongs(response: ByteArray): ByteArray? {
 }
 
 private fun songs(album: String): List<String>? =
-    albums.get(album) ?: InnerTube.playlistVideoIds(album)?.also { albums.put(album, it) }
+    albums.get(album) ?: PublicPlaylists.videoIds(album)?.also { albums.put(album, it) }
 
 private fun paired(entry: ByteArray, album: String, songs: List<String>, cover: ByteArray?): ByteArray {
     val track = QueueTrack.of(entry) ?: return entry
@@ -67,26 +64,6 @@ private fun paired(entry: ByteArray, album: String, songs: List<String>, cover: 
     if (track.playlistId != album || track.kind != QueueTrack.KIND_VIDEO || videoId == null || song == null) return entry
     val video = checkNotNull(Proto.bytes(entry, WatchQueue.TRACK))
     replacedVideos += videoId
-    val first = Proto.Writer().bytes(WatchQueue.TRACK, asSong(video, videoId, song, cover ?: videoCover(song)))
-    val second = Proto.Writer().bytes(SECOND_TRACK, entry)
-    return Proto.Writer()
-        .message(WatchQueue.PAIR, Proto.Writer().message(WatchQueue.PAIR_FIRST, first).message(WatchQueue.PAIR_SECOND, second))
-        .toByteArray()
-}
-
-/** The song's own picture, the album cover between bars. */
-private fun videoCover(song: String): ByteArray {
-    val image = Proto.Writer().string(1, "https://i.ytimg.com/vi/$song/maxresdefault.jpg").number(2, 1280).number(3, 720)
-    return Proto.Writer().message(1, image).toByteArray()
-}
-
-private fun asSong(video: ByteArray, videoId: String, song: String, cover: ByteArray): ByteArray {
-    val covered = Proto.replace(video, mapOf(QueueTrack.COVER to cover))
-    val watched =
-        ProtoTree.rewriteAt(covered, QueueTrack.WATCH) { watch ->
-            ProtoTree.rewriteAt(Proto.replace(watch, mapOf(WATCH_PRELOAD to null)), QueueTrack.WATCH_KIND) { kind ->
-                Proto.rewriteNumber(kind, QueueTrack.KIND) { QueueTrack.KIND_SONG }
-            }
-        }
-    return ProtoTree.replaceStrings(watched, mapOf(videoId to song, "RDAMVM$videoId" to "RDAMVM$song"))
+    val first = QueuePair.other(video, videoId, song, QueueTrack.KIND_SONG, cover ?: QueuePair.songCover(song))
+    return Proto.Writer().bytes(WatchQueue.PAIR, QueuePair.of(first, video)).toByteArray()
 }

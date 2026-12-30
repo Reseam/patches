@@ -74,6 +74,10 @@ internal constructor(
     val elementBuffer: ByteArray
         get() = element.value
 
+    /** The browse id of the page the server sent the component's tree for, null when the tree does not say. */
+    val originPage: String?
+        get() = CardFacts.originPage[buffer]
+
     /** A tree's parts share its identifier; only the root's element holds the whole tree. */
     val isTreeRoot: Boolean
         get() = '.' !in path.substringAfter(identifier)

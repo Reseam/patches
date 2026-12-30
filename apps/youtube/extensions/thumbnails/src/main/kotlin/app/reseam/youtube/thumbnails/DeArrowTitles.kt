@@ -7,8 +7,8 @@ import app.reseam.bundle.openHttp
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.ProtoTree
 import app.reseam.youtube.core.readResponseText
+import app.reseam.youtube.litho.Card
 import app.reseam.youtube.litho.Filter
-import app.reseam.youtube.litho.VideoLockup
 import app.reseam.youtube.litho.VideoLookup
 import app.reseam.youtube.settings.AppearanceSettings
 import java.security.MessageDigest
@@ -23,15 +23,14 @@ private val titles = VideoLookup("DeArrow", ::fetchTitle)
 @Export
 class DeArrowTitlesFilter : Filter() {
     init {
-        addTreeRewrite(VideoLockup.TREE, ::withDeArrowTitle)
+        addTreeRewrite(Card.LOCKUP.tree, ::withDeArrowTitle)
     }
 }
 
 private fun withDeArrowTitle(tree: ByteArray): ByteArray {
     if (!AppearanceSettings.dearrowTitles.value) return tree
-    val card = VideoLockup.of(tree) ?: return tree
-    val original = card.title ?: return tree
-    val title = titles[card.videoId] ?: return tree
+    val original = Card.LOCKUP.title(tree) ?: return tree
+    val title = Card.LOCKUP.tap(tree)?.videoId?.let(titles::get) ?: return tree
     return ProtoTree.replaceStrings(tree, mapOf(original to title))
 }
 

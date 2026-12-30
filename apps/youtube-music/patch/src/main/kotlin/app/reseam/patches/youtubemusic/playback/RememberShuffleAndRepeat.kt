@@ -17,6 +17,7 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.youtubemusic.YouTubeMusicPatchStrings
 import app.reseam.patches.youtubemusic.core.YOUTUBE_MUSIC
 import app.reseam.patches.youtubemusic.core.YouTubeMusicSettingsPages
+import app.reseam.patches.youtubemusic.core.queueChanged
 import app.reseam.patches.youtubemusic.core.startPlayback
 import app.reseam.patches.youtubemusic.core.youTubeMusicSettings
 import app.reseam.youtubemusic.playback.bindings.RememberShuffle
@@ -45,17 +46,6 @@ private val setRepeatMode = method("setRepeatMode") {
 private val repeatReset = startPlayback.point("repeatReset") { calls(setRepeatMode) }
 
 private val queueManager = klass("queueManager") { strings("Trying to call shuffle on a non shuffleable queue.") }
-
-private val queueContents = klass("queueContents") { strings("Attempted to move a queue item to a negative position.") }
-
-// Tells the queue's listeners that its items changed; a new queue's songs arrive this way.
-private val queueChanged = method("queueChanged") {
-    inClass(queueContents)
-    paramCount(1)
-    returns(Type.Void)
-    calls { owner("java.util.Set"); name("iterator") }
-    custom { parameterTypes.single() != Type.Int }
-}
 
 private fun PatchRuntime.rememberShuffle() {
     val shuffleOnLabel = resources.id("string", "accessibility_shuffle_on") ?: error("The app has no string/accessibility_shuffle_on")

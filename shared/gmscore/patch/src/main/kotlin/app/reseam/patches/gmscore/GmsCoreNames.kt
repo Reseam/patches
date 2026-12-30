@@ -4,6 +4,7 @@
 package app.reseam.patches.gmscore
 
 import app.reseam.patch.XmlElement
+import app.reseam.patches.bundle.descendants
 
 // GmsCore is Play Services rebuilt under the vendor's own group id: everything Google publishes
 // below com.google.android.* exists there below <vendor>.android.*. Moving the app's references
@@ -91,6 +92,3 @@ internal class GmsCoreNames(private val vendor: String, private val newPackage: 
 
     private fun authority(uri: String) = uri.removePrefix("content://").takeWhile { it != '/' && it != '?' && it != '#' }
 }
-
-private fun XmlElement.descendants(): Sequence<XmlElement> =
-    sequenceOf(this) + children.asSequence().flatMap { it.descendants() }

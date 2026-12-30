@@ -7,7 +7,6 @@ package app.reseam.patches.youtube.internal
 import app.reseam.patch.CodeScope
 import app.reseam.patch.ExtMethod
 import app.reseam.patch.FieldTarget
-import app.reseam.patch.MethodTarget
 import app.reseam.patch.RunList
 import app.reseam.patch.Type
 import app.reseam.patch.ValueRef
@@ -21,19 +20,16 @@ import app.reseam.patch.field
 import app.reseam.patch.fieldTarget
 import app.reseam.patch.klass
 import app.reseam.patch.method
-import app.reseam.patch.methods
 import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patch.settings.ToggleSetting
 import app.reseam.patch.settings.whenEnabled
 import app.reseam.patches.youtube.core.YOUTUBE
+import app.reseam.youtube.navigation.bindings.BrowseRequests
 
 private const val CLIENT_INFO = "com.google.protos.youtube.api.innertube.InnertubeContext\$ClientInfo"
 private const val BUILD_VERSION = "android.os.Build\$VERSION"
 private const val HELPER = "patch_setClientContext"
-
-/** The request families whose client context a patch can rewrite. */
-enum class ClientContextEndpoint { BROWSE, SEARCH, REEL, GUIDE, SETTINGS, CONFIG }
 
 private class ClientInfoHook(val endpoint: ClientContextEndpoint, val emit: CodeScope.(ValueRef) -> Unit)
 
@@ -46,15 +42,16 @@ private val clientInfoHooks = RunList<ClientInfoHook>()
  */
 fun hookClientContextOsName(endpoint: ClientContextEndpoint, hook: ExtMethod) = hookClientInfo(endpoint, osNameField, hook)
 
-/** Like [hookClientContextOsName] for the app version of browse requests, with the page that is asked for: `(version, browse id) -> version`. */
+/** Like [hookClientContextOsName] for the app version of browse requests, with the page that is asked for: `(version, page) -> version`. */
 fun hookBrowseAppVersion(hook: ExtMethod) = hookBrowse(appVersionField, hook)
 
-/** Like [hookBrowseAppVersion], for the kind of device: `(form factor, browse id) -> form factor`. */
+/** Like [hookBrowseAppVersion], for the kind of device: `(form factor, page) -> form factor`. */
 fun hookBrowseFormFactor(hook: ExtMethod) = hookBrowse(formFactorField, hook)
 
 private fun hookBrowse(field: FieldTarget, hook: ExtMethod) {
     clientInfoHooks.add(ClientInfoHook(ClientContextEndpoint.BROWSE) { clientInfo ->
-        clientInfo.set(field, call(hook, clientInfo.field(field), thisObject.field(browseIdField)))
+        val page = BrowseRequests.requestedPage(thisObject.field(browseIdField), thisObject.field(continuationField))
+        clientInfo.set(field, call(hook, clientInfo.field(field), page))
     })
 }
 
@@ -175,57 +172,3 @@ val appVersionField = dummyClientContext.point("placeholder app version") { stri
 val clientInfoField = dummyClientContext.point("primaryClientInfo") { string("10.29") }
     .next { opcode(Opcode.IPUT_OBJECT); field { type(CLIENT_INFO) } }
     .field()
-
-val browseEndpointParent = method("browseEndpointParent") {
-    strings("browseId")
-    params()
-    returns(Type.String)
-}
-
-private val browseIdField = browseEndpointParent.point("browse id label") { string("browseId") }
-    .next { invokeVirtual { params(Type.String, Type.String) } }
-    .writer(2)
-    .field("browse id field")
-
-val searchEndpointParent = method("searchEndpointParent") {
-    strings("searchFormData")
-    flags(AccessFlags.PUBLIC or AccessFlags.FINAL)
-    params()
-    returns(Type.String)
-    calls { name("toByteArray"); returns("[B") }
-}
-
-// Discover the request family actually shipped by this APK. Constructors distinguish
-// endpoint implementations from other references to these routes (such as allowlists).
-val reelEndpoints = methods("reelEndpoints") {
-    stringsStartingWith("reel/")
-    name("<init>")
-}
-
-val guideEndpoint = method("guideEndpoint") {
-    strings("guide")
-    flags(AccessFlags.PUBLIC or AccessFlags.CONSTRUCTOR)
-    returns(Type.Void)
-}
-
-// Takes the same request services as the guide, which tells it from the unrelated constructors that name "config".
-val configEndpoint = method("configEndpoint") {
-    strings("config")
-    name("<init>")
-    param(0, guideEndpoint.parameterTypes.first())
-}
-
-private val settingsEndpoint = method("settingsEndpoint") {
-    strings("account/get_setting")
-    flags(AccessFlags.PUBLIC or AccessFlags.CONSTRUCTOR)
-    returns(Type.Void)
-}
-
-private fun endpointSources(endpoint: ClientContextEndpoint): List<MethodTarget> = when (endpoint) {
-    ClientContextEndpoint.BROWSE -> listOf(browseEndpointParent)
-    ClientContextEndpoint.SEARCH -> listOf(searchEndpointParent)
-    ClientContextEndpoint.REEL -> reelEndpoints.all
-    ClientContextEndpoint.GUIDE -> listOf(guideEndpoint)
-    ClientContextEndpoint.SETTINGS -> listOf(settingsEndpoint)
-    ClientContextEndpoint.CONFIG -> listOf(configEndpoint)
-}

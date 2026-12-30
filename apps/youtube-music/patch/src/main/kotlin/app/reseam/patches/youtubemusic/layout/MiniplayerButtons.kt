@@ -11,6 +11,7 @@ import app.reseam.patch.patch
 import app.reseam.patch.points
 import app.reseam.patch.resourceRef
 import app.reseam.patch.settings.section
+import app.reseam.patches.bundle.descendants
 import app.reseam.patches.youtubemusic.YouTubeMusicPatchStrings
 import app.reseam.patches.youtubemusic.core.YOUTUBE_MUSIC
 import app.reseam.patches.youtubemusic.core.YouTubeMusicSettingsPages
@@ -63,5 +64,3 @@ val miniplayerButtons = patch(YouTubeMusicPatchStrings.miniplayerButtons) {
         }
     }
 }
-
-private fun XmlElement.descendants(): Sequence<XmlElement> = sequenceOf(this) + children.asSequence().flatMap { it.descendants() }

@@ -9,8 +9,6 @@ import android.animation.AnimatorListenerAdapter
 import android.animation.ValueAnimator
 import android.app.Dialog
 import android.content.Context
-import android.graphics.drawable.ShapeDrawable
-import android.graphics.drawable.shapes.RoundRectShape
 import android.view.Gravity
 import android.view.View
 import android.view.ViewGroup
@@ -91,10 +89,7 @@ fun createContent(context: Context): LinearLayout =
                     setMargins(dp(8f), 0, dp(8f), dp(8f))
                 }
         val color = dialogBackgroundColor(context)
-        background =
-            ShapeDrawable(RoundRectShape(roundedCorners(12f), null, null)).apply {
-                paint.color = color
-            }
+        background = roundedBackground(color, 12f)
         addView(createDragHandle(context, color))
     }
 
@@ -112,10 +107,7 @@ private fun createDragHandle(context: Context, backgroundColor: Int): LinearLayo
         addView(
             View(context).apply {
                 layoutParams = LinearLayout.LayoutParams(dp(40f), dp(4f))
-                background =
-                    ShapeDrawable(RoundRectShape(roundedCorners(4f), null, null)).apply {
-                        paint.color = adjustBrightness(context, backgroundColor, 0.9f, 1.25f)
-                    }
+                background = roundedBackground(adjustBrightness(context, backgroundColor, 0.9f, 1.25f), 4f)
             }
         )
     }

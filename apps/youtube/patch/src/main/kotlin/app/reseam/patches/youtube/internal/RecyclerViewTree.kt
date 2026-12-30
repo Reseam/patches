@@ -6,7 +6,7 @@ package app.reseam.patches.youtube.internal
 import app.reseam.patch.dex.AccessFlags
 import app.reseam.patch.method
 
-private const val RECYCLER_VIEW = "android.support.v7.widget.RecyclerView"
+internal const val RECYCLER_VIEW = "android.support.v7.widget.RecyclerView"
 
 /**
  * Every litho list the app draws is bound by one class, which is handed the `RecyclerView` it binds
