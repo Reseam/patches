@@ -4,7 +4,6 @@
 package app.reseam.patches.youtubemusic.ads
 
 import app.reseam.patch.Type
-import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.point
@@ -46,8 +45,7 @@ val premiumPromotions = patch(YouTubeMusicPatchStrings.premiumPromotions) {
 
 // The account menu and the settings screen each show their Get Music Premium row only when this
 // label is not empty.
-private val membershipLabel = klass("com.google.android.apps.youtube.music.settings.fragment.SettingsHeadersFragment")
-    .method("onCreatePreferences")
+private val membershipLabel = method("membershipHeader") { strings("settings_header_paid_memberships") }
     .point("membershipRow") { string("settings_header_paid_memberships") }
     .next { invokeVirtual { params(); returns(Type.CharSequence) } }
     .callee("membershipLabel")

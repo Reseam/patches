@@ -30,6 +30,14 @@ object MediaSettings : SettingsGroup(XStrings, X_KEYS) {
             takesEffect = TakesEffect.IMMEDIATELY,
         )
 
+    val gifFormat by
+        choice(
+            default = "mp4",
+            choices = listOf(Choice("mp4", XStrings.gifFormatMp4), Choice("gif", XStrings.gifFormatGif)),
+            icon = Vector.lucide("image-play"),
+            takesEffect = TakesEffect.IMMEDIATELY,
+        )
+
     val saveAllMedia by
         toggle(
             default = true,
@@ -37,7 +45,9 @@ object MediaSettings : SettingsGroup(XStrings, X_KEYS) {
             takesEffect = TakesEffect.IMMEDIATELY,
         )
     val downloadButton by toggle(default = true, icon = Vector.lucide("download"))
+    val continueThreadMedia by toggle(default = true, icon = Vector.lucide("gallery-horizontal-end"))
     val showSensitiveMedia by toggle(default = false, icon = Vector.lucide("eye"))
+    val blurSensitiveMedia by toggle(default = false, icon = Vector.lucide("eye-closed"))
     val hideMediaMenuPost by toggle(default = false, icon = Vector.lucide("square-pen"))
     val hideMediaMenuOfflineVideos by toggle(default = false, icon = Vector.lucide("cloud-off"))
     val hideMediaMenuGrok by toggle(default = false, icon = Vector.lucide("sparkles"))

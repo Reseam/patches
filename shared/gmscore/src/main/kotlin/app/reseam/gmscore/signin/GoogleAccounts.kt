@@ -7,11 +7,13 @@ import android.accounts.Account
 import android.accounts.AccountManager
 import android.accounts.AccountsException
 import android.content.Context
+import android.content.Intent
 import android.os.Bundle
 import java.io.IOException
 
 private const val KEY_ERROR = "Error"
 private const val NETWORK_ERROR = "NetworkError"
+private const val KEY_RECOVERY = "userRecoveryIntent"
 private const val OPTION_NONCE = "nonce"
 private const val RESULT_EXPIRES_AT = "expiresAt"
 private const val RESULT_SCOPES = "scopes"
@@ -37,7 +39,11 @@ internal class GoogleAccounts(private val context: Context) {
             context.withKeyringOnline { manager.getAuthToken(account, type, options, false, null, null).result }
         } catch (exception: AccountsException) {
             throw AuthException(exception.message, exception)
+        } catch (exception: IOException) {
+            context.keyringCouldNotConnect(KeyringRequest(account, type))
+            throw exception
         }
+        keyringConnected()
         return AppToken(
             token.getString(AccountManager.KEY_AUTHTOKEN)!!,
             if (token.containsKey(RESULT_EXPIRES_AT)) token.getLong(RESULT_EXPIRES_AT) else null,
@@ -64,6 +70,7 @@ internal class GoogleAccounts(private val context: Context) {
             putString(KEY_ERROR, "OK")
         } catch (exception: AuthException) {
             putString(KEY_ERROR, exception.error)
+            putParcelable(KEY_RECOVERY, Intent(context, SignInAgainActivity::class.java))
         } catch (_: IOException) {
             putString(KEY_ERROR, NETWORK_ERROR)
         }

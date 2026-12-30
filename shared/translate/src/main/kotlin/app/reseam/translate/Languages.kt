@@ -15,3 +15,7 @@ fun engineLanguage(locale: Locale): String =
         "iw" -> "he"
         else -> language
     }
+
+/** The language to translate into: the one named by a setting's [tag], else [fallback]. */
+fun targetLanguage(tag: String, fallback: Locale): String =
+    engineLanguage(tag.trim().takeIf { it.isNotEmpty() }?.let(Locale::forLanguageTag) ?: fallback)

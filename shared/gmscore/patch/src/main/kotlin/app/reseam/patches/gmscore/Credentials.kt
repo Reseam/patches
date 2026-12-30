@@ -5,6 +5,7 @@ package app.reseam.patches.gmscore
 
 import app.reseam.gmscore.signin.bindings.GoogleIdActivity
 import app.reseam.gmscore.signin.bindings.GoogleIdSignIn
+import app.reseam.patch.ExtMethod
 import app.reseam.patch.PatchRuntime
 import app.reseam.patch.Type
 import app.reseam.patch.alwaysReturn
@@ -21,9 +22,20 @@ import app.reseam.patch.point
  * and those refuse the renamed app; the library's Play services path reaches GmsCore, or without
  * it Reseam Keyring.
  */
-fun PatchRuntime.credentialManagerSignIn() {
+fun PatchRuntime.credentialManagerSignIn() = answerGoogleSignIn(GoogleIdSignIn.start)
+
+/**
+ * Answers the Google button through Reseam Keyring in an app with androidx.credentials before 1.6 that keeps its package
+ * name, which Play services refuse once it is signed with another key. [keyringSignIn] is for later versions.
+ */
+fun PatchRuntime.legacyKeyringSignIn() {
+    keyringSetup(manifest.packageName!!)
+    answerGoogleSignIn(GoogleIdSignIn.startKeyring)
+}
+
+private fun PatchRuntime.answerGoogleSignIn(start: ExtMethod) {
     platformCredentialProvider.alwaysReturn(false)
-    hiddenActivityDispatch(HIDDEN_ACTIVITY).before { whenTrue(GoogleIdSignIn.start(thisObject, param(0))) { returnVoid() } }
+    hiddenActivityDispatch(HIDDEN_ACTIVITY).before { whenTrue(call(start, thisObject, param(0))) { returnVoid() } }
     addRequestActivity(GoogleIdActivity)
 }
 

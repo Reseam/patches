@@ -25,7 +25,10 @@ sealed interface Verdict {
     val source: String
 }
 
-/** [hasPage] is false for a result the detector has no page for, which can be neither shared nor opened there. */
+/**
+ * [hasPage] is false for a result the detector has no page for, which can be neither shared nor opened there.
+ * [excerpt] is true when only the first [wordCount] words were checked.
+ */
 class TextVerdict(
     override val id: String,
     override val label: Label,
@@ -37,6 +40,7 @@ class TextVerdict(
     val distribution: Distribution?,
     val segments: List<Segment>,
     val hasPage: Boolean = true,
+    val excerpt: Boolean = false,
 ) : Verdict
 
 /** [confidence] is the detector's own wording, such as `Medium`. */
@@ -53,6 +57,8 @@ sealed class DetectorException(message: String) : IOException(message) {
     class SignedOut : DetectorException("Not signed in")
 
     class DailyLimit : DetectorException("Daily limit reached")
+
+    class OutOfCredits : DetectorException("Not enough credits")
 
     class TooFast : DetectorException("Checking too quickly")
 
@@ -84,6 +90,9 @@ interface Detector {
     val text: Checks<Post, TextVerdict>
 
     val images: Checks<PostImage, ImageVerdict>
+
+    /** For what is said in videos. */
+    val transcripts: Checks<Post, TextVerdict>
 
     fun openAccount(activity: Activity)
 

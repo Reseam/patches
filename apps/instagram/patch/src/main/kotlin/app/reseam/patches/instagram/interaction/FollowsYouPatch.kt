@@ -17,6 +17,7 @@ import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patch.settings.section
 import app.reseam.patches.instagram.InstagramPatchStrings
+import app.reseam.patches.instagram.core.BOOLEAN
 import app.reseam.patches.instagram.core.INSTAGRAM
 import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.instagramSettings
@@ -54,7 +55,7 @@ val followsYou = patch(InstagramPatchStrings.followsYou) {
         }
         profileFullName.before {
             val viewModel = paramOfType(headerContext).fieldOfType(USER_DETAIL_VIEW_MODEL)
-            capture("fullName").assign(FollowsYouIndicator.profileName(capture("fullName"), viewModel))
+            capture("fullName").assign(FollowsYouIndicator.profileName(capture("fullName"), viewModel, capture("nameView")))
         }
     }
 }
@@ -76,11 +77,12 @@ private val profileHeaderBinder = method("profileHeaderBinder") { strings("bindF
 private val profileFullName = profileHeaderBinder
     .point { string("bindFullName") }
     .next { invokeVirtual { owner("android.widget.TextView"); name("setText") } }
+    .captureArgumentAs("nameView", 0, "android.widget.TextView")
     .captureArgumentAs("fullName", 1, Type.CharSequence)
 
 private val pandoFollowedBy = method("pandoFollowedBy") {
     inClass(klass(PANDO_RELATIONSHIP))
-    returns("java.lang.Boolean")
+    returns(BOOLEAN)
     params()
     literals("followed_by".hashCode().toLong())
 }

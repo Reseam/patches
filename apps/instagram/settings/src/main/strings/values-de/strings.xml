@@ -10,11 +10,22 @@
     <string name="hide_live_seen_summary">Du erscheinst nicht als Zuschauer von Live-Videos. Instagram kann dein Konto sperren.</string>
     <string name="hide_screenshot_notifications">Screenshot-Benachrichtigungen ausblenden</string>
     <string name="hide_screenshot_notifications_summary">Andere erfahren nicht, wenn du einen Screenshot machst. Instagram kann dein Konto sperren.</string>
+    <string name="quick_switch">Schnellumschalter</string>
+    <string name="quick_switch_summary">Halte deinen Namen über deinen Chats gedrückt, um den Ghost-Modus aus- und einzuschalten.</string>
+    <string name="paused_options">Vom Schnellumschalter ausgeschaltete Optionen</string>
+    <string name="ghost_mode_on">Ghost-Modus an</string>
+    <string name="ghost_mode_off">Ghost-Modus aus</string>
+    <string name="ghost_mode_unused">Schalte zuerst eine Option unter Reseam Settings › Ghost-Modus ein</string>
     <string name="max_resolution">Fotos in voller Auflösung</string>
     <string name="original_quality">Originale Fotoqualität</string>
     <string name="original_quality_summary">Lädt Fotos so, wie sie hochgeladen wurden, indem ein größerer Bildschirm gemeldet wird. Instagram kann dein Konto sperren.</string>
     <string name="best_upload_quality">Beste Upload-Qualität</string>
     <string name="best_upload_quality_summary">Lädt Fotos und Videos mit weniger Komprimierung hoch. Uploads sind größer, und Instagram komprimiert sie danach trotzdem noch.</string>
+    <string name="instants_from_gallery">Instants aus der Galerie</string>
+    <string name="instants_from_gallery_summary">Wähle zuerst ein Foto aus. Der Auslöser sendet dann dieses Foto.</string>
+    <string name="instants_choose_photo">Galerie</string>
+    <string name="instants_remove_photo">Foto entfernen</string>
+    <string name="instants_photo_unreadable">Foto konnte nicht geöffnet werden</string>
     <string name="disable_hdr">HDR deaktivieren</string>
     <string name="disable_hdr_summary">Zeigt Fotos ohne zusätzliche Helligkeit. Videos können weiterhin in HDR abgespielt werden.</string>
     <string name="disable_video_autoplay">Automatische Videowiedergabe deaktivieren</string>
@@ -25,10 +36,41 @@
     <string name="disable_reels_swiping_summary">Lässt Reels auf dem Reel, das du geöffnet hast.</string>
     <string name="swipe_in_reels_tab">Im Reels-Tab weiter wischen</string>
     <string name="swipe_in_reels_tab_summary">Wischen in Reels deaktivieren gilt dann nur für Reels, die du aus Beiträgen, Chats und Entdecken öffnest.</string>
+    <string name="full_screen_reels">Reels im Vollbild</string>
+    <string name="full_screen_reels_summary">Sie reichen bis hinter Statusleiste und Kamera.</string>
     <string name="sort_reels_by_views">Reels nach Aufrufen sortieren</string>
     <string name="sort_reels_by_views_summary">Tippe in einem Profil noch einmal auf den Reels-Tab, um nach Aufrufen zu sortieren. Instagram kann dein Konto sperren.</string>
     <string name="open_reels_on_following">Reels mit „Gefolgt“ öffnen</string>
     <string name="open_reels_on_following_summary">Öffnet den Reels-Tab mit „Gefolgt“. Funktioniert nur, wenn dein Reels-Tab „Für dich“ und „Gefolgt“ hat.</string>
+    <string name="seek_bar_on_every_reel">Fortschrittsleiste in jedem Reel</string>
+    <string name="seek_bar_on_every_reel_summary">Instagram lässt sie bei kurzen Reels weg.</string>
+    <string name="chat_reels_only">Nur Reels aus dem Chat</string>
+    <string name="chat_reels_only_summary">Nach einem im Chat geöffneten Reel folgen die, die du dort erhalten hast.</string>
+    <string name="reels_age">Alte Reels ausblenden</string>
+    <string name="reels_age_summary">Lässt ältere Reels in den Empfehlungen im Reels-Tab weg.</string>
+    <string name="reels_age_off">Aus</string>
+    <string name="reels_age_week">Älter als eine Woche</string>
+    <string name="reels_age_month">Älter als ein Monat</string>
+    <string name="reels_age_half_year">Älter als 6 Monate</string>
+    <string name="reels_age_year">Älter als ein Jahr</string>
+    <string name="pin_people">Personen in Reels anpinnen</string>
+    <string name="pin_people_summary">Fügt jedem Reel eine Schaltfläche hinzu, die es an eine angepinnte Person sendet.</string>
+    <string name="pinned_people">Angepinnte Personen</string>
+    <string name="send_to">An <xliff:g id="username">%1$s</xliff:g> senden</string>
+    <string name="pin_people_logged_out">Melde dich an, um Personen anzupinnen.</string>
+    <string name="pinned_count">Angepinnt, <xliff:g id="pinned">%1$d</xliff:g> von <xliff:g id="limit">%2$d</xliff:g></string>
+    <string name="suggested_people">Vorschläge</string>
+    <string name="close">Schließen</string>
+    <string name="search_people">Personen suchen</string>
+    <string name="search_results">Ergebnisse</string>
+    <string name="search_to_pin">Suche nach einer Person zum Anpinnen.</string>
+    <string name="searching_people">Suche läuft…</string>
+    <string name="search_failed">Suche fehlgeschlagen. Prüfe deine Verbindung.</string>
+    <string name="nobody_found">Niemand gefunden.</string>
+    <string name="move_up"><xliff:g id="username">%1$s</xliff:g> nach oben verschieben</string>
+    <string name="pin"><xliff:g id="username">%1$s</xliff:g> anpinnen</string>
+    <string name="unpin"><xliff:g id="username">%1$s</xliff:g> loslösen</string>
+    <string name="reel_not_sent">Dieses Reel konnte nicht gesendet werden</string>
     <string name="disable_auto_advance">Automatisches Weiterschalten von Stories deaktivieren</string>
     <string name="disable_auto_advance_summary">Lässt eine beendete Story auf dem Bildschirm, bis du tippst.</string>
     <string name="hide_suggested_users">Vorgeschlagene Stories ausblenden</string>
@@ -59,9 +101,16 @@
     <string name="custom_share_link_host_summary">Wird verwendet, wenn der Anbieter Benutzerdefiniert ist, zum Beispiel kkinstagram.com.</string>
     <string name="allow_screenshots">Screenshots erlauben</string>
     <string name="allow_screenshots_summary">Umfasst Chats, einmalig ansehbare Medien und den Verschwinden-Modus.</string>
-    <string name="hide_reseam_settings">Reseam Settings ausblenden</string>
-    <string name="hide_reseam_settings_summary">Entfernt sie aus deinem Profil, bis du Instagram neu startest.</string>
-    <string name="reseam_settings_hidden">Reseam Settings sind ausgeblendet, bis du Instagram neu startest</string>
+    <string name="hide_chats">Chats ausblenden</string>
+    <string name="hide_chats_summary">Halte einen Chat gedrückt, um ihn auszublenden. In der Suche und in Benachrichtigungen erscheint er weiterhin.</string>
+    <string name="hide_all_chats">Alle Chats ausblenden</string>
+    <string name="hide_all_chats_summary">Tippe doppelt auf deinen Namen über deinen Chats, um ausgeblendete zu sehen.</string>
+    <string name="hide_from_chat_list">Aus Chatliste ausblenden</string>
+    <string name="show_in_chat_list">In Chatliste anzeigen</string>
+    <string name="material_you">Material You-Farben</string>
+    <string name="material_you_summary">Verwendet die Farben deines Hintergrundbilds.</string>
+    <string name="settings_as_gear">Reseam Settings als Zahnrad</string>
+    <string name="settings_as_gear_summary">Verschiebt die Schaltfläche in deinem Profil in die obere Leiste.</string>
     <string name="unlock_developer_options">Entwicklermenü aktivieren</string>
     <string name="unlock_developer_options_summary">Halte „Startseite“ gedrückt, um das Entwicklermenü von Instagram zu öffnen. Instagram kann dein Konto sperren.</string>
     <string name="copy_comment">Kommentar kopieren</string>
@@ -71,22 +120,37 @@
     <string name="follows_you_indicator_summary">Zeigt „Folgt dir“ in den Profilen von Konten, die dir folgen.</string>
     <string name="disable_double_tap_like">Doppeltippen zum Liken deaktivieren</string>
     <string name="disable_double_tap_like_summary">Gilt für Beiträge, Reels, Kommentare und Nachrichten.</string>
+    <string name="longer_search_history">Längerer Suchverlauf</string>
+    <string name="longer_search_history_summary">Behält bis zu 100 letzte Suchanfragen von diesem Handy. Instagram behält etwa 15.</string>
     <string name="keep_chat_position">Position in Chats behalten</string>
     <string name="keep_chat_position_summary">Wenn du auf eine ältere Nachricht antwortest, springt der Chat nicht mehr zur neuesten.</string>
+    <string name="emoji_folder">Ordner für eigene Emojis</string>
+    <string name="emoji_folder_summary">party.png ersetzt :party: in Chats. Andere brauchen ebenfalls den Patch und das Bild.</string>
+    <string name="like_animation">Like-Animation</string>
+    <string name="like_animation_summary">Designs, die Instagram für seine Preisträger gemacht hat.</string>
+    <string name="like_animation_default">Standard</string>
     <string name="hide_repost_buttons">Repost-Schaltflächen ausblenden</string>
+    <string name="hide_reposts">Reposts von anderen ausblenden</string>
+    <string name="hide_reposts_summary">Blendet aus, wer einen Beitrag oder ein Reel repostet hat. Likes und Kommentare von Freunden bleiben.</string>
     <string name="hide_engagement_counts">Interaktionszahlen ausblenden</string>
     <string name="hide_engagement_counts_summary">Blendet die Anzahl der Likes, Kommentare, geteilten Inhalte und Reposts im Feed aus.</string>
     <string name="hide_explore_grid">Entdecken-Raster ausblenden</string>
     <string name="hide_explore_grid_summary">Lässt im Tab Entdecken nur die Suche übrig.</string>
     <string name="hide_instants">Instants ausblenden</string>
     <string name="hide_instants_summary">Blendet den Instants-Stapel im Postfach aus.</string>
+    <string name="hide_inbox_suggestions">Kontovorschläge im Postfach ausblenden</string>
+    <string name="hide_inbox_suggestions_summary">Entfernt den Bereich unter deinen Chats.</string>
     <string name="hide_threads_badge">Threads-Abzeichen ausblenden</string>
+    <string name="hide_threads_icon">Threads-Symbol ausblenden</string>
+    <string name="hide_threads_icon_summary">Blendet die Schaltfläche oben in deinem Profil aus.</string>
     <string name="hide_profile_suggestions">Vorgeschlagene Konten auf Profilen ausblenden</string>
     <string name="hide_profile_suggestions_summary">Blendet Personen entdecken auf deinem Profil sowie Vorschläge für dich auf anderen Profilen und in Followerlisten aus.</string>
     <string name="hide_follow_button">Folgen-Schaltfläche in Beiträgen ausblenden</string>
     <string name="hide_follow_button_summary">Blendet die Folgen-Schaltfläche oben in Beiträgen aus. Auf Profilen und in Reels bleibt sie.</string>
     <string name="hide_activity_badge">Aktivitätsabzeichen ausblenden</string>
     <string name="hide_activity_badge_summary">Blendet das rote Abzeichen für „Gefällt mir“, neue Follower und Kommentare aus. Nachrichten behalten ihres.</string>
+    <string name="hide_save_popup">Pop-up nach dem Speichern ausblenden</string>
+    <string name="hide_save_popup_summary">Speichert, ohne nach einer Sammlung zu fragen. Halte „Speichern“ gedrückt, um eine auszuwählen.</string>
     <string name="hide_new_group_button">Schaltfläche für neue Gruppe ausblenden</string>
     <string name="hide_new_group_button_summary">Blendet im Teilen-Menü die Schaltfläche aus, die an eine neue Gruppe sendet.</string>
     <string name="first_tab">Erster Tab</string>
@@ -94,6 +158,11 @@
     <string name="third_tab">Dritter Tab</string>
     <string name="fourth_tab">Vierter Tab</string>
     <string name="fifth_tab">Fünfter Tab</string>
+    <string name="bar_style">Stil der Navigationsleiste</string>
+    <string name="bar_style_instagram">Wie von Instagram vorgesehen</string>
+    <string name="bar_style_floating">Schwebend</string>
+    <string name="bar_style_glass">Glas</string>
+    <string name="bar_style_fixed">Fixiert</string>
     <string name="remove_space_below">Platz unter der Navigationsleiste entfernen</string>
     <string name="remove_space_below_summary">Setzt sie an den unteren Bildschirmrand, unter den Gestenbalken. Funktioniert nur mit Gestensteuerung.</string>
     <string name="navigation_tab_home">Startseite</string>
@@ -116,6 +185,8 @@
     <string name="hide_muse_units">Muse-Blöcke ausblenden</string>
     <string name="hide_muse_units_summary">Kann eine leere Fläche auf der Startseite hinterlassen.</string>
     <string name="hide_suggested_reels">Vorgeschlagene Reels ausblenden</string>
+    <string name="hide_live_videos">Live-Videos ausblenden</string>
+    <string name="hide_live_videos_summary">Auf der Startseite und in Reels. In der Story-Leiste bleiben Live-Videos.</string>
     <string name="liked_posts_feed">Durch gelikte Beiträge scrollen</string>
     <string name="liked_posts_feed_summary">Beiträge und Reels unter Deine Aktivität › Likes öffnen sich in einem Feed mit allem, was du gelikt hast.</string>
     <string name="home_post_limit">Endloses Scrollen stoppen</string>
@@ -128,6 +199,14 @@
     <string name="subfolder_per_profile">Unterordner pro Profil</string>
     <string name="subfolder_per_profile_summary">Speichert die Downloads jedes Profils in einem eigenen Ordner.</string>
     <string name="show_toast">Download-Meldung anzeigen</string>
+    <string name="feed_button">Download-Schaltfläche an Beiträgen</string>
+    <string name="feed_button_summary">Neben dem Lesezeichen. Bei mehreren Fotos wählst du eines oder alle aus.</string>
+    <string name="copy_media_link">Medienlink kopieren</string>
+    <string name="copy_media_link_summary">In den Menüs von Beiträgen und Reels. Der Link läuft nach einer Weile ab.</string>
+    <string name="media_link_copied">Medienlink kopiert</string>
+    <string name="media_link_missing">Medienlink nicht gefunden</string>
+    <string name="visual_messages">Einmalig ansehbare Medien herunterladen</string>
+    <string name="visual_messages_summary">Neben dem Antwortfeld, auch bei wiederholbaren Medien.</string>
     <string name="section_social">Soziales</string>
     <string name="section_comments">Kommentare</string>
     <string name="section_appearance">Erscheinungsbild</string>
@@ -149,7 +228,7 @@
         <item quantity="one">Das eine Element (<xliff:g id="count">%1$d</xliff:g>)</item>
         <item quantity="other">Alle <xliff:g id="count">%1$d</xliff:g> Elemente</item>
     </plurals>
-    <string name="download_cancel">Abbrechen</string>
+    <string name="cancel">Abbrechen</string>
     <string name="download_started">Wird heruntergeladen</string>
     <string name="download_media_url_missing">Keine Medien zum Herunterladen gefunden</string>
     <string name="download_failed">Download fehlgeschlagen</string>
@@ -162,6 +241,14 @@
     </plurals>
     <string name="download_carousel_urls_missing">Medien des Karussells nicht gefunden</string>
     <string name="download_notification_description">Instagram-Medien werden heruntergeladen</string>
+    <string name="remember_followers">Follower merken</string>
+    <string name="remember_followers_summary">Vergleicht sie, wenn du deine Liste bis zum Ende scrollst.</string>
+    <string name="former_followers">Folgt dir nicht mehr</string>
+    <string name="former_followers_summary">Sie folgen dir nicht mehr, haben dich blockiert oder Instagram verlassen.</string>
+    <string name="former_followers_none">Seit dem letzten Vergleich ist niemand weg.</string>
+    <string name="former_followers_no_list">Schalte „Follower merken“ ein und scrolle dann deine Followerliste bis zum Ende.</string>
+    <string name="former_followers_clear">Gemerkte Follower löschen</string>
+    <string name="former_followers_clear_warning">Damit wird auch gelöscht, wer dir nicht mehr folgt.</string>
+    <string name="former_followers_clear_confirm">Löschen</string>
     <string name="follows_you_label">Folgt dir</string>
-    <string name="follows_you_suffix">· Folgt dir</string>
 </resources>

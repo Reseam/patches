@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="bundle_donate">Donasi</string>
     <string name="bundle_request_patch">Minta patch</string>
+    <string name="download_started">Mendownload</string>
+    <string name="download_unavailable">Tidak ada yang bisa didownload</string>
+    <plurals name="download_finished">
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> file didownload</item>
+    </plurals>
+    <plurals name="download_incomplete">
+        <item quantity="other"><xliff:g id="saved">%2$d</xliff:g> dari <xliff:g id="count">%1$d</xliff:g> file didownload</item>
+    </plurals>
+    <string name="download_failed">Gagal mendownload</string>
+    <string name="download_folder_unavailable">Folder download tidak dapat digunakan. Pilih yang lain di Setelan Reseam.</string>
 </resources>

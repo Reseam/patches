@@ -26,6 +26,8 @@
     <string name="hide_suggestions_description">ซ่อนคนที่แนะนำในแชท การค้นหา สตอรี่ และแท็บบุคคลกับการแจ้งเตือน</string>
     <string name="hide_story_tray">ซ่อนแถบสตอรี่</string>
     <string name="hide_story_tray_description">ซ่อนสตอรี่และโน้ตเหนือแชทของคุณ</string>
+    <string name="hide_online_status">ซ่อนว่าใครออนไลน์อยู่</string>
+    <string name="hide_online_status_description">ซ่อนจุดสีเขียว เวลาที่ใช้งานล่าสุด และคนที่กำลังใช้งานอยู่ทุกที่ใน Messenger</string>
     <string name="hide_inbox_tabs">ซ่อนแท็บกล่องข้อความ</string>
     <string name="hide_inbox_tabs_description">ซ่อนแท็บ \"ทั้งหมด\" \"ยังไม่อ่าน\" และ \"กลุ่ม\" เหนือแชทของคุณ</string>
     <string name="hide_recent_reels">ซ่อนรีลล่าสุดในการค้นหา</string>
@@ -90,6 +92,10 @@
     <string name="screen_refresh_rate_description">ตั้งอัตรารีเฟรชที่ Messenger ขอจากหน้าจอ</string>
     <string name="quiet_mode">โหมดเงียบ</string>
     <string name="quiet_mode_description">ปิดเสียงการแจ้งเตือนข้อความระหว่างพักหรือทุกคืน</string>
+    <string name="mark_notifications_read">ทำเครื่องหมายว่าอ่านการแจ้งเตือนทั้งหมดแล้ว</string>
+    <string name="mark_notifications_read_description">เพิ่มปุ่มในแท็บการแจ้งเตือนที่ทำเครื่องหมายว่าอ่านทั้งหมดแล้ว</string>
+    <string name="clear_notifications">ล้างการแจ้งเตือนทั้งหมด</string>
+    <string name="clear_notifications_description">เพิ่มปุ่มในแท็บการแจ้งเตือนที่นำการแจ้งเตือนออกได้สูงสุดครั้งละ 50 รายการ Messenger อาจแบนบัญชีที่ใช้ฟีเจอร์นี้</string>
     <string name="keep_chat_popups">คงป๊อปอัปแชทไว้</string>
     <string name="keep_chat_popups_description">ไม่ให้ Messenger ปิดป๊อปอัปข้อความของแอป</string>
     <string name="download_voice_messages">ดาวน์โหลดข้อความเสียง</string>

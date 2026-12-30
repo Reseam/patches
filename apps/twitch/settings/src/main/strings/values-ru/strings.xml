@@ -4,9 +4,9 @@
     <string name="block_embedded_ads">Блокировать встроенную рекламу</string>
     <string name="block_embedded_ads_summary">Во время воспроизведения стрима без рекламы дропы могут не засчитываться.</string>
     <string name="embedded_ads_method">Стрим без рекламы</string>
-    <string name="embedded_ads_method_summary">Прокси передаёт весь стрим целиком, а подмена воспроизводит стрим всплывающего плеера Twitch во время рекламных пауз.</string>
-    <string name="embedded_ads_method_proxy">Прокси</string>
+    <string name="embedded_ads_method_summary">Прокси передаёт весь стрим целиком, а подмена во время рекламных пауз воспроизводит запись стрима на Twitch или стрим другого плеера Twitch.</string>
     <string name="embedded_ads_method_swap">Подмена</string>
+    <string name="embedded_ads_method_proxy">Прокси</string>
     <string name="embedded_ads_proxy">Прокси без рекламы</string>
     <string name="embedded_ads_proxy_summary">Прокси видит ваш IP-адрес и каналы, которые вы смотрите.</string>
     <string name="embedded_ads_proxy_custom">Свой</string>

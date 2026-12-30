@@ -26,6 +26,8 @@
     <string name="hide_suggestions_description">Blendet vorgeschlagene Personen in Chats, der Suche, Stories und den Tabs „Personen“ und „Benachrichtigungen“ aus.</string>
     <string name="hide_story_tray">Story-Leiste ausblenden</string>
     <string name="hide_story_tray_description">Blendet die Stories und Notizen über deinen Chats aus.</string>
+    <string name="hide_online_status">Verbergen, wer online ist</string>
+    <string name="hide_online_status_description">Blendet grüne Punkte, „Zuletzt aktiv“ und aktive Personen überall in Messenger aus.</string>
     <string name="hide_inbox_tabs">Posteingangs-Tabs ausblenden</string>
     <string name="hide_inbox_tabs_description">Blendet die Tabs „Alle“, „Ungelesen“ und „Gruppen“ über deinen Chats aus.</string>
     <string name="hide_recent_reels">Kürzliche Reels in der Suche ausblenden</string>
@@ -90,6 +92,10 @@
     <string name="screen_refresh_rate_description">Legt die Bildwiederholrate fest, die Messenger vom Bildschirm anfordert.</string>
     <string name="quiet_mode">Ruhemodus</string>
     <string name="quiet_mode_description">Stellt Nachrichtenbenachrichtigungen für eine Pause oder jede Nacht stumm.</string>
+    <string name="mark_notifications_read">Alle Benachrichtigungen als gelesen markieren</string>
+    <string name="mark_notifications_read_description">Fügt dem Tab „Benachrichtigungen“ eine Schaltfläche hinzu, die alles als gelesen markiert.</string>
+    <string name="clear_notifications">Alle Benachrichtigungen löschen</string>
+    <string name="clear_notifications_description">Fügt dem Tab „Benachrichtigungen“ eine Schaltfläche hinzu, die bis zu 50 Benachrichtigungen auf einmal entfernt. Messenger kann Konten sperren, die das nutzen.</string>
     <string name="keep_chat_popups">Chat-Pop-ups behalten</string>
     <string name="keep_chat_popups_description">Verhindert, dass Messenger seine Nachrichten-Pop-ups ausschaltet.</string>
     <string name="download_voice_messages">Sprachnachrichten herunterladen</string>

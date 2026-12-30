@@ -6,6 +6,7 @@ package app.reseam.patches.youtube.internal
 
 import app.reseam.patch.CodeScope
 import app.reseam.patch.ExtMethod
+import app.reseam.patch.FieldTarget
 import app.reseam.patch.MethodTarget
 import app.reseam.patch.RunList
 import app.reseam.patch.Type
@@ -32,7 +33,7 @@ private const val BUILD_VERSION = "android.os.Build\$VERSION"
 private const val HELPER = "patch_setClientContext"
 
 /** The request families whose client context a patch can rewrite. */
-enum class ClientContextEndpoint { BROWSE, SEARCH, REEL, GUIDE }
+enum class ClientContextEndpoint { BROWSE, SEARCH, REEL, GUIDE, SETTINGS, CONFIG }
 
 private class ClientInfoHook(val endpoint: ClientContextEndpoint, val emit: CodeScope.(ValueRef) -> Unit)
 
@@ -43,10 +44,22 @@ private val clientInfoHooks = RunList<ClientInfoHook>()
  * `(String) -> String`. Call from `execute` of a patch that depends on [clientContextHook]; the
  * hooks are emitted once every dependent has registered.
  */
-fun hookClientContextOsName(endpoint: ClientContextEndpoint, hook: ExtMethod) {
-    clientInfoHooks.add(ClientInfoHook(endpoint) { clientInfo ->
-        clientInfo.set(osNameField, call(hook, clientInfo.field(osNameField)))
+fun hookClientContextOsName(endpoint: ClientContextEndpoint, hook: ExtMethod) = hookClientInfo(endpoint, osNameField, hook)
+
+/** Like [hookClientContextOsName] for the app version of browse requests, with the page that is asked for: `(version, browse id) -> version`. */
+fun hookBrowseAppVersion(hook: ExtMethod) = hookBrowse(appVersionField, hook)
+
+/** Like [hookBrowseAppVersion], for the kind of device: `(form factor, browse id) -> form factor`. */
+fun hookBrowseFormFactor(hook: ExtMethod) = hookBrowse(formFactorField, hook)
+
+private fun hookBrowse(field: FieldTarget, hook: ExtMethod) {
+    clientInfoHooks.add(ClientInfoHook(ClientContextEndpoint.BROWSE) { clientInfo ->
+        clientInfo.set(field, call(hook, clientInfo.field(field), thisObject.field(browseIdField)))
     })
+}
+
+private fun hookClientInfo(endpoint: ClientContextEndpoint, field: FieldTarget, hook: ExtMethod) {
+    clientInfoHooks.add(ClientInfoHook(endpoint) { clientInfo -> clientInfo.set(field, call(hook, clientInfo.field(field))) })
 }
 
 /** A settings-gated constant override, emitted directly into the endpoint helper. */
@@ -56,10 +69,24 @@ fun overrideClientContextOsName(endpoint: ClientContextEndpoint, setting: Toggle
     })
 }
 
+/** Like [overrideClientContextOsName], for the app version. */
+fun overrideClientContextAppVersion(endpoint: ClientContextEndpoint, setting: ToggleSetting, value: String) {
+    clientInfoHooks.add(ClientInfoHook(endpoint) { clientInfo ->
+        whenEnabled(setting) { clientInfo.set(appVersionField, string(value)) }
+    })
+}
+
+/** Like [overrideClientContextOsName], for the kind of device the app reports. */
+fun overrideClientContextFormFactor(endpoint: ClientContextEndpoint, setting: ToggleSetting, value: Int) {
+    clientInfoHooks.add(ClientInfoHook(endpoint) { clientInfo ->
+        whenEnabled(setting) { clientInfo.set(formFactorField, int(value)) }
+    })
+}
+
 /**
- * Gives each endpoint class a `patch_setClientContext()` that rewrites the OS name on the request's
- * client info, and calls it where the endpoint finishes building its body. The app has no single
- * place that sets the OS name per request, so the helper is synthesised per endpoint class.
+ * Gives each endpoint class a `patch_setClientContext()` that rewrites the request's client info, and
+ * calls it where the endpoint finishes building its body. The app has no single place that sets the
+ * client info per request, so the helper is synthesised per endpoint class.
  */
 val clientContextHook = patch {
     compatibleWith(YOUTUBE)
@@ -81,8 +108,13 @@ val clientContextHook = patch {
                     params()
                     returns(Type.Void)
                 }
+                // A reel endpoint has a body builder of the same shape, so only its base class is searched.
+                val requestBase = classTarget("$endpoint request base class") {
+                    bytecode.findClass(source.owner)?.superclass?.let(bytecode::findClass)
+                        ?: error("The ${source.owner} request base class is missing")
+                }
                 val contextBuilder = method("$endpoint client-context builder") {
-                    inClass(endpointClass, inherited = true)
+                    inClass(requestBase, inherited = true)
                     params()
                     returns(builderField.owner)
                 }
@@ -137,6 +169,9 @@ val builderField = fieldTarget("clientInfoBuilderStorage") {
 // The placeholder context's first ClientInfo write is the primary one, distinguishing it from
 // the second ClientInfo field used by newer context messages.
 val dummyClientContext = method("dummyClientContext") { strings("10.29") }
+val appVersionField = dummyClientContext.point("placeholder app version") { string("10.29") }
+    .next { opcode(Opcode.IPUT_OBJECT); field { owner(CLIENT_INFO); type(Type.String) } }
+    .field()
 val clientInfoField = dummyClientContext.point("primaryClientInfo") { string("10.29") }
     .next { opcode(Opcode.IPUT_OBJECT); field { type(CLIENT_INFO) } }
     .field()
@@ -146,6 +181,11 @@ val browseEndpointParent = method("browseEndpointParent") {
     params()
     returns(Type.String)
 }
+
+private val browseIdField = browseEndpointParent.point("browse id label") { string("browseId") }
+    .next { invokeVirtual { params(Type.String, Type.String) } }
+    .writer(2)
+    .field("browse id field")
 
 val searchEndpointParent = method("searchEndpointParent") {
     strings("searchFormData")
@@ -168,9 +208,24 @@ val guideEndpoint = method("guideEndpoint") {
     returns(Type.Void)
 }
 
+// Takes the same request services as the guide, which tells it from the unrelated constructors that name "config".
+val configEndpoint = method("configEndpoint") {
+    strings("config")
+    name("<init>")
+    param(0, guideEndpoint.parameterTypes.first())
+}
+
+private val settingsEndpoint = method("settingsEndpoint") {
+    strings("account/get_setting")
+    flags(AccessFlags.PUBLIC or AccessFlags.CONSTRUCTOR)
+    returns(Type.Void)
+}
+
 private fun endpointSources(endpoint: ClientContextEndpoint): List<MethodTarget> = when (endpoint) {
     ClientContextEndpoint.BROWSE -> listOf(browseEndpointParent)
     ClientContextEndpoint.SEARCH -> listOf(searchEndpointParent)
     ClientContextEndpoint.REEL -> reelEndpoints.all
     ClientContextEndpoint.GUIDE -> listOf(guideEndpoint)
+    ClientContextEndpoint.SETTINGS -> listOf(settingsEndpoint)
+    ClientContextEndpoint.CONFIG -> listOf(configEndpoint)
 }

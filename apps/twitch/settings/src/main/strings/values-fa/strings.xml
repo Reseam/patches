@@ -4,9 +4,9 @@
     <string name="block_embedded_ads">مسدود کردن تبلیغات جاسازی‌شده</string>
     <string name="block_embedded_ads_summary">ممکن است هنگام پخش استریم بدون تبلیغ، Drops‌ها حساب نشوند.</string>
     <string name="embedded_ads_method">استریم بدون تبلیغ</string>
-    <string name="embedded_ads_method_summary">پراکسی کل استریم را سرو می‌کند، در حالی که روش جایگزینی در زمان تبلیغات، استریم پخش‌کنندهٔ پاپ‌اوت Twitch را پخش می‌کند.</string>
-    <string name="embedded_ads_method_proxy">پراکسی</string>
+    <string name="embedded_ads_method_summary">پراکسی کل استریم را سرو می‌کند، در حالی که روش جایگزینی در زمان تبلیغات، ضبط Twitch از استریم یا استریم پخش‌کنندهٔ دیگری از Twitch را پخش می‌کند.</string>
     <string name="embedded_ads_method_swap">جایگزینی</string>
+    <string name="embedded_ads_method_proxy">پراکسی</string>
     <string name="embedded_ads_proxy">پراکسی بدون تبلیغ</string>
     <string name="embedded_ads_proxy_summary">پراکسی نشانی IP شما و کانال‌هایی را که تماشا می‌کنید می‌بیند.</string>
     <string name="embedded_ads_proxy_custom">سفارشی</string>

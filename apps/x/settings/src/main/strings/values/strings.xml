@@ -22,6 +22,8 @@
     <string name="hide_premium_upsells">Hide Premium upsells</string>
     <string name="hide_premium_upsells_summary">Hides Upgrade buttons, Get Verified prompts and Premium offers.</string>
     <string name="hide_app_open_paywall">Hide launch paywall</string>
+    <string name="hide_money">Hide X Money</string>
+    <string name="hide_money_summary">In the drawer, settings, profiles, posts and chats.</string>
     <string name="unlock_premium">Unlock Premium</string>
     <string name="unlock_premium_summary">Unlocks Premium options the app checks itself. Some still need a subscription.</string>
     <string name="download_any_video">Download any video</string>
@@ -31,8 +33,14 @@
     <string name="download_folder_summary">Where saved photos, videos and GIFs go. Keep the gallery default or pick a folder.</string>
     <string name="download_file_name">File name</string>
     <string name="download_file_name_summary">Names saved media after its post with {username}, {name}, {post_id}, {date}, {time}, {n} (its place in the post) and {media_id}. Leave it empty to keep X\'s names.</string>
+    <string name="gif_format">Save GIFs as</string>
+    <string name="gif_format_summary">X\'s GIFs are MP4 videos. A real GIF is larger, has fewer colors and takes longer to save.</string>
+    <string name="gif_format_mp4" translatable="false">MP4</string>
+    <string name="gif_format_gif" translatable="false">GIF</string>
     <string name="save_all_media">Ask which media to save</string>
     <string name="save_all_media_summary">When a post has several photos, GIFs or videos, asks which to save.</string>
+    <string name="continue_thread_media">Continue photos through threads</string>
+    <string name="continue_thread_media_summary">Swipe past a post\'s last photo to see the next post\'s, if it is by the same author.</string>
     <string name="download_button">Download button on posts</string>
     <string name="photo_picker">Photo picker</string>
     <string name="photo_picker_summary">Where you pick photos and videos for posts and chats. X\'s gallery needs access to your photos.</string>
@@ -40,7 +48,9 @@
     <string name="photo_picker_gallery">X\'s gallery</string>
     <string name="photo_picker_phone">Phone\'s photo picker</string>
     <string name="show_sensitive_media">Show sensitive media</string>
-    <string name="show_sensitive_media_summary">Shows sensitive media without the blur or warning.</string>
+    <string name="show_sensitive_media_summary">Shows sensitive media without the warning, and without proof of age.</string>
+    <string name="blur_sensitive_media">Keep the blur</string>
+    <string name="blur_sensitive_media_summary">Tap sensitive media to see it.</string>
     <string name="download_post">Download</string>
     <plurals name="save_media_title">
         <item quantity="one">Save <xliff:g id="count">%1$d</xliff:g> item?</item>
@@ -59,8 +69,8 @@
     <string name="login_export_empty">No account to export</string>
     <string name="export_login">Export login</string>
     <string name="export_login_summary">Copies this account\'s login to the clipboard.</string>
-    <string name="show_import_on_launch">Import login on the welcome screen</string>
-    <string name="show_import_on_launch_summary">When signed out, offers to sign in with a login exported from another device.</string>
+    <string name="show_import_on_launch">Offer to import a login</string>
+    <string name="show_import_on_launch_summary">On the welcome screen and when you add an account, offers to sign in with a login exported from another device.</string>
     <string name="login_import">Import login</string>
     <string name="login_import_title">Import login</string>
     <string name="login_import_prompt">Paste a login exported from another device to sign in with it.</string>
@@ -69,6 +79,8 @@
     <string name="hide_grok_tab">Hide Grok tab</string>
     <string name="hide_grok_post_button">Hide Grok on posts and profiles</string>
     <string name="hide_grok_post_button_summary">Hides the Explain this post and Ask Grok buttons.</string>
+    <string name="keep_view_counts">Keep view counts on posts</string>
+    <string name="keep_view_counts_summary">X puts Grok in their place. This moves Grok to the top of the post.</string>
     <string name="hide_grok_drawer_entry">Hide Grok in drawer</string>
     <string name="hide_grok_drawer_entry_summary">Hides Get Grok and the Grok bot.</string>
     <string name="hide_grok_prompts">Hide Grok and Imagine prompts</string>
@@ -96,7 +108,15 @@
     <string name="hide_paid_check_mark_posts">Hide posts from Premium accounts</string>
     <string name="hide_paid_check_mark_posts_summary">In Home, Explore, search and replies. Accounts you follow still show.</string>
     <string name="hide_muted_words">Always hide muted words</string>
-    <string name="hide_muted_words_summary">Hides every post with a word you muted in X, also in a photo\'s description or a quoted post.</string>
+    <string name="hide_muted_words_summary">Hides every post with a word you muted in X, in search too. Also looks in quoted posts, links and photo descriptions.</string>
+    <string name="read_photo_text">Look for muted words in photos</string>
+    <string name="read_photo_text_summary">Reads them on your phone, in Latin letters only. Timelines load more slowly.</string>
+    <string name="hide_blocked_reposts">Hide reposts of blocked accounts</string>
+    <string name="hide_blocked_reposts_summary">On other people\'s profiles, where X still shows them.</string>
+    <string name="show_photos_as_links">Show photos as links</string>
+    <string name="show_photos_as_links_summary">In timelines and replies. Open the post to see its photos.</string>
+    <string name="show_replied_posts">Show the post a reply answers</string>
+    <string name="show_replied_posts_summary">In Home and lists, when X shows the reply alone. Timelines load more slowly.</string>
     <string name="show_account_location">Show account location</string>
     <string name="show_account_location_summary">A flag by the author\'s name for the country X says the account is based in. Tap it for the name. Flags load from X-Posed\'s community cache, which sees your IP address and the accounts you scroll past. For an account it doesn\'t have, tap the pin to ask X. X\'s answer is shared with the cache.</string>
     <string name="account_based_in">Account based in <xliff:g id="place">%1$s</xliff:g></string>
@@ -123,6 +143,8 @@
     <string name="disable_auto_refresh_summary">Timelines don\'t load new posts when you come back to X. Pull down to refresh.</string>
     <string name="restore_timeline_position">Restore timeline position</string>
     <string name="restore_timeline_position_summary">Home opens where you left off, even after X restarts.</string>
+    <string name="timeline_scrollbar">Scrollbar in timelines</string>
+    <string name="timeline_scrollbar_summary">Shows where you are in the loaded posts. Drag it to jump.</string>
     <string name="hide_compose_button">Hide compose button</string>
     <string name="hide_view_counts_summary">Hides views in the action bar and the post details.</string>
     <string name="hide_reply_counts">Hide reply counts</string>
@@ -133,8 +155,22 @@
     <string name="show_opened_post_counts_summary">Hides the counts you picked in timelines only.</string>
     <string name="exact_view_counts">Show exact view counts</string>
     <string name="exact_view_counts_summary">12,345 instead of 12K.</string>
+    <string name="exact_post_counts">Show exact reply, repost and like counts</string>
+    <string name="exact_post_counts_summary">Bookmarks too. Counts without room for all digits stay short.</string>
     <string name="hide_dislike">Hide Dislike on replies</string>
     <string name="hide_dislike_summary">Replies show their views in its place.</string>
+    <string name="show_views_with_dislike">Show views next to Dislike</string>
+    <string name="show_views_with_dislike_summary">On replies, where X shows only one of them.</string>
+    <string name="hide_share_button">Hide share button</string>
+    <string name="hide_share_button_summary">Posts you open keep theirs.</string>
+    <string name="copy_link_button">Copy link button on posts</string>
+    <string name="copy_link_button_summary">Next to the share button. The link follows your settings for shared links.</string>
+    <string name="hide_follow_button">Hide follow button on opened posts</string>
+    <string name="hide_follow_button_summary">Also the Subscribe and Message buttons by the author\'s name.</string>
+    <string name="select_link_text">Select text from links</string>
+    <string name="select_link_text_summary">Hold a hashtag, mention or link in a post you open.</string>
+    <string name="select_bio_text">Select text in bios</string>
+    <string name="select_bio_text_summary">Hold the text of a bio to select it.</string>
     <string name="hide_drawer_premium">Hide Premium</string>
     <string name="hide_drawer_profile">Hide Profile</string>
     <string name="hide_drawer_money">Hide Money</string>
@@ -161,7 +197,7 @@
     <string name="block_installed_apps_scan">Block installed-apps scan</string>
     <string name="block_installed_apps_scan_summary">Stops X from reporting your installed apps for ad targeting.</string>
     <string name="disable_ad_tracking">Disable ad tracking</string>
-    <string name="disable_ad_tracking_summary">Turns off the advertising ID and automatic analytics reporting.</string>
+    <string name="disable_ad_tracking_summary">Turns off the advertising ID.</string>
     <string name="feature_switch_overrides">Feature flag overrides</string>
     <string name="feature_switches">Feature flags</string>
     <string name="feature_switches_summary">Turn X\'s feature flags on or off, or change their values.</string>
@@ -196,6 +232,12 @@
     <string name="always_show_video_time_summary">The time left on videos in timelines.</string>
     <string name="disable_video_feed">Disable video feed</string>
     <string name="disable_video_feed_summary">The full-screen player stays on the video you opened, without swiping or moving on to others.</string>
+    <string name="hide_spaces_shared_posts">Hide shared posts in Spaces</string>
+    <string name="hide_spaces_shared_posts_summary">The row of posts at the top.</string>
+    <string name="hide_spaces_reactions">Hide reaction button in Spaces</string>
+    <string name="hide_spaces_comments">Hide comments button in Spaces</string>
+    <string name="stop_videos_at_end">Stop videos at the end</string>
+    <string name="stop_videos_at_end_summary">Videos in the full-screen player don\'t repeat when they end.</string>
     <string name="fit_full_screen_videos">Fit full-screen videos</string>
     <string name="fit_full_screen_videos_summary">The full-screen player shows the whole video instead of cropping its sides to fill the screen.</string>
     <string name="play_videos_during_calls">Play videos during calls</string>
@@ -244,7 +286,7 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">Custom</string>
     <string name="custom_accent_color">Custom accent color</string>
-    <string name="custom_accent_color_summary">A hex color such as #1D9BF0, used when Accent color is Custom.</string>
+    <string name="custom_accent_color_summary">Used when Accent color is Custom.</string>
     <string name="twitter_branding">Twitter branding</string>
     <string name="twitter_branding_summary">The Twitter name and bird, Tweet and Retweet, a blue icon and splash screen, and Twitter blue as the accent.</string>
     <string name="default_media_tab">Default media tab</string>
@@ -266,16 +308,26 @@
     <string name="hide_extra_follower_tabs_summary">Keeps only Following and Followers.</string>
     <string name="all_posts_tab">All posts view on profiles</string>
     <string name="all_posts_tab_summary">Tap Posts on a profile and pick All for posts, reposts and replies together.</string>
+    <string name="open_on_all_posts">Open profiles on All</string>
     <string name="show_likes_count">Show your likes count</string>
     <string name="show_likes_count_summary">Next to Likes in History.</string>
     <string name="hide_likes_tab">Hide Likes tab</string>
     <string name="hide_likes_tab_summary">On your own profile.</string>
+    <string name="bookmark_folders">Bookmark folders</string>
+    <string name="bookmark_folders_summary">Hold the bookmark button to pick a folder. Folders stay on this phone and don\'t show on x.com.</string>
+    <string name="saved_bookmark_folders">Saved bookmark folders</string>
+    <string name="hide_verified_notifications_tab">Hide Verified tab</string>
+    <string name="hide_mentions_notifications_tab">Hide Mentions tab</string>
+    <string name="hide_priority_notifications_tab">Hide Priority tab</string>
+    <string name="hide_priority_notifications_tab_summary">Only accounts with many followers have it.</string>
+    <string name="show_entertainment_tab">Bring back Entertainment tab</string>
+    <string name="show_entertainment_tab_summary">X removed it from Explore.</string>
     <string name="hide_grok_stories">Hide Grok stories</string>
     <string name="hide_grok_stories_summary">Hides Today\'s News and the other story lists Grok writes. The News, Sports and Entertainment tabs show only these.</string>
     <string name="hide_explore_trends">Hide trends in For You</string>
     <string name="hide_explore_trends_summary">The Trending tab keeps them.</string>
     <string name="hide_sports_scores">Hide sports scores</string>
-    <string name="hide_sports_scores_summary">The row of games at the top of Explore.</string>
+    <string name="hide_sports_scores_summary">The games at the top of Explore and of search results.</string>
     <string name="hide_explore_posts">Hide Posts for you in For You</string>
     <string name="hide_explore_posts_summary">The posts X lists under the trends.</string>
     <string name="hide_trending_tab">Hide Trending tab</string>
@@ -287,6 +339,12 @@
     <string name="third_tab">Third tab</string>
     <string name="fourth_tab">Fourth tab</string>
     <string name="fifth_tab">Fifth tab</string>
+    <string name="disable_home_long_press">Disable Home long-press</string>
+    <string name="disable_home_long_press_summary">Holding Home no longer opens the account switcher.</string>
+    <string name="disable_explore_long_press">Disable Explore long-press</string>
+    <string name="disable_explore_long_press_summary">Holding Explore no longer opens search.</string>
+    <string name="disable_messages_long_press">Disable Messages long-press</string>
+    <string name="disable_messages_long_press_summary">Holding Messages no longer opens message search.</string>
     <string name="navigation_tab_home">Home</string>
     <string name="navigation_tab_explore">Explore</string>
     <string name="navigation_tab_grok">Grok</string>
@@ -302,6 +360,7 @@
     <string name="section_ads">Ads</string>
     <string name="section_media">Media</string>
     <string name="section_media_menu">Media menu</string>
+    <string name="section_spaces">Spaces</string>
     <string name="section_video">Video</string>
     <string name="section_grok">Grok</string>
     <string name="section_translation">Translation</string>
@@ -319,6 +378,8 @@
     <string name="page_home_summary">Home tabs, Live bar, post metrics and replies</string>
     <string name="page_explore">Explore</string>
     <string name="page_explore_summary">Grok stories, trends, posts and Explore tabs</string>
+    <string name="page_notifications">Notifications</string>
+    <string name="page_notifications_summary">Notification tabs</string>
     <string name="page_profile">Profile</string>
     <string name="page_profile_summary">Profile tabs and the default media tab</string>
     <string name="page_navigation">Navigation</string>
@@ -355,4 +416,30 @@
     <string name="translation_language_unknown">No language has this code.</string>
     <string name="post_translator_deepl" translatable="false">DeepL</string>
     <string name="post_translator_libretranslate" translatable="false">LibreTranslate</string>
+    <string name="all_media_tab">All media view on profiles</string>
+    <string name="all_media_tab_summary">Media on a profile opens on All, with photos and videos together. Tap it again to pick Photos or Videos.</string>
+    <string name="hide_media_replies">Hide replies in Media</string>
+    <string name="hide_media_replies_summary">Hides replies to other accounts.</string>
+    <string name="hide_own_media_replies">Hide self-replies in Media</string>
+    <string name="hide_own_media_replies_summary">Also hides replies to the account\'s own posts.</string>
+    <string name="hide_media_gifs">Hide GIFs in Media</string>
+    <string name="hide_media_gifs_summary">Hides posts with only GIFs.</string>
+    <string name="play_profile_videos">Play profile videos in order</string>
+    <string name="play_profile_videos_summary">Swipe through the videos loaded in the tab you opened, including ones you have seen.</string>
+    <string name="media_filter_buttons">Show media filters in the profile menu</string>
+    <string name="media_filter_buttons_summary">Hide or show replies and GIFs from a profile\'s three-dot menu.</string>
+    <string name="show_media_replies">Show replies in Media</string>
+    <string name="show_media_gifs">Show GIFs in Media</string>
+    <string name="hide_profile_top_bar">Hide top bar when scrolling profiles</string>
+    <string name="hide_profile_top_bar_summary">It returns when you scroll up.</string>
+    <string name="hide_profile_tabs">Hide tabs when scrolling profiles</string>
+    <string name="hide_profile_tabs_summary">Posts, Replies, Media and the other tabs follow the top bar.</string>
+    <string name="full_size_videos">Show full-size videos</string>
+    <string name="full_size_videos_summary">A profile\'s videos show as whole posts, not as small thumbnails.</string>
+    <string name="keep_video_overlay_hidden">Keep video overlay hidden</string>
+    <string name="keep_video_overlay_hidden_summary">After you hide the full-screen player\'s overlay, it stays hidden when you swipe to another video.</string>
+    <string name="center_full_screen_videos">Center full-screen videos</string>
+    <string name="center_full_screen_videos_summary">Videos use the whole screen, and show through behind the controls.</string>
+    <string name="hide_system_bars">Hide status and navigation bars</string>
+    <string name="hide_system_bars_summary">They hide and return with the full-screen player\'s overlay. Swipe from the edge to see them for a moment.</string>
 </resources>

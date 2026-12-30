@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Reseam 设置入口</string>
+    <string name="settings_entry_description">在长按 Nothing X 图标时打开的菜单中添加 Reseam 设置。</string>
+    <string name="show_k1_tokens">显示 K1 令牌</string>
+    <string name="show_k1_tokens_description">显示每块已配对手表的 K1 令牌，Gadgetbridge 等应用会要求提供它。</string>
+    <string name="sign_in_with_google">使用 Google 登录</string>
+    <string name="sign_in_with_google_description">让 Google 登录恢复正常。使用 Reseam Keyring，这是首次登录时安装的小型辅助应用。</string>
+</resources>

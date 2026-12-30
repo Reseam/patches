@@ -103,7 +103,7 @@
     <string name="save_files_to_downloads">Сохранять файлы в «Загрузки»</string>
     <string name="save_files_to_downloads_description">Сохраняет в папку «Загрузки» файлы, которые вы скачиваете из публикаций.</string>
     <string name="download_media">Скачивать медиа</string>
-    <string name="download_media_description">Добавляет «Сохранить» в меню любой истории и «Скачать» к видео в ленте.</string>
+    <string name="download_media_description">Добавляет «Сохранить» в меню любой истории и «Скачать» к видео, Reels и фото.</string>
     <string name="remember_playback_speed">Запоминать скорость воспроизведения</string>
     <string name="remember_playback_speed_description">Сохраняет выбранную скорость для следующих Reels и видео.</string>
     <string name="hide_get_messenger_card">Скрыть карточку «Установите Messenger»</string>
@@ -150,4 +150,8 @@
     <string name="custom_profile_counts_description">Показывает в вашем профиле введённые вами числа, только на этом телефоне.</string>
     <string name="search_filter_tabs">Вкладки фильтров поиска</string>
     <string name="search_filter_tabs_description">Добавляет «Публикации» и «Видео» к фильтрам над результатами поиска.</string>
+    <string name="mark_notifications_read">Отмечать все уведомления прочитанными</string>
+    <string name="mark_notifications_read_description">Добавляет на вкладку «Уведомления» кнопку, которая отмечает всё прочитанным.</string>
+    <string name="clear_notifications">Очистка всех уведомлений</string>
+    <string name="clear_notifications_description">Добавляет на вкладку «Уведомления» кнопку, которая удаляет до 50 уведомлений за раз. Facebook может заблокировать аккаунты, которые это используют.</string>
 </resources>

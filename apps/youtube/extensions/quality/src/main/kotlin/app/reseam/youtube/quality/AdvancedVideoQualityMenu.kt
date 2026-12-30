@@ -12,6 +12,7 @@ import android.view.ViewGroup
 import android.widget.ListView
 import app.reseam.bundle.Logger
 import app.reseam.runtime.Export
+import app.reseam.youtube.core.isOnPage
 import app.reseam.youtube.settings.VideoSettings
 
 @Volatile private var quickMenuVisible = false
@@ -28,7 +29,8 @@ fun onFlyoutMenuCreate(view: View) {
 }
 
 private fun openAdvancedMenu(list: ViewGroup) {
-    if (!quickMenuVisible || list.childCount == 0) return
+    // Lists on the page draw too while the menu is laid out.
+    if (!quickMenuVisible || list.childCount == 0 || list.isOnPage) return
     quickMenuVisible = false
     val first = list.getChildAt(0) as? ViewGroup ?: return
     if (first.childCount < 4) return

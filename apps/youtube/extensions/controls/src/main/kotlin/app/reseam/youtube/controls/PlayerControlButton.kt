@@ -4,7 +4,9 @@
 
 package app.reseam.youtube.controls
 
+import android.graphics.Typeface
 import android.graphics.drawable.AnimatedVectorDrawable
+import android.util.TypedValue
 import android.view.View
 import android.widget.ImageView
 import android.widget.TextView
@@ -28,6 +30,8 @@ fun playerControlButton(
 }
     .onFailure { Logger.error(it) { "Player control $buttonId failed to initialize" } }
     .getOrNull()
+
+private const val LARGE_TEXT_SIZE_DP = 15f
 
 class PlayerControlButton
 internal constructor(
@@ -53,6 +57,7 @@ internal constructor(
     init {
         container.get()?.visibility = View.GONE
         button.get()?.run {
+            isActivated = PlayerControls.isBold
             if (description != null) contentDescription = description
             setOnClickListener {
                 animateIcon()
@@ -69,7 +74,7 @@ internal constructor(
     }
 
     private fun animateIcon() {
-        ((button.get() as? ImageView)?.drawable as? AnimatedVectorDrawable)?.start()
+        ((button.get() as? ImageView)?.drawable?.current as? AnimatedVectorDrawable)?.start()
     }
 
     fun setVisibility(shouldShow: Boolean) {
@@ -85,9 +90,24 @@ internal constructor(
         (button.get() as? ImageView)?.setImageResource(resourceId)
     }
 
+    /** Tells accessibility services that what the button switches is on. */
+    fun setSelected(selected: Boolean) {
+        button.get()?.isSelected = selected
+    }
+
     fun setTextOverlay(text: CharSequence?) {
         val view = textOverlay.get() ?: return
         if (isMainThread()) view.text = text else view.post { view.text = text }
+    }
+
+    /** Shows [text] in place of the icon that frames it; without text the icon stays. Main thread only. */
+    fun setLargeText(text: CharSequence) {
+        (button.get() as? ImageView)?.imageAlpha = if (text.isEmpty()) 255 else 0
+        textOverlay.get()?.run {
+            this.text = text
+            setTextSize(TypedValue.COMPLEX_UNIT_DIP, LARGE_TEXT_SIZE_DP)
+            setTypeface(typeface, Typeface.BOLD)
+        }
     }
 }
 

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_watches">Montres</string>
+    <string name="show_k1_tokens">Afficher les jetons K1</string>
+    <string name="k1_tokens">Jetons K1</string>
+    <string name="k1_tokens_copy">Appuyez sur un jeton pour le copier.</string>
+    <string name="k1_tokens_empty">Connectez d’abord votre montre dans Nothing X.</string>
+    <string name="k1_tokens_failed">Impossible de lire les jetons stockés.</string>
+    <string name="k1_token_copied">Jeton K1 copié</string>
+    <string name="close">Fermer</string>
+</resources>

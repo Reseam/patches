@@ -17,6 +17,7 @@ private const val GOOGLE = "com.google"
 internal const val CHOICE_PLAY_SERVICES = "play_services"
 internal const val CHOICE_GMSCORE = "gmscore"
 private const val TOKEN_SERVICE = "com.google.android.gms.auth.GetToken"
+private const val PLAY_SERVICES_USABLE = 0
 
 @Volatile private var application: Context? = null
 
@@ -33,12 +34,20 @@ internal fun servesGmsCore(context: Context, choice: String): Boolean = choice =
 
 internal fun canUsePlayServices(context: Context): Boolean = isKnownToKeyring() && hasPlayServices(context)
 
-private fun hasPlayServices(context: Context): Boolean =
-    try {
-        context.packageManager.getApplicationInfo(PLAY_SERVICES, 0).enabled
-    } catch (_: PackageManager.NameNotFoundException) {
-        false
+/** Set while the app's own check runs, which must see the phone's Play services whoever serves the app. */
+private val checkingPlayServices = ThreadLocal<Boolean>()
+
+// The app closes when its own check fails, as it does on microG under Google's name.
+private fun hasPlayServices(context: Context): Boolean {
+    checkingPlayServices.set(true)
+    return try {
+        playServicesStatus(context) == PLAY_SERVICES_USABLE
+    } finally {
+        checkingPlayServices.remove()
     }
+}
+
+@Export external fun playServicesStatus(context: Context): Int
 
 @Export
 fun init(app: Application) {
@@ -46,7 +55,7 @@ fun init(app: Application) {
 }
 
 @Export
-fun usesGmsCore(): Boolean = servedByGmsCore
+fun usesGmsCore(): Boolean = checkingPlayServices.get() != true && servedByGmsCore
 
 /**
  * A Play services package, permission, account type or authority, as the serving app names it. A
@@ -55,7 +64,7 @@ fun usesGmsCore(): Boolean = servedByGmsCore
 @Export
 fun name(google: String): String = when {
     !google.startsWith(GOOGLE) -> google
-    servedByGmsCore -> vendorGroupId() + google.removePrefix(GOOGLE)
+    usesGmsCore() -> vendorGroupId() + google.removePrefix(GOOGLE)
     else -> builtInName(google)
 }
 
@@ -67,10 +76,10 @@ fun uri(google: String): String {
 }
 
 @Export
-fun tokenServicePackage(): String = if (servedByGmsCore) gmsCorePackageName() else application!!.packageName
+fun tokenServicePackage(): String = if (usesGmsCore()) gmsCorePackageName() else application!!.packageName
 
 @Export
-fun tokenServiceClass(): String = if (servedByGmsCore) TOKEN_SERVICE else TokenService::class.java.name
+fun tokenServiceClass(): String = if (usesGmsCore()) TOKEN_SERVICE else TokenService::class.java.name
 
 internal fun isInstalled(context: Context, packageName: String): Boolean =
     try {

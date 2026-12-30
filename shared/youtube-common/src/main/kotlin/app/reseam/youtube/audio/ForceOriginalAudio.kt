@@ -20,15 +20,26 @@ interface AudioTrack {
     @Export fun patch_getId(): String?
 }
 
+/** Implemented on the app's stream formats by the patch. */
+@Export
+interface AudioFormat {
+    @Export fun patch_getAudioTrackId(): String?
+}
+
 /** Implemented on the app-wide player by the patch; sets its preferred audio track. */
 @Export
 interface AudioTrackSelector {
     @Export fun patch_selectAudioTrack(id: String)
 }
 
+/** A dub chosen in the audio menu, kept for videos with the same [tracks]. */
+private class Pick(val id: String, val tracks: Set<String>)
+
 @Volatile private var enabled = false
 @Volatile private var player: AudioTrackSelector? = null
-@Volatile private var chosenFor: List<String> = emptyList()
+@Volatile private var tracks: Set<String> = emptySet()
+@Volatile private var pick: Pick? = null
+@Volatile private var unanswered: String? = null
 
 @Export
 fun setEnabled() {
@@ -45,9 +56,7 @@ fun isDefaultAudioStream(
 ): Boolean {
     // Older targets list empty placeholder tracks before the real ones.
     if (!enabled || audioTrackId.isNullOrEmpty()) return original
-    val originalTrack = audioTrackId.endsWith(ORIGINAL_TRACK_SUFFIX)
-    if (originalTrack) Logger.debug { "Using original audio: $audioTrackId" }
-    return originalTrack
+    return audioTrackId.isOriginal
 }
 
 @Export
@@ -56,19 +65,42 @@ fun setPlayer(selector: AudioTrackSelector) {
 }
 
 /**
- * The server streams the track it picks for the account's preferred languages and ignores the
- * default flag, so the original is selected once per track list. Events carry no video, and one
- * can arrive before the new video's id does. A later choice in the menu stands.
+ * The track the player asks for from its first request on, or null to leave its preference. The server
+ * ignores the default flag and streams the track it picks for the account's or the client's language.
  */
 @Export
-fun formatChanged(tracks: Array<out AudioTrack?>?, currentId: String?) {
-    val selector = player
-    if (!enabled || selector == null || tracks == null || currentId == null) return
-    val ids = tracks.mapNotNull { it?.patch_getId() }
-    if (ids == chosenFor) return
-    val original = ids.firstOrNull { it.endsWith(ORIGINAL_TRACK_SUFFIX) } ?: return
-    chosenFor = ids
-    if (original == currentId) return
-    Logger.debug { "Selecting original audio $original over $currentId" }
-    postToMainThread { selector.patch_selectAudioTrack(original) }
+fun trackToLoad(formats: List<*>): String? {
+    if (!enabled) return null
+    tracks = formats.mapNotNullTo(mutableSetOf()) { (it as AudioFormat).patch_getAudioTrackId()?.ifEmpty { null } }
+    unanswered = null
+    return wantedTrack()?.also { Logger.debug { "Loading with audio track $it" } }
 }
+
+@Export
+fun trackSelected(id: String) {
+    pick = if (id.isOriginal) null else Pick(id, tracks)
+}
+
+/** Switches back when a video starts on, or the server moves to, another track. */
+@Export
+fun formatChanged(records: Array<out AudioTrack?>?, currentId: String?) {
+    val selector = player
+    if (!enabled || selector == null || records == null || currentId == null) return
+    tracks = records.mapNotNullTo(mutableSetOf()) { it?.patch_getId() }
+    val wanted = wantedTrack() ?: return
+    if (wanted == currentId) {
+        unanswered = null
+        return
+    }
+    // A server that does not send the track would be asked again with every event.
+    if (wanted == unanswered) return
+    unanswered = wanted
+    Logger.debug { "Selecting audio track $wanted over $currentId" }
+    postToMainThread { selector.patch_selectAudioTrack(wanted) }
+}
+
+private fun wantedTrack(): String? =
+    pick?.takeIf { it.tracks == tracks }?.id ?: tracks.firstOrNull { it.isOriginal }
+
+private val String.isOriginal: Boolean
+    get() = endsWith(ORIGINAL_TRACK_SUFFIX)

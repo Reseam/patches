@@ -100,8 +100,8 @@ val mp3Encoders =
         }
     }
 
-val keyringVersion = "1.2.0"
-val keyringSha256 = "c5bf480cfb0dce1405c27ed7b3c62da8be5e97b23e07131c272a1279e46b8675"
+val keyringVersion = "1.4.0"
+val keyringSha256 = "d7a035d1db33264111d9f37cfc7092cf4acec02e4872aded0cef0f723b627382"
 val localKeyring = providers.gradleProperty("reseam.keyringApk")
 val keyringApk =
     if (localKeyring.isPresent)

@@ -7,6 +7,7 @@ import app.reseam.patch.Type
 import app.reseam.patch.classTarget
 import app.reseam.patch.dex.AccessFlags
 import app.reseam.patch.dex.Opcode
+import app.reseam.patch.dex.parameterTypes
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
@@ -37,7 +38,7 @@ val scrubbingPreview = patch {
             // The watch player's full-size preview keeps receiving scrub events and storyboard frames
             // while it is unavailable; only its own overlay stays hidden.
             fullPreviewAvailable.alwaysReturn(false)
-            fullPreviewScrub.before { ScrubbingPreview.onScrub(param(0), param(1)) }
+            fullPreviewScrub.before { ScrubbingPreview.onScrub(param(0), param(fullPreviewScrub.parameterTypes.lastIndex)) }
             fullPreviewFrame.before {
                 whenNotNull(param(0)) { ScrubbingPreview.onFrame(param(0).fieldOfType("android.graphics.Bitmap")) }
             }
@@ -64,10 +65,11 @@ private val fullPreviewAvailable = method("fullPreviewAvailable") {
     params()
 }
 
+// The scrub type comes first and the position last, whatever is between them.
 private val fullPreviewScrub = method("fullPreviewScrub") {
     inClass(fullPreview)
     calls(fullPreviewAvailable)
-    params(Type.Int, Type.Long)
+    custom { parameterTypes.first() == Type.Int && parameterTypes.last() == Type.Long }
     returns(Type.Void)
 }
 

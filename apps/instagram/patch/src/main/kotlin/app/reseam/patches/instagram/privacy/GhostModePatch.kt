@@ -13,6 +13,7 @@ import app.reseam.patch.patch
 import app.reseam.patch.points
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
+import app.reseam.patch.settings.stored
 import app.reseam.instagram.settings.GhostSettings
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
@@ -20,11 +21,12 @@ import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.USER_SESSION
 import app.reseam.patches.instagram.core.instagramSettings
 import app.reseam.patches.instagram.core.signatureCheck
+import app.reseam.patches.instagram.internal.inboxTitle
 
 val ghostMode = patch(InstagramPatchStrings.ghostMode) {
     description(InstagramPatchStrings.ghostModeDescription)
     compatibleWith(INSTAGRAM)
-    dependsOn(signatureCheck)
+    dependsOn(signatureCheck, inboxTitle)
     settings(
         instagramSettings,
         section(
@@ -35,7 +37,9 @@ val ghostMode = patch(InstagramPatchStrings.ghostMode) {
             GhostSettings.hideStorySeen,
             GhostSettings.hideLiveSeen,
             GhostSettings.hideScreenshotNotifications,
+            GhostSettings.quickSwitch,
         ),
+        stored(GhostSettings.pausedOptions),
     )
 
     execute {

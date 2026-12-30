@@ -9,29 +9,30 @@ import java.util.concurrent.TimeUnit
 import org.json.JSONObject
 
 /**
- * Lookups in one namespace, gathered for a moment so items shown together cost one request. Each answer,
- * or null for a miss or a failed request, arrives on a background thread.
+ * Lookups in one namespace, gathered for a moment so items shown together cost one request. The entries found,
+ * none after a failed request, arrive on a background thread.
  */
 class CrowdcacheLookups(private val namespace: String) {
-    private val pending = LinkedHashMap<String, MutableList<(JSONObject?) -> Unit>>()
+    private class Lookup(val keys: List<String>, val onResult: (Map<String, JSONObject>) -> Unit)
+
+    private val pending = mutableListOf<Lookup>()
     private val thread = Executors.newSingleThreadScheduledExecutor()
 
-    fun lookup(key: String, onResult: (JSONObject?) -> Unit) {
-        val first = synchronized(pending) { pending.isEmpty().also { pending.getOrPut(key, ::ArrayList) += onResult } }
+    fun lookup(keys: List<String>, onResult: (Map<String, JSONObject>) -> Unit) {
+        val first = synchronized(pending) { pending.isEmpty().also { pending += Lookup(keys, onResult) } }
         if (first) thread.schedule(::send, GATHER_MS, TimeUnit.MILLISECONDS)
     }
 
     private fun send() {
-        val batch = synchronized(pending) {
-            pending.entries.take(Crowdcache.MAX_LOOKUP).associate { it.key to it.value }
-                .also { pending.keys.removeAll(it.keys) }
-                .also { if (pending.isNotEmpty()) thread.execute(::send) }
-        }
-        val found = runCatching { Crowdcache.lookup(namespace, batch.keys) }
+        val batch = synchronized(pending) { pending.toList().also { pending.clear() } }
+        val found = batch.flatMap { it.keys }.distinct().chunked(Crowdcache.MAX_LOOKUP).map(::find).reduce(Map<String, JSONObject>::plus)
+        batch.forEach { it.onResult(found.filterKeys(it.keys::contains)) }
+    }
+
+    private fun find(keys: List<String>): Map<String, JSONObject> =
+        runCatching { Crowdcache.lookup(namespace, keys) }
             .onFailure { Logger.warn(it) { "Crowdcache $namespace lookup failed" } }
             .getOrDefault(emptyMap())
-        batch.forEach { (key, callbacks) -> callbacks.forEach { it(found[key]) } }
-    }
 
     private companion object {
         const val GATHER_MS = 150L

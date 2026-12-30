@@ -15,9 +15,11 @@ import app.reseam.patch.fieldTarget
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.methods
+import app.reseam.patch.point
 import app.reseam.patches.instagram.core.EXTENDED_IMAGE_URL
 import app.reseam.patches.instagram.core.IMAGE_INFO
 import app.reseam.patches.instagram.core.MEDIA_OPTION
+import app.reseam.patches.instagram.core.REELS_CONFIG
 import app.reseam.patches.instagram.core.REEL_ITEM
 import app.reseam.patches.instagram.core.mediaModel
 
@@ -71,6 +73,11 @@ object InstagramMediaGraph {
         } ?: error("Could not find the feed carousel index")
     }
 
+    val shownSlide = method("permalinkRequest") { strings("media/%s/permalink/", "img_index") }
+        .point { string("img_index") }
+        .previous { field { type(Type.Int) } }
+        .field("shownSlide")
+
     val feedSimplifiedMenu = method("feedSimplifiedMenu") {
         strings("SimplifiedMediaOverflowBottomSheet")
         returns(Type.Void)
@@ -93,7 +100,7 @@ object InstagramMediaGraph {
 
     val reelsHelper = klass("reelsHelper") {
         strings("ClipsOrganicMoreOptionsHelper")
-        hasInstanceField("com.instagram.clips.intf.ClipsViewerConfig")
+        hasInstanceField(REELS_CONFIG)
     }
 
     val reelsRowAdder = method("reelsRowAdder") {

@@ -94,6 +94,12 @@ internal fun ByteArrayOutputStream.writeNumber(number: Int, value: Long) {
     writeVarint(value)
 }
 
+internal fun ByteArrayOutputStream.writeFloat(number: Int, value: Float) {
+    writeVarint((number.toLong() shl 3) or WIRE_FIXED32.toLong())
+    val bits = value.toRawBits()
+    for (shift in 0 until 32 step 8) write(bits ushr shift)
+}
+
 internal fun ByteArrayOutputStream.writeBytes(number: Int, bytes: ByteArray) {
     writeVarint((number.toLong() shl 3) or WIRE_LENGTH.toLong())
     writeVarint(bytes.size.toLong())

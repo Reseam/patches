@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="cast_without_ads">ارسال محتوا بدون تبلیغ</string>
+    <string name="cast_without_ads_summary">از طریق تلفن شما پخش می‌شود که باید در همان Wi-Fi بماند.</string>
+    <string name="cast_to">ارسال محتوا به</string>
+    <string name="cast_searching">در حال جستجوی دستگاه‌ها</string>
+    <string name="cast_nothing_found">دستگاهی پیدا نشد</string>
+    <string name="cast_nothing_found_summary">تلفن خود را به همان Wi-Fi تلویزیون یا بلندگو وصل کنید.</string>
+    <string name="cast_allow">اجازهٔ دسترسی به شبکهٔ شما</string>
+    <string name="cast_allow_summary">تلفن شما برای پیدا کردن تلویزیون یا بلندگو به آن نیاز دارد.</string>
+    <string name="cast_app_casting">ارسال محتوای خود برنامه</string>
+    <string name="cast_app_casting_summary">تبلیغ نشان می‌دهد</string>
+    <string name="cast_casting">ارسال محتوا</string>
+    <string name="cast_empty">وصل شد. برای شروع چیزی پخش کنید.</string>
+    <string name="cast_loading">در حال بارگیری</string>
+    <string name="cast_playing">در حال پخش</string>
+    <string name="cast_paused">مکث‌شده</string>
+    <string name="cast_on_phone">این مورد روی تلفن شما پخش می‌شود</string>
+    <string name="cast_volume">میزان صدا</string>
+    <string name="cast_stop">توقف ارسال محتوا</string>
+    <string name="cast_not_possible">این را نمی‌توان بدون تبلیغ فرستاد، بنابراین روی تلفن شما پخش می‌شود.</string>
+    <string name="cast_lost">اتصال به <xliff:g id="device">%1$s</xliff:g> قطع شد</string>
+</resources>

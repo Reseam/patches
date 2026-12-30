@@ -82,6 +82,8 @@
     <string name="hide_story_tray">隐藏快拍栏</string>
     <string name="hide_create_story">隐藏“创建快拍”</string>
     <string name="hide_create_story_summary">你自己的快拍和便签也会一并隐藏。</string>
+    <string name="hide_online_status">隐藏谁在线</string>
+    <string name="hide_online_status_summary">你自己的状态不会改变。</string>
     <string name="hide_inbox_tabs">隐藏收件箱标签页</string>
     <string name="hide_recent_reels">隐藏搜索中最近看过的 Reels</string>
     <string name="hide_instants">隐藏 Instants</string>
@@ -242,6 +244,10 @@
     <string name="quiet_from">安静开始时间</string>
     <string name="quiet_from_summary">时间，例如 22:00。</string>
     <string name="quiet_until">安静结束时间</string>
+    <string name="mark_all_as_read">显示“全部标记为已读”</string>
+    <string name="mark_all_as_read_summary">位于“通知”标签页中。</string>
+    <string name="clear_all_notifications">显示“全部清除”</string>
+    <string name="clear_all_notifications_summary">位于“通知”标签页中。每条通知发送一次请求。Messenger 可能会封禁你的帐户。</string>
     <string name="quiet_calls">静音来电</string>
     <string name="quiet_calls_summary">来电仍会显示在通知栏和聊天中。</string>
     <string name="sounds_folder">提示音文件夹</string>
@@ -274,14 +280,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">自定义</string>
     <string name="custom_accent_color">自定义强调色</string>
-    <string name="custom_accent_color_summary">十六进制颜色，例如 #0866FF，在“强调色”设为“自定义”时使用。</string>
+    <string name="custom_accent_color_summary">在“强调色”设为“自定义”时使用。</string>
     <string name="dark_background">深色模式背景</string>
     <string name="dark_background_messenger">Messenger 灰</string>
     <string name="dark_background_black">纯黑</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">自定义</string>
     <string name="custom_dark_background">自定义深色背景</string>
-    <string name="custom_dark_background_summary">十六进制颜色，例如 #101418，在“深色模式背景”设为“自定义”时使用。</string>
+    <string name="custom_dark_background_summary">在“深色模式背景”设为“自定义”时使用。</string>
     <string name="header_words">页眉文字</string>
     <string name="header_words_summary">代替 Messenger 标志显示。留空则显示标志。</string>
     <string name="header_folder">页眉文件夹</string>
@@ -291,7 +297,7 @@
     <string name="header_color_white">白色</string>
     <string name="header_color_custom">自定义</string>
     <string name="custom_header_color">自定义页眉颜色</string>
-    <string name="custom_header_color_summary">十六进制颜色，例如 #0866FF，在“页眉颜色”设为“自定义”时使用。</string>
+    <string name="custom_header_color_summary">在“页眉颜色”设为“自定义”时使用。</string>
     <string name="center_header">页眉居中</string>
     <string name="square_avatars">方形头像</string>
     <string name="round_avatar_corners">圆角</string>

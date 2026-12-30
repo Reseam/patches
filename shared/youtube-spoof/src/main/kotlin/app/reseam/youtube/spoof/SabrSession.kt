@@ -29,7 +29,8 @@ internal class SabrSession(val data: SabrData) {
     @Synchronized
     fun refresh(expectedSessionId: String?): CompletableFuture<WebPlayer.Attestation> {
         if (data.client != ClientType.WEB) return CompletableFuture.completedFuture(attestation)
-        val currentSessionId = attestation.sessionId
+        val previous = attestation
+        val currentSessionId = previous.sessionId
         // Late rejections must not retire an already renewed minter.
         if (expectedSessionId != null && expectedSessionId != currentSessionId) {
             return CompletableFuture.completedFuture(attestation)
@@ -44,10 +45,9 @@ internal class SabrSession(val data: SabrData) {
                 try {
                     WebPlayer.open(SystemClock.elapsedRealtime() + REFRESH_TIMEOUT_MILLISECONDS)
                         .use { web ->
-                            web.invalidateAttestation(currentSessionId)
-                            val replacement = web.attest(data.videoId)
+                            val replacement = web.replaceAttestation(data.videoId, previous, rejectedSession == currentSessionId)
                             synchronized(this) { attestation = replacement }
-                            Logger.debug { "SABR token refreshed for ${data.videoId}" }
+                            Logger.debug { "SABR token refreshed for ${data.videoId}, from the server: ${replacement.fromServer}" }
                             result.complete(replacement)
                         }
                 } catch (exception: Exception) {
@@ -75,7 +75,11 @@ internal class SabrSession(val data: SabrData) {
                     when (status) {
                         ATTESTATION_PENDING,
                         ATTESTATION_REQUIRED -> {
-                            if (attestation.sessionId == sessionId) rejectedSession = sessionId
+                            if (attestation.sessionId == sessionId) {
+                                rejectedSession = sessionId
+                                // YouTube Music plays on with a rejected token until the server ends the stream.
+                                if (!attestation.fromServer) refresh(sessionId)
+                            }
                         }
                         PROTECTION_OK -> {
                             if (sessionId == rejectedSession) rejectedSession = null

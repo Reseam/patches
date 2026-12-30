@@ -5,6 +5,7 @@ package app.reseam.patches.x.theme
 
 import app.reseam.patch.PatchRuntime
 import app.reseam.patch.Type
+import app.reseam.patch.addMethod
 import app.reseam.patch.after
 import app.reseam.patch.before
 import app.reseam.patch.field
@@ -13,10 +14,7 @@ import app.reseam.patch.method
 import app.reseam.patch.methods
 import app.reseam.patch.point
 import app.reseam.patch.points
-import app.reseam.patches.bundle.LauncherAlias
-import app.reseam.patches.bundle.addLauncherAliases
 import app.reseam.patches.x.core.COMPOSER
-import app.reseam.patches.x.core.MAIN_ACTIVITY
 import app.reseam.patches.x.core.XColors
 import app.reseam.patches.x.core.mainActivityAttachBaseContext
 import app.reseam.patches.x.core.mainActivityOnCreate
@@ -32,13 +30,14 @@ private const val BIRD =
         "9.868 0 0 0 3.128-1.196 4.941 4.941 0 0 1-2.165 2.724A9.828 9.828 0 0 0 24 4.555a10.019 10.019 0 0 1-2.457 2.549z"
 private const val BIRD_GRID = 24f
 private const val TWITTER_BLUE = "#FF1D9BF0"
-private const val TWITTER_NAME = "reseam_twitter_name"
+internal const val TWITTER_NAME = "reseam_twitter_name"
 private const val LAUNCHER_BACKGROUND = "reseam_twitter_blue"
 private const val LAUNCHER_FOREGROUND = "reseam_twitter_launcher_foreground"
-private const val LAUNCHER_ICON = "reseam_twitter_launcher"
+internal const val LAUNCHER_ICON = "reseam_twitter_launcher"
 private const val SPLASH_ICON = "reseam_twitter_splash"
 private const val SPLASH_THEME = "Theme.Reseam.TwitterSplash"
 private const val REFRESH_LOGO = "reseam_twitter_refresh_logo"
+private const val RESOURCES = "Landroid/content/res/Resources;"
 private const val WORDING = "reseam_twitter_wording"
 
 internal fun PatchRuntime.addTwitterBranding(appIdentity: Boolean) {
@@ -76,23 +75,6 @@ internal fun PatchRuntime.addTwitterBranding(appIdentity: Boolean) {
             """<monochrome android:drawable="@drawable/$LAUNCHER_FOREGROUND"/></adaptive-icon>""").toByteArray(),
         "anydpi-v26",
     )
-    if (appIdentity) {
-        manifest.edit {
-            val application = findByTag("application").single()
-            application["android:label"] = "@string/$TWITTER_NAME"
-            application["android:icon"] = "@mipmap/$LAUNCHER_ICON"
-            application["android:roundIcon"] = "@mipmap/$LAUNCHER_ICON"
-        }
-    }
-    // Only the launcher filter moves: the deep-link filters stay on the activity alone.
-    addLauncherAliases(
-        MAIN_ACTIVITY,
-        MAIN_ACTIVITY,
-        listOf(
-            LauncherAlias(".reseam_x", label = "@string/APP_NAME", icon = "@mipmap/ic_launcher", enabled = true),
-            LauncherAlias(".reseam_twitter", label = "@string/$TWITTER_NAME", icon = "@mipmap/$LAUNCHER_ICON", enabled = false),
-        ),
-    ) { filter -> filter.children.any { it.tag == "category" && it["android:name"] == "android.intent.category.LAUNCHER" } }
 
     resources.addFile("drawable", SPLASH_ICON, "res/drawable/$SPLASH_ICON.xml", birdVector(108f, 0.45f, TWITTER_BLUE).toByteArray())
     val splashTheme = resources.style(SPLASH_THEME, parent = "@style/Theme.X.SplashScreen") {
@@ -100,10 +82,17 @@ internal fun PatchRuntime.addTwitterBranding(appIdentity: Boolean) {
     }
     XTheme.twitterSplashTheme.implement { returnValue(int(splashTheme.toInt())) }
     XTheme.twitterBlue.implement { returnValue(int(TWITTER_BLUE.removePrefix("#").toLong(16).toInt())) }
-    mainActivityOnCreate.after { XTheme.applyLauncherBranding(thisObject) }
+    mainActivityOnCreate.after { XTheme.applySplashBranding(thisObject) }
 
     addTwitterColors()
     addTwitterWording()
+    if (appIdentity) useTwitterIdentity()
+}
+
+// Android takes both from the manifest's resource ids. Changing what the ids point to works in a mounted build too.
+private fun PatchRuntime.useTwitterIdentity() {
+    resources.setString("APP_NAME", "Twitter")
+    for (icon in listOf("ic_launcher", "ic_launcher_round")) resources.add("mipmap", icon, "@mipmap/$LAUNCHER_ICON", "anydpi-v26")
 }
 
 private fun PatchRuntime.addTwitterColors() {
@@ -151,9 +140,20 @@ private fun PatchRuntime.addTwitterWording() {
     val wording = resources.addFile("raw", WORDING, "res/raw/$WORDING.tsv", table.toByteArray())
     TwitterWording.wordingResource.implement { returnValue(int(wording.toInt())) }
     mainActivityAttachBaseContext.before { param(0).assign(TwitterWording.wrap(param(0))) }
+    // Notifications and their channels take their text from the application, not from an activity.
+    xApplication.addMethod("getResources", "()$RESOURCES") {
+        returnValue(TwitterWording.wrapResources(thisObject.callSuper("android.app.Application", "getResources", "()$RESOURCES")))
+    }
+    announcementChannel.point { string("X") }
+        .captureAs("name")
+        .after { whenTrue(XTheme.twitter()) { capture("name").assign(string("Twitter")) } }
 }
 
 private fun String.escapeTsv(): String = replace("\\", "\\\\").replace("\t", "\\t").replace("\n", "\\n")
+
+private val xApplication = klass("com.x.android.XApplication")
+
+private val announcementChannel = method("announcementChannel") { strings("com_appboy_default_notification_channel", "X") }
 
 private object TwitterBrandingResources
 

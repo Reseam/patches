@@ -13,6 +13,7 @@ private const val THIRD_TAP_WAIT_MS = 650L
 // A double tap on an own message replies to it, and a third tap deletes it instead.
 internal class QuickActions(own: OwnMessages) {
     init {
+        GivenMessages.follow()
         val timer = Timer(true)
         var reply: TimerTask? = null
         var replying: String? = null
@@ -36,8 +37,7 @@ internal class QuickActions(own: OwnMessages) {
                 replying != null && replying == MessageActions.messageAt(list, row) -> {
                     reply?.cancel()
                     replying = null
-                    MessageActions.confirmNext()
-                    MessageActions.run(list, row, "delete")
+                    MessageActions.run(list, row, "delete", confirm = true)
                 }
             }
             true

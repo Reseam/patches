@@ -9,8 +9,6 @@
     <string name="show_posted_date">पोस्ट की तारीख़ दिखाएँ</string>
     <string name="posted_on"><xliff:g id="date">%1$s</xliff:g> को पोस्ट किया गया</string>
     <string name="hide_surveys">सर्वे के सुझाव छिपाएँ</string>
-    <string name="download_started">डाउनलोड हो रहा है</string>
-    <string name="download_unavailable">डाउनलोड करने के लिए कुछ नहीं है</string>
     <plurals name="download_board_started">
         <item quantity="one"><xliff:g id="count">%1$d</xliff:g> पिन डाउनलोड हो रहा है</item>
         <item quantity="other"><xliff:g id="count">%1$d</xliff:g> पिन डाउनलोड हो रहे हैं</item>
@@ -24,11 +22,14 @@
     <string name="save_media_all">सभी सेव करें</string>
     <string name="download_folder">डाउनलोड फ़ोल्डर</string>
     <string name="download_folder_summary">सेव किए गए पिन कहाँ जाएँ। गैलरी का डिफ़ॉल्ट रखें या कोई फ़ोल्डर चुनें।</string>
+    <string name="amoled">AMOLED काला</string>
+    <string name="amoled_summary">डार्क मोड के बैकग्राउंड पूरी तरह काले हो जाते हैं।</string>
     <string name="section_downloads">डाउनलोड</string>
     <string name="section_feed">फ़ीड</string>
     <string name="section_closeup">क्लोज़अप</string>
     <string name="section_images">तस्वीरें</string>
     <string name="section_sharing">शेयरिंग</string>
     <string name="section_prompts">सुझाव</string>
+    <string name="section_theme">थीम</string>
     <string name="section_updates">अपडेट</string>
 </resources>

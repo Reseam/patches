@@ -10,7 +10,8 @@ import app.reseam.patch.before
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
-import app.reseam.patch.point
+import app.reseam.patch.methods
+import app.reseam.patch.points
 import app.reseam.patch.settings.section
 import app.reseam.patches.youtube.YouTubePatchStrings
 import app.reseam.patches.youtube.core.YOUTUBE
@@ -37,15 +38,13 @@ val changeStartPage = patch(YouTubePatchStrings.changeStartPage) {
     }
 }
 
-// The home pane is the one place the default browse id is written into a feed request.
-val homePaneDescriptor = method("homePaneDescriptor") {
+// The home pane hands the default browse id to the browse command builder; another pane only stores it.
+private val homeBrowseId = methods("paneDescriptorsWithHome") {
     strings("FEwhat_to_watch")
-    literals(512L)
     returns(paneDescriptor.descriptor)
-}
-
-val homeBrowseId = homePaneDescriptor
-    .point { string("FEwhat_to_watch") }
+}.points { string("FEwhat_to_watch"); then { invokeStatic { params(Type.String) } } }
+    .single()
+    .previous { string("FEwhat_to_watch") }
     .captureAs("browseId", Type.String)
 
 // The activity records that it handled the launch intent, so this is where the intent still is.

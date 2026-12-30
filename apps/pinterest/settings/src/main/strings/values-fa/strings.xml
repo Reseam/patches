@@ -9,8 +9,6 @@
     <string name="show_posted_date">نمایش تاریخ انتشار</string>
     <string name="posted_on">انتشار: <xliff:g id="date">%1$s</xliff:g></string>
     <string name="hide_surveys">پنهان کردن درخواست‌های نظرسنجی</string>
-    <string name="download_started">در حال بارگیری</string>
-    <string name="download_unavailable">چیزی برای بارگیری نیست</string>
     <plurals name="download_board_started">
         <item quantity="one">در حال بارگیری <xliff:g id="count">%1$d</xliff:g> پین</item>
         <item quantity="other">در حال بارگیری <xliff:g id="count">%1$d</xliff:g> پین</item>
@@ -24,11 +22,14 @@
     <string name="save_media_all">ذخیرهٔ همه</string>
     <string name="download_folder">پوشهٔ بارگیری</string>
     <string name="download_folder_summary">محل ذخیرهٔ پین‌ها. پیش‌فرض گالری را نگه دارید یا پوشه‌ای انتخاب کنید.</string>
+    <string name="amoled">سیاه AMOLED</string>
+    <string name="amoled_summary">پس‌زمینه‌های حالت تاریک کاملاً سیاه می‌شوند.</string>
     <string name="section_downloads">بارگیری‌ها</string>
     <string name="section_feed">فید</string>
     <string name="section_closeup">نمای نزدیک</string>
     <string name="section_images">تصاویر</string>
     <string name="section_sharing">هم‌رسانی</string>
     <string name="section_prompts">درخواست‌ها</string>
+    <string name="section_theme">زمینه</string>
     <string name="section_updates">به‌روزرسانی‌ها</string>
 </resources>

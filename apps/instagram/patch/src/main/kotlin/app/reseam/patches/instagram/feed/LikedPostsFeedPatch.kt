@@ -16,6 +16,7 @@ import app.reseam.patch.point
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.instagram.InstagramPatchStrings
+import app.reseam.patches.instagram.core.FRAGMENT
 import app.reseam.patches.instagram.core.FRAGMENT_ACTIVITY
 import app.reseam.patches.instagram.core.INSTAGRAM
 import app.reseam.patches.instagram.core.InstagramSettingsPages
@@ -23,7 +24,6 @@ import app.reseam.patches.instagram.core.USER_SESSION
 import app.reseam.patches.instagram.core.instagramSettings
 import app.reseam.patches.instagram.core.signatureCheck
 
-private const val FRAGMENT = "androidx.fragment.app.Fragment"
 private const val CALLBACK_ARGUMENT = 1
 private const val HIDE_BUTTONS = "ContextualFeedFragment.ARGUMENT_SHOULD_HIDE_UFI_BUTTONS"
 private const val EMPTY_FETCH_LOG = "openActivityCenterMediaReel got empty items for mediaId="

@@ -1,13 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="ai_labels">Метки ИИ</string>
-    <string name="ai_labels_summary">Отмечает посты как написанные человеком или ИИ, а результатами делится через Reseam.</string>
+    <string name="ai_labels_summary">Отмечает посты и видео как созданные человеком или ИИ, а результатами делится через Reseam.</string>
     <string name="ai_label_images">Отмечать изображения</string>
     <string name="ai_label_images_summary">Также проверяет изображения в постах.</string>
+    <string name="ai_check_videos">Проверять видео автоматически</string>
+    <string name="ai_check_videos_summary">Тратит кредиты детектора на каждое открытое видео. Если выключено, проверка запускается нажатием.</string>
+    <string name="ai_transcript_word_limit">Лимит слов расшифровки</string>
+    <string name="ai_transcript_word_limit_summary">Проверяет только столько слов с начала видео, что менее точно. Оставьте пустым, чтобы проверять всю расшифровку.</string>
     <string name="ai_detector">Детектор</string>
-    <string name="ai_detector_summary">Проверяет новые посты и видит их текст, автора и ссылки на изображения.</string>
+    <string name="ai_detector_summary">Проверяет новые посты и видео и видит их текст, автора и ссылки на изображения.</string>
     <string name="ai_detector_account">Аккаунт детектора</string>
-    <string name="ai_detector_account_summary">Войдите, чтобы проверять новые посты.</string>
+    <string name="ai_detector_account_summary">Войдите, чтобы проверять новые посты и видео.</string>
     <string name="ai_label_human">Человек</string>
     <string name="ai_label_ai">ИИ</string>
     <string name="ai_label_mixed">Смешанный</string>
@@ -18,6 +22,14 @@
     <string name="ai_label_allow_images">Разрешить изображения</string>
     <string name="ai_label_not_ai">Не ИИ</string>
     <string name="ai_label_unsure">Неясно</string>
+    <plurals name="ai_label_check_transcript">
+        <item quantity="one">Проверить расшифровку (<xliff:g id="count">%1$d</xliff:g> кредит)</item>
+        <item quantity="few">Проверить расшифровку (<xliff:g id="count">%1$d</xliff:g> кредита)</item>
+        <item quantity="many">Проверить расшифровку (<xliff:g id="count">%1$d</xliff:g> кредитов)</item>
+        <item quantity="other">Проверить расшифровку (<xliff:g id="count">%1$d</xliff:g> кредита)</item>
+    </plurals>
+    <string name="ai_label_out_of_credits">Недостаточно кредитов <xliff:g id="detector">%1$s</xliff:g></string>
+    <string name="ai_label_transcript_verdict">Расшифровка: <xliff:g id="verdict">%1$s</xliff:g></string>
     <string name="ai_label_short_text">Короткий текст</string>
     <string name="ai_label_percent_ai">ИИ: <xliff:g id="percent">%1$s</xliff:g></string>
     <plurals name="ai_label_words">
@@ -29,6 +41,12 @@
     <string name="ai_label_share_human">этого текста написано человеком</string>
     <string name="ai_label_share_ai">этого текста создано ИИ</string>
     <string name="ai_label_confidence_limited">Менее точно на коротком тексте</string>
+    <plurals name="ai_label_excerpt">
+        <item quantity="one">Проверено слов с начала: <xliff:g id="count">%1$d</xliff:g>, это менее точно</item>
+        <item quantity="few">Проверено слов с начала: <xliff:g id="count">%1$d</xliff:g>, это менее точно</item>
+        <item quantity="many">Проверено слов с начала: <xliff:g id="count">%1$d</xliff:g>, это менее точно</item>
+        <item quantity="other">Проверено слов с начала: <xliff:g id="count">%1$d</xliff:g>, это менее точно</item>
+    </plurals>
     <string name="ai_label_learn_more">Подробнее</string>
     <string name="ai_label_confidence">Уверенность: <xliff:g id="level">%1$s</xliff:g></string>
     <string name="ai_label_share_result">Поделиться результатом</string>

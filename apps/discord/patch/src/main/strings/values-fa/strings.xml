@@ -19,7 +19,7 @@
     <string name="disable_message_swipes">غیرفعال کردن تند کشیدن پیام‌ها</string>
     <string name="disable_message_swipes_description">نمی‌گذارد تند کشیدن روی پیام‌ها پاسخ یا ویرایش را شروع کند.</string>
     <string name="draft_preview">پیش‌نمایش پیش‌نویس</string>
-    <string name="draft_preview_description">دکمهٔ ارسال را لمس طولانی کنید تا پیش از ارسال، پیش‌نمایش پیامتان را ببینید.</string>
+    <string name="draft_preview_description">دکمهٔ ارسال را ۲ ثانیه نگه دارید تا پیش از ارسال، پیش‌نمایش پیامتان را ببینید.</string>
     <string name="allow_region_blocked_video">اجازهٔ دوربین و اشتراک صفحه در مناطق مسدودشده</string>
     <string name="allow_region_blocked_video_description">دوربین و اشتراک صفحه را در جاهایی که Discord آن‌ها را بر اساس منطقه مسدود می‌کند، مثل برزیل، دوباره روشن می‌کند. استفاده از آن ممکن است شرایط Discord یا قانون محلی را نقض کند.</string>
     <string name="favorite_any_media">افزودن هر رسانه به موردعلاقه‌ها</string>
@@ -126,6 +126,8 @@
     <string name="grant_phoenix_access_description">Phoenix را برای حسابی باز می‌کند که آزمایش دسترسی در غیر این صورت آن را کنار می‌گذاشت.</string>
     <string name="log_phoenix_bridge">ثبت گزارش پل Phoenix</string>
     <string name="log_phoenix_bridge_description">به‌روزرسانی‌های نمای Phoenix و فراخوانی‌های میزبان را در logcat می‌نویسد، برای ساخت وصله‌های Phoenix.</string>
+    <string name="local_favorites">موردعلاقه‌های محلی</string>
+    <string name="local_favorites_description">به شما امکان می‌دهد بدون Nitro تا ۲۰۰ کانال موردعلاقه اضافه کنید. موارد جدید روی این تلفن می‌مانند و به Discord فرستاده نمی‌شوند.</string>
     <string name="local_themes">زمینه‌های محلی</string>
     <string name="local_themes_description">قفل زمینه‌های Nitro را روی این تلفن باز می‌کند.</string>
     <string name="premium_app_icons">نمادهای ویژهٔ برنامه</string>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_watches">ساعت‌ها</string>
+    <string name="show_k1_tokens">نمایش توکن‌های K1</string>
+    <string name="k1_tokens">توکن‌های K1</string>
+    <string name="k1_tokens_copy">برای کپی کردن، روی توکن بزنید.</string>
+    <string name="k1_tokens_empty">ابتدا ساعتتان را در Nothing X وصل کنید.</string>
+    <string name="k1_tokens_failed">توکن‌های ذخیره‌شده خوانده نمی‌شوند.</string>
+    <string name="k1_token_copied">توکن K1 کپی شد</string>
+    <string name="close">بستن</string>
+</resources>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="clear_all">Tout effacer</string>
+    <string name="mark_all_as_read">Tout marquer comme lu</string>
+    <string name="clear_title">Effacer les notifications ?</string>
+    <plurals name="clear_message">
+        <item quantity="one"><xliff:g id="count">%d</xliff:g> notification sera supprimée.</item>
+        <item quantity="many"><xliff:g id="count">%d</xliff:g> de notifications seront supprimées, l’une après l’autre.</item>
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> notifications seront supprimées, l’une après l’autre.</item>
+    </plurals>
+    <string name="remove">Supprimer</string>
+    <string name="cancel">Annuler</string>
+    <string name="nothing_to_remove">Aucune notification à supprimer</string>
+    <plurals name="removed">
+        <item quantity="one"><xliff:g id="count">%d</xliff:g> notification supprimée</item>
+        <item quantity="many"><xliff:g id="count">%d</xliff:g> de notifications supprimées</item>
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> notifications supprimées</item>
+    </plurals>
+    <plurals name="stopped">
+        <item quantity="one">Arrêté. <xliff:g id="count">%d</xliff:g> notification supprimée</item>
+        <item quantity="many">Arrêté. <xliff:g id="count">%d</xliff:g> de notifications supprimées</item>
+        <item quantity="other">Arrêté. <xliff:g id="count">%d</xliff:g> notifications supprimées</item>
+    </plurals>
+</resources>

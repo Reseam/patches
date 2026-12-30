@@ -44,9 +44,9 @@ val settingsEntry = patch(YouTubePatchStrings.settingsEntry) {
             ?: error("reseam-settings/$ICON.xml is missing from the patch jar")
         resources.addFile("drawable", ICON, ICON_PATH, icon)
         resources.editXml("xml", "settings_fragment_cairo") {
-            val group = root.children.firstOrNull { it.tag == "PreferenceCategory" } ?: root
-            // Reuse the current screen's row layout.
-            val iconRow = group.children.firstOrNull { it.tag == "Preference" && it["android:icon"] != null }
+            // Reuse the current screen's row layout. The group's own tag differs between releases.
+            val iconRow = root.children.flatMap { it.children }.firstOrNull { it.tag == "Preference" && it["android:icon"] != null }
+            val group = root.children.firstOrNull { iconRow in it.children } ?: root
             val row = createElement("Preference").apply {
                 this["android:key"] = ROW_KEY
                 this["android:title"] = ROW_TITLE

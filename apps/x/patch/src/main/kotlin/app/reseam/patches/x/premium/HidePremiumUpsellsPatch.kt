@@ -4,6 +4,7 @@
 package app.reseam.patches.x.premium
 
 import app.reseam.patch.Type
+import app.reseam.patch.dex.Opcode
 import app.reseam.patch.enumConstant
 import app.reseam.patch.klass
 import app.reseam.patch.method
@@ -35,7 +36,6 @@ val hidePremiumUpsells = patch(XPatchStrings.hidePremiumUpsells) {
             "subscriptions_upsells_premium_home_nav_offer_enabled",
             "subscriptions_upsells_long_video_upload_composer_enabled",
             "subscriptions_upsells_premium_home_nav_enabled",
-            "subscriptions_upsells_drawer_discount_enabled",
             "subscriptions_upsells_get_verified_drawer_card_discount_enabled",
             "subscriptions_upsells_get_verified_profile",
             "subscriptions_upsells_get_verified_profile_card",
@@ -45,8 +45,6 @@ val hidePremiumUpsells = patch(XPatchStrings.hidePremiumUpsells) {
             "subscriptions_upsells_verified_profile_visitor_upsell_enabled",
             "subscriptions_upsells_verified_profile_visitor_upsell_redesign_enabled",
             "subscriptions_upsell_visitor_verified_profile",
-            "subscriptions_upsells_full_hd_video_upload_composer_enabled",
-            "subscriptions_upsells_full_hd_video_upload_discount_enabled",
             "subscriptions_upsells_4k_video_upload_composer_enabled",
             "subscriptions_upsells_articles_post_composer_promo_variant_enabled",
             // Subscribers with the feature skip these reads; only the upsell path consults them.
@@ -64,6 +62,11 @@ val hidePremiumUpsells = patch(XPatchStrings.hidePremiumUpsells) {
             postMenu.point { field { owner(editUpsell.owner); name(editUpsell.name) } }
                 .captureAs("editUpsell")
                 .after { capture("editUpsell").assign(nullObject) }
+            // The composer shows a video upload upsell only when it has picked one.
+            videoUploadUpsell.point { string(FULL_HD_BYPASS) }
+                .next { opcode(Opcode.SGET_OBJECT) }
+                .captureAs("fullHdUpsell")
+                .after { capture("fullHdUpsell").assign(nullObject) }
         }
     }
 }
@@ -83,6 +86,11 @@ private val premiumOffer = method("premiumOffer") {
     params("Lkotlin/coroutines/Continuation;")
     returns(Type.Object)
 }
+
+// Without this switch, picks the full HD upsell for a video the account can't upload in full HD. Forcing the switch
+// instead would also change what the encoder makes.
+private const val FULL_HD_BYPASS = "media_upload_1080p_video_subscription_bypass_enabled"
+private val videoUploadUpsell = method("videoUploadUpsell") { strings(FULL_HD_BYPASS, "full_hd_video_upload_upsell_last_shown_at") }
 
 private val postMenuOption = klass("postMenuOption") { enumConstants("Edit", "EditWithTwitterBlue") }
 private val editUpsell = postMenuOption.enumConstant("EditWithTwitterBlue")

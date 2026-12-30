@@ -3,17 +3,24 @@
 
 package app.reseam.x.api
 
+import java.io.IOException
 import org.json.JSONObject
 
 /** One GraphQL response from X, parsed on first use and shared by every rewriter. */
-class GraphqlResponse(val operation: String, variables: String?, val body: String) {
-    val variables: JSONObject? by lazy { variables?.let(::JSONObject) }
+class GraphqlResponse(private val request: ApiRequest, val body: String) {
+    val operation: String get() = request.operation
+    val variables: JSONObject? get() = request.variables
     val json: JSONObject by lazy { JSONObject(body) }
 }
 
-/** Changes X's GraphQL responses before the app parses them. Rewriters run in the order they register. */
+/** When a rewriter gets a response: posts are added first, then filtered, and what is left is changed last. */
+enum class Stage { Fill, Filter, Change }
+
+/** Changes X's GraphQL responses before the app parses them. */
 interface GraphqlRewriter {
     val isEnabled: Boolean
+
+    val stage: Stage get() = Stage.Filter
 
     /** Edits [GraphqlResponse.json] in place and returns whether it changed anything. */
     fun rewrite(response: GraphqlResponse): Boolean
@@ -25,3 +32,6 @@ interface GraphqlObserver {
 
     fun observe(response: GraphqlResponse)
 }
+
+/** Thrown by a rewriter, makes the request fail: X keeps what it shows and offers to try again. */
+class RequestFailure(message: String, cause: Throwable) : IOException(message, cause)

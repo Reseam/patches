@@ -9,6 +9,10 @@ import android.net.Uri
 import android.util.Xml
 import app.reseam.bundle.Logger
 import app.reseam.runtime.Export
+import app.reseam.youtube.captions.CUE
+import app.reseam.youtube.captions.Cue
+import app.reseam.youtube.captions.cues
+import app.reseam.youtube.captions.readCue
 import app.reseam.youtube.core.debug
 import app.reseam.youtube.settings.PlayerOverlaySettings
 import java.io.ByteArrayOutputStream
@@ -19,8 +23,8 @@ import java.util.concurrent.TimeUnit
 import org.chromium.net.UrlResponseInfo
 import org.xmlpull.v1.XmlPullParser
 
-private const val TIMEDTEXT = "/api/timedtext"
-private const val WAIT_SECONDS = 5L
+internal const val TIMEDTEXT = "/api/timedtext"
+internal const val WAIT_SECONDS = 5L
 private const val TRACKED_REQUESTS = 8
 
 private val downloads = Executors.newCachedThreadPool { Thread(it, "Reseam-DualCaptions").apply { isDaemon = true } }
@@ -29,7 +33,7 @@ private val downloads = Executors.newCachedThreadPool { Thread(it, "Reseam-DualC
 private val secondCues = tracked<CompletableFuture<List<Cue>?>>()
 private val translations = tracked<CompletableFuture<List<Cue>?>>()
 
-private fun <T> tracked() =
+internal fun <T> tracked() =
     object : LinkedHashMap<String, T>() {
         override fun removeEldestEntry(eldest: MutableMap.MutableEntry<String, T>) = size > TRACKED_REQUESTS
     }

@@ -1,5 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="bundle_donate">تبرّع</string>
     <string name="bundle_request_patch">طلب تعديل</string>
+    <string name="download_started">جارٍ التنزيل</string>
+    <string name="download_unavailable">لا شيء للتنزيل</string>
+    <plurals name="download_finished">
+        <item quantity="zero">تم تنزيل <xliff:g id="count">%1$d</xliff:g> ملف</item>
+        <item quantity="one">تم تنزيل <xliff:g id="count">%1$d</xliff:g> ملف</item>
+        <item quantity="two">تم تنزيل <xliff:g id="count">%1$d</xliff:g> ملف</item>
+        <item quantity="few">تم تنزيل <xliff:g id="count">%1$d</xliff:g> ملفات</item>
+        <item quantity="many">تم تنزيل <xliff:g id="count">%1$d</xliff:g> ملفًا</item>
+        <item quantity="other">تم تنزيل <xliff:g id="count">%1$d</xliff:g> ملف</item>
+    </plurals>
+    <plurals name="download_incomplete">
+        <item quantity="zero">تم تنزيل <xliff:g id="saved">%2$d</xliff:g> من <xliff:g id="count">%1$d</xliff:g> ملف</item>
+        <item quantity="one">تم تنزيل <xliff:g id="saved">%2$d</xliff:g> من <xliff:g id="count">%1$d</xliff:g> ملف</item>
+        <item quantity="two">تم تنزيل <xliff:g id="saved">%2$d</xliff:g> من <xliff:g id="count">%1$d</xliff:g> ملف</item>
+        <item quantity="few">تم تنزيل <xliff:g id="saved">%2$d</xliff:g> من <xliff:g id="count">%1$d</xliff:g> ملفات</item>
+        <item quantity="many">تم تنزيل <xliff:g id="saved">%2$d</xliff:g> من <xliff:g id="count">%1$d</xliff:g> ملفًا</item>
+        <item quantity="other">تم تنزيل <xliff:g id="saved">%2$d</xliff:g> من <xliff:g id="count">%1$d</xliff:g> ملف</item>
+    </plurals>
+    <string name="download_failed">تعذّر التنزيل</string>
+    <string name="download_folder_unavailable">لا يمكن استخدام مجلد التنزيل. اختر مجلدًا آخر في إعدادات Reseam.</string>
 </resources>

@@ -3,7 +3,9 @@
 
 package app.reseam.gmscore.signin
 
+import android.Manifest
 import android.accounts.AccountManager
+import android.annotation.SuppressLint
 import android.app.PendingIntent
 import android.content.ComponentName
 import android.content.Context
@@ -12,8 +14,11 @@ import android.content.ServiceConnection
 import android.content.pm.PackageInfo
 import android.content.pm.PackageInstaller
 import android.content.pm.PackageManager
+import android.net.Uri
 import android.os.Build
 import android.os.IBinder
+import android.os.PowerManager
+import android.provider.Settings
 import java.io.File
 
 internal const val KEYRING_PACKAGE = "app.reseam.keyring"
@@ -44,9 +49,15 @@ internal fun Context.keyringStatus(): KeyringStatus {
 @Suppress("DEPRECATION")
 internal fun Context.shippedKeyringVersion(): Int = shippedKeyring().versionCode
 
+private var shipped: PackageInfo? = null
+
+@Synchronized
+private fun Context.shippedKeyring(): PackageInfo = shipped ?: readShippedKeyring().also { shipped = it }
+
+// Android reads a package only from a file. The copy stays out of the cache, which Android may empty under a running app.
 @Suppress("DEPRECATION")
-private fun Context.shippedKeyring(): PackageInfo {
-    val apk = File.createTempFile("keyring", ".apk", cacheDir)
+private fun Context.readShippedKeyring(): PackageInfo {
+    val apk = File(noBackupFilesDir, "reseam-keyring.apk")
     return try {
         assets.open(KEYRING_ASSET).use { asset -> apk.outputStream().use(asset::copyTo) }
         packageManager.getPackageArchiveInfo(apk.path, PackageManager.GET_SIGNATURES)!!
@@ -56,6 +67,16 @@ private fun Context.shippedKeyring(): PackageInfo {
 }
 
 internal fun keyringService() = Intent(AccountManager.ACTION_AUTHENTICATOR_INTENT).setPackage(KEYRING_PACKAGE)
+
+/** Whether one Android prompt can let Reseam Keyring run in the background. Only copies that declare the permission get it. */
+internal fun Context.canExemptKeyring(): Boolean =
+    packageManager.checkPermission(Manifest.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, KEYRING_PACKAGE) ==
+        PackageManager.PERMISSION_GRANTED &&
+        !getSystemService(PowerManager::class.java).isIgnoringBatteryOptimizations(KEYRING_PACKAGE)
+
+@SuppressLint("BatteryLife")
+internal fun keyringExemption() =
+    Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, Uri.fromParts("package", KEYRING_PACKAGE, null))
 
 /**
  * Runs [request] with Reseam Keyring bound to this app, which lends it this app's priority. Android binds it

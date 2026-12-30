@@ -5,7 +5,7 @@
     <string name="settings_entry">Wpis ustawień Reseam</string>
     <string name="settings_entry_description">Dodaje Ustawienia Reseam do ustawień Pinteresta.</string>
     <string name="download_board">Pobierz tablicę</string>
-    <string name="download_board_description">Pobiera piny wczytane na tablicy.</string>
+    <string name="download_board_description">Pobiera piny wczytane na tablicy lub w nowości w twojej skrzynce.</string>
     <string name="download_pins">Pobieraj piny</string>
     <string name="download_pins_description">Pobiera piny jako oryginalne obrazy i filmy.</string>
     <string name="hide_ads">Ukryj reklamy</string>
@@ -22,4 +22,6 @@
     <string name="hide_screenshot_share_description">Ukrywa menu udostępniania, które otwiera się po zrobieniu zrzutu ekranu.</string>
     <string name="disable_update_prompts">Wyłącz prośby o aktualizację</string>
     <string name="disable_update_prompts_description">Zatrzymuje prośby o aktualizację.</string>
+    <string name="theme">Motyw</string>
+    <string name="theme_description">Dodaje czysto czarny tryb ciemny.</string>
 </resources>

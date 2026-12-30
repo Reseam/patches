@@ -19,7 +19,7 @@
     <string name="disable_message_swipes">Nonaktifkan geser pesan</string>
     <string name="disable_message_swipes_description">Menggeser pesan tidak lagi memulai balasan atau edit.</string>
     <string name="draft_preview">Pratinjau draf</string>
-    <string name="draft_preview_description">Tekan lama tombol kirim untuk melihat pratinjau pesan sebelum mengirimnya.</string>
+    <string name="draft_preview_description">Tahan tombol kirim selama 2 detik untuk melihat pratinjau pesan sebelum mengirimnya.</string>
     <string name="allow_region_blocked_video">Izinkan kamera dan berbagi layar di wilayah yang diblokir</string>
     <string name="allow_region_blocked_video_description">Mengaktifkan kembali kamera dan berbagi layar di tempat Discord memblokirnya berdasarkan wilayah, seperti di Brasil. Menggunakannya bisa melanggar ketentuan Discord atau hukum setempat.</string>
     <string name="favorite_any_media">Favoritkan media apa pun</string>
@@ -126,6 +126,8 @@
     <string name="grant_phoenix_access_description">Membuka Phoenix untuk akun yang jika tidak akan ditolak oleh eksperimen akses.</string>
     <string name="log_phoenix_bridge">Catat log bridge Phoenix</string>
     <string name="log_phoenix_bridge_description">Menulis pembaruan tampilan dan panggilan host Phoenix ke logcat, untuk membangun patch Phoenix.</string>
+    <string name="local_favorites">Favorit lokal</string>
+    <string name="local_favorites_description">Memungkinkan Anda menambahkan hingga 200 saluran favorit tanpa Nitro. Yang baru tetap di ponsel ini dan tidak dikirim ke Discord.</string>
     <string name="local_themes">Tema lokal</string>
     <string name="local_themes_description">Membuka tema Nitro di ponsel ini.</string>
     <string name="premium_app_icons">Ikon aplikasi Premium</string>

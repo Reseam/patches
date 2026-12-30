@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="clear_all">모두 지우기</string>
+    <string name="mark_all_as_read">모두 읽음으로 표시</string>
+    <string name="clear_title">알림을 지울까요?</string>
+    <plurals name="clear_message">
+        <item quantity="other">알림 <xliff:g id="count">%d</xliff:g>개를 하나씩 삭제합니다.</item>
+    </plurals>
+    <string name="remove">삭제</string>
+    <string name="cancel">취소</string>
+    <string name="nothing_to_remove">삭제할 알림이 없습니다</string>
+    <plurals name="removed">
+        <item quantity="other">알림 <xliff:g id="count">%d</xliff:g>개를 삭제했습니다</item>
+    </plurals>
+    <plurals name="stopped">
+        <item quantity="other">중지됨. 알림 <xliff:g id="count">%d</xliff:g>개를 삭제했습니다</item>
+    </plurals>
+</resources>

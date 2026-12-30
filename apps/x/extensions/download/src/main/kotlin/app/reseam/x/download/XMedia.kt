@@ -6,6 +6,7 @@
 package app.reseam.x.download
 
 import android.net.Uri
+import app.reseam.bundle.openHttp
 import app.reseam.runtime.Export
 import app.reseam.x.posts.photoUrl
 import app.reseam.x.posts.standardPhotoUrl
@@ -29,6 +30,15 @@ internal fun mediaKey(url: String): String {
     val uri = Uri.parse(url)
     return if (uri.host == "pbs.twimg.com") standardPhotoUrl(url) else uri.pathSegments.take(2).joinToString("/")
 }
+
+internal fun fetchMedia(url: String, headers: Map<String, String> = emptyMap()): ByteArray =
+    openHttp(url) {
+        headers.forEach { (name, value) -> setRequestProperty(name, value) }
+        connectTimeout = 15000
+        readTimeout = 30000
+        check(responseCode in 200..299) { "HTTP $responseCode fetching $url" }
+        inputStream.use { it.readBytes() }
+    }
 
 internal fun isGifLink(url: String): Boolean = Uri.parse(url).pathSegments.firstOrNull() == "tweet_video"
 

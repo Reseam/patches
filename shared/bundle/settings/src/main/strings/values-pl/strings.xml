@@ -1,5 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="bundle_donate">Wesprzyj</string>
     <string name="bundle_request_patch">Zaproponuj łatkę</string>
+    <string name="download_started">Pobieranie</string>
+    <string name="download_unavailable">Nie ma nic do pobrania</string>
+    <plurals name="download_finished">
+        <item quantity="one">Pobrano <xliff:g id="count">%1$d</xliff:g> plik</item>
+        <item quantity="few">Pobrano <xliff:g id="count">%1$d</xliff:g> pliki</item>
+        <item quantity="many">Pobrano <xliff:g id="count">%1$d</xliff:g> plików</item>
+        <item quantity="other">Pobrano <xliff:g id="count">%1$d</xliff:g> pliku</item>
+    </plurals>
+    <plurals name="download_incomplete">
+        <item quantity="one">Pobrano <xliff:g id="saved">%2$d</xliff:g> z <xliff:g id="count">%1$d</xliff:g> pliku</item>
+        <item quantity="few">Pobrano <xliff:g id="saved">%2$d</xliff:g> z <xliff:g id="count">%1$d</xliff:g> plików</item>
+        <item quantity="many">Pobrano <xliff:g id="saved">%2$d</xliff:g> z <xliff:g id="count">%1$d</xliff:g> plików</item>
+        <item quantity="other">Pobrano <xliff:g id="saved">%2$d</xliff:g> z <xliff:g id="count">%1$d</xliff:g> pliku</item>
+    </plurals>
+    <string name="download_failed">Nie udało się pobrać</string>
+    <string name="download_folder_unavailable">Nie można użyć folderu pobranych. Wybierz inny w Ustawieniach Reseam.</string>
 </resources>

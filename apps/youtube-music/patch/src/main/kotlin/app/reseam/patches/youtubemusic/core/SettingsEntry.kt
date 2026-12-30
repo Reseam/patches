@@ -18,18 +18,20 @@ val settingsEntry = patch(YouTubeMusicPatchStrings.settingsEntry) {
         openSettingsFromPreferenceIntents()
         exportFlagsFromSettingsRow()
         // androidx starts the intent of a preference that names no fragment.
-        resources.editXml("xml", "settings_headers") {
-            val row = createElement("Preference").apply {
-                this["android:key"] = "reseam_settings"
-                this["android:title"] = "Reseam Settings"
-                this["android:order"] = "-1"
-                this["android:persistent"] = "false"
-                appendChild(
-                    createElement("intent").apply { opensSettings() },
-                )
+        resources.names("xml").filter { it.startsWith("settings_headers") }.forEach { headers ->
+            resources.editXml("xml", headers) {
+                val row = createElement("Preference").apply {
+                    this["android:key"] = "reseam_settings"
+                    this["android:title"] = "Reseam Settings"
+                    this["android:order"] = "-1"
+                    this["android:persistent"] = "false"
+                    appendChild(
+                        createElement("intent").apply { opensSettings() },
+                    )
+                }
+                val first = root.children.firstOrNull()
+                if (first != null) root.insertBefore(row, first) else root.appendChild(row)
             }
-            val first = root.children.firstOrNull()
-            if (first != null) root.insertBefore(row, first) else root.appendChild(row)
         }
     }
 }

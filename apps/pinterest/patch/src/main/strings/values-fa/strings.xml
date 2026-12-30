@@ -5,7 +5,7 @@
     <string name="settings_entry">ورودی تنظیمات Reseam</string>
     <string name="settings_entry_description">گزینهٔ «تنظیمات Reseam» را به تنظیمات Pinterest اضافه می‌کند.</string>
     <string name="download_board">بارگیری بورد</string>
-    <string name="download_board_description">پین‌هایی را که بورد بار کرده است بارگیری می‌کند.</string>
+    <string name="download_board_description">پین‌هایی را که یک بورد یا به‌روزرسانی در صندوق ورودی‌تان بار کرده است بارگیری می‌کند.</string>
     <string name="download_pins">بارگیری پین‌ها</string>
     <string name="download_pins_description">پین‌ها را به‌صورت تصاویر و ویدیوهای اصلی بارگیری می‌کند.</string>
     <string name="hide_ads">پنهان کردن تبلیغات</string>
@@ -22,4 +22,6 @@
     <string name="hide_screenshot_share_description">منوی هم‌رسانی‌ای را که پس از گرفتن نماگرفت باز می‌شود پنهان می‌کند.</string>
     <string name="disable_update_prompts">غیرفعال کردن درخواست‌های به‌روزرسانی</string>
     <string name="disable_update_prompts_description">درخواست‌های به‌روزرسانی را متوقف می‌کند.</string>
+    <string name="theme">زمینه</string>
+    <string name="theme_description">حالت تاریک کاملاً سیاه اضافه می‌کند.</string>
 </resources>

@@ -4,7 +4,6 @@
 package app.reseam.patches.instagram.comments
 
 import app.reseam.instagram.comments.bindings.CommentCopy
-import app.reseam.instagram.comments.bindings.CopyCommentClick
 import app.reseam.instagram.settings.CommentSettings
 import app.reseam.instagram.settings.InstagramStrings
 import app.reseam.patch.Type
@@ -31,14 +30,8 @@ val copyComment = patch(InstagramPatchStrings.copyComment) {
         val copy = menuAction("instagram_copy_pano_outline_24")
 
         appEntry { CommentCopy.init(application) }
-        CopyCommentClick.invoke.implement {
-            CommentCopy.copy(thisObject.fieldOfType(Type.String))
-            returnNull()
-        }
         gate(CommentSettings.copyComment) {
-            commentMenu.after {
-                addCommentMenuItem(copy, newInstance(CopyCommentClick.descriptor, "(${Type.String})V", capture("comment").field(commentText)))
-            }
+            commentMenu.after { addCommentMenuItem(copy, CommentCopy.click(capture("comment").field(commentText))) }
         }
     }
 }

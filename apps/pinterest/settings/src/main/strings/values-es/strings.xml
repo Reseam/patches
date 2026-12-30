@@ -9,8 +9,6 @@
     <string name="show_posted_date">Mostrar fecha de publicación</string>
     <string name="posted_on">Publicado el <xliff:g id="date">%1$s</xliff:g></string>
     <string name="hide_surveys">Ocultar encuestas</string>
-    <string name="download_started">Descargando</string>
-    <string name="download_unavailable">No hay nada que descargar</string>
     <plurals name="download_board_started">
         <item quantity="one">Descargando <xliff:g id="count">%1$d</xliff:g> pin</item>
         <item quantity="other">Descargando <xliff:g id="count">%1$d</xliff:g> pines</item>
@@ -24,11 +22,14 @@
     <string name="save_media_all">Guardar todo</string>
     <string name="download_folder">Carpeta de descargas</string>
     <string name="download_folder_summary">Adónde van los pines guardados. Deja la galería por defecto o elige una carpeta.</string>
+    <string name="amoled">Negro AMOLED</string>
+    <string name="amoled_summary">Los fondos del modo oscuro pasan a negro puro.</string>
     <string name="section_downloads">Descargas</string>
     <string name="section_feed">Feed</string>
     <string name="section_closeup">Vista ampliada</string>
     <string name="section_images">Imágenes</string>
     <string name="section_sharing">Compartir</string>
     <string name="section_prompts">Avisos</string>
+    <string name="section_theme">Tema</string>
     <string name="section_updates">Actualizaciones</string>
 </resources>

@@ -10,10 +10,14 @@ import app.reseam.messenger.settings.MessengerStrings
 import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.appEntry
+import app.reseam.patch.dex.Opcode
+import app.reseam.patch.field
 import app.reseam.patch.fieldOfType
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
+import app.reseam.patch.point
+import app.reseam.patch.points
 import app.reseam.patch.settings.onAction
 import app.reseam.patch.settings.section
 import app.reseam.patches.messenger.MessengerPatchStrings
@@ -34,27 +38,17 @@ val customizeMessageActions = patch(MessengerPatchStrings.customizeMessageAction
     execute {
         appEntry { Chat.init(application) }
         onAction(ConversationSettings.chooseMessageActions) { MessageActions.chooseMessageActions(activity) }
-        messageActions.after { MessageActions.arrange(result) }
+        // The menu keeps the first rows and moves the rest into More, unless it shows them all in one list.
+        messageActions.points { invokeStatic { params(IMMUTABLE_LIST); returns(IMMUTABLE_LIST) } }.all.last()
+            .next { resultOf() }.captureAs("rows").after { capture("rows").assign(MessageActions.arrange(capture("rows"))) }
+        val rows = klass(messageActions.returnType).fieldOfType(IMMUTABLE_LIST)
+        messageActions.after {
+            whenTrue(thisObject.field(showsAllActions)) { result.set(rows, MessageActions.arrange(result.field(rows))) }
+        }
         // Messenger's test that moves three actions to the top of the More sheet, out of the chosen order.
         overrideFlag(0x10103ed00003719L, ConversationSettings.customizeMessageActions, false)
 
-        // The result holds every action in order and how many show in the row before More.
-        val menu = messageActions.returnType
-        val actions = klass(menu).fieldOfType(IMMUTABLE_LIST)
-        val inline = klass(menu).fieldOfType(Type.Int)
-        MessageActions.actionsOf.implement {
-            whenNull(param(0)) { returnNull() }
-            returnValue(param(0).cast(menu).field(actions))
-        }
-        MessageActions.setActions.implement {
-            param(0).cast(menu).set(actions, param(1))
-            returnVoid()
-        }
-        MessageActions.inlineCount.implement { returnValue(param(0).cast(menu).field(inline)) }
-        MessageActions.setInlineCount.implement {
-            param(0).cast(menu).set(inline, param(1))
-            returnVoid()
-        }
+        MessageActions.actionOf.implement { returnValue(param(0).cast(rowAction.owner).field(rowAction)) }
     }
 }
 
@@ -63,3 +57,8 @@ private val messageActions = method("messageActions") {
     paramCount(2)
     param(1, "java.util.EnumMap")
 }
+
+private val showsAllActions = messageActions.field("showsAllActions") { owner(messageActions.owner); type(Type.Boolean) }
+
+private val rowAction = klass("messageActionRow") { strings("listener", "title", "type") }.method("<init>")
+    .point { string("type") }.next { opcode(Opcode.IPUT_OBJECT) }.field("rowAction")

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="cast_without_ads">Truyền không quảng cáo</string>
+    <string name="cast_without_ads_summary">Phát qua điện thoại của bạn, điện thoại phải ở cùng mạng Wi-Fi.</string>
+    <string name="cast_to">Truyền đến</string>
+    <string name="cast_searching">Đang tìm thiết bị</string>
+    <string name="cast_nothing_found">Không tìm thấy thiết bị nào</string>
+    <string name="cast_nothing_found_summary">Kết nối điện thoại với cùng mạng Wi-Fi với TV hoặc loa của bạn.</string>
+    <string name="cast_allow">Cho phép truy cập mạng của bạn</string>
+    <string name="cast_allow_summary">Điện thoại cần quyền này để tìm TV hoặc loa của bạn.</string>
+    <string name="cast_app_casting">Tính năng truyền của ứng dụng</string>
+    <string name="cast_app_casting_summary">Có quảng cáo</string>
+    <string name="cast_casting">Truyền</string>
+    <string name="cast_empty">Đã kết nối. Hãy phát nội dung nào đó để bắt đầu.</string>
+    <string name="cast_loading">Đang tải</string>
+    <string name="cast_playing">Đang phát</string>
+    <string name="cast_paused">Đã tạm dừng</string>
+    <string name="cast_on_phone">Nội dung này phát trên điện thoại</string>
+    <string name="cast_volume">Âm lượng</string>
+    <string name="cast_stop">Dừng truyền</string>
+    <string name="cast_not_possible">Không thể truyền nội dung này mà không có quảng cáo, nên nội dung phát trên điện thoại.</string>
+    <string name="cast_lost">Mất kết nối với <xliff:g id="device">%1$s</xliff:g></string>
+</resources>

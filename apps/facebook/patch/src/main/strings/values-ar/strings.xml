@@ -103,7 +103,7 @@
     <string name="save_files_to_downloads">حفظ الملفات في «التنزيلات»</string>
     <string name="save_files_to_downloads_description">يحفظ الملفات التي تنزّلها من المنشورات في مجلد «التنزيلات».</string>
     <string name="download_media">تنزيل الوسائط</string>
-    <string name="download_media_description">يضيف «حفظ» إلى قائمة أي قصة و«تنزيل» إلى فيديوهات الخلاصة.</string>
+    <string name="download_media_description">يضيف «حفظ» إلى قائمة أي قصة و«تنزيل» إلى الفيديوهات ومقاطع ريلز والصور.</string>
     <string name="remember_playback_speed">تذكُّر سرعة التشغيل</string>
     <string name="remember_playback_speed_description">يحتفظ بالسرعة التي تختارها لـ Reels والفيديوهات التالية.</string>
     <string name="hide_get_messenger_card">إخفاء بطاقة «الحصول على Messenger»</string>
@@ -150,4 +150,8 @@
     <string name="custom_profile_counts_description">يعرض الأعداد التي تكتبها على ملفك الشخصي، على هذا الهاتف فقط.</string>
     <string name="search_filter_tabs">علامات تبويب فلاتر البحث</string>
     <string name="search_filter_tabs_description">يضيف «المنشورات» و«الفيديوهات» إلى الفلاتر أعلى نتائج البحث.</string>
+    <string name="mark_notifications_read">تعليم كل الإشعارات كمقروءة</string>
+    <string name="mark_notifications_read_description">يضيف إلى تبويب «الإشعارات» زرًا يُعلِّم كل شيء كمقروء.</string>
+    <string name="clear_notifications">مسح كل الإشعارات</string>
+    <string name="clear_notifications_description">يضيف إلى تبويب «الإشعارات» زرًا يزيل حتى ٥٠ إشعارًا في المرة الواحدة. قد يحظر Facebook الحسابات التي تستخدمه.</string>
 </resources>

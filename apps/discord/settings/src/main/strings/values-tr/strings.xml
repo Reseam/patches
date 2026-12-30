@@ -32,8 +32,58 @@
     <string name="choose_theme_summary">Her iki Discord istemcisinin kullandığı temayı seçer.</string>
     <string name="import_theme">Tema içe aktar</string>
     <string name="import_theme_summary">Bir .reseam-theme.json dosyasından tema ekler ve uygular.</string>
+    <string name="themes">Temalar</string>
+    <string name="themes_summary">Tema seçin, oluşturun, düzenleyin, paylaşın ve içe aktarın.</string>
+    <string name="search_themes">Tema ara</string>
+    <string name="themes_unreadable">Kayıtlı temalarınız okunamadığı için olduğu gibi bırakıldı.</string>
+    <string name="discord_theme">Discord\'un teması</string>
+    <string name="discord_theme_summary">Görünüm bölümünde seçilen tema</string>
+    <string name="theme_in_use">Kullanılıyor</string>
+    <string name="built_in_theme">Yerleşik</string>
+    <string name="new_theme">Yeni tema</string>
+    <string name="theme_import_failed">Bu dosya bir Reseam teması değil.</string>
+    <string name="theme_options"><xliff:g id="theme">%1$s</xliff:g> için seçenekler</string>
+    <string name="edit_theme">Temayı düzenle</string>
+    <string name="duplicate_theme">Çoğalt</string>
+    <string name="theme_copy"><xliff:g id="theme">%1$s</xliff:g> kopyası</string>
+    <string name="share_theme">Temayı paylaş</string>
+    <string name="delete_theme">Temayı sil</string>
+    <string name="delete_theme_question"><xliff:g id="theme">%1$s</xliff:g> silinsin mi?</string>
+    <string name="theme_name">Ad</string>
+    <string name="base_theme">Temel tema</string>
+    <string name="base_theme_note">Phoenix her zaman Görünüm bölümünde seçilen temayı kullanır. Temel tema, buradaki önizlemeyi ve React Native\'in başlangıç aldığı temayı belirler.</string>
+    <string name="base_dark">Koyu</string>
+    <string name="base_midnight">Gece yarısı</string>
+    <string name="base_light">Açık</string>
+    <string name="theme_react_native_only">Bu temada yalnızca React Native\'in gösterdiği renkler veya bir arka plan da var. Bunlar temada kalır.</string>
+    <string name="search_colors">Renk ara</string>
+    <string name="palettes">Paletler</string>
+    <string name="palette_note">Palet, Discord\'un bir renk ailesini ton ton değiştirir.</string>
+    <string name="palette_neutral">Nötr</string>
+    <string name="palette_brand">Marka rengi</string>
+    <string name="palette_red">Kırmızı</string>
+    <string name="palette_green">Yeşil</string>
+    <string name="palette_yellow">Sarı</string>
+    <string name="palette_blue">Mavi</string>
+    <string name="discord_colors">Discord\'un renkleri</string>
+    <string name="use_discord_colors">Discord\'un renklerini kullan</string>
+    <string name="use_palette_color">Paletin rengini kullan</string>
+    <string name="palette_colors">Renkler: <xliff:g id="palette">%1$s</xliff:g></string>
+    <string name="edited_color"><xliff:g id="color">%1$s</xliff:g> · Düzenlendi</string>
+    <string name="color_code">Renk kodu</string>
+    <string name="color_hue">Renk tonu</string>
+    <string name="color_saturation">Doygunluk</string>
+    <string name="color_brightness">Parlaklık</string>
+    <string name="save_theme">Kaydet</string>
+    <string name="theme_cancel">İptal</string>
+    <string name="theme_close">Kapat</string>
+    <string name="preview_message">Bu temada bir mesaj</string>
+    <string name="preview_muted">Daha az önemli metin</string>
+    <string name="preview_link">Bir bağlantı</string>
+    <string name="preview_button">Düğme</string>
     <string name="default_to_phoenix">Varsayılan olarak Phoenix</string>
     <string name="default_to_phoenix_summary">Discord\'un React Native istemcisi yerine yerel Phoenix istemcisini başlatır.</string>
+    <string name="phoenix_kept_crashing">Phoenix sürekli çöktüğü için \"Varsayılan olarak Phoenix\" artık kapalı.</string>
     <string name="delete_without_confirmation">Onay olmadan sil</string>
     <string name="developer_menu">Geliştirici menüsü</string>
     <string name="developer_menu_summary">Discord\'un geliştirici araçlarını ayarlarda gösterir.</string>
@@ -44,7 +94,7 @@
     <string name="disable_message_swipes">Mesaj kaydırmayı kapat</string>
     <string name="disable_message_swipes_summary">Mesajları kaydırınca yanıt veya düzenleme başlamaz.</string>
     <string name="draft_preview">Taslak önizlemesi</string>
-    <string name="draft_preview_summary">Mesajınızı göndermeden önce önizlemek için gönder düğmesine uzun basın.</string>
+    <string name="draft_preview_summary">Mesajınızı göndermeden önce önizlemek için gönder düğmesini 2 saniye basılı tutun.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">Kilitli özel emojileri resim bağlantısı olarak gönderir.</string>
     <string name="allow_region_blocked_video">Engellenen bölgelerde kamera ve ekran paylaşımına izin ver</string>

@@ -9,6 +9,7 @@ import app.reseam.patch.appEntry
 import app.reseam.patch.before
 import app.reseam.patch.klass
 import app.reseam.patch.method
+import app.reseam.patch.methods
 import app.reseam.patch.patch
 import app.reseam.patch.settings.ChoiceSetting
 import app.reseam.patch.settings.ToggleSetting
@@ -59,6 +60,7 @@ fun PatchRuntime.disableFeatureSwitches(toggle: ToggleSetting, vararg keys: Stri
 
 /** Forces each feature switch to its value, written as in the user overrides, while [toggle] is on. Requires [featureSwitchOverrides]. */
 fun PatchRuntime.forceFeatureSwitches(toggle: ToggleSetting, vararg values: Pair<String, String>) {
+    values.forEach { (key, _) -> requireSwitch(key) }
     appEntry {
         for ((key, value) in values) FeatureSwitchOverrides.force(string(key), string(value), string(toggle.key), bool(toggle.default))
     }
@@ -66,8 +68,13 @@ fun PatchRuntime.forceFeatureSwitches(toggle: ToggleSetting, vararg values: Pair
 
 /** Forces the feature switch [key] to [choice]'s value, written as in the user overrides, unless its default is chosen. Requires [featureSwitchOverrides]. */
 fun PatchRuntime.forceFeatureSwitch(key: String, choice: ChoiceSetting) {
+    requireSwitch(key)
     appEntry { FeatureSwitchOverrides.forceChoice(string(key), string(choice.key), string(choice.default)) }
 }
+
+// X drops and renames switches between releases, and forcing one that nothing reads does nothing.
+private fun PatchRuntime.requireSwitch(key: String) =
+    require(methods(key) { strings(key) }.all.isNotEmpty()) { "X has no feature switch $key" }
 
 val featureSwitchValue = klass("com.x.featureswitches.FeatureSwitchesRepositoryImpl").method("getFeatureSwitchValue") {
     params(Type.String, Type.Boolean)

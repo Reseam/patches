@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">Bloquear anúncios incorporados</string>
-    <string name="block_embedded_ads_description">Reproduz transmissões ao vivo sem os anúncios embutidos, por um proxy de terceiros ou pelo player destacável do Twitch.</string>
+    <string name="block_embedded_ads_description">Reproduz transmissões ao vivo sem os anúncios embutidos, por um proxy de terceiros ou pela gravação do próprio Twitch e seus outros players.</string>
     <string name="block_video_ads">Bloquear anúncios em vídeo</string>
     <string name="block_video_ads_description">Bloqueia os anúncios que a própria Twitch solicita, mas os anúncios dentro das transmissões ao vivo precisam de Bloquear anúncios incorporados.</string>
     <string name="ignore_ad_events">Ignorar eventos de anúncio</string>

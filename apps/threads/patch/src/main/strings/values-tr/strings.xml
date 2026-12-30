@@ -6,4 +6,8 @@
     <string name="disable_autoplay_description">Akıştaki videoların kendiliğinden oynatılmasını durdurur.</string>
     <string name="settings_entry">Reseam ayarları girişi</string>
     <string name="settings_entry_description">Threads\'in ayarlarına Reseam Ayarları\'nı ekler.</string>
+    <string name="download_videos">Videoları indir</string>
+    <string name="download_videos_description">Bir videoya basılı tuttuğunuzda açılan menüye Videoyu kaydet\'i ekler.</string>
+    <string name="open_links_externally">Bağlantıları tarayıcıda aç</string>
+    <string name="open_links_externally_description">Bağlantıları Threads\'in tarayıcısı yerine kendi tarayıcınızda, Meta\'nın tıklama takibi olmadan açar.</string>
 </resources>

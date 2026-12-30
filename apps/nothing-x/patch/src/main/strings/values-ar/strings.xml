@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">مدخل إعدادات Reseam</string>
+    <string name="settings_entry_description">يضيف «إعدادات Reseam» إلى القائمة التي تظهر عند الضغط مع الاستمرار على رمز Nothing X.</string>
+    <string name="show_k1_tokens">إظهار رموز K1</string>
+    <string name="show_k1_tokens_description">يعرض رمز K1 لكل ساعة مقترنة، وهو الرمز الذي تطلبه تطبيقات مثل Gadgetbridge.</string>
+    <string name="sign_in_with_google">تسجيل الدخول عبر Google</string>
+    <string name="sign_in_with_google_description">يعيد تسجيل الدخول عبر Google إلى العمل. يستخدم Reseam Keyring، وهو تطبيق مساعد صغير يُثبَّت عند أول تسجيل دخول.</string>
+</resources>

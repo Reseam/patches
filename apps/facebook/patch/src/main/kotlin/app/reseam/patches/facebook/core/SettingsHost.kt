@@ -3,6 +3,7 @@
 
 package app.reseam.patches.facebook.core
 
+import app.reseam.meta.settings.MetaStrings
 import app.reseam.patch.settings.settingsHost
 import app.reseam.patches.bundle.reseamAbout
 import app.reseam.patches.bundle.reseamBrand
@@ -12,4 +13,5 @@ val facebookSettings = settingsHost("facebook") {
     dependsOn(signatureCheck)
     brand(reseamBrand)
     about(reseamAbout)
+    strings(MetaStrings)
 }

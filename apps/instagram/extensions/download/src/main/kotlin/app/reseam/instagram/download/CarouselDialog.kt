@@ -81,7 +81,7 @@ internal fun showCarouselDialog(
         }
     )
     root.addView(divider(context, dividerColor))
-    root.addView(row(context, InstagramStrings.downloadCancel, textColor) { dialog.dismiss() })
+    root.addView(row(context, InstagramStrings.cancel, textColor) { dialog.dismiss() })
     root.setPadding(0, 0, 0, context.resources.dpToPx(8))
     dialog.setContentView(root)
     dialog.window?.apply {

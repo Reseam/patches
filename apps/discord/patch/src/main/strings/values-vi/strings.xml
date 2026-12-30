@@ -19,7 +19,7 @@
     <string name="disable_message_swipes">Tắt vuốt tin nhắn</string>
     <string name="disable_message_swipes_description">Vuốt tin nhắn không còn bắt đầu trả lời hoặc chỉnh sửa.</string>
     <string name="draft_preview">Xem trước bản nháp</string>
-    <string name="draft_preview_description">Nhấn giữ nút gửi để xem trước tin nhắn trước khi gửi.</string>
+    <string name="draft_preview_description">Nhấn giữ nút gửi trong 2 giây để xem trước tin nhắn trước khi gửi.</string>
     <string name="allow_region_blocked_video">Cho phép camera và chia sẻ màn hình ở khu vực bị chặn</string>
     <string name="allow_region_blocked_video_description">Bật lại camera và chia sẻ màn hình ở nơi Discord chặn theo khu vực, như Brazil. Việc sử dụng có thể vi phạm điều khoản của Discord hoặc luật địa phương.</string>
     <string name="favorite_any_media">Yêu thích mọi nội dung đa phương tiện</string>
@@ -126,6 +126,8 @@
     <string name="grant_phoenix_access_description">Mở Phoenix cho tài khoản mà thử nghiệm truy cập vốn sẽ loại ra.</string>
     <string name="log_phoenix_bridge">Ghi log cầu nối Phoenix</string>
     <string name="log_phoenix_bridge_description">Ghi các cập nhật giao diện và lệnh gọi host của Phoenix vào logcat, để phát triển bản vá Phoenix.</string>
+    <string name="local_favorites">Mục yêu thích cục bộ</string>
+    <string name="local_favorites_description">Cho phép bạn thêm tối đa 200 kênh yêu thích mà không cần Nitro. Kênh mới thêm chỉ lưu trên điện thoại này và không được gửi đến Discord.</string>
     <string name="local_themes">Giao diện cục bộ</string>
     <string name="local_themes_description">Mở khóa giao diện Nitro trên điện thoại này.</string>
     <string name="premium_app_icons">Biểu tượng ứng dụng Premium</string>

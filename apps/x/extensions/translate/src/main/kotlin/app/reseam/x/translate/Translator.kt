@@ -9,7 +9,7 @@ import app.reseam.translate.GoogleTranslate
 import app.reseam.translate.LibreTranslate
 import app.reseam.translate.ReseamTranslate
 import app.reseam.translate.TranslationService
-import app.reseam.translate.engineLanguage
+import app.reseam.translate.targetLanguage
 import app.reseam.x.settings.TranslationSettings
 import java.util.Locale
 
@@ -32,4 +32,4 @@ internal enum class Translator(val key: String, val service: (() -> TranslationS
 
 /** The language posts are translated into: the one set in settings, else [fallback]. */
 internal fun targetLanguage(fallback: Locale): String =
-    engineLanguage(TranslationSettings.translationLanguage.value.trim().takeIf { it.isNotEmpty() }?.let(Locale::forLanguageTag) ?: fallback)
+    targetLanguage(TranslationSettings.translationLanguage.value, fallback)

@@ -29,7 +29,9 @@
     <string name="keyring_update_message">این برنامه نسخهٔ جدیدتری همراه دارد. حساب‌هایتان واردشده می‌مانند.</string>
     <string name="keyring_update_action">به‌روزرسانی</string>
     <string name="keyring_blocked_title">Reseam Keyring مسدود است</string>
-    <string name="keyring_blocked_message">گوشی شما برنامه‌ای را که شما را به Google وارد می‌کند مسدود کرده است.\n\n۱. روی «باز کردن تنظیمات» بزنید\n۲. شروع خودکار یا فعالیت در پس‌زمینه را برای Reseam Keyring روشن کنید\n۳. به اینجا برگردید</string>
+    <string name="keyring_blocked_message">گوشی شما Reseam Keyring را، برنامه‌ای که شما را به Google وارد می‌کند، مسدود کرده است.\n\n۱. روی «باز کردن تنظیمات» بزنید\n۲. شروع خودکار یا فعالیت در پس‌زمینه را روشن کنید\n۳. مصرف باتری را روی «بدون محدودیت» بگذارید\n۴. به اینجا برگردید</string>
+    <string name="keyring_blocked_allow_message">گوشی شما Reseam Keyring را، برنامه‌ای که شما را به Google وارد می‌کند، مسدود کرده است. اجازه دهید در پس‌زمینه اجرا شود.</string>
+    <string name="keyring_blocked_allow">اجازه دادن</string>
     <string name="keyring_blocked_open_settings">باز کردن تنظیمات</string>
     <string name="sign_in_again_title">دوباره وارد Google شوید</string>
     <string name="sign_in_again_message">ورود به Google به Reseam Keyring منتقل شده است که اطلاعات ورود شما را از برنامه‌های وصله‌شده دور نگه می‌دارد. ممکن است Android از شما بخواهد آن را نصب کنید.\n\nتا وقتی دوباره وارد نشوید، فقط بارگیری‌هایتان کار می‌کنند. برای حفظ آن‌ها از همان حساب استفاده کنید.</string>

@@ -3,7 +3,7 @@
     <string name="pangram_sign_in">Войти</string>
     <string name="pangram_sign_out">Выйти</string>
     <string name="pangram_close">Закрыть</string>
-    <string name="pangram_signed_out_message">Войдите в браузере, чтобы проверять новые посты. Для Pangram нужен платный план или бесплатный пробный период.</string>
+    <string name="pangram_signed_out_message">Войдите, чтобы проверять новые посты. Для Pangram нужен платный план или бесплатный пробный период.</string>
     <string name="pangram_signed_in">Вход в Pangram выполнен</string>
     <string name="pangram_sign_in_failed">Вход не завершён</string>
     <string name="pangram_feed_consent_title">Разрешить Pangram проверять посты?</string>

@@ -12,6 +12,10 @@ import app.reseam.ailabels.TextVerdict
 import app.reseam.bundle.objects
 import org.json.JSONObject
 
+// Our own fields in results.
+private const val GUEST = "guest"
+private const val EXCERPT = "excerpt"
+
 internal data class Account(
     val email: String,
     val planName: String?,
@@ -81,12 +85,8 @@ internal fun JSONObject.toTextVerdict(): TextVerdict {
     val uuid = getString("uuid")
     return TextVerdict(
         id = uuid,
-        label = when (val category = getString("badge_category")) {
-            "human" -> Label.Human
-            "mixed" -> Label.Mixed
-            "ai-assisted" -> Label.AiAssisted
-            "ai" -> Label.Ai
-            else -> error("Unknown Pangram category $category")
+        label = getString("badge_category").let { category ->
+            Label.entries.find { it.category == category } ?: error("Unknown Pangram category $category")
         },
         title = getString("headline"),
         source = "$NAME ${getString("version")}",
@@ -94,10 +94,27 @@ internal fun JSONObject.toTextVerdict(): TextVerdict {
         wordCount = getInt("word_count"),
         shares = Shares(getDouble("fraction_ai"), getDouble("fraction_ai_assisted"), getDouble("fraction_human")),
         distribution = optJSONObject("ai_distribution")?.let { Distribution(it.getString("title"), it.getString("description")) },
-        segments = optJSONArray("windows")?.objects().orEmpty().map { Segment(it.getInt("word_count"), windowLabel(it.getString("label"))) },
-        hasPage = !optBoolean("guest"),
+        segments = optJSONArray("windows")?.objects().orEmpty().map { Segment(it.getInt("word_count"), labelOf(it.getString("label"))) },
+        hasPage = !optBoolean(GUEST),
+        excerpt = optBoolean(EXCERPT),
     )
 }
+
+/** A result of [PangramApi.classifyText] with the fields of a feed result, which is what crowdcache keeps. */
+internal fun JSONObject.asFeedResult(excerpt: Boolean): JSONObject =
+    put("uuid", getString("text_query"))
+        .put("badge_category", labelOf(getString("prediction_short")).category)
+        .put("percent_ai", getDouble("fraction_ai"))
+        .put(EXCERPT, excerpt)
+
+/** A result for everyone: without the checked text, and without its page, which only the account that made it can open. */
+internal fun JSONObject.asSharedResult(): JSONObject =
+    JSONObject(toString()).apply {
+        remove("text")
+        remove("credits_remaining")
+        getJSONArray("windows").objects().forEach { it.put("text", "") }
+        put(GUEST, true)
+    }
 
 internal fun JSONObject.toImageVerdict(): ImageVerdict {
     val model = getJSONObject("model")
@@ -111,8 +128,8 @@ internal fun JSONObject.toImageVerdict(): ImageVerdict {
     )
 }
 
-/** Window labels are phrases such as `AI-Generated` or `Moderately AI-Assisted`. */
-private fun windowLabel(text: String): Label = text.lowercase().let {
+/** Labels are phrases such as `AI-Generated` or `Moderately AI-Assisted`. */
+private fun labelOf(text: String): Label = text.lowercase().let {
     when {
         "human" in it -> Label.Human
         "assist" in it -> Label.AiAssisted
@@ -120,3 +137,11 @@ private fun windowLabel(text: String): Label = text.lowercase().let {
         else -> Label.Ai
     }
 }
+
+private val Label.category: String
+    get() = when (this) {
+        Label.Human -> "human"
+        Label.Mixed -> "mixed"
+        Label.AiAssisted -> "ai-assisted"
+        Label.Ai -> "ai"
+    }

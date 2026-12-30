@@ -15,6 +15,7 @@ import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.methods
 import app.reseam.patch.replace
+import app.reseam.patches.youtubecommon.protobufBytes
 import app.reseam.youtube.spoof.bindings.SabrPlayback
 
 private const val MEDIA = "com.google.android.libraries.youtube.media.interfaces."
@@ -38,6 +39,9 @@ internal fun PatchRuntime.hookSabrPlayback() {
         val arguments = configFields.map { field -> field?.let(thisObject::field) ?: param(0) }
         returnValue(newInstance(CONFIG, configConstructor.proto, *arguments.toTypedArray()))
     }
+    val common = configClass.fieldOfType(COMMON)
+    val readCommon = configClass.addMethod("reseamMediaCommonConfig", "()L$COMMON;".replace('.', '/')) { returnValue(thisObject.field(common)) }
+    SabrPlayback.commonConfig.implement { returnValue(protobufBytes(param(0).cast(CONFIG).call(readCommon))) }
     SabrPlayback.parseCommonConfig.implement {
         val registry = callStatic(REGISTRY, "getGeneratedRegistry", "()Lcom/google/protobuf/ExtensionRegistryLite;")
         val buffer = callStatic(BYTE_BUFFER, "wrap", "([B)Ljava/nio/ByteBuffer;", param(0))
@@ -76,6 +80,9 @@ internal fun PatchRuntime.hookSabrPlayback() {
         val arguments = requestFields.map { field -> field?.let(thisObject::field) ?: param(0) }
         returnValue(newInstance(REQUEST, requestConstructor.proto, *arguments.toTypedArray()))
     }
+    // A server config can make the app fetch media natively (Envoy), past the request hook below. Without a native
+    // fetch the app uses its own, as it does with the config off.
+    envoyNetFetch.forEach { replace { returnNull() } }
     nativeEntries("dispatchRequest", FETCH, MEDIA + "NetFetchTask", REQUEST, CALLBACKS).forEach {
         it.before {
             val bytes = param(0).call(requestBody)
@@ -97,6 +104,11 @@ internal fun PatchRuntime.hookSabrPlayback() {
             whenNotNull(token) { returnValue(token) }
         }
     }
+}
+
+private val envoyNetFetch = methods("envoyNetFetch") {
+    strings("Envoy NetFetch creation failed")
+    returns(FETCH)
 }
 
 private val tokenMintedCallback = method("tokenMintedCallback") {

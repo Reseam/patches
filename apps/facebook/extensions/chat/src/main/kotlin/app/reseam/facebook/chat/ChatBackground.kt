@@ -6,7 +6,6 @@
 package app.reseam.facebook.chat
 
 import android.view.View
-import app.reseam.bundle.color
 import app.reseam.facebook.settings.ChatSettings
 import app.reseam.runtime.Export
 
@@ -14,7 +13,7 @@ import app.reseam.runtime.Export
 @Export
 fun apply(root: View) {
     if (ChatSettings.chatBackground.value != "custom") return
-    val color = ChatSettings.customChatBackground.color
+    val color = ChatSettings.customChatBackground.value
     root.setBackgroundColor(color)
     root.addOnLayoutChangeListener { view, _, _, _, _, _, _, _, _ -> view.setBackgroundColor(color) }
 }

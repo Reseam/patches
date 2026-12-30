@@ -14,5 +14,6 @@ class ShortsFilter : Filter() {
     init {
         addIdentifierCallbacks(*groups.identifierGroups)
         addPathCallbacks(*groups.pathGroups)
+        addTreeRewrite("reel_player_overlay", ::withoutHiddenOverlayParts)
     }
 }

@@ -23,6 +23,13 @@ private val tabNames =
 // Reseam settings open from the profile, so a bar without it has no way back to them.
 private const val PROFILE = "profile"
 
+private const val FLOATING = "floating"
+internal const val GLASS = "glass"
+private const val FIXED = "fixed"
+
+internal val barStyle: String?
+    get() = NavigationSettings.barStyle.value.takeIf { drawsEdgeToEdge() }
+
 private val slots =
     listOf(NavigationSettings.firstTab, NavigationSettings.secondTab, NavigationSettings.thirdTab, NavigationSettings.fourthTab, NavigationSettings.fifthTab)
 
@@ -40,3 +47,11 @@ fun arrange(tabs: List<Any>): List<Any> {
 
 @Export
 fun landingTab(tab: Any): Any = if (visibleTabs.isEmpty() || tab in visibleTabs) tab else visibleTabs.first()
+
+@Export
+fun floats(byInstagram: Boolean): Boolean =
+    when (barStyle) {
+        FLOATING, GLASS -> true
+        FIXED -> false
+        else -> byInstagram
+    }

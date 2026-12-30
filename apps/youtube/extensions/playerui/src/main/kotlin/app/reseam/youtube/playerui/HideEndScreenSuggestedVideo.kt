@@ -29,4 +29,9 @@ fun suggestionSet(overlay: Any, suggestion: Any?) {
     main.post { close(overlay) }
 }
 
-@Export external fun close(overlay: Any)
+// Tells every listener the overlay was dismissed, as its Close button does.
+private fun close(overlay: Any) = listeners(overlay).forEach(::dismiss)
+
+@Export external fun listeners(overlay: Any): Set<Any>
+
+@Export external fun dismiss(listener: Any)

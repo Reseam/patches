@@ -4,9 +4,9 @@
     <string name="block_embedded_ads">封鎖內嵌廣告</string>
     <string name="block_embedded_ads_summary">播放無廣告直播時，掉寶可能不計入。</string>
     <string name="embedded_ads_method">無廣告直播</string>
-    <string name="embedded_ads_method_summary">代理提供整個直播串流，而切換方式僅在廣告時段播放 Twitch 彈出式播放器的串流。</string>
-    <string name="embedded_ads_method_proxy">代理</string>
+    <string name="embedded_ads_method_summary">代理提供整個直播串流，而切換方式僅在廣告時段播放 Twitch 對該直播的錄影，或 Twitch 其他播放器的串流。</string>
     <string name="embedded_ads_method_swap">切換</string>
+    <string name="embedded_ads_method_proxy">代理</string>
     <string name="embedded_ads_proxy">無廣告代理伺服器</string>
     <string name="embedded_ads_proxy_summary">代理可以看到你的 IP 位址和你觀看的頻道。</string>
     <string name="embedded_ads_proxy_custom">自訂</string>

@@ -6,29 +6,25 @@
 package app.reseam.youtube.playerui
 
 import android.app.AlertDialog
-import android.content.ClipData
-import android.content.ClipboardManager
 import android.content.Context
-import android.net.Uri
-import android.os.Build
 import android.text.format.DateUtils
 import android.view.View
 import android.widget.Toast
 import app.reseam.bundle.Logger
-import app.reseam.bundle.openHttp
+import app.reseam.bundle.copyToClipboard
 import app.reseam.bundle.postToMainThread
 import app.reseam.bundle.saveToDownloads
 import app.reseam.bundle.showToast
 import app.reseam.runtime.Export
 import app.reseam.savetodevice.safeFileName
+import app.reseam.youtube.captions.Cue
+import app.reseam.youtube.captions.downloadCues
 import app.reseam.youtube.controls.playerControlButton
 import app.reseam.youtube.core.InnerTube
 import app.reseam.youtube.settings.PlayerControlsSettings
 import app.reseam.youtube.settings.YouTubeStrings
 import app.reseam.youtube.video.VideoInformation
 import kotlin.concurrent.thread
-
-private const val TIMEOUT_MILLISECONDS = 10_000
 
 @Export
 fun initialize(root: View) {
@@ -40,8 +36,8 @@ private fun showMenu(context: Context) {
     val url = currentTrack(videoId)?.patch_getUrl() ?: return context.showToast(YouTubeStrings.transcriptUnavailable, Toast.LENGTH_SHORT)
     val actions =
         listOf<Pair<String, (List<Cue>) -> Unit>>(
-            YouTubeStrings.transcriptCopy to { context.copy(it.text()) },
-            YouTubeStrings.transcriptCopyWithTimes to { context.copy(it.textWithTimes()) },
+            YouTubeStrings.transcriptCopy to { context.copyToClipboard(it.text(), YouTubeStrings.transcriptCopied) },
+            YouTubeStrings.transcriptCopyWithTimes to { context.copyToClipboard(it.textWithTimes(), YouTubeStrings.transcriptCopied) },
             YouTubeStrings.transcriptSave to { context.save(videoId, it.textWithTimes()) },
         )
     AlertDialog.Builder(context)
@@ -54,23 +50,11 @@ private fun showMenu(context: Context) {
 private fun Context.load(url: String, use: (List<Cue>) -> Unit) {
     thread(name = "Reseam-Transcript") {
         try {
-            use(download(url))
+            use(downloadCues(url))
         } catch (exception: Exception) {
             Logger.error(exception) { "Transcript failed" }
             toast(YouTubeStrings.transcriptFailed)
         }
-    }
-}
-
-private fun download(url: String): List<Cue> {
-    val uri = Uri.parse(url)
-    val srv3 = uri.buildUpon().clearQuery()
-    uri.queryParameterNames.filter { it != "fmt" }.forEach { srv3.appendQueryParameter(it, uri.getQueryParameter(it)) }
-    return openHttp(srv3.appendQueryParameter("fmt", "srv3").toString()) {
-        connectTimeout = TIMEOUT_MILLISECONDS
-        readTimeout = TIMEOUT_MILLISECONDS
-        // Auto-generated captions put an empty cue between lines, for the scroll.
-        inputStream.use(::cues).filter { it.text.isNotEmpty() }
     }
 }
 
@@ -80,11 +64,6 @@ private val Cue.line: String
 private fun List<Cue>.text() = joinToString("\n") { it.line }
 
 private fun List<Cue>.textWithTimes() = joinToString("\n") { "[${DateUtils.formatElapsedTime(it.start / 1000)}] ${it.line}" }
-
-private fun Context.copy(text: String) {
-    getSystemService(ClipboardManager::class.java).setPrimaryClip(ClipData.newPlainText(YouTubeStrings.transcriptTitle, text))
-    if (Build.VERSION.SDK_INT < 33) toast(YouTubeStrings.transcriptCopied)
-}
 
 private fun Context.save(videoId: String, text: String) {
     val name = "${safeFileName(InnerTube.title(videoId) ?: videoId)}.txt"

@@ -5,7 +5,7 @@
     <string name="settings_entry">Reseam 設定の項目</string>
     <string name="settings_entry_description">Pinterest の設定に Reseam 設定を追加します。</string>
     <string name="download_board">ボードをダウンロード</string>
-    <string name="download_board_description">ボードが読み込み済みのピンをダウンロードします。</string>
+    <string name="download_board_description">ボードまたは受信箱のアップデートが読み込み済みのピンをダウンロードします。</string>
     <string name="download_pins">ピンをダウンロード</string>
     <string name="download_pins_description">ピンを元の画像や動画でダウンロードします。</string>
     <string name="hide_ads">広告を非表示</string>
@@ -22,4 +22,6 @@
     <string name="hide_screenshot_share_description">スクリーンショットの後に開く共有メニューを非表示にします。</string>
     <string name="disable_update_prompts">アップデートの案内を無効にする</string>
     <string name="disable_update_prompts_description">アップデートの案内を止めます。</string>
+    <string name="theme">テーマ</string>
+    <string name="theme_description">真っ黒なダークモードを追加します。</string>
 </resources>

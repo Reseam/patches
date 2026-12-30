@@ -11,6 +11,7 @@ import app.reseam.patch.dex.AccessFlags
 import app.reseam.patch.dex.Opcode
 import app.reseam.patch.klass
 import app.reseam.patch.method
+import app.reseam.patch.methods
 import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patches.youtube.core.YOUTUBE
@@ -26,7 +27,7 @@ val playerTypeHook = patch {
     dependsOn(youTubeSettings)
 
     execute {
-        playerTypeSetter.before { PlayerType.set(param(0)) }
+        playerTypeSetters.forEach { before { PlayerType.set(param(0)) } }
         nativePlayerTypeSetter.before { PlayerType.set(param(0)) }
 
         // Resource ids only exist against a loaded app, so the targets they seed are built here.
@@ -62,7 +63,7 @@ val playerTypeEnum = klass("playerTypeEnum") {
 
 val playerOverlaysLayout = klass("com.google.android.apps.youtube.app.common.player.overlay.YouTubePlayerOverlaysLayout")
 
-val playerTypeSetter = method("playerTypeSetter") {
+private val playerTypeSetters = methods("playerTypeSetter") {
     inClass(playerOverlaysLayout)
     params(playerTypeEnum.descriptor)
     returns(Type.Void)

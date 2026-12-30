@@ -29,7 +29,9 @@
     <string name="keyring_update_message">このアプリには新しいバージョンが含まれています。アカウントはログインしたままです。</string>
     <string name="keyring_update_action">アップデート</string>
     <string name="keyring_blocked_title">Reseam Keyring がブロックされています</string>
-    <string name="keyring_blocked_message">Google にログインするためのアプリを、スマートフォンがブロックしています。\n\n1. ［設定を開く］をタップ\n2. Reseam Keyring の［自動起動］またはバックグラウンド アクティビティをオンにする\n3. ここに戻る</string>
+    <string name="keyring_blocked_message">Google にログインするためのアプリ Reseam Keyring を、スマートフォンがブロックしています。\n\n1. ［設定を開く］をタップ\n2. ［自動起動］またはバックグラウンド アクティビティをオンにする\n3. バッテリー使用量を［制限なし］に設定する\n4. ここに戻る</string>
+    <string name="keyring_blocked_allow_message">Google にログインするためのアプリ Reseam Keyring を、スマートフォンがブロックしています。バックグラウンドでの実行を許可してください。</string>
+    <string name="keyring_blocked_allow">許可</string>
     <string name="keyring_blocked_open_settings">設定を開く</string>
     <string name="sign_in_again_title">Google にもう一度ログインしてください</string>
     <string name="sign_in_again_message">Google へのログインは Reseam Keyring に移行しました。ログイン情報がパッチを適用したアプリに渡ることはありません。Android からインストールを求められることがあります。\n\nもう一度ログインするまでは、ダウンロードしたものだけを利用できます。残しておくには同じアカウントを使ってください。</string>

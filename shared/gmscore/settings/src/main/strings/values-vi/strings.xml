@@ -29,7 +29,9 @@
     <string name="keyring_update_message">Ứng dụng này có kèm phiên bản mới hơn. Các tài khoản của bạn vẫn đăng nhập.</string>
     <string name="keyring_update_action">Cập nhật</string>
     <string name="keyring_blocked_title">Reseam Keyring bị chặn</string>
-    <string name="keyring_blocked_message">Điện thoại của bạn đang chặn ứng dụng giúp bạn đăng nhập vào Google.\n\n1. Nhấn Mở cài đặt\n2. Bật Tự khởi chạy hoặc hoạt động trong nền cho Reseam Keyring\n3. Quay lại đây</string>
+    <string name="keyring_blocked_message">Điện thoại của bạn đang chặn Reseam Keyring, ứng dụng giúp bạn đăng nhập vào Google.\n\n1. Nhấn Mở cài đặt\n2. Bật Tự khởi chạy hoặc hoạt động trong nền\n3. Đặt mức sử dụng pin thành Không hạn chế\n4. Quay lại đây</string>
+    <string name="keyring_blocked_allow_message">Điện thoại của bạn đang chặn Reseam Keyring, ứng dụng giúp bạn đăng nhập vào Google. Hãy cho phép ứng dụng chạy trong nền.</string>
+    <string name="keyring_blocked_allow">Cho phép</string>
     <string name="keyring_blocked_open_settings">Mở cài đặt</string>
     <string name="sign_in_again_title">Đăng nhập lại vào Google</string>
     <string name="sign_in_again_message">Tính năng đăng nhập Google đã chuyển sang Reseam Keyring, giúp thông tin đăng nhập của bạn nằm ngoài các ứng dụng đã vá. Android có thể yêu cầu bạn cài đặt ứng dụng này.\n\nCho đến khi bạn đăng nhập lại, chỉ các nội dung đã tải xuống hoạt động. Hãy dùng cùng một tài khoản để giữ lại chúng.</string>

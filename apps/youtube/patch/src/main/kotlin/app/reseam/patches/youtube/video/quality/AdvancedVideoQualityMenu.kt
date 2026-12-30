@@ -19,7 +19,7 @@ import app.reseam.patches.youtube.YouTubePatchStrings
 import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.patches.youtube.core.YouTubeSettingsPages
 import app.reseam.patches.youtube.core.youTubeSettings
-import app.reseam.patches.youtube.internal.lithoRecyclerViewAttached
+import app.reseam.patches.youtube.internal.lithoRecyclerViewBinder
 import app.reseam.patches.youtube.internal.videoInformationHook
 import app.reseam.patches.youtubecommon.lithoFilter
 import app.reseam.patches.youtubecommon.registerLithoFilter
@@ -68,7 +68,7 @@ val advancedVideoQualityMenu = patch(YouTubePatchStrings.advancedVideoQualityMen
             )
         }
 
-        lithoRecyclerViewAttached.before {
+        lithoRecyclerViewBinder.before {
             AdvancedVideoQualityMenu.onFlyoutMenuCreate(param(1))
         }
         registerLithoFilter(AdvancedVideoQualityFilter)

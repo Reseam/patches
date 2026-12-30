@@ -14,35 +14,46 @@ import app.reseam.patch.points
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.instagram.InstagramPatchStrings
+import app.reseam.patches.instagram.core.BOOLEAN
 import app.reseam.patches.instagram.core.INSTAGRAM
 import app.reseam.patches.instagram.core.InstagramSettingsPages
+import app.reseam.patches.instagram.core.USER_SESSION
 import app.reseam.patches.instagram.core.instagramSettings
 import app.reseam.patches.instagram.core.signatureCheck
+import app.reseam.patches.instagram.internal.profileActionBar
 
-private const val BOXED_BOOLEAN = "java.lang.Boolean"
 private val SHOW_BADGE_KEY = "show_text_post_app_badge".hashCode().toLong()
 
 val hideThreadsBadge = patch(InstagramPatchStrings.hideThreadsBadge) {
     description(InstagramPatchStrings.hideThreadsBadgeDescription)
     compatibleWith(INSTAGRAM)
     dependsOn(signatureCheck)
-    settings(instagramSettings, section(InstagramSettingsPages.Appearance, InstagramStrings.sectionAppearance, AppearanceSettings.hideThreadsBadge))
+    settings(
+        instagramSettings,
+        section(
+            InstagramSettingsPages.Appearance,
+            InstagramStrings.sectionAppearance,
+            AppearanceSettings.hideThreadsBadge,
+            AppearanceSettings.hideThreadsIcon,
+        ),
+    )
 
     execute {
         gate(AppearanceSettings.hideThreadsBadge) {
             badgeReads.forEach {
-                captureAs("showBadge", BOXED_BOOLEAN).after { capture("showBadge").assign(nullObject) }
+                captureAs("showBadge", BOOLEAN).after { capture("showBadge").assign(nullObject) }
             }
             threadsProfileBanner.alwaysReturn()
         }
+        gate(AppearanceSettings.hideThreadsIcon) { ownProfileThreadsIcon.alwaysReturn(false) }
     }
 }
 
 private val badgeReads = methods("threadsBadgeReaders") { literals(SHOW_BADGE_KEY) }
     .points("threadsBadgeReads") {
         literal(SHOW_BADGE_KEY)
-        then { invokeInterface { params(Type.Int); returns(BOXED_BOOLEAN) } }
-        then { resultOf(BOXED_BOOLEAN) }
+        then { invokeInterface { params(Type.Int); returns(BOOLEAN) } }
+        then { resultOf(BOOLEAN) }
     }
 
 private val threadsBannerEligible = method("threadsBannerEligible") {
@@ -54,4 +65,10 @@ private val threadsBannerEligible = method("threadsBannerEligible") {
 private val threadsProfileBanner = method("threadsProfileBanner") {
     calls(threadsBannerEligible)
     literals("text_post_new_post_count".hashCode().toLong())
+}
+
+private val ownProfileThreadsIcon = method("ownProfileThreadsIcon") {
+    calledBy(profileActionBar)
+    params(USER_SESSION, Type.Boolean, Type.Boolean)
+    returns(Type.Boolean)
 }

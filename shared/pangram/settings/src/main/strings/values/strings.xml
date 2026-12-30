@@ -3,7 +3,7 @@
     <string name="pangram_sign_in">Sign in</string>
     <string name="pangram_sign_out">Sign out</string>
     <string name="pangram_close">Close</string>
-    <string name="pangram_signed_out_message">Sign in through your browser to check new posts. Pangram needs a paid plan or a free trial.</string>
+    <string name="pangram_signed_out_message">Sign in to check new posts. Pangram needs a paid plan or a free trial.</string>
     <string name="pangram_signed_in">Signed in to Pangram</string>
     <string name="pangram_sign_in_failed">Sign-in did not finish</string>
     <string name="pangram_feed_consent_title">Let Pangram check posts?</string>

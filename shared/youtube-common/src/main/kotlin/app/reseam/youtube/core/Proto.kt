@@ -117,6 +117,8 @@ object Proto {
 
         fun number(number: Int, value: Long): Writer = apply { output.writeNumber(number, value) }
 
+        fun float(number: Int, value: Float): Writer = apply { output.writeFloat(number, value) }
+
         fun bytes(number: Int, value: ByteArray): Writer = apply {
             output.writeBytes(number, value)
         }
@@ -124,6 +126,8 @@ object Proto {
         fun string(number: Int, value: String): Writer = bytes(number, value.encodeToByteArray())
 
         fun message(number: Int, message: Writer): Writer = bytes(number, message.toByteArray())
+
+        fun message(number: Int, fields: Writer.() -> Unit): Writer = message(number, Writer().apply(fields))
 
         fun toByteArray(): ByteArray = output.toByteArray()
     }

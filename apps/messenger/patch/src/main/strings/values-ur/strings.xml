@@ -26,6 +26,8 @@
     <string name="hide_suggestions_description">چیٹس، تلاش، اسٹوریز اور لوگ اور اطلاعات ٹیبز میں تجویز کردہ لوگ چھپاتا ہے۔</string>
     <string name="hide_story_tray">اسٹوری ٹرے چھپائیں</string>
     <string name="hide_story_tray_description">آپ کی چیٹس کے اوپر اسٹوریز اور نوٹس چھپاتا ہے۔</string>
+    <string name="hide_online_status">چھپائیں کہ کون آن لائن ہے</string>
+    <string name="hide_online_status_description">Messenger میں ہر جگہ سبز نقطے، آخری بار فعال ہونے کا وقت اور فعال لوگ چھپاتا ہے۔</string>
     <string name="hide_inbox_tabs">ان باکس ٹیبز چھپائیں</string>
     <string name="hide_inbox_tabs_description">آپ کی چیٹس کے اوپر تمام، بغیر پڑھے اور گروپس ٹیبز چھپاتا ہے۔</string>
     <string name="hide_recent_reels">تلاش میں حالیہ ریلز چھپائیں</string>
@@ -90,6 +92,10 @@
     <string name="screen_refresh_rate_description">Messenger اسکرین سے جو ریفریش ریٹ مانگتا ہے اسے سیٹ کرتا ہے۔</string>
     <string name="quiet_mode">خاموش موڈ</string>
     <string name="quiet_mode_description">وقفے کے دوران یا ہر رات پیغامات کی اطلاعات خاموش کرتا ہے۔</string>
+    <string name="mark_notifications_read">سبھی اطلاعات کو پڑھا ہوا نشان زد کریں</string>
+    <string name="mark_notifications_read_description">اطلاعات کے ٹیب میں ایک بٹن شامل کرتا ہے جو سب کچھ پڑھا ہوا نشان زد کرتا ہے۔</string>
+    <string name="clear_notifications">سبھی اطلاعات صاف کریں</string>
+    <string name="clear_notifications_description">اطلاعات کے ٹیب میں ایک بٹن شامل کرتا ہے جو ایک بار میں 50 تک اطلاعات ہٹاتا ہے۔ اسے استعمال کرنے والے اکاؤنٹس پر Messenger پابندی لگا سکتا ہے۔</string>
     <string name="keep_chat_popups">چیٹ پاپ اپس برقرار رکھیں</string>
     <string name="keep_chat_popups_description">Messenger کو اپنے پیغام پاپ اپس بند کرنے سے روکتا ہے۔</string>
     <string name="download_voice_messages">صوتی پیغامات ڈاؤن لوڈ کریں</string>

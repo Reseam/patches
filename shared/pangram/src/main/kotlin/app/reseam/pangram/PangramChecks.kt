@@ -6,6 +6,7 @@ package app.reseam.pangram
 import app.reseam.ailabels.Checks
 import app.reseam.ailabels.DetectorException
 import app.reseam.ailabels.ImageVerdict
+import app.reseam.ailabels.Login
 import app.reseam.ailabels.Post
 import app.reseam.ailabels.PostImage
 import app.reseam.ailabels.TextVerdict
@@ -20,11 +21,24 @@ import java.util.concurrent.ConcurrentHashMap
 import org.json.JSONObject
 
 private val LIMIT_ZONE: ZoneId = ZoneId.of("America/New_York")
-private const val SITE = "https://www.pangram.com"
+internal const val SITE = "https://www.pangram.com"
 
-internal object TextChecks : Checks<Post, TextVerdict>(NAME, "pangram-text", Session, LIMIT_ZONE, parallel = 2) {
+/** Checks of text, whose results Pangram shows under [page] of its site. */
+internal abstract class PangramTextChecks(login: Login, private val page: String, parallel: Int) :
+    Checks<Post, TextVerdict>(NAME, "pangram-text", login, LIMIT_ZONE, parallel) {
     override fun key(item: Post) = "${item.domain}:${item.id}:${sha256(item.text)}"
 
+    override fun verdict(result: JSONObject) = result.toTextVerdict()
+
+    override fun share(item: Post, verdict: TextVerdict): String {
+        PangramApi.shareText(Session.require(), verdict.id)
+        return fullAnalysis(item, verdict)
+    }
+
+    override fun fullAnalysis(item: Post, verdict: TextVerdict) = "$SITE/$page/${verdict.id}"
+}
+
+internal object TextChecks : PangramTextChecks(Session, page = "feed", parallel = 2) {
     override fun check(item: Post): JSONObject {
         val session = Session.require()
         val result = PangramApi.predictText(session, item)
@@ -34,15 +48,6 @@ internal object TextChecks : Checks<Post, TextVerdict>(NAME, "pangram-text", Ses
         full.keys().forEach { key -> if (result.isNull(key)) result.put(key, full.get(key)) }
         return result
     }
-
-    override fun verdict(result: JSONObject) = result.toTextVerdict()
-
-    override fun share(item: Post, verdict: TextVerdict): String {
-        PangramApi.shareText(Session.require(), verdict.id)
-        return fullAnalysis(item, verdict)
-    }
-
-    override fun fullAnalysis(item: Post, verdict: TextVerdict) = "$SITE/feed/${verdict.id}"
 }
 
 internal object ImageChecks : Checks<PostImage, ImageVerdict>(NAME, "pangram-image", Session, LIMIT_ZONE, parallel = 4) {

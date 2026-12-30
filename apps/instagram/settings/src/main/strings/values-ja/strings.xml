@@ -10,11 +10,22 @@
     <string name="hide_live_seen_summary">ライブ動画の視聴者として表示されません。Instagram にアカウントを停止されることがあります。</string>
     <string name="hide_screenshot_notifications">スクリーンショットの通知を隠す</string>
     <string name="hide_screenshot_notifications_summary">スクリーンショットを撮っても他の人に通知されません。Instagram にアカウントを停止されることがあります。</string>
+    <string name="quick_switch">クイック切り替え</string>
+    <string name="quick_switch_summary">チャットの上にある自分の名前を長押しすると、ゴーストモードのオフとオンを切り替えます。</string>
+    <string name="paused_options">クイック切り替えでオフにしたオプション</string>
+    <string name="ghost_mode_on">ゴーストモード: オン</string>
+    <string name="ghost_mode_off">ゴーストモード: オフ</string>
+    <string name="ghost_mode_unused">先に Reseam Settings › ゴーストモードでオプションをオンにしてください</string>
     <string name="max_resolution">フル解像度の写真</string>
     <string name="original_quality">元の写真画質</string>
     <string name="original_quality_summary">より大きな画面を申告して、アップロードされたままの写真を読み込みます。Instagram にアカウントを停止されることがあります。</string>
     <string name="best_upload_quality">最高のアップロード画質</string>
     <string name="best_upload_quality_summary">写真と動画の圧縮を抑えてアップロードします。アップロードのサイズは大きくなり、その後 Instagram でも圧縮されます。</string>
+    <string name="instants_from_gallery">ギャラリーから Instants</string>
+    <string name="instants_from_gallery_summary">先に写真を選びます。シャッターを押すとその写真が送られます。</string>
+    <string name="instants_choose_photo">ギャラリー</string>
+    <string name="instants_remove_photo">写真を削除</string>
+    <string name="instants_photo_unreadable">写真を開けませんでした</string>
     <string name="disable_hdr">HDR を無効にする</string>
     <string name="disable_hdr_summary">写真を通常の明るさで表示します。動画は HDR で再生されることがあります。</string>
     <string name="disable_video_autoplay">動画の自動再生を無効にする</string>
@@ -25,10 +36,41 @@
     <string name="disable_reels_swiping_summary">開いたリールのままにします。</string>
     <string name="swipe_in_reels_tab">リールタブではスワイプを続ける</string>
     <string name="swipe_in_reels_tab_summary">リールのスワイプを無効にする設定は、投稿、チャット、発見から開いたリールにだけ適用されます。</string>
+    <string name="full_screen_reels">リールの全画面表示</string>
+    <string name="full_screen_reels_summary">ステータスバーとカメラの後ろまで表示されます。</string>
     <string name="sort_reels_by_views">リールを再生回数順に並べ替える</string>
     <string name="sort_reels_by_views_summary">プロフィールのリールタブをもう一度タップすると、再生回数順に並べ替えられます。Instagram にアカウントを停止されることがあります。</string>
     <string name="open_reels_on_following">リールを「フォロー中」で開く</string>
     <string name="open_reels_on_following_summary">リールタブを「フォロー中」で開きます。リールタブに「おすすめ」と「フォロー中」がある場合だけ機能します。</string>
+    <string name="seek_bar_on_every_reel">すべてのリールにシークバー</string>
+    <string name="seek_bar_on_every_reel_summary">Instagram は短いリールには表示しません。</string>
+    <string name="chat_reels_only">チャットのリールのみ</string>
+    <string name="chat_reels_only_summary">チャットで開いたリールの後は、そのチャットで受け取ったリールが続きます。</string>
+    <string name="reels_age">古いリールを非表示</string>
+    <string name="reels_age_summary">リールタブのおすすめから古いリールを除外します。</string>
+    <string name="reels_age_off">オフ</string>
+    <string name="reels_age_week">1 週間より前</string>
+    <string name="reels_age_month">1 か月より前</string>
+    <string name="reels_age_half_year">6 か月より前</string>
+    <string name="reels_age_year">1 年より前</string>
+    <string name="pin_people">リールに人をピン留め</string>
+    <string name="pin_people_summary">ピン留めした人に送るボタンを各リールに追加します。</string>
+    <string name="pinned_people">ピン留めした人</string>
+    <string name="send_to"><xliff:g id="username">%1$s</xliff:g> に送信</string>
+    <string name="pin_people_logged_out">人をピン留めするにはログインしてください。</string>
+    <string name="pinned_count">ピン留め済み、<xliff:g id="limit">%2$d</xliff:g> 人中 <xliff:g id="pinned">%1$d</xliff:g> 人</string>
+    <string name="suggested_people">おすすめ</string>
+    <string name="close">閉じる</string>
+    <string name="search_people">人を検索</string>
+    <string name="search_results">検索結果</string>
+    <string name="search_to_pin">ピン留めする人を検索してください。</string>
+    <string name="searching_people">検索中…</string>
+    <string name="search_failed">検索できませんでした。接続を確認してください。</string>
+    <string name="nobody_found">誰も見つかりませんでした。</string>
+    <string name="move_up"><xliff:g id="username">%1$s</xliff:g> を上に移動</string>
+    <string name="pin"><xliff:g id="username">%1$s</xliff:g> をピン留め</string>
+    <string name="unpin"><xliff:g id="username">%1$s</xliff:g> のピン留めを解除</string>
+    <string name="reel_not_sent">このリールを送信できませんでした</string>
     <string name="disable_auto_advance">ストーリーズの自動送りを無効にする</string>
     <string name="disable_auto_advance_summary">終わったストーリーズを、タップするまで画面に残します。</string>
     <string name="hide_suggested_users">おすすめのストーリーズを非表示</string>
@@ -59,9 +101,16 @@
     <string name="custom_share_link_host_summary">サービスがカスタムのときに使います。例: kkinstagram.com</string>
     <string name="allow_screenshots">スクリーンショットを許可</string>
     <string name="allow_screenshots_summary">チャット、1 回表示のメディア、消えるメッセージモードを含みます。</string>
-    <string name="hide_reseam_settings">Reseam Settings を非表示</string>
-    <string name="hide_reseam_settings_summary">Instagram を再起動するまでプロフィールから消します。</string>
-    <string name="reseam_settings_hidden">Instagram を再起動するまで Reseam Settings は表示されません</string>
+    <string name="hide_chats">チャットを非表示</string>
+    <string name="hide_chats_summary">チャットを長押しすると非表示になります。検索と通知には引き続き表示されます。</string>
+    <string name="hide_all_chats">すべてのチャットを非表示</string>
+    <string name="hide_all_chats_summary">チャットの上にある自分の名前をダブルタップすると、非表示のチャットが見られます。</string>
+    <string name="hide_from_chat_list">チャット一覧から非表示</string>
+    <string name="show_in_chat_list">チャット一覧に表示</string>
+    <string name="material_you">Material You の色</string>
+    <string name="material_you_summary">壁紙の色を使います。</string>
+    <string name="settings_as_gear">Reseam Settings を歯車で表示</string>
+    <string name="settings_as_gear_summary">プロフィールのボタンを上部バーに移動します。</string>
     <string name="unlock_developer_options">開発者メニューを有効にする</string>
     <string name="unlock_developer_options_summary">「ホーム」を長押しすると Instagram の開発者メニューが開きます。Instagram にアカウントを停止されることがあります。</string>
     <string name="copy_comment">コメントをコピー</string>
@@ -71,22 +120,37 @@
     <string name="follows_you_indicator_summary">あなたをフォローしているアカウントのプロフィールに「フォローされています」を表示します。</string>
     <string name="disable_double_tap_like">ダブルタップでのいいねを無効にする</string>
     <string name="disable_double_tap_like_summary">投稿、リール、コメント、メッセージに適用されます。</string>
+    <string name="longer_search_history">検索履歴を長く保存</string>
+    <string name="longer_search_history_summary">このスマートフォンでの最近の検索を 100 件まで残します。Instagram が残すのは約 15 件です。</string>
     <string name="keep_chat_position">チャットの位置を保持</string>
     <string name="keep_chat_position_summary">古いメッセージに返信しても最新のメッセージに移動しません。</string>
+    <string name="emoji_folder">カスタム絵文字のフォルダ</string>
+    <string name="emoji_folder_summary">チャットの :party: が party.png に置き換わります。相手にもパッチと画像が必要です。</string>
+    <string name="like_animation">いいねのアニメーション</string>
+    <string name="like_animation_summary">Instagram が賞の受賞者のために作ったデザインです。</string>
+    <string name="like_animation_default">デフォルト</string>
     <string name="hide_repost_buttons">リポストボタンを非表示</string>
+    <string name="hide_reposts">他の人のリポストを非表示</string>
+    <string name="hide_reposts_summary">投稿やリールをリポストした人を非表示にします。友達のいいねとコメントは残ります。</string>
     <string name="hide_engagement_counts">反応の数を非表示</string>
     <string name="hide_engagement_counts_summary">フィードのいいね、コメント、シェア、リポストの数を非表示にします。</string>
     <string name="hide_explore_grid">発見タブのグリッドを非表示</string>
     <string name="hide_explore_grid_summary">発見タブに検索だけを残します。</string>
     <string name="hide_instants">Instants を非表示</string>
     <string name="hide_instants_summary">受信箱の Instants の重なりを非表示にします。</string>
+    <string name="hide_inbox_suggestions">受信箱のおすすめのアカウントを非表示</string>
+    <string name="hide_inbox_suggestions_summary">チャットの下のセクションをなくします。</string>
     <string name="hide_threads_badge">Threads バッジを非表示</string>
+    <string name="hide_threads_icon">Threads アイコンを非表示</string>
+    <string name="hide_threads_icon_summary">プロフィール上部のボタンを非表示にします。</string>
     <string name="hide_profile_suggestions">プロフィールのおすすめアカウントを非表示</string>
     <string name="hide_profile_suggestions_summary">自分のプロフィールの「人を見つける」と、他の人のプロフィールやフォロワー一覧の「おすすめ」を非表示にします。</string>
     <string name="hide_follow_button">投稿のフォローボタンを非表示</string>
     <string name="hide_follow_button_summary">投稿の上部にあるフォローボタンを非表示にします。プロフィールとリールでは残ります。</string>
     <string name="hide_activity_badge">アクティビティのバッジを非表示</string>
     <string name="hide_activity_badge_summary">いいね、フォロー、コメントの赤いバッジを非表示にします。メッセージのバッジは残ります。</string>
+    <string name="hide_save_popup">保存後のポップアップを非表示</string>
+    <string name="hide_save_popup_summary">コレクションを尋ねずに保存します。選ぶには「保存」を長押しします。</string>
     <string name="hide_new_group_button">新しいグループのボタンを非表示</string>
     <string name="hide_new_group_button_summary">共有シートにある、新しいグループに送信するボタンを非表示にします。</string>
     <string name="first_tab">1 番目のタブ</string>
@@ -94,6 +158,11 @@
     <string name="third_tab">3 番目のタブ</string>
     <string name="fourth_tab">4 番目のタブ</string>
     <string name="fifth_tab">5 番目のタブ</string>
+    <string name="bar_style">ナビゲーションバーのスタイル</string>
+    <string name="bar_style_instagram">Instagram に任せる</string>
+    <string name="bar_style_floating">フローティング</string>
+    <string name="bar_style_glass">ガラス</string>
+    <string name="bar_style_fixed">固定</string>
     <string name="remove_space_below">ナビゲーションバーの下の余白をなくす</string>
     <string name="remove_space_below_summary">画面の下端、ジェスチャーバーの下に移動します。ジェスチャーナビゲーションの場合だけ機能します。</string>
     <string name="navigation_tab_home">ホーム</string>
@@ -116,6 +185,8 @@
     <string name="hide_muse_units">Muse のユニットを非表示</string>
     <string name="hide_muse_units_summary">ホームに空白が残ることがあります。</string>
     <string name="hide_suggested_reels">おすすめのリールを非表示</string>
+    <string name="hide_live_videos">ライブ動画を非表示</string>
+    <string name="hide_live_videos_summary">ホームとリールが対象です。ストーリーズトレイのライブは残ります。</string>
     <string name="liked_posts_feed">いいねした投稿をスクロール</string>
     <string name="liked_posts_feed_summary">アクティビティ › いいね！の投稿とリールが、いいねしたすべての投稿のフィードで開きます。</string>
     <string name="home_post_limit">無限スクロールを止める</string>
@@ -128,6 +199,14 @@
     <string name="subfolder_per_profile">プロフィールごとのサブフォルダ</string>
     <string name="subfolder_per_profile_summary">ダウンロードをプロフィールごとのフォルダに保存します。</string>
     <string name="show_toast">ダウンロードのメッセージを表示</string>
+    <string name="feed_button">投稿のダウンロードボタン</string>
+    <string name="feed_button_summary">ブックマークの横に表示します。写真が複数ある場合は、1 枚またはすべてを選べます。</string>
+    <string name="copy_media_link">メディアのリンクをコピー</string>
+    <string name="copy_media_link_summary">投稿とリールのメニューに表示します。リンクはしばらくすると無効になります。</string>
+    <string name="media_link_copied">メディアのリンクをコピーしました</string>
+    <string name="media_link_missing">メディアのリンクが見つかりませんでした</string>
+    <string name="visual_messages">1 回表示のメディアをダウンロード</string>
+    <string name="visual_messages_summary">返信欄の横に表示します。もう一度再生できるメディアにも対応します。</string>
     <string name="section_social">ソーシャル</string>
     <string name="section_comments">コメント</string>
     <string name="section_appearance">外観</string>
@@ -148,7 +227,7 @@
     <plurals name="download_carousel_all">
         <item quantity="other"><xliff:g id="count">%1$d</xliff:g> 件すべて</item>
     </plurals>
-    <string name="download_cancel">キャンセル</string>
+    <string name="cancel">キャンセル</string>
     <string name="download_started">ダウンロード中</string>
     <string name="download_media_url_missing">ダウンロードするメディアが見つかりませんでした</string>
     <string name="download_failed">ダウンロードできませんでした</string>
@@ -160,6 +239,14 @@
     </plurals>
     <string name="download_carousel_urls_missing">カルーセルのメディアが見つかりませんでした</string>
     <string name="download_notification_description">Instagram のメディアをダウンロード中</string>
+    <string name="remember_followers">フォロワーを記録</string>
+    <string name="remember_followers_summary">一覧を最後までスクロールしたときに比較します。</string>
+    <string name="former_followers">フォローされなくなった人</string>
+    <string name="former_followers_summary">フォローをやめた、あなたをブロックした、または Instagram をやめた人です。</string>
+    <string name="former_followers_none">前回の比較以降、いなくなった人はいません。</string>
+    <string name="former_followers_no_list">「フォロワーを記録」をオンにしてから、フォロワー一覧を最後までスクロールしてください。</string>
+    <string name="former_followers_clear">記録したフォロワーを消去</string>
+    <string name="former_followers_clear_warning">フォローされなくなった人の一覧も消去されます。</string>
+    <string name="former_followers_clear_confirm">消去</string>
     <string name="follows_you_label">フォローされています</string>
-    <string name="follows_you_suffix">· フォローされています</string>
 </resources>

@@ -23,6 +23,7 @@ object Pangram : Detector {
     override val shortTextUrl = "https://www.pangram.com/blog/is-pangram-accurate#short-text"
     override val text: Checks<Post, TextVerdict> = TextChecks
     override val images: Checks<PostImage, ImageVerdict> = ImageChecks
+    override val transcripts: Checks<Post, TextVerdict> = TranscriptChecks
 
     @Export
     @JvmStatic

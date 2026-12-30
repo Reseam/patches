@@ -4,9 +4,9 @@
     <string name="block_embedded_ads">阻止嵌入式广告</string>
     <string name="block_embedded_ads_summary">播放无广告直播时，掉宝可能不计入。</string>
     <string name="embedded_ads_method">无广告直播</string>
-    <string name="embedded_ads_method_summary">代理提供整个直播流，而切换方式仅在广告时段播放 Twitch 弹出播放器的直播流。</string>
-    <string name="embedded_ads_method_proxy">代理</string>
+    <string name="embedded_ads_method_summary">代理提供整个直播流，而切换方式仅在广告时段播放 Twitch 对该直播的录像，或 Twitch 其他播放器的直播流。</string>
     <string name="embedded_ads_method_swap">切换</string>
+    <string name="embedded_ads_method_proxy">代理</string>
     <string name="embedded_ads_proxy">无广告代理</string>
     <string name="embedded_ads_proxy_summary">代理可以看到你的 IP 地址和你观看的频道。</string>
     <string name="embedded_ads_proxy_custom">自定义</string>

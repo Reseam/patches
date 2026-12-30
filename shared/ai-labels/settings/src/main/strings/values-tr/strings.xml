@@ -1,13 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="ai_labels">Yapay zekâ etiketleri</string>
-    <string name="ai_labels_summary">Gönderileri insan veya yapay zekâ olarak etiketler; sonuçlar Reseam üzerinden paylaşılır.</string>
+    <string name="ai_labels_summary">Gönderileri ve videoları insan veya yapay zekâ olarak etiketler; sonuçlar Reseam üzerinden paylaşılır.</string>
     <string name="ai_label_images">Resimleri etiketle</string>
     <string name="ai_label_images_summary">Gönderilerdeki resimleri de kontrol eder.</string>
+    <string name="ai_check_videos">Videoları otomatik kontrol et</string>
+    <string name="ai_check_videos_summary">Açtığınız her videoda algılayıcınızın kredilerini harcar. Kapalıyken kontrol etmek için dokunursunuz.</string>
+    <string name="ai_transcript_word_limit">Transkript kelime sınırı</string>
+    <string name="ai_transcript_word_limit_summary">Videonun başından yalnızca bu kadar kelimeyi kontrol eder; bu daha az doğrudur. Tüm transkripti kontrol etmek için boş bırakın.</string>
     <string name="ai_detector">Algılayıcı</string>
-    <string name="ai_detector_summary">Yeni gönderileri kontrol eder ve metinlerini, yazarlarını ve resim bağlantılarını görür.</string>
+    <string name="ai_detector_summary">Yeni gönderileri ve videoları kontrol eder ve metinlerini, yazarlarını ve resim bağlantılarını görür.</string>
     <string name="ai_detector_account">Algılayıcı hesabı</string>
-    <string name="ai_detector_account_summary">Yeni gönderileri kontrol etmek için giriş yapın.</string>
+    <string name="ai_detector_account_summary">Yeni gönderileri ve videoları kontrol etmek için giriş yapın.</string>
     <string name="ai_label_human">İnsan</string>
     <string name="ai_label_ai">YZ</string>
     <string name="ai_label_mixed">Karışık</string>
@@ -18,6 +22,12 @@
     <string name="ai_label_allow_images">Resimlere izin ver</string>
     <string name="ai_label_not_ai">YZ değil</string>
     <string name="ai_label_unsure">Belirsiz</string>
+    <plurals name="ai_label_check_transcript">
+        <item quantity="one">Transkripti kontrol et (<xliff:g id="count">%1$d</xliff:g> kredi)</item>
+        <item quantity="other">Transkripti kontrol et (<xliff:g id="count">%1$d</xliff:g> kredi)</item>
+    </plurals>
+    <string name="ai_label_out_of_credits"><xliff:g id="detector">%1$s</xliff:g> kredisi yetersiz</string>
+    <string name="ai_label_transcript_verdict">Transkript: <xliff:g id="verdict">%1$s</xliff:g></string>
     <string name="ai_label_short_text">Kısa metin</string>
     <string name="ai_label_percent_ai"><xliff:g id="percent">%1$s</xliff:g> YZ</string>
     <plurals name="ai_label_words">
@@ -27,6 +37,10 @@
     <string name="ai_label_share_human">bu metnin insan tarafından yazılan kısmı</string>
     <string name="ai_label_share_ai">bu metnin yapay zekâ tarafından üretilen kısmı</string>
     <string name="ai_label_confidence_limited">Kısa metinde daha az kesin</string>
+    <plurals name="ai_label_excerpt">
+        <item quantity="one">Yalnızca ilk <xliff:g id="count">%1$d</xliff:g> kelime kontrol edildi; bu daha az doğrudur</item>
+        <item quantity="other">Yalnızca ilk <xliff:g id="count">%1$d</xliff:g> kelime kontrol edildi; bu daha az doğrudur</item>
+    </plurals>
     <string name="ai_label_learn_more">Daha fazla bilgi</string>
     <string name="ai_label_confidence">Güven: <xliff:g id="level">%1$s</xliff:g></string>
     <string name="ai_label_share_result">Sonucu paylaş</string>

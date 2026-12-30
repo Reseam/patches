@@ -15,15 +15,16 @@ import app.reseam.patch.dex.returnType
 import app.reseam.patch.dex.typeRef
 import app.reseam.patch.method
 import app.reseam.patch.point
+import app.reseam.patches.instagram.core.FUNCTION0
+import app.reseam.patches.instagram.core.resourceId
 
 internal const val COMMENT_REPOSITORY = "com.instagram.comments.mvvm.data.MediaCommentListRepository"
-private const val FUNCTION0 = "kotlin.jvm.functions.Function0"
 
 internal class MenuAction(val icon: Int, val label: Int)
 
 /** The action Instagram pairs with [drawable]. Its label comes from there because strings live in Instagram's string packs. */
 internal fun PatchRuntime.menuAction(drawable: String): MenuAction {
-    val icon = resources.id("drawable", drawable)?.toLong() ?: error("drawable/$drawable missing")
+    val icon = resourceId("drawable", drawable)
     val label = method(drawable) { name("<init>"); paramCount(0); literals(icon) }
         .point { literal(icon) }
         .next { opcode(Opcode.CONST) }.instruction.literal!!
@@ -66,7 +67,7 @@ internal fun CodeScope.addCommentMenuItem(action: MenuAction, click: ValueRef) {
         staticField(firstItemStyle),
         newInstance(parameterTypes[1], "(I)V", int(action.icon)),
         newInstance(parameterTypes[2], "(I)V", int(action.label)),
-        click,
+        click.cast(FUNCTION0),
     )
     capture("items").callVirtual(Type.ArrayList, "add", "(${Type.Object})Z", item)
 }

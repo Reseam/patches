@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cast_without_ads">Trasmetti senza annunci</string>
+    <string name="cast_without_ads_description">Trasmette alla TV o all’altoparlante senza annunci, anche senza GmsCore.</string>
+</resources>

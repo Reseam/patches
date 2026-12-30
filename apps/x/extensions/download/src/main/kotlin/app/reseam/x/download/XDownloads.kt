@@ -30,9 +30,11 @@ fun save(context: Context?, uri: Any?, name: String?, mimeType: String?, headers
     val filename = postFileName(url, mime) ?: name?.takeIf { it.isNotEmpty() } ?: filenameFrom(url, mime)
     val kind = if (mime.startsWith("video") || filename.endsWith(".mp4")) MediaKind.VIDEO else MediaKind.IMAGE
     val headerMap = headers.orEmpty().entries.mapNotNull { (k, v) -> (k as? String)?.let { it to v.toString() } }.toMap()
+    val gif = isGifLink(url)
     val started =
         runCatching {
-            context.saveMedia(MediaSettings.downloadFolder.value, url, filename, mime, kind, headerMap, copy = if (isGifLink(url)) ::copyGif else null)
+            (gif && MediaSettings.gifFormat.value == "gif" && context.saveAsGif(url, headerMap, "${filename.substringBeforeLast('.')}.gif", filename)) ||
+                context.saveMedia(MediaSettings.downloadFolder.value, url, filename, mime, kind, headerMap, copy = if (gif) ::copyGif else null)
         }
             .onFailure { Logger.error(it) { "X media download failed for $url" } }
             .getOrDefault(false)

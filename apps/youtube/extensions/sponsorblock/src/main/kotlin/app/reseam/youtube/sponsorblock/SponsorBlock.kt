@@ -73,6 +73,7 @@ fun initializeMenuButton(root: View) {
             SponsorBlockPlayback.isActive &&
                 (VideoSettings.sbVotingButton.value || VideoSettings.sbCreateNewSegment.value)
         },
+        longClick = { overlay.get()?.markSegment() },
     ) {
         overlay.get()?.showMenu()
     }

@@ -29,7 +29,9 @@
     <string name="keyring_update_message">此应用附带了更新的版本。你的帐户会保持登录状态。</string>
     <string name="keyring_update_action">更新</string>
     <string name="keyring_blocked_title">Reseam Keyring 被阻止</string>
-    <string name="keyring_blocked_message">您的手机阻止了用于登录 Google 的应用。\n\n1. 点按“打开设置”\n2. 为 Reseam Keyring 开启“自启动”或后台活动\n3. 返回此处</string>
+    <string name="keyring_blocked_message">您的手机阻止了 Reseam Keyring，即用于登录 Google 的应用。\n\n1. 点按“打开设置”\n2. 开启“自启动”或后台活动\n3. 将电池用量设为“无限制”\n4. 返回此处</string>
+    <string name="keyring_blocked_allow_message">您的手机阻止了 Reseam Keyring，即用于登录 Google 的应用。请允许它在后台运行。</string>
+    <string name="keyring_blocked_allow">允许</string>
     <string name="keyring_blocked_open_settings">打开设置</string>
     <string name="sign_in_again_title">请重新登录 Google</string>
     <string name="sign_in_again_message">Google 登录已移至 Reseam Keyring，你的登录信息不会再留在打补丁后的应用里。Android 可能会请你安装它。\n\n重新登录之前，只能使用已下载的内容。请使用同一账号以保留这些内容。</string>

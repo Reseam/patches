@@ -82,6 +82,8 @@
     <string name="hide_story_tray">Nascondi la barra delle storie</string>
     <string name="hide_create_story">Nascondi Crea una storia</string>
     <string name="hide_create_story_summary">La tua storia e la tua nota se ne vanno insieme.</string>
+    <string name="hide_online_status">Nascondi chi è online</string>
+    <string name="hide_online_status_summary">Il tuo stato non cambia.</string>
     <string name="hide_inbox_tabs">Nascondi le schede della posta in arrivo</string>
     <string name="hide_recent_reels">Nascondi i reel recenti nella ricerca</string>
     <string name="hide_instants">Nascondi gli Instants</string>
@@ -246,6 +248,10 @@
     <string name="quiet_from">Silenzio dalle</string>
     <string name="quiet_from_summary">Un orario come 22:00.</string>
     <string name="quiet_until">Silenzio fino alle</string>
+    <string name="mark_all_as_read">Mostra Segna tutto come letto</string>
+    <string name="mark_all_as_read_summary">Nella scheda Notifiche.</string>
+    <string name="clear_all_notifications">Mostra Cancella tutto</string>
+    <string name="clear_all_notifications_summary">Nella scheda Notifiche. Invia una richiesta per ogni notifica. Messenger può bloccare il tuo account.</string>
     <string name="quiet_calls">Chiamate in arrivo silenziose</string>
     <string name="quiet_calls_summary">Le chiamate compaiono comunque nell’area notifiche e nella chat.</string>
     <string name="sounds_folder">Cartella dei suoni</string>
@@ -278,14 +284,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">Personalizzato</string>
     <string name="custom_accent_color">Colore di accento personalizzato</string>
-    <string name="custom_accent_color_summary">Un colore esadecimale come #0866FF, usato quando Colore di accento è su Personalizzato.</string>
+    <string name="custom_accent_color_summary">Usato quando Colore di accento è su Personalizzato.</string>
     <string name="dark_background">Sfondo della modalità scura</string>
     <string name="dark_background_messenger">Grigio di Messenger</string>
     <string name="dark_background_black">Nero puro</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">Personalizzato</string>
     <string name="custom_dark_background">Sfondo scuro personalizzato</string>
-    <string name="custom_dark_background_summary">Un colore esadecimale come #101418, usato quando Sfondo della modalità scura è su Personalizzato.</string>
+    <string name="custom_dark_background_summary">Usato quando Sfondo della modalità scura è su Personalizzato.</string>
     <string name="header_words">Parole dell’intestazione</string>
     <string name="header_words_summary">Mostrate al posto del logo di Messenger. Lascia vuoto per il logo.</string>
     <string name="header_folder">Cartella dei file dell’intestazione</string>
@@ -295,7 +301,7 @@
     <string name="header_color_white">Bianco</string>
     <string name="header_color_custom">Personalizzato</string>
     <string name="custom_header_color">Colore dell’intestazione personalizzato</string>
-    <string name="custom_header_color_summary">Un colore esadecimale come #0866FF, usato quando Colore dell’intestazione è su Personalizzato.</string>
+    <string name="custom_header_color_summary">Usato quando Colore dell’intestazione è su Personalizzato.</string>
     <string name="center_header">Centra l’intestazione</string>
     <string name="square_avatars">Immagini del profilo quadrate</string>
     <string name="round_avatar_corners">Arrotonda gli angoli</string>

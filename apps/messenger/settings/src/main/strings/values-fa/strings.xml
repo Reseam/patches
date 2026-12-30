@@ -82,6 +82,8 @@
     <string name="hide_story_tray">پنهان کردن ردیف استوری‌ها</string>
     <string name="hide_create_story">پنهان کردن «ایجاد استوری»</string>
     <string name="hide_create_story_summary">استوری و یادداشت خودتان هم با آن پنهان می‌شوند.</string>
+    <string name="hide_online_status">پنهان کردن افراد آنلاین</string>
+    <string name="hide_online_status_summary">وضعیت خودتان تغییر نمی‌کند.</string>
     <string name="hide_inbox_tabs">پنهان کردن برگه‌های صندوق ورودی</string>
     <string name="hide_recent_reels">پنهان کردن ریلز اخیر در جستجو</string>
     <string name="hide_instants">پنهان کردن Instants</string>
@@ -244,6 +246,10 @@
     <string name="quiet_from">آرام از</string>
     <string name="quiet_from_summary">زمانی مانند ۲۲:۰۰.</string>
     <string name="quiet_until">آرام تا</string>
+    <string name="mark_all_as_read">نمایش «علامت زدن همه به‌عنوان خوانده‌شده»</string>
+    <string name="mark_all_as_read_summary">در زبانهٔ «اعلان‌ها».</string>
+    <string name="clear_all_notifications">نمایش «پاک کردن همه»</string>
+    <string name="clear_all_notifications_summary">در زبانهٔ «اعلان‌ها». برای هر اعلان یک درخواست می‌فرستد. ممکن است Messenger حسابتان را مسدود کند.</string>
     <string name="quiet_calls">تماس‌های ورودی بی‌صدا</string>
     <string name="quiet_calls_summary">تماس‌ها همچنان در کشوی اعلان و در گفتگو نمایش داده می‌شوند.</string>
     <string name="sounds_folder">پوشهٔ صداها</string>
@@ -276,14 +282,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">سفارشی</string>
     <string name="custom_accent_color">رنگ تأکیدی سفارشی</string>
-    <string name="custom_accent_color_summary">رنگ هگز مانند #0866FF، برای وقتی که «رنگ تأکیدی» روی «سفارشی» است.</string>
+    <string name="custom_accent_color_summary">برای وقتی که «رنگ تأکیدی» روی «سفارشی» است.</string>
     <string name="dark_background">پس‌زمینهٔ حالت تاریک</string>
     <string name="dark_background_messenger">خاکستری Messenger</string>
     <string name="dark_background_black">سیاه کامل</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">سفارشی</string>
     <string name="custom_dark_background">پس‌زمینهٔ تاریک سفارشی</string>
-    <string name="custom_dark_background_summary">رنگ هگز مانند #101418، برای وقتی که «پس‌زمینهٔ حالت تاریک» روی «سفارشی» است.</string>
+    <string name="custom_dark_background_summary">برای وقتی که «پس‌زمینهٔ حالت تاریک» روی «سفارشی» است.</string>
     <string name="header_words">واژه‌های سرصفحه</string>
     <string name="header_words_summary">به‌جای نشان Messenger نمایش داده می‌شوند. برای نشان، خالی بگذارید.</string>
     <string name="header_folder">پوشهٔ فایل‌های سرصفحه</string>
@@ -293,7 +299,7 @@
     <string name="header_color_white">سفید</string>
     <string name="header_color_custom">سفارشی</string>
     <string name="custom_header_color">رنگ سفارشی سرصفحه</string>
-    <string name="custom_header_color_summary">رنگ هگز مانند #0866FF، برای وقتی که «رنگ سرصفحه» روی «سفارشی» است.</string>
+    <string name="custom_header_color_summary">برای وقتی که «رنگ سرصفحه» روی «سفارشی» است.</string>
     <string name="center_header">وسط‌چین کردن سرصفحه</string>
     <string name="square_avatars">عکس‌های نمایهٔ مربعی</string>
     <string name="round_avatar_corners">گرد کردن گوشه‌ها</string>

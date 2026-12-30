@@ -4,9 +4,9 @@
     <string name="block_embedded_ads">ایمبیڈڈ اشتہارات بلاک کریں</string>
     <string name="block_embedded_ads_summary">اشتہار سے پاک اسٹریم چلنے کے دوران Drops شمار نہ ہوں، ایسا ممکن ہے۔</string>
     <string name="embedded_ads_method">اشتہار سے پاک اسٹریم</string>
-    <string name="embedded_ads_method_summary">پراکسی پوری اسٹریم فراہم کرتی ہے، جبکہ سویپ اشتہار وقفوں کے دوران Twitch کے پاپ آؤٹ پلیئر کی اسٹریم چلاتا ہے۔</string>
-    <string name="embedded_ads_method_proxy">پراکسی</string>
+    <string name="embedded_ads_method_summary">پراکسی پوری اسٹریم فراہم کرتی ہے، جبکہ سویپ اشتہار وقفوں کے دوران اسٹریم کی Twitch والی ریکارڈنگ یا Twitch کے کسی اور پلیئر کی اسٹریم چلاتا ہے۔</string>
     <string name="embedded_ads_method_swap">سویپ</string>
+    <string name="embedded_ads_method_proxy">پراکسی</string>
     <string name="embedded_ads_proxy">اشتہار سے پاک پراکسی</string>
     <string name="embedded_ads_proxy_summary">پراکسی آپ کا IP پتہ اور آپ کے دیکھے جانے والے چینلز دیکھتا ہے۔</string>
     <string name="embedded_ads_proxy_custom">حسب ضرورت</string>

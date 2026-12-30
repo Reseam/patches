@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_watches">الساعات</string>
+    <string name="show_k1_tokens">إظهار رموز K1</string>
+    <string name="k1_tokens">رموز K1</string>
+    <string name="k1_tokens_copy">اضغط على رمز لنسخه.</string>
+    <string name="k1_tokens_empty">وصِّل ساعتك في Nothing X أولًا.</string>
+    <string name="k1_tokens_failed">تتعذّر قراءة الرموز المخزَّنة.</string>
+    <string name="k1_token_copied">تم نسخ رمز K1</string>
+    <string name="close">إغلاق</string>
+</resources>

@@ -3,7 +3,7 @@
     <string name="pangram_sign_in">Anmelden</string>
     <string name="pangram_sign_out">Abmelden</string>
     <string name="pangram_close">Schließen</string>
-    <string name="pangram_signed_out_message">Melde dich im Browser an, um neue Beiträge zu prüfen. Pangram braucht ein kostenpflichtiges Abo oder eine kostenlose Testphase.</string>
+    <string name="pangram_signed_out_message">Melde dich an, um neue Beiträge zu prüfen. Pangram braucht ein kostenpflichtiges Abo oder eine kostenlose Testphase.</string>
     <string name="pangram_signed_in">Bei Pangram angemeldet</string>
     <string name="pangram_sign_in_failed">Anmeldung nicht abgeschlossen</string>
     <string name="pangram_feed_consent_title">Darf Pangram Beiträge prüfen?</string>

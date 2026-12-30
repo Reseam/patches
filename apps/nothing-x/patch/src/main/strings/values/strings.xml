@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Reseam settings entry</string>
+    <string name="settings_entry_description">Adds Reseam Settings to the menu that opens when you long-press Nothing X\'s icon.</string>
+    <string name="show_k1_tokens">Show K1 tokens</string>
+    <string name="show_k1_tokens_description">Shows the K1 token of each paired watch, which apps such as Gadgetbridge ask for.</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="sign_in_with_google_description">Makes the Google login work again. Uses Reseam Keyring, a small helper app it installs at the first sign-in.</string>
+</resources>

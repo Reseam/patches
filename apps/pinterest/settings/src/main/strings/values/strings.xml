@@ -9,8 +9,6 @@
     <string name="show_posted_date">Show posted date</string>
     <string name="posted_on">Posted <xliff:g id="date">%1$s</xliff:g></string>
     <string name="hide_surveys">Hide survey prompts</string>
-    <string name="download_started">Downloading</string>
-    <string name="download_unavailable">Nothing to download</string>
     <plurals name="download_board_started">
         <item quantity="one">Downloading <xliff:g id="count">%1$d</xliff:g> pin</item>
         <item quantity="other">Downloading <xliff:g id="count">%1$d</xliff:g> pins</item>
@@ -24,11 +22,14 @@
     <string name="save_media_all">Save all</string>
     <string name="download_folder">Download folder</string>
     <string name="download_folder_summary">Where saved pins go. Keep the gallery default or pick a folder.</string>
+    <string name="amoled">AMOLED black</string>
+    <string name="amoled_summary">Dark mode backgrounds turn pure black.</string>
     <string name="section_downloads">Downloads</string>
     <string name="section_feed">Feed</string>
     <string name="section_closeup">Closeup</string>
     <string name="section_images">Images</string>
     <string name="section_sharing">Sharing</string>
     <string name="section_prompts">Prompts</string>
+    <string name="section_theme">Theme</string>
     <string name="section_updates">Updates</string>
 </resources>

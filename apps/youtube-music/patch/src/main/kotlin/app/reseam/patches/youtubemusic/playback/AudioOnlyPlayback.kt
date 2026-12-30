@@ -6,19 +6,19 @@ package app.reseam.patches.youtubemusic.playback
 import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.before
-import app.reseam.patch.classTarget
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
-import app.reseam.patches.youtubecommon.parseProtobuf
 import app.reseam.patches.youtubecommon.protobufBytes
 import app.reseam.patches.youtubecommon.videoIdGetter
 import app.reseam.patches.youtubemusic.YouTubeMusicPatchStrings
 import app.reseam.patches.youtubemusic.core.YOUTUBE_MUSIC
 import app.reseam.patches.youtubemusic.core.YouTubeMusicSettingsPages
+import app.reseam.patches.youtubemusic.core.rewriteWatchNext
+import app.reseam.patches.youtubemusic.core.watchNextModelInit
 import app.reseam.patches.youtubemusic.core.youTubeMusicSettings
 import app.reseam.youtubemusic.playback.bindings.AlbumSongs
 import app.reseam.youtubemusic.settings.YouTubeMusicSettings
@@ -39,10 +39,7 @@ val audioOnlyPlayback = patch(YouTubeMusicPatchStrings.audioOnlyPlayback) {
                 }
             }
             watchNextModelInit.before {
-                whenTrue(AlbumSongs.canLookUp()) {
-                    val songs = AlbumSongs.withSongs(protobufBytes(param(0)))
-                    whenNotNull(songs) { param(0).assign(parseProtobuf(watchNextResponse, "watch next response", songs)) }
-                }
+                whenTrue(AlbumSongs.canLookUp()) { rewriteWatchNext(AlbumSongs.withSongs) }
             }
             // A music video can still report that it loaded after its song took over, and its picture would stay.
             awaitsCover.after {
@@ -97,13 +94,3 @@ private val loadedResponse = coverFromResponse.previous { field { type(videoIdGe
 
 private val awaitsCover = coverFromResponse.previous { field { owner(setPlayerCover.owner); type(Type.Boolean) } }
     .captureAs("awaitsCover", Type.Boolean)
-
-private val storeWatchNext = method("store watch next response") { strings("Error inserting watch next response") }
-
-private val watchNextModelInit = classTarget("watch next model") {
-    bytecode.findClass(storeWatchNext.parameterTypes.last()) ?: error("The watch next model class is missing")
-}.method("<init>") { paramCount(1) }
-
-private val watchNextResponse = classTarget("watch next response") {
-    bytecode.findClass(watchNextModelInit.parameterTypes.single()) ?: error("The watch next response class is missing")
-}

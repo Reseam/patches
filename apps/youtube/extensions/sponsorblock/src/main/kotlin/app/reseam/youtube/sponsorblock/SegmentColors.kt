@@ -4,7 +4,6 @@
 
 package app.reseam.youtube.sponsorblock
 
-import app.reseam.bundle.color
 import app.reseam.youtube.settings.AppearanceSettings
 import app.reseam.youtube.sponsorblock.common.Segment
 
@@ -21,4 +20,4 @@ internal val Segment.Category.color: Int
             Segment.Category.HOOK -> AppearanceSettings.sbHookColor
             Segment.Category.FILLER -> AppearanceSettings.sbFillerColor
             Segment.Category.MUSIC -> AppearanceSettings.sbMusicOfftopicColor
-        }.color
+        }.value

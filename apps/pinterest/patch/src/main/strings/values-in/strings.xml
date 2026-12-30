@@ -5,7 +5,7 @@
     <string name="settings_entry">Entri setelan Reseam</string>
     <string name="settings_entry_description">Menambahkan Setelan Reseam ke setelan Pinterest.</string>
     <string name="download_board">Download papan</string>
-    <string name="download_board_description">Mendownload pin yang sudah dimuat di papan.</string>
+    <string name="download_board_description">Mendownload pin yang sudah dimuat di papan atau pembaruan di kotak masuk Anda.</string>
     <string name="download_pins">Download pin</string>
     <string name="download_pins_description">Mendownload pin sebagai gambar dan video asli.</string>
     <string name="hide_ads">Sembunyikan iklan</string>
@@ -22,4 +22,6 @@
     <string name="hide_screenshot_share_description">Menyembunyikan menu berbagi yang terbuka setelah screenshot.</string>
     <string name="disable_update_prompts">Nonaktifkan ajakan update</string>
     <string name="disable_update_prompts_description">Menghentikan ajakan update.</string>
+    <string name="theme">Tema</string>
+    <string name="theme_description">Menambahkan mode gelap hitam pekat.</string>
 </resources>

@@ -19,7 +19,7 @@
     <string name="disable_message_swipes">Отключить свайпы по сообщениям</string>
     <string name="disable_message_swipes_description">Свайп по сообщению больше не начинает ответ или редактирование.</string>
     <string name="draft_preview">Предпросмотр черновика</string>
-    <string name="draft_preview_description">Удерживайте кнопку отправки, чтобы посмотреть сообщение перед отправкой.</string>
+    <string name="draft_preview_description">Удерживайте кнопку отправки 2 секунды, чтобы посмотреть сообщение перед отправкой.</string>
     <string name="allow_region_blocked_video">Разрешить камеру и демонстрацию экрана в заблокированных регионах</string>
     <string name="allow_region_blocked_video_description">Снова включает камеру и демонстрацию экрана там, где Discord блокирует их по региону, например в Бразилии. Это может нарушать условия Discord или местные законы.</string>
     <string name="favorite_any_media">Любые медиа в избранное</string>
@@ -126,6 +126,8 @@
     <string name="grant_phoenix_access_description">Открывает Phoenix для аккаунта, который эксперимент доступа иначе не пустил бы.</string>
     <string name="log_phoenix_bridge">Логировать мост Phoenix</string>
     <string name="log_phoenix_bridge_description">Записывает обновления представлений и вызовы хоста Phoenix в logcat, для разработки патчей Phoenix.</string>
+    <string name="local_favorites">Локальное избранное</string>
+    <string name="local_favorites_description">Позволяет добавить до 200 избранных каналов без Nitro. Новые остаются на этом телефоне и не отправляются в Discord.</string>
     <string name="local_themes">Локальные темы</string>
     <string name="local_themes_description">Открывает темы Nitro на этом телефоне.</string>
     <string name="premium_app_icons">Премиум-значки приложения</string>

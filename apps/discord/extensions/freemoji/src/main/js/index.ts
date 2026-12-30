@@ -1,7 +1,7 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import { EmojiDisabledReasons } from "discord:modules/emojis/EmojiConstants.tsx";
+import { EmojiDisabledReasons, EmojiIntention } from "discord:modules/emojis/EmojiConstants.tsx";
 import { isUnusableRoleSubscriptionEmoji } from "discord:modules/guild_role_subscriptions/RoleSubscriptionEmojiUtils.tsx";
 
 let checkingRealNitro = false;
@@ -11,8 +11,10 @@ export function isCheckingRealNitro() {
     return checkingRealNitro;
 }
 
-export function checkRealNitro() {
-    checkingRealNitro = parses.length > 0;
+// Only a message can hold a link in place of an emoji. A reaction or a status needs the emoji itself, so there
+// its Nitro lock stays.
+export function checkRealNitro(options: any) {
+    checkingRealNitro = parses.length > 0 || options.intention !== EmojiIntention.CHAT;
 }
 
 // Only Nitro locks become links. Role subscription emoji stay locked, as they do with Nitro.
@@ -45,8 +47,11 @@ export function withEmojiLinks(message: any) {
         ...message,
         content: message.content.replace(
             CODE_OR_EMOJI,
-            (token: string, code: string | undefined, animated: string, name: string, id: string) =>
-                code || !lockedIds.has(id) ? token : emojiLink(name, id, animated),
+            (token: string, code: string | undefined, animated: string, name: string, id: string, at: number, text: string) => {
+                if (code || !lockedIds.has(id)) return token;
+                // Of two links with nothing between them, Discord shows only the first one's picture.
+                return emojiLink(name, id, animated) + (text[at + token.length] === "<" ? " " : "");
+            },
         ),
         validNonShortcutEmojis: message.validNonShortcutEmojis.filter(
             (emoji: { id: string }) => !lockedIds.has(String(emoji.id)),

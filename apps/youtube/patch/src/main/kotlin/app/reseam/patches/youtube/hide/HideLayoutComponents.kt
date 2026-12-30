@@ -55,8 +55,10 @@ val hideLayoutComponents = patch(YouTubePatchStrings.hideLayoutComponents) {
             FeedSettings.hideFloatingMicrophoneButton,
             FeedSettings.hideForYouShelf,
             FeedSettings.hideGetPremiumButton,
+            FeedSettings.hideHomePlaylists,
             FeedSettings.hideHorizontalShelves,
             FeedSettings.hideImageShelf,
+            FeedSettings.hideIncognitoBar,
             FeedSettings.hideLatestPosts,
             FeedSettings.hideLatestVideosButton,
             FeedSettings.hideLiveChatReplayButton,
@@ -107,6 +109,7 @@ val hideLayoutComponents = patch(YouTubePatchStrings.hideLayoutComponents) {
             CommentsSettings.hideCommentsSection,
             CommentsSettings.hideCommentsSectionInHomeFeed,
             CommentsSettings.hideCommentsThanksButton,
+            CommentsSettings.removeCommentsSearchLinks,
         ),
         section(
             YouTubeSettingsPages.Description,
@@ -168,7 +171,7 @@ val hideLayoutComponents = patch(YouTubePatchStrings.hideLayoutComponents) {
 
         hideShowMoreButton()
         hideSubscribedChannelsBar()
-        hideMixPlaylists()
+        hidePlaylists()
         hideChannelWatermark()
         hideFeedCards()
         hideFeedButtons()
@@ -178,5 +181,7 @@ val hideLayoutComponents = patch(YouTubePatchStrings.hideLayoutComponents) {
         hideSearchAskButton()
         hideFeedFlyoutMenu()
         hideChannelTabs()
+        hideIncognitoBar()
+        removeCommentSearchLinks()
     }
 }

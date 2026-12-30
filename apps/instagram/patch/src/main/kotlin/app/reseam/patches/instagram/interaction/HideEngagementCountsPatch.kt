@@ -3,16 +3,17 @@
 
 package app.reseam.patches.instagram.interaction
 
+import app.reseam.instagram.settings.AppearanceSettings
 import app.reseam.instagram.settings.InstagramStrings
 import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
-import app.reseam.instagram.settings.AppearanceSettings
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
 import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.instagramSettings
+import app.reseam.patches.instagram.core.labelledBoolean
 import app.reseam.patches.instagram.core.signatureCheck
 
 private val COUNT_LABELS = listOf(

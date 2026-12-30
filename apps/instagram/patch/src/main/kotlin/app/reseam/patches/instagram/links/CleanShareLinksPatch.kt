@@ -7,10 +7,13 @@ import app.reseam.instagram.links.bindings.ShareLinks
 import app.reseam.instagram.settings.InstagramStrings
 import app.reseam.instagram.settings.LinkSettings
 import app.reseam.patch.Type
+import app.reseam.patch.klass
+import app.reseam.patch.method
 import app.reseam.patch.methods
 import app.reseam.patch.patch
 import app.reseam.patch.points
 import app.reseam.patch.redirectTo
+import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
@@ -42,7 +45,24 @@ val cleanShareLinks = patch(InstagramPatchStrings.cleanShareLinks) {
             invokeVirtual { owner("android.content.Intent"); name("putExtra"); params(Type.String, Type.String) }
             argument(1) { string(EXTRA_TEXT) }
         }.forEach { redirectTo(ShareLinks.putExtra) }
+        // A /share/ link names the sharer in its path. Without it, Instagram asks for the post's own link.
+        val linkChoices = shareLinkRequested.all.also { check(it.isNotEmpty()) { "No requests for /share/ links" } }
+        gate(LinkSettings.cleanShareLinks) {
+            linkChoices.forEach { choice ->
+                choice.previous { resultOf(Type.Boolean) }
+                    .captureAs("usesShareLink", Type.Boolean)
+                    .after { capture("usesShareLink").assign(bool(false)) }
+            }
+        }
     }
 }
 
 private val shareTextWriters = methods("shareTextWriters") { strings(EXTRA_TEXT) }
+
+private val shareLinkGenerator = method("shareLinkGenerator") {
+    strings("GenerateExternalShareUrlInfo", "xdt__generate_share_url_info")
+    returns(Type.Void)
+}
+
+private val shareLinkRequested = methods("shareLinkRequesters") { calls(klass(shareLinkGenerator.owner).method("<init>")) }
+    .points("shareLinkRequested") { newInstance(shareLinkGenerator.owner) }

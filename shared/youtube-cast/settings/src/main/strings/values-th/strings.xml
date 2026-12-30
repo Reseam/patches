@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="cast_without_ads">แคสต์แบบไม่มีโฆษณา</string>
+    <string name="cast_without_ads_summary">เล่นผ่านโทรศัพท์ของคุณ ซึ่งต้องอยู่ใน Wi-Fi เดียวกันตลอด</string>
+    <string name="cast_to">แคสต์ไปยัง</string>
+    <string name="cast_searching">กำลังค้นหาอุปกรณ์</string>
+    <string name="cast_nothing_found">ไม่พบอุปกรณ์</string>
+    <string name="cast_nothing_found_summary">เชื่อมต่อโทรศัพท์กับ Wi-Fi เดียวกับทีวีหรือลำโพงของคุณ</string>
+    <string name="cast_allow">อนุญาตให้เข้าถึงเครือข่ายของคุณ</string>
+    <string name="cast_allow_summary">โทรศัพท์ต้องใช้สิทธิ์นี้เพื่อค้นหาทีวีหรือลำโพงของคุณ</string>
+    <string name="cast_app_casting">การแคสต์ของแอปเอง</string>
+    <string name="cast_app_casting_summary">แสดงโฆษณา</string>
+    <string name="cast_casting">การแคสต์</string>
+    <string name="cast_empty">เชื่อมต่อแล้ว เล่นอะไรสักอย่างเพื่อเริ่ม</string>
+    <string name="cast_loading">กำลังโหลด</string>
+    <string name="cast_playing">กำลังเล่น</string>
+    <string name="cast_paused">หยุดชั่วคราว</string>
+    <string name="cast_on_phone">รายการนี้เล่นบนโทรศัพท์ของคุณ</string>
+    <string name="cast_volume">ระดับเสียง</string>
+    <string name="cast_stop">หยุดแคสต์</string>
+    <string name="cast_not_possible">แคสต์รายการนี้แบบไม่มีโฆษณาไม่ได้ จึงเล่นบนโทรศัพท์ของคุณแทน</string>
+    <string name="cast_lost">ขาดการเชื่อมต่อกับ <xliff:g id="device">%1$s</xliff:g></string>
+</resources>

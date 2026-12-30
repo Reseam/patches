@@ -14,9 +14,7 @@ private const val MAX_MESSAGES = 1000
 // view that asked too early is drawn again once its message comes in.
 internal class MessageData<T : Any>(read: (Message) -> T) {
     // Access order keeps the messages on screen, since every draw reads them.
-    private val byMessage = object : LinkedHashMap<String, T>(16, 0.75f, true) {
-        override fun removeEldestEntry(eldest: MutableMap.MutableEntry<String, T>) = size > MAX_MESSAGES
-    }
+    private val byMessage = lastUsed<String, T>(MAX_MESSAGES)
     private val awaited = ConcurrentHashMap.newKeySet<String>()
 
     init {

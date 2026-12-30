@@ -15,9 +15,12 @@ import java.util.Locale
 import java.util.UUID
 
 internal fun download(media: Any?, context: Context?, currentIndex: Int = -1) {
-    if (media == null) return
     if (context == null) {
         Logger.error { "downloadMedia: no context available" }
+        return
+    }
+    if (media == null) {
+        showToast(context, InstagramStrings.downloadMediaUrlMissing)
         return
     }
     runCatching {
@@ -72,9 +75,7 @@ internal fun downloadStoryFromOwner(owner: Any?) {
         showToast(context, InstagramStrings.downloadStoryMediaMissing)
         return
     }
-    val media = reelItemMedia(reelItem)
-    if (media != null) download(media, context)
-    else showToast(context, InstagramStrings.downloadMediaUrlMissing)
+    download(reelItemMedia(reelItem), context)
 }
 
 private fun downloadCarousel(parentMedia: Any, children: List<*>, context: Context) {

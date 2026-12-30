@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">Blocca gli annunci incorporati</string>
-    <string name="block_embedded_ads_description">Riproduce le dirette senza le pubblicità al loro interno, tramite un proxy di terze parti o il lettore a comparsa di Twitch.</string>
+    <string name="block_embedded_ads_description">Riproduce le dirette senza le pubblicità al loro interno, tramite un proxy di terze parti o dalla registrazione di Twitch e dai suoi altri lettori.</string>
     <string name="block_video_ads">Blocca gli annunci video</string>
     <string name="block_video_ads_description">Blocca gli annunci che Twitch richiede da sé, ma per gli annunci dentro le dirette serve «Blocca gli annunci incorporati».</string>
     <string name="ignore_ad_events">Ignora gli eventi pubblicitari</string>

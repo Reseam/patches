@@ -19,7 +19,7 @@
     <string name="disable_message_swipes">메시지 스와이프 사용 중지</string>
     <string name="disable_message_swipes_description">메시지를 스와이프해도 답장이나 수정이 시작되지 않습니다.</string>
     <string name="draft_preview">임시 메시지 미리보기</string>
-    <string name="draft_preview_description">보내기 버튼을 길게 눌러 메시지를 보내기 전에 미리 봅니다.</string>
+    <string name="draft_preview_description">보내기 버튼을 2초 동안 길게 눌러 메시지를 보내기 전에 미리 봅니다.</string>
     <string name="allow_region_blocked_video">차단된 지역에서 카메라 및 화면 공유 허용</string>
     <string name="allow_region_blocked_video_description">브라질처럼 Discord가 지역별로 차단하는 곳에서 카메라와 화면 공유를 다시 켭니다. 사용하면 Discord 약관이나 현지 법률을 위반할 수 있습니다.</string>
     <string name="favorite_any_media">모든 미디어 즐겨찾기</string>
@@ -126,6 +126,8 @@
     <string name="grant_phoenix_access_description">접근 실험에서 제외될 계정에도 Phoenix를 사용할 수 있게 합니다.</string>
     <string name="log_phoenix_bridge">Phoenix 브리지 로그 기록</string>
     <string name="log_phoenix_bridge_description">Phoenix 패치 개발을 위해 Phoenix의 뷰 업데이트와 호스트 호출을 logcat에 기록합니다.</string>
+    <string name="local_favorites">로컬 즐겨찾기</string>
+    <string name="local_favorites_description">Nitro 없이 즐겨찾는 채널을 최대 200개까지 추가할 수 있습니다. 새로 추가한 채널은 이 휴대전화에만 저장되며 Discord로 전송되지 않습니다.</string>
     <string name="local_themes">로컬 테마</string>
     <string name="local_themes_description">이 휴대전화에서 Nitro 테마를 잠금 해제합니다.</string>
     <string name="premium_app_icons">Premium 앱 아이콘</string>

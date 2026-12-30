@@ -4,6 +4,7 @@
 package app.reseam.discord.phoenix.features
 
 import app.reseam.discord.history.MessageArchive
+import app.reseam.discord.phoenix.Messages
 import app.reseam.discord.phoenix.discord.Message
 import app.reseam.discord.phoenix.gateway.Gateway
 import app.reseam.discord.phoenix.gateway.MessageCreate
@@ -30,22 +31,14 @@ private const val BACKGROUND = 0x33F23F43L
 // Deleted messages stay in the chat, marked in red, and come back from the archive after a restart. A delete
 // confirmed in the message menu is sent from here so Phoenix keeps the message; the rest are handed back.
 internal class DeletedMessages(private val archive: MessageArchive) {
-    private val seen = object : LinkedHashMap<String, JSONObject>(16, 0.75f, true) {
-        override fun removeEldestEntry(eldest: MutableMap.MutableEntry<String, JSONObject>) = size > MAX_MESSAGES
-    }
+    private val seen = lastUsed<String, JSONObject>(MAX_MESSAGES)
     private val deleted = ConcurrentHashMap.newKeySet<String>()
     private val guilds = ConcurrentHashMap<String, String>()
     private val deleting = ConcurrentHashMap<Int, String>()
 
     init {
-        Gateway.edit(MessageCreate, ::remember)
-        Gateway.edit(MessageUpdate) { update ->
-            synchronized(seen) { seen[update.id]?.let { message -> update.json.keys().forEach { message.put(it, update.json.get(it)) } } }
-        }
-        Rest.onResponse(ListMessages) { request, history ->
-            history.body.forEach(::remember)
-            restoreInto(request, history.body)
-        }
+        Messages.onReceived(::remember)
+        Messages.onHistory(::restoreInto)
         Gateway.on(MessageDelete) { delete ->
             delete.guildId?.let { guilds[delete.id] = it }
             keep(listOf(delete.id))
@@ -63,15 +56,23 @@ internal class DeletedMessages(private val archive: MessageArchive) {
         }
         Rest.edit(DeleteMessage) { deleting[it.request.id] = it.messageId }
         Host.onEvent(Http) { http -> deleting.remove(http.id)?.takeIf { http.status in 200..299 }?.let(::restore) }
-        Views.edit(ROW_BODY) { if (parent?.let(ChatRows::messageOf)?.let(::isDeleted) == true) background = BACKGROUND }
+        GivenMessages.follow()
+        Views.edit(ROW_BODY, around = MESSAGE_LIST) { if (parent?.let(ChatRows::messageOf)?.let(::isDeleted) == true) background = BACKGROUND }
     }
 
-    private fun remember(message: Message) = synchronized(seen) { seen[message.id] = message.json }
+    private fun remember(message: Message) {
+        val sent = JSONObject(message.json.toString())
+        synchronized(seen) {
+            if (message !is MessageUpdate) seen[message.id] = sent
+            else seen[message.id]?.let { known -> sent.keys().forEach { known.put(it, sent.get(it)) } }
+        }
+    }
 
     private fun isDeleted(message: String) = message in deleted || archive.isKept(message)
 
     private fun keep(ids: Collection<String>) {
         deleted += ids
+        GivenMessages.keep(ids)
         synchronized(seen) { ids.mapNotNull(seen::get) }.forEach(archive::keep)
         Views.refresh()
     }
@@ -81,7 +82,7 @@ internal class DeletedMessages(private val archive: MessageArchive) {
         val message = synchronized(seen) { seen[id] }?.let { MessageCreate(JSONObject(it.toString())) } ?: return
         guilds.remove(id)?.let { message.guildId = it }
         keep(listOf(id))
-        Gateway.dispatch(MessageCreate, message)
+        Messages.dispatch(message)
     }
 
     // Puts the kept messages back into the stretch of chat [request] asked for, newest first like Discord's.

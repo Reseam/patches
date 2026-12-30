@@ -3,7 +3,7 @@
     <string name="pangram_sign_in">Masuk</string>
     <string name="pangram_sign_out">Keluar</string>
     <string name="pangram_close">Tutup</string>
-    <string name="pangram_signed_out_message">Masuk melalui browser Anda untuk memeriksa postingan baru. Pangram memerlukan paket berbayar atau uji coba gratis.</string>
+    <string name="pangram_signed_out_message">Masuk untuk memeriksa postingan baru. Pangram memerlukan paket berbayar atau uji coba gratis.</string>
     <string name="pangram_signed_in">Masuk ke Pangram</string>
     <string name="pangram_sign_in_failed">Proses masuk tidak selesai</string>
     <string name="pangram_feed_consent_title">Izinkan Pangram memeriksa postingan?</string>

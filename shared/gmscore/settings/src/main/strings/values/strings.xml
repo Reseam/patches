@@ -30,7 +30,9 @@
     <string name="keyring_update_message">This app comes with a newer version. Your accounts stay signed in.</string>
     <string name="keyring_update_action">Update</string>
     <string name="keyring_blocked_title">Reseam Keyring is blocked</string>
-    <string name="keyring_blocked_message">Your phone is blocking the app that signs you in to Google.\n\n1. Tap Open settings\n2. Turn on Autostart or background activity for Reseam Keyring\n3. Come back here</string>
+    <string name="keyring_blocked_message">Your phone is blocking Reseam Keyring, the app that signs you in to Google.\n\n1. Tap Open settings\n2. Turn on Autostart or background activity\n3. Set battery use to No restrictions\n4. Come back here</string>
+    <string name="keyring_blocked_allow_message">Your phone is blocking Reseam Keyring, the app that signs you in to Google. Allow it to run in the background.</string>
+    <string name="keyring_blocked_allow">Allow</string>
     <string name="keyring_blocked_open_settings">Open settings</string>
     <string name="sign_in_again_title">Sign in to Google again</string>
     <string name="sign_in_again_message">Google sign-in has moved to Reseam Keyring, which keeps your login out of your patched apps. Android may ask you to install it.\n\nUntil you sign in again, only your downloads work. Use the same account to keep them.</string>

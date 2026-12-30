@@ -10,6 +10,7 @@ import app.reseam.bundle.Logger
 import app.reseam.bundle.identifier
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.debug
+import app.reseam.youtube.settings.PlayerControlsSettings
 import java.util.Collections
 import java.util.WeakHashMap
 import java.util.concurrent.CopyOnWriteArraySet
@@ -33,6 +34,11 @@ object PlayerControls {
         buttons.add(button)
         button.setVisibility(isVisible)
     }
+
+    internal val isBold: Boolean
+        get() = PlayerControlsSettings.playerButtonStyle.value == "BOLD"
+
+    @Export @JvmStatic fun useBoldButtons(original: Boolean): Boolean = isBold
 
     @Export
     @JvmStatic
@@ -63,7 +69,7 @@ object PlayerControls {
         val id = { name: String -> row.context.identifier(name, "id") }
         val timestamps = id("timestamps_container")
         val fullscreen = id("fullscreen_button")
-        val leading = listOf(id("bottom_end_container"), id("multiview_button"))
+        val leading = listOf("bottom_end_container", "multiview_button", "mute_toggle_button").map(id)
         val naturalWidths = WeakHashMap<View, Int>()
         row.addOnLayoutChangeListener { _, _, _, _, _, _, _, _, _ ->
             val start = row.findViewById<View>(timestamps)?.takeIf { it.visibility == View.VISIBLE }?.right

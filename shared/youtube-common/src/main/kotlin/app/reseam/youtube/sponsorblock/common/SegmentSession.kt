@@ -13,7 +13,7 @@ import app.reseam.youtubecommon.settings.YouTubeCommonStrings
 
 // The segments of the open video. Opened and loaded on the main thread, which also receives them.
 class SegmentSession(
-    private val categories: List<Segment.Category>,
+    private val fetch: (videoId: String) -> List<Segment>,
     private val loaded: () -> Unit,
 ) {
     private class CacheEntry(
@@ -46,7 +46,7 @@ class SegmentSession(
         if (cached != null) return show(cached.segments)
         executeSponsorBlockRequest {
             try {
-                val fetched = fetchSponsorBlockSegments(id, categories)
+                val fetched = fetch(id)
                 main.post {
                     cache.put(id, CacheEntry(fetched))
                     if (id == videoId) show(fetched)

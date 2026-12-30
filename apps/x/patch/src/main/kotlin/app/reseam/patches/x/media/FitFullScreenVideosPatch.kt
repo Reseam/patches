@@ -38,7 +38,8 @@ val fitFullScreenVideos = patch(XPatchStrings.fitFullScreenVideos) {
 private val scale = klass("videoScale") { enumConstants("Fit", "Zoom", "Fill") }
 
 /** Picks how the full-screen player scales a video: Fit, or Zoom with the insets it leaves. */
-private val videoScale = method("immersiveVideoScale") {
+internal val videoScale = method("immersiveVideoScale") {
+    param(0, Type.Int)
     literals(ZOOM_TOLERANCE)
     accesses { owner(scale.descriptor); name("Zoom") }
     hasParam("Ljava/lang/Float;")

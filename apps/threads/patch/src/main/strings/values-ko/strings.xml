@@ -6,4 +6,8 @@
     <string name="disable_autoplay_description">피드의 동영상이 자동으로 재생되지 않게 합니다.</string>
     <string name="settings_entry">Reseam 설정 항목</string>
     <string name="settings_entry_description">Threads 설정에 Reseam 설정을 추가합니다.</string>
+    <string name="download_videos">동영상 다운로드</string>
+    <string name="download_videos_description">동영상을 길게 누르면 나오는 메뉴에 동영상 저장을 추가합니다.</string>
+    <string name="open_links_externally">브라우저에서 링크 열기</string>
+    <string name="open_links_externally_description">Threads 브라우저 대신 내 브라우저에서 링크를 열며, Meta의 클릭 추적이 없습니다.</string>
 </resources>

@@ -5,7 +5,7 @@
     <string name="settings_entry">مدخل إعدادات Reseam</string>
     <string name="settings_entry_description">يضيف «إعدادات Reseam» إلى إعدادات Pinterest.</string>
     <string name="download_board">تنزيل اللوحة</string>
-    <string name="download_board_description">ينزّل الدبابيس التي حمّلتها اللوحة.</string>
+    <string name="download_board_description">ينزّل الدبابيس التي حمّلتها لوحة أو تحديث في صندوق الوارد.</string>
     <string name="download_pins">تنزيل الدبابيس</string>
     <string name="download_pins_description">ينزّل الدبابيس كصور وفيديوهات أصلية.</string>
     <string name="hide_ads">إخفاء الإعلانات</string>
@@ -22,4 +22,6 @@
     <string name="hide_screenshot_share_description">يُخفي قائمة المشاركة التي تظهر بعد التقاط لقطة شاشة.</string>
     <string name="disable_update_prompts">تعطيل دعوات التحديث</string>
     <string name="disable_update_prompts_description">يوقف دعوات التحديث.</string>
+    <string name="theme">المظهر</string>
+    <string name="theme_description">يضيف وضعًا داكنًا أسود تمامًا.</string>
 </resources>

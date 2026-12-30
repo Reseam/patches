@@ -16,7 +16,6 @@ import android.graphics.Typeface
 import android.graphics.drawable.BitmapDrawable
 import android.graphics.drawable.Drawable
 import android.net.Uri
-import app.reseam.bundle.color
 import app.reseam.bundle.pickedFolderFiles
 import app.reseam.messenger.settings.HeaderSettings
 import app.reseam.runtime.Export
@@ -47,7 +46,7 @@ fun logo(wordmark: Drawable?): Drawable? {
 
 private fun color(): Int = when (HeaderSettings.headerColor.value) {
     "white" -> Color.WHITE
-    "custom" -> HeaderSettings.customHeaderColor.color
+    "custom" -> HeaderSettings.customHeaderColor.value
     else -> if (app.resources.configuration.uiMode and Configuration.UI_MODE_NIGHT_MASK == Configuration.UI_MODE_NIGHT_YES) Color.WHITE else Color.BLACK
 }
 

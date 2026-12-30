@@ -6,4 +6,8 @@
     <string name="disable_autoplay_description">阻止动态中的视频自动播放。</string>
     <string name="settings_entry">Reseam 设置入口</string>
     <string name="settings_entry_description">在 Threads 的设置中添加 Reseam 设置。</string>
+    <string name="download_videos">下载视频</string>
+    <string name="download_videos_description">在长按视频时出现的菜单中添加“保存视频”。</string>
+    <string name="open_links_externally">在浏览器中打开链接</string>
+    <string name="open_links_externally_description">在你的浏览器而不是 Threads 的浏览器中打开链接，不经过 Meta 的点击追踪。</string>
 </resources>

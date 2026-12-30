@@ -29,7 +29,9 @@
     <string name="keyring_update_message">Bu uygulama daha yeni bir sürümle geliyor. Hesaplarınızın oturumu açık kalır.</string>
     <string name="keyring_update_action">Güncelle</string>
     <string name="keyring_blocked_title">Reseam Keyring engellendi</string>
-    <string name="keyring_blocked_message">Telefonunuz, Google’da oturum açmanızı sağlayan uygulamayı engelliyor.\n\n1. Ayarları aç’a dokunun\n2. Reseam Keyring için Otomatik başlatma’yı veya arka plan etkinliğini açın\n3. Buraya geri dönün</string>
+    <string name="keyring_blocked_message">Telefonunuz, Google’da oturum açmanızı sağlayan Reseam Keyring uygulamasını engelliyor.\n\n1. Ayarları aç’a dokunun\n2. Otomatik başlatma’yı veya arka plan etkinliğini açın\n3. Pil kullanımını Kısıtlama yok olarak ayarlayın\n4. Buraya geri dönün</string>
+    <string name="keyring_blocked_allow_message">Telefonunuz, Google’da oturum açmanızı sağlayan Reseam Keyring uygulamasını engelliyor. Arka planda çalışmasına izin verin.</string>
+    <string name="keyring_blocked_allow">İzin ver</string>
     <string name="keyring_blocked_open_settings">Ayarları aç</string>
     <string name="sign_in_again_title">Google\'da yeniden oturum açın</string>
     <string name="sign_in_again_message">Google oturumu artık Reseam Keyring\'de. Böylece giriş bilgileriniz yamalanmış uygulamalarınızın dışında kalır. Android, yüklemenizi isteyebilir.\n\nYeniden oturum açana kadar yalnızca indirdikleriniz çalışır. Onları korumak için aynı hesabı kullanın.</string>

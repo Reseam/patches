@@ -29,7 +29,9 @@
     <string name="keyring_update_message">Questa app include una versione più recente. I tuoi account restano connessi.</string>
     <string name="keyring_update_action">Aggiorna</string>
     <string name="keyring_blocked_title">Reseam Keyring è bloccato</string>
-    <string name="keyring_blocked_message">Il telefono blocca l’app che ti fa accedere a Google.\n\n1. Tocca Apri le impostazioni\n2. Attiva Avvio automatico o l’attività in background per Reseam Keyring\n3. Torna qui</string>
+    <string name="keyring_blocked_message">Il telefono blocca Reseam Keyring, l’app che ti fa accedere a Google.\n\n1. Tocca Apri le impostazioni\n2. Attiva Avvio automatico o l’attività in background\n3. Imposta l’utilizzo della batteria su Nessuna restrizione\n4. Torna qui</string>
+    <string name="keyring_blocked_allow_message">Il telefono blocca Reseam Keyring, l’app che ti fa accedere a Google. Consenti che funzioni in background.</string>
+    <string name="keyring_blocked_allow">Consenti</string>
     <string name="keyring_blocked_open_settings">Apri le impostazioni</string>
     <string name="sign_in_again_title">Accedi di nuovo a Google</string>
     <string name="sign_in_again_message">L’accesso a Google è passato a Reseam Keyring, che tiene le tue credenziali fuori dalle app con patch. Android potrebbe chiederti di installarlo.\n\nFinché non accedi di nuovo, funzionano solo i tuoi download. Usa lo stesso account per conservarli.</string>

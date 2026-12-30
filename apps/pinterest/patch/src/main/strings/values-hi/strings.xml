@@ -5,7 +5,7 @@
     <string name="settings_entry">Reseam सेटिंग का विकल्प</string>
     <string name="settings_entry_description">Pinterest की सेटिंग में Reseam सेटिंग जोड़ता है।</string>
     <string name="download_board">बोर्ड डाउनलोड करें</string>
-    <string name="download_board_description">बोर्ड में अब तक लोड हुए पिन डाउनलोड करता है।</string>
+    <string name="download_board_description">बोर्ड या आपके इनबॉक्स के किसी अपडेट में लोड हो चुके पिन डाउनलोड करता है।</string>
     <string name="download_pins">पिन डाउनलोड करें</string>
     <string name="download_pins_description">पिन को मूल तस्वीर और वीडियो के रूप में डाउनलोड करता है।</string>
     <string name="hide_ads">विज्ञापन छिपाएँ</string>
@@ -22,4 +22,6 @@
     <string name="hide_screenshot_share_description">स्क्रीनशॉट के बाद खुलने वाला शेयर मेन्यू छिपाता है।</string>
     <string name="disable_update_prompts">अपडेट के सुझाव बंद करें</string>
     <string name="disable_update_prompts_description">अपडेट के सुझाव रोकता है।</string>
+    <string name="theme">थीम</string>
+    <string name="theme_description">पूरी तरह काला डार्क मोड जोड़ता है।</string>
 </resources>

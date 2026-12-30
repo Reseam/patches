@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">삽입 광고 차단</string>
-    <string name="block_embedded_ads_description">방송 안에 들어 있는 광고 없이 라이브 방송을 재생합니다. 서드파티 프록시나 Twitch 팝아웃 플레이어를 이용합니다.</string>
+    <string name="block_embedded_ads_description">방송 안에 들어 있는 광고 없이 라이브 방송을 재생합니다. 서드파티 프록시나 Twitch의 자체 녹화본과 다른 플레이어를 이용합니다.</string>
     <string name="block_video_ads">동영상 광고 차단</string>
     <string name="block_video_ads_description">Twitch가 직접 요청하는 광고를 차단하지만, 라이브 방송에 포함된 광고는 \'삽입 광고 차단\'이 필요합니다.</string>
     <string name="ignore_ad_events">광고 이벤트 무시</string>

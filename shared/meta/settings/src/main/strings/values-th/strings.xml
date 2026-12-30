@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="clear_all">ล้างทั้งหมด</string>
+    <string name="mark_all_as_read">ทำเครื่องหมายว่าอ่านทั้งหมดแล้ว</string>
+    <string name="clear_title">ล้างการแจ้งเตือนไหม</string>
+    <plurals name="clear_message">
+        <item quantity="other">ระบบจะนำการแจ้งเตือน <xliff:g id="count">%d</xliff:g> รายการออกทีละรายการ</item>
+    </plurals>
+    <string name="remove">นำออก</string>
+    <string name="cancel">ยกเลิก</string>
+    <string name="nothing_to_remove">ไม่มีการแจ้งเตือนให้นำออก</string>
+    <plurals name="removed">
+        <item quantity="other">นำการแจ้งเตือน <xliff:g id="count">%d</xliff:g> รายการออกแล้ว</item>
+    </plurals>
+    <plurals name="stopped">
+        <item quantity="other">หยุดแล้ว นำการแจ้งเตือน <xliff:g id="count">%d</xliff:g> รายการออกแล้ว</item>
+    </plurals>
+</resources>

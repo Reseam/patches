@@ -1,5 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="bundle_donate">Bağış yap</string>
     <string name="bundle_request_patch">Yama iste</string>
+    <string name="download_started">İndiriliyor</string>
+    <string name="download_unavailable">İndirilecek bir şey yok</string>
+    <plurals name="download_finished">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> dosya indirildi</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> dosya indirildi</item>
+    </plurals>
+    <plurals name="download_incomplete">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> dosyadan <xliff:g id="saved">%2$d</xliff:g> tanesi indirildi</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> dosyadan <xliff:g id="saved">%2$d</xliff:g> tanesi indirildi</item>
+    </plurals>
+    <string name="download_failed">İndirilemedi</string>
+    <string name="download_folder_unavailable">İndirme klasörü kullanılamıyor. Reseam Ayarları\'ndan başka bir klasör seçin.</string>
 </resources>

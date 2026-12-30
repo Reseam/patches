@@ -38,7 +38,6 @@ fun preloadVideoId(videoId: String, isShortAndOpeningOrPlaying: Boolean) {
 @Export
 fun newVideoLoaded(videoId: String) {
     try {
-        nativeDislikeLabels.newVideoLoaded(videoId)
         if (!VideoSettings.rydEnabled.value) return
         val type = PlayerType.current
         val minimized = type.isNoneHiddenOrSlidingMinimized

@@ -19,7 +19,7 @@
     <string name="disable_message_swipes">ปิดการปัดข้อความ</string>
     <string name="disable_message_swipes_description">การปัดข้อความจะไม่เริ่มการตอบกลับหรือการแก้ไขอีก</string>
     <string name="draft_preview">ดูตัวอย่างฉบับร่าง</string>
-    <string name="draft_preview_description">กดปุ่มส่งค้างไว้เพื่อดูตัวอย่างข้อความก่อนส่ง</string>
+    <string name="draft_preview_description">กดปุ่มส่งค้างไว้ 2 วินาทีเพื่อดูตัวอย่างข้อความก่อนส่ง</string>
     <string name="allow_region_blocked_video">อนุญาตกล้องและการแชร์หน้าจอในภูมิภาคที่ถูกบล็อก</string>
     <string name="allow_region_blocked_video_description">เปิดกล้องและการแชร์หน้าจออีกครั้งในพื้นที่ที่ Discord บล็อกตามภูมิภาค เช่น บราซิล การใช้งานอาจละเมิดข้อกำหนดของ Discord หรือกฎหมายท้องถิ่น</string>
     <string name="favorite_any_media">เพิ่มสื่อใดก็ได้เป็นรายการโปรด</string>
@@ -126,6 +126,8 @@
     <string name="grant_phoenix_access_description">เปิด Phoenix ให้บัญชีที่การทดลองการเข้าถึงจะกันออกไปตามปกติ</string>
     <string name="log_phoenix_bridge">บันทึกบริดจ์ Phoenix</string>
     <string name="log_phoenix_bridge_description">เขียนการอัปเดตมุมมองและการเรียกโฮสต์ของ Phoenix ลง logcat สำหรับการพัฒนาแพตช์ Phoenix</string>
+    <string name="local_favorites">รายการโปรดในเครื่อง</string>
+    <string name="local_favorites_description">เพิ่มช่องโปรดได้สูงสุด 200 ช่องโดยไม่ต้องมี Nitro ช่องที่เพิ่มใหม่จะอยู่ในโทรศัพท์เครื่องนี้และไม่ถูกส่งไปยัง Discord</string>
     <string name="local_themes">ธีมในเครื่อง</string>
     <string name="local_themes_description">ปลดล็อกธีม Nitro บนโทรศัพท์เครื่องนี้</string>
     <string name="premium_app_icons">ไอคอนแอป Premium</string>

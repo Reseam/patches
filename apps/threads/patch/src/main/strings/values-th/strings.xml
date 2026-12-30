@@ -6,4 +6,8 @@
     <string name="disable_autoplay_description">หยุดไม่ให้วิดีโอในฟีดเล่นเอง</string>
     <string name="settings_entry">รายการการตั้งค่า Reseam</string>
     <string name="settings_entry_description">เพิ่มการตั้งค่า Reseam ในการตั้งค่าของ Threads</string>
+    <string name="download_videos">ดาวน์โหลดวิดีโอ</string>
+    <string name="download_videos_description">เพิ่ม \"บันทึกวิดีโอ\" ในเมนูที่เปิดขึ้นเมื่อกดค้างที่วิดีโอ</string>
+    <string name="open_links_externally">เปิดลิงก์ในเบราว์เซอร์</string>
+    <string name="open_links_externally_description">เปิดลิงก์ในเบราว์เซอร์ของคุณแทนเบราว์เซอร์ของ Threads โดยไม่มีการติดตามการคลิกของ Meta</string>
 </resources>

@@ -1,13 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="ai_labels">AI लेबल</string>
-    <string name="ai_labels_summary">पोस्ट को इंसान या AI का लिखा बताता है, और नतीजे Reseam के ज़रिए शेयर होते हैं।</string>
+    <string name="ai_labels_summary">पोस्ट और वीडियो को इंसान या AI का लिखा बताता है, और नतीजे Reseam के ज़रिए शेयर होते हैं।</string>
     <string name="ai_label_images">तस्वीरों पर लेबल लगाएँ</string>
     <string name="ai_label_images_summary">पोस्ट में मौजूद तस्वीरें भी जाँचता है।</string>
+    <string name="ai_check_videos">वीडियो अपने-आप जाँचें</string>
+    <string name="ai_check_videos_summary">आपके खोले हर वीडियो पर डिटेक्टर के क्रेडिट खर्च करता है। बंद होने पर, जाँचने के लिए टैप करें।</string>
+    <string name="ai_transcript_word_limit">ट्रांसक्रिप्ट की शब्द सीमा</string>
+    <string name="ai_transcript_word_limit_summary">वीडियो की शुरुआत से सिर्फ़ इतने शब्द जाँचता है, जो कम सटीक है। पूरी ट्रांसक्रिप्ट जाँचने के लिए खाली छोड़ें।</string>
     <string name="ai_detector">डिटेक्टर</string>
-    <string name="ai_detector_summary">नई पोस्ट जाँचता है, और उनका टेक्स्ट, लेखक और तस्वीरों के लिंक देखता है।</string>
+    <string name="ai_detector_summary">नई पोस्ट और वीडियो जाँचता है, और उनका टेक्स्ट, लेखक और तस्वीरों के लिंक देखता है।</string>
     <string name="ai_detector_account">डिटेक्टर खाता</string>
-    <string name="ai_detector_account_summary">नई पोस्ट जाँचने के लिए साइन इन करें।</string>
+    <string name="ai_detector_account_summary">नई पोस्ट और वीडियो जाँचने के लिए साइन इन करें।</string>
     <string name="ai_label_human">इंसान</string>
     <string name="ai_label_ai">AI</string>
     <string name="ai_label_mixed">मिला-जुला</string>
@@ -18,6 +22,12 @@
     <string name="ai_label_allow_images">तस्वीरों की अनुमति दें</string>
     <string name="ai_label_not_ai">AI नहीं</string>
     <string name="ai_label_unsure">पक्का नहीं</string>
+    <plurals name="ai_label_check_transcript">
+        <item quantity="one">ट्रांसक्रिप्ट जाँचें (<xliff:g id="count">%1$d</xliff:g> क्रेडिट)</item>
+        <item quantity="other">ट्रांसक्रिप्ट जाँचें (<xliff:g id="count">%1$d</xliff:g> क्रेडिट)</item>
+    </plurals>
+    <string name="ai_label_out_of_credits"><xliff:g id="detector">%1$s</xliff:g> के क्रेडिट काफ़ी नहीं हैं</string>
+    <string name="ai_label_transcript_verdict">ट्रांसक्रिप्ट: <xliff:g id="verdict">%1$s</xliff:g></string>
     <string name="ai_label_short_text">छोटा टेक्स्ट</string>
     <string name="ai_label_percent_ai"><xliff:g id="percent">%1$s</xliff:g> AI</string>
     <plurals name="ai_label_words">
@@ -27,6 +37,10 @@
     <string name="ai_label_share_human">इस टेक्स्ट का इतना हिस्सा इंसान ने लिखा है</string>
     <string name="ai_label_share_ai">इस टेक्स्ट का इतना हिस्सा AI ने लिखा है</string>
     <string name="ai_label_confidence_limited">छोटे टेक्स्ट पर कम भरोसेमंद</string>
+    <plurals name="ai_label_excerpt">
+        <item quantity="one">सिर्फ़ पहला <xliff:g id="count">%1$d</xliff:g> शब्द जाँचा गया, जो कम सटीक है</item>
+        <item quantity="other">सिर्फ़ पहले <xliff:g id="count">%1$d</xliff:g> शब्द जाँचे गए, जो कम सटीक है</item>
+    </plurals>
     <string name="ai_label_learn_more">और जानें</string>
     <string name="ai_label_confidence">भरोसा: <xliff:g id="level">%1$s</xliff:g></string>
     <string name="ai_label_share_result">नतीजा शेयर करें</string>

@@ -16,6 +16,8 @@ object NotificationSettings : SettingsGroup(MessengerStrings) {
     val quietEveryNight by toggle(default = false, icon = Vector.lucide("moon"))
     val quietFrom by text(default = "22:00")
     val quietUntil by text(default = "07:00")
+    val markAllAsRead by toggle(default = false, icon = Vector.lucide("mail-open"))
+    val clearAllNotifications by toggle(default = false, icon = Vector.lucide("trash"))
     val keepChatPopups by toggle(default = true, icon = Vector.lucide("message-square-more"))
     val quietCalls by toggle(default = false, icon = Vector.lucide("phone-off"))
     val openChatSound by toggle(default = false, icon = Vector.lucide("volume-2"))

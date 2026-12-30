@@ -57,8 +57,9 @@ private val browsePageShown = method("browsePageShown") {
 
 // Opening search fills the field with the query it was opened for, empty for a new search.
 private val searchFieldText = method("searchView") {
-    strings("search_with_your_voice")
+    params("android.view.LayoutInflater", "android.view.ViewGroup", "android.os.Bundle")
     returns(Type.View)
+    calls { owner("android.widget.EditText"); name("setPrivateImeOptions") }
 }.point("searchFieldText") {
     invokeVirtual { owner("android.widget.EditText"); name("setText"); params(Type.CharSequence) }
 }

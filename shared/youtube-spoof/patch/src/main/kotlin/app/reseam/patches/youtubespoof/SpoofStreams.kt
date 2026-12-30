@@ -18,6 +18,7 @@ import app.reseam.patch.methods
 import app.reseam.patch.method
 import app.reseam.patch.point
 import app.reseam.patches.youtubecommon.parseProtobuf
+import app.reseam.patches.youtubecommon.MESSAGE_LITE
 import app.reseam.patches.youtubecommon.protobufBytes
 import app.reseam.patches.youtubecommon.videoIdGetter
 import app.reseam.youtube.spoof.bindings.AndroidPoToken
@@ -51,6 +52,7 @@ fun PatchRuntime.spoofStreams(activityOnCreate: MethodTarget) {
 
     hookSabrPlayback()
     hookNativePoToken()
+    skipSignedInHeartbeats()
 
     activityOnCreate.before { SpoofVideoStreams.setClientOrderToUse() }
 
@@ -85,7 +87,7 @@ fun PatchRuntime.spoofStreams(activityOnCreate: MethodTarget) {
         SpoofVideoStreams.onStreamingDataInstalled(videoId, streams)
     }
 
-    SpoofVideoStreams.nativeStreamingDataBytes.implement { returnValue(protobufBytes(param(0).cast("com.google.protobuf.MessageLite"))) }
+    SpoofVideoStreams.nativeStreamingDataBytes.implement { returnValue(protobufBytes(param(0).cast(MESSAGE_LITE))) }
 
     val mediaUriStore = buildMediaDataSource.point("media request URI store") {
         opcode(Opcode.IPUT_OBJECT)
@@ -221,7 +223,7 @@ private val videoDetailsRead = responseVideoId.point("video details read") {
     field { owner(playerResponseClass.descriptor) }
 }
 
-private val videoDetailsField = videoDetailsRead.field("video details field")
+internal val videoDetailsField = videoDetailsRead.field("video details field")
 private val videoIdField = videoDetailsRead.next {
     opcode(Opcode.IGET_OBJECT)
     field { owner(videoDetailsField.type); type(Type.String) }

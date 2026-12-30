@@ -30,5 +30,6 @@ val mediaRefs = patch {
             returnValue(param(0).cast(VIDEO_VERSION_INTF).callInterface(VIDEO_VERSION_INTF, "getUrl", "()Ljava/lang/String;"))
         }
         Media.children.implement { returnValue(mediaField(param(0), "carousel_media").cast(Type.List)) }
+        Media.mediaId.implement { returnValue(mediaField(param(0), "id").cast(Type.String)) }
     }
 }

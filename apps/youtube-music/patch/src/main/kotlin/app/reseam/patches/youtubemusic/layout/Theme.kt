@@ -25,8 +25,10 @@ val theme = patch(YouTubeMusicPatchStrings.theme) {
     execute {
         val color = options[backgroundColor]
         val argb = java.lang.Long.parseLong(color.removePrefix("#"), 16).toInt()
-        // yt_black_pure and ytm_color_black, the backgrounds of the app's themes, resolve to it.
-        resources.addColor("yt_ref_color_constants_baseline_black_black_pure", color)
+        // The backgrounds of the app's themes resolve to the constant yt_black_pure refers to.
+        val pureBlack = resources.getRaw("color", "yt_black_pure")?.let { resources.reference(it.toUInt()) }
+            ?: error("color/yt_black_pure does not refer to a color")
+        resources.addColor(pureBlack.removePrefix("@color/"), color)
         MusicTheme.background.implement { returnValue(int(argb)) }
         registerLithoColorHook(MusicTheme.paintColor)
     }

@@ -24,6 +24,7 @@ import app.reseam.patches.youtube.YouTubePatchStrings
 import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.patches.youtube.core.YouTubeSettingsPages
 import app.reseam.patches.youtube.core.youTubeSettings
+import app.reseam.patches.youtube.internal.bottomControls
 import app.reseam.patches.youtube.internal.overrideBooleanFeature
 import app.reseam.youtube.playerui.bindings.HidePlayerOverlayButtons
 import app.reseam.youtube.settings.PlayerOverlaySettings
@@ -133,6 +134,17 @@ val hidePlayerOverlayButtons = patch(YouTubePatchStrings.hidePlayerOverlayButton
                 }
             }
             .redirectTo(HidePlayerOverlayButtons.inflatePlayerControlButtons)
+        resources.bottomControls().after {
+            HidePlayerOverlayButtons.hidePlayerControlButtonsBackground(capture("bottomControls"))
+        }
+        // YouTube sets this circle again whenever the player changes size. Older releases have none.
+        resources.id("drawable", "player_button_circle_background")?.toLong()?.let { circle ->
+            methods("player button circle") {
+                params(Type.Boolean)
+                returns("android.graphics.drawable.Drawable")
+                literals(circle)
+            }.all.forEach { it.after { HidePlayerOverlayButtons.hideButtonCircle(result) } }
+        }
 
         val collapse = resources.id("id", "player_collapse_button")?.toLong()
             ?: error("id/player_collapse_button is missing")
@@ -165,14 +177,13 @@ val hidePlayerOverlayButtons = patch(YouTubePatchStrings.hidePlayerOverlayButton
             literals(fullscreen)
         }
         // YouTube has the same resource lookup in two interchangeable overlay renderers; both
-        // sites must be guarded so the button is absent regardless of which renderer is active.
+        // sites must be covered, whichever renderer is active.
         fullscreenButtons.points("fullscreen lookup") {
             invokeVirtual { name("findViewById"); params(Type.Int); returns(Type.View) }
             argument(1) { literal(fullscreen) }
         }.forEach {
             next { resultOf(Type.View) }.captureAs("fullscreen", Type.View).after {
-                capture("fullscreen").assign(HidePlayerOverlayButtons.hideFullscreenButton(capture("fullscreen")))
-                whenNull(capture("fullscreen")) { returnVoid() }
+                capture("fullscreen").assign(HidePlayerOverlayButtons.fullscreenButton(capture("fullscreen")))
             }
         }
     }

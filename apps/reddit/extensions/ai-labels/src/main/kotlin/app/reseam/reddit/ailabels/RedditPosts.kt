@@ -9,6 +9,7 @@ import android.net.Uri
 import app.reseam.ailabels.Post
 import app.reseam.ailabels.PostImage
 import app.reseam.ailabels.PostKind
+import app.reseam.ailabels.firstWords
 import app.reseam.runtime.Export
 
 private const val DOMAIN = "reddit"
@@ -18,7 +19,6 @@ private const val MAX_WORDS = 500
 
 private val PHOTO_HOSTS = setOf("i.redd.it", "preview.redd.it")
 private val PHOTO_FORMATS = setOf("jpg", "jpeg", "png", "webp")
-private val WORD = Regex("\\S+")
 
 // What Reddit's Link, a whole post, holds. The patch fills these in.
 
@@ -73,7 +73,7 @@ internal fun postOf(link: Any): Post {
     return Post(
         domain = DOMAIN,
         id = linkId(link),
-        text = firstWords(linkBody(link).orEmpty()),
+        text = linkBody(link).orEmpty().firstWords(MAX_WORDS),
         url = url,
         authorId = linkAuthorId(link),
         authorName = linkAuthorName(link),
@@ -89,7 +89,7 @@ internal fun postOfComment(comment: Any): Post {
     return Post(
         domain = DOMAIN,
         id = id,
-        text = firstWords(commentBody(comment).orEmpty()),
+        text = commentBody(comment).orEmpty().firstWords(MAX_WORDS),
         url = "https://www.reddit.com/comments/$postId/_/${id.removePrefix("t1_")}/",
         authorId = commentAuthorId(comment),
         authorName = commentAuthorName(comment),
@@ -111,8 +111,5 @@ private fun photoUrls(link: Any): List<String> =
     (listOfNotNull(linkUrl(link)) + galleryItems(link).orEmpty().mapNotNull { it?.let(::galleryItemUrl) })
         .mapNotNull(::standardPhotoUrl)
         .distinct()
-
-private fun firstWords(text: String): String =
-    WORD.findAll(text).elementAtOrNull(MAX_WORDS - 1)?.let { text.substring(0, it.range.last + 1) } ?: text
 
 private fun millis(seconds: Long): Long? = seconds.takeIf { it > 0 }?.let { it * 1000 }

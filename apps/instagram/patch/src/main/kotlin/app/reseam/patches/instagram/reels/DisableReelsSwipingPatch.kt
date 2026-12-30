@@ -6,6 +6,7 @@ package app.reseam.patches.instagram.reels
 import app.reseam.instagram.reels.bindings.ReelsSwiping
 import app.reseam.instagram.settings.PlaybackSettings
 import app.reseam.patch.CodeScope
+import app.reseam.patch.before
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
@@ -14,7 +15,11 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
 import app.reseam.patches.instagram.core.InstagramSettingsPages
+import app.reseam.patches.instagram.core.REELS_SOURCE
 import app.reseam.patches.instagram.core.instagramSettings
+import app.reseam.patches.instagram.core.labelledBoolean
+import app.reseam.patches.instagram.core.reelsConfig
+import app.reseam.patches.instagram.core.resourceId
 import app.reseam.patches.instagram.core.signatureCheck
 
 val disableReelsSwiping = patch(InstagramPatchStrings.disableReelsSwiping) {
@@ -24,7 +29,7 @@ val disableReelsSwiping = patch(InstagramPatchStrings.disableReelsSwiping) {
     settings(instagramSettings, section(InstagramSettingsPages.Playback, PlaybackSettings.disableReelsSwiping, PlaybackSettings.swipeInReelsTab))
 
     execute {
-        val reelsPager = resources.id("id", "clips_viewer_view_pager")?.toInt() ?: error("id/clips_viewer_view_pager missing")
+        val reelsPager = resourceId("id", "clips_viewer_view_pager").toInt()
         gate(PlaybackSettings.disableReelsSwiping) {
             clipsViewerViewCreated.before {
                 ReelsSwiping.viewerCreated(param(0), thisObject.callVirtual(clipsViewer.descriptor, "getModuleName", "()Ljava/lang/String;"))
@@ -36,6 +41,9 @@ val disableReelsSwiping = patch(InstagramPatchStrings.disableReelsSwiping) {
             viewPager.method("setUserInputEnabled").before {
                 onLockedPager(reelsPager) { param(0).assign(bool(false)) }
             }
+            reelsConfig.method("<init>").after {
+                whenTrue(ReelsSwiping.refreshLocked(thisObject.fieldOfType(REELS_SOURCE))) { thisObject.set(refreshEnabled, bool(false)) }
+            }
         }
     }
 }
@@ -43,6 +51,8 @@ val disableReelsSwiping = patch(InstagramPatchStrings.disableReelsSwiping) {
 private const val VIEW_PAGER = "androidx.viewpager2.widget.ViewPager2"
 
 private val viewPager = klass(VIEW_PAGER)
+
+private val refreshEnabled = labelledBoolean(reelsConfig.method("toString"), ", pullToRefreshEnabled=")
 
 private val clipsViewer = klass("clipsViewer") { strings("ClipsViewerFragment.onViewCreated:viewPagerSetup") }
 

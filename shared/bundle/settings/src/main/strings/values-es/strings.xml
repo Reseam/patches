@@ -1,5 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="bundle_donate">Donar</string>
     <string name="bundle_request_patch">Pedir un parche</string>
+    <string name="download_started">Descargando</string>
+    <string name="download_unavailable">No hay nada que descargar</string>
+    <plurals name="download_finished">
+        <item quantity="one"><xliff:g id="count">%1$d</xliff:g> archivo descargado</item>
+        <item quantity="many"><xliff:g id="count">%1$d</xliff:g> de archivos descargados</item>
+        <item quantity="other"><xliff:g id="count">%1$d</xliff:g> archivos descargados</item>
+    </plurals>
+    <plurals name="download_incomplete">
+        <item quantity="one"><xliff:g id="saved">%2$d</xliff:g> de <xliff:g id="count">%1$d</xliff:g> archivo descargado</item>
+        <item quantity="many"><xliff:g id="saved">%2$d</xliff:g> de <xliff:g id="count">%1$d</xliff:g> de archivos descargados</item>
+        <item quantity="other"><xliff:g id="saved">%2$d</xliff:g> de <xliff:g id="count">%1$d</xliff:g> archivos descargados</item>
+    </plurals>
+    <string name="download_failed">No se pudo descargar</string>
+    <string name="download_folder_unavailable">No se puede usar la carpeta de descargas. Elige otra en Ajustes de Reseam.</string>
 </resources>

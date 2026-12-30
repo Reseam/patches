@@ -6,4 +6,8 @@
     <string name="disable_autoplay_description">Empêche les vidéos du fil de se lancer toutes seules.</string>
     <string name="settings_entry">Entrée Paramètres Reseam</string>
     <string name="settings_entry_description">Ajoute Paramètres Reseam aux paramètres de Threads.</string>
+    <string name="download_videos">Télécharger les vidéos</string>
+    <string name="download_videos_description">Ajoute Enregistrer la vidéo au menu qui s’ouvre quand on maintient le doigt sur une vidéo.</string>
+    <string name="open_links_externally">Ouvrir les liens dans le navigateur</string>
+    <string name="open_links_externally_description">Ouvre les liens dans votre navigateur au lieu de celui de Threads, sans le suivi des clics de Meta.</string>
 </resources>

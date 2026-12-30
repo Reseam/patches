@@ -82,6 +82,8 @@
     <string name="hide_story_tray">Sembunyikan baris cerita</string>
     <string name="hide_create_story">Sembunyikan Buat cerita</string>
     <string name="hide_create_story_summary">Cerita dan catatan Anda sendiri ikut tersembunyi.</string>
+    <string name="hide_online_status">Sembunyikan siapa yang online</string>
+    <string name="hide_online_status_summary">Status Anda sendiri tidak berubah.</string>
     <string name="hide_inbox_tabs">Sembunyikan tab kotak masuk</string>
     <string name="hide_recent_reels">Sembunyikan reels terbaru di pencarian</string>
     <string name="hide_instants">Sembunyikan Instants</string>
@@ -242,6 +244,10 @@
     <string name="quiet_from">Senyap mulai</string>
     <string name="quiet_from_summary">Waktu seperti 22:00.</string>
     <string name="quiet_until">Senyap sampai</string>
+    <string name="mark_all_as_read">Tampilkan Tandai semua telah dibaca</string>
+    <string name="mark_all_as_read_summary">Di tab Notifikasi.</string>
+    <string name="clear_all_notifications">Tampilkan Hapus semua</string>
+    <string name="clear_all_notifications_summary">Di tab Notifikasi. Mengirim satu permintaan per notifikasi. Messenger dapat memblokir akun Anda.</string>
     <string name="quiet_calls">Panggilan masuk senyap</string>
     <string name="quiet_calls_summary">Panggilan tetap muncul di panel notifikasi dan di chat.</string>
     <string name="sounds_folder">Folder suara</string>
@@ -274,14 +280,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">Kustom</string>
     <string name="custom_accent_color">Warna aksen kustom</string>
-    <string name="custom_accent_color_summary">Warna heksadesimal seperti #0866FF, digunakan saat Warna aksen diatur ke Kustom.</string>
+    <string name="custom_accent_color_summary">Digunakan saat Warna aksen diatur ke Kustom.</string>
     <string name="dark_background">Latar mode gelap</string>
     <string name="dark_background_messenger">Abu-abu Messenger</string>
     <string name="dark_background_black">Hitam pekat</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">Kustom</string>
     <string name="custom_dark_background">Latar gelap kustom</string>
-    <string name="custom_dark_background_summary">Warna heksadesimal seperti #101418, digunakan saat Latar mode gelap diatur ke Kustom.</string>
+    <string name="custom_dark_background_summary">Digunakan saat Latar mode gelap diatur ke Kustom.</string>
     <string name="header_words">Kata header</string>
     <string name="header_words_summary">Ditampilkan sebagai ganti logo Messenger. Biarkan kosong untuk logo.</string>
     <string name="header_folder">Folder file header</string>
@@ -291,7 +297,7 @@
     <string name="header_color_white">Putih</string>
     <string name="header_color_custom">Kustom</string>
     <string name="custom_header_color">Warna header kustom</string>
-    <string name="custom_header_color_summary">Warna heksadesimal seperti #0866FF, digunakan saat Warna header diatur ke Kustom.</string>
+    <string name="custom_header_color_summary">Digunakan saat Warna header diatur ke Kustom.</string>
     <string name="center_header">Tengahkan header</string>
     <string name="square_avatars">Foto profil persegi</string>
     <string name="round_avatar_corners">Bulatkan sudut</string>

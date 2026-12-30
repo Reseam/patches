@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cast_without_ads">البث بدون إعلانات</string>
+    <string name="cast_without_ads_description">يبث إلى التلفزيون أو مكبر الصوت بدون إعلانات، وحتى بدون GmsCore.</string>
+</resources>

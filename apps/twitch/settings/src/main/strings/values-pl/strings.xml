@@ -4,9 +4,9 @@
     <string name="block_embedded_ads">Blokuj osadzone reklamy</string>
     <string name="block_embedded_ads_summary">Dropy mogą się nie liczyć, gdy odtwarzany jest stream bez reklam.</string>
     <string name="embedded_ads_method">Stream bez reklam</string>
-    <string name="embedded_ads_method_summary">Proxy dostarcza cały stream, a zamiana odtwarza stream z odłączanego odtwarzacza Twitcha podczas przerw reklamowych.</string>
-    <string name="embedded_ads_method_proxy">Proxy</string>
+    <string name="embedded_ads_method_summary">Proxy dostarcza cały stream, a zamiana podczas przerw reklamowych odtwarza nagranie streamu z Twitcha lub stream z innego odtwarzacza Twitcha.</string>
     <string name="embedded_ads_method_swap">Zamiana</string>
+    <string name="embedded_ads_method_proxy">Proxy</string>
     <string name="embedded_ads_proxy">Proxy bez reklam</string>
     <string name="embedded_ads_proxy_summary">Proxy widzi twój adres IP i kanały, które oglądasz.</string>
     <string name="embedded_ads_proxy_custom">Własne</string>

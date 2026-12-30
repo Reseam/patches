@@ -7,7 +7,6 @@ package app.reseam.youtube.shorts
 import app.reseam.youtube.core.Endpoints
 import app.reseam.youtube.core.Proto
 import app.reseam.youtube.litho.FilterGroup.ByteArrayFilterGroup
-import app.reseam.youtube.litho.FilterGroupList.ByteArrayFilterGroupList
 import app.reseam.youtube.litho.FilterRule
 import app.reseam.youtube.litho.LithoComponent
 import app.reseam.youtube.navigation.NavigationBar
@@ -24,10 +23,6 @@ private val LithoComponent.isPlayerOverlay: Boolean
 private val LithoComponent.isCarouselPill: Boolean
     get() = endsAt("button.e")
 
-// A tree's parts share its identifier; only the root's element holds the whole tree.
-private val LithoComponent.isTreeRoot: Boolean
-    get() = path.indexOf(".e", identifier.length) < 0
-
 private val SHORTS_CARDS = listOf("compact_video", "video_lockup_with_attachment", "video_card")
 
 private val cardDecisions = WeakHashMap<ByteArray, Boolean>()
@@ -41,88 +36,6 @@ internal class ShortsFilterGroups {
     private val firstFrameThumbnail = ByteArrayFilterGroup(null, "/frame0.jpg")
     private val shortsShelfHeader = ByteArrayFilterGroup(null, "ic_youtube_shorts")
     private val useSoundBuffer = ByteArrayFilterGroup(null, "yt_outline_camera_")
-    // Ask buttons name the chat panel they open.
-    private val askPanel = ByteArrayFilterGroup(null, "youchat", "you-chat")
-    private val reelCarouselBuffer =
-        ByteArrayFilterGroupList().apply {
-            addAll(
-                ByteArrayFilterGroup(
-                    ShortsSettings.hideShortsAiButton,
-                    "yt_outline_info_circle",
-                    "yt_outline_experimental_info_circle",
-                ),
-                ByteArrayFilterGroup(
-                    ShortsSettings.hideShortsSoundMetadataLabel,
-                    "yt_outline_audio",
-                    "yt_outline_experimental_audio",
-                ),
-            )
-        }
-    private val suggestedActionsBuffer =
-        ByteArrayFilterGroupList().apply {
-            addAll(
-                ByteArrayFilterGroup(
-                    ShortsSettings.hideShortsPreviewComment,
-                    "shorts-comments-panel",
-                ),
-                ByteArrayFilterGroup(
-                    ShortsSettings.hideShortsShopButton,
-                    "yt_outline_bag_",
-                    "yt_outline_experimental_bag_",
-                ),
-                ByteArrayFilterGroup(ShortsSettings.hideShortsTaggedProducts, "PAproduct_listZ"),
-                ByteArrayFilterGroup(
-                    ShortsSettings.hideShortsLocationLabel,
-                    "yt_outline_location_point_",
-                    "yt_outline_experimental_location_point_",
-                ),
-                ByteArrayFilterGroup(
-                    ShortsSettings.hideShortsSaveSoundButton,
-                    "yt_outline_bookmark_",
-                    "yt_outline_experimental_bookmark_",
-                    "yt_outline_list_add_",
-                    "yt_outline_experimental_list_add_",
-                ),
-                ByteArrayFilterGroup(
-                    ShortsSettings.hideShortsSearchSuggestions,
-                    "yt_outline_search_",
-                    "yt_outline_experimental_search_",
-                ),
-                ByteArrayFilterGroup(
-                    ShortsSettings.hideShortsSuperThanksButton,
-                    "yt_outline_dollar_sign_heart_",
-                    "yt_outline_experimental_dollar_sign_heart_",
-                ),
-                ByteArrayFilterGroup(
-                    ShortsSettings.hideShortsUseTemplateButton,
-                    "yt_outline_template_add_",
-                    "yt_outline_experimental_template_add_",
-                ),
-                ByteArrayFilterGroup(
-                    ShortsSettings.hideShortsUpcomingButton,
-                    "yt_outline_bell_",
-                    "yt_outline_experimental_bell_",
-                ),
-                ByteArrayFilterGroup(
-                    ShortsSettings.hideShortsEffectButton,
-                    "/arcade/effects/icons/",
-                ),
-                ByteArrayFilterGroup(
-                    ShortsSettings.hideShortsGreenScreenButton,
-                    "greenscreen_temp",
-                ),
-                ByteArrayFilterGroup(
-                    ShortsSettings.hideShortsNewPostsButton,
-                    "yt_outline_box_pencil",
-                    "yt_outline_experimental_box_pencil",
-                ),
-                ByteArrayFilterGroup(
-                    ShortsSettings.hideShortsHashtagButton,
-                    "yt_outline_hashtag_",
-                    "yt_outline_experimental_hashtag_",
-                ),
-            )
-        }
 
     // Search results send a Shorts grid's title as a separate header without the Shorts icon; no other
     // result there has a separate header.
@@ -195,11 +108,7 @@ internal class ShortsFilterGroups {
             ) {
                 it.isPlayerOverlay
             },
-            FilterRule(ShortsSettings.hideShortsLivePreview, "live_preview_page_vm.e"),
-            FilterRule(null, "suggested_action.e") {
-                suggestedActionsBuffer.all { group -> group.isEnabled } ||
-                    suggestedActionsBuffer.check(it.elementBuffer).isFiltered
-            },
+            FilterRule(null, "suggested_action.e") { hidesSuggestedAction(it.elementBuffer) },
             FilterRule(ShortsSettings.hideShortsPausedOverlayButtons, "shorts_paused_state"),
             FilterRule(ShortsSettings.hideShortsChannelBar, "reel_channel_bar.e"),
             FilterRule(ShortsSettings.hideShortsInfoPanel, "shorts_info_panel_overview"),
@@ -213,9 +122,7 @@ internal class ShortsFilterGroups {
             FilterRule(ShortsSettings.hideShortsSoundButton, "reel_pivot_button"),
             FilterRule(ShortsSettings.hideShortsStickers, "stickers_layer.e"),
             FilterRule(ShortsSettings.hideShortsTaggedProducts, "product_sticker.e"),
-            FilterRule(null, "reel_carousel.e") {
-                it.isCarouselPill && reelCarouselBuffer.check(it.elementBuffer).isFiltered
-            },
+            FilterRule(null, "reel_carousel.e") { it.isCarouselPill && hidesCarouselPill(it.elementBuffer) },
             FilterRule(ShortsSettings.hideShortsSoundMetadataLabel, "reel_sound_metadata"),
             FilterRule(ShortsSettings.hideShortsLikeFountain, "like_fountain.e"),
             FilterRule(
@@ -233,17 +140,15 @@ internal class ShortsFilterGroups {
             // The action bar's buttons share one component and keep their positions only while every button
             // shows; accessibility names each one.
             FilterRule(ShortsSettings.hideShortsCommentsButton, "reel_action_button.e") {
-                it.accessibility.contains("id.reel_comment_button")
+                it.accessibility.contains(COMMENTS_BUTTON_ID)
             },
             FilterRule(ShortsSettings.hideShortsShareButton, "reel_action_button.e") {
-                it.accessibility.contains("id.reel_share_button")
+                it.accessibility.contains(SHARE_BUTTON_ID)
             },
             FilterRule(ShortsSettings.hideShortsRemixButton, "reel_action_button.e") {
-                it.accessibility.contains("id.reel_remix_button")
+                it.accessibility.contains(REMIX_BUTTON_ID)
             },
-            FilterRule(ShortsSettings.hideShortsAskButton, "reel_action_button.e") {
-                askPanel.check(it.elementBuffer).isFiltered
-            },
+            FilterRule(ShortsSettings.hideShortsAskButton, "reel_action_button.e") { opensAskPanel(it.elementBuffer) },
             FilterRule(ShortsSettings.hideShortsSaveButton, "reel_save_button.e"),
         )
 }
@@ -261,8 +166,10 @@ internal fun shouldHideShortsFeedItems(): Boolean {
     }
     if (NavigationBar.isSearchBarActive) return hideSearch
     if (!hideHome && !hideSubscriptions) return false
-    val subscriptions =
-        NavigationBar.NavigationButton.selectedNavigationButton ==
-            NavigationBar.NavigationButton.SUBSCRIPTIONS
-    return if (subscriptions) hideSubscriptions else hideHome
+    return when (NavigationBar.NavigationButton.selectedNavigationButton) {
+        NavigationBar.NavigationButton.SUBSCRIPTIONS -> hideSubscriptions
+        // The watch history and playlists are the user's own lists.
+        NavigationBar.NavigationButton.LIBRARY -> false
+        else -> hideHome
+    }
 }

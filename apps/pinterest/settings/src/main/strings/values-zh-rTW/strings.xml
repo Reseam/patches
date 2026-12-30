@@ -9,8 +9,6 @@
     <string name="show_posted_date">顯示發布日期</string>
     <string name="posted_on">發布於 <xliff:g id="date">%1$s</xliff:g></string>
     <string name="hide_surveys">隱藏問卷提示</string>
-    <string name="download_started">下載中</string>
-    <string name="download_unavailable">沒有可下載的內容</string>
     <plurals name="download_board_started">
         <item quantity="other">正在下載 <xliff:g id="count">%1$d</xliff:g> 個 Pin</item>
     </plurals>
@@ -23,11 +21,14 @@
     <string name="save_media_all">全部儲存</string>
     <string name="download_folder">下載資料夾</string>
     <string name="download_folder_summary">儲存的 Pin 存放的位置。可保留預設的相簿，或選擇一個資料夾。</string>
+    <string name="amoled">AMOLED 純黑</string>
+    <string name="amoled_summary">深色模式背景變為純黑。</string>
     <string name="section_downloads">下載</string>
     <string name="section_feed">動態消息</string>
     <string name="section_closeup">特寫</string>
     <string name="section_images">圖片</string>
     <string name="section_sharing">分享</string>
     <string name="section_prompts">提示</string>
+    <string name="section_theme">主題</string>
     <string name="section_updates">更新</string>
 </resources>

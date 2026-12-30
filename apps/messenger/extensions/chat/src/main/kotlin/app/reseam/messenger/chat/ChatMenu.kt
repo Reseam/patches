@@ -21,9 +21,9 @@ private val HIDE_CHAT = HIDE_CHAT_ROW.hashCode()
 private val SCHEDULE_MESSAGE = SCHEDULE_MESSAGE_ROW.hashCode()
 private val TRACK_PERSON = TRACK_PERSON_ROW.hashCode()
 
-/** A menu row in Messenger's own model, from [icon] (its icon enum's constant name). */
+/** A menu row in Messenger's own model, from [icon] (its icon enum's constant name). Messenger refuses an empty [title]. */
 @Export
-external fun newRow(id: Int, icon: String, title: CharSequence, analyticsName: String): Any?
+external fun newRow(id: Int, icon: String, title: String, analyticsName: String): Any?
 
 /** The chat's ThreadSummary held by one of the menu composites. */
 @Export

@@ -74,6 +74,10 @@ internal constructor(
     val elementBuffer: ByteArray
         get() = element.value
 
+    /** A tree's parts share its identifier; only the root's element holds the whole tree. */
+    val isTreeRoot: Boolean
+        get() = '.' !in path.substringAfter(identifier)
+
     /** Whether the path ends at a named element, as `…|button.eml-fe|<hash>|` ends at `button.e`. */
     fun endsAt(element: String): Boolean =
         path.removeSuffix("|").substringBeforeLast('|').substringAfterLast('|').startsWith(element)

@@ -29,7 +29,9 @@
     <string name="keyring_update_message">اس ایپ کے ساتھ نیا ورژن آیا ہے۔ آپ کے اکاؤنٹس سائن ان رہیں گے۔</string>
     <string name="keyring_update_action">اپ ڈیٹ کریں</string>
     <string name="keyring_blocked_title">Reseam Keyring بلاک ہے</string>
-    <string name="keyring_blocked_message">آپ کا فون اس ایپ کو بلاک کر رہا ہے جو آپ کو Google میں سائن ان کرتی ہے۔\n\n1. ترتیبات کھولیں پر تھپتھپائیں\n2. Reseam Keyring کے لیے آٹو اسٹارٹ یا پس منظر کی سرگرمی آن کریں\n3. یہاں واپس آئیں</string>
+    <string name="keyring_blocked_message">آپ کا فون Reseam Keyring کو بلاک کر رہا ہے، وہ ایپ جو آپ کو Google میں سائن ان کرتی ہے۔\n\n1. ترتیبات کھولیں پر تھپتھپائیں\n2. آٹو اسٹارٹ یا پس منظر کی سرگرمی آن کریں\n3. بیٹری کے استعمال کو کوئی پابندی نہیں پر سیٹ کریں\n4. یہاں واپس آئیں</string>
+    <string name="keyring_blocked_allow_message">آپ کا فون Reseam Keyring کو بلاک کر رہا ہے، وہ ایپ جو آپ کو Google میں سائن ان کرتی ہے۔ اسے پس منظر میں چلنے دیں۔</string>
+    <string name="keyring_blocked_allow">اجازت دیں</string>
     <string name="keyring_blocked_open_settings">ترتیبات کھولیں</string>
     <string name="sign_in_again_title">Google میں دوبارہ سائن ان کریں</string>
     <string name="sign_in_again_message">Google سائن ان اب Reseam Keyring میں منتقل ہو گیا ہے، جو آپ کے لاگ ان کو آپ کی پیچ شدہ ایپس سے دور رکھتا ہے۔ Android آپ سے اسے انسٹال کرنے کو کہہ سکتا ہے۔\n\nدوبارہ سائن ان کرنے تک صرف آپ کے ڈاؤن لوڈز کام کریں گے۔ انہیں برقرار رکھنے کے لیے وہی اکاؤنٹ استعمال کریں۔</string>

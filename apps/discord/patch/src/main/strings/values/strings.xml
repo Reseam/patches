@@ -19,7 +19,7 @@
     <string name="disable_message_swipes">Disable message swipes</string>
     <string name="disable_message_swipes_description">Stops swipes on messages from starting replies or edits.</string>
     <string name="draft_preview">Draft preview</string>
-    <string name="draft_preview_description">Long-press the send button to preview your message before sending it.</string>
+    <string name="draft_preview_description">Hold the send button for 2 seconds to preview your message before sending it.</string>
     <string name="allow_region_blocked_video">Allow camera and screen share in blocked regions</string>
     <string name="allow_region_blocked_video_description">Turns camera and screen sharing back on where Discord blocks them by region, such as Brazil. Using it may break Discord\'s terms or local law.</string>
     <string name="favorite_any_media">Favorite any media</string>
@@ -126,6 +126,8 @@
     <string name="grant_phoenix_access_description">Opens Phoenix for an account the access experiment would otherwise keep out.</string>
     <string name="log_phoenix_bridge">Log Phoenix bridge</string>
     <string name="log_phoenix_bridge_description">Writes Phoenix\'s view updates and host calls to logcat, for building Phoenix patches.</string>
+    <string name="local_favorites">Local favorites</string>
+    <string name="local_favorites_description">Lets you add up to 200 favorite channels without Nitro. New ones stay on this phone and aren\'t sent to Discord.</string>
     <string name="local_themes">Local themes</string>
     <string name="local_themes_description">Unlocks the Nitro themes on this phone.</string>
     <string name="premium_app_icons">Premium app icons</string>

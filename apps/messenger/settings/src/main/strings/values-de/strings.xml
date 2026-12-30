@@ -82,6 +82,8 @@
     <string name="hide_story_tray">Story-Leiste ausblenden</string>
     <string name="hide_create_story">„Story erstellen“ ausblenden</string>
     <string name="hide_create_story_summary">Deine eigene Story und Notiz verschwinden mit.</string>
+    <string name="hide_online_status">Verbergen, wer online ist</string>
+    <string name="hide_online_status_summary">Dein eigener Status ändert sich nicht.</string>
     <string name="hide_inbox_tabs">Posteingangs-Tabs ausblenden</string>
     <string name="hide_recent_reels">Kürzliche Reels in der Suche ausblenden</string>
     <string name="hide_instants">Instants ausblenden</string>
@@ -244,6 +246,10 @@
     <string name="quiet_from">Still ab</string>
     <string name="quiet_from_summary">Eine Uhrzeit wie 22:00.</string>
     <string name="quiet_until">Still bis</string>
+    <string name="mark_all_as_read">„Alle als gelesen markieren“ anzeigen</string>
+    <string name="mark_all_as_read_summary">Im Tab „Benachrichtigungen“.</string>
+    <string name="clear_all_notifications">„Alle löschen“ anzeigen</string>
+    <string name="clear_all_notifications_summary">Im Tab „Benachrichtigungen“. Sendet eine Anfrage pro Benachrichtigung. Messenger kann dein Konto sperren.</string>
     <string name="quiet_calls">Leise eingehende Anrufe</string>
     <string name="quiet_calls_summary">Anrufe erscheinen weiterhin in der Benachrichtigungsleiste und im Chat.</string>
     <string name="sounds_folder">Ordner für Töne</string>
@@ -276,14 +282,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">Benutzerdefiniert</string>
     <string name="custom_accent_color">Eigene Akzentfarbe</string>
-    <string name="custom_accent_color_summary">Eine Hex-Farbe wie #0866FF. Wird verwendet, wenn die Akzentfarbe auf Benutzerdefiniert steht.</string>
+    <string name="custom_accent_color_summary">Wird verwendet, wenn die Akzentfarbe auf Benutzerdefiniert steht.</string>
     <string name="dark_background">Hintergrund im Dunkelmodus</string>
     <string name="dark_background_messenger">Messenger-Grau</string>
     <string name="dark_background_black">Reines Schwarz</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">Benutzerdefiniert</string>
     <string name="custom_dark_background">Eigener dunkler Hintergrund</string>
-    <string name="custom_dark_background_summary">Eine Hex-Farbe wie #101418. Wird verwendet, wenn der Hintergrund im Dunkelmodus auf Benutzerdefiniert steht.</string>
+    <string name="custom_dark_background_summary">Wird verwendet, wenn der Hintergrund im Dunkelmodus auf Benutzerdefiniert steht.</string>
     <string name="header_words">Kopfzeilentext</string>
     <string name="header_words_summary">Wird statt des Messenger-Logos angezeigt. Leer lassen für das Logo.</string>
     <string name="header_folder">Ordner für Kopfzeilendateien</string>
@@ -293,7 +299,7 @@
     <string name="header_color_white">Weiß</string>
     <string name="header_color_custom">Benutzerdefiniert</string>
     <string name="custom_header_color">Eigene Kopfzeilenfarbe</string>
-    <string name="custom_header_color_summary">Eine Hex-Farbe wie #0866FF. Wird verwendet, wenn die Kopfzeilenfarbe auf Benutzerdefiniert steht.</string>
+    <string name="custom_header_color_summary">Wird verwendet, wenn die Kopfzeilenfarbe auf Benutzerdefiniert steht.</string>
     <string name="center_header">Kopfzeile zentrieren</string>
     <string name="square_avatars">Eckige Profilbilder</string>
     <string name="round_avatar_corners">Ecken abrunden</string>

@@ -21,6 +21,7 @@ import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.captureArguments
 import app.reseam.patches.x.core.capturedArguments
 import app.reseam.patches.x.core.drawableId
+import app.reseam.patches.x.core.newIcon
 import app.reseam.patches.x.core.postHeader
 import app.reseam.patches.x.core.postOptionsState
 import app.reseam.patches.x.core.unitInstance
@@ -84,7 +85,7 @@ val downloadButton = patch(XPatchStrings.downloadButton) {
             whenNotNull(local(downloadModifier)) {
                 val types = drawIcon.parameterTypes
                 val args = capturedArguments(drawIcon)
-                    .with(drawIcon, xIcon.descriptor, newInstance(xIcon.descriptor, "(IZ)V", int(downloadIcon), bool(false)))
+                    .with(drawIcon, xIcon.descriptor, newIcon(int(downloadIcon)))
                     .with(drawIcon, Type.String, DownloadButton.downloadLabel())
                     .with(drawIcon, MODIFIER, local(downloadModifier))
                     .with(drawIcon, Type.Long, local(downloadTint))

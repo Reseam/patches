@@ -6,4 +6,8 @@
     <string name="disable_autoplay_description">Evita que los videos del feed se reproduzcan solos.</string>
     <string name="settings_entry">Acceso a los ajustes de Reseam</string>
     <string name="settings_entry_description">Añade Ajustes de Reseam a los ajustes de Threads.</string>
+    <string name="download_videos">Descargar videos</string>
+    <string name="download_videos_description">Añade Guardar video al menú que aparece al mantener pulsado un video.</string>
+    <string name="open_links_externally">Abrir enlaces en el navegador</string>
+    <string name="open_links_externally_description">Abre los enlaces en tu navegador en lugar del de Threads, sin el seguimiento de clics de Meta.</string>
 </resources>

@@ -6,6 +6,8 @@ package app.reseam.youtube.dislike
 import android.text.Spanned
 import app.reseam.bundle.Logger
 import app.reseam.youtube.core.debug
+import app.reseam.youtube.core.formatCount
+import app.reseam.youtube.core.formatPercentage
 import app.reseam.youtube.dislike.requests.RYDVoteData
 import app.reseam.youtube.dislike.requests.fetchVotes
 import app.reseam.youtube.player.Event

@@ -103,7 +103,7 @@
     <string name="save_files_to_downloads">Dateien in „Downloads“ speichern</string>
     <string name="save_files_to_downloads_description">Speichert Dateien, die du aus Beiträgen herunterlädst, im Ordner „Downloads“.</string>
     <string name="download_media">Medien herunterladen</string>
-    <string name="download_media_description">Fügt „Speichern“ zum Menü jeder Story und „Herunterladen“ zu Feed-Videos hinzu.</string>
+    <string name="download_media_description">Fügt „Speichern“ zum Menü jeder Story und „Herunterladen“ zu Videos, Reels und Fotos hinzu.</string>
     <string name="remember_playback_speed">Wiedergabegeschwindigkeit merken</string>
     <string name="remember_playback_speed_description">Behält die gewählte Geschwindigkeit für die nächsten Reels und Videos bei.</string>
     <string name="hide_get_messenger_card">„Messenger holen“-Karte ausblenden</string>
@@ -150,4 +150,8 @@
     <string name="custom_profile_counts_description">Zeigt auf deinem eigenen Profil Zahlen, die du eingibst, nur auf diesem Handy.</string>
     <string name="search_filter_tabs">Suchfilter-Tabs</string>
     <string name="search_filter_tabs_description">Fügt „Beiträge“ und „Videos“ zu den Filtern über den Suchergebnissen hinzu.</string>
+    <string name="mark_notifications_read">Alle Benachrichtigungen als gelesen markieren</string>
+    <string name="mark_notifications_read_description">Fügt dem Tab „Benachrichtigungen“ eine Schaltfläche hinzu, die alles als gelesen markiert.</string>
+    <string name="clear_notifications">Alle Benachrichtigungen löschen</string>
+    <string name="clear_notifications_description">Fügt dem Tab „Benachrichtigungen“ eine Schaltfläche hinzu, die bis zu 50 Benachrichtigungen auf einmal entfernt. Facebook kann Konten sperren, die das nutzen.</string>
 </resources>

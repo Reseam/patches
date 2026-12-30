@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cast_without_ads">Ohne Werbung streamen</string>
+    <string name="cast_without_ads_description">Streamt ohne Werbung auf deinen Fernseher oder Lautsprecher, auch ohne GmsCore.</string>
+</resources>

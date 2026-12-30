@@ -3,61 +3,106 @@
 
 package app.reseam.patches.youtubecommon
 
+import app.reseam.patch.MethodTarget
 import app.reseam.patch.PatchRuntime
 import app.reseam.patch.Type
-import app.reseam.patch.after
-import app.reseam.patch.alwaysReturn
-import app.reseam.patch.dex.Opcode
-import app.reseam.patch.method
+import app.reseam.patch.before
+import app.reseam.patch.dex.AccessFlags
+import app.reseam.patch.klass
 import app.reseam.patch.methods
 import app.reseam.patch.points
+import app.reseam.youtube.litho.bindings.RenderNextElements
 
-/**
- * Keeps every element on litho. RenderNext is a second renderer whose views the litho filters never
- * see. The server sends an element to it by marking the element proto or the element's config, or
- * by listing its template for conversion. With both marks read as unset and the list read as empty,
- * every builder and presenter takes its litho branch, which renders the same element bytes.
- */
-internal fun PatchRuntime.keepElementsOnLitho() {
-    renderNextEnablementCheck.alwaysReturn(false)
+private const val PROCESSOR = "Lcom/google/android/libraries/multiplatform/elements/runtime/NodeTreeProcessorImpl;"
+private const val RETAINED_STATE = "Lcom/google/android/libraries/multiplatform/elements/ElementsRetainedState;"
+private const val BYTES = "[B"
 
-    // Each caller of the proto check reads the config mark right before it, through the element.
-    val configReads = renderNextEnablementCallers.points { calls(renderNextEnablementCheck) }.all
-        .map { it.previous { opcode(Opcode.IGET_BOOLEAN) } }
-    val configFlag = configReads.map { it.field().ref }.distinct().single()
-    val element = configReads
-        .map { it.previous { opcode(Opcode.IGET_OBJECT); field { type(configFlag.definingClass) } }.field().owner }
-        .distinct()
-        .single()
+private val processor = klass(PROCESSOR)
 
-    // Every decision is made with the element in hand, so the methods that take it hold every read.
-    methods("elementConsumers") { hasParam(element) }
-        .points { field { owner(configFlag.definingClass); name(configFlag.name) } }.all
-        .also { check(it.isNotEmpty()) { "No reads of the RenderNext config flag" } }
-        .forEach { read ->
-            read.captureAs("renderNextConfig", Type.Boolean).after { capture("renderNextConfig").assign(bool(false)) }
+// The native code takes the element to draw through these, as bytes or as a pointer to a parsed message.
+private val elementNatives = listOf("jniSetElement", "jniSetElementAndDimensions", "jniGenerateAndPrepare")
+
+/** Hands the extension every element that RenderNext, the app's second renderer, is about to draw. No litho hook sees those. */
+internal fun PatchRuntime.installRenderNextHooks() {
+    if (bytecode.findClass(PROCESSOR) == null) return
+    val (ofBytes, ofPointers) = elementNatives
+        .flatMap { native -> processor.methods("RenderNext $native") { name(native) }.all }
+        .partition { it.parameterTypes[1] == BYTES }
+    val ofParsed = ofPointers
+        .flatMap { native -> processor.methods("RenderNext parsed elements") { calls(native) }.all }
+        .distinctBy { it.descriptor }
+
+    prepareElements(ofBytes)
+    prepareParsedElements(ofParsed)
+    repeatRequests(ofParsed)
+}
+
+// The app calls these natives on a background thread, which keeps the preparing off the main thread.
+private fun prepareElements(natives: List<MethodTarget>) = natives.forEach { native ->
+    methods("callers of ${native.name}") { calls(native) }.points { calls(native) }.forEach {
+        captureArgumentAs("element", 1).before { capture("element").assign(RenderNextElements.prepare(capture("element"))) }
+    }
+}
+
+private fun prepareParsedElements(ofParsed: List<MethodTarget>) {
+    val parsed = ofParsed.elementType
+    ofParsed.forEach { it.before { param(0).assign(RenderNextElements.prepareParsed(param(0)).cast(parsed)) } }
+    RenderNextElements.parse.implement {
+        val element = newInstance(parsed)
+        element.call(protobufBufferSetter, param(0))
+        returnValue(element)
+    }
+}
+
+/** Tells the extension each request to draw an element, and lets it make the same request again. */
+private fun repeatRequests(ofParsed: List<MethodTarget>) {
+    val requests = processor.methods("RenderNext requests") { returns(Type.Void); flags(AccessFlags.PUBLIC) }.all
+        .filter { it.drawsElement(ofParsed) }
+        .map(::DrawRequest)
+    requests.forEachIndexed { number, request ->
+        request.method.before {
+            RenderNextElements.requested(
+                thisObject, int(number), param(0),
+                request.width?.let(::param) ?: int(0), request.height?.let(::param) ?: int(0), request.state?.let(::param) ?: nullObject,
+            )
         }
-
-    renderNextTemplateListReaders
-        .points { literal(RENDER_NEXT_TEMPLATE_LIST_FLAG); then(within = 4) { resultOf(Type.String) } }.all
-        .also { check(it.isNotEmpty()) { "No reads of the RenderNext template list" } }
-        .forEach { read ->
-            read.captureAs("renderNextTemplates", Type.String).after { capture("renderNextTemplates").assign(string("")) }
+    }
+    RenderNextElements.request.implement {
+        requests.forEachIndexed { number, request ->
+            whenEqual(param(1), int(number)) {
+                val arguments = request.method.parameterTypes.mapIndexed { position, type ->
+                    when (position) {
+                        0 -> param(2).cast(type)
+                        request.width -> param(3)
+                        request.height -> param(4)
+                        else -> param(5).cast(type)
+                    }
+                }
+                param(0).cast(PROCESSOR).call(request.method, *arguments.toTypedArray())
+                returnVoid()
+            }
         }
+        returnVoid()
+    }
 }
 
-// Comma separated templates to rebuild with RenderNext, each "template" or "parentTemplate:template".
-private const val RENDER_NEXT_TEMPLATE_LIST_FLAG = 45661551L
-
-private val renderNextEnablementCheck = method("renderNextEnablementCheck") {
-    strings("Failed to read Element proto passed in to RenderNextEnablementCheck: ")
-    returns(Type.Boolean)
+/** A processor's [method] to draw its first parameter, and where it takes the rest; null for what it does not take. */
+private class DrawRequest(val method: MethodTarget) {
+    private val sizes = method.positionsOf(Type.Int)
+    val width = sizes.getOrNull(0)
+    val height = sizes.getOrNull(1)
+    val state = method.positionsOf(RETAINED_STATE).firstOrNull()
 }
 
-private val renderNextEnablementCallers = methods("renderNextEnablementCallers") {
-    calls(renderNextEnablementCheck)
+private val List<MethodTarget>.elementType
+    get() = map { it.parameterTypes.first() }.distinct().single()
+
+// A method that takes an element alone may do anything with it, unless it is known to hand it to the native code.
+private fun MethodTarget.drawsElement(ofParsed: List<MethodTarget>): Boolean {
+    if (parameterTypes.firstOrNull() !in setOf(BYTES, ofParsed.elementType)) return false
+    val others = parameterTypes.drop(1)
+    if (others.isEmpty()) return ofParsed.any { it.descriptor == descriptor }
+    return others.all { it == Type.Int || it == RETAINED_STATE }
 }
 
-private val renderNextTemplateListReaders = methods("renderNextTemplateListReaders") {
-    literals(RENDER_NEXT_TEMPLATE_LIST_FLAG)
-}
+private fun MethodTarget.positionsOf(type: String) = parameterTypes.indices.filter { parameterTypes[it] == type }

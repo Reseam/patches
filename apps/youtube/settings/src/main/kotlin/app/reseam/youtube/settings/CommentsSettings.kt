@@ -20,4 +20,6 @@ object CommentsSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val hideCommentsSection by toggle(default = false)
     val hideCommentsSectionInHomeFeed by toggle(default = false)
     val hideCommentsThanksButton by toggle(default = true)
+    val removeCommentsSearchLinks by toggle(default = false)
+    val translateComments by toggle(default = false)
 }

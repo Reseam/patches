@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_watches">Watches</string>
+    <string name="show_k1_tokens">Show K1 tokens</string>
+    <string name="k1_tokens">K1 tokens</string>
+    <string name="k1_tokens_copy">Tap a token to copy it.</string>
+    <string name="k1_tokens_empty">Connect your watch in Nothing X first.</string>
+    <string name="k1_tokens_failed">The stored tokens can\'t be read.</string>
+    <string name="k1_token_copied">K1 token copied</string>
+    <string name="close">Close</string>
+</resources>

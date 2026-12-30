@@ -28,6 +28,8 @@ object NavigationBar {
     @Volatile private var searchBarResults = WeakReference<View>(null)
     @Volatile private var toolbar = WeakReference<AppCompatToolbarPatchInterface>(null)
     @Volatile private var lastNavigationEnum: String? = null
+    // Every tab but You reads its enum right before it is built.
+    @Volatile private var tabEnumPending = false
     private val viewToButton = WeakHashMap<View?, NavigationButton>()
     private val selectionLatch = NavigationSelectionLatch(NavigationBar::class.java)
 
@@ -89,6 +91,7 @@ object NavigationBar {
     fun setLastAppNavigationEnum(navigationEnum: Any?) {
         if (navigationEnum !is Enum<*>) return
         lastNavigationEnum = navigationEnum.name
+        tabEnumPending = true
         Logger.debug { "Navigation tab created: $lastNavigationEnum" }
     }
 
@@ -96,6 +99,7 @@ object NavigationBar {
     @JvmStatic
     fun navigationTabLoaded(tabView: View?) {
         if (tabView == null) return
+        tabEnumPending = false
         val enumName = lastNavigationEnum
         val button = NavigationButton.fromAppName(enumName)
         if (button == null) {
@@ -113,9 +117,7 @@ object NavigationBar {
     @Export
     @JvmStatic
     fun navigationImageResourceTabLoaded(tabView: View?) {
-        if (!NavigationButton.CREATE.matches(lastNavigationEnum)) {
-            lastNavigationEnum = NavigationButton.LIBRARY.enumNames[0]
-        }
+        if (!tabEnumPending) lastNavigationEnum = NavigationButton.LIBRARY.enumNames[0]
         navigationTabLoaded(tabView)
     }
 
@@ -144,14 +146,19 @@ object NavigationBar {
     }
 
     @Export
-    enum class NavigationButton(vararg names: String) {
-        HOME("PIVOT_HOME", "TAB_HOME_CAIRO"),
-        SHORTS("TAB_SHORTS", "TAB_SHORTS_CAIRO"),
-        CREATE("CREATION_TAB_LARGE", "CREATION_TAB_LARGE_CAIRO"),
-        EXPLORE("TAB_EXPLORE"),
-        SUBSCRIPTIONS("PIVOT_SUBSCRIPTIONS", "TAB_SUBSCRIPTIONS_CAIRO"),
-        NOTIFICATIONS("TAB_ACTIVITY", "TAB_ACTIVITY_CAIRO"),
+    enum class NavigationButton(
+        /** The browse id of the page the button opens. */
+        val page: String?,
+        vararg names: String,
+    ) {
+        HOME("FEwhat_to_watch", "PIVOT_HOME", "TAB_HOME_CAIRO"),
+        SHORTS("FEshorts", "TAB_SHORTS", "TAB_SHORTS_CAIRO"),
+        CREATE("FEuploads", "CREATION_TAB_LARGE", "CREATION_TAB_LARGE_CAIRO", "ADD_CIRCLE_OUTLINE"),
+        EXPLORE(null, "TAB_EXPLORE"),
+        SUBSCRIPTIONS("FEsubscriptions", "PIVOT_SUBSCRIPTIONS", "TAB_SUBSCRIPTIONS_CAIRO"),
+        NOTIFICATIONS("FEactivity", "TAB_ACTIVITY", "TAB_ACTIVITY_CAIRO"),
         LIBRARY(
+            "FElibrary",
             "YOU_LIBRARY_DUMMY_PLACEHOLDER_NAME",
             "ACCOUNT_CIRCLE",
             "ACCOUNT_CIRCLE_CAIRO",
@@ -163,13 +170,13 @@ object NavigationBar {
 
         internal val enumNames = names.toList()
 
-        internal fun matches(name: String?): Boolean = name in enumNames
-
         companion object {
             private val byAppName =
                 entries.flatMap { button -> button.enumNames.map { it to button } }.toMap()
 
             internal fun fromAppName(name: String?): NavigationButton? = byAppName[name]
+
+            fun fromPage(page: String?): NavigationButton? = entries.firstOrNull { it.page != null && it.page == page }
 
             @Volatile internal var selected: NavigationButton? = null
 

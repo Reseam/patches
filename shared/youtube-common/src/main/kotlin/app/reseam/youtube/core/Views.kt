@@ -19,3 +19,7 @@ fun hide(view: View?) {
     params.height = 0
     view.layoutParams = params
 }
+
+/** Whether the view belongs to a page of the app. Menus open in windows of their own. */
+val View.isOnPage: Boolean
+    get() = rootView === YouTubeContext.mainActivity?.window?.decorView

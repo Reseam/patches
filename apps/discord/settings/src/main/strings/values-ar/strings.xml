@@ -32,8 +32,58 @@
     <string name="choose_theme_summary">يحدد المظهر الذي يستخدمه عميلا Discord كلاهما.</string>
     <string name="import_theme">استيراد مظهر</string>
     <string name="import_theme_summary">يضيف مظهرًا من ملف ‎.reseam-theme.json ويطبّقه.</string>
+    <string name="themes">المظاهر</string>
+    <string name="themes_summary">اختر المظاهر وأنشئها وحرّرها وشاركها واستوردها.</string>
+    <string name="search_themes">البحث في المظاهر</string>
+    <string name="themes_unreadable">تعذّرت قراءة المظاهر المحفوظة، لذا تُركت كما هي.</string>
+    <string name="discord_theme">مظهر Discord</string>
+    <string name="discord_theme_summary">المظهر المحدد في إعدادات «المظهر»</string>
+    <string name="theme_in_use">قيد الاستخدام</string>
+    <string name="built_in_theme">مدمج</string>
+    <string name="new_theme">مظهر جديد</string>
+    <string name="theme_import_failed">هذا الملف ليس مظهرًا من Reseam.</string>
+    <string name="theme_options">خيارات <xliff:g id="theme">%1$s</xliff:g></string>
+    <string name="edit_theme">تحرير المظهر</string>
+    <string name="duplicate_theme">إنشاء نسخة</string>
+    <string name="theme_copy">نسخة من <xliff:g id="theme">%1$s</xliff:g></string>
+    <string name="share_theme">مشاركة المظهر</string>
+    <string name="delete_theme">حذف المظهر</string>
+    <string name="delete_theme_question">هل تريد حذف <xliff:g id="theme">%1$s</xliff:g>؟</string>
+    <string name="theme_name">الاسم</string>
+    <string name="base_theme">المظهر الأساسي</string>
+    <string name="base_theme_note">يتبع Phoenix دائمًا المظهر المحدد في إعدادات «المظهر». يحدد المظهر الأساسي المعاينة هنا والمظهر الذي يبدأ منه React Native.</string>
+    <string name="base_dark">داكن</string>
+    <string name="base_midnight">منتصف الليل</string>
+    <string name="base_light">فاتح</string>
+    <string name="theme_react_native_only">يحتوي هذا المظهر أيضًا على ألوان أو خلفية لا يعرضها إلا React Native. وهي تبقى في المظهر.</string>
+    <string name="search_colors">البحث في الألوان</string>
+    <string name="palettes">لوحات الألوان</string>
+    <string name="palette_note">تستبدل لوحة الألوان مجموعة واحدة من ألوان Discord، درجةً بدرجة.</string>
+    <string name="palette_neutral">محايد</string>
+    <string name="palette_brand">لون العلامة</string>
+    <string name="palette_red">أحمر</string>
+    <string name="palette_green">أخضر</string>
+    <string name="palette_yellow">أصفر</string>
+    <string name="palette_blue">أزرق</string>
+    <string name="discord_colors">ألوان Discord</string>
+    <string name="use_discord_colors">استخدام ألوان Discord</string>
+    <string name="use_palette_color">استخدام لون اللوحة</string>
+    <string name="palette_colors">الألوان: <xliff:g id="palette">%1$s</xliff:g></string>
+    <string name="edited_color"><xliff:g id="color">%1$s</xliff:g> · معدَّل</string>
+    <string name="color_code">رمز اللون</string>
+    <string name="color_hue">تدرّج اللون</string>
+    <string name="color_saturation">التشبّع</string>
+    <string name="color_brightness">السطوع</string>
+    <string name="save_theme">حفظ</string>
+    <string name="theme_cancel">إلغاء</string>
+    <string name="theme_close">إغلاق</string>
+    <string name="preview_message">رسالة بهذا المظهر</string>
+    <string name="preview_muted">نص أقل أهمية</string>
+    <string name="preview_link">رابط</string>
+    <string name="preview_button">زر</string>
     <string name="default_to_phoenix">التشغيل على Phoenix افتراضيًا</string>
     <string name="default_to_phoenix_summary">يشغّل عميل Phoenix الأصلي في Discord بدلًا من عميل React Native.</string>
+    <string name="phoenix_kept_crashing">تعطّل Phoenix بشكل متكرر، لذا أُوقف الآن خيار «التشغيل على Phoenix افتراضيًا».</string>
     <string name="delete_without_confirmation">الحذف دون تأكيد</string>
     <string name="developer_menu">قائمة المطوّرين</string>
     <string name="developer_menu_summary">يعرض أدوات المطوّرين في Discord ضمن الإعدادات.</string>
@@ -44,7 +94,7 @@
     <string name="disable_message_swipes">تعطيل السحب على الرسائل</string>
     <string name="disable_message_swipes_summary">يمنع السحب على الرسائل من بدء الرد أو التحرير.</string>
     <string name="draft_preview">معاينة المسودة</string>
-    <string name="draft_preview_summary">اضغط مع الاستمرار على زر الإرسال لمعاينة رسالتك قبل إرسالها.</string>
+    <string name="draft_preview_summary">اضغط مع الاستمرار على زر الإرسال لمدة ثانيتين لمعاينة رسالتك قبل إرسالها.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">يرسل الرموز التعبيرية المخصصة المقفلة كروابط صور.</string>
     <string name="allow_region_blocked_video">السماح بالكاميرا ومشاركة الشاشة في المناطق المحظورة</string>

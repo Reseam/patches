@@ -3,7 +3,7 @@
     <string name="pangram_sign_in">Entrar</string>
     <string name="pangram_sign_out">Sair</string>
     <string name="pangram_close">Fechar</string>
-    <string name="pangram_signed_out_message">Entre pelo navegador para verificar posts novos. O Pangram precisa de um plano pago ou de um teste gratuito.</string>
+    <string name="pangram_signed_out_message">Entre para verificar posts novos. O Pangram precisa de um plano pago ou de um teste gratuito.</string>
     <string name="pangram_signed_in">Você entrou no Pangram</string>
     <string name="pangram_sign_in_failed">O login não foi concluído</string>
     <string name="pangram_feed_consent_title">Deixar o Pangram verificar posts?</string>

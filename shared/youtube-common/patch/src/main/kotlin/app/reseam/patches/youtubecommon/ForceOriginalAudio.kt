@@ -12,6 +12,7 @@ import app.reseam.patch.after
 import app.reseam.patch.before
 import app.reseam.patch.classTarget
 import app.reseam.patch.dex.AccessFlags
+import app.reseam.patch.dex.Opcode
 import app.reseam.patch.dex.parameterTypes
 import app.reseam.patch.field
 import app.reseam.patch.fieldOfType
@@ -21,11 +22,13 @@ import app.reseam.patch.methodTarget
 import app.reseam.patch.point
 import app.reseam.patch.replace
 import app.reseam.patch.types.NewField
+import app.reseam.youtube.audio.bindings.AudioFormat
 import app.reseam.youtube.audio.bindings.AudioTrack
 import app.reseam.youtube.audio.bindings.AudioTrackSelector
 import app.reseam.youtube.audio.bindings.ForceOriginalAudio
 
 private val AUDIO_TRACK_INTERFACE = AudioTrack.descriptor
+private val AUDIO_FORMAT_INTERFACE = AudioFormat.descriptor
 private val AUDIO_TRACK_SELECTOR_INTERFACE = AudioTrackSelector.descriptor
 
 /** Prefers the original audio track; [activityOnCreate] is where the setting is read. */
@@ -71,7 +74,7 @@ fun PatchRuntime.preferOriginalAudio(activityOnCreate: MethodTarget) {
     selectOriginalAudioTrack(audioTrackIdMethod)
 }
 
-// The server picks the streamed track from the account's preferred languages, so the original is
+// The server picks the streamed track from the account's or the client's language, so the original is
 // set as the preferred track on the app-wide player, which serves the regular and the Shorts player.
 private fun PatchRuntime.selectOriginalAudioTrack(formatAudioTrackId: MethodTarget) {
     val trackClass = klass(audioTrackToString.owner)
@@ -85,6 +88,25 @@ private fun PatchRuntime.selectOriginalAudioTrack(formatAudioTrackId: MethodTarg
     playerClass.addMethod("patch_selectAudioTrack", "(Ljava/lang/String;)V") {
         thisObject.call(setAudioTrackId, param(0))
         returnVoid()
+    }
+    setAudioTrackId.before { ForceOriginalAudio.trackSelected(param(0)) }
+
+    formatStreamClass.classDef.addInterface(AUDIO_FORMAT_INTERFACE)
+    formatStreamClass.addMethod("patch_getAudioTrackId", "()Ljava/lang/String;") {
+        returnValue(thisObject.call(formatAudioTrackId))
+    }
+    val preferences = playerClass.fieldOfType(preferredTrackField.owner)
+    val streamingData = method("loaded video streaming data") {
+        inClass(klass(loadVideo.parameterTypes.single()))
+        returns(streamingDataToString.owner)
+        params()
+    }
+    loadVideo.before {
+        val streams = param(0).call(streamingData)
+        whenNotNull(streams) {
+            val track = ForceOriginalAudio.trackToLoad(streams.field(formatsField))
+            whenNotNull(track) { thisObject.field(preferences).set(preferredTrackField, track) }
+        }
     }
     method("player constructor") { inClass(playerClass); name("<init>") }.after {
         ForceOriginalAudio.setPlayer(thisObject.cast(AUDIO_TRACK_SELECTOR_INTERFACE))
@@ -173,3 +195,29 @@ private val setAudioTrackId = method("set audio track id") {
     params(Type.String)
     returns(Type.Void)
 }
+
+private val preferredTrackField = setAudioTrackId
+    .point("preferred audio track") { opcode(Opcode.IPUT_OBJECT); field { type(Type.String) } }
+    .field("preferred audio track")
+
+private val loadVideo = method("load video") {
+    inClass(klass(setAudioTrackId.owner))
+    strings("MedialibPlayer.loadVideo(cpn=%s playWhenReady=%b positionMs=%s playerEvents=[%d] videoId=%s volume=%s pauseOnLastFrame=%b)")
+    paramCount(1)
+    returns(Type.Void)
+}
+
+private val streamingDataToString = method("video streaming data toString") {
+    name("toString")
+    params()
+    returns(Type.String)
+    strings("VideoStreamingData(itags=")
+}
+
+private val formatsField = method("format by itag") {
+    inClass(klass(streamingDataToString.owner))
+    params(Type.Int)
+    returns(formatStreamClass.descriptor)
+}
+    .point("formats") { field { type("java.util.List") } }
+    .field("formats")

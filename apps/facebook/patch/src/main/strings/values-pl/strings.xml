@@ -103,7 +103,7 @@
     <string name="save_files_to_downloads">Zapisuj pliki w Pobranych</string>
     <string name="save_files_to_downloads_description">Zapisuje pliki pobrane z postów w folderze Pobrane.</string>
     <string name="download_media">Pobieraj multimedia</string>
-    <string name="download_media_description">Dodaje Zapisz do menu każdej relacji i Pobierz do filmów w aktualnościach.</string>
+    <string name="download_media_description">Dodaje Zapisz do menu każdej relacji i Pobierz do filmów, rolek i zdjęć.</string>
     <string name="remember_playback_speed">Zapamiętuj szybkość odtwarzania</string>
     <string name="remember_playback_speed_description">Zachowuje wybraną prędkość dla kolejnych Rolek i filmów.</string>
     <string name="hide_get_messenger_card">Ukryj kartę Pobierz Messengera</string>
@@ -150,4 +150,8 @@
     <string name="custom_profile_counts_description">Pokazuje na twoim profilu wpisane przez ciebie liczby, tylko na tym telefonie.</string>
     <string name="search_filter_tabs">Karty filtrów wyszukiwania</string>
     <string name="search_filter_tabs_description">Dodaje Posty i Filmy do filtrów nad wynikami wyszukiwania.</string>
+    <string name="mark_notifications_read">Oznacz wszystkie powiadomienia jako przeczytane</string>
+    <string name="mark_notifications_read_description">Dodaje do karty Powiadomienia przycisk, który oznacza wszystko jako przeczytane.</string>
+    <string name="clear_notifications">Wyczyść wszystkie powiadomienia</string>
+    <string name="clear_notifications_description">Dodaje do karty Powiadomienia przycisk, który usuwa do 50 powiadomień naraz. Facebook może zablokować konta, które z tego korzystają.</string>
 </resources>

@@ -3,7 +3,7 @@
     <string name="pangram_sign_in">登录</string>
     <string name="pangram_sign_out">退出登录</string>
     <string name="pangram_close">关闭</string>
-    <string name="pangram_signed_out_message">在浏览器中登录以检查新帖子。Pangram 需要付费方案或免费试用。</string>
+    <string name="pangram_signed_out_message">登录以检查新帖子。Pangram 需要付费方案或免费试用。</string>
     <string name="pangram_signed_in">已登录 Pangram</string>
     <string name="pangram_sign_in_failed">登录未完成</string>
     <string name="pangram_feed_consent_title">允许 Pangram 检查帖子？</string>

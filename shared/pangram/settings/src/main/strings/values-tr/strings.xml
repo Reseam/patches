@@ -3,7 +3,7 @@
     <string name="pangram_sign_in">Giriş yap</string>
     <string name="pangram_sign_out">Çıkış yap</string>
     <string name="pangram_close">Kapat</string>
-    <string name="pangram_signed_out_message">Yeni gönderileri kontrol etmek için tarayıcınızda giriş yapın. Pangram için ücretli bir plan veya ücretsiz deneme gerekir.</string>
+    <string name="pangram_signed_out_message">Yeni gönderileri kontrol etmek için giriş yapın. Pangram için ücretli bir plan veya ücretsiz deneme gerekir.</string>
     <string name="pangram_signed_in">Pangram\'a giriş yapıldı</string>
     <string name="pangram_sign_in_failed">Giriş tamamlanmadı</string>
     <string name="pangram_feed_consent_title">Pangram gönderileri kontrol etsin mi?</string>

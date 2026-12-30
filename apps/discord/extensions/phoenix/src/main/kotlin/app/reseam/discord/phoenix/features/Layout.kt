@@ -9,8 +9,6 @@ import app.reseam.discord.phoenix.Messages
 import app.reseam.discord.phoenix.Phoenix
 import app.reseam.discord.phoenix.bridge.Gate
 import app.reseam.discord.phoenix.discord.MessageType
-import app.reseam.discord.phoenix.gateway.Gateway
-import app.reseam.discord.phoenix.gateway.MessageReactionAdd
 import app.reseam.discord.phoenix.rest.GetQuestPlacement
 import app.reseam.discord.phoenix.rest.ListCurrentUserQuests
 import app.reseam.discord.phoenix.rest.ListGuildTopEmojis
@@ -31,20 +29,17 @@ private val SHOP_ICON = icon("ic_mana_shop")
 private val QUESTS_ICON = icon("ic_mana_quests")
 private const val PROFILE_NITRO = "profile-upsell-premium"
 private const val PROFILE_SHOP = "profile-upsell-shop"
-private val GIFT_ART = listOf("bg_light", "bg_dark").map { icon("rn_gift_embed_$it") } + listOf("light", "dark").map { icon("rn_media_poop_$it") }
+private val GIFT_ART = listOf("light", "dark").map { icon("rn_media_poop_$it") }
 private val ThemeSwatch = KeyedIds("settings.appearance.theme:")
+private val PICKER_OFFERS = listOf("emoji-offer-get", "sticker-offer-get", "soundboard-offer-get")
 private val EXPRESSION_LIST = view { kind("list"); contains(view { accessibilityIdStartingWith("expression.") }) }
-private val EMOJI_OR_STICKER = Regex("^https://(cdn|media)\\.discordapp\\.(com|net)/(emojis|stickers)/")
 
 @Export
-fun hideLinkCards(gate: Gate) = gate {
-    Messages.edit { message -> message.embeds.removeAll { !EMOJI_OR_STICKER.containsMatchIn(it.url.orEmpty()) } }
-}
+fun hideLinkCards(gate: Gate) = gate { LinkCards }
 
 @Export
 fun hideReactions(gate: Gate) = gate {
-    Messages.edit { it.reactions = null }
-    Gateway.drop(MessageReactionAdd)
+    Views.hide(view { kind("flow"); child(view { accessibilityIdStartingWith("message.reaction:") }) })
 }
 
 @Export
@@ -107,10 +102,11 @@ fun hideGroupChatPromotion(gate: Gate) = gate {
     Views.hide(view { accessibilityId("gdm-banner") })
 }
 
-// The Get Nitro banner under emoji and sticker search results.
+// The Get Nitro banner under emoji and sticker search results, and the bar over the pickers while they scroll.
 @Export
 fun hidePickerPromotions(gate: Gate) = gate {
     Views.hide(view { child(view { on("press"); contains(NITRO_ICON) }); within(EXPRESSION_LIST) })
+    PICKER_OFFERS.forEach { button -> Views.hide(view { child(view { child(view { accessibilityId(button) }) }) }) }
 }
 
 // The picker shows a server's top emoji only when Discord has some for it.

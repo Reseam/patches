@@ -6,4 +6,8 @@
     <string name="disable_autoplay_description">Stops videos in the feed from playing by themselves.</string>
     <string name="settings_entry">Reseam settings entry</string>
     <string name="settings_entry_description">Adds Reseam Settings to Threads\' settings.</string>
+    <string name="download_videos">Download videos</string>
+    <string name="download_videos_description">Adds Save video to the menu you get by holding a video.</string>
+    <string name="open_links_externally">Open links in browser</string>
+    <string name="open_links_externally_description">Opens links in your browser instead of Threads\', without Meta\'s click tracking.</string>
 </resources>

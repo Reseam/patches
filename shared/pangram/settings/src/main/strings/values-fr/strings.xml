@@ -3,7 +3,7 @@
     <string name="pangram_sign_in">Se connecter</string>
     <string name="pangram_sign_out">Se déconnecter</string>
     <string name="pangram_close">Fermer</string>
-    <string name="pangram_signed_out_message">Connectez-vous dans votre navigateur pour vérifier les nouveaux posts. Pangram nécessite un abonnement payant ou un essai gratuit.</string>
+    <string name="pangram_signed_out_message">Connectez-vous pour vérifier les nouveaux posts. Pangram nécessite un abonnement payant ou un essai gratuit.</string>
     <string name="pangram_signed_in">Connecté à Pangram</string>
     <string name="pangram_sign_in_failed">La connexion n’a pas abouti</string>
     <string name="pangram_feed_consent_title">Laisser Pangram vérifier les posts ?</string>

@@ -3,7 +3,9 @@
 
 package app.reseam.youtube.settings
 
+import app.reseam.patch.settings.Choice
 import app.reseam.patch.settings.SettingsGroup
+import app.reseam.patch.settings.choice
 import app.reseam.patch.settings.text
 import app.reseam.patch.settings.toggle
 
@@ -27,8 +29,10 @@ object FeedSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val hideFloatingMicrophoneButton by toggle(default = true)
     val hideForYouShelf by toggle(default = false)
     val hideGetPremiumButton by toggle(default = true)
+    val hideHomePlaylists by toggle(default = false)
     val hideHorizontalShelves by toggle(default = true)
     val hideImageShelf by toggle(default = true)
+    val hideIncognitoBar by toggle(default = false)
     val hideLatestPosts by toggle(default = true)
     val hideLatestVideosButton by toggle(default = false)
     val hideLiveChatReplayButton by toggle(default = false)
@@ -48,6 +52,17 @@ object FeedSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val hideWebSearchResults by toggle(default = true)
     val hideYouMayLikeSection by toggle(default = true)
     val liveRingsOpenChannel by toggle(default = false)
+    val playbackInFeedsOnTablets by toggle(default = false)
     val removeFeedScrollSpeedLimit by toggle(default = true)
     val stopAutomaticFeedRefresh by toggle(default = false)
+    val uploadDates by
+        choice(
+            default = "",
+            choices =
+                listOf(
+                    Choice("", YouTubeStrings.uploadDatesDefault),
+                    Choice("DATE", YouTubeStrings.uploadDatesDate),
+                    Choice("MONTH", YouTubeStrings.uploadDatesMonth),
+                ),
+        )
 }

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cast_without_ads">बिना विज्ञापन कास्ट करें</string>
+    <string name="cast_without_ads_description">आपके टीवी या स्पीकर पर बिना विज्ञापन के कास्ट करता है, GmsCore के बिना भी।</string>
+</resources>

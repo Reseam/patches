@@ -29,7 +29,9 @@
     <string name="keyring_update_message">Esta app incluye una versión más reciente. Tus cuentas seguirán con la sesión iniciada.</string>
     <string name="keyring_update_action">Actualizar</string>
     <string name="keyring_blocked_title">Reseam Keyring está bloqueado</string>
-    <string name="keyring_blocked_message">Tu teléfono bloquea la app que inicia tu sesión en Google.\n\n1. Toca Abrir ajustes\n2. Activa Inicio automático o la actividad en segundo plano para Reseam Keyring\n3. Vuelve aquí</string>
+    <string name="keyring_blocked_message">Tu teléfono bloquea Reseam Keyring, la app que inicia tu sesión en Google.\n\n1. Toca Abrir ajustes\n2. Activa Inicio automático o la actividad en segundo plano\n3. Pon el uso de batería en Sin restricciones\n4. Vuelve aquí</string>
+    <string name="keyring_blocked_allow_message">Tu teléfono bloquea Reseam Keyring, la app que inicia tu sesión en Google. Permite que se ejecute en segundo plano.</string>
+    <string name="keyring_blocked_allow">Permitir</string>
     <string name="keyring_blocked_open_settings">Abrir ajustes</string>
     <string name="sign_in_again_title">Vuelve a iniciar sesión en Google</string>
     <string name="sign_in_again_message">El inicio de sesión de Google ahora está en Reseam Keyring, que mantiene tu sesión fuera de tus apps parcheadas. Es posible que Android te pida instalarlo.\n\nHasta que vuelvas a iniciar sesión, solo funcionarán tus descargas. Usa la misma cuenta para conservarlas.</string>

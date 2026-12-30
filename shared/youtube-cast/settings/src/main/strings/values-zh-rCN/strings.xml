@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="cast_without_ads">无广告投放</string>
+    <string name="cast_without_ads_summary">内容经由手机播放，手机需保持连接同一 Wi-Fi。</string>
+    <string name="cast_to">投放到</string>
+    <string name="cast_searching">正在查找设备</string>
+    <string name="cast_nothing_found">未找到设备</string>
+    <string name="cast_nothing_found_summary">请将手机连接到与电视或音箱相同的 Wi-Fi。</string>
+    <string name="cast_allow">允许访问你的网络</string>
+    <string name="cast_allow_summary">手机需要此权限才能找到电视或音箱。</string>
+    <string name="cast_app_casting">应用自带的投放</string>
+    <string name="cast_app_casting_summary">会显示广告</string>
+    <string name="cast_casting">投放</string>
+    <string name="cast_empty">已连接。播放内容即可开始。</string>
+    <string name="cast_loading">正在加载</string>
+    <string name="cast_playing">正在播放</string>
+    <string name="cast_paused">已暂停</string>
+    <string name="cast_on_phone">此内容在手机上播放</string>
+    <string name="cast_volume">音量</string>
+    <string name="cast_stop">停止投放</string>
+    <string name="cast_not_possible">此内容无法无广告投放，因此在手机上播放。</string>
+    <string name="cast_lost">与<xliff:g id="device">%1$s</xliff:g>的连接已断开</string>
+</resources>

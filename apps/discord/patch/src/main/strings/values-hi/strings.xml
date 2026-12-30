@@ -19,7 +19,7 @@
     <string name="disable_message_swipes">मैसेज पर स्वाइप बंद करें</string>
     <string name="disable_message_swipes_description">मैसेज पर स्वाइप करने से जवाब या बदलाव शुरू नहीं होता।</string>
     <string name="draft_preview">ड्राफ़्ट की झलक</string>
-    <string name="draft_preview_description">भेजने से पहले अपना मैसेज देखने के लिए भेजें बटन को देर तक दबाएँ।</string>
+    <string name="draft_preview_description">भेजने से पहले अपने मैसेज की झलक देखने के लिए भेजें बटन को 2 सेकंड तक दबाए रखें।</string>
     <string name="allow_region_blocked_video">ब्लॉक किए गए क्षेत्रों में कैमरा और स्क्रीन शेयर की अनुमति दें</string>
     <string name="allow_region_blocked_video_description">जहां Discord क्षेत्र के आधार पर कैमरा और स्क्रीन शेयर ब्लॉक करता है, जैसे ब्राज़ील में, वहां इन्हें फिर से चालू करता है. इसका इस्तेमाल Discord की शर्तों या स्थानीय कानून का उल्लंघन हो सकता है.</string>
     <string name="favorite_any_media">किसी भी मीडिया को पसंदीदा बनाएं</string>
@@ -126,6 +126,8 @@
     <string name="grant_phoenix_access_description">उस खाते के लिए Phoenix खोलता है जिसे एक्सेस एक्सपेरिमेंट अन्यथा बाहर रखता।</string>
     <string name="log_phoenix_bridge">Phoenix ब्रिज लॉग करें</string>
     <string name="log_phoenix_bridge_description">Phoenix पैच बनाने के लिए, Phoenix के व्यू अपडेट और होस्ट कॉल को logcat में लिखता है।</string>
+    <string name="local_favorites">लोकल पसंदीदा</string>
+    <string name="local_favorites_description">Nitro के बिना 200 तक पसंदीदा चैनल जोड़ने देता है। नए चैनल इसी फ़ोन पर रहते हैं और Discord को नहीं भेजे जाते।</string>
     <string name="local_themes">लोकल थीम</string>
     <string name="local_themes_description">इस फ़ोन पर Nitro की थीम अनलॉक करता है।</string>
     <string name="premium_app_icons">प्रीमियम ऐप आइकन</string>

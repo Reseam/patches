@@ -16,7 +16,7 @@ import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.point
 
-private const val MESSAGE_LITE = "com.google.protobuf.MessageLite"
+const val MESSAGE_LITE = "com.google.protobuf.MessageLite"
 private const val EXTENSION_REGISTRY = "com.google.protobuf.ExtensionRegistryLite"
 
 fun protobufDefaultInstance(message: ClassTarget, name: String): FieldTarget = message

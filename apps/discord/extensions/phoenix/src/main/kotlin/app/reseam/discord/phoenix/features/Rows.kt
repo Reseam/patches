@@ -29,8 +29,13 @@ internal val ROW_TITLE = view { matching(TEXT); first() }
 internal val ROW_SUBTITLE = view { matching(TEXT); follows(TEXT) }
 internal val ROW_TRAILING = view { last(); follows(view { child(TEXT) }) }
 
-// A row of Discord's settings, by the icon it shows, since its id is its translated label.
-internal fun settingsRow(icon: ViewMatch) = view { matching(ROW); within(view { accessibilityId("settings-phone") }); contains(icon) }
+// A row of Discord's settings, by the icon it starts with, since its id is its translated label. A badge after the
+// title can hold another row's icon.
+internal fun settingsRow(icon: ViewMatch) = view {
+    matching(ROW)
+    within(view { accessibilityId("settings-phone") })
+    has({ row -> row.find(icon)?.let { it.id == row.find(IMAGE)?.id } }, true)
+}
 
 private val hiddenRows = ConcurrentHashMap<ViewMatch, Gate>()
 

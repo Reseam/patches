@@ -3,7 +3,7 @@
     <string name="pangram_sign_in">Đăng nhập</string>
     <string name="pangram_sign_out">Đăng xuất</string>
     <string name="pangram_close">Đóng</string>
-    <string name="pangram_signed_out_message">Đăng nhập qua trình duyệt để kiểm tra bài đăng mới. Pangram cần gói trả phí hoặc bản dùng thử miễn phí.</string>
+    <string name="pangram_signed_out_message">Đăng nhập để kiểm tra bài đăng mới. Pangram cần gói trả phí hoặc bản dùng thử miễn phí.</string>
     <string name="pangram_signed_in">Đã đăng nhập vào Pangram</string>
     <string name="pangram_sign_in_failed">Chưa đăng nhập xong</string>
     <string name="pangram_feed_consent_title">Cho phép Pangram kiểm tra bài đăng?</string>

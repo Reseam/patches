@@ -39,8 +39,6 @@ internal fun PatchRuntime.hideFeedButtons() {
     val bar = requireNotNull(resources.id("layout", "bar")) { "layout/bar is missing" }.toLong()
     listOf(
         method("latestVideosContentPill") {
-            flags(AccessFlags.PUBLIC or AccessFlags.FINAL)
-            paramCount(2)
             returns(Type.Void)
             literals(contentPill)
             calls { name("inflate"); paramCount(3); returns(Type.View) }

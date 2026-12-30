@@ -8,8 +8,8 @@ import android.content.SharedPreferences
 import app.reseam.bundle.Logger
 import app.reseam.bundle.jsonObject
 import app.reseam.bundle.postToMainThread
-import app.reseam.x.api.ApiException
 import app.reseam.x.api.fetch
+import app.reseam.x.api.retryAt
 import java.io.IOException
 import java.util.concurrent.ConcurrentHashMap
 import java.util.concurrent.Executors
@@ -80,7 +80,7 @@ internal object AccountLocations {
             try {
                 fetch("/graphql/${aboutProfileQueryId()}/AboutProfileQuery", "variables" to jsonObject("rest_id" to accountId).toString())
             } catch (e: IOException) {
-                pausedUntil = (e as? ApiException)?.retryAtMillis ?: (System.currentTimeMillis() + RETRY_MS)
+                pausedUntil = e.retryAt(RETRY_MS)
                 Logger.warn(e) { "X gave no account location" }
                 return null
             }

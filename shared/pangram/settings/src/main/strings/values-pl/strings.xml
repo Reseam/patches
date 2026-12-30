@@ -3,7 +3,7 @@
     <string name="pangram_sign_in">Zaloguj się</string>
     <string name="pangram_sign_out">Wyloguj się</string>
     <string name="pangram_close">Zamknij</string>
-    <string name="pangram_signed_out_message">Zaloguj się w przeglądarce, aby sprawdzać nowe posty. Pangram wymaga płatnego planu lub bezpłatnego okresu próbnego.</string>
+    <string name="pangram_signed_out_message">Zaloguj się, aby sprawdzać nowe posty. Pangram wymaga płatnego planu lub bezpłatnego okresu próbnego.</string>
     <string name="pangram_signed_in">Zalogowano do Pangram</string>
     <string name="pangram_sign_in_failed">Logowanie nie zostało ukończone</string>
     <string name="pangram_feed_consent_title">Pozwolić Pangram sprawdzać posty?</string>

@@ -5,7 +5,6 @@ package app.reseam.patches.x.timeline
 
 import app.reseam.patch.Type
 import app.reseam.patch.appEntry
-import app.reseam.patch.dex.stringValue
 import app.reseam.patch.klass
 import app.reseam.patch.patch
 import app.reseam.patch.settings.section
@@ -14,6 +13,7 @@ import app.reseam.patches.x.core.X
 import app.reseam.patches.x.core.XSettingsPages
 import app.reseam.patches.x.core.addToPostHeaders
 import app.reseam.patches.x.core.androidView
+import app.reseam.patches.x.core.storedQueryId
 import app.reseam.patches.x.core.unitInstance
 import app.reseam.patches.x.core.xApi
 import app.reseam.patches.x.core.xPosts
@@ -31,7 +31,7 @@ val showAccountLocation = patch(XPatchStrings.showAccountLocation) {
     settings(xSettings, section(XSettingsPages.Home, XStrings.sectionTimeline, TimelineSettings.showAccountLocation))
 
     execute {
-        val queryId = aboutProfileQueryId()
+        val queryId = storedQueryId(aboutProfileQuery)
         LocationLabel.aboutProfileQueryId.implement { returnValue(string(queryId)) }
         LocationFactory.invoke.implement { returnValue(LocationLabel.create(param(0).cast(Type.Context))) }
         LocationUpdate.invoke.implement {
@@ -45,11 +45,4 @@ val showAccountLocation = patch(XPatchStrings.showAccountLocation) {
     }
 }
 
-// X's servers store its queries, each under a 22-character id that the query's class returns.
-private val STORED_QUERY_ID = Regex("[A-Za-z0-9_-]{22}")
-
-private fun aboutProfileQueryId(): String =
-    klass("aboutProfileQuery") { strings("AboutProfileQuery(rest_id=") }.classDef.virtualMethods
-        .flatMap { it.instructions }
-        .mapNotNull { it.stringValue }
-        .single(STORED_QUERY_ID::matches)
+private val aboutProfileQuery = klass("aboutProfileQuery") { strings("AboutProfileQuery(rest_id=") }

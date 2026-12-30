@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="cast_without_ads">無廣告投放</string>
+    <string name="cast_without_ads_description">不需 GmsCore，也能將內容無廣告投放到電視或喇叭。</string>
+</resources>

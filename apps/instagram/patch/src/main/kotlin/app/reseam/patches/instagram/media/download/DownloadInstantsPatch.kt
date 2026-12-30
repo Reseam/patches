@@ -14,19 +14,15 @@ import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patches.instagram.InstagramPatchStrings
+import app.reseam.patches.instagram.core.FUNCTION0
 import app.reseam.patches.instagram.core.INSTAGRAM
 import app.reseam.patches.instagram.core.USER_SESSION
 import app.reseam.patches.instagram.core.mediaModel
 import app.reseam.patches.instagram.core.userModel
+import app.reseam.patches.instagram.internal.instantsClosed
+import app.reseam.patches.instagram.internal.instantsOpened
+import app.reseam.patches.instagram.internal.instantsPageShown
 import app.reseam.patches.instagram.refs.mediaRefs
-
-private const val INSTANTS_VIEWER_PLUGIN = "com.instagram.quicksnap.unified.QuickSnapViewerQPPlugin"
-private const val INSTANTS_CAMERA_MODEL = "com.instagram.quicksnap.camera.domain.QuickSnapCameraViewModel"
-
-private val instantViewer = klass("instantViewer") {
-    hasInstanceField(INSTANTS_VIEWER_PLUGIN)
-    hasInstanceField(INSTANTS_CAMERA_MODEL)
-}
 
 private val instantItem = klass("instantItem") {
     hasInstanceField(mediaModel.descriptor)
@@ -44,20 +40,7 @@ private val instantScreen = klass("instantScreen") {
     hasInstanceField(instantItem.descriptor)
     hasInstanceField(USER_SESSION)
     hasInstanceField("androidx.compose.runtime.MutableState")
-    hasInstanceField("kotlin.jvm.functions.Function0")
-}
-
-private val viewerCreated = method("instantViewerCreated") {
-    inClass(instantViewer)
-    name("onViewCreated")
-    returns(Type.Void)
-    params(Type.View, "android.os.Bundle")
-}
-
-private val viewerDestroyed = method("instantViewerDestroyed") {
-    inClass(instantViewer)
-    name("onDestroyView")
-    returns(Type.Void)
+    hasInstanceField(FUNCTION0)
 }
 
 private val renderInstant = method("renderInstant") {
@@ -73,14 +56,15 @@ val downloadInstants = patch(InstagramPatchStrings.downloadInstants) {
     dependsOn(mediaRefs, downloadMedia)
 
     execute {
-        viewerCreated.after {
+        instantsOpened.after {
             InstantDownloader.attach(thisObject, param(0))
         }
         renderInstant.before {
             val item = thisObject.fieldOfType(instantItem.descriptor)
             InstantDownloader.showItem(item)
         }
-        viewerDestroyed.before {
+        instantsPageShown.after { InstantDownloader.showPage(param(1)) }
+        instantsClosed.before {
             InstantDownloader.detach(thisObject)
         }
         InstantMedia.media.implement {

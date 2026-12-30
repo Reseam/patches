@@ -6,6 +6,7 @@ package app.reseam.youtube.settings
 import app.reseam.patch.settings.Choice
 import app.reseam.patch.settings.SettingsGroup
 import app.reseam.patch.settings.choice
+import app.reseam.patch.settings.color
 import app.reseam.patch.settings.text
 import app.reseam.patch.settings.toggle
 
@@ -25,17 +26,19 @@ private val doubleTapSeekChoices =
 object PlayerControlsSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val swipeBrightness by toggle(default = true)
     val swipeVolume by toggle(default = true)
+    val swipeSwapSides by toggle(default = false)
     val swipeSpeed by toggle(default = false)
     val swipeSeek by toggle(default = false)
     val swipeNextPrevious by toggle(default = false)
     val swipeVolumeBoost by text(default = "0")
     val swipePressToEngage by toggle(default = false)
     val swipeHapticFeedback by toggle(default = true)
-    val swipeSaveAndRestoreBrightness by toggle(default = true)
+    val swipeRememberBrightness by toggle(default = true)
+    val swipeRememberedBrightness by text(default = "")
     val swipeLowestValueEnableAutoBrightness by toggle(default = false)
     val swipeOverlayStyle by
         choice(
-            default = "CIRCULAR",
+            default = "PROGRESS",
             choices =
                 listOf(
                     Choice("CIRCULAR", YouTubeStrings.swipeOverlayStyleCircular),
@@ -44,9 +47,18 @@ object PlayerControlsSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
                     Choice("NONE", YouTubeStrings.swipeOverlayStyleNone),
                 ),
         )
+    val swipeOverlayPosition by
+        choice(
+            default = "TOP",
+            choices =
+                listOf(
+                    Choice("CENTER", YouTubeStrings.swipeOverlayPositionCenter),
+                    Choice("TOP", YouTubeStrings.swipeOverlayPositionTop),
+                ),
+        )
     val swipeOverlayBackgroundOpacity by text(default = "70")
-    val swipeOverlayProgressBrightnessColor by text(default = "#FFFFFFFF")
-    val swipeOverlayProgressVolumeColor by text(default = "#FFFFFFFF")
+    val swipeOverlayProgressBrightnessColor by color(default = 0xFFFFFFFF, opacity = true)
+    val swipeOverlayProgressVolumeColor by color(default = 0xFFFFFFFF, opacity = true)
     val swipeTextOverlaySize by text(default = "22")
     val swipeOverlayTimeout by text(default = "1000")
     val swipeThreshold by text(default = "30")
@@ -58,20 +70,33 @@ object PlayerControlsSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val doubleTapSeekBack by choice(default = DOUBLE_TAP_SEEK_YOUTUBE, choices = doubleTapSeekChoices)
     val hapticsChapters by toggle(default = false)
     val hapticsPreciseSeeking by toggle(default = false)
+    val hapticsPressAndHold by toggle(default = false)
     val hapticsSeekUndo by toggle(default = false)
     val hapticsZoom by toggle(default = false)
     val seekbarCustomColor by toggle(default = false)
-    val seekbarCustomColorPrimary by text(default = "#FFFF0033")
-    val seekbarCustomColorAccent by text(default = "#FFFF2791")
+    val seekbarCustomColorPrimary by color(default = 0xFFFF0033, opacity = true)
+    val seekbarCustomColorAccent by color(default = 0xFFFF2791, opacity = true)
+    val seekbarCustomColorUnplayed by color(default = 0x33FFFFFF, opacity = true)
     val hideSeekbar by toggle(default = false)
     val hideSeekbarThumbnail by toggle(default = false)
     val slideToSeek by toggle(default = false)
     val tapToSeek by toggle(default = false)
     val scrubbingPreview by toggle(default = false)
     val disablePreciseSeekingGesture by toggle(default = false)
+    val playerButtonStyle by
+        choice(
+            default = "BOLD",
+            choices =
+                listOf(
+                    Choice("BOLD", YouTubeStrings.playerButtonStyleBold),
+                    Choice("THIN", YouTubeStrings.playerButtonStyleThin),
+                ),
+        )
     val copyVideoUrl by toggle(default = false)
     val copyVideoUrlTimestamp by toggle(default = true)
     val transcript by toggle(default = false)
+    val lockScreenButton by toggle(default = false)
     val videoQualityDialogButton by toggle(default = false)
+    val hideVideoQualityButtonBorder by toggle(default = false)
     val playbackSpeedDialogButton by toggle(default = false)
 }

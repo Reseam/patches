@@ -1,14 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="ai_labels">AI labels</string>
-    <string name="ai_labels_summary">Labels posts as human or AI, with results shared through Reseam.</string>
+    <string name="ai_labels_summary">Labels posts and videos as human or AI, with results shared through Reseam.</string>
     <string name="ai_label_images">Label images</string>
     <string name="ai_label_images_summary">Also checks the images in posts.</string>
+    <string name="ai_check_videos">Check videos automatically</string>
+    <string name="ai_check_videos_summary">Spends your detector\'s credits on every video you open. Off, you tap to check.</string>
+    <string name="ai_transcript_word_limit">Transcript word limit</string>
+    <string name="ai_transcript_word_limit_summary">Checks only this many words from the start of a video, which is less accurate. Empty checks the whole transcript.</string>
     <string name="ai_detector">Detector</string>
-    <string name="ai_detector_summary">Checks new posts, and sees their text, author and image links.</string>
+    <string name="ai_detector_summary">Checks new posts and videos, and sees their text, author and image links.</string>
     <string name="ai_detector_pangram" translatable="false">Pangram</string>
     <string name="ai_detector_account">Detector account</string>
-    <string name="ai_detector_account_summary">Sign in to check new posts.</string>
+    <string name="ai_detector_account_summary">Sign in to check new posts and videos.</string>
 
     <string name="ai_label_human">Human</string>
     <string name="ai_label_ai">AI</string>
@@ -21,6 +25,12 @@
     <string name="ai_label_not_ai">Not AI</string>
     <string name="ai_label_unsure">Unsure</string>
 
+    <plurals name="ai_label_check_transcript">
+        <item quantity="one">Check transcript (<xliff:g id="count">%1$d</xliff:g> credit)</item>
+        <item quantity="other">Check transcript (<xliff:g id="count">%1$d</xliff:g> credits)</item>
+    </plurals>
+    <string name="ai_label_out_of_credits">Not enough <xliff:g id="detector">%1$s</xliff:g> credits</string>
+    <string name="ai_label_transcript_verdict">Transcript: <xliff:g id="verdict">%1$s</xliff:g></string>
     <string name="ai_label_short_text">Short text</string>
     <string name="ai_label_percent_ai"><xliff:g id="percent">%1$s</xliff:g> AI</string>
     <plurals name="ai_label_words">
@@ -30,6 +40,10 @@
     <string name="ai_label_share_human">of this text is human-written</string>
     <string name="ai_label_share_ai">of this text is AI-generated</string>
     <string name="ai_label_confidence_limited">Less certain on short text</string>
+    <plurals name="ai_label_excerpt">
+        <item quantity="one">Only the first <xliff:g id="count">%1$d</xliff:g> word was checked, which is less accurate</item>
+        <item quantity="other">Only the first <xliff:g id="count">%1$d</xliff:g> words were checked, which is less accurate</item>
+    </plurals>
     <string name="ai_label_learn_more">Learn more</string>
     <string name="ai_label_confidence"><xliff:g id="level">%1$s</xliff:g> confidence</string>
     <string name="ai_label_share_result">Share result</string>

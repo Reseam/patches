@@ -18,7 +18,8 @@ import app.reseam.patches.discord.core.messageMenu
 import app.reseam.patches.discord.phoenix.phoenix
 import app.reseam.patches.discord.phoenix.phoenixRuntime
 
-private class MenuItem(val setting: ToggleSetting, val phoenixAction: String, vararg val icons: String)
+/** A menu row, known by its icons, or by the id of its [label] in Discord's messages when another row has the same icon. */
+private class MenuItem(val setting: ToggleSetting, val phoenixAction: String, vararg val icons: String, val label: String? = null)
 
 private val items = listOf(
     MenuItem(DiscordSettings.hideMessageMenuBookmark, "bookmark_save", "BookmarkIcon", "BookmarkOutlineIcon"),
@@ -27,7 +28,7 @@ private val items = listOf(
     MenuItem(DiscordSettings.hideMessageMenuForward, "forward", "ForwardingIcon"),
     MenuItem(DiscordSettings.hideMessageMenuApps, "apps", "RobotIcon"),
     MenuItem(DiscordSettings.hideMessageMenuMarkUnread, "mark_unread", "ChatMarkUnreadIcon"),
-    MenuItem(DiscordSettings.hideMessageMenuCopyLink, "copy_link", "LinkIcon"),
+    MenuItem(DiscordSettings.hideMessageMenuCopyLink, "copy_link", label = "Xrt5Po"),
     MenuItem(DiscordSettings.hideMessageMenuMention, "mention", "AtIcon"),
 )
 
@@ -43,6 +44,9 @@ val hideMessageMenuItems = patch(DiscordPatchStrings.hideMessageMenuItems) {
                 phoenix(Menus.hideMessageAction, item.phoenixAction)
                 for (icon in item.icons) {
                     messageMenu.before { param(0).assign(MenuItems.withoutRows(param(0), string(icon))) }
+                }
+                item.label?.let { label ->
+                    messageMenu.before { param(0).assign(MenuItems.withoutLabelledRow(param(0), string(label))) }
                 }
             }
         }

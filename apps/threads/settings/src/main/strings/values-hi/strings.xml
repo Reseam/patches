@@ -5,4 +5,13 @@
     <string name="disable_video_autoplay">वीडियो का अपने-आप चलना बंद करें</string>
     <string name="disable_video_autoplay_summary">फ़ीड के वीडियो सिर्फ़ टैप करने पर चलते हैं।</string>
     <string name="section_playback">प्लेबैक</string>
+    <string name="section_downloads">डाउनलोड</string>
+    <string name="save_videos">वीडियो सेव करें</string>
+    <string name="save_videos_summary">वीडियो को दबाए रखने पर वीडियो सेव करें जोड़ता है।</string>
+    <string name="save_video">वीडियो सेव करें</string>
+    <string name="download_folder">डाउनलोड फ़ोल्डर</string>
+    <string name="download_folder_summary">सेव किए गए वीडियो कहाँ जाएँ। गैलरी का डिफ़ॉल्ट रखें या कोई फ़ोल्डर चुनें।</string>
+    <string name="section_links">लिंक</string>
+    <string name="open_links_externally">लिंक ब्राउज़र में खोलें</string>
+    <string name="open_links_externally_summary">Threads और Instagram के पेज ऐप में ही रहते हैं।</string>
 </resources>

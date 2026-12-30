@@ -4,6 +4,7 @@
 
 package app.reseam.patches.youtube.video.speed
 
+import app.reseam.patch.PatchRuntime
 import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.before
@@ -17,10 +18,11 @@ import app.reseam.patch.dex.parameterTypes
 import app.reseam.patch.dex.returnType
 import app.reseam.patch.field
 import app.reseam.patch.method
+import app.reseam.patch.methods
 import app.reseam.patch.patch
 import app.reseam.patch.point
+import app.reseam.patch.points
 import app.reseam.patch.settings.section
-import app.reseam.patch.types.MethodRef
 import app.reseam.patch.types.NewField
 import app.reseam.patches.youtube.YouTubePatchStrings
 import app.reseam.patches.youtube.core.YOUTUBE
@@ -31,6 +33,8 @@ import app.reseam.patches.youtube.internal.hookLithoText
 import app.reseam.patches.youtube.internal.lithoRecyclerViewBinder
 import app.reseam.patches.youtube.internal.lithoTextHook
 import app.reseam.patches.youtube.internal.playbackRateSetter
+import app.reseam.patches.youtube.internal.tapAndHoldSpeed
+import app.reseam.patches.youtube.internal.tapAndHoldSpeedLiteral
 import app.reseam.patches.youtube.internal.videoInformationHook
 import app.reseam.patches.youtubecommon.lithoFilter
 import app.reseam.patches.youtubecommon.registerLithoFilter
@@ -72,29 +76,8 @@ private val serverSpeedCount = speedArrayGenerator
 
 private val generatedSpeedCount = speedArrayGenerator.point("generated playback speed count") { literal(7) }
 
-private val tapAndHoldSpeed = method("tap and hold playback speed") {
-    name("run")
-    flags(AccessFlags.PUBLIC or AccessFlags.FINAL)
-    returns(Type.Void)
-    params()
-    literals(2.0f.toRawBits().toLong())
-    calls(MethodRef("Landroid/os/Handler;", "removeCallbacks", "(Ljava/lang/Runnable;)V"))
-}
-
-private val tapAndHoldSpeedLiteral = tapAndHoldSpeed.point("tap and hold speed literal") {
-    opcode(Opcode.CONST_HIGH16)
-    literal((2.0f.toRawBits()).toLong())
-}.captureAs("tapSpeed", Type.Float)
-
-// The quality menu can already have inserted its listener immediately before this call. Anchor
-// the stable framework call itself so both filters can share the binder without re-matching the
-// now-edited four-instruction sequence.
-private val playbackSpeedRecyclerViewAttached = lithoRecyclerViewBinder.point("playback speed recycler view attached") {
-    invokeVirtual {
-        owner("android.support.v7.widget.RecyclerView")
-        paramCount(1)
-        returns(Type.Void)
-    }
+private val tapAndHoldComparisons = tapAndHoldSpeed.points("tap and hold speed comparison") {
+    opcode(Opcode.CMPL_FLOAT)
 }
 
 val customPlaybackSpeed = patch(YouTubePatchStrings.customPlaybackSpeed) {
@@ -162,14 +145,53 @@ val customPlaybackSpeed = patch(YouTubePatchStrings.customPlaybackSpeed) {
             returnVoid()
         }
 
-        tapAndHoldSpeedLiteral.after {
+        tapAndHoldSpeedLiteral.captureAs("tapSpeed", Type.Float).after {
             capture("tapSpeed").assign(CustomPlaybackSpeed.getTapAndHoldSpeed())
         }
+        tapAndHoldComparisons.forEach {
+            captureAs("comparison", Type.Int).after {
+                capture("comparison").assign(CustomPlaybackSpeed.compareToTapAndHoldSpeed(capture("comparison")))
+            }
+        }
+        // The server draws the label over the player; the one on the seekbar is the app's own.
         hookLithoText(CustomPlaybackSpeed.onLithoTextLoaded)
+        val tapAndHoldLabel = requireNotNull(resources.id("string", "speedmaster_edu_text")) {
+            "string/speedmaster_edu_text is missing"
+        }.toLong()
+        replaceTapAndHoldLabel(tapAndHoldLabel)
+        speedUpShorts()
 
-        playbackSpeedRecyclerViewAttached.before {
+        lithoRecyclerViewBinder.before {
             CustomPlaybackSpeed.onFlyoutMenuCreate(param(1))
         }
         registerLithoFilter(PlaybackSpeedMenuFilter)
     }
 }
+
+private fun replaceTapAndHoldLabel(label: Long) {
+    methods("tap and hold speed labels") { literals(label) }.points("tap and hold speed label") {
+        invokeVirtual { name("getString"); params(Type.Int); returns(Type.String) }
+        argument(1) { literal(label) }
+    }.forEach {
+        next { resultOf(Type.String) }.captureAs("label").after {
+            capture("label").assign(CustomPlaybackSpeed.tapAndHoldLabel(capture("label")))
+        }
+    }
+}
+
+// Holding a Short has its own speed and labels. Older releases only open the Short's menu.
+private fun PatchRuntime.speedUpShorts() {
+    val chip = resources.id("string", "reel_speedmaster_indicator_text")?.toLong() ?: return
+    val hint = resources.id("string", "shorts_speedmaster_edu_lock_text")?.toLong() ?: error("string/shorts_speedmaster_edu_lock_text is missing")
+    replaceTapAndHoldLabel(chip)
+    method("Shorts hold hint") { literals(hint) }.point("Shorts hold hint text") {
+        invokeVirtual { owner(TEXT_VIEW); name("setText"); params(Type.Int) }
+    }.captureArgumentAs("hint", 0, TEXT_VIEW).after { CustomPlaybackSpeed.onShortsHoldHint(capture("hint")) }
+    method("Shorts hold speed") { literals(SHORTS_HOLD_LOG_ID, 2.0f.toRawBits().toLong()) }.point("Shorts hold speed literal") {
+        opcode(Opcode.CONST_HIGH16)
+        literal(2.0f.toRawBits().toLong())
+    }.captureAs("holdSpeed", Type.Float).after { capture("holdSpeed").assign(CustomPlaybackSpeed.getTapAndHoldSpeed()) }
+}
+
+private const val TEXT_VIEW = "android.widget.TextView"
+private const val SHORTS_HOLD_LOG_ID = 307700L

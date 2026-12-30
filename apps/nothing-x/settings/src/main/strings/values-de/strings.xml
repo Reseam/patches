@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_watches">Uhren</string>
+    <string name="show_k1_tokens">K1-Token anzeigen</string>
+    <string name="k1_tokens">K1-Token</string>
+    <string name="k1_tokens_copy">Tippe auf ein Token, um es zu kopieren.</string>
+    <string name="k1_tokens_empty">Verbinde deine Uhr zuerst in Nothing X.</string>
+    <string name="k1_tokens_failed">Die gespeicherten Token können nicht gelesen werden.</string>
+    <string name="k1_token_copied">K1-Token kopiert</string>
+    <string name="close">Schließen</string>
+</resources>

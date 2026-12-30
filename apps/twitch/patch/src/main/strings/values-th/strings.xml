@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">บล็อกโฆษณาที่ฝังไว้</string>
-    <string name="block_embedded_ads_description">เล่นสตรีมสดโดยไม่มีโฆษณาที่แทรกอยู่ ผ่านพร็อกซีของบุคคลที่สามหรือเครื่องเล่นแบบป็อปเอาต์ของ Twitch</string>
+    <string name="block_embedded_ads_description">เล่นสตรีมสดโดยไม่มีโฆษณาที่แทรกอยู่ ผ่านพร็อกซีของบุคคลที่สาม หรือจากการบันทึกของ Twitch เองและเครื่องเล่นอื่นของ Twitch</string>
     <string name="block_video_ads">บล็อกโฆษณาวิดีโอ</string>
     <string name="block_video_ads_description">บล็อกโฆษณาที่ Twitch ขอเอง แต่โฆษณาภายในไลฟ์สตรีมต้องใช้ \"บล็อกโฆษณาที่ฝังไว้\"</string>
     <string name="ignore_ad_events">ไม่สนใจเหตุการณ์โฆษณา</string>

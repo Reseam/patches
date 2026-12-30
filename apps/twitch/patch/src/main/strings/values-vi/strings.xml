@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">Chặn quảng cáo nhúng</string>
-    <string name="block_embedded_ads_description">Phát trực tiếp mà không có quảng cáo bên trong, qua một proxy bên thứ ba hoặc trình phát popout của Twitch.</string>
+    <string name="block_embedded_ads_description">Phát trực tiếp mà không có quảng cáo bên trong, qua một proxy bên thứ ba hoặc từ bản ghi của chính Twitch và các trình phát khác.</string>
     <string name="block_video_ads">Chặn quảng cáo video</string>
     <string name="block_video_ads_description">Chặn quảng cáo do chính Twitch yêu cầu, nhưng quảng cáo bên trong buổi phát trực tiếp cần Chặn quảng cáo nhúng.</string>
     <string name="ignore_ad_events">Bỏ qua sự kiện quảng cáo</string>

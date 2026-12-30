@@ -103,7 +103,7 @@
     <string name="save_files_to_downloads">Save files to Downloads</string>
     <string name="save_files_to_downloads_description">Saves files you download from posts to the Downloads folder.</string>
     <string name="download_media">Download media</string>
-    <string name="download_media_description">Adds Save to the menu of any story and Download to feed videos.</string>
+    <string name="download_media_description">Adds Save to the menu of any story and Download to videos, reels and photos.</string>
     <string name="remember_playback_speed">Remember playback speed</string>
     <string name="remember_playback_speed_description">Keeps the speed you pick for the next Reels and videos.</string>
     <string name="hide_get_messenger_card">Hide Get Messenger card</string>
@@ -150,4 +150,8 @@
     <string name="custom_profile_counts_description">Shows counts you type on your own profile, on this phone only.</string>
     <string name="search_filter_tabs">Search filter tabs</string>
     <string name="search_filter_tabs_description">Adds Posts and Videos to the filters above search results.</string>
+    <string name="mark_notifications_read">Mark all notifications as read</string>
+    <string name="mark_notifications_read_description">Adds a button to the Notifications tab that marks everything as read.</string>
+    <string name="clear_notifications">Clear all notifications</string>
+    <string name="clear_notifications_description">Adds a button to the Notifications tab that removes up to 50 notifications at a time. Facebook may ban accounts that use it.</string>
 </resources>

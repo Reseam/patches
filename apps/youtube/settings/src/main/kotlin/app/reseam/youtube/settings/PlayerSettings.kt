@@ -13,8 +13,11 @@ object PlayerSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val disableSignInToTvPopup by toggle(default = false)
     val disableAmbientMode by toggle(default = false)
     val disableAutoplayInPlaylists by toggle(default = false)
+    val disableAutoplayInPlaylistsButton by toggle(default = false)
     val disableInactivityPause by toggle(default = false)
     val playPlaylistsInReverse by toggle(default = false)
+    val playPlaylistsInReverseButton by toggle(default = false)
+    val skipMembersOnlyVideos by toggle(default = false)
     val disableFullscreenAmbientMode by toggle(default = true)
     val hideChannelBar by toggle(default = false)
     val hideChannelWatermark by toggle(default = true)
@@ -56,6 +59,18 @@ object PlayerSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val hideMiniplayerSubtext by toggle(default = false)
     val miniplayerWidthDip by text(default = "192")
     val compactMiniplayer by toggle(default = false)
+    val disableMiniplayer by toggle(default = false)
+    val continueWatching by
+        choice(
+            default = "DEFAULT",
+            choices =
+                listOf(
+                    Choice("DEFAULT", YouTubeStrings.continueWatchingDefault),
+                    Choice("ALWAYS", YouTubeStrings.continueWatchingAlways),
+                    Choice("OFF", YouTubeStrings.continueWatchingOff),
+                ),
+        )
     val loopVideo by toggle(default = false)
     val loopVideoButton by toggle(default = false)
+    val saveKidsVideos by toggle(default = false)
 }

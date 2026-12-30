@@ -6,4 +6,8 @@
     <string name="disable_autoplay_description">يمنع تشغيل الفيديوهات تلقائيًا في الخلاصة.</string>
     <string name="settings_entry">مدخل إعدادات Reseam</string>
     <string name="settings_entry_description">يضيف «إعدادات Reseam» إلى إعدادات Threads.</string>
+    <string name="download_videos">تنزيل الفيديوهات</string>
+    <string name="download_videos_description">يضيف «حفظ الفيديو» إلى القائمة التي تظهر عند الضغط مع الاستمرار على فيديو.</string>
+    <string name="open_links_externally">فتح الروابط في المتصفح</string>
+    <string name="open_links_externally_description">يفتح الروابط في متصفحك بدلًا من متصفح Threads، دون تتبّع Meta للنقرات.</string>
 </resources>

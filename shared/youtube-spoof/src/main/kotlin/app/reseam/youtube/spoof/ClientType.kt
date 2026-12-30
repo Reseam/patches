@@ -102,6 +102,7 @@ internal enum class ClientType(
         false,
         { SpoofStrings.spoofClientTvSimply },
         clientVersion = "1.0",
+        multiAudioTracks = true,
     ),
     IOS_PRODUCER(
         "ios_producer",
@@ -167,6 +168,7 @@ internal enum class ClientType(
         false,
         { SpoofStrings.spoofClientTvUnplugged },
         clientVersion = "6.36",
+        multiAudioTracks = true,
         requiresAccount = true,
     );
 

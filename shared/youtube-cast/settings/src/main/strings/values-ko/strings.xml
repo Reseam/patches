@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="cast_without_ads">광고 없이 전송</string>
+    <string name="cast_without_ads_summary">휴대전화를 거쳐 재생되므로 휴대전화가 같은 Wi-Fi에 연결되어 있어야 합니다.</string>
+    <string name="cast_to">전송할 기기</string>
+    <string name="cast_searching">기기를 찾는 중</string>
+    <string name="cast_nothing_found">기기를 찾을 수 없음</string>
+    <string name="cast_nothing_found_summary">휴대전화를 TV나 스피커와 같은 Wi-Fi에 연결하세요.</string>
+    <string name="cast_allow">네트워크 액세스 허용</string>
+    <string name="cast_allow_summary">TV나 스피커를 찾는 데 필요합니다.</string>
+    <string name="cast_app_casting">앱 자체 전송</string>
+    <string name="cast_app_casting_summary">광고가 표시됨</string>
+    <string name="cast_casting">전송</string>
+    <string name="cast_empty">연결되었습니다. 재생을 시작하세요.</string>
+    <string name="cast_loading">로드 중</string>
+    <string name="cast_playing">재생 중</string>
+    <string name="cast_paused">일시중지됨</string>
+    <string name="cast_on_phone">이 항목은 휴대전화에서 재생됩니다</string>
+    <string name="cast_volume">볼륨</string>
+    <string name="cast_stop">전송 중지</string>
+    <string name="cast_not_possible">광고 없이 전송할 수 없어 휴대전화에서 재생합니다.</string>
+    <string name="cast_lost"><xliff:g id="device">%1$s</xliff:g> 연결이 끊어짐</string>
+</resources>

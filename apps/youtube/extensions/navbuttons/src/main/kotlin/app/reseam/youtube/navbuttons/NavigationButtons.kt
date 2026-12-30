@@ -20,7 +20,7 @@ import app.reseam.youtube.settings.AppearanceSettings
 
 @Export
 fun navigationTabCreated(button: NavigationButton?, view: View?) {
-    val hidden = hiddenTabs[button]?.invoke() == true
+    val hidden = button?.isHidden == true
     Logger.debug { "Navigation button created: $button hidden=$hidden" }
     if (hidden) view?.visibility = View.GONE
 }
@@ -125,12 +125,14 @@ private enum class ToolbarButton(
     }
 }
 
-private val hiddenTabs =
-    mapOf(
-        NavigationButton.HOME to { AppearanceSettings.hideHomeButton.value },
-        NavigationButton.SHORTS to { AppearanceSettings.hideShortsButton.value },
-        NavigationButton.CREATE to { AppearanceSettings.hideCreateButton.value },
-        NavigationButton.SUBSCRIPTIONS to { AppearanceSettings.hideSubscriptionsButton.value },
-        NavigationButton.NOTIFICATIONS to { AppearanceSettings.hideNotificationsButton.value },
-        NavigationButton.LIBRARY to { AppearanceSettings.hideLibraryButton.value },
-    )
+internal val NavigationButton.isHidden: Boolean
+    get() =
+        when (this) {
+            NavigationButton.HOME -> AppearanceSettings.hideHomeButton.value
+            NavigationButton.SHORTS -> AppearanceSettings.hideShortsButton.value
+            NavigationButton.CREATE -> AppearanceSettings.hideCreateButton.value
+            NavigationButton.EXPLORE -> false
+            NavigationButton.SUBSCRIPTIONS -> AppearanceSettings.hideSubscriptionsButton.value
+            NavigationButton.NOTIFICATIONS -> AppearanceSettings.hideNotificationsButton.value
+            NavigationButton.LIBRARY -> AppearanceSettings.hideLibraryButton.value
+        }

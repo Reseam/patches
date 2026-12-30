@@ -4,7 +4,6 @@
 package app.reseam.youtube.hidelayout
 
 import app.reseam.youtube.litho.FilterRule
-import app.reseam.youtube.litho.LithoComponent
 
 /** A video, channel or Shorts card at the top of a feed or search result. */
 internal val rootCards =
@@ -15,6 +14,7 @@ internal val rootCards =
         "video_with_context.e",
         "related_video_with_context.e",
         "video_lockup_with_attachment.e",
+        "lockup.e",
         "compact_video.e",
         "inline_shorts",
         "shorts_video_cell",
@@ -22,7 +22,3 @@ internal val rootCards =
     ) {
         it.index == 0
     }
-
-// A tree's parts match too but carry only their own data; the root carries the whole tree.
-internal val LithoComponent.isTreeRoot: Boolean
-    get() = '.' !in path.substringAfter(identifier)

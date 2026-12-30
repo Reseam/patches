@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_watches">手表</string>
+    <string name="show_k1_tokens">显示 K1 令牌</string>
+    <string name="k1_tokens">K1 令牌</string>
+    <string name="k1_tokens_copy">点按令牌即可复制。</string>
+    <string name="k1_tokens_empty">请先在 Nothing X 中连接手表。</string>
+    <string name="k1_tokens_failed">无法读取存储的令牌。</string>
+    <string name="k1_token_copied">已复制 K1 令牌</string>
+    <string name="close">关闭</string>
+</resources>

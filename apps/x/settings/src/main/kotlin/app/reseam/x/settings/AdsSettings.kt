@@ -14,4 +14,5 @@ object AdsSettings : SettingsGroup(XStrings, X_KEYS) {
     val hideAppOpenPaywall by toggle(default = true, icon = Vector.lucide("lock"))
     val unlockPremium by toggle(default = true, icon = Vector.lucide("badge-check"))
     val hideNotificationPrompts by toggle(default = true, icon = Vector.lucide("bell-off"))
+    val hideMoney by toggle(default = false, icon = Vector.lucide("wallet"))
 }

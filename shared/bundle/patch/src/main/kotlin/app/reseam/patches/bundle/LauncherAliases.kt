@@ -49,11 +49,19 @@ fun PatchRuntime.addLauncherAliases(
         }
 
         // Remove MAIN from the original entry so Android exposes one launcher entry.
-        original.children
-            .firstOrNull { filter ->
-                filter.tag == "intent-filter" &&
-                    filter.children.any { it.tag == "action" && it["android:name"] == "android.intent.action.MAIN" }
-            }
-            ?.remove()
+        original.children.firstOrNull { it.isLauncherFilter() }?.remove()
+
+        // The app's own alternate icons are launcher aliases it enables at runtime, which would add a second entry.
+        findByAttribute("android:targetActivity", activity)
+            .filter { alias -> alias.tag == "activity-alias" && aliases.none { it.name == alias["android:name"] } }
+            .flatMap { it.children }
+            .filter { it.isLauncherFilter() }
+            .forEach { it.remove() }
     }
 }
+
+/** Whether this intent filter puts its activity in the launcher. */
+fun XmlElement.isLauncherFilter(): Boolean =
+    tag == "intent-filter" &&
+        children.any { it.tag == "action" && it["android:name"] == "android.intent.action.MAIN" } &&
+        children.any { it.tag == "category" && it["android:name"] == "android.intent.category.LAUNCHER" }

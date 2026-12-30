@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="clear_all">Hapus semua</string>
+    <string name="mark_all_as_read">Tandai semua telah dibaca</string>
+    <string name="clear_title">Hapus notifikasi?</string>
+    <plurals name="clear_message">
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> notifikasi akan dihapus satu per satu.</item>
+    </plurals>
+    <string name="remove">Hapus</string>
+    <string name="cancel">Batal</string>
+    <string name="nothing_to_remove">Tidak ada notifikasi untuk dihapus</string>
+    <plurals name="removed">
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> notifikasi dihapus</item>
+    </plurals>
+    <plurals name="stopped">
+        <item quantity="other">Dihentikan. <xliff:g id="count">%d</xliff:g> notifikasi dihapus</item>
+    </plurals>
+</resources>

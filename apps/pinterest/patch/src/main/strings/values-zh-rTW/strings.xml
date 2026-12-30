@@ -5,7 +5,7 @@
     <string name="settings_entry">Reseam 設定入口</string>
     <string name="settings_entry_description">在 Pinterest 的設定中新增 Reseam 設定。</string>
     <string name="download_board">下載圖版</string>
-    <string name="download_board_description">下載圖版中已載入的 Pin。</string>
+    <string name="download_board_description">下載圖版或收件匣中的更新已載入的 Pin。</string>
     <string name="download_pins">下載 Pin</string>
     <string name="download_pins_description">以原始圖片和影片下載 Pin。</string>
     <string name="hide_ads">隱藏廣告</string>
@@ -22,4 +22,6 @@
     <string name="hide_screenshot_share_description">隱藏截圖後出現的分享選單。</string>
     <string name="disable_update_prompts">停用更新提示</string>
     <string name="disable_update_prompts_description">不再顯示更新提示。</string>
+    <string name="theme">主題</string>
+    <string name="theme_description">新增純黑深色模式。</string>
 </resources>

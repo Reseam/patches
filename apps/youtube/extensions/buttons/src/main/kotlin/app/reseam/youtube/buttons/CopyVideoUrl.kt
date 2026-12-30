@@ -37,7 +37,7 @@ private enum class Format(
         "reseam_copy_video_url_timestamp_button",
         { PlayerControlsSettings.copyVideoUrlTimestamp.value },
         { YouTubeStrings.copyVideoUrlCopiedWithTimestamp },
-        { if (it > 0) "?t=$it" else "" },
+        { if (it > 0) "?t=${linkTime(it)}" else "" },
     );
 
     val longClickFormat: Format
@@ -47,6 +47,12 @@ private enum class Format(
                 TIMESTAMP -> URL
             }
 }
+
+/** The time as YouTube links take it, such as 1h1m25s. */
+private fun linkTime(seconds: Long): String =
+    listOf(seconds / 3600 to "h", seconds / 60 % 60 to "m", seconds % 60 to "s")
+        .filter { (amount, _) -> amount > 0 }
+        .joinToString("") { (amount, unit) -> "$amount$unit" }
 
 @Export
 @JvmName("initialize")

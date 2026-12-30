@@ -6,4 +6,8 @@
     <string name="disable_autoplay_description">Mencegah video di feed diputar sendiri.</string>
     <string name="settings_entry">Entri setelan Reseam</string>
     <string name="settings_entry_description">Menambahkan Setelan Reseam ke setelan Threads.</string>
+    <string name="download_videos">Download video</string>
+    <string name="download_videos_description">Menambahkan Simpan video ke menu yang muncul saat Anda menahan video.</string>
+    <string name="open_links_externally">Buka link di browser</string>
+    <string name="open_links_externally_description">Membuka link di browser Anda, bukan di browser Threads, tanpa pelacakan klik Meta.</string>
 </resources>

@@ -9,8 +9,6 @@
     <string name="show_posted_date">Показувати дату публікації</string>
     <string name="posted_on">Опубліковано <xliff:g id="date">%1$s</xliff:g></string>
     <string name="hide_surveys">Приховати запрошення до опитувань</string>
-    <string name="download_started">Завантаження</string>
-    <string name="download_unavailable">Немає чого завантажувати</string>
     <plurals name="download_board_started">
         <item quantity="one">Завантаження <xliff:g id="count">%1$d</xliff:g> піна</item>
         <item quantity="few">Завантаження <xliff:g id="count">%1$d</xliff:g> пінів</item>
@@ -26,11 +24,14 @@
     <string name="save_media_all">Зберегти все</string>
     <string name="download_folder">Папка завантажень</string>
     <string name="download_folder_summary">Куди зберігаються піни. Залиште стандартну галерею або виберіть папку.</string>
+    <string name="amoled">Чорний AMOLED</string>
+    <string name="amoled_summary">Фон у темному режимі стає чисто чорним.</string>
     <string name="section_downloads">Завантаження</string>
     <string name="section_feed">Стрічка</string>
     <string name="section_closeup">Крупний план</string>
     <string name="section_images">Зображення</string>
     <string name="section_sharing">Поширення</string>
     <string name="section_prompts">Запити</string>
+    <string name="section_theme">Тема</string>
     <string name="section_updates">Оновлення</string>
 </resources>

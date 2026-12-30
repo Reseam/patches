@@ -5,6 +5,7 @@ package app.reseam.patches.youtube.misc
 
 import app.reseam.patch.Type
 import app.reseam.patch.after
+import app.reseam.patch.dex.Method
 import app.reseam.patch.klass
 import app.reseam.patch.methods
 import app.reseam.patch.patch
@@ -32,23 +33,28 @@ val featureFlagOverrides = patch(YouTubePatchStrings.featureFlagOverrides) {
         methods("booleanFeatureFlag") {
             inClass(accessors)
             hasParam(Type.Long)
-            custom { parameterTypes.first() == Type.Long || parameterTypes.drop(1) == listOf(Type.Long, Type.Boolean) }
+            custom { isFlagAccessor(Type.Boolean) }
             returns(Type.Boolean)
         }.forEach {
-            // Older releases pass the flag store before the id to static accessors.
             val id = parameterTypes.indexOf(Type.Long)
             after { returnValue(FeatureFlags.booleanOverride(param(id), result)) }
         }
         methods("stringFeatureFlag") {
             inClass(accessors)
             hasParam(Type.Long)
-            custom { parameterTypes.first() == Type.Long || parameterTypes.drop(1) == listOf(Type.Long, Type.String) }
+            custom { isFlagAccessor(Type.String) }
             returns(Type.String)
         }.forEach {
             val id = parameterTypes.indexOf(Type.Long)
             after { returnValue(FeatureFlags.stringOverride(param(id), result)) }
         }
     }
+}
+
+// The id is first, or follows the flag store or a cache slot; the default, when there is one, comes last.
+private fun Method.isFlagAccessor(value: String): Boolean {
+    val id = parameterTypes.indexOf(Type.Long)
+    return id <= 1 && parameterTypes.drop(id + 1) in listOf(emptyList(), listOf(value))
 }
 
 // The proto readers identify one shared accessor class; older releases have several specialisations.

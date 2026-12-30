@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Reseam 설정 항목</string>
+    <string name="settings_entry_description">Nothing X 아이콘을 길게 누르면 열리는 메뉴에 Reseam 설정을 추가합니다.</string>
+    <string name="show_k1_tokens">K1 토큰 표시</string>
+    <string name="show_k1_tokens_description">Gadgetbridge 같은 앱에서 요구하는, 페어링된 각 시계의 K1 토큰을 표시합니다.</string>
+    <string name="sign_in_with_google">Google 계정으로 로그인</string>
+    <string name="sign_in_with_google_description">Google 로그인이 다시 작동하게 합니다. 처음 로그인할 때 설치되는 작은 도우미 앱 Reseam Keyring을 사용합니다.</string>
+</resources>

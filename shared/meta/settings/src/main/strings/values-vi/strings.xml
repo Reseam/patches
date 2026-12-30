@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="clear_all">Xóa tất cả</string>
+    <string name="mark_all_as_read">Đánh dấu tất cả là đã đọc</string>
+    <string name="clear_title">Xóa thông báo?</string>
+    <plurals name="clear_message">
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> thông báo sẽ được gỡ lần lượt.</item>
+    </plurals>
+    <string name="remove">Gỡ</string>
+    <string name="cancel">Hủy</string>
+    <string name="nothing_to_remove">Không có thông báo nào để gỡ</string>
+    <plurals name="removed">
+        <item quantity="other">Đã gỡ <xliff:g id="count">%d</xliff:g> thông báo</item>
+    </plurals>
+    <plurals name="stopped">
+        <item quantity="other">Đã dừng. Đã gỡ <xliff:g id="count">%d</xliff:g> thông báo</item>
+    </plurals>
+</resources>

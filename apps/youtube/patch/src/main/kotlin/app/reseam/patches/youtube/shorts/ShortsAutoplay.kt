@@ -18,6 +18,7 @@ import app.reseam.patches.youtube.YouTubePatchStrings
 import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.patches.youtube.core.YouTubeSettingsPages
 import app.reseam.patches.youtube.core.youTubeSettings
+import app.reseam.patches.youtube.internal.engagementPanelHook
 import app.reseam.patches.youtube.internal.mainActivityHook
 import app.reseam.youtube.settings.ShortsSettings
 import app.reseam.youtube.settings.YouTubeStrings
@@ -41,6 +42,12 @@ private val decodeRepeatBehavior = method("decode Shorts repeat behavior") {
 private val shortsRepeatPolicy = method("Shorts repeat policy") {
     calls(decodeRepeatBehavior)
     returns(repeatBehavior.descriptor)
+}
+
+private val chooseRepeat = method("choose Shorts repeat") {
+    calls(shortsRepeatPolicy)
+    params()
+    returns(Type.Void)
 }
 
 private val playbackEndListener = klass("Shorts playback end listener") {
@@ -72,11 +79,16 @@ private val legacyController = legacyPlaybackEnd.point("Shorts sequence controll
 val shortsAutoplay = patch(YouTubePatchStrings.shortsAutoplay) {
     description(YouTubePatchStrings.shortsAutoplayDescription)
     compatibleWith(YOUTUBE)
-    dependsOn(youTubeSettings, mainActivityHook)
+    dependsOn(youTubeSettings, mainActivityHook, engagementPanelHook)
     settings(youTubeSettings, section(YouTubeSettingsPages.Shorts, YouTubeStrings.sectionShorts, ShortsSettings.shortsAutoplay, ShortsSettings.shortsAutoplayBackground))
 
     execute {
         if (nativeAutoAdvance.all.isNotEmpty()) {
+            ShortsAutoplay.chooseRepeat.implement {
+                param(0).cast(chooseRepeat.owner).call(chooseRepeat)
+                returnVoid()
+            }
+            chooseRepeat.before { ShortsAutoplay.repeatChosen(thisObject) }
             shortsRepeatPolicy.after {
                 result.assign(
                     ShortsAutoplay.changeRepeatBehavior(result).cast(repeatBehavior.descriptor),

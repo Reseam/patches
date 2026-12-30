@@ -93,9 +93,11 @@ val hideAds = patch(YouTubePatchStrings.hideAds) {
             }
         }
 
-        gate(AdsSettings.hideYouTubePremiumPromotions) {
-            premiumViewMeasured.after {
-                thisObject.callVirtual("android.view.View", "setMeasuredDimension", "(II)V", int(0), int(0))
+        if (bytecode.findClass(COMPACT_PREMIUM_OFFER) != null) {
+            gate(AdsSettings.hideYouTubePremiumPromotions) {
+                premiumViewMeasured.after {
+                    thisObject.callVirtual("android.view.View", "setMeasuredDimension", "(II)V", int(0), int(0))
+                }
             }
         }
 
@@ -152,8 +154,10 @@ val hideAds = patch(YouTubePatchStrings.hideAds) {
     }
 }
 
+private const val COMPACT_PREMIUM_OFFER = "com.google.android.apps.youtube.app.red.presenter.CompactYpcOfferModuleView"
+
 private val premiumViewMeasured = method("premiumViewMeasured") {
-    inClass(klass("com.google.android.apps.youtube.app.red.presenter.CompactYpcOfferModuleView"))
+    inClass(klass(COMPACT_PREMIUM_OFFER))
     name("onMeasure")
     params(Type.Int, Type.Int)
     returns(Type.Void)

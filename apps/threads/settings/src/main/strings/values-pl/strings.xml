@@ -5,4 +5,13 @@
     <string name="disable_video_autoplay">Wyłącz autoodtwarzanie filmów</string>
     <string name="disable_video_autoplay_summary">Filmy w aktualnościach są odtwarzane dopiero po dotknięciu.</string>
     <string name="section_playback">Odtwarzanie</string>
+    <string name="section_downloads">Pobrane</string>
+    <string name="save_videos">Zapisuj filmy</string>
+    <string name="save_videos_summary">Dodaje Zapisz film po przytrzymaniu filmu.</string>
+    <string name="save_video">Zapisz film</string>
+    <string name="download_folder">Folder pobranych</string>
+    <string name="download_folder_summary">Miejsce zapisu filmów. Zostaw domyślną galerię lub wybierz folder.</string>
+    <string name="section_links">Linki</string>
+    <string name="open_links_externally">Otwieraj linki w przeglądarce</string>
+    <string name="open_links_externally_summary">Strony Threads i Instagrama pozostają w aplikacji.</string>
 </resources>

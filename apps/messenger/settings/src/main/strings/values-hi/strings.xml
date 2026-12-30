@@ -82,6 +82,8 @@
     <string name="hide_story_tray">स्टोरी ट्रे छिपाएँ</string>
     <string name="hide_create_story">स्टोरी बनाएँ छिपाएँ</string>
     <string name="hide_create_story_summary">आपकी अपनी स्टोरी और नोट भी साथ में छिप जाते हैं।</string>
+    <string name="hide_online_status">छिपाएँ कि कौन ऑनलाइन है</string>
+    <string name="hide_online_status_summary">आपका अपना स्टेटस नहीं बदलता।</string>
     <string name="hide_inbox_tabs">इनबॉक्स टैब छिपाएँ</string>
     <string name="hide_recent_reels">खोज में हाल की रील छिपाएँ</string>
     <string name="hide_instants">Instants छिपाएँ</string>
@@ -244,6 +246,10 @@
     <string name="quiet_from">शांत शुरू होने का समय</string>
     <string name="quiet_from_summary">22:00 जैसा कोई समय।</string>
     <string name="quiet_until">शांत खत्म होने का समय</string>
+    <string name="mark_all_as_read">“सभी को पढ़ा हुआ मार्क करें” दिखाएँ</string>
+    <string name="mark_all_as_read_summary">नोटिफ़िकेशन टैब में।</string>
+    <string name="clear_all_notifications">“सभी हटाएँ” दिखाएँ</string>
+    <string name="clear_all_notifications_summary">नोटिफ़िकेशन टैब में। हर नोटिफ़िकेशन के लिए एक अनुरोध भेजता है। Messenger आपका अकाउंट बैन कर सकता है।</string>
     <string name="quiet_calls">शांत इनकमिंग कॉल</string>
     <string name="quiet_calls_summary">कॉल फिर भी नोटिफ़िकेशन शेड और चैट में दिखती हैं।</string>
     <string name="sounds_folder">आवाज़ों का फ़ोल्डर</string>
@@ -276,14 +282,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">कस्टम</string>
     <string name="custom_accent_color">कस्टम एक्सेंट रंग</string>
-    <string name="custom_accent_color_summary">कोई hex रंग, जैसे #0866FF, जो तब इस्तेमाल होता है जब एक्सेंट रंग कस्टम पर हो।</string>
+    <string name="custom_accent_color_summary">तब इस्तेमाल होता है जब एक्सेंट रंग कस्टम पर हो।</string>
     <string name="dark_background">डार्क मोड का बैकग्राउंड</string>
     <string name="dark_background_messenger">Messenger ग्रे</string>
     <string name="dark_background_black">पूरी तरह काला</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">कस्टम</string>
     <string name="custom_dark_background">कस्टम डार्क बैकग्राउंड</string>
-    <string name="custom_dark_background_summary">कोई hex रंग, जैसे #101418, जो तब इस्तेमाल होता है जब डार्क मोड का बैकग्राउंड कस्टम पर हो।</string>
+    <string name="custom_dark_background_summary">तब इस्तेमाल होता है जब डार्क मोड का बैकग्राउंड कस्टम पर हो।</string>
     <string name="header_words">हेडर के शब्द</string>
     <string name="header_words_summary">Messenger लोगो की जगह दिखते हैं। लोगो के लिए खाली छोड़ें।</string>
     <string name="header_folder">हेडर फ़ाइलों का फ़ोल्डर</string>
@@ -293,7 +299,7 @@
     <string name="header_color_white">सफ़ेद</string>
     <string name="header_color_custom">कस्टम</string>
     <string name="custom_header_color">हेडर का कस्टम रंग</string>
-    <string name="custom_header_color_summary">कोई hex रंग, जैसे #0866FF, जो तब इस्तेमाल होता है जब हेडर का रंग कस्टम पर हो।</string>
+    <string name="custom_header_color_summary">तब इस्तेमाल होता है जब हेडर का रंग कस्टम पर हो।</string>
     <string name="center_header">हेडर बीच में रखें</string>
     <string name="square_avatars">चौकोर प्रोफ़ाइल फ़ोटो</string>
     <string name="round_avatar_corners">कोने गोल करें</string>

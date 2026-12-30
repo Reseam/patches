@@ -49,9 +49,10 @@ private fun StringTrieSearch<Parameters>.register(
 }
 
 /** Returns the buffer the app is about to parse with the filters' tree rewrites applied, and remembers it. */
-@Export
-fun prepareProtoBuffer(buffer: ByteArray?): ByteArray? {
-    val identifier = buffer?.let(::identifierOf) ?: return buffer
+@Export fun prepareProtoBuffer(buffer: ByteArray?): ByteArray? = buffer?.let(::withTreeRewrites)
+
+internal fun withTreeRewrites(buffer: ByteArray): ByteArray {
+    val identifier = identifierOf(buffer) ?: return buffer
     val prepared =
         try {
             treeRewrites[identifier.substringBefore(".e")]?.fold(buffer) { tree, rewrite -> rewrite(tree) } ?: buffer
@@ -83,20 +84,21 @@ fun isFiltered(
     element: Any?,
 ): Boolean {
     if (identifier.isNullOrEmpty() || pathBuilder == null || pathBuilder.isEmpty()) return false
-    return try {
-        val identifiers = searchIndex
-        val accessibility =
-            listOfNotNull(accessibilityId, accessibilityText)
-                .filterNot { it.isBlank() }
-                .joinToString("|")
-        val parameters = Parameters(identifier, pathBuilder.toString(), accessibility, element)
-        identifiers.matches(identifier, parameters) ||
-            pathSearch.matches(parameters.path, parameters)
+    val accessibility = listOfNotNull(accessibilityId, accessibilityText).filterNot { it.isBlank() }.joinToString("|")
+    return isFiltered(Parameters(identifier, pathBuilder.toString(), accessibility) { encodeElement(element) })
+}
+
+/** Whether a filter hides the tree whose root is [element], named [identifier], going by the root alone. */
+internal fun isRootFiltered(identifier: String, element: ByteArray): Boolean =
+    "$identifier|".let { root -> isFiltered(Parameters(root, root, "") { element }) }
+
+private fun isFiltered(parameters: Parameters): Boolean =
+    try {
+        searchIndex.matches(parameters.identifier, parameters) || pathSearch.matches(parameters.path, parameters)
     } catch (ex: Exception) {
         Logger.error(ex) { "isFiltered failure" }
         false
     }
-}
 
 @Export
 fun layoutThreadCount(original: Int): Int {
@@ -111,14 +113,12 @@ private class Parameters(
     val identifier: String,
     val path: String,
     val accessibility: String,
-    element: Any?,
+    element: () -> ByteArray?,
 ) {
     private val buffer =
         lazy(LazyThreadSafetyMode.NONE) { withoutThemeResources(bufferFor(identifier)) }
     private val elementBuffer =
-        lazy(LazyThreadSafetyMode.NONE) {
-            encodeElement(element)?.let(::withoutThemeResources) ?: ByteArray(0)
-        }
+        lazy(LazyThreadSafetyMode.NONE) { element()?.let(::withoutThemeResources) ?: ByteArray(0) }
 
     fun isFiltered(
         filter: Filter,

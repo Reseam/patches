@@ -3,6 +3,7 @@
 
 package app.reseam.patches.youtube.layout
 
+import app.reseam.patch.MethodTarget
 import app.reseam.patch.PatchRuntime
 import app.reseam.patch.Type
 import app.reseam.patch.after
@@ -19,6 +20,9 @@ import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.patches.youtube.core.YouTubeSettingsPages
 import app.reseam.patches.youtube.core.youTubeSettings
 import app.reseam.patches.youtube.internal.mainActivityHook
+import app.reseam.patches.youtube.internal.miniplayerRectHook
+import app.reseam.patches.youtube.internal.miniplayerSizing
+import app.reseam.patches.youtube.internal.playerTypeHook
 import app.reseam.youtube.miniplayer.bindings.CompactMiniplayer
 import app.reseam.youtube.settings.PlayerSettings
 import app.reseam.youtube.settings.YouTubeStrings
@@ -26,16 +30,10 @@ import app.reseam.youtube.settings.YouTubeStrings
 val compactMiniplayer = patch(YouTubePatchStrings.compactMiniplayer) {
     description(YouTubePatchStrings.compactMiniplayerDescription)
     compatibleWith(YOUTUBE)
-    dependsOn(mainActivityHook)
+    dependsOn(mainActivityHook, miniplayerRectHook, playerTypeHook)
     settings(youTubeSettings, section(YouTubeSettingsPages.Player, YouTubeStrings.sectionMiniplayer, PlayerSettings.compactMiniplayer))
 
     execute {
-        val floatingRect = floatingRect()
-        floatingRect.before { param(0).assign(CompactMiniplayer.floatingRect(thisObject, param(0))) }
-        CompactMiniplayer.applyFloatingRect.implement {
-            param(0).cast(floatingRect.owner).call(floatingRect, param(1))
-            returnVoid()
-        }
         val sizing = miniplayerSizing()
         val inset = resources.id("dimen", "miniplayer_inset_offset")?.toLong() ?: error("dimen/miniplayer_inset_offset is missing")
         sizing.point("miniplayer inset") { literal(inset) }
@@ -53,16 +51,9 @@ val compactMiniplayer = patch(YouTubePatchStrings.compactMiniplayer) {
                 returnValue(CompactMiniplayer.touch(thisObject, param(0)))
             }
         }
-        videoMetadata.after { CompactMiniplayer.setMetadata(param(0), param(1)) }
-        controlsVideoState.before { CompactMiniplayer.setVideoState(param(0)) }
+        videoMetadata.after { CompactMiniplayer.onVideoMetadata(param(0), param(1)) }
+        playButtonState().before { CompactMiniplayer.setPlayButtonState(param(0)) }
     }
-}
-
-// Places the floating miniplayer: YouTube animates the player to this rect on minimize and from it on expand.
-private fun PatchRuntime.floatingRect() = method("miniplayer floating rect") {
-    inClass(klass(miniplayerSizing().owner))
-    params("android.graphics.Rect")
-    returns(Type.Void)
 }
 
 // Lays out the player, the miniplayer and the watch panel.
@@ -80,9 +71,14 @@ private val videoMetadata = method("miniplayer video metadata") {
     params(Type.String, Type.String, Type.Boolean)
 }
 
-// Sets the video state the player controls are drawn for.
-private val controlsVideoState = method("player controls video state") {
-    strings("Null videoState")
-    paramCount(1)
-    returns(Type.Void)
+// Draws the floating miniplayer's play button. It also follows a video that has never been opened in full.
+private fun PatchRuntime.playButtonState(): MethodTarget {
+    val labels = listOf("accessibility_play", "accessibility_pause").map {
+        resources.id("string", it)?.toLong() ?: error("string/$it is missing")
+    }
+    return method("miniplayer play button state") {
+        literals(*labels.toLongArray())
+        params(Type.Int, "java.lang.Runnable")
+        returns(Type.Void)
+    }
 }

@@ -3,60 +3,68 @@
 
 package app.reseam.discord.phoenix.features
 
-import android.net.Uri
-import app.reseam.discord.phoenix.Messages
-import app.reseam.discord.phoenix.Phoenix
-import app.reseam.discord.phoenix.discord.Message
-import app.reseam.discord.phoenix.host.BackgroundUploads
-import app.reseam.discord.phoenix.host.Host
-import app.reseam.discord.phoenix.rest.CreateMessage
-import app.reseam.discord.phoenix.rest.Rest
 import app.reseam.discord.phoenix.ui.View
+import app.reseam.discord.phoenix.ui.accessibilityId
+import app.reseam.discord.phoenix.ui.count
+import app.reseam.discord.phoenix.ui.first
 import app.reseam.discord.phoenix.ui.src
+import app.reseam.discord.phoenix.ui.text
 import app.reseam.discord.phoenix.ui.uri
-import java.util.concurrent.ConcurrentHashMap
-
-private const val MAX_MEDIA = 1000
+import app.reseam.discord.phoenix.ui.view
 
 private val MESSAGE_IDS = listOf(MessageTimestamp, MessageAuthor, MessageAvatar, MessageContent)
+private val MEDIA = listOf(VIDEO, IMAGE)
 
-// The message a chat row shows, by its header's ids first, since a reply's preview of another message is
-// text too. A row continuing its author's group with media alone has none, so it is known by its media.
+// A file's name comes before its size.
+private val FILE_NAME = view { matching(TEXT); first(); precedes(TEXT) }
+private val VOICE_SPEED = view { accessibilityId("voice-speed") }
+
+// Phoenix draws an upload of this phone before Discord has it as a message, with its progress or its failure.
+private val UNSENT = listOf(view { kind("ring") }, view { accessibilityIdStartingWith("failed-message-") })
+
+/**
+ * The message a chat row shows. A row continuing its author's group without text names none, and a file's name or size
+ * can repeat, so it is known by its attachment's address or else by its place in the list.
+ */
 internal object ChatRows {
-    private val byMedia = object : LinkedHashMap<String, Set<String>>(16, 0.75f, true) {
-        override fun removeEldestEntry(eldest: MutableMap.MutableEntry<String, Set<String>>) = size > MAX_MEDIA
-    }
+    fun messageOf(row: View): String? = (named(row) ?: placed(row))?.toString()
 
-    // What this client uploads it keeps showing from the picked file, by the name Discord stored it under.
-    private val uploads = ConcurrentHashMap<String, String>()
+    private fun named(row: View): Long? = MESSAGE_IDS.firstNotNullOfOrNull { ids -> row.find(ids.match)?.let(ids::keyOf) }?.toLong() ?: addressed(row)
 
-    init {
-        Phoenix.ungated {
-            Messages.edit { message -> mediaKeys(message).forEach { index(it, message.id) } }
-            Host.on(BackgroundUploads.Start) { upload ->
-                upload.file?.let { uploads[Uri.parse(upload.url).path!!.removePrefix("/")] = it }
-                true
-            }
-            Rest.onResponse(CreateMessage) { request, sent ->
-                request.body.attachments?.mapNotNull { it.uploadedFilename?.let(uploads::remove) }?.forEach { index(it, sent.body.id) }
+    // An attachment's address is its own message's, unless a forward of it shows it too.
+    private fun addressed(row: View): Long? = if (row.isMessage) GivenMessages.showing(mediaOf(row)).singleOrNull() else null
+
+    private fun placed(row: View): Long? {
+        val list = row.parent?.takeIf { it.kind == "list" && row.isMessage } ?: return null
+        val rows = list.children
+        val at = rows.indexOfFirst { it.id == row.id }
+        val above = (at - 1 downTo 0).firstNotNullOfOrNull { rows.namedAt(it) }
+        val below = (at + 1..rows.lastIndex).firstNotNullOfOrNull { rows.namedAt(it) }
+        val unnamed = rows.subList((above?.index ?: -1) + 1, below?.index ?: rows.size).filter { it.isMessage && UNSENT.none { unsent -> it.find(unsent) != null } }
+        val place = unnamed.indexOfFirst { it.id == row.id }
+        if (place < 0) return null
+        val looks = unnamed.map(::look)
+        val ends = below == null && (list.first ?: 0) + rows.size == list.count
+        val messages = GivenMessages.reading {
+            when {
+                above != null && (below != null || ends) -> RowPlaces.between(above.value, below?.value, looks)
+                above != null -> RowPlaces.below(above.value, looks)
+                below != null || ends -> RowPlaces.above(below?.value, looks)
+                else -> null
             }
         }
+        return messages?.get(place)
     }
 
-    fun messageOf(row: View): String? =
-        MESSAGE_IDS.firstNotNullOfOrNull { ids -> row.find(ids.match)?.let(ids::keyOf) }
-            ?: row.findAll(VIDEO).plus(row.findAll(IMAGE)).firstNotNullOfOrNull { media -> (media.src ?: media.uri)?.let { uri -> synchronized(byMedia) { byMedia[key(uri)] }?.singleOrNull() } }
+    private fun List<View>.namedAt(index: Int) = named(this[index])?.let { IndexedValue(index, it) }
 
-    private fun index(media: String, message: String) {
-        synchronized(byMedia) { byMedia.merge(key(media), setOf(message)) { ids, more -> ids + more } }
-    }
+    private fun look(row: View) = RowLook(
+        row.findAll(FILE_NAME).mapNotNull { it.text },
+        mediaOf(row).filterTo(HashSet()) { "/attachments/" in it },
+        voiced = row.find(VOICE_SPEED) != null,
+    )
 
-    // A served media's path names it whichever host or size Discord serves it at; a local one is its own uri.
-    private fun key(uri: String) = Uri.parse(uri).takeIf { it.scheme == "https" }?.path?.substringBeforeLast('.') ?: uri
+    private fun mediaOf(row: View) = MEDIA.flatMap(row::findAll).mapNotNull { (it.src ?: it.uri)?.let(::mediaKey) }
 
-    private fun mediaKeys(message: Message) = buildList {
-        message.attachments.forEach { add(it.url); add(it.proxyUrl) }
-        message.embeds.flatMap { listOfNotNull(it.image, it.thumbnail, it.video) }.forEach { add(it.url); it.proxyUrl?.let(::add) }
-        message.stickerItems?.forEach { add("/stickers/${it.id}") }
-    }
+    private val View.isMessage get() = accessibilityId == MESSAGE_ROW_ID
 }

@@ -9,8 +9,6 @@
     <string name="show_posted_date">Hiển thị ngày đăng</string>
     <string name="posted_on">Đã đăng <xliff:g id="date">%1$s</xliff:g></string>
     <string name="hide_surveys">Ẩn lời mời khảo sát</string>
-    <string name="download_started">Đang tải xuống</string>
-    <string name="download_unavailable">Không có gì để tải xuống</string>
     <plurals name="download_board_started">
         <item quantity="other">Đang tải xuống <xliff:g id="count">%1$d</xliff:g> ghim</item>
     </plurals>
@@ -23,11 +21,14 @@
     <string name="save_media_all">Lưu tất cả</string>
     <string name="download_folder">Thư mục tải xuống</string>
     <string name="download_folder_summary">Nơi lưu các ghim. Giữ thư viện ảnh mặc định hoặc chọn một thư mục.</string>
+    <string name="amoled">Đen AMOLED</string>
+    <string name="amoled_summary">Nền ở chế độ tối chuyển sang đen tuyền.</string>
     <string name="section_downloads">Tải xuống</string>
     <string name="section_feed">Bảng feed</string>
     <string name="section_closeup">Cận cảnh</string>
     <string name="section_images">Hình ảnh</string>
     <string name="section_sharing">Chia sẻ</string>
     <string name="section_prompts">Lời nhắc</string>
+    <string name="section_theme">Giao diện</string>
     <string name="section_updates">Cập nhật</string>
 </resources>

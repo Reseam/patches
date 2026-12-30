@@ -32,6 +32,6 @@ val defaultMediaTab = patch(XPatchStrings.defaultMediaTab) {
 
 internal val profileSubTab = klass("profileSubTab") { enumConstants("Posts", "Media", "Photos", "Videos") }
 
-private val combinedTimeline = klass("combinedProfileTimeline") {
+internal val combinedTimeline = klass("combinedProfileTimeline") {
     strings("Combined timeline requires at least two sub-tabs")
 }.method("<init>") { hasParam(Type.List); hasParam(profileSubTab.descriptor) }

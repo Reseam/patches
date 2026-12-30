@@ -70,7 +70,11 @@ private fun barFor(main: Activity): SignInBar? {
         isSignedOut(main) -> SignInBar(ui, GmsCoreStrings.signedOut, GmsCoreStrings.signInAgainSignIn) {
             addAccount(AccountManager.get(main), ACCOUNT_TYPE, null, null, null, main, null, null)
         }
-        keyringBlocked -> SignInBar(ui, GmsCoreStrings.keyringBlockedTitle, GmsCoreStrings.keyringBlockedOpenSettings) {
+        keyringBlocked || keyringOffline != null -> SignInBar(
+            ui,
+            GmsCoreStrings.keyringBlockedTitle,
+            if (main.canExemptKeyring()) GmsCoreStrings.keyringBlockedAllow else GmsCoreStrings.keyringBlockedOpenSettings,
+        ) {
             main.startActivity(Intent(main, KeyringBlockedActivity::class.java))
         }
         else -> null

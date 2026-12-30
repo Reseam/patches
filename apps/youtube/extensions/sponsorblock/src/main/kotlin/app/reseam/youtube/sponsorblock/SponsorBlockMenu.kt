@@ -14,17 +14,16 @@ internal fun AlertDialog.Builder.setActions(
 ): AlertDialog.Builder =
     setItems(actions.map { it.label }.toTypedArray()) { _, which -> actions[which].invoke() }
 
-internal fun showSponsorBlockMenu(overlay: SponsorBlockOverlay, createSegment: () -> Unit) {
+internal fun showSponsorBlockMenu(overlay: SponsorBlockOverlay, draft: SponsorBlockDraft) {
     val context = overlay.context
     val items =
         buildList<SponsorBlockAction> {
+            if (VideoSettings.sbCreateNewSegment.value) addAll(draft.actions())
             add(
                 SponsorBlockAction(YouTubeStrings.sponsorblockSegmentsAndVoting) {
                     showSponsorBlockSegments(context)
                 }
             )
-            if (VideoSettings.sbCreateNewSegment.value)
-                add(SponsorBlockAction(YouTubeStrings.sponsorblockCreateSegment, createSegment))
             add(
                 SponsorBlockAction(YouTubeStrings.sponsorblockStatistics) {
                     showSponsorBlockStats(context, overlay)

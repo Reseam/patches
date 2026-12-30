@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Пункт налаштувань Reseam</string>
+    <string name="settings_entry_description">Додає «Налаштування Reseam» до меню, яке відкривається після довгого натискання на значок Nothing X.</string>
+    <string name="show_k1_tokens">Показувати токени K1</string>
+    <string name="show_k1_tokens_description">Показує токен K1 кожного підключеного годинника, який запитують застосунки на кшталт Gadgetbridge.</string>
+    <string name="sign_in_with_google">Увійти через Google</string>
+    <string name="sign_in_with_google_description">Вхід через Google знову працює. Використовує Reseam Keyring, невеликий допоміжний застосунок, який встановлюється під час першого входу.</string>
+</resources>

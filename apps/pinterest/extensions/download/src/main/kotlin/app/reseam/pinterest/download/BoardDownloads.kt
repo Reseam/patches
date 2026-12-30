@@ -6,6 +6,7 @@
 package app.reseam.pinterest.download
 
 import android.util.LruCache
+import app.reseam.bundle.saveInBackground
 import app.reseam.bundle.showToast
 import app.reseam.pinterest.refs.board
 import app.reseam.pinterest.refs.boardId
@@ -13,7 +14,6 @@ import app.reseam.pinterest.refs.id
 import app.reseam.pinterest.refs.isPin
 import app.reseam.pinterest.settings.PinterestStrings
 import app.reseam.runtime.Export
-import kotlin.concurrent.thread
 
 private const val PINS_PER_BOARD = 500
 private const val BOARDS = 20
@@ -36,8 +36,12 @@ fun rememberPin(pin: Any?) {
 
 fun download(board: Any) {
     val pins = synchronized(loaded) { boardId(board)?.let(loaded::get)?.values?.toList() }.orEmpty()
-    thread(name = "reseam-board-download") { pins.forEach(::enqueue) }
-    app.showToast(if (pins.isEmpty()) PinterestStrings.downloadBoardEmpty else PinterestStrings.downloadBoardStarted(pins.size))
+    downloadPins(pins)
+}
+
+fun downloadPins(pins: List<Any>) {
+    if (pins.isEmpty()) app.showToast(PinterestStrings.downloadBoardEmpty)
+    else app.saveInBackground(PinterestStrings.downloadBoardStarted(pins.size)) { pins.flatMap(::files) }
 }
 
 @Export fun closeMenu(screen: Any) {}

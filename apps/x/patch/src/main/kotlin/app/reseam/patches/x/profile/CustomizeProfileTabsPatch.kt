@@ -61,7 +61,7 @@ val customizeProfileTabs = patch(XPatchStrings.customizeProfileTabs) {
     }
 }
 
-private val profileTab = klass("profileTab") { strings("ProfileTab(type=") }
+internal val profileTab = klass("profileTab") { strings("ProfileTab(type=") }
 
 private val profileTabs = method("profileTabs") { strings("x_lite_profile_combined_posts_highlights_enabled") }
 

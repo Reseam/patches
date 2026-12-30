@@ -35,8 +35,17 @@ internal object MessageActions {
                 deletePressedAt = SystemClock.uptimeMillis()
                 true
             }
+            // A menu the user opens isn't the one an earlier action asked for.
+            listOf("rowLongPress", "longPress").forEach { press ->
+                Views.on(view { on(press) }, press) { _, _ ->
+                    pending = null
+                    confirming = false
+                    true
+                }
+            }
             Views.edit(CONFIRMATION) {
                 if (SystemClock.uptimeMillis() - deletePressedAt < CONFIRMATION_DELAY_MS) deletions += id
+                else if (id !in deletions) confirming = false
                 deletePressedAt = 0L
             }
             Views.edit(MessageAction) { action ->
@@ -48,9 +57,10 @@ internal object MessageActions {
         }
     }
 
-    fun run(list: View, row: WireValue, action: String) {
-        pending = action
+    fun run(list: View, row: WireValue, action: String, confirm: Boolean = false) {
         Views.emit(list, "rowLongPress", row)
+        pending = action
+        confirming = confirm
     }
 
     fun confirmNext() {

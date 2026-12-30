@@ -3,32 +3,26 @@
 
 package app.reseam.patches.youtubemusic.playback
 
-import app.reseam.patch.after
-import app.reseam.patch.before
-import app.reseam.patch.method
+import app.reseam.patch.appEntry
 import app.reseam.patch.patch
-import app.reseam.patch.point
 import app.reseam.patch.settings.ChoiceSetting
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
-import app.reseam.patches.youtubecommon.playerConstructor
-import app.reseam.patches.youtubecommon.playerParameterBuilderVideoClass
-import app.reseam.patches.youtubecommon.playerSeekMethod
-import app.reseam.patches.youtubecommon.playerSeekSource
-import app.reseam.patches.youtubecommon.playerTimeMethod
-import app.reseam.patches.youtubecommon.videoIdGetter
-import app.reseam.patches.youtubecommon.videoStageEventConstructor
+import app.reseam.patches.youtubecommon.playingVideo
 import app.reseam.patches.youtubemusic.YouTubeMusicPatchStrings
 import app.reseam.patches.youtubemusic.core.YOUTUBE_MUSIC
 import app.reseam.patches.youtubemusic.core.YouTubeMusicSettingsPages
 import app.reseam.patches.youtubemusic.core.youTubeMusicSettings
+import app.reseam.patches.youtubesavetodevice.afterDownloadStatus
 import app.reseam.youtubecommon.settings.SponsorBlockSettings
 import app.reseam.youtubecommon.settings.YouTubeCommonStrings
+import app.reseam.youtubemusic.sponsorblock.bindings.DownloadedSegments
 import app.reseam.youtubemusic.sponsorblock.bindings.SponsorBlock
 
 val sponsorBlock = patch(YouTubeMusicPatchStrings.sponsorBlock) {
     description(YouTubeMusicPatchStrings.sponsorBlockDescription)
     compatibleWith(YOUTUBE_MUSIC)
+    dependsOn(playingVideo)
     settings(
         youTubeMusicSettings,
         section(
@@ -53,19 +47,9 @@ val sponsorBlock = patch(YouTubeMusicPatchStrings.sponsorBlock) {
     )
 
     execute {
-        SponsorBlock.seekTo.implement {
-            val player = param(0).cast(playerParameterBuilderVideoClass.descriptor)
-            returnValue(player.call(playerSeekMethod, param(1), staticField(playerSeekSource)))
-        }
-        // Outside the gate, so turning SponsorBlock on does not wait for the next player.
-        playerConstructor.after { SponsorBlock.setPlayer(thisObject) }
+        appEntry { SponsorBlock.initialize() }
         gate(SponsorBlockSettings.sbEnabled) {
-            // The first response and nonce are the video's, the second ones an ad's.
-            videoStageEventConstructor.before {
-                whenNotNull(param(1)) { SponsorBlock.setVideo(param(1).call(videoIdGetter), param(4)) }
-            }
-            playerTimeMethod.before { SponsorBlock.setVideoTime(param(0), param(2), param(3), param(8)) }
-            mediaSessionState.before { SponsorBlock.setPlaybackState(capture("playbackState")) }
+            afterDownloadStatus { videoId, status -> DownloadedSegments.onDownloadStatus(videoId, status) }
         }
     }
 }
@@ -77,9 +61,3 @@ private fun ChoiceSetting.automatic() =
         default = default.takeIf { it == "skip" || it == "skip-once" } ?: "ignore",
         choices = choices.filter { it.value == "skip" || it.value == "skip-once" || it.value == "ignore" },
     )
-
-// The media session wrapper hands every playback state on to the framework session here.
-private val mediaSessionState = method("mediaSessionStateSetter") {
-    calls { owner("android.media.session.MediaSession"); name("setPlaybackState") }
-}.point { invokeVirtual { owner("android.media.session.MediaSession"); name("setPlaybackState") } }
-    .captureArgumentAs("playbackState", 1, "android.media.session.PlaybackState")

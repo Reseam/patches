@@ -31,6 +31,9 @@ internal class LayoutFiltering {
     private val ticketShelf = ByteArrayFilterGroup(null, "ticket_item.e")
     private val playables = ByteArrayFilterGroup(null, "FEmini_app_destination")
     private val creatorStore = ByteArrayFilterGroup(null, "shopping_item_card_list")
+    // The You tab can load while another tab or a closing search still counts as the open page.
+    private val youTabShelf =
+        ByteArrayFilterGroup(null, "FElibrary", "FEhistory", "FEplaylist_aggregation")
     private val descriptionSearch =
         ByteTrieSearch<AtomicReference<Boolean>>().apply {
             mapOf(
@@ -55,11 +58,15 @@ internal class LayoutFiltering {
     fun allowsFeedPath(path: String): Boolean = !exceptions.matches(path)
 
     fun hideHorizontalShelf(content: LithoComponent): Boolean {
-        if (content.index != 0) return false
+        if (content.index != 0 || !content.isTreeRoot) return false
         val buffer = content.buffer
-        val descriptionResult = AtomicReference<Boolean>()
-        if (descriptionSearch.matches(buffer, descriptionResult))
-            return descriptionResult.get() == true
+        val watchingVideo = PlayerType.current.isMaximizedOrFullscreen
+        // Shelves in feeds hold the same parts, such as the posts a quiz section is told by.
+        if (watchingVideo) {
+            val descriptionResult = AtomicReference<Boolean>()
+            if (descriptionSearch.matches(buffer, descriptionResult))
+                return descriptionResult.get() == true
+        }
         val hideGeneric = FeedSettings.hideHorizontalShelves.value
         val hideTickets = FeedSettings.hideTicketShelf.value
         val hidePlayables = FeedSettings.hidePlayables.value
@@ -69,10 +76,8 @@ internal class LayoutFiltering {
             ticketShelf.check(buffer).isFiltered -> hideTickets
             playables.check(buffer).isFiltered -> hidePlayables
             creatorStore.check(buffer).isFiltered -> hideStore
-            else -> {
-                val watchingVideo = PlayerType.current.isMaximizedOrFullscreen
-                (hideStore && watchingVideo) || (hideGeneric && hideShelves())
-            }
+            youTabShelf.check(buffer).isFiltered -> false
+            else -> (hideStore && watchingVideo) || (hideGeneric && hideShelves())
         }
     }
 }

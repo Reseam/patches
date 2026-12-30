@@ -49,10 +49,8 @@ val stopAutomaticFeedRefresh = patch(YouTubePatchStrings.stopAutomaticFeedRefres
     execute {
         gate(FeedSettings.stopAutomaticFeedRefresh) {
             reloadTimer.before { whenFalse(param(0)) { returnVoid() } }
-            feedResumed.point("feed expiry") {
-                field { type(Type.Long) }
-                then(within = 12) { opcode(Opcode.CMP_LONG) }
-            }.previous { field { type(Type.Long) } }
+            feedResumed.point("feed expiry") { opcode(Opcode.CMP_LONG) }
+                .previous { field { type(Type.Long) } }
                 .captureAs("expiry", Type.Long)
                 .after { capture("expiry").assign(long(Long.MAX_VALUE)) }
         }

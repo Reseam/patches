@@ -3,5 +3,7 @@
 
 dependencies {
     compileOnly(project(":shared:bundle"))
+    compileOnly(project(":apps:instagram:extensions:callbacks"))
+    compileOnly(project(":apps:instagram:extensions:instants"))
     compileOnly(project(":apps:instagram:extensions:refs"))
 }

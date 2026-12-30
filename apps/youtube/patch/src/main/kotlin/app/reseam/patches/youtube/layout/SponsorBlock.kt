@@ -32,7 +32,7 @@ val sponsorBlock = patch(YouTubePatchStrings.sponsorBlock) {
             SponsorBlockSettings.sbPoiHighlight, SponsorBlockSettings.sbIntro, SponsorBlockSettings.sbOutro,
             SponsorBlockSettings.sbPreview, SponsorBlockSettings.sbHook, SponsorBlockSettings.sbFiller,
             SponsorBlockSettings.sbMusicOfftopic,
-            VideoSettings.sbVotingButton, VideoSettings.sbCreateNewSegment,
+            VideoSettings.sbVotingButton, VideoSettings.sbCreateNewSegment, VideoSettings.sbPrivateUserId,
             VideoSettings.sbCompactSkipButton, VideoSettings.sbSquareLayout,
             VideoSettings.sbAutoHideSkipButton, VideoSettings.sbAutoHideSkipButtonDuration, VideoSettings.sbUndoSkipButton,
             SponsorBlockSettings.sbToastOnSkip, SponsorBlockSettings.sbToastOnConnectionError,

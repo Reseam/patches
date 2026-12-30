@@ -5,10 +5,10 @@
 
 package app.reseam.youtubemusic.downloads
 
-import android.net.Uri
-import android.util.Base64
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.Proto
+import app.reseam.youtube.core.decodeUrlToken
+import app.reseam.youtube.core.toUrlToken
 
 internal const val OFFLINE_UPSELL_ENDPOINT = 133724106
 private const val ENDPOINT_PARAMS = 1
@@ -20,12 +20,12 @@ private const val ALBUM_PLAYLIST_ID = 3
 
 /** The video a song's offline upsell is for, null for a playlist; params are a URL-encoded base64url protobuf. */
 @Export
-fun videoId(params: String): String? = Proto.string(decode(params), PARAMS_VIDEO_ID)
+fun videoId(params: String): String? = Proto.string(params.decodeUrlToken(), PARAMS_VIDEO_ID)
 
 /** The playlist or album an offline upsell is for, null for a song. */
 @Export
 fun playlistId(params: String): String? {
-    val collection = Proto.bytes(decode(params), PARAMS_COLLECTION) ?: return null
+    val collection = Proto.bytes(params.decodeUrlToken(), PARAMS_COLLECTION) ?: return null
     val playlist = Proto.bytes(collection, COLLECTION_PLAYLIST) ?: return null
     return Proto.string(playlist, PLAYLIST_ID) ?: Proto.string(playlist, ALBUM_PLAYLIST_ID)
 }
@@ -39,11 +39,7 @@ internal fun playlistOfflineUpsell(playlistId: String): ByteArray {
     return offlineUpsell(Proto.Writer().message(PARAMS_COLLECTION, Proto.Writer().message(COLLECTION_PLAYLIST, playlist)))
 }
 
-private fun offlineUpsell(params: Proto.Writer): ByteArray {
-    val encoded = Uri.encode(Base64.encodeToString(params.toByteArray(), Base64.URL_SAFE or Base64.NO_WRAP))
-    return Proto.Writer()
-        .message(OFFLINE_UPSELL_ENDPOINT, Proto.Writer().string(ENDPOINT_PARAMS, encoded))
+private fun offlineUpsell(params: Proto.Writer): ByteArray =
+    Proto.Writer()
+        .message(OFFLINE_UPSELL_ENDPOINT, Proto.Writer().string(ENDPOINT_PARAMS, params.toUrlToken()))
         .toByteArray()
-}
-
-private fun decode(params: String) = Base64.decode(Uri.decode(params), Base64.URL_SAFE)

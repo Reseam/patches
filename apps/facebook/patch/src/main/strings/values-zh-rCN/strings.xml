@@ -103,7 +103,7 @@
     <string name="save_files_to_downloads">将文件保存到“下载”</string>
     <string name="save_files_to_downloads_description">将你从帖子下载的文件保存到“下载”文件夹。</string>
     <string name="download_media">下载媒体</string>
-    <string name="download_media_description">为所有快拍的菜单添加“保存”，为动态视频添加“下载”。</string>
+    <string name="download_media_description">为所有快拍的菜单添加“保存”，为视频、Reels 和照片添加“下载”。</string>
     <string name="remember_playback_speed">记住播放速度</string>
     <string name="remember_playback_speed_description">为接下来的 Reels 和视频沿用你选择的速度。</string>
     <string name="hide_get_messenger_card">隐藏“获取 Messenger”卡片</string>
@@ -150,4 +150,8 @@
     <string name="custom_profile_counts_description">在你自己的个人主页上显示你输入的数字，仅在这部手机上。</string>
     <string name="search_filter_tabs">搜索筛选标签</string>
     <string name="search_filter_tabs_description">在搜索结果上方的筛选中添加“帖子”和“视频”。</string>
+    <string name="mark_notifications_read">将所有通知标记为已读</string>
+    <string name="mark_notifications_read_description">在“通知”标签页中添加一个按钮，可将全部内容标记为已读。</string>
+    <string name="clear_notifications">清除所有通知</string>
+    <string name="clear_notifications_description">在“通知”标签页中添加一个按钮，一次最多可移除 50 条通知。Facebook 可能会封禁使用此功能的帐户。</string>
 </resources>

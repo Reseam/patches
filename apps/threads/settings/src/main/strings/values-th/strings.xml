@@ -5,4 +5,13 @@
     <string name="disable_video_autoplay">ปิดการเล่นวิดีโออัตโนมัติ</string>
     <string name="disable_video_autoplay_summary">วิดีโอในฟีดจะเล่นเมื่อคุณแตะเท่านั้น</string>
     <string name="section_playback">การเล่น</string>
+    <string name="section_downloads">ดาวน์โหลด</string>
+    <string name="save_videos">บันทึกวิดีโอ</string>
+    <string name="save_videos_summary">เพิ่ม \"บันทึกวิดีโอ\" เมื่อคุณกดค้างที่วิดีโอ</string>
+    <string name="save_video">บันทึกวิดีโอ</string>
+    <string name="download_folder">โฟลเดอร์ดาวน์โหลด</string>
+    <string name="download_folder_summary">ตำแหน่งที่จัดเก็บวิดีโอที่บันทึก ใช้แกลเลอรีที่เป็นค่าเริ่มต้นหรือเลือกโฟลเดอร์</string>
+    <string name="section_links">ลิงก์</string>
+    <string name="open_links_externally">เปิดลิงก์ในเบราว์เซอร์</string>
+    <string name="open_links_externally_summary">หน้าของ Threads และ Instagram ยังคงเปิดในแอป</string>
 </resources>

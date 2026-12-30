@@ -56,7 +56,7 @@ val disableResumingShortsOnStartup = patch(YouTubePatchStrings.disableResumingSh
 
     execute {
         gate(ShortsSettings.disableResumingShortsOnStartup) {
-            // Older releases inline the resume check in the startup resolver.
+            // Some releases inline the resume check in the startup resolver.
             if (inlinedResumeEligibility.all.isEmpty()) {
                 resumeAllowed.alwaysReturn(false)
             } else {

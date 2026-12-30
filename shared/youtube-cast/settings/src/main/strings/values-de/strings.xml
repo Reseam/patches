@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="cast_without_ads">Ohne Werbung streamen</string>
+    <string name="cast_without_ads_summary">Läuft über dein Handy, das im selben WLAN bleiben muss.</string>
+    <string name="cast_to">Streamen auf</string>
+    <string name="cast_searching">Geräte werden gesucht</string>
+    <string name="cast_nothing_found">Keine Geräte gefunden</string>
+    <string name="cast_nothing_found_summary">Verbinde dein Handy mit demselben WLAN wie deinen Fernseher oder Lautsprecher.</string>
+    <string name="cast_allow">Zugriff auf dein Netzwerk erlauben</string>
+    <string name="cast_allow_summary">Dein Handy braucht ihn, um deinen Fernseher oder Lautsprecher zu finden.</string>
+    <string name="cast_app_casting">Streamen der App</string>
+    <string name="cast_app_casting_summary">Zeigt Werbung</string>
+    <string name="cast_casting">Streamen</string>
+    <string name="cast_empty">Verbunden. Spiel etwas ab, um zu beginnen.</string>
+    <string name="cast_loading">Wird geladen</string>
+    <string name="cast_playing">Wird abgespielt</string>
+    <string name="cast_paused">Pausiert</string>
+    <string name="cast_on_phone">Das hier läuft auf deinem Handy</string>
+    <string name="cast_volume">Lautstärke</string>
+    <string name="cast_stop">Streamen beenden</string>
+    <string name="cast_not_possible">Das lässt sich nicht ohne Werbung streamen und läuft deshalb auf deinem Handy.</string>
+    <string name="cast_lost">Verbindung zu <xliff:g id="device">%1$s</xliff:g> verloren</string>
+</resources>

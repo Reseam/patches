@@ -10,11 +10,22 @@
     <string name="hide_live_seen_summary">Canlı videoların izleyicisi olarak görünmezsiniz. Instagram hesabınızı yasaklayabilir.</string>
     <string name="hide_screenshot_notifications">Ekran görüntüsü bildirimlerini gizle</string>
     <string name="hide_screenshot_notifications_summary">Ekran görüntüsü aldığınızda başkalarına bildirilmez. Instagram hesabınızı yasaklayabilir.</string>
+    <string name="quick_switch">Hızlı geçiş</string>
+    <string name="quick_switch_summary">Hayalet modunu kapatıp açmak için sohbetlerinizin üstündeki adınızı basılı tutun.</string>
+    <string name="paused_options">Hızlı geçişin kapattığı seçenekler</string>
+    <string name="ghost_mode_on">Hayalet modu açık</string>
+    <string name="ghost_mode_off">Hayalet modu kapalı</string>
+    <string name="ghost_mode_unused">Önce Reseam Settings › Hayalet modu bölümünde bir seçeneği açın</string>
     <string name="max_resolution">Tam çözünürlüklü fotoğraflar</string>
     <string name="original_quality">Orijinal fotoğraf kalitesi</string>
     <string name="original_quality_summary">Daha büyük bir ekran bildirerek fotoğrafları yüklendikleri haliyle yükler. Instagram hesabınızı yasaklayabilir.</string>
     <string name="best_upload_quality">En iyi yükleme kalitesi</string>
     <string name="best_upload_quality_summary">Fotoğrafları ve videoları daha az sıkıştırarak yükler. Yüklenen dosyalar daha büyük olur ve Instagram sonrasında bunları yine de sıkıştırır.</string>
+    <string name="instants_from_gallery">Galeriden Instants</string>
+    <string name="instants_from_gallery_summary">Önce bir fotoğraf seçin. Deklanşör o fotoğrafı gönderir.</string>
+    <string name="instants_choose_photo">Galeri</string>
+    <string name="instants_remove_photo">Fotoğrafı kaldır</string>
+    <string name="instants_photo_unreadable">Fotoğraf açılamadı</string>
     <string name="disable_hdr">HDR\'yi kapat</string>
     <string name="disable_hdr_summary">Fotoğrafları ek parlaklık olmadan gösterir. Videolar yine de HDR olarak oynatılabilir.</string>
     <string name="disable_video_autoplay">Video otomatik oynatmayı kapat</string>
@@ -25,10 +36,41 @@
     <string name="disable_reels_swiping_summary">Açtığınız Reels videosunda kalır.</string>
     <string name="swipe_in_reels_tab">Reels sekmesinde kaydırmaya devam et</string>
     <string name="swipe_in_reels_tab_summary">Bu durumda Reels kaydırmayı kapat yalnızca gönderilerden, sohbetlerden ve Keşfet bölümünden açtığınız Reels videolarına uygulanır.</string>
+    <string name="full_screen_reels">Tam ekran Reels</string>
+    <string name="full_screen_reels_summary">Durum çubuğunun ve kameranın arkasında devam ederler.</string>
     <string name="sort_reels_by_views">Reels videolarını izlenmeye göre sırala</string>
     <string name="sort_reels_by_views_summary">İzlenmeye göre sıralamak için bir profilin Reels sekmesine yeniden dokunun. Instagram hesabınızı yasaklayabilir.</string>
     <string name="open_reels_on_following">Reels\'ı Takip Edilenler\'de aç</string>
     <string name="open_reels_on_following_summary">Reels sekmesini Takip Edilenler\'de açar. Yalnızca Reels sekmenizde Senin İçin ve Takip Edilenler varsa çalışır.</string>
+    <string name="seek_bar_on_every_reel">Her Reels videosunda ilerleme çubuğu</string>
+    <string name="seek_bar_on_every_reel_summary">Instagram kısa videolarda bunu göstermez.</string>
+    <string name="chat_reels_only">Yalnızca sohbetteki Reels videoları</string>
+    <string name="chat_reels_only_summary">Sohbette açılan bir Reels videosundan sonra orada aldıklarınız gelir.</string>
+    <string name="reels_age">Eski Reels videolarını gizle</string>
+    <string name="reels_age_summary">Eski Reels videolarını Reels sekmesindeki önerilerin dışında bırakır.</string>
+    <string name="reels_age_off">Kapalı</string>
+    <string name="reels_age_week">Bir haftadan eski</string>
+    <string name="reels_age_month">Bir aydan eski</string>
+    <string name="reels_age_half_year">6 aydan eski</string>
+    <string name="reels_age_year">Bir yıldan eski</string>
+    <string name="pin_people">Reels\'te kişileri sabitle</string>
+    <string name="pin_people_summary">Her Reels videosuna, onu sabitlenmiş bir kişiye gönderen bir düğme ekler.</string>
+    <string name="pinned_people">Sabitlenmiş kişiler</string>
+    <string name="send_to"><xliff:g id="username">%1$s</xliff:g> kişisine gönder</string>
+    <string name="pin_people_logged_out">Kişileri sabitlemek için giriş yapın.</string>
+    <string name="pinned_count">Sabitlendi, <xliff:g id="pinned">%1$d</xliff:g>/<xliff:g id="limit">%2$d</xliff:g></string>
+    <string name="suggested_people">Önerilenler</string>
+    <string name="close">Kapat</string>
+    <string name="search_people">Kişi ara</string>
+    <string name="search_results">Sonuçlar</string>
+    <string name="search_to_pin">Sabitlemek için birini arayın.</string>
+    <string name="searching_people">Aranıyor…</string>
+    <string name="search_failed">Arama başarısız oldu. Bağlantınızı kontrol edin.</string>
+    <string name="nobody_found">Kimse bulunamadı.</string>
+    <string name="move_up"><xliff:g id="username">%1$s</xliff:g> kişisini yukarı taşı</string>
+    <string name="pin"><xliff:g id="username">%1$s</xliff:g> kişisini sabitle</string>
+    <string name="unpin"><xliff:g id="username">%1$s</xliff:g> kişisinin sabitlemesini kaldır</string>
+    <string name="reel_not_sent">Bu Reels videosu gönderilemedi</string>
     <string name="disable_auto_advance">Hikayelerin otomatik geçişini kapat</string>
     <string name="disable_auto_advance_summary">Biten bir hikayeyi siz dokunana kadar ekranda tutar.</string>
     <string name="hide_suggested_users">Önerilen hikayeleri gizle</string>
@@ -59,9 +101,16 @@
     <string name="custom_share_link_host_summary">Sağlayıcı Özel olduğunda kullanılır, örneğin kkinstagram.com.</string>
     <string name="allow_screenshots">Ekran görüntüsüne izin ver</string>
     <string name="allow_screenshots_summary">Sohbetler, bir kez görüntülenen medya ve kaybolan mod dahil.</string>
-    <string name="hide_reseam_settings">Reseam Settings bölümünü gizle</string>
-    <string name="hide_reseam_settings_summary">Instagram yeniden başlatılana kadar profilinizden kaldırır.</string>
-    <string name="reseam_settings_hidden">Reseam Settings, Instagram yeniden başlatılana kadar gizli</string>
+    <string name="hide_chats">Sohbetleri gizle</string>
+    <string name="hide_chats_summary">Gizlemek için bir sohbeti basılı tutun. Aramada ve bildirimlerde görünmeye devam eder.</string>
+    <string name="hide_all_chats">Tüm sohbetleri gizle</string>
+    <string name="hide_all_chats_summary">Gizli sohbetleri görmek için sohbetlerinizin üstündeki adınıza çift dokunun.</string>
+    <string name="hide_from_chat_list">Sohbet listesinden gizle</string>
+    <string name="show_in_chat_list">Sohbet listesinde göster</string>
+    <string name="material_you">Material You renkleri</string>
+    <string name="material_you_summary">Duvar kâğıdınızın renklerini kullanır.</string>
+    <string name="settings_as_gear">Dişli simgesi olarak Reseam Settings</string>
+    <string name="settings_as_gear_summary">Profilinizdeki düğmeyi üst çubuğa taşır.</string>
     <string name="unlock_developer_options">Geliştirici menüsünü etkinleştir</string>
     <string name="unlock_developer_options_summary">Instagram\'ın geliştirici menüsünü açmak için Ana Sayfa düğmesini basılı tutun. Instagram hesabınızı yasaklayabilir.</string>
     <string name="copy_comment">Yorumu kopyala</string>
@@ -71,22 +120,37 @@
     <string name="follows_you_indicator_summary">Sizi takip eden hesapların profillerinde Sizi takip ediyor yazısını gösterir.</string>
     <string name="disable_double_tap_like">Beğenmek için çift dokunmayı kapat</string>
     <string name="disable_double_tap_like_summary">Gönderiler, Reels, yorumlar ve mesajlar için geçerlidir.</string>
+    <string name="longer_search_history">Daha uzun arama geçmişi</string>
+    <string name="longer_search_history_summary">Bu telefonda yapılan son aramalardan 100 taneye kadar saklar. Instagram yaklaşık 15 tane saklar.</string>
     <string name="keep_chat_position">Sohbetlerdeki yerinizi koru</string>
     <string name="keep_chat_position_summary">Eski bir mesajı yanıtlamak artık en yeni mesaja atlamaz.</string>
+    <string name="emoji_folder">Özel emoji klasörü</string>
+    <string name="emoji_folder_summary">Sohbetlerde :party: yerine party.png gösterilir. Diğer kişilerin de yamaya ve resme ihtiyacı vardır.</string>
+    <string name="like_animation">Beğeni animasyonu</string>
+    <string name="like_animation_summary">Instagram\'ın ödül kazananları için hazırladığı tasarımlar.</string>
+    <string name="like_animation_default">Varsayılan</string>
     <string name="hide_repost_buttons">Yeniden paylaşma düğmelerini gizle</string>
+    <string name="hide_reposts">Başkalarının yeniden paylaşımlarını gizle</string>
+    <string name="hide_reposts_summary">Bir gönderiyi veya Reels videosunu kimin yeniden paylaştığını gizler. Arkadaşların beğenileri ve yorumları kalır.</string>
     <string name="hide_engagement_counts">Etkileşim sayılarını gizle</string>
     <string name="hide_engagement_counts_summary">Akıştaki beğeni, yorum, paylaşım ve yeniden paylaşım sayılarını gizler.</string>
     <string name="hide_explore_grid">Keşfet ızgarasını gizle</string>
     <string name="hide_explore_grid_summary">Keşfet sekmesinde yalnızca aramayı bırakır.</string>
     <string name="hide_instants">Instants\'ı gizle</string>
     <string name="hide_instants_summary">Gelen kutusundaki Instants yığınını gizler.</string>
+    <string name="hide_inbox_suggestions">Gelen kutusundaki takip edilecek hesapları gizle</string>
+    <string name="hide_inbox_suggestions_summary">Sohbetlerinizin altındaki bölümü kaldırır.</string>
     <string name="hide_threads_badge">Threads rozetini gizle</string>
+    <string name="hide_threads_icon">Threads simgesini gizle</string>
+    <string name="hide_threads_icon_summary">Profilinizin üstündeki düğmeyi gizler.</string>
     <string name="hide_profile_suggestions">Profillerde önerilen hesapları gizle</string>
     <string name="hide_profile_suggestions_summary">Profilinizdeki Kişileri keşfet bölümünü, diğer profillerdeki ve takipçi listelerindeki Senin için öneriler bölümlerini gizler.</string>
     <string name="hide_follow_button">Gönderilerdeki Takip Et düğmesini gizle</string>
     <string name="hide_follow_button_summary">Gönderilerin üstündeki Takip Et düğmesini gizler. Profillerde ve Reels\'ta kalır.</string>
     <string name="hide_activity_badge">Etkinlik rozetini gizle</string>
     <string name="hide_activity_badge_summary">Beğeniler, takipler ve yorumlar için kırmızı rozeti gizler. Mesajların rozeti kalır.</string>
+    <string name="hide_save_popup">Kaydettikten sonra açılan pencereyi gizle</string>
+    <string name="hide_save_popup_summary">Koleksiyon sormadan kaydeder. Koleksiyon seçmek için Kaydet düğmesini basılı tutun.</string>
     <string name="hide_new_group_button">Yeni grup düğmesini gizle</string>
     <string name="hide_new_group_button_summary">Paylaşım sayfasında yeni bir gruba gönderen düğmeyi gizler.</string>
     <string name="first_tab">Birinci sekme</string>
@@ -94,6 +158,11 @@
     <string name="third_tab">Üçüncü sekme</string>
     <string name="fourth_tab">Dördüncü sekme</string>
     <string name="fifth_tab">Beşinci sekme</string>
+    <string name="bar_style">Gezinme çubuğu stili</string>
+    <string name="bar_style_instagram">Instagram\'ın seçimi</string>
+    <string name="bar_style_floating">Yüzen</string>
+    <string name="bar_style_glass">Cam</string>
+    <string name="bar_style_fixed">Sabit</string>
     <string name="remove_space_below">Gezinme çubuğunun altındaki boşluğu kaldır</string>
     <string name="remove_space_below_summary">Çubuğu ekranın alt kenarına, hareket çubuğunun altına taşır. Yalnızca hareketle gezinmede çalışır.</string>
     <string name="navigation_tab_home">Ana Sayfa</string>
@@ -116,6 +185,8 @@
     <string name="hide_muse_units">Muse bölümlerini gizle</string>
     <string name="hide_muse_units_summary">Ana Sayfa\'da boş bir alan bırakabilir.</string>
     <string name="hide_suggested_reels">Önerilen Reels\'ı gizle</string>
+    <string name="hide_live_videos">Canlı yayınları gizle</string>
+    <string name="hide_live_videos_summary">Ana Sayfa\'da ve Reels\'te. Canlı yayınlar hikaye şeridinde kalır.</string>
     <string name="liked_posts_feed">Beğenilen gönderilerde gezin</string>
     <string name="liked_posts_feed_summary">Hareketlerin › Beğenmeler bölümündeki gönderiler ve Reels videoları, beğendiğiniz her şeyin akışında açılır.</string>
     <string name="home_post_limit">Sonsuz kaydırmayı durdur</string>
@@ -128,6 +199,14 @@
     <string name="subfolder_per_profile">Her profil için alt klasör</string>
     <string name="subfolder_per_profile_summary">Her profilin indirmelerini kendi klasörüne kaydeder.</string>
     <string name="show_toast">İndirme mesajını göster</string>
+    <string name="feed_button">Gönderilerde indirme düğmesi</string>
+    <string name="feed_button_summary">Yer işaretinin yanında. Birden çok fotoğraf varsa birini veya tümünü seçin.</string>
+    <string name="copy_media_link">Medya bağlantısını kopyala</string>
+    <string name="copy_media_link_summary">Gönderi ve Reels menülerinde. Bağlantının süresi bir süre sonra dolar.</string>
+    <string name="media_link_copied">Medya bağlantısı kopyalandı</string>
+    <string name="media_link_missing">Medya bağlantısı bulunamadı</string>
+    <string name="visual_messages">Bir kez görüntülenen medyayı indir</string>
+    <string name="visual_messages_summary">Yanıt kutusunun yanında, yeniden oynatılabilen medya için de.</string>
     <string name="section_social">Sosyal</string>
     <string name="section_comments">Yorumlar</string>
     <string name="section_appearance">Görünüm</string>
@@ -149,7 +228,7 @@
         <item quantity="one"><xliff:g id="count">%1$d</xliff:g> öğenin tümü</item>
         <item quantity="other"><xliff:g id="count">%1$d</xliff:g> öğenin tümü</item>
     </plurals>
-    <string name="download_cancel">İptal</string>
+    <string name="cancel">İptal</string>
     <string name="download_started">İndiriliyor</string>
     <string name="download_media_url_missing">İndirilecek medya bulunamadı</string>
     <string name="download_failed">İndirme başarısız oldu</string>
@@ -162,6 +241,14 @@
     </plurals>
     <string name="download_carousel_urls_missing">Kaydırmalı gönderinin medyası bulunamadı</string>
     <string name="download_notification_description">Instagram medyası indiriliyor</string>
+    <string name="remember_followers">Takipçilerinizi hatırla</string>
+    <string name="remember_followers_summary">Listenizi sonuna kadar kaydırdığınızda onları karşılaştırır.</string>
+    <string name="former_followers">Artık sizi takip etmiyor</string>
+    <string name="former_followers_summary">Takibi bıraktılar, sizi engellediler veya Instagram\'dan ayrıldılar.</string>
+    <string name="former_followers_none">Son karşılaştırmadan beri kimse gitmedi.</string>
+    <string name="former_followers_no_list">“Takipçilerinizi hatırla” seçeneğini açın, ardından takipçi listenizi sonuna kadar kaydırın.</string>
+    <string name="former_followers_clear">Hatırlanan takipçileri temizle</string>
+    <string name="former_followers_clear_warning">Bu, artık sizi takip etmeyenlerin listesini de temizler.</string>
+    <string name="former_followers_clear_confirm">Temizle</string>
     <string name="follows_you_label">Sizi takip ediyor</string>
-    <string name="follows_you_suffix">· Sizi takip ediyor</string>
 </resources>

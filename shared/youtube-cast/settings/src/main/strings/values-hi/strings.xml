@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="cast_without_ads">बिना विज्ञापन कास्ट करें</string>
+    <string name="cast_without_ads_summary">आपके फ़ोन के ज़रिए चलता है, जिसे उसी Wi-Fi पर रहना होगा।</string>
+    <string name="cast_to">यहाँ कास्ट करें</string>
+    <string name="cast_searching">डिवाइस खोजे जा रहे हैं</string>
+    <string name="cast_nothing_found">कोई डिवाइस नहीं मिला</string>
+    <string name="cast_nothing_found_summary">अपने फ़ोन को उसी Wi-Fi से जोड़ें जिस पर आपका टीवी या स्पीकर है।</string>
+    <string name="cast_allow">अपने नेटवर्क का ऐक्सेस दें</string>
+    <string name="cast_allow_summary">आपके फ़ोन को टीवी या स्पीकर ढूँढने के लिए इसकी ज़रूरत है।</string>
+    <string name="cast_app_casting">ऐप की अपनी कास्टिंग</string>
+    <string name="cast_app_casting_summary">विज्ञापन दिखाती है</string>
+    <string name="cast_casting">कास्टिंग</string>
+    <string name="cast_empty">कनेक्ट हो गया। शुरू करने के लिए कुछ चलाएँ।</string>
+    <string name="cast_loading">लोड हो रहा है</string>
+    <string name="cast_playing">चल रहा है</string>
+    <string name="cast_paused">रुका हुआ है</string>
+    <string name="cast_on_phone">यह आपके फ़ोन पर चल रहा है</string>
+    <string name="cast_volume">आवाज़</string>
+    <string name="cast_stop">कास्ट करना बंद करें</string>
+    <string name="cast_not_possible">इसे बिना विज्ञापन के कास्ट नहीं किया जा सकता, इसलिए यह आपके फ़ोन पर चल रहा है।</string>
+    <string name="cast_lost"><xliff:g id="device">%1$s</xliff:g> से कनेक्शन टूट गया</string>
+</resources>

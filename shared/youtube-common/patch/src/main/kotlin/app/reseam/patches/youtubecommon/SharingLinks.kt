@@ -4,6 +4,7 @@
 
 package app.reseam.patches.youtubecommon
 
+import app.reseam.patch.ExtMethod
 import app.reseam.patch.PatchRuntime
 import app.reseam.patch.Type
 import app.reseam.patch.method
@@ -13,14 +14,20 @@ import app.reseam.patch.settings.ToggleSetting
 import app.reseam.patch.settings.gate
 import app.reseam.youtube.links.bindings.SharingLinks
 
-fun PatchRuntime.sanitizeSharedLinks(setting: ToggleSetting) {
+fun PatchRuntime.sanitizeSharedLinks(setting: ToggleSetting) =
+    rewriteSharedLinks(setting, SharingLinks.sanitize, SharingLinks.sanitizeExtra)
+
+fun PatchRuntime.turnSharedLinksIntoYouTubeLinks(setting: ToggleSetting) =
+    rewriteSharedLinks(setting, SharingLinks.toYouTube, SharingLinks.extraToYouTube)
+
+private fun PatchRuntime.rewriteSharedLinks(setting: ToggleSetting, rewrite: ExtMethod, rewriteExtra: ExtMethod) {
     val copies = shareSheetCopies.all
     check(copies.isNotEmpty()) { "No share copy text" }
     copies.forEach {
         gate(setting) {
             it.captureArgumentAs("shareUrl", 1, Type.CharSequence)
                 .before {
-                    capture("shareUrl").assign(SharingLinks.sanitize(capture("shareUrl").cast(Type.String)))
+                    capture("shareUrl").assign(rewrite(capture("shareUrl").cast(Type.String)))
                 }
         }
     }
@@ -30,7 +37,7 @@ fun PatchRuntime.sanitizeSharedLinks(setting: ToggleSetting) {
         gate(setting) {
             it.captureArgumentAs("key", 1, Type.String).captureArgumentAs("value", 2, Type.String)
                 .before {
-                    capture("value").assign(SharingLinks.sanitizeExtra(capture("key"), capture("value")))
+                    capture("value").assign(rewriteExtra(capture("key"), capture("value")))
                 }
         }
     }

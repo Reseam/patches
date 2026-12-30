@@ -43,6 +43,18 @@ fun getValue(originalValue: Int): Int =
     ThemeColor.entries.firstOrNull { originalValue in it.originals }?.resolve(originalValue)
         ?: originalValue
 
+private const val ALPHA = 0xFF000000.toInt()
+
+// Feed cards draw the row under the title as a fade out of the background, or into a tint that is not the theme's.
+@Export
+fun getGradient(colors: IntArray, positions: FloatArray?): IntArray =
+    if (colors.none { it and ALPHA == ALPHA }) colors else IntArray(colors.size) { themedStop(colors[it]) }
+
+private fun themedStop(stop: Int): Int {
+    val theme = ThemeColor.entries.firstOrNull { stop or ALPHA in it.originals } ?: return stop
+    return theme.resolve(stop) and ALPHA.inv() or (stop and ALPHA)
+}
+
 @Export
 fun gradientLoadingScreenEnabled(): Boolean = AppearanceSettings.gradientLoadingScreen.value
 

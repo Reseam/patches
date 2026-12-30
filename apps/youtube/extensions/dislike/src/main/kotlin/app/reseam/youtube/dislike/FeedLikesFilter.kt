@@ -6,6 +6,8 @@ package app.reseam.youtube.dislike
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.Proto
 import app.reseam.youtube.core.ProtoTree
+import app.reseam.youtube.core.formatCount
+import app.reseam.youtube.core.formatPercentage
 import app.reseam.youtube.core.string
 import app.reseam.youtube.litho.Filter
 import app.reseam.youtube.litho.VideoLockup

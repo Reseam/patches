@@ -10,7 +10,10 @@ import app.reseam.patch.appEntry
 import app.reseam.patch.before
 import app.reseam.patch.classTarget
 import app.reseam.patch.dex.Opcode
+import app.reseam.patch.dex.opcode
+import app.reseam.patch.dex.referencedRegisters
 import app.reseam.patch.dex.stringValue
+import app.reseam.patch.dex.writers
 import app.reseam.patch.field
 import app.reseam.patch.fieldOfType
 import app.reseam.patch.method
@@ -23,8 +26,7 @@ val phoenixRuntime = patch {
     dependsOn(phoenixMotionValues)
 
     execute {
-        val table = nameTableClinit.method.instructions.mapNotNull { it.stringValue }.flatMap { it.split('\n') }.toSet()
-        val missing = RuntimeNames.used.filterNot(table::contains)
+        val missing = RuntimeNames.used - bridgeNames()
         check(missing.isEmpty()) { "Discord's Phoenix bridge lacks names the runtime uses, regenerate its schema: ${missing.joinToString()}" }
 
         appEntry { PhoenixBridge.start(application) }
@@ -92,7 +94,7 @@ private val gatewayFrame = method("gatewayFrame") {
 // GuestHost.applyOps hands each batch to the UIManager module, which parses it here. Only the batch and
 // its length are pinned: the rest of the signature changes between builds.
 private val applyOps = method("applyOps") {
-    strings("view wire version ")
+    strings("view wire version?")
     param(0, "[B")
     param(1, Type.Int)
     paramCount(3)
@@ -116,6 +118,14 @@ private val nameTableClinit = method("bridgeNameTable") {
     stringsContaining("\nNetworking.request\n")
     returns(Type.Void)
     paramCount(0)
+}
+
+// The literals can break off inside a name, and only the array holds them in the table's order.
+private fun bridgeNames() = nameTableClinit.method.run {
+    val array = instructions.indexOfFirst { it.opcode == Opcode.FILLED_NEW_ARRAY }
+    instructions[array].referencedRegisters
+        .joinToString("") { literal -> instructions[writers(array, literal)!!.indices.single()].stringValue!! }
+        .split('\n').toSet()
 }
 
 private val nameTable = nameTableClinit.field("bridgeNames") { type("[Ljava/lang/String;") }

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Acceso a los ajustes de Reseam</string>
+    <string name="settings_entry_description">Añade Ajustes de Reseam al menú que se abre al mantener pulsado el icono de Nothing X.</string>
+    <string name="show_k1_tokens">Mostrar tokens K1</string>
+    <string name="show_k1_tokens_description">Muestra el token K1 de cada reloj vinculado, que piden apps como Gadgetbridge.</string>
+    <string name="sign_in_with_google">Iniciar sesión con Google</string>
+    <string name="sign_in_with_google_description">Hace que el inicio de sesión con Google vuelva a funcionar. Usa Reseam Keyring, una pequeña app auxiliar que se instala en el primer inicio de sesión.</string>
+</resources>

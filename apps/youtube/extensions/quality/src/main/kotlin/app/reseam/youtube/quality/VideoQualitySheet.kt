@@ -18,6 +18,7 @@ import android.widget.LinearLayout
 import android.widget.ListView
 import android.widget.TextView
 import app.reseam.bundle.Logger
+import app.reseam.bundle.appString
 import app.reseam.bundle.identifier
 import app.reseam.youtube.controls.adjustBrightness
 import app.reseam.youtube.controls.createContent
@@ -55,9 +56,9 @@ internal fun showQualitySheet(context: Context) {
     val content = createContent(context)
     val title =
         SpannableStringBuilder().apply {
-            appendColored(youTubeString(context, "video_quality_quick_menu_title"), foreground)
+            appendColored(context.appString("video_quality_quick_menu_title"), foreground)
             append("   ")
-            appendColored(youTubeString(context, "video_quality_title_seperator"), dimmed)
+            appendColored(context.appString("video_quality_title_seperator"), dimmed)
             append("   ")
             appendColored(current.patch_getQualityName(), dimmed)
         }
@@ -99,9 +100,6 @@ private fun SpannableStringBuilder.appendColored(text: String?, color: Int) {
     append(text)
     setSpan(ForegroundColorSpan(color), start, length, Spannable.SPAN_EXCLUSIVE_EXCLUSIVE)
 }
-
-private fun youTubeString(context: Context, name: String): String =
-    context.getString(context.identifier(name, "string"))
 
 private class QualityAdapter(
     context: Context,

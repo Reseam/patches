@@ -103,7 +103,7 @@
     <string name="save_files_to_downloads">Guardar archivos en Descargas</string>
     <string name="save_files_to_downloads_description">Guarda en la carpeta Descargas los archivos que descargas de las publicaciones.</string>
     <string name="download_media">Descargar multimedia</string>
-    <string name="download_media_description">Añade Guardar al menú de cualquier historia y Descargar a los videos del feed.</string>
+    <string name="download_media_description">Añade Guardar al menú de cualquier historia y Descargar a los videos, los reels y las fotos.</string>
     <string name="remember_playback_speed">Recordar velocidad de reproducción</string>
     <string name="remember_playback_speed_description">Mantiene la velocidad que elijas para los siguientes Reels y videos.</string>
     <string name="hide_get_messenger_card">Ocultar la tarjeta Obtener Messenger</string>
@@ -150,4 +150,8 @@
     <string name="custom_profile_counts_description">Muestra en tu propio perfil los números que escribas, solo en este teléfono.</string>
     <string name="search_filter_tabs">Pestañas de filtro de búsqueda</string>
     <string name="search_filter_tabs_description">Añade Publicaciones y Videos a los filtros encima de los resultados de búsqueda.</string>
+    <string name="mark_notifications_read">Marcar todas las notificaciones como leídas</string>
+    <string name="mark_notifications_read_description">Añade a la pestaña Notificaciones un botón que marca todo como leído.</string>
+    <string name="clear_notifications">Borrar todas las notificaciones</string>
+    <string name="clear_notifications_description">Añade a la pestaña Notificaciones un botón que quita hasta 50 notificaciones a la vez. Facebook puede suspender las cuentas que lo usan.</string>
 </resources>

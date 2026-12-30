@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">مسدود کردن تبلیغات جاسازی‌شده</string>
-    <string name="block_embedded_ads_description">پخش زنده را بدون تبلیغات داخل آن اجرا می‌کند، از طریق یک پراکسی شخص‌ثالث یا پخش‌کنندهٔ پاپ‌اوت Twitch.</string>
+    <string name="block_embedded_ads_description">پخش زنده را بدون تبلیغات داخل آن اجرا می‌کند، از طریق یک پراکسی شخص‌ثالث یا از ضبط خود Twitch و پخش‌کننده‌های دیگر آن.</string>
     <string name="block_video_ads">مسدود کردن تبلیغات ویدیویی</string>
     <string name="block_video_ads_description">تبلیغاتی را که خود Twitch درخواست می‌کند مسدود می‌کند، اما برای تبلیغات داخل پخش زنده به «مسدود کردن تبلیغات جاسازی‌شده» نیاز دارید.</string>
     <string name="ignore_ad_events">نادیده گرفتن رویدادهای تبلیغ</string>

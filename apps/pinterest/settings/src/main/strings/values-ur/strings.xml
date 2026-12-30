@@ -9,8 +9,6 @@
     <string name="show_posted_date">پوسٹ کرنے کی تاریخ دکھائیں</string>
     <string name="posted_on">پوسٹ کی گئی <xliff:g id="date">%1$s</xliff:g></string>
     <string name="hide_surveys">سروے کے پرامپٹس چھپائیں</string>
-    <string name="download_started">ڈاؤن لوڈ ہو رہا ہے</string>
-    <string name="download_unavailable">ڈاؤن لوڈ کے لیے کچھ نہیں</string>
     <plurals name="download_board_started">
         <item quantity="one"><xliff:g id="count">%1$d</xliff:g> پن ڈاؤن لوڈ ہو رہی ہے</item>
         <item quantity="other"><xliff:g id="count">%1$d</xliff:g> پنز ڈاؤن لوڈ ہو رہی ہیں</item>
@@ -24,11 +22,14 @@
     <string name="save_media_all">سبھی محفوظ کریں</string>
     <string name="download_folder">ڈاؤن لوڈ فولڈر</string>
     <string name="download_folder_summary">محفوظ کی گئی پنز کہاں جائیں۔ گیلری کا ڈیفالٹ رکھیں یا کوئی فولڈر منتخب کریں۔</string>
+    <string name="amoled">AMOLED سیاہ</string>
+    <string name="amoled_summary">ڈارک موڈ کے پس منظر بالکل سیاہ ہو جاتے ہیں۔</string>
     <string name="section_downloads">ڈاؤن لوڈز</string>
     <string name="section_feed">فیڈ</string>
     <string name="section_closeup">کلوز اپ</string>
     <string name="section_images">تصاویر</string>
     <string name="section_sharing">شیئرنگ</string>
     <string name="section_prompts">پرامپٹس</string>
+    <string name="section_theme">تھیم</string>
     <string name="section_updates">اپ ڈیٹس</string>
 </resources>

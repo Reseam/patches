@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_watches">گھڑیاں</string>
+    <string name="show_k1_tokens">K1 ٹوکنز دکھائیں</string>
+    <string name="k1_tokens">K1 ٹوکنز</string>
+    <string name="k1_tokens_copy">کاپی کرنے کے لیے ٹوکن پر ٹیپ کریں۔</string>
+    <string name="k1_tokens_empty">پہلے Nothing X میں اپنی گھڑی کنیکٹ کریں۔</string>
+    <string name="k1_tokens_failed">محفوظ کیے گئے ٹوکنز پڑھے نہیں جا سکتے۔</string>
+    <string name="k1_token_copied">K1 ٹوکن کاپی ہو گیا</string>
+    <string name="close">بند کریں</string>
+</resources>

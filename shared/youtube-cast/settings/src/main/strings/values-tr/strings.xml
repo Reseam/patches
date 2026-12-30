@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="cast_without_ads">Reklamsız yayınlama</string>
+    <string name="cast_without_ads_summary">Oynatma telefonunuz üzerinden yapılır. Telefon aynı Wi-Fi ağında kalmalıdır.</string>
+    <string name="cast_to">Şuraya yayınla</string>
+    <string name="cast_searching">Cihazlar aranıyor</string>
+    <string name="cast_nothing_found">Cihaz bulunamadı</string>
+    <string name="cast_nothing_found_summary">Telefonunuzu televizyonunuz veya hoparlörünüzle aynı Wi-Fi ağına bağlayın.</string>
+    <string name="cast_allow">Ağınıza erişime izin verin</string>
+    <string name="cast_allow_summary">Telefonunuzun televizyonunuzu veya hoparlörünüzü bulması için gerekir.</string>
+    <string name="cast_app_casting">Uygulamanın kendi yayını</string>
+    <string name="cast_app_casting_summary">Reklam gösterir</string>
+    <string name="cast_casting">Yayınlama</string>
+    <string name="cast_empty">Bağlandı. Başlamak için bir şey oynatın.</string>
+    <string name="cast_loading">Yükleniyor</string>
+    <string name="cast_playing">Oynatılıyor</string>
+    <string name="cast_paused">Duraklatıldı</string>
+    <string name="cast_on_phone">Bu, telefonunuzda oynatılıyor</string>
+    <string name="cast_volume">Ses</string>
+    <string name="cast_stop">Yayını durdur</string>
+    <string name="cast_not_possible">Bu, reklamsız yayınlanamadığı için telefonunuzda oynatılıyor.</string>
+    <string name="cast_lost"><xliff:g id="device">%1$s</xliff:g> bağlantısı kesildi</string>
+</resources>

@@ -3,7 +3,7 @@
     <string name="pangram_sign_in">Увійти</string>
     <string name="pangram_sign_out">Вийти</string>
     <string name="pangram_close">Закрити</string>
-    <string name="pangram_signed_out_message">Увійдіть у браузері, щоб перевіряти нові дописи. Для Pangram потрібен платний план або безплатний пробний період.</string>
+    <string name="pangram_signed_out_message">Увійдіть, щоб перевіряти нові дописи. Для Pangram потрібен платний план або безплатний пробний період.</string>
     <string name="pangram_signed_in">Ви увійшли в Pangram</string>
     <string name="pangram_sign_in_failed">Вхід не завершено</string>
     <string name="pangram_feed_consent_title">Дозволити Pangram перевіряти дописи?</string>

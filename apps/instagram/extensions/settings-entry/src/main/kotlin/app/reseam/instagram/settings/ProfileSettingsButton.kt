@@ -14,8 +14,8 @@ import android.widget.TextView
 import app.reseam.bundle.ReseamPatches
 import app.reseam.bundle.dpToPx
 import app.reseam.bundle.identifier
+import app.reseam.bundle.themeColor
 
-private const val LABEL = "Reseam Settings"
 private const val BUTTON_TAG = 0x7f5151cf
 private const val BUTTON_COLOR_ATTR = "igds_color_secondary_button_background_strong"
 private const val CORNER_RADIUS_DP = 8
@@ -24,7 +24,7 @@ private const val CORNER_RADIUS_DP = 8
 internal class ProfileSettingsButton(context: Context) {
     private val actionsRowId = context.identifier("profile_header_actions_top_row", "id")
     private val profileId = context.identifier("user_detail_fragment", "id")
-    private val ownProfileMarkerId = context.identifier("profile_header_create_button", "id")
+    private val ownProfileMarkerId = context.identifier(OWN_PROFILE_MARKER, "id")
 
     fun attachTo(view: View) {
         if (actionsRowId == 0 || view.id != actionsRowId) return
@@ -39,10 +39,6 @@ internal class ProfileSettingsButton(context: Context) {
         holder.addView(button(template), holder.indexOfChild(row) + 1, layoutParams(row, template))
     }
 
-    fun removeFrom(view: View) {
-        if (view.getTag(BUTTON_TAG) != null) view.visibility = View.GONE
-    }
-
     private fun isOwnProfile(row: View): Boolean {
         val profile = generateSequence(row.parent) { it.parent }.filterIsInstance<View>().firstOrNull { it.id == profileId }
         return profile?.findViewById<View>(ownProfileMarkerId) != null
@@ -54,7 +50,7 @@ internal class ProfileSettingsButton(context: Context) {
         val label = template.findLabel()
         return TextView(template.context).apply {
             setTag(BUTTON_TAG, true)
-            text = LABEL
+            text = RESEAM_SETTINGS
             gravity = Gravity.CENTER
             background = GradientDrawable().apply {
                 cornerRadius = resources.dpToPx(CORNER_RADIUS_DP).toFloat()
@@ -77,12 +73,6 @@ internal class ProfileSettingsButton(context: Context) {
             setMargins(buttons.first().left, gap, row.width - buttons.last().right, 0)
         }
     }
-}
-
-private fun Context.themeColor(attr: String): Int {
-    val value = TypedValue()
-    theme.resolveAttribute(identifier(attr, "attr"), value, true)
-    return value.data
 }
 
 private fun View.findLabel(): TextView? =

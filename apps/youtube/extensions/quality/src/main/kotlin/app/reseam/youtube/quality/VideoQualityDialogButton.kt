@@ -84,7 +84,10 @@ private fun updateText(quality: VideoQuality.Option?) {
         pendingText = text
         main.postDelayed(
             {
-                if (pendingText === text) button?.setTextOverlay(text)
+                if (pendingText === text) {
+                    if (PlayerControlsSettings.hideVideoQualityButtonBorder.value) button?.setLargeText(text)
+                    else button?.setTextOverlay(text)
+                }
             },
             TEXT_UPDATE_DELAY_MILLISECONDS,
         )

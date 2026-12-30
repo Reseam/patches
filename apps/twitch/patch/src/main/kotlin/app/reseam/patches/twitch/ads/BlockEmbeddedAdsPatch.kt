@@ -17,6 +17,7 @@ import app.reseam.patches.twitch.core.TWITCH
 import app.reseam.patches.twitch.core.TwitchSettingsPages
 import app.reseam.patches.twitch.core.twitchSettings
 import app.reseam.twitch.embeddedads.bindings.EmbeddedAds
+import app.reseam.twitch.embeddedads.bindings.LivePlayers
 import app.reseam.twitch.embeddedads.bindings.VideoSwap
 import app.reseam.twitch.settings.AdsSettings
 import app.reseam.twitch.settings.TwitchStrings
@@ -52,6 +53,10 @@ val blockEmbeddedAds = patch(TwitchPatchStrings.blockEmbeddedAds) {
             bodyRead.before {
                 whenTrue(VideoSwap.reads(thisObject)) { returnValue(VideoSwap.writeTo(thisObject, thisObject.call(bodySource), param(0))) }
             }
+
+            playerPlay.before { LivePlayers.onPlay(thisObject) }
+            playerPause.before { LivePlayers.onStop(thisObject) }
+            playerRelease.before { LivePlayers.onStop(thisObject) }
         }
     }
 }
@@ -76,3 +81,8 @@ private val bodyConsumerCreated = klass("com.amazonaws.ivs.net.ByteBufferConsume
 private val bodyProvider = klass($$"com.amazonaws.ivs.net.OkHttpClient$OkHttpResponseCallback$1")
 private val bodyRead = bodyProvider.method("writeTo")
 private val bodySource = bodyProvider.method("getSource")
+
+private val corePlayer = klass("com.amazonaws.ivs.player.CorePlayerImpl")
+private val playerPause = corePlayer.method("pause") { paramCount(0) }
+private val playerPlay = corePlayer.method("play") { paramCount(0) }
+private val playerRelease = corePlayer.method("release") { paramCount(0) }

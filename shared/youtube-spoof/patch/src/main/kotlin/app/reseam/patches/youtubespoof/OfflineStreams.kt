@@ -107,6 +107,12 @@ fun PatchRuntime.afterPlayerResponse(code: CodeScope.(videoId: ValueRef, respons
     }.forEach { after { code(thisObject.call(responseVideoId), param(0)) } }
 }
 
+/** Runs [code] after the app wraps each player response in its model, with the response's details of the video. */
+fun PatchRuntime.afterVideoDetails(code: CodeScope.(details: ValueRef) -> Unit) = afterPlayerResponse { _, response ->
+    val details = response.field(videoDetailsField)
+    whenNotNull(details) { code(details) }
+}
+
 /** Keeps downloads playable when the server refuses their offline state as it renews it. */
 fun PatchRuntime.answerRefusedOfflineStates(setting: ToggleSetting) {
     val stateClass = classTarget("offline state") {

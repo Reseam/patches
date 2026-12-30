@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_watches">ウォッチ</string>
+    <string name="show_k1_tokens">K1 トークンを表示</string>
+    <string name="k1_tokens">K1 トークン</string>
+    <string name="k1_tokens_copy">トークンをタップするとコピーします。</string>
+    <string name="k1_tokens_empty">先に Nothing X でウォッチを接続してください。</string>
+    <string name="k1_tokens_failed">保存されているトークンを読み取れません。</string>
+    <string name="k1_token_copied">K1 トークンをコピーしました</string>
+    <string name="close">閉じる</string>
+</resources>

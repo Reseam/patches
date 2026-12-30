@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">埋め込み広告をブロック</string>
-    <string name="block_embedded_ads_description">配信内の広告を抜いてライブ配信を再生します。サードパーティのプロキシ、または Twitch のポップアウトプレーヤーを使います。</string>
+    <string name="block_embedded_ads_description">配信内の広告を抜いてライブ配信を再生します。サードパーティのプロキシ、または Twitch 自身の録画やほかのプレーヤーを使います。</string>
     <string name="block_video_ads">動画広告をブロック</string>
     <string name="block_video_ads_description">Twitch 自身が要求する広告をブロックしますが、ライブ配信内の広告には「埋め込み広告をブロック」が必要です。</string>
     <string name="ignore_ad_events">広告イベントを無視</string>

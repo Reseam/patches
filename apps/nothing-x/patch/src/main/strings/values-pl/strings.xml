@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_entry">Wpis ustawień Reseam</string>
+    <string name="settings_entry_description">Dodaje Ustawienia Reseam do menu, które otwiera się po przytrzymaniu ikony Nothing X.</string>
+    <string name="show_k1_tokens">Pokaż tokeny K1</string>
+    <string name="show_k1_tokens_description">Pokazuje token K1 każdego sparowanego zegarka, o który proszą aplikacje takie jak Gadgetbridge.</string>
+    <string name="sign_in_with_google">Zaloguj się przez Google</string>
+    <string name="sign_in_with_google_description">Sprawia, że logowanie przez Google znów działa. Używa Reseam Keyring, małej aplikacji pomocniczej instalowanej przy pierwszym logowaniu.</string>
+</resources>

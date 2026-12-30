@@ -76,7 +76,7 @@ fun withDownloadItem(menu: Any?): Any? {
 
 /**
  * A Short card's ⋮ command with the app's download item for the Short, as regular video cards get it from the
- * server. A card carries no offlineability, so only Unlock downloads can offer one; null leaves the command as is.
+ * server. A card carries no offlineability, so only Allow downloads can offer one; null leaves the command as is.
  */
 @Export
 fun withCardDownloadItem(command: ByteArray): ByteArray? {

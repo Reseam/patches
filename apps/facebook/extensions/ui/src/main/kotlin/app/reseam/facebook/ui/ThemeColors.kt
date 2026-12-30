@@ -9,7 +9,6 @@ import android.content.Context
 import android.content.res.Configuration
 import android.graphics.Color
 import android.os.Build
-import app.reseam.bundle.color
 import app.reseam.facebook.settings.ThemeSettings
 import app.reseam.runtime.Export
 import java.util.concurrent.ConcurrentHashMap
@@ -34,7 +33,7 @@ private fun accent(context: Context): Int? = when (ThemeSettings.accentColor.val
     } else {
         null
     }
-    "custom" -> ThemeSettings.customAccentColor.color
+    "custom" -> ThemeSettings.customAccentColor.value
     else -> null
 }
 
@@ -46,8 +45,8 @@ fun color(token: Enum<*>, color: Int, context: Context): Int {
         name in backgrounds || name.startsWith("BOTTOM_SHEET_") ->
             if (ThemeSettings.amoled.value && Color.luminance(color) < DARK_LUMINANCE) Color.BLACK else color
         name in accents || accentGroups.any { name.startsWith(it) } -> accent(context) ?: color
-        name in badges -> if (ThemeSettings.badgeColor.value == "custom") ThemeSettings.customBadgeColor.color else color
-        name == LOGO -> if (ThemeSettings.logoColor.value == "custom") ThemeSettings.customLogoColor.color else color
+        name in badges -> if (ThemeSettings.badgeColor.value == "custom") ThemeSettings.customBadgeColor.value else color
+        name == LOGO -> if (ThemeSettings.logoColor.value == "custom") ThemeSettings.customLogoColor.value else color
         else -> color
     }
 }

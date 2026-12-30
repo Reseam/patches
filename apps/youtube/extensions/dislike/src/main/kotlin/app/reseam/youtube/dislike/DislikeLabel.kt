@@ -99,12 +99,11 @@ private constructor(private val data: ReturnYouTubeDislike, private val button: 
             if (
                 path == null ||
                     !VideoSettings.rydEnabled.value ||
-                    path.indexOf("compactify_video_action_bar.e") != 0
+                    !isInActionBar(path)
             )
                 return null
             val button = nativeVoteButton(path) ?: return null
-            val id = nativeDislikeLabels.regularVideoId.takeIf { it.isNotEmpty() } ?: return null
-            val label = DislikeLabel(getFetchForVideoId(id), button)
+            val label = DislikeLabel(votedVideo(path) ?: return null, button)
             return SpannableString(button.text()).apply {
                 setSpan(ImageSpan(label), 0, length, Spanned.SPAN_EXCLUSIVE_EXCLUSIVE)
             }

@@ -19,7 +19,7 @@
     <string name="disable_message_swipes">停用訊息滑動</string>
     <string name="disable_message_swipes_description">在訊息上滑動時不再開始回覆或編輯。</string>
     <string name="draft_preview">草稿預覽</string>
-    <string name="draft_preview_description">長按傳送按鈕，即可在傳送前預覽訊息。</string>
+    <string name="draft_preview_description">長按傳送按鈕 2 秒，即可在傳送前預覽訊息。</string>
     <string name="allow_region_blocked_video">在受限地區允許攝影機和螢幕分享</string>
     <string name="allow_region_blocked_video_description">在 Discord 依地區封鎖攝影機和螢幕分享的地方（例如巴西）重新開啟這些功能。使用此功能可能違反 Discord 條款或當地法律。</string>
     <string name="favorite_any_media">收藏任何媒體</string>
@@ -126,6 +126,8 @@
     <string name="grant_phoenix_access_description">為存取實驗原本會排除的帳號開放 Phoenix。</string>
     <string name="log_phoenix_bridge">記錄 Phoenix 橋接日誌</string>
     <string name="log_phoenix_bridge_description">將 Phoenix 的檢視更新與主機呼叫寫入 logcat，用於開發 Phoenix 修補。</string>
+    <string name="local_favorites">本機收藏</string>
+    <string name="local_favorites_description">不需要 Nitro 就能加入最多 200 個收藏頻道。新加入的頻道只會保存在這支手機上，不會傳送給 Discord。</string>
     <string name="local_themes">本機主題</string>
     <string name="local_themes_description">在這支手機上解鎖 Nitro 主題。</string>
     <string name="premium_app_icons">Premium 應用程式圖示</string>

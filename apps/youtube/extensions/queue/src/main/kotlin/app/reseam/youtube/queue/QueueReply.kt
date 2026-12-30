@@ -5,13 +5,13 @@
 
 package app.reseam.youtube.queue
 
-import android.net.Uri
-import android.util.Base64
 import app.reseam.bundle.Logger
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.Endpoints
 import app.reseam.youtube.core.Proto
 import app.reseam.youtube.core.debug
+import app.reseam.youtube.core.decodeUrlToken
+import app.reseam.youtube.core.toUrlToken
 import com.google.common.util.concurrent.ListenableFuture
 import com.google.protobuf.MessageLite
 import java.util.concurrent.TimeUnit
@@ -39,7 +39,7 @@ private fun queueCommand(params: String?): ByteArray? {
     if (params.isNullOrEmpty()) return null
     try {
         val queue =
-            Proto.bytes(Base64.decode(Uri.decode(params), Base64.URL_SAFE), REQUEST_QUEUE)
+            Proto.bytes(params.decodeUrlToken(), REQUEST_QUEUE)
                 ?: return null
         val target =
             requireNotNull(Proto.bytes(queue, REQUEST_TARGET)) { "Queue request has no target" }
@@ -76,16 +76,10 @@ internal fun playerStateVideoId(command: ByteArray): String? =
         ?.let { Proto.bytes(it, Endpoints.WATCH) }
         ?.let { Proto.string(it, Endpoints.WATCH_VIDEO_ID) }
 
-private fun token(videoId: String, position: Long): String {
-    val token =
-        Proto.Writer()
-            .message(
-                QUEUE_TOKEN,
-                Proto.Writer().message(1, Proto.Writer().string(1, videoId).number(3, position)),
-            )
-            .toByteArray()
-    return Uri.encode(Base64.encodeToString(token, Base64.URL_SAFE or Base64.NO_WRAP))
-}
+private fun token(videoId: String, position: Long): String =
+    Proto.Writer()
+        .message(QUEUE_TOKEN, Proto.Writer().message(1, Proto.Writer().string(1, videoId).number(3, position)))
+        .toUrlToken()
 
 private class QueueResponse(
     private val response: ListenableFuture<Any?>,

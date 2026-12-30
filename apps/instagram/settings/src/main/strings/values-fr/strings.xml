@@ -10,11 +10,22 @@
     <string name="hide_live_seen_summary">Vous n’apparaissez pas comme spectateur des vidéos en direct. Instagram peut bannir votre compte.</string>
     <string name="hide_screenshot_notifications">Masquer les notifications de capture d’écran</string>
     <string name="hide_screenshot_notifications_summary">Les autres ne sont pas prévenus quand vous faites une capture d’écran. Instagram peut bannir votre compte.</string>
+    <string name="quick_switch">Bascule rapide</string>
+    <string name="quick_switch_summary">Maintenez votre nom appuyé au-dessus de vos discussions pour désactiver et activer le Mode fantôme.</string>
+    <string name="paused_options">Options désactivées par la bascule rapide</string>
+    <string name="ghost_mode_on">Mode fantôme activé</string>
+    <string name="ghost_mode_off">Mode fantôme désactivé</string>
+    <string name="ghost_mode_unused">Activez d’abord une option dans Reseam Settings › Mode fantôme</string>
     <string name="max_resolution">Photos en pleine résolution</string>
     <string name="original_quality">Qualité d’origine des photos</string>
     <string name="original_quality_summary">Charge les photos telles qu’elles ont été envoyées en déclarant un écran plus grand. Instagram peut bannir votre compte.</string>
     <string name="best_upload_quality">Meilleure qualité d’envoi</string>
     <string name="best_upload_quality_summary">Envoie les photos et les vidéos avec moins de compression. Les fichiers sont plus lourds, et Instagram les compresse encore ensuite.</string>
+    <string name="instants_from_gallery">Instants depuis la galerie</string>
+    <string name="instants_from_gallery_summary">Choisissez d’abord une photo. Le déclencheur envoie ensuite cette photo.</string>
+    <string name="instants_choose_photo">Galerie</string>
+    <string name="instants_remove_photo">Retirer la photo</string>
+    <string name="instants_photo_unreadable">Impossible d’ouvrir la photo</string>
     <string name="disable_hdr">Désactiver le HDR</string>
     <string name="disable_hdr_summary">Affiche les photos sans luminosité supplémentaire. Les vidéos peuvent encore être lues en HDR.</string>
     <string name="disable_video_autoplay">Désactiver la lecture automatique des vidéos</string>
@@ -25,10 +36,41 @@
     <string name="disable_reels_swiping_summary">Garde les Reels sur le reel que vous avez ouvert.</string>
     <string name="swipe_in_reels_tab">Garder le balayage dans l’onglet Reels</string>
     <string name="swipe_in_reels_tab_summary">Désactiver le balayage des Reels ne s’applique alors qu’aux Reels ouverts depuis les publications, les discussions et Explorer.</string>
+    <string name="full_screen_reels">Reels en plein écran</string>
+    <string name="full_screen_reels_summary">Ils se prolongent derrière la barre d’état et la caméra.</string>
     <string name="sort_reels_by_views">Trier les Reels par vues</string>
     <string name="sort_reels_by_views_summary">Touchez à nouveau l’onglet Reels d’un profil pour trier par vues. Instagram peut bannir votre compte.</string>
     <string name="open_reels_on_following">Ouvrir les Reels sur « Suivi(e)s »</string>
     <string name="open_reels_on_following_summary">Ouvre l’onglet Reels sur « Suivi(e)s ». Fonctionne seulement si votre onglet Reels contient « Pour vous » et « Suivi(e)s ».</string>
+    <string name="seek_bar_on_every_reel">Barre de progression sur chaque reel</string>
+    <string name="seek_bar_on_every_reel_summary">Instagram ne l’affiche pas sur les Reels courts.</string>
+    <string name="chat_reels_only">Uniquement les Reels de la discussion</string>
+    <string name="chat_reels_only_summary">Après un reel ouvert dans une discussion viennent ceux que vous y avez reçus.</string>
+    <string name="reels_age">Masquer les anciens Reels</string>
+    <string name="reels_age_summary">Écarte les Reels plus anciens des recommandations de l’onglet Reels.</string>
+    <string name="reels_age_off">Désactivé</string>
+    <string name="reels_age_week">Plus d’une semaine</string>
+    <string name="reels_age_month">Plus d’un mois</string>
+    <string name="reels_age_half_year">Plus de 6 mois</string>
+    <string name="reels_age_year">Plus d’un an</string>
+    <string name="pin_people">Épingler des personnes dans les Reels</string>
+    <string name="pin_people_summary">Ajoute à chaque reel un bouton qui l’envoie à une personne épinglée.</string>
+    <string name="pinned_people">Personnes épinglées</string>
+    <string name="send_to">Envoyer à <xliff:g id="username">%1$s</xliff:g></string>
+    <string name="pin_people_logged_out">Connectez-vous pour épingler des personnes.</string>
+    <string name="pinned_count">Épinglées, <xliff:g id="pinned">%1$d</xliff:g> sur <xliff:g id="limit">%2$d</xliff:g></string>
+    <string name="suggested_people">Suggestions</string>
+    <string name="close">Fermer</string>
+    <string name="search_people">Rechercher des personnes</string>
+    <string name="search_results">Résultats</string>
+    <string name="search_to_pin">Recherchez une personne à épingler.</string>
+    <string name="searching_people">Recherche…</string>
+    <string name="search_failed">Échec de la recherche. Vérifiez votre connexion.</string>
+    <string name="nobody_found">Personne n’a été trouvé.</string>
+    <string name="move_up">Déplacer <xliff:g id="username">%1$s</xliff:g> vers le haut</string>
+    <string name="pin">Épingler <xliff:g id="username">%1$s</xliff:g></string>
+    <string name="unpin">Désépingler <xliff:g id="username">%1$s</xliff:g></string>
+    <string name="reel_not_sent">Impossible d’envoyer ce reel</string>
     <string name="disable_auto_advance">Désactiver l’avance automatique des stories</string>
     <string name="disable_auto_advance_summary">Garde une story terminée à l’écran jusqu’à ce que vous touchiez.</string>
     <string name="hide_suggested_users">Masquer les stories suggérées</string>
@@ -59,9 +101,16 @@
     <string name="custom_share_link_host_summary">Utilisé quand le fournisseur est Personnalisé, par exemple kkinstagram.com.</string>
     <string name="allow_screenshots">Autoriser les captures d’écran</string>
     <string name="allow_screenshots_summary">Inclut les discussions, les médias à vue unique et le mode éphémère.</string>
-    <string name="hide_reseam_settings">Masquer Reseam Settings</string>
-    <string name="hide_reseam_settings_summary">Les retire de votre profil jusqu’au redémarrage d’Instagram.</string>
-    <string name="reseam_settings_hidden">Reseam Settings est masqué jusqu’au redémarrage d’Instagram</string>
+    <string name="hide_chats">Masquer des discussions</string>
+    <string name="hide_chats_summary">Maintenez une discussion appuyée pour la masquer. Elle reste visible dans la recherche et les notifications.</string>
+    <string name="hide_all_chats">Masquer toutes les discussions</string>
+    <string name="hide_all_chats_summary">Touchez deux fois votre nom au-dessus de vos discussions pour voir celles qui sont masquées.</string>
+    <string name="hide_from_chat_list">Masquer de la liste des discussions</string>
+    <string name="show_in_chat_list">Afficher dans la liste des discussions</string>
+    <string name="material_you">Couleurs Material You</string>
+    <string name="material_you_summary">Utilise les couleurs de votre fond d’écran.</string>
+    <string name="settings_as_gear">Reseam Settings en roue dentée</string>
+    <string name="settings_as_gear_summary">Déplace le bouton de votre profil dans la barre supérieure.</string>
     <string name="unlock_developer_options">Activer le menu développeur</string>
     <string name="unlock_developer_options_summary">Maintenez Accueil appuyé pour ouvrir le menu développeur d’Instagram. Instagram peut bannir votre compte.</string>
     <string name="copy_comment">Copier le commentaire</string>
@@ -71,22 +120,37 @@
     <string name="follows_you_indicator_summary">Affiche « Vous suit » sur le profil des comptes qui vous suivent.</string>
     <string name="disable_double_tap_like">Désactiver le double appui pour aimer</string>
     <string name="disable_double_tap_like_summary">S’applique aux publications, aux Reels, aux commentaires et aux messages.</string>
+    <string name="longer_search_history">Historique de recherche plus long</string>
+    <string name="longer_search_history_summary">Conserve jusqu’à 100 recherches récentes effectuées sur ce téléphone. Instagram en conserve environ 15.</string>
     <string name="keep_chat_position">Garder votre place dans les discussions</string>
     <string name="keep_chat_position_summary">Répondre à un ancien message ne vous ramène plus au plus récent.</string>
+    <string name="emoji_folder">Dossier des émojis personnalisés</string>
+    <string name="emoji_folder_summary">party.png remplace :party: dans les discussions. Les autres ont aussi besoin du patch et de l’image.</string>
+    <string name="like_animation">Animation J’aime</string>
+    <string name="like_animation_summary">Des designs créés par Instagram pour les lauréats de son prix.</string>
+    <string name="like_animation_default">Par défaut</string>
     <string name="hide_repost_buttons">Masquer les boutons de republication</string>
+    <string name="hide_reposts">Masquer les republications des autres</string>
+    <string name="hide_reposts_summary">Masque qui a republié une publication ou un reel. Les J’aime et les commentaires d’amis restent.</string>
     <string name="hide_engagement_counts">Masquer les compteurs d’engagement</string>
     <string name="hide_engagement_counts_summary">Masque les nombres de J’aime, de commentaires, de partages et de republications dans le fil.</string>
     <string name="hide_explore_grid">Masquer la grille Explorer</string>
     <string name="hide_explore_grid_summary">Ne laisse que la recherche dans l’onglet Explorer.</string>
     <string name="hide_instants">Masquer les Instants</string>
     <string name="hide_instants_summary">Masque la pile d’Instants dans la boîte de réception.</string>
+    <string name="hide_inbox_suggestions">Masquer les comptes à suivre dans la boîte de réception</string>
+    <string name="hide_inbox_suggestions_summary">Retire la section sous vos discussions.</string>
     <string name="hide_threads_badge">Masquer le badge Threads</string>
+    <string name="hide_threads_icon">Masquer l’icône Threads</string>
+    <string name="hide_threads_icon_summary">Masque le bouton en haut de votre profil.</string>
     <string name="hide_profile_suggestions">Masquer les comptes suggérés sur les profils</string>
     <string name="hide_profile_suggestions_summary">Masque Découvrir des personnes sur votre profil, et Suggestions pour vous sur les autres profils et dans les listes de followers.</string>
     <string name="hide_follow_button">Masquer le bouton Suivre des publications</string>
     <string name="hide_follow_button_summary">Masque le bouton Suivre en haut des publications. Il reste sur les profils et les Reels.</string>
     <string name="hide_activity_badge">Masquer le badge d’activité</string>
     <string name="hide_activity_badge_summary">Masque le badge rouge des J’aime, des nouveaux followers et des commentaires. Celui des messages reste.</string>
+    <string name="hide_save_popup">Masquer la fenêtre après l’enregistrement</string>
+    <string name="hide_save_popup_summary">Enregistre sans demander de collection. Maintenez Enregistrer appuyé pour en choisir une.</string>
     <string name="hide_new_group_button">Masquer le bouton de nouveau groupe</string>
     <string name="hide_new_group_button_summary">Masque le bouton du menu de partage qui envoie à un nouveau groupe.</string>
     <string name="first_tab">Premier onglet</string>
@@ -94,6 +158,11 @@
     <string name="third_tab">Troisième onglet</string>
     <string name="fourth_tab">Quatrième onglet</string>
     <string name="fifth_tab">Cinquième onglet</string>
+    <string name="bar_style">Style de la barre de navigation</string>
+    <string name="bar_style_instagram">Choix d’Instagram</string>
+    <string name="bar_style_floating">Flottante</string>
+    <string name="bar_style_glass">Verre</string>
+    <string name="bar_style_fixed">Fixe</string>
     <string name="remove_space_below">Supprimer l’espace sous la barre de navigation</string>
     <string name="remove_space_below_summary">La place au bord inférieur de l’écran, sous la barre de gestes. Fonctionne seulement avec la navigation par gestes.</string>
     <string name="navigation_tab_home">Accueil</string>
@@ -116,6 +185,8 @@
     <string name="hide_muse_units">Masquer les blocs Muse</string>
     <string name="hide_muse_units_summary">Peut laisser un espace vide dans l’Accueil.</string>
     <string name="hide_suggested_reels">Masquer les Reels suggérés</string>
+    <string name="hide_live_videos">Masquer les directs</string>
+    <string name="hide_live_videos_summary">Dans l’Accueil et les Reels. Les directs restent dans la barre de stories.</string>
     <string name="liked_posts_feed">Parcourir les publications aimées</string>
     <string name="liked_posts_feed_summary">Les publications et Reels de Votre activité › J’aime s’ouvrent dans un fil de tout ce que vous avez aimé.</string>
     <string name="home_post_limit">Arrêter le défilement sans fin</string>
@@ -128,6 +199,14 @@
     <string name="subfolder_per_profile">Sous-dossier par profil</string>
     <string name="subfolder_per_profile_summary">Enregistre les téléchargements de chaque profil dans son propre dossier.</string>
     <string name="show_toast">Afficher le message de téléchargement</string>
+    <string name="feed_button">Bouton de téléchargement sur les publications</string>
+    <string name="feed_button_summary">À côté du signet. S’il y a plusieurs photos, choisissez-en une ou toutes.</string>
+    <string name="copy_media_link">Copier le lien du média</string>
+    <string name="copy_media_link_summary">Dans les menus des publications et des Reels. Le lien expire au bout d’un moment.</string>
+    <string name="media_link_copied">Lien du média copié</string>
+    <string name="media_link_missing">Lien du média introuvable</string>
+    <string name="visual_messages">Télécharger les médias à vue unique</string>
+    <string name="visual_messages_summary">À côté du champ de réponse, aussi pour les médias à revoir.</string>
     <string name="section_social">Social</string>
     <string name="section_comments">Commentaires</string>
     <string name="section_appearance">Apparence</string>
@@ -149,7 +228,7 @@
         <item quantity="one">Le seul élément (<xliff:g id="count">%1$d</xliff:g>)</item>
         <item quantity="other">Les <xliff:g id="count">%1$d</xliff:g> éléments</item>
     </plurals>
-    <string name="download_cancel">Annuler</string>
+    <string name="cancel">Annuler</string>
     <string name="download_started">Téléchargement</string>
     <string name="download_media_url_missing">Média à télécharger introuvable</string>
     <string name="download_failed">Échec du téléchargement</string>
@@ -162,6 +241,14 @@
     </plurals>
     <string name="download_carousel_urls_missing">Médias du carrousel introuvables</string>
     <string name="download_notification_description">Téléchargement de médias Instagram</string>
+    <string name="remember_followers">Mémoriser vos followers</string>
+    <string name="remember_followers_summary">Les compare quand vous faites défiler votre liste jusqu’au bout.</string>
+    <string name="former_followers">Ne vous suit plus</string>
+    <string name="former_followers_summary">Ils ne vous suivent plus, vous ont bloqué ou ont quitté Instagram.</string>
+    <string name="former_followers_none">Personne n’est parti depuis la dernière comparaison.</string>
+    <string name="former_followers_no_list">Activez « Mémoriser vos followers », puis faites défiler votre liste de followers jusqu’au bout.</string>
+    <string name="former_followers_clear">Effacer les followers mémorisés</string>
+    <string name="former_followers_clear_warning">Cela efface aussi la liste de ceux qui ne vous suivent plus.</string>
+    <string name="former_followers_clear_confirm">Effacer</string>
     <string name="follows_you_label">Vous suit</string>
-    <string name="follows_you_suffix">· Vous suit</string>
 </resources>

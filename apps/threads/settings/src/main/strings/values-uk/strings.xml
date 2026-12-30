@@ -5,4 +5,13 @@
     <string name="disable_video_autoplay">Вимкнути автовідтворення відео</string>
     <string name="disable_video_autoplay_summary">Відео в стрічці відтворюються лише після торкання.</string>
     <string name="section_playback">Відтворення</string>
+    <string name="section_downloads">Завантаження</string>
+    <string name="save_videos">Зберігати відео</string>
+    <string name="save_videos_summary">Додає «Зберегти відео», коли утримуєте відео.</string>
+    <string name="save_video">Зберегти відео</string>
+    <string name="download_folder">Папка завантажень</string>
+    <string name="download_folder_summary">Куди зберігаються відео. Залиште стандартну галерею або виберіть папку.</string>
+    <string name="section_links">Посилання</string>
+    <string name="open_links_externally">Відкривати посилання в браузері</string>
+    <string name="open_links_externally_summary">Сторінки Threads та Instagram залишаються в застосунку.</string>
 </resources>

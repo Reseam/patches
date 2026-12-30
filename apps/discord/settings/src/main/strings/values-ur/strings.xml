@@ -32,8 +32,58 @@
     <string name="choose_theme_summary">وہ تھیم منتخب کرتا ہے جو Discord کے دونوں کلائنٹ استعمال کرتے ہیں۔</string>
     <string name="import_theme">تھیم امپورٹ کریں</string>
     <string name="import_theme_summary">.reseam-theme.json فائل سے تھیم شامل کرتا ہے اور لاگو کرتا ہے۔</string>
+    <string name="themes">تھیمز</string>
+    <string name="themes_summary">تھیمز منتخب کریں، بنائیں، ان میں ترمیم کریں، شیئر کریں اور امپورٹ کریں۔</string>
+    <string name="search_themes">تھیمز تلاش کریں</string>
+    <string name="themes_unreadable">آپ کی محفوظ کردہ تھیمز پڑھی نہیں جا سکیں، اس لیے انہیں ویسے ہی چھوڑ دیا گیا۔</string>
+    <string name="discord_theme">Discord کی تھیم</string>
+    <string name="discord_theme_summary">ظاہری شکل میں منتخب کردہ تھیم</string>
+    <string name="theme_in_use">زیر استعمال</string>
+    <string name="built_in_theme">پہلے سے شامل</string>
+    <string name="new_theme">نئی تھیم</string>
+    <string name="theme_import_failed">یہ فائل Reseam تھیم نہیں ہے۔</string>
+    <string name="theme_options"><xliff:g id="theme">%1$s</xliff:g> کے اختیارات</string>
+    <string name="edit_theme">تھیم میں ترمیم کریں</string>
+    <string name="duplicate_theme">ڈپلیکیٹ بنائیں</string>
+    <string name="theme_copy"><xliff:g id="theme">%1$s</xliff:g> کی کاپی</string>
+    <string name="share_theme">تھیم شیئر کریں</string>
+    <string name="delete_theme">تھیم حذف کریں</string>
+    <string name="delete_theme_question"><xliff:g id="theme">%1$s</xliff:g> کو حذف کریں؟</string>
+    <string name="theme_name">نام</string>
+    <string name="base_theme">بنیادی تھیم</string>
+    <string name="base_theme_note">Phoenix ہمیشہ ظاہری شکل میں منتخب کردہ تھیم استعمال کرتا ہے۔ بنیادی تھیم یہاں کا پیش منظر اور وہ تھیم طے کرتی ہے جس سے React Native شروع ہوتا ہے۔</string>
+    <string name="base_dark">گہری</string>
+    <string name="base_midnight">مڈنائٹ</string>
+    <string name="base_light">ہلکی</string>
+    <string name="theme_react_native_only">اس تھیم میں ایسے رنگ یا پس منظر بھی ہیں جو صرف React Native دکھاتا ہے۔ وہ تھیم میں برقرار رہتے ہیں۔</string>
+    <string name="search_colors">رنگ تلاش کریں</string>
+    <string name="palettes">پیلیٹس</string>
+    <string name="palette_note">پیلیٹ Discord کے رنگوں کے ایک گروپ کو شیڈ بہ شیڈ بدل دیتا ہے۔</string>
+    <string name="palette_neutral">نیوٹرل</string>
+    <string name="palette_brand">برانڈ</string>
+    <string name="palette_red">سرخ</string>
+    <string name="palette_green">سبز</string>
+    <string name="palette_yellow">پیلا</string>
+    <string name="palette_blue">نیلا</string>
+    <string name="discord_colors">Discord کے رنگ</string>
+    <string name="use_discord_colors">Discord کے رنگ استعمال کریں</string>
+    <string name="use_palette_color">پیلیٹ کا رنگ استعمال کریں</string>
+    <string name="palette_colors">رنگ: <xliff:g id="palette">%1$s</xliff:g></string>
+    <string name="edited_color"><xliff:g id="color">%1$s</xliff:g> · ترمیم شدہ</string>
+    <string name="color_code">رنگ کوڈ</string>
+    <string name="color_hue">ہیو</string>
+    <string name="color_saturation">سیچوریشن</string>
+    <string name="color_brightness">چمک</string>
+    <string name="save_theme">محفوظ کریں</string>
+    <string name="theme_cancel">منسوخ کریں</string>
+    <string name="theme_close">بند کریں</string>
+    <string name="preview_message">اس تھیم میں ایک پیغام</string>
+    <string name="preview_muted">کم اہم متن</string>
+    <string name="preview_link">ایک لنک</string>
+    <string name="preview_button">بٹن</string>
     <string name="default_to_phoenix">ڈیفالٹ طور پر Phoenix</string>
     <string name="default_to_phoenix_summary">Discord کے React Native کلائنٹ کے بجائے اس کا نیٹو Phoenix کلائنٹ شروع کرتا ہے۔</string>
+    <string name="phoenix_kept_crashing">Phoenix بار بار کریش ہو رہا تھا، اس لیے “ڈیفالٹ طور پر Phoenix” اب آف ہے۔</string>
     <string name="delete_without_confirmation">تصدیق کے بغیر حذف کریں</string>
     <string name="developer_menu">ڈویلپر مینو</string>
     <string name="developer_menu_summary">ترتیبات میں Discord کے ڈویلپر ٹولز دکھاتا ہے۔</string>
@@ -44,7 +94,7 @@
     <string name="disable_message_swipes">پیغامات پر سوائپ غیر فعال کریں</string>
     <string name="disable_message_swipes_summary">پیغامات پر سوائپ کرنے سے جواب یا ترمیم شروع ہونا روکتا ہے۔</string>
     <string name="draft_preview">ڈرافٹ کا پیش منظر</string>
-    <string name="draft_preview_summary">بھیجنے سے پہلے پیغام کا پیش منظر دیکھنے کے لیے بھیجیں بٹن کو دیر تک دبائیں۔</string>
+    <string name="draft_preview_summary">بھیجنے سے پہلے پیغام کا پیش منظر دیکھنے کے لیے بھیجیں بٹن کو 2 سیکنڈ تک دبائے رکھیں۔</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">لاک شدہ حسب ضرورت ایموجی کو تصویری لنکس کے طور پر بھیجتا ہے۔</string>
     <string name="allow_region_blocked_video">بلاک شدہ علاقوں میں کیمرا اور اسکرین شیئر کی اجازت دیں</string>

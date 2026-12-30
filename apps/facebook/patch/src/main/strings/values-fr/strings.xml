@@ -103,7 +103,7 @@
     <string name="save_files_to_downloads">Enregistrer les fichiers dans Téléchargements</string>
     <string name="save_files_to_downloads_description">Enregistre dans le dossier Téléchargements les fichiers que vous téléchargez depuis les publications.</string>
     <string name="download_media">Télécharger les médias</string>
-    <string name="download_media_description">Ajoute Enregistrer au menu de chaque story et Télécharger aux vidéos du fil.</string>
+    <string name="download_media_description">Ajoute Enregistrer au menu de chaque story et Télécharger aux vidéos, aux reels et aux photos.</string>
     <string name="remember_playback_speed">Mémoriser la vitesse de lecture</string>
     <string name="remember_playback_speed_description">Garde la vitesse choisie pour les Reels et vidéos suivants.</string>
     <string name="hide_get_messenger_card">Masquer la carte Obtenir Messenger</string>
@@ -150,4 +150,8 @@
     <string name="custom_profile_counts_description">Affiche les compteurs que vous saisissez sur votre propre profil, sur ce téléphone uniquement.</string>
     <string name="search_filter_tabs">Onglets de filtre de recherche</string>
     <string name="search_filter_tabs_description">Ajoute Publications et Vidéos aux filtres au-dessus des résultats de recherche.</string>
+    <string name="mark_notifications_read">Marquer toutes les notifications comme lues</string>
+    <string name="mark_notifications_read_description">Ajoute à l’onglet Notifications un bouton qui marque tout comme lu.</string>
+    <string name="clear_notifications">Effacer toutes les notifications</string>
+    <string name="clear_notifications_description">Ajoute à l’onglet Notifications un bouton qui supprime jusqu’à 50 notifications à la fois. Facebook peut bannir les comptes qui l’utilisent.</string>
 </resources>

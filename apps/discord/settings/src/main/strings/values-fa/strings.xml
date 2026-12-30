@@ -32,8 +32,58 @@
     <string name="choose_theme_summary">پوسته‌ای را که هر دو کلاینت Discord استفاده می‌کنند انتخاب می‌کند.</string>
     <string name="import_theme">وارد کردن پوسته</string>
     <string name="import_theme_summary">پوسته‌ای را از یک فایل ‎.reseam-theme.json اضافه می‌کند و اعمال می‌کند.</string>
+    <string name="themes">زمینه‌ها</string>
+    <string name="themes_summary">زمینه‌ها را انتخاب کنید، بسازید، ویرایش کنید، هم‌رسانی کنید و وارد کنید.</string>
+    <string name="search_themes">جستجوی زمینه‌ها</string>
+    <string name="themes_unreadable">زمینه‌های ذخیره‌شده خوانده نشدند، بنابراین بدون تغییر ماندند.</string>
+    <string name="discord_theme">زمینهٔ Discord</string>
+    <string name="discord_theme_summary">زمینه‌ای که در «ظاهر» انتخاب شده است</string>
+    <string name="theme_in_use">در حال استفاده</string>
+    <string name="built_in_theme">داخلی</string>
+    <string name="new_theme">زمینهٔ جدید</string>
+    <string name="theme_import_failed">این فایل زمینهٔ Reseam نیست.</string>
+    <string name="theme_options">گزینه‌های <xliff:g id="theme">%1$s</xliff:g></string>
+    <string name="edit_theme">ویرایش زمینه</string>
+    <string name="duplicate_theme">تکثیر</string>
+    <string name="theme_copy">کپی <xliff:g id="theme">%1$s</xliff:g></string>
+    <string name="share_theme">هم‌رسانی زمینه</string>
+    <string name="delete_theme">حذف زمینه</string>
+    <string name="delete_theme_question"><xliff:g id="theme">%1$s</xliff:g> حذف شود؟</string>
+    <string name="theme_name">نام</string>
+    <string name="base_theme">زمینهٔ پایه</string>
+    <string name="base_theme_note">Phoenix همیشه از زمینهٔ انتخاب‌شده در «ظاهر» پیروی می‌کند. زمینهٔ پایه، پیش‌نمایش اینجا و زمینه‌ای را که React Native از آن شروع می‌کند تعیین می‌کند.</string>
+    <string name="base_dark">تیره</string>
+    <string name="base_midnight">نیمه‌شب</string>
+    <string name="base_light">روشن</string>
+    <string name="theme_react_native_only">این زمینه رنگ‌ها یا پس‌زمینه‌ای هم دارد که فقط React Native نشان می‌دهد. آن‌ها در زمینه باقی می‌مانند.</string>
+    <string name="search_colors">جستجوی رنگ‌ها</string>
+    <string name="palettes">پالت‌ها</string>
+    <string name="palette_note">هر پالت یک خانواده از رنگ‌های Discord را درجه‌به‌درجه جایگزین می‌کند.</string>
+    <string name="palette_neutral">خنثی</string>
+    <string name="palette_brand">رنگ برند</string>
+    <string name="palette_red">قرمز</string>
+    <string name="palette_green">سبز</string>
+    <string name="palette_yellow">زرد</string>
+    <string name="palette_blue">آبی</string>
+    <string name="discord_colors">رنگ‌های Discord</string>
+    <string name="use_discord_colors">استفاده از رنگ‌های Discord</string>
+    <string name="use_palette_color">استفاده از رنگ پالت</string>
+    <string name="palette_colors">رنگ‌ها: <xliff:g id="palette">%1$s</xliff:g></string>
+    <string name="edited_color"><xliff:g id="color">%1$s</xliff:g> · ویرایش‌شده</string>
+    <string name="color_code">کد رنگ</string>
+    <string name="color_hue">فام</string>
+    <string name="color_saturation">اشباع</string>
+    <string name="color_brightness">روشنایی</string>
+    <string name="save_theme">ذخیره</string>
+    <string name="theme_cancel">لغو</string>
+    <string name="theme_close">بستن</string>
+    <string name="preview_message">پیامی با این زمینه</string>
+    <string name="preview_muted">متن کم‌اهمیت‌تر</string>
+    <string name="preview_link">یک پیوند</string>
+    <string name="preview_button">دکمه</string>
     <string name="default_to_phoenix">پیش‌فرض روی Phoenix</string>
     <string name="default_to_phoenix_summary">کلاینت بومی Phoenix در Discord را به‌جای کلاینت React Native اجرا می‌کند.</string>
+    <string name="phoenix_kept_crashing">Phoenix پی‌درپی از کار می‌افتاد، بنابراین «پیش‌فرض روی Phoenix» اکنون خاموش است.</string>
     <string name="delete_without_confirmation">حذف بدون تأیید</string>
     <string name="developer_menu">منوی توسعه‌دهنده</string>
     <string name="developer_menu_summary">ابزارهای توسعه‌دهندهٔ Discord را در تنظیمات نشان می‌دهد.</string>
@@ -44,7 +94,7 @@
     <string name="disable_message_swipes">غیرفعال کردن تند کشیدن پیام‌ها</string>
     <string name="disable_message_swipes_summary">نمی‌گذارد تند کشیدن روی پیام‌ها پاسخ یا ویرایش را شروع کند.</string>
     <string name="draft_preview">پیش‌نمایش پیش‌نویس</string>
-    <string name="draft_preview_summary">دکمهٔ ارسال را لمس طولانی کنید تا پیش از ارسال، پیش‌نمایش پیامتان را ببینید.</string>
+    <string name="draft_preview_summary">دکمهٔ ارسال را ۲ ثانیه نگه دارید تا پیش از ارسال، پیش‌نمایش پیامتان را ببینید.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">ایموجی‌های سفارشی قفل‌شده را به‌صورت پیوند تصویر می‌فرستد.</string>
     <string name="allow_region_blocked_video">اجازهٔ دوربین و اشتراک صفحه در مناطق مسدودشده</string>

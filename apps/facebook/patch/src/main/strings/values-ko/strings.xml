@@ -103,7 +103,7 @@
     <string name="save_files_to_downloads">파일을 다운로드 폴더에 저장</string>
     <string name="save_files_to_downloads_description">게시물에서 다운로드한 파일을 다운로드 폴더에 저장합니다.</string>
     <string name="download_media">미디어 다운로드</string>
-    <string name="download_media_description">모든 스토리의 메뉴에 저장을, 피드 동영상에 다운로드를 추가합니다.</string>
+    <string name="download_media_description">모든 스토리의 메뉴에 저장을, 동영상, 릴스, 사진에 다운로드를 추가합니다.</string>
     <string name="remember_playback_speed">재생 속도 기억</string>
     <string name="remember_playback_speed_description">선택한 속도를 다음 릴스와 동영상에도 유지합니다.</string>
     <string name="hide_get_messenger_card">Messenger 받기 카드 숨기기</string>
@@ -150,4 +150,8 @@
     <string name="custom_profile_counts_description">내 프로필에 입력한 숫자를 표시하며, 이 휴대전화에서만 보입니다.</string>
     <string name="search_filter_tabs">검색 필터 탭</string>
     <string name="search_filter_tabs_description">검색 결과 위의 필터에 게시물과 동영상을 추가합니다.</string>
+    <string name="mark_notifications_read">모든 알림을 읽음으로 표시</string>
+    <string name="mark_notifications_read_description">알림 탭에 모두 읽음으로 표시하는 버튼을 추가합니다.</string>
+    <string name="clear_notifications">모든 알림 지우기</string>
+    <string name="clear_notifications_description">알림 탭에 한 번에 알림을 최대 50개까지 삭제하는 버튼을 추가합니다. Facebook이 이 기능을 사용하는 계정을 정지할 수 있습니다.</string>
 </resources>

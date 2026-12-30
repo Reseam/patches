@@ -15,9 +15,23 @@ import app.reseam.youtube.core.debug
 // "is" appears alongside "si" on some accounts; "feature" is the older tracking parameter.
 private val trackingParameters = setOf("si", "is", "feature")
 
+private val pagesOnYouTube = setOf("watch", "playlist", "channel")
+
 @Export
 fun sanitizeExtra(key: String?, value: String?): String? =
     if (key == Intent.EXTRA_TEXT) sanitize(value) else value
+
+@Export
+fun extraToYouTube(key: String?, value: String?): String? =
+    if (key == Intent.EXTRA_TEXT) toYouTube(value) else value
+
+/** A YouTube Music song, playlist or artist as its YouTube link; albums and other pages have none there. */
+@Export
+fun toYouTube(url: String?): String? {
+    val uri = url?.let(Uri::parse)
+    if (uri?.host != "music.youtube.com" || uri.pathSegments.firstOrNull() !in pagesOnYouTube) return url
+    return uri.buildUpon().authority("www.youtube.com").build().toString()
+}
 
 private fun isYouTube(host: String?): Boolean =
     when (host) {

@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="bundle_donate">Ủng hộ</string>
     <string name="bundle_request_patch">Yêu cầu bản vá</string>
+    <string name="download_started">Đang tải xuống</string>
+    <string name="download_unavailable">Không có gì để tải xuống</string>
+    <plurals name="download_finished">
+        <item quantity="other">Đã tải xuống <xliff:g id="count">%1$d</xliff:g> tệp</item>
+    </plurals>
+    <plurals name="download_incomplete">
+        <item quantity="other">Đã tải xuống <xliff:g id="saved">%2$d</xliff:g> trong số <xliff:g id="count">%1$d</xliff:g> tệp</item>
+    </plurals>
+    <string name="download_failed">Không tải xuống được</string>
+    <string name="download_folder_unavailable">Không dùng được thư mục tải xuống. Hãy chọn thư mục khác trong Cài đặt Reseam.</string>
 </resources>

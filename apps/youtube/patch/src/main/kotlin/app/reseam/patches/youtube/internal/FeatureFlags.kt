@@ -26,11 +26,16 @@ internal fun booleanFeatureReads(flag: Long): List<PointTarget> =
 internal fun optionalBooleanFeatureReads(flag: Long): List<PointTarget> {
     val users = featureUsers(flag)
     if (users.all.isEmpty()) return emptyList()
-    return users.points {
-        invokeVirtual { hasParam(Type.Long); returns(Type.Boolean) }
-        argument(1) { literal(flag) }
-    }.all.also { check(it.isNotEmpty()) { "No boolean reads of feature $flag" } }
+    return FLAG_ID_ARGUMENTS.flatMap { index ->
+        users.points {
+            invokeVirtual { hasParam(Type.Long); returns(Type.Boolean) }
+            argument(index) { literal(flag) }
+        }.all
+    }.also { check(it.isNotEmpty()) { "No boolean reads of feature $flag" } }
 }
+
+// The id follows the receiver, or the receiver and the flag's cache slot.
+private val FLAG_ID_ARGUMENTS = 1..2
 
 private fun booleanFeatureResults(reads: List<PointTarget>) =
     reads.map { it.next { resultOf(Type.Boolean) }.captureAs("enabled", Type.Boolean) }

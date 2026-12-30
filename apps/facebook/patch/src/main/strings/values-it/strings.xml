@@ -103,7 +103,7 @@
     <string name="save_files_to_downloads">Salva i file in Download</string>
     <string name="save_files_to_downloads_description">Salva nella cartella Download i file che scarichi dai post.</string>
     <string name="download_media">Scarica i contenuti multimediali</string>
-    <string name="download_media_description">Aggiunge Salva al menu di qualsiasi storia e Scarica ai video del feed.</string>
+    <string name="download_media_description">Aggiunge Salva al menu di qualsiasi storia e Scarica a video, reel e foto.</string>
     <string name="remember_playback_speed">Ricorda la velocità di riproduzione</string>
     <string name="remember_playback_speed_description">Mantiene la velocità che scegli per i Reels e i video successivi.</string>
     <string name="hide_get_messenger_card">Nascondi la scheda Scarica Messenger</string>
@@ -150,4 +150,8 @@
     <string name="custom_profile_counts_description">Mostra sul tuo profilo i numeri che scrivi, solo su questo telefono.</string>
     <string name="search_filter_tabs">Schede dei filtri di ricerca</string>
     <string name="search_filter_tabs_description">Aggiunge Post e Video ai filtri sopra i risultati di ricerca.</string>
+    <string name="mark_notifications_read">Segna tutte le notifiche come lette</string>
+    <string name="mark_notifications_read_description">Aggiunge alla scheda Notifiche un pulsante che segna tutto come letto.</string>
+    <string name="clear_notifications">Cancella tutte le notifiche</string>
+    <string name="clear_notifications_description">Aggiunge alla scheda Notifiche un pulsante che rimuove fino a 50 notifiche alla volta. Facebook può bloccare gli account che lo usano.</string>
 </resources>

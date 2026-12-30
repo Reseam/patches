@@ -82,6 +82,8 @@
     <string name="hide_story_tray">Скрыть ленту историй</string>
     <string name="hide_create_story">Скрыть «Создать историю»</string>
     <string name="hide_create_story_summary">Ваша собственная история и заметка скрываются вместе с этим.</string>
+    <string name="hide_online_status">Скрывать, кто в сети</string>
+    <string name="hide_online_status_summary">Ваш собственный статус не меняется.</string>
     <string name="hide_inbox_tabs">Скрыть вкладки входящих</string>
     <string name="hide_recent_reels">Скрыть недавние reels в поиске</string>
     <string name="hide_instants">Скрыть Instants</string>
@@ -248,6 +250,10 @@
     <string name="quiet_from">Тихо с</string>
     <string name="quiet_from_summary">Время, например 22:00.</string>
     <string name="quiet_until">Тихо до</string>
+    <string name="mark_all_as_read">Показывать «Отметить всё прочитанным»</string>
+    <string name="mark_all_as_read_summary">На вкладке «Уведомления».</string>
+    <string name="clear_all_notifications">Показывать «Очистить всё»</string>
+    <string name="clear_all_notifications_summary">На вкладке «Уведомления». Отправляет по одному запросу на уведомление. Messenger может заблокировать ваш аккаунт.</string>
     <string name="quiet_calls">Тихие входящие звонки</string>
     <string name="quiet_calls_summary">Звонки по-прежнему видны в панели уведомлений и в чате.</string>
     <string name="sounds_folder">Папка звуков</string>
@@ -280,14 +286,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">Свой</string>
     <string name="custom_accent_color">Свой акцентный цвет</string>
-    <string name="custom_accent_color_summary">Цвет в формате hex, например #0866FF. Используется, когда для акцентного цвета выбрано «Свой».</string>
+    <string name="custom_accent_color_summary">Используется, когда для акцентного цвета выбрано «Свой».</string>
     <string name="dark_background">Фон тёмной темы</string>
     <string name="dark_background_messenger">Серый Messenger</string>
     <string name="dark_background_black">Чисто чёрный</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">Свой</string>
     <string name="custom_dark_background">Свой тёмный фон</string>
-    <string name="custom_dark_background_summary">Цвет в формате hex, например #101418. Используется, когда для фона тёмной темы выбрано «Свой».</string>
+    <string name="custom_dark_background_summary">Используется, когда для фона тёмной темы выбрано «Свой».</string>
     <string name="header_words">Слова заголовка</string>
     <string name="header_words_summary">Показываются вместо логотипа Messenger. Оставьте пустым для логотипа.</string>
     <string name="header_folder">Папка файлов заголовка</string>
@@ -297,7 +303,7 @@
     <string name="header_color_white">Белый</string>
     <string name="header_color_custom">Свой</string>
     <string name="custom_header_color">Свой цвет заголовка</string>
-    <string name="custom_header_color_summary">Цвет в формате hex, например #0866FF. Используется, когда для цвета заголовка выбрано «Свой».</string>
+    <string name="custom_header_color_summary">Используется, когда для цвета заголовка выбрано «Свой».</string>
     <string name="center_header">Заголовок по центру</string>
     <string name="square_avatars">Квадратные фото профиля</string>
     <string name="round_avatar_corners">Скруглить углы</string>

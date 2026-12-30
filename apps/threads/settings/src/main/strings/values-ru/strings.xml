@@ -5,4 +5,13 @@
     <string name="disable_video_autoplay">Отключить автовоспроизведение видео</string>
     <string name="disable_video_autoplay_summary">Видео в ленте воспроизводятся только по нажатию.</string>
     <string name="section_playback">Воспроизведение</string>
+    <string name="section_downloads">Скачивание</string>
+    <string name="save_videos">Сохранять видео</string>
+    <string name="save_videos_summary">Добавляет «Сохранить видео» при удержании видео.</string>
+    <string name="save_video">Сохранить видео</string>
+    <string name="download_folder">Папка для скачивания</string>
+    <string name="download_folder_summary">Куда сохраняются видео. Оставьте галерею по умолчанию или выберите папку.</string>
+    <string name="section_links">Ссылки</string>
+    <string name="open_links_externally">Открывать ссылки в браузере</string>
+    <string name="open_links_externally_summary">Страницы Threads и Instagram остаются в приложении.</string>
 </resources>

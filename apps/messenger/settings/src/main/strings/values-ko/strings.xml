@@ -82,6 +82,8 @@
     <string name="hide_story_tray">스토리 트레이 숨기기</string>
     <string name="hide_create_story">스토리 만들기 숨기기</string>
     <string name="hide_create_story_summary">내 스토리와 노트도 함께 사라집니다.</string>
+    <string name="hide_online_status">온라인 상태인 사람 숨기기</string>
+    <string name="hide_online_status_summary">내 상태는 바뀌지 않습니다.</string>
     <string name="hide_inbox_tabs">받은편지함 탭 숨기기</string>
     <string name="hide_recent_reels">검색의 최근 릴스 숨기기</string>
     <string name="hide_instants">Instants 숨기기</string>
@@ -242,6 +244,10 @@
     <string name="quiet_from">조용 모드 시작</string>
     <string name="quiet_from_summary">22:00 같은 시간.</string>
     <string name="quiet_until">조용 모드 종료</string>
+    <string name="mark_all_as_read">모두 읽음으로 표시 보이기</string>
+    <string name="mark_all_as_read_summary">알림 탭에 있습니다.</string>
+    <string name="clear_all_notifications">모두 지우기 보이기</string>
+    <string name="clear_all_notifications_summary">알림 탭에 있습니다. 알림마다 요청을 하나씩 보냅니다. Messenger가 계정을 정지할 수 있습니다.</string>
     <string name="quiet_calls">조용한 수신 통화</string>
     <string name="quiet_calls_summary">통화는 알림 창과 채팅에 계속 표시됩니다.</string>
     <string name="sounds_folder">소리 폴더</string>
@@ -274,14 +280,14 @@
     <string name="accent_color_material_you">Material You (Android 12+)</string>
     <string name="accent_color_custom">사용자 지정</string>
     <string name="custom_accent_color">맞춤 강조 색상</string>
-    <string name="custom_accent_color_summary">#0866FF 같은 16진수 색상으로, 강조 색상이 \'사용자 지정\'일 때 사용합니다.</string>
+    <string name="custom_accent_color_summary">강조 색상이 \'사용자 지정\'일 때 사용합니다.</string>
     <string name="dark_background">다크 모드 배경</string>
     <string name="dark_background_messenger">Messenger 회색</string>
     <string name="dark_background_black">완전한 검은색</string>
     <string name="dark_background_material_you">Material You (Android 12+)</string>
     <string name="dark_background_custom">사용자 지정</string>
     <string name="custom_dark_background">사용자 지정 어두운 배경</string>
-    <string name="custom_dark_background_summary">#101418 같은 16진수 색상으로, 다크 모드 배경이 \'사용자 지정\'일 때 사용합니다.</string>
+    <string name="custom_dark_background_summary">다크 모드 배경이 \'사용자 지정\'일 때 사용합니다.</string>
     <string name="header_words">헤더 문구</string>
     <string name="header_words_summary">Messenger 로고 대신 표시됩니다. 비워 두면 로고가 표시됩니다.</string>
     <string name="header_folder">헤더 파일 폴더</string>
@@ -291,7 +297,7 @@
     <string name="header_color_white">흰색</string>
     <string name="header_color_custom">사용자 지정</string>
     <string name="custom_header_color">사용자 지정 헤더 색상</string>
-    <string name="custom_header_color_summary">#0866FF 같은 16진수 색상으로, 헤더 색상이 \'사용자 지정\'일 때 사용합니다.</string>
+    <string name="custom_header_color_summary">헤더 색상이 \'사용자 지정\'일 때 사용합니다.</string>
     <string name="center_header">헤더 가운데 정렬</string>
     <string name="square_avatars">네모난 프로필 사진</string>
     <string name="round_avatar_corners">모서리 둥글게</string>

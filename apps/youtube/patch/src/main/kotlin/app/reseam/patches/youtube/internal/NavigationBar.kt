@@ -67,7 +67,7 @@ val navigationBarHook = patch {
         }
 
         val toolbarLayout = method("toolbarLayout") {
-            flags(AccessFlags.PROTECTED or AccessFlags.CONSTRUCTOR)
+            flags(AccessFlags.CONSTRUCTOR)
             literals(toolbarContainerId)
             returns(Type.Void)
             opcode(Opcode.CHECK_CAST)
@@ -88,12 +88,12 @@ val navigationBarHook = patch {
 
         val enumOwner = navigationEnum.owner
         val pivotBarButtonsClass = klass("com.google.android.libraries.youtube.rendering.ui.pivotbar.PivotBar")
-        val drawableCreator = method("pivotBarDrawableCreator") {
+        val drawableCreators = methods("pivotBarDrawableCreator") {
             inClass(pivotBarButtonsClass)
             flags(AccessFlags.PUBLIC or AccessFlags.FINAL)
             returns(Type.View)
             param(0, DRAWABLE)
-        }
+        }.all
         val styledCreator = method("pivotBarStyledCreator") {
             inClass(pivotBarButtonsClass)
             flags(AccessFlags.PUBLIC or AccessFlags.FINAL)
@@ -117,10 +117,8 @@ val navigationBarHook = patch {
             returns(Type.View)
             param(0, Type.Int)
         }.all
-        (listOf(
-            drawableCreator to NavigationBar.navigationTabLoaded,
-            styledCreator to NavigationBar.navigationImageResourceTabLoaded,
-        ) + resourceCreators.map { it to NavigationBar.navigationTabLoaded }).forEach { (creator, hook) ->
+        (listOf(styledCreator to NavigationBar.navigationImageResourceTabLoaded) +
+            (drawableCreators + resourceCreators).map { it to NavigationBar.navigationTabLoaded }).forEach { (creator, hook) ->
             pivotBarInitialized.points("navigation tabs") { calls(creator) }.forEach {
                 next { resultOf(Type.View) }.captureAs("tab").after { call(hook, capture("tab")) }
             }

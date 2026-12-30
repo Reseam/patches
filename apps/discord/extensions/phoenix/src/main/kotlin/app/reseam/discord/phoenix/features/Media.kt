@@ -5,7 +5,6 @@
 
 package app.reseam.discord.phoenix.features
 
-import android.util.Base64
 import app.reseam.discord.phoenix.Messages
 import app.reseam.discord.phoenix.bridge.Gate
 import app.reseam.discord.phoenix.discord.ApexExperiments
@@ -21,10 +20,19 @@ import app.reseam.discord.phoenix.host.Timing
 import app.reseam.discord.phoenix.rest.GetApexExperimentAssignments
 import app.reseam.discord.phoenix.rest.ModifyUserSettingsProto
 import app.reseam.discord.phoenix.rest.Rest
+import app.reseam.discord.phoenix.ui.Views
+import app.reseam.discord.phoenix.ui.loop
+import app.reseam.discord.phoenix.ui.src
+import app.reseam.discord.protobuf.ProtoField
+import app.reseam.discord.protobuf.protoFields
+import app.reseam.discord.protobuf.protoMessage
+import app.reseam.discord.protobuf.settingsFields
+import app.reseam.discord.protobuf.toSettings
 import app.reseam.runtime.Export
 import java.util.concurrent.ConcurrentHashMap
 import org.json.JSONArray
 
+private val ANIMATED_IMAGES = setOf(StickerFormatTypes.APNG, StickerFormatTypes.GIF)
 private val ANIMATED_EMOJI = Regex("<a:(\\w+):(\\d+)>")
 
 @Export
@@ -55,12 +63,13 @@ fun staticProfileDecorations(gate: Gate) = gate { StillDecorations }
 @Export
 fun staticStickers(gate: Gate) = gate {
     Messages.edit { message ->
-        message.stickerItems?.filter { it.formatType == StickerFormatTypes.APNG }?.forEach { it.formatType = StickerFormatTypes.PNG }
+        message.stickerItems?.filter { it.formatType in ANIMATED_IMAGES }?.forEach { it.formatType = StickerFormatTypes.PNG }
     }
+    // Discord's own stickers have no still image, but stand still when they don't loop.
+    Views.edit(LOTTIE) { if (src?.contains("/stickers/") == true) loop = false }
 }
 
-// Discord's preloaded settings: its text and images group, and in it GIF autoplay and Play animated emoji.
-private const val PRELOADED_SETTINGS = "1"
+// The text and images group of the preloaded settings, and in it GIF autoplay and Play animated emoji.
 private const val TEXT_AND_IMAGES = 6
 private const val GIF_AUTO_PLAY = 11
 private const val ANIMATE_EMOJI = 14
@@ -71,13 +80,13 @@ private const val ANIMATE_EMOJI = 14
 fun chatAnimationSwitch(gate: Gate) = gate {
     Rest.edit(ModifyUserSettingsProto) { change ->
         if (change.userSettingsProtoType != PRELOADED_SETTINGS) return@edit
-        val settings = protoFields(Base64.decode(change.body.settings, Base64.DEFAULT))
+        val settings = settingsFields(change.body.settings)
         val group = settings.singleOrNull { it.number == TEXT_AND_IMAGES } ?: return@edit
         val fields = protoFields(group.value)
         val gif = fields.lastOrNull { it.number == GIF_AUTO_PLAY } ?: return@edit
         val linked = fields.filter { it.number != ANIMATE_EMOJI } + ProtoField(ANIMATE_EMOJI, gif.type, gif.value)
         val changed = settings.map { if (it === group) ProtoField(it.number, it.type, protoMessage(linked)) else it }
-        change.body.settings = Base64.encodeToString(protoMessage(changed), Base64.NO_WRAP)
+        change.body.settings = changed.toSettings()
     }
 }
 

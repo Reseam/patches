@@ -5,4 +5,13 @@
     <string name="disable_video_autoplay">غیرفعال کردن پخش خودکار ویدیو</string>
     <string name="disable_video_autoplay_summary">ویدیوهای فید را فقط وقتی رویشان ضربه بزنید پخش می‌کند.</string>
     <string name="section_playback">پخش</string>
+    <string name="section_downloads">بارگیری‌ها</string>
+    <string name="save_videos">ذخیرهٔ ویدیوها</string>
+    <string name="save_videos_summary">وقتی ویدیویی را نگه دارید، «ذخیرهٔ ویدیو» را اضافه می‌کند.</string>
+    <string name="save_video">ذخیرهٔ ویدیو</string>
+    <string name="download_folder">پوشهٔ بارگیری</string>
+    <string name="download_folder_summary">محل ذخیرهٔ ویدیوها. پیش‌فرض گالری را نگه دارید یا پوشه‌ای انتخاب کنید.</string>
+    <string name="section_links">پیوندها</string>
+    <string name="open_links_externally">باز کردن پیوندها در مرورگر</string>
+    <string name="open_links_externally_summary">صفحه‌های Threads و Instagram در برنامه می‌مانند.</string>
 </resources>

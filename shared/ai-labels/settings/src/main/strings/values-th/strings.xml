@@ -1,13 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="ai_labels">ป้าย AI</string>
-    <string name="ai_labels_summary">ติดป้ายโพสต์ว่ามนุษย์หรือ AI เขียน และแชร์ผลผ่าน Reseam</string>
+    <string name="ai_labels_summary">ติดป้ายโพสต์และวิดีโอว่าเป็นผลงานของมนุษย์หรือ AI และแชร์ผลผ่าน Reseam</string>
     <string name="ai_label_images">ติดป้ายรูปภาพ</string>
     <string name="ai_label_images_summary">ตรวจรูปภาพในโพสต์ด้วย</string>
+    <string name="ai_check_videos">ตรวจวิดีโออัตโนมัติ</string>
+    <string name="ai_check_videos_summary">ใช้เครดิตของตัวตรวจจับกับทุกวิดีโอที่คุณเปิด หากปิดไว้ ให้แตะเพื่อตรวจ</string>
+    <string name="ai_transcript_word_limit">จำกัดจำนวนคำของข้อความถอดเสียง</string>
+    <string name="ai_transcript_word_limit_summary">ตรวจเฉพาะจำนวนคำนี้จากต้นวิดีโอ ซึ่งแม่นยำน้อยกว่า เว้นว่างไว้เพื่อตรวจข้อความถอดเสียงทั้งหมด</string>
     <string name="ai_detector">ตัวตรวจจับ</string>
-    <string name="ai_detector_summary">ตรวจโพสต์ใหม่ และเห็นข้อความ ผู้เขียน และลิงก์รูปภาพของโพสต์</string>
+    <string name="ai_detector_summary">ตรวจโพสต์และวิดีโอใหม่ และเห็นข้อความ ผู้เขียน และลิงก์รูปภาพ</string>
     <string name="ai_detector_account">บัญชีตัวตรวจจับ</string>
-    <string name="ai_detector_account_summary">ลงชื่อเข้าใช้เพื่อตรวจโพสต์ใหม่</string>
+    <string name="ai_detector_account_summary">ลงชื่อเข้าใช้เพื่อตรวจโพสต์และวิดีโอใหม่</string>
     <string name="ai_label_human">มนุษย์</string>
     <string name="ai_label_ai">AI</string>
     <string name="ai_label_mixed">ผสม</string>
@@ -18,6 +22,11 @@
     <string name="ai_label_allow_images">อนุญาตรูปภาพ</string>
     <string name="ai_label_not_ai">ไม่ใช่ AI</string>
     <string name="ai_label_unsure">ไม่แน่ใจ</string>
+    <plurals name="ai_label_check_transcript">
+        <item quantity="other">ตรวจข้อความถอดเสียง (<xliff:g id="count">%1$d</xliff:g> เครดิต)</item>
+    </plurals>
+    <string name="ai_label_out_of_credits">เครดิต <xliff:g id="detector">%1$s</xliff:g> ไม่พอ</string>
+    <string name="ai_label_transcript_verdict">ข้อความถอดเสียง: <xliff:g id="verdict">%1$s</xliff:g></string>
     <string name="ai_label_short_text">ข้อความสั้น</string>
     <string name="ai_label_percent_ai">AI <xliff:g id="percent">%1$s</xliff:g></string>
     <plurals name="ai_label_words">
@@ -26,6 +35,9 @@
     <string name="ai_label_share_human">ของข้อความนี้มนุษย์เขียน</string>
     <string name="ai_label_share_ai">ของข้อความนี้ AI สร้าง</string>
     <string name="ai_label_confidence_limited">แม่นยำน้อยลงกับข้อความสั้น</string>
+    <plurals name="ai_label_excerpt">
+        <item quantity="other">ตรวจเฉพาะ <xliff:g id="count">%1$d</xliff:g> คำแรก ซึ่งแม่นยำน้อยกว่า</item>
+    </plurals>
     <string name="ai_label_learn_more">ดูข้อมูลเพิ่มเติม</string>
     <string name="ai_label_confidence">ความมั่นใจ: <xliff:g id="level">%1$s</xliff:g></string>
     <string name="ai_label_share_result">แชร์ผลลัพธ์</string>

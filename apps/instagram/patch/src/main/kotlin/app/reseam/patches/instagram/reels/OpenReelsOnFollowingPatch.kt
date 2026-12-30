@@ -5,9 +5,9 @@ package app.reseam.patches.instagram.reels
 
 import app.reseam.instagram.settings.PlaybackSettings
 import app.reseam.patch.Type
+import app.reseam.patch.before
 import app.reseam.patch.enumConstant
 import app.reseam.patch.klass
-import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patch.settings.gate
@@ -15,10 +15,10 @@ import app.reseam.patch.settings.section
 import app.reseam.patches.instagram.InstagramPatchStrings
 import app.reseam.patches.instagram.core.INSTAGRAM
 import app.reseam.patches.instagram.core.InstagramSettingsPages
+import app.reseam.patches.instagram.core.REELS_SOURCE
 import app.reseam.patches.instagram.core.instagramSettings
 import app.reseam.patches.instagram.core.signatureCheck
-
-private const val REELS_SOURCE = "com.instagram.clips.intf.ClipsViewerSource"
+import app.reseam.patches.instagram.internal.reelsTabCreated
 
 val openReelsOnFollowing = patch(InstagramPatchStrings.openReelsOnFollowing) {
     description(InstagramPatchStrings.openReelsOnFollowingDescription)
@@ -42,7 +42,7 @@ private val forYou = reelsSources.enumConstant("CLIPS_TAB")
 private val following = reelsSources.enumConstant("CLIPS_CONNECTED")
 
 // The Reels tab saves its lane once when it is created, on accounts that have the For You and Following lanes.
-private val startLaneSaved = method("reelsTabCreated") { strings("ClipsTabFragment.onCreate") }
+private val startLaneSaved = reelsTabCreated
     .point { string("yellowstone_source") }
     .next { invokeVirtual { params(Type.String, Type.Object) } }
     .captureArgumentAs("lane", 2, REELS_SOURCE)

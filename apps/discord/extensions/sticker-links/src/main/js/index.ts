@@ -26,12 +26,12 @@ function markdownLink(sticker: any, url: string): string {
     return `[${name}](${url.replace(/\(/g, "%28").replace(/\)/g, "%29")})`;
 }
 
-// Only Nitro locks become links. Permission and availability locks stay.
+// A link needs no Nitro, no boosts on the sticker's server and no permission for other servers' stickers.
 export function sendability(sendability: number, sticker: any, channel: any) {
     if (channel == null) return sendability;
     const key = stickerKey(channel.id, sticker.id);
     linkableStickers.delete(key);
-    if (sendability !== StickerSendability.SENDABLE_WITH_PREMIUM || !hasImage(sticker) || imageUrl(sticker) === null) {
+    if (sendability === StickerSendability.SENDABLE || !hasImage(sticker) || imageUrl(sticker) === null) {
         return sendability;
     }
     if (linkableStickers.size >= MAX_LINKABLE_STICKERS) linkableStickers.delete(linkableStickers.keys().next().value!);

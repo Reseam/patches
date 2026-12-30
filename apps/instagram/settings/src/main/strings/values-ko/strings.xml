@@ -10,11 +10,22 @@
     <string name="hide_live_seen_summary">라이브 방송 시청자로 내가 표시되지 않습니다. Instagram이 계정을 정지할 수 있습니다.</string>
     <string name="hide_screenshot_notifications">스크린샷 알림 숨기기</string>
     <string name="hide_screenshot_notifications_summary">스크린샷을 찍어도 다른 사람에게 알림이 가지 않습니다. Instagram이 계정을 정지할 수 있습니다.</string>
+    <string name="quick_switch">빠른 전환</string>
+    <string name="quick_switch_summary">채팅 위에 있는 내 이름을 길게 누르면 고스트 모드가 꺼지고 켜집니다.</string>
+    <string name="paused_options">빠른 전환으로 끈 옵션</string>
+    <string name="ghost_mode_on">고스트 모드 켜짐</string>
+    <string name="ghost_mode_off">고스트 모드 꺼짐</string>
+    <string name="ghost_mode_unused">먼저 Reseam Settings › 고스트 모드에서 옵션을 켜세요</string>
     <string name="max_resolution">전체 해상도 사진</string>
     <string name="original_quality">원본 사진 화질</string>
     <string name="original_quality_summary">더 큰 화면을 보고해 사진을 업로드된 그대로 불러옵니다. Instagram이 계정을 정지할 수 있습니다.</string>
     <string name="best_upload_quality">최고 업로드 화질</string>
     <string name="best_upload_quality_summary">사진과 동영상을 덜 압축해 업로드합니다. 업로드 용량이 커지며, 이후 Instagram이 다시 압축합니다.</string>
+    <string name="instants_from_gallery">갤러리에서 Instants 공유</string>
+    <string name="instants_from_gallery_summary">먼저 사진을 선택하세요. 그러면 셔터를 누를 때 그 사진이 전송됩니다.</string>
+    <string name="instants_choose_photo">갤러리</string>
+    <string name="instants_remove_photo">사진 제거</string>
+    <string name="instants_photo_unreadable">사진을 열 수 없습니다</string>
     <string name="disable_hdr">HDR 사용 중지</string>
     <string name="disable_hdr_summary">사진을 추가 밝기 없이 표시합니다. 동영상은 여전히 HDR로 재생될 수 있습니다.</string>
     <string name="disable_video_autoplay">동영상 자동 재생 사용 중지</string>
@@ -25,10 +36,41 @@
     <string name="disable_reels_swiping_summary">연 릴스에 계속 머뭅니다.</string>
     <string name="swipe_in_reels_tab">릴스 탭에서는 계속 스와이프</string>
     <string name="swipe_in_reels_tab_summary">그러면 릴스 스와이프 사용 중지가 게시물, 채팅, 탐색에서 연 릴스에만 적용됩니다.</string>
+    <string name="full_screen_reels">전체 화면 릴스</string>
+    <string name="full_screen_reels_summary">상태 표시줄과 카메라 뒤까지 이어집니다.</string>
     <string name="sort_reels_by_views">릴스를 조회수순으로 정렬</string>
     <string name="sort_reels_by_views_summary">프로필의 릴스 탭을 다시 탭하면 조회수순으로 정렬할 수 있습니다. Instagram이 계정을 정지할 수 있습니다.</string>
     <string name="open_reels_on_following">릴스를 \'팔로잉\'으로 열기</string>
     <string name="open_reels_on_following_summary">릴스 탭을 \'팔로잉\'으로 엽니다. 릴스 탭에 \'추천\'과 \'팔로잉\'이 있을 때만 작동합니다.</string>
+    <string name="seek_bar_on_every_reel">모든 릴스에 탐색 바 표시</string>
+    <string name="seek_bar_on_every_reel_summary">Instagram은 짧은 릴스에 탐색 바를 표시하지 않습니다.</string>
+    <string name="chat_reels_only">채팅의 릴스만 보기</string>
+    <string name="chat_reels_only_summary">채팅에서 연 릴스 다음에 그 채팅에서 받은 릴스가 이어집니다.</string>
+    <string name="reels_age">오래된 릴스 숨기기</string>
+    <string name="reels_age_summary">릴스 탭의 추천에서 오래된 릴스를 제외합니다.</string>
+    <string name="reels_age_off">사용 안 함</string>
+    <string name="reels_age_week">1주일 이상 지남</string>
+    <string name="reels_age_month">1개월 이상 지남</string>
+    <string name="reels_age_half_year">6개월 이상 지남</string>
+    <string name="reels_age_year">1년 이상 지남</string>
+    <string name="pin_people">릴스에 사람 고정</string>
+    <string name="pin_people_summary">각 릴스에 고정한 사람에게 보내는 버튼을 추가합니다.</string>
+    <string name="pinned_people">고정한 사람</string>
+    <string name="send_to"><xliff:g id="username">%1$s</xliff:g>님에게 보내기</string>
+    <string name="pin_people_logged_out">사람을 고정하려면 로그인하세요.</string>
+    <string name="pinned_count">고정됨, <xliff:g id="limit">%2$d</xliff:g>명 중 <xliff:g id="pinned">%1$d</xliff:g>명</string>
+    <string name="suggested_people">추천</string>
+    <string name="close">닫기</string>
+    <string name="search_people">사람 검색</string>
+    <string name="search_results">결과</string>
+    <string name="search_to_pin">고정할 사람을 검색하세요.</string>
+    <string name="searching_people">검색 중…</string>
+    <string name="search_failed">검색하지 못했습니다. 연결을 확인하세요.</string>
+    <string name="nobody_found">찾은 사람이 없습니다.</string>
+    <string name="move_up"><xliff:g id="username">%1$s</xliff:g>님을 위로 이동</string>
+    <string name="pin"><xliff:g id="username">%1$s</xliff:g>님 고정</string>
+    <string name="unpin"><xliff:g id="username">%1$s</xliff:g>님 고정 해제</string>
+    <string name="reel_not_sent">이 릴스를 보낼 수 없습니다</string>
     <string name="disable_auto_advance">스토리 자동 넘김 사용 중지</string>
     <string name="disable_auto_advance_summary">끝난 스토리를 탭할 때까지 화면에 둡니다.</string>
     <string name="hide_suggested_users">추천 스토리 숨기기</string>
@@ -59,9 +101,16 @@
     <string name="custom_share_link_host_summary">제공자가 사용자 지정일 때 사용됩니다. 예: kkinstagram.com</string>
     <string name="allow_screenshots">스크린샷 허용</string>
     <string name="allow_screenshots_summary">채팅, 한 번만 볼 수 있는 미디어, 사라지는 메시지 모드를 포함합니다.</string>
-    <string name="hide_reseam_settings">Reseam Settings 숨기기</string>
-    <string name="hide_reseam_settings_summary">Instagram을 다시 시작할 때까지 프로필에서 제거합니다.</string>
-    <string name="reseam_settings_hidden">Instagram을 다시 시작할 때까지 Reseam Settings가 숨겨집니다</string>
+    <string name="hide_chats">채팅 숨기기</string>
+    <string name="hide_chats_summary">채팅을 길게 누르면 숨겨집니다. 검색과 알림에는 계속 표시됩니다.</string>
+    <string name="hide_all_chats">모든 채팅 숨기기</string>
+    <string name="hide_all_chats_summary">채팅 위에 있는 내 이름을 두 번 탭하면 숨긴 채팅이 보입니다.</string>
+    <string name="hide_from_chat_list">채팅 목록에서 숨기기</string>
+    <string name="show_in_chat_list">채팅 목록에 표시</string>
+    <string name="material_you">Material You 색상</string>
+    <string name="material_you_summary">배경화면의 색상을 사용합니다.</string>
+    <string name="settings_as_gear">Reseam Settings를 톱니바퀴로 표시</string>
+    <string name="settings_as_gear_summary">프로필의 버튼을 상단 바로 옮깁니다.</string>
     <string name="unlock_developer_options">개발자 메뉴 사용</string>
     <string name="unlock_developer_options_summary">홈을 길게 누르면 Instagram의 개발자 메뉴가 열립니다. Instagram이 계정을 정지할 수 있습니다.</string>
     <string name="copy_comment">댓글 복사</string>
@@ -71,22 +120,37 @@
     <string name="follows_you_indicator_summary">나를 팔로우하는 계정의 프로필에 \'나를 팔로우함\'을 표시합니다.</string>
     <string name="disable_double_tap_like">두 번 탭하여 좋아요 사용 중지</string>
     <string name="disable_double_tap_like_summary">게시물, 릴스, 댓글, 메시지에 적용됩니다.</string>
+    <string name="longer_search_history">더 긴 검색 기록</string>
+    <string name="longer_search_history_summary">이 휴대전화에서 한 최근 검색을 100개까지 보관합니다. Instagram은 약 15개를 보관합니다.</string>
     <string name="keep_chat_position">채팅에서 위치 유지</string>
     <string name="keep_chat_position_summary">이전 메시지에 답장해도 최신 메시지로 이동하지 않습니다.</string>
+    <string name="emoji_folder">맞춤 이모지 폴더</string>
+    <string name="emoji_folder_summary">채팅에서 :party: 대신 party.png가 표시됩니다. 상대방에게도 패치와 이미지가 필요합니다.</string>
+    <string name="like_animation">좋아요 애니메이션</string>
+    <string name="like_animation_summary">Instagram이 자사 어워드 수상자를 위해 만든 디자인입니다.</string>
+    <string name="like_animation_default">기본값</string>
     <string name="hide_repost_buttons">리포스트 버튼 숨기기</string>
+    <string name="hide_reposts">다른 사람의 리포스트 숨기기</string>
+    <string name="hide_reposts_summary">게시물이나 릴스를 리포스트한 사람을 숨깁니다. 친구의 좋아요와 댓글은 유지됩니다.</string>
     <string name="hide_engagement_counts">참여 수 숨기기</string>
     <string name="hide_engagement_counts_summary">피드의 좋아요, 댓글, 공유, 리포스트 수를 숨깁니다.</string>
     <string name="hide_explore_grid">탐색 그리드 숨기기</string>
     <string name="hide_explore_grid_summary">탐색 탭에 검색만 남깁니다.</string>
     <string name="hide_instants">Instants 숨기기</string>
     <string name="hide_instants_summary">받은 메시지함의 Instants 묶음을 숨깁니다.</string>
+    <string name="hide_inbox_suggestions">받은 메시지함의 팔로우할 계정 숨기기</string>
+    <string name="hide_inbox_suggestions_summary">채팅 아래의 섹션을 없앱니다.</string>
     <string name="hide_threads_badge">Threads 배지 숨기기</string>
+    <string name="hide_threads_icon">Threads 아이콘 숨기기</string>
+    <string name="hide_threads_icon_summary">프로필 상단의 버튼을 숨깁니다.</string>
     <string name="hide_profile_suggestions">프로필의 추천 계정 숨기기</string>
     <string name="hide_profile_suggestions_summary">내 프로필의 사람 찾아보기와, 다른 프로필 및 팔로워 목록의 회원님을 위한 추천을 숨깁니다.</string>
     <string name="hide_follow_button">게시물의 팔로우 버튼 숨기기</string>
     <string name="hide_follow_button_summary">게시물 상단의 팔로우 버튼을 숨깁니다. 프로필과 릴스에는 그대로 남습니다.</string>
     <string name="hide_activity_badge">활동 배지 숨기기</string>
     <string name="hide_activity_badge_summary">좋아요, 팔로우, 댓글의 빨간 배지를 숨깁니다. 메시지 배지는 그대로 남습니다.</string>
+    <string name="hide_save_popup">저장 후 팝업 숨기기</string>
+    <string name="hide_save_popup_summary">컬렉션을 묻지 않고 저장합니다. 컬렉션을 선택하려면 \'저장\'을 길게 누르세요.</string>
     <string name="hide_new_group_button">새 그룹 버튼 숨기기</string>
     <string name="hide_new_group_button_summary">공유 시트에서 새 그룹으로 보내는 버튼을 숨깁니다.</string>
     <string name="first_tab">첫 번째 탭</string>
@@ -94,6 +158,11 @@
     <string name="third_tab">세 번째 탭</string>
     <string name="fourth_tab">네 번째 탭</string>
     <string name="fifth_tab">다섯 번째 탭</string>
+    <string name="bar_style">내비게이션 바 스타일</string>
+    <string name="bar_style_instagram">Instagram에 맡기기</string>
+    <string name="bar_style_floating">플로팅</string>
+    <string name="bar_style_glass">유리</string>
+    <string name="bar_style_fixed">고정</string>
     <string name="remove_space_below">내비게이션 바 아래 공간 없애기</string>
     <string name="remove_space_below_summary">화면 하단 가장자리, 제스처 바 아래로 옮깁니다. 제스처 내비게이션에서만 작동합니다.</string>
     <string name="navigation_tab_home">홈</string>
@@ -116,6 +185,8 @@
     <string name="hide_muse_units">Muse 섹션 숨기기</string>
     <string name="hide_muse_units_summary">홈에 빈 공간이 남을 수 있습니다.</string>
     <string name="hide_suggested_reels">추천 릴스 숨기기</string>
+    <string name="hide_live_videos">라이브 방송 숨기기</string>
+    <string name="hide_live_videos_summary">홈과 릴스에 적용됩니다. 스토리 트레이의 라이브는 유지됩니다.</string>
     <string name="liked_posts_feed">좋아요한 게시물 스크롤</string>
     <string name="liked_posts_feed_summary">내 활동 › 좋아요의 게시물과 릴스가 좋아요한 모든 항목의 피드에서 열립니다.</string>
     <string name="home_post_limit">무한 스크롤 멈추기</string>
@@ -128,6 +199,14 @@
     <string name="subfolder_per_profile">프로필별 하위 폴더</string>
     <string name="subfolder_per_profile_summary">각 프로필의 다운로드를 별도의 폴더에 저장합니다.</string>
     <string name="show_toast">다운로드 메시지 표시</string>
+    <string name="feed_button">게시물의 다운로드 버튼</string>
+    <string name="feed_button_summary">북마크 옆에 표시됩니다. 사진이 여러 장이면 하나 또는 모두를 선택하세요.</string>
+    <string name="copy_media_link">미디어 링크 복사</string>
+    <string name="copy_media_link_summary">게시물과 릴스 메뉴에 표시됩니다. 링크는 얼마 후 만료됩니다.</string>
+    <string name="media_link_copied">미디어 링크를 복사했습니다</string>
+    <string name="media_link_missing">미디어 링크를 찾을 수 없습니다</string>
+    <string name="visual_messages">한 번만 볼 수 있는 미디어 다운로드</string>
+    <string name="visual_messages_summary">답장 입력란 옆에 표시되며, 다시 볼 수 있는 미디어에도 적용됩니다.</string>
     <string name="section_social">소셜</string>
     <string name="section_comments">댓글</string>
     <string name="section_appearance">디스플레이</string>
@@ -148,7 +227,7 @@
     <plurals name="download_carousel_all">
         <item quantity="other">전체 <xliff:g id="count">%1$d</xliff:g>개 항목</item>
     </plurals>
-    <string name="download_cancel">취소</string>
+    <string name="cancel">취소</string>
     <string name="download_started">다운로드 중</string>
     <string name="download_media_url_missing">다운로드할 미디어를 찾을 수 없습니다</string>
     <string name="download_failed">다운로드 실패</string>
@@ -160,6 +239,14 @@
     </plurals>
     <string name="download_carousel_urls_missing">캐러셀의 미디어를 찾을 수 없습니다</string>
     <string name="download_notification_description">Instagram 미디어 다운로드 중</string>
+    <string name="remember_followers">팔로워 기억하기</string>
+    <string name="remember_followers_summary">목록을 끝까지 스크롤하면 비교합니다.</string>
+    <string name="former_followers">더 이상 나를 팔로우하지 않음</string>
+    <string name="former_followers_summary">나를 언팔로우했거나 차단했거나 Instagram을 떠난 사람들입니다.</string>
+    <string name="former_followers_none">마지막 비교 이후 사라진 사람이 없습니다.</string>
+    <string name="former_followers_no_list">\'팔로워 기억하기\'를 켠 다음 팔로워 목록을 끝까지 스크롤하세요.</string>
+    <string name="former_followers_clear">기억한 팔로워 지우기</string>
+    <string name="former_followers_clear_warning">더 이상 나를 팔로우하지 않는 사람의 목록도 지워집니다.</string>
+    <string name="former_followers_clear_confirm">지우기</string>
     <string name="follows_you_label">나를 팔로우함</string>
-    <string name="follows_you_suffix">· 나를 팔로우함</string>
 </resources>

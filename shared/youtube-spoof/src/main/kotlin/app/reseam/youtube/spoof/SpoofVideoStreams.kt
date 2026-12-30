@@ -117,6 +117,15 @@ fun onVideoChanged(videoId: String?) {
     InstalledStreams.videoChanged(videoId)
 }
 
+// A signed-in client streams as its own session on the account. The app's heartbeat for the same
+// video is a second one, so a plan that allows one device pauses playback.
+@Export
+fun heartbeatParams(videoId: String?, params: Any?): Any? {
+    if (!InstalledStreams.signedIn(videoId)) return params
+    Logger.debug { "No heartbeats for $videoId, streamed by a signed-in client" }
+    return null
+}
+
 @Export
 fun removeVideoPlaybackPostBody(uri: Uri?, method: Int, postData: ByteArray?): ByteArray? {
     if (method == 2 && uri != null && issuedDirectUrl(uri)) {

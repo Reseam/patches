@@ -4,9 +4,9 @@
     <string name="block_embedded_ads">Gömülü reklamları engelle</string>
     <string name="block_embedded_ads_summary">Reklamsız bir yayın oynatılırken Drops sayılmayabilir.</string>
     <string name="embedded_ads_method">Reklamsız yayın</string>
-    <string name="embedded_ads_method_summary">Proxy yayının tamamını sunar; takas ise reklam aralarında Twitch\'in açılır oynatıcısının yayınını oynatır.</string>
-    <string name="embedded_ads_method_proxy">Proxy</string>
+    <string name="embedded_ads_method_summary">Proxy yayının tamamını sunar; takas ise reklam aralarında Twitch\'in yayın kaydını veya başka bir Twitch oynatıcısının yayınını oynatır.</string>
     <string name="embedded_ads_method_swap">Takas</string>
+    <string name="embedded_ads_method_proxy">Proxy</string>
     <string name="embedded_ads_proxy">Reklamsız proxy</string>
     <string name="embedded_ads_proxy_summary">Proxy, IP adresinizi ve izlediğiniz kanalları görür.</string>
     <string name="embedded_ads_proxy_custom">Özel</string>

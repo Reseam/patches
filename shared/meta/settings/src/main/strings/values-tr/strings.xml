@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="clear_all">Tümünü temizle</string>
+    <string name="mark_all_as_read">Tümünü okundu olarak işaretle</string>
+    <string name="clear_title">Bildirimler temizlensin mi?</string>
+    <plurals name="clear_message">
+        <item quantity="one"><xliff:g id="count">%d</xliff:g> bildirim kaldırılacak.</item>
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> bildirim birer birer kaldırılacak.</item>
+    </plurals>
+    <string name="remove">Kaldır</string>
+    <string name="cancel">İptal</string>
+    <string name="nothing_to_remove">Kaldırılacak bildirim yok</string>
+    <plurals name="removed">
+        <item quantity="one"><xliff:g id="count">%d</xliff:g> bildirim kaldırıldı</item>
+        <item quantity="other"><xliff:g id="count">%d</xliff:g> bildirim kaldırıldı</item>
+    </plurals>
+    <plurals name="stopped">
+        <item quantity="one">Durduruldu. <xliff:g id="count">%d</xliff:g> bildirim kaldırıldı</item>
+        <item quantity="other">Durduruldu. <xliff:g id="count">%d</xliff:g> bildirim kaldırıldı</item>
+    </plurals>
+</resources>

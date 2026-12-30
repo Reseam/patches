@@ -18,7 +18,13 @@ import org.json.JSONObject
 sealed interface CheckState<out V : Verdict> {
     data object Checking : CheckState<Nothing>
 
-    class Done<out V : Verdict>(val verdict: V) : CheckState<V>
+    /** Crowdcache is asked for a verdict that the detector gives only on request. */
+    data object LookingUp : CheckState<Nothing>
+
+    /** Nobody shared a verdict, and the user did not ask for one. */
+    data object Unasked : CheckState<Nothing>
+
+    data class Done<out V : Verdict>(val verdict: V) : CheckState<V>
 
     data object DailyLimit : CheckState<Nothing>
 
@@ -29,8 +35,8 @@ sealed interface CheckState<out V : Verdict> {
 
 /**
  * One kind of check by one detector. An item's verdict comes from memory, then crowdcache under
- * [namespace], then, when the user's [login] can check, the detector; the detector's result goes to crowdcache
- * as it returned it. The detector's daily limit resets at midnight in [limitZone].
+ * [namespace], then, when the user's [login] can check and the item is [automatic] or the user asked, the detector;
+ * the detector's result goes to crowdcache. The detector's daily limit resets at midnight in [limitZone].
  */
 abstract class Checks<I, V : Verdict>(
     private val detector: String,
@@ -43,17 +49,30 @@ abstract class Checks<I, V : Verdict>(
     private val queued = ConcurrentHashMap.newKeySet<String>()
     private val failed = ConcurrentHashMap.newKeySet<String>()
     private val notCached = ConcurrentHashMap.newKeySet<String>()
+    private val asked = ConcurrentHashMap.newKeySet<String>()
     private val lookups = CrowdcacheLookups(namespace)
     private val network = Executors.newScheduledThreadPool(parallel)
 
     @Volatile private var limitedOn: LocalDate? = null
     @Volatile private var needsConsent = false
 
+    /** Whether items go to the detector without the user asking for each. */
+    protected open val automatic: Boolean get() = true
+
     protected abstract fun key(item: I): String
+
+    /** The keys of the verdicts that serve [item], best first. */
+    protected open fun sharedKeys(item: I): List<String> = listOf(key(item))
 
     protected abstract fun check(item: I): JSONObject
 
     protected abstract fun verdict(result: JSONObject): V
+
+    /** What crowdcache gets of [result]. */
+    protected open fun forSharing(result: JSONObject): JSONObject = result
+
+    /** What a check of [item] costs the user at the detector. */
+    open fun credits(item: I): Int = 0
 
     /** A public link to [verdict] of [item]. Runs off the main thread. */
     abstract fun share(item: I, verdict: V): String
@@ -69,9 +88,10 @@ abstract class Checks<I, V : Verdict>(
         if (key in notCached) {
             if (!login.canCheck) return null
             blocked()?.let { return it }
+            if (!isWanted(key)) return CheckState.Unasked
         }
         request(key, item)
-        return CheckState.Checking
+        return if (isWanted(key)) CheckState.Checking else CheckState.LookingUp
     }
 
     fun prefetch(item: I) {
@@ -88,6 +108,16 @@ abstract class Checks<I, V : Verdict>(
         CheckEvents.notifyChanged()
     }
 
+    /** Sends [item] to the detector, unless crowdcache has a verdict by now. */
+    fun ask(item: I) {
+        val key = key(item)
+        asked.add(key)
+        notCached.remove(key)
+        retry(item)
+    }
+
+    private fun isWanted(key: String): Boolean = automatic || key in asked
+
     private fun blocked(): CheckState<Nothing>? = when {
         needsConsent -> CheckState.NeedsConsent
         limitedOn == LocalDate.now(limitZone) -> CheckState.DailyLimit
@@ -97,11 +127,12 @@ abstract class Checks<I, V : Verdict>(
     private fun request(key: String, item: I) {
         if (!queued.add(key)) return
         if (key in notCached) return network.execute { scan(key, item) }
-        lookups.lookup(key) { cached ->
-            val verdict = cached?.let { readCached(key, it) }
+        val sharedKeys = sharedKeys(item)
+        lookups.lookup(sharedKeys) { entries ->
+            val verdict = sharedKeys.firstNotNullOfOrNull { shared -> entries[shared]?.let { readCached(shared, it) } }
             if (verdict != null) return@lookup finish(key, verdict)
             notCached.add(key)
-            if (login.canCheck && blocked() == null) network.execute { scan(key, item) } else finish(key, null)
+            if (login.canCheck && blocked() == null && isWanted(key)) network.execute { scan(key, item) } else finish(key, null)
         }
     }
 
@@ -114,7 +145,7 @@ abstract class Checks<I, V : Verdict>(
         try {
             val result = check(item)
             finish(key, verdict(result))
-            runCatching { Crowdcache.submit(namespace, key, result) }
+            runCatching { Crowdcache.submit(namespace, key, forSharing(result)) }
                 .onFailure { Logger.warn(it) { "Crowdcache $namespace submit failed" } }
         } catch (e: DetectorException.TooFast) {
             network.schedule({ scan(key, item) }, TOO_FAST_RETRY_SECONDS, TimeUnit.SECONDS)
@@ -122,6 +153,10 @@ abstract class Checks<I, V : Verdict>(
             val today = LocalDate.now(limitZone)
             if (limitedOn != today) toast(AiLabelsStrings.aiLabelDailyLimit(detector))
             limitedOn = today
+            finish(key, null)
+        } catch (e: DetectorException.OutOfCredits) {
+            if (key in asked) toast(AiLabelsStrings.aiLabelOutOfCredits(detector))
+            failed.add(key)
             finish(key, null)
         } catch (e: DetectorException.NeedsConsent) {
             needsConsent = true

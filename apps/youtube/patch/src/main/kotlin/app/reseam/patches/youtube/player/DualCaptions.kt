@@ -36,7 +36,7 @@ val dualCaptions = patch(YouTubePatchStrings.dualCaptions) {
 }
 
 // YouTube's HTTP client, which caption downloads go through: it sends a request through Cronet and waits for the answer.
-private val httpRequest = method("HTTP client request") {
+internal val httpRequest = method("HTTP client request") {
     paramCount(1)
     calls(klass("org.chromium.net.CronetEngine").method("newUrlRequestBuilder"))
     calls { params("org.chromium.net.UrlRequest\$Builder", "java.util.Collection") }
@@ -46,7 +46,7 @@ private val requestClass = classTarget("HTTP request") {
     bytecode.findClass(httpRequest.parameterTypes.single()) ?: error("The HTTP request class is missing")
 }
 
-private val requestUrl = requestClass.fieldOfType(Type.String)
+internal val requestUrl = requestClass.fieldOfType(Type.String)
 
 // A GET request has method 1; POST has 2.
 private val getRequest = method("HTTP GET request") {
@@ -63,6 +63,6 @@ private val buildRequest = method("HTTP request build") {
 }
 
 // Turns each response Cronet delivers into the client's own, with its body.
-private val cronetResponse = method("Cronet response") {
+internal val cronetResponse = method("Cronet response") {
     params("org.chromium.net.UrlResponseInfo", "java.io.InputStream")
 }

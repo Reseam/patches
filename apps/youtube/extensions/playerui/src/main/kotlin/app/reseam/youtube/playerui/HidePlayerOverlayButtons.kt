@@ -6,7 +6,7 @@
 
 package app.reseam.youtube.playerui
 
-import android.graphics.Color
+import android.graphics.drawable.Drawable
 import android.view.View
 import android.view.ViewGroup
 import android.view.ViewStub
@@ -80,15 +80,17 @@ private fun remove(parent: View, id: Int) {
     if (group != null) group.removeView(view) else view.visibility = View.GONE
 }
 
+/** YouTube sets up the time bar together with this button, so a hidden one is replaced by a button that is on no screen. */
 @Export
-fun hideFullscreenButton(view: View?): View? {
+fun fullscreenButton(button: View?): View? {
     val hide = PlayerOverlaySettings.hideFullscreenButton.value
     Logger.debug { "HidePlayerOverlayButtons.fullscreen: $hide" }
-    if (hide && view != null) {
-        view.visibility = View.GONE
-        return null
-    }
-    return view
+    if (!hide || button == null) return button
+    val standIn = ImageView(button.context).apply { layoutParams = ViewGroup.MarginLayoutParams(button.layoutParams) }
+    // The other buttons in the row take their place and height from it.
+    button.visibility = View.INVISIBLE
+    button.layoutParams.width = 1
+    return standIn
 }
 
 @Export
@@ -96,13 +98,21 @@ fun inflatePlayerControlButtons(stub: ViewStub): View =
     stub.inflate().also { hidePlayerControlButtonsBackground(it) }
 
 @Export
-fun hidePlayerControlButtonsBackground(root: View?) {
-    if (root != null && PlayerOverlaySettings.hidePlayerControlButtonsBackground.value)
-        clearBackgrounds(root)
+fun hidePlayerControlButtonsBackground(root: View) {
+    if (PlayerOverlaySettings.hidePlayerControlButtonsBackground.value) hideBackgrounds(root)
 }
 
-private fun clearBackgrounds(view: View?) {
-    if (view is ImageView) view.setBackgroundColor(Color.TRANSPARENT)
-    if (view !is ViewGroup) return
-    (0 until view.childCount).forEach { clearBackgrounds(view.getChildAt(it)) }
+@Export
+fun hideButtonCircle(circle: Drawable) {
+    if (PlayerOverlaySettings.hidePlayerControlButtonsBackground.value) circle.hide()
+}
+
+private fun hideBackgrounds(view: View) {
+    view.background?.hide()
+    if (view is ViewGroup) (0 until view.childCount).forEach { hideBackgrounds(view.getChildAt(it)) }
+}
+
+// Backgrounds position the icons with their padding, so they stay in place.
+private fun Drawable.hide() {
+    mutate().alpha = 0
 }

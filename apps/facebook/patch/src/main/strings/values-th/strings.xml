@@ -103,7 +103,7 @@
     <string name="save_files_to_downloads">บันทึกไฟล์ไปยังดาวน์โหลด</string>
     <string name="save_files_to_downloads_description">บันทึกไฟล์ที่คุณดาวน์โหลดจากโพสต์ไปยังโฟลเดอร์ดาวน์โหลด</string>
     <string name="download_media">ดาวน์โหลดสื่อ</string>
-    <string name="download_media_description">เพิ่ม \"บันทึก\" ในเมนูของทุกสตอรี่และ \"ดาวน์โหลด\" ในวิดีโอฟีด</string>
+    <string name="download_media_description">เพิ่ม \"บันทึก\" ในเมนูของทุกสตอรี่และ \"ดาวน์โหลด\" ในวิดีโอ รีล และรูปภาพ</string>
     <string name="remember_playback_speed">จดจำความเร็วในการเล่น</string>
     <string name="remember_playback_speed_description">คงความเร็วที่คุณเลือกไว้สำหรับ Reels และวิดีโอถัดไป</string>
     <string name="hide_get_messenger_card">ซ่อนการ์ด \"รับ Messenger\"</string>
@@ -150,4 +150,8 @@
     <string name="custom_profile_counts_description">แสดงตัวเลขที่คุณพิมพ์บนโปรไฟล์ของคุณเอง เฉพาะในโทรศัพท์เครื่องนี้</string>
     <string name="search_filter_tabs">แท็บตัวกรองการค้นหา</string>
     <string name="search_filter_tabs_description">เพิ่ม \"โพสต์\" และ \"วิดีโอ\" ในตัวกรองเหนือผลการค้นหา</string>
+    <string name="mark_notifications_read">ทำเครื่องหมายว่าอ่านการแจ้งเตือนทั้งหมดแล้ว</string>
+    <string name="mark_notifications_read_description">เพิ่มปุ่มในแท็บการแจ้งเตือนที่ทำเครื่องหมายว่าอ่านทั้งหมดแล้ว</string>
+    <string name="clear_notifications">ล้างการแจ้งเตือนทั้งหมด</string>
+    <string name="clear_notifications_description">เพิ่มปุ่มในแท็บการแจ้งเตือนที่นำการแจ้งเตือนออกได้สูงสุดครั้งละ 50 รายการ Facebook อาจแบนบัญชีที่ใช้ฟีเจอร์นี้</string>
 </resources>

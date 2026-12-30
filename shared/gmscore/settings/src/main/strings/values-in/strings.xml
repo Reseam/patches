@@ -29,7 +29,9 @@
     <string name="keyring_update_message">Aplikasi ini menyertakan versi yang lebih baru. Akun Anda tetap login.</string>
     <string name="keyring_update_action">Update</string>
     <string name="keyring_blocked_title">Reseam Keyring diblokir</string>
-    <string name="keyring_blocked_message">Ponsel Anda memblokir aplikasi yang membuat Anda login ke Google.\n\n1. Ketuk Buka setelan\n2. Aktifkan Mulai otomatis atau aktivitas latar belakang untuk Reseam Keyring\n3. Kembali ke sini</string>
+    <string name="keyring_blocked_message">Ponsel Anda memblokir Reseam Keyring, aplikasi yang membuat Anda login ke Google.\n\n1. Ketuk Buka setelan\n2. Aktifkan Mulai otomatis atau aktivitas latar belakang\n3. Setel penggunaan baterai ke Tanpa batasan\n4. Kembali ke sini</string>
+    <string name="keyring_blocked_allow_message">Ponsel Anda memblokir Reseam Keyring, aplikasi yang membuat Anda login ke Google. Izinkan aplikasi ini berjalan di latar belakang.</string>
+    <string name="keyring_blocked_allow">Izinkan</string>
     <string name="keyring_blocked_open_settings">Buka setelan</string>
     <string name="sign_in_again_title">Login ke Google lagi</string>
     <string name="sign_in_again_message">Login Google kini dipindahkan ke Reseam Keyring, yang menjaga data login Anda di luar aplikasi yang di-patch. Android mungkin meminta Anda menginstalnya.\n\nSebelum Anda login lagi, hanya hasil download yang berfungsi. Gunakan akun yang sama agar tidak hilang.</string>

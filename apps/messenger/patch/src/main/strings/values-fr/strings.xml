@@ -26,6 +26,8 @@
     <string name="hide_suggestions_description">Masque les personnes suggérées dans Discussions, la recherche, les stories et les onglets Personnes et Notifications.</string>
     <string name="hide_story_tray">Masquer la barre de stories</string>
     <string name="hide_story_tray_description">Masque les stories et les notes au-dessus de vos discussions.</string>
+    <string name="hide_online_status">Masquer qui est en ligne</string>
+    <string name="hide_online_status_description">Masque les points verts, les dernières activités et les personnes actives partout dans Messenger.</string>
     <string name="hide_inbox_tabs">Masquer les onglets de la boîte de réception</string>
     <string name="hide_inbox_tabs_description">Masque les onglets Toutes, Non lues et Groupes au-dessus de vos discussions.</string>
     <string name="hide_recent_reels">Masquer les reels récents dans la recherche</string>
@@ -90,6 +92,10 @@
     <string name="screen_refresh_rate_description">Définit la fréquence d’actualisation que Messenger demande à l’écran.</string>
     <string name="quiet_mode">Mode silencieux</string>
     <string name="quiet_mode_description">Met en sourdine les notifications de messages pendant une pause ou chaque nuit.</string>
+    <string name="mark_notifications_read">Marquer toutes les notifications comme lues</string>
+    <string name="mark_notifications_read_description">Ajoute à l’onglet Notifications un bouton qui marque tout comme lu.</string>
+    <string name="clear_notifications">Effacer toutes les notifications</string>
+    <string name="clear_notifications_description">Ajoute à l’onglet Notifications un bouton qui supprime jusqu’à 50 notifications à la fois. Messenger peut bannir les comptes qui l’utilisent.</string>
     <string name="keep_chat_popups">Garder les fenêtres de discussion</string>
     <string name="keep_chat_popups_description">Empêche Messenger de désactiver ses fenêtres contextuelles de messages.</string>
     <string name="download_voice_messages">Télécharger les messages vocaux</string>

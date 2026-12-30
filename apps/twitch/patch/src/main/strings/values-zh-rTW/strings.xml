@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="block_embedded_ads">封鎖內嵌廣告</string>
-    <string name="block_embedded_ads_description">透過第三方代理或 Twitch 的彈出式播放器播放直播，去除其中內嵌的廣告。</string>
+    <string name="block_embedded_ads_description">透過第三方代理，或 Twitch 自己的錄影和其他播放器播放直播，去除其中內嵌的廣告。</string>
     <string name="block_video_ads">封鎖影片廣告</string>
     <string name="block_video_ads_description">封鎖 Twitch 自行請求的廣告，但直播中的廣告需要「封鎖內嵌廣告」。</string>
     <string name="ignore_ad_events">忽略廣告事件</string>

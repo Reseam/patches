@@ -103,7 +103,7 @@
     <string name="save_files_to_downloads">ファイルを「ダウンロード」に保存</string>
     <string name="save_files_to_downloads_description">投稿からダウンロードしたファイルを「ダウンロード」フォルダに保存します。</string>
     <string name="download_media">メディアをダウンロード</string>
-    <string name="download_media_description">すべてのストーリーズのメニューに「保存」を、フィードの動画に「ダウンロード」を追加します。</string>
+    <string name="download_media_description">すべてのストーリーズのメニューに「保存」を、動画、リール、写真に「ダウンロード」を追加します。</string>
     <string name="remember_playback_speed">再生速度を記憶</string>
     <string name="remember_playback_speed_description">選んだ速度を次のリールと動画にも使います。</string>
     <string name="hide_get_messenger_card">「Messenger を入手」カードを非表示</string>
@@ -150,4 +150,8 @@
     <string name="custom_profile_counts_description">入力した数値を自分のプロフィールに表示します。このスマートフォンでのみ表示されます。</string>
     <string name="search_filter_tabs">検索フィルターのタブ</string>
     <string name="search_filter_tabs_description">検索結果の上のフィルターに「投稿」と「動画」を追加します。</string>
+    <string name="mark_notifications_read">すべてのお知らせを既読にする</string>
+    <string name="mark_notifications_read_description">お知らせタブに、すべてを既読にするボタンを追加します。</string>
+    <string name="clear_notifications">すべてのお知らせを消去</string>
+    <string name="clear_notifications_description">お知らせタブに、一度に最大 50 件のお知らせを削除するボタンを追加します。使用しているアカウントは Facebook に停止されることがあります。</string>
 </resources>

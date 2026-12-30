@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="section_watches">手錶</string>
+    <string name="show_k1_tokens">顯示 K1 權杖</string>
+    <string name="k1_tokens">K1 權杖</string>
+    <string name="k1_tokens_copy">輕觸權杖即可複製。</string>
+    <string name="k1_tokens_empty">請先在 Nothing X 中連接手錶。</string>
+    <string name="k1_tokens_failed">無法讀取儲存的權杖。</string>
+    <string name="k1_token_copied">已複製 K1 權杖</string>
+    <string name="close">關閉</string>
+</resources>

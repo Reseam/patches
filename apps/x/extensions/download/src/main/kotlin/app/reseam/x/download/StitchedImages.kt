@@ -12,7 +12,6 @@ import android.graphics.RectF
 import android.net.Uri
 import android.widget.Toast
 import app.reseam.bundle.MediaKind
-import app.reseam.bundle.openHttp
 import app.reseam.bundle.saveMediaContent
 import app.reseam.bundle.showToast
 import app.reseam.x.settings.MediaSettings
@@ -35,19 +34,11 @@ internal fun saveStitched(context: Context, urls: List<String>, direction: Stitc
     val first = urls.first()
     val filename = postFileName(first, mime, "stitched") ?: "${mediaId(first)}_stitched.${if (png) "png" else "jpg"}"
     val started = context.saveMediaContent(MediaSettings.downloadFolder.value, filename, mime, MediaKind.IMAGE) { output ->
-        stitch(urls.map(::fetchPhoto), direction, format, output)
+        stitch(urls.map { fetchMedia(it) }, direction, format, output)
         true
     }
     if (started) context.showToast(XStrings.downloadStarted, Toast.LENGTH_SHORT)
 }
-
-private fun fetchPhoto(url: String): ByteArray =
-    openHttp(url) {
-        connectTimeout = 15000
-        readTimeout = 30000
-        check(responseCode in 200..299) { "HTTP $responseCode fetching $url" }
-        inputStream.use { it.readBytes() }
-    }
 
 /**
  * Draws [photos] as one image: side by side at the tallest one's height, or stacked at the widest

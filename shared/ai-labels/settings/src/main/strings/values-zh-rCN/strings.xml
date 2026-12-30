@@ -1,13 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="ai_labels">AI 标签</string>
-    <string name="ai_labels_summary">将帖子标为人类或 AI 所写，结果通过 Reseam 共享。</string>
+    <string name="ai_labels_summary">将帖子和视频标为人类或 AI 所作，结果通过 Reseam 共享。</string>
     <string name="ai_label_images">为图片加标签</string>
     <string name="ai_label_images_summary">同时检查帖子中的图片。</string>
+    <string name="ai_check_videos">自动检查视频</string>
+    <string name="ai_check_videos_summary">每打开一个视频都会消耗检测器的积分。关闭时，点按即可检查。</string>
+    <string name="ai_transcript_word_limit">文字稿字数上限</string>
+    <string name="ai_transcript_word_limit_summary">只检查视频开头的这么多个词，准确度较低。留空则检查整篇文字稿。</string>
     <string name="ai_detector">检测器</string>
-    <string name="ai_detector_summary">检查新帖子，并能看到其文本、作者和图片链接。</string>
+    <string name="ai_detector_summary">检查新帖子和视频，并能看到其文本、作者和图片链接。</string>
     <string name="ai_detector_account">检测器帐户</string>
-    <string name="ai_detector_account_summary">登录以检查新帖子。</string>
+    <string name="ai_detector_account_summary">登录以检查新帖子和视频。</string>
     <string name="ai_label_human">人类</string>
     <string name="ai_label_ai">AI</string>
     <string name="ai_label_mixed">混合</string>
@@ -18,6 +22,11 @@
     <string name="ai_label_allow_images">允许图片</string>
     <string name="ai_label_not_ai">非 AI</string>
     <string name="ai_label_unsure">不确定</string>
+    <plurals name="ai_label_check_transcript">
+        <item quantity="other">检查文字稿（<xliff:g id="count">%1$d</xliff:g> 积分）</item>
+    </plurals>
+    <string name="ai_label_out_of_credits"><xliff:g id="detector">%1$s</xliff:g> 积分不足</string>
+    <string name="ai_label_transcript_verdict">文字稿：<xliff:g id="verdict">%1$s</xliff:g></string>
     <string name="ai_label_short_text">短文本</string>
     <string name="ai_label_percent_ai">AI <xliff:g id="percent">%1$s</xliff:g></string>
     <plurals name="ai_label_words">
@@ -26,6 +35,9 @@
     <string name="ai_label_share_human">的文本由人类撰写</string>
     <string name="ai_label_share_ai">的文本由 AI 生成</string>
     <string name="ai_label_confidence_limited">文本较短时准确度较低</string>
+    <plurals name="ai_label_excerpt">
+        <item quantity="other">只检查了前 <xliff:g id="count">%1$d</xliff:g> 个词，准确度较低</item>
+    </plurals>
     <string name="ai_label_learn_more">了解详情</string>
     <string name="ai_label_confidence">置信度：<xliff:g id="level">%1$s</xliff:g></string>
     <string name="ai_label_share_result">分享结果</string>

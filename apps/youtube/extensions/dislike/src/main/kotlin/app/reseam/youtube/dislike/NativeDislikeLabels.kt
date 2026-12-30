@@ -6,7 +6,6 @@ package app.reseam.youtube.dislike
 import app.reseam.bundle.ReseamPatches
 import app.reseam.bundle.mainThreadHandler
 import app.reseam.youtube.settings.VideoSettings
-import app.reseam.youtube.video.VideoInformation
 import java.util.WeakHashMap
 
 internal val nativeDislikeLabels = NativeDislikeLabels()
@@ -14,7 +13,6 @@ internal val nativeDislikeLabels = NativeDislikeLabels()
 internal class NativeDislikeLabels {
     private val main = mainThreadHandler()
     private val labels = WeakHashMap<DislikeLabel, Unit>()
-    @Volatile var regularVideoId = ""
 
     init {
         dislikeChanges.add(::refresh)
@@ -38,10 +36,6 @@ internal class NativeDislikeLabels {
         }
     }
 
-    fun newVideoLoaded(id: String) {
-        if (id.isNotEmpty() && !VideoInformation.lastVideoIdIsShort) regularVideoId = id
-    }
-
     fun add(label: DislikeLabel) {
         synchronized(labels) { labels[label] = Unit }
     }
@@ -49,14 +43,12 @@ internal class NativeDislikeLabels {
 
 internal fun observeNativeLikes(path: String, accessibility: String) {
     if (!VideoSettings.rydEnabled.value) return
-    if (!path.startsWith("compactify_video_action_bar.e")) return
+    if (!isInActionBar(path)) return
     if (nativeVoteButton(path) != NativeVoteButton.LIKE) return
     // The shared hook prefixes the optional accessibility identifier with a pipe.
     val description = accessibility.substringAfterLast('|')
     if (description.isBlank() || description.startsWith("id.")) return
-    val id = nativeDislikeLabels.regularVideoId
-    if (id.isNotEmpty())
-        getFetchForVideoId(id).setNativeLikeCount(parseNativeLikeCount(description))
+    votedVideo(path)?.setNativeLikeCount(parseNativeLikeCount(description))
 }
 
 // YouTube writes the exact count with its own digits and grouping, which need not match the app locale's: Latin

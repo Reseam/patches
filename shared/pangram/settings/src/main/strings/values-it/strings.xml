@@ -3,7 +3,7 @@
     <string name="pangram_sign_in">Accedi</string>
     <string name="pangram_sign_out">Esci</string>
     <string name="pangram_close">Chiudi</string>
-    <string name="pangram_signed_out_message">Accedi dal browser per controllare i nuovi post. Pangram richiede un piano a pagamento o una prova gratuita.</string>
+    <string name="pangram_signed_out_message">Accedi per controllare i nuovi post. Pangram richiede un piano a pagamento o una prova gratuita.</string>
     <string name="pangram_signed_in">Accesso a Pangram effettuato</string>
     <string name="pangram_sign_in_failed">L’accesso non è stato completato</string>
     <string name="pangram_feed_consent_title">Consentire a Pangram di controllare i post?</string>

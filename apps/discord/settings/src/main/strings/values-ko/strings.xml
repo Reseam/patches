@@ -32,8 +32,58 @@
     <string name="choose_theme_summary">두 Discord 클라이언트가 함께 사용하는 테마를 선택합니다.</string>
     <string name="import_theme">테마 가져오기</string>
     <string name="import_theme_summary">.reseam-theme.json 파일에서 테마를 추가하고 적용합니다.</string>
+    <string name="themes">테마</string>
+    <string name="themes_summary">테마를 선택하고, 만들고, 편집하고, 공유하고, 가져옵니다.</string>
+    <string name="search_themes">테마 검색</string>
+    <string name="themes_unreadable">저장된 테마를 읽을 수 없어 그대로 두었습니다.</string>
+    <string name="discord_theme">Discord 테마</string>
+    <string name="discord_theme_summary">디스플레이에서 선택한 테마</string>
+    <string name="theme_in_use">사용 중</string>
+    <string name="built_in_theme">기본 제공</string>
+    <string name="new_theme">새 테마</string>
+    <string name="theme_import_failed">이 파일은 Reseam 테마가 아닙니다.</string>
+    <string name="theme_options"><xliff:g id="theme">%1$s</xliff:g> 옵션</string>
+    <string name="edit_theme">테마 편집</string>
+    <string name="duplicate_theme">복제</string>
+    <string name="theme_copy"><xliff:g id="theme">%1$s</xliff:g> 사본</string>
+    <string name="share_theme">테마 공유</string>
+    <string name="delete_theme">테마 삭제</string>
+    <string name="delete_theme_question"><xliff:g id="theme">%1$s</xliff:g> 테마를 삭제할까요?</string>
+    <string name="theme_name">이름</string>
+    <string name="base_theme">베이스 테마</string>
+    <string name="base_theme_note">Phoenix는 항상 디스플레이에서 선택한 테마를 따릅니다. 베이스 테마는 여기의 미리보기와 React Native가 바탕으로 삼는 테마를 정합니다.</string>
+    <string name="base_dark">어둡게</string>
+    <string name="base_midnight">미드나이트</string>
+    <string name="base_light">밝게</string>
+    <string name="theme_react_native_only">이 테마에는 React Native에서만 표시되는 색상이나 배경도 있습니다. 이 항목은 테마에 그대로 남습니다.</string>
+    <string name="search_colors">색상 검색</string>
+    <string name="palettes">팔레트</string>
+    <string name="palette_note">팔레트는 Discord 색상 계열 하나를 톤별로 바꿉니다.</string>
+    <string name="palette_neutral">중립</string>
+    <string name="palette_brand">브랜드</string>
+    <string name="palette_red">빨간색</string>
+    <string name="palette_green">초록색</string>
+    <string name="palette_yellow">노란색</string>
+    <string name="palette_blue">파란색</string>
+    <string name="discord_colors">Discord 색상</string>
+    <string name="use_discord_colors">Discord 색상 사용</string>
+    <string name="use_palette_color">팔레트 색상 사용</string>
+    <string name="palette_colors">색상: <xliff:g id="palette">%1$s</xliff:g></string>
+    <string name="edited_color"><xliff:g id="color">%1$s</xliff:g> · 편집됨</string>
+    <string name="color_code">색상 코드</string>
+    <string name="color_hue">색조</string>
+    <string name="color_saturation">채도</string>
+    <string name="color_brightness">밝기</string>
+    <string name="save_theme">저장</string>
+    <string name="theme_cancel">취소</string>
+    <string name="theme_close">닫기</string>
+    <string name="preview_message">이 테마로 표시한 메시지</string>
+    <string name="preview_muted">덜 중요한 텍스트</string>
+    <string name="preview_link">링크</string>
+    <string name="preview_button">버튼</string>
     <string name="default_to_phoenix">기본값을 Phoenix로</string>
     <string name="default_to_phoenix_summary">React Native 클라이언트 대신 Discord의 네이티브 Phoenix 클라이언트를 실행합니다.</string>
+    <string name="phoenix_kept_crashing">Phoenix가 계속 비정상 종료되어 \'기본값을 Phoenix로\'를 껐습니다.</string>
     <string name="delete_without_confirmation">확인 없이 삭제</string>
     <string name="developer_menu">개발자 메뉴</string>
     <string name="developer_menu_summary">설정에 Discord의 개발자 도구를 표시합니다.</string>
@@ -44,7 +94,7 @@
     <string name="disable_message_swipes">메시지 스와이프 사용 중지</string>
     <string name="disable_message_swipes_summary">메시지를 스와이프해도 답장이나 수정이 시작되지 않습니다.</string>
     <string name="draft_preview">임시 메시지 미리보기</string>
-    <string name="draft_preview_summary">보내기 버튼을 길게 눌러 메시지를 보내기 전에 미리 봅니다.</string>
+    <string name="draft_preview_summary">보내기 버튼을 2초 동안 길게 눌러 메시지를 보내기 전에 미리 봅니다.</string>
     <string name="freemoji">Freemoji</string>
     <string name="freemoji_summary">잠긴 맞춤 이모지를 이미지 링크로 보냅니다.</string>
     <string name="allow_region_blocked_video">차단된 지역에서 카메라 및 화면 공유 허용</string>

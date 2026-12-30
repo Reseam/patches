@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
-<resources>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="bundle_donate">บริจาค</string>
     <string name="bundle_request_patch">ขอแพตช์</string>
+    <string name="download_started">กำลังดาวน์โหลด</string>
+    <string name="download_unavailable">ไม่มีอะไรให้ดาวน์โหลด</string>
+    <plurals name="download_finished">
+        <item quantity="other">ดาวน์โหลดแล้ว <xliff:g id="count">%1$d</xliff:g> ไฟล์</item>
+    </plurals>
+    <plurals name="download_incomplete">
+        <item quantity="other">ดาวน์โหลดแล้ว <xliff:g id="saved">%2$d</xliff:g> จาก <xliff:g id="count">%1$d</xliff:g> ไฟล์</item>
+    </plurals>
+    <string name="download_failed">ดาวน์โหลดไม่ได้</string>
+    <string name="download_folder_unavailable">ใช้โฟลเดอร์ดาวน์โหลดไม่ได้ โปรดเลือกโฟลเดอร์อื่นในการตั้งค่า Reseam</string>
 </resources>

@@ -13,6 +13,7 @@ import app.reseam.patch.point
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.instagram.InstagramPatchStrings
+import app.reseam.patches.instagram.core.FUNCTION1
 import app.reseam.patches.instagram.core.INSTAGRAM
 import app.reseam.patches.instagram.core.InstagramSettingsPages
 import app.reseam.patches.instagram.core.instagramSettings
@@ -44,7 +45,7 @@ val followingFeed = patch(InstagramPatchStrings.followingFeed) {
 // Two request builders match; both read the same map.
 private val feedRequestParams = method("feedTimelineRequest") {
     strings("feed/timeline/", "pagination_source")
-    hasParam("kotlin.jvm.functions.Function1")
+    hasParam(FUNCTION1)
     first()
 }.point { string("pagination_source") }
     .previous { field { type(Type.Map) } }

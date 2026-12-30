@@ -5,7 +5,7 @@
     <string name="settings_entry">Voce Impostazioni di Reseam</string>
     <string name="settings_entry_description">Aggiunge Impostazioni di Reseam alle impostazioni di Pinterest.</string>
     <string name="download_board">Scarica la bacheca</string>
-    <string name="download_board_description">Scarica i Pin che la bacheca ha già caricato.</string>
+    <string name="download_board_description">Scarica i Pin già caricati da una bacheca o da una novità nella tua posta.</string>
     <string name="download_pins">Scarica i Pin</string>
     <string name="download_pins_description">Scarica i Pin come immagini e video originali.</string>
     <string name="hide_ads">Nascondi gli annunci</string>
@@ -22,4 +22,6 @@
     <string name="hide_screenshot_share_description">Nasconde il menu di condivisione che si apre dopo uno screenshot.</string>
     <string name="disable_update_prompts">Disattiva le richieste di aggiornamento</string>
     <string name="disable_update_prompts_description">Ferma le richieste di aggiornamento.</string>
+    <string name="theme">Tema</string>
+    <string name="theme_description">Aggiunge una modalità scura nero puro.</string>
 </resources>

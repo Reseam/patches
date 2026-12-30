@@ -5,4 +5,13 @@
     <string name="disable_video_autoplay">동영상 자동 재생 사용 중지</string>
     <string name="disable_video_autoplay_summary">피드 동영상은 탭할 때만 재생됩니다.</string>
     <string name="section_playback">재생</string>
+    <string name="section_downloads">다운로드</string>
+    <string name="save_videos">동영상 저장</string>
+    <string name="save_videos_summary">동영상을 길게 누를 때 동영상 저장을 추가합니다.</string>
+    <string name="save_video">동영상 저장</string>
+    <string name="download_folder">다운로드 폴더</string>
+    <string name="download_folder_summary">저장한 동영상이 저장되는 위치입니다. 기본 갤러리를 유지하거나 폴더를 선택하세요.</string>
+    <string name="section_links">링크</string>
+    <string name="open_links_externally">브라우저에서 링크 열기</string>
+    <string name="open_links_externally_summary">Threads 및 Instagram 페이지는 앱에서 열립니다.</string>
 </resources>
