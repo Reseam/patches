@@ -79,7 +79,12 @@ object PlayerControlsSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val seekbarCustomColorLoaded by color(default = 0xB3FFFFFF, opacity = true)
     val seekbarCustomColorUnplayed by color(default = 0x33FFFFFF, opacity = true)
     val hideSeekbar by toggle(default = false)
-    val hideSeekbarThumbnail by toggle(default = false)
+    val hideProgressInHome by toggle(default = false)
+    val hideProgressInSubscriptions by toggle(default = false)
+    val hideProgressInSearch by toggle(default = false)
+    val hideProgressInChannels by toggle(default = false)
+    val hideSeekbarThumbnail by
+        toggle(default = false, covers = listOf(hideProgressInHome, hideProgressInSubscriptions, hideProgressInSearch, hideProgressInChannels))
     val slideToSeek by toggle(default = false)
     val tapToSeek by toggle(default = false)
     val scrubbingPreview by toggle(default = false)

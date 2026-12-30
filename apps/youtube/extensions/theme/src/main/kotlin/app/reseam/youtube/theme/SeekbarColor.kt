@@ -36,7 +36,6 @@ private val splashColors = SplashColors(customColor, customGradient)
 @Export
 fun setSplashAnimationLottie(view: LottieAnimationView, resourceId: Int) =
     setSeekbarSplashAnimation(view, resourceId, splashColors.takeIf { customEnabled })
-@Export fun hidesThumbnailProgress(): Boolean = hideThumbnail
 
 /** Whether the bar is drawn with the gradient, whose colors can be changed, or with YouTube's red drawable. */
 @Export

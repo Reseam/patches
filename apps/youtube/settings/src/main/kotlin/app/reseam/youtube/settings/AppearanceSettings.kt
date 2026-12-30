@@ -145,6 +145,7 @@ object AppearanceSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val hideSubscriptionsButton by toggle(default = false)
     val hideNotificationsButton by toggle(default = false)
     val hideLibraryButton by toggle(default = false)
+    val longPressYouForAccounts by toggle(default = false)
     val switchCreateWithNotificationsButton by toggle(default = true)
     val hideNavigationButtonLabels by toggle(default = false)
     val narrowNavigationButtons by toggle(default = false)

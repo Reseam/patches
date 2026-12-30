@@ -47,6 +47,7 @@ object VideoSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val disableStableVolume by toggle(default = false)
     val playLoudVideosAtFullVolume by toggle(default = false)
     val removeViewerDiscretionDialog by toggle(default = false)
+    val seriesTracker by toggle(default = false)
     val unlockQueue by toggle(default = true)
     val restoreCastQueue by toggle(default = true)
     val videoQualityDefault by choice(default = "-2", choices = videoQualityChoices)

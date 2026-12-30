@@ -5,11 +5,15 @@ package app.reseam.youtube.settings
 
 import app.reseam.patch.settings.Choice
 import app.reseam.patch.settings.SettingsGroup
+import app.reseam.patch.settings.Verbatim
 import app.reseam.patch.settings.choice
 import app.reseam.patch.settings.text
 import app.reseam.patch.settings.toggle
 
 object FeedSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
+    val goToChannelMenuItem by toggle(default = false)
+    val moveMenuItems by toggle(default = false)
+    val holdToReorder by toggle(default = false)
     val hideAlbumCards by toggle(default = false)
     val hideArtistCards by toggle(default = false)
     val hideChipsShelf by toggle(default = true)
@@ -20,6 +24,7 @@ object FeedSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val hideDoodles by toggle(default = false)
     val hideEmergencyBox by toggle(default = true)
     val hideExpandableCard by toggle(default = true)
+    val hideFeaturedVideos by toggle(default = false)
     val hideFeedFlyoutMenu by toggle(default = false)
     val hideFeedFlyoutMenuFilterStrings by text(default = "", multiline = true)
     val hideFilterBarFeedInFeed by toggle(default = false)
@@ -37,8 +42,10 @@ object FeedSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val hideLatestVideosButton by toggle(default = false)
     val hideLiveChatReplayButton by toggle(default = false)
     val hideMedicalPanels by toggle(default = true)
+    val hideMembersOnlyVideos by toggle(default = false)
     val hideMixPlaylists by toggle(default = true)
     val hideMoviesSection by toggle(default = true)
+    val hidePastStreams by toggle(default = false)
     val hidePlayables by toggle(default = true)
     val hideSearchAskButton by toggle(default = false)
     val hideShowMoreButton by toggle(default = true)
@@ -55,6 +62,8 @@ object FeedSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val playbackInFeedsOnTablets by toggle(default = false)
     val removeFeedScrollSpeedLimit by toggle(default = true)
     val stopAutomaticFeedRefresh by toggle(default = false)
+    val videosPerRowPortrait by choice(default = "", choices = videosPerRow)
+    val videosPerRowLandscape by choice(default = "", choices = videosPerRow)
     val uploadDates by
         choice(
             default = "",
@@ -66,3 +75,6 @@ object FeedSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
                 ),
         )
 }
+
+private val videosPerRow =
+    listOf(Choice("", YouTubeStrings.videosPerRowDefault)) + ('1'..'4').map { Choice(it.toString(), Verbatim(it.toString())) }

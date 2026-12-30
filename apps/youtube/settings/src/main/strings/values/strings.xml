@@ -248,6 +248,20 @@
     <string name="remove_feed_scroll_speed_limit_summary">Lets feeds scroll as fast as other lists on your phone.</string>
     <string name="stop_automatic_feed_refresh">Stop automatic feed refresh</string>
     <string name="stop_automatic_feed_refresh_summary">Feeds keep what they show until you pull to refresh, even after the app was in the background.</string>
+    <string name="hold_to_reorder">Hold a video to move it</string>
+    <string name="hold_to_reorder_summary">Hold it anywhere to drag it in your playlists, not only at its small handle.</string>
+    <string name="move_menu_items">Move up and Move down in video menus</string>
+    <string name="move_up">Move up</string>
+    <string name="move_down">Move down</string>
+    <string name="go_to_channel_menu_item">Go to channel in video menus</string>
+    <string name="go_to_channel_menu_item_summary">YouTube is asked for the channel, without your account.</string>
+    <string name="go_to_channel">Go to channel</string>
+    <string name="channel_not_found">Could not find the channel</string>
+    <string name="videos_per_row_portrait">Videos per row in portrait</string>
+    <string name="videos_per_row_portrait_summary">If nothing changes on your phone, set Video cards to New.</string>
+    <string name="videos_per_row_landscape">Videos per row in landscape</string>
+    <string name="videos_per_row_landscape_summary">If nothing changes on your phone, set Video cards to New.</string>
+    <string name="videos_per_row_default">Default</string>
     <string name="upload_dates">Upload dates</string>
     <string name="upload_dates_summary">Shows when a video was uploaded instead of how long ago. YouTube is asked for the date of each video shown, without your account.</string>
     <string name="upload_dates_default">Default (how long ago)</string>
@@ -265,6 +279,8 @@
     <string name="hide_emergency_box">Hide emergency boxes</string>
     <string name="hide_expandable_card">Hide expandable cards</string>
     <string name="hide_featured_places_section">Hide featured places</string>
+    <string name="hide_featured_videos">Hide featured videos</string>
+    <string name="hide_featured_videos_summary">Hides the videos YouTube promotes under the label Featured.</string>
     <string name="hide_feed_flyout_menu">Hide feed menu items</string>
     <string name="hide_feed_flyout_menu_summary">Hides feed menu items named in the list below.</string>
     <string name="hide_feed_flyout_menu_filter_strings">Feed menu item names</string>
@@ -295,6 +311,8 @@
     <string name="hide_live_chat_replay_button">Hide live-chat replay buttons</string>
     <string name="hide_medical_panels">Hide medical panels</string>
     <string name="hide_members_shelf">Hide members shelves</string>
+    <string name="hide_members_only_videos">Hide members-only videos</string>
+    <string name="hide_members_only_videos_summary">Also hides those of channels you are a member of. Channel pages keep them.</string>
     <string name="hide_mix_playlists">Hide Mix playlists</string>
     <string name="hide_more_videos_button">Hide More videos button</string>
     <string name="hide_more_videos_button_summary">Hides it below the seekbar in fullscreen.</string>
@@ -302,6 +320,8 @@
     <string name="hide_movies_section_summary">Also hides purchase prompts.</string>
     <string name="hide_music_section">Hide music sections</string>
     <string name="hide_notify_me_button">Hide Notify me buttons</string>
+    <string name="hide_past_streams">Hide past live streams in Subscriptions</string>
+    <string name="hide_past_streams_summary">A stream can show for a moment first, because YouTube is asked for the streams of each channel shown, without your account.</string>
     <string name="hide_playables">Hide playable shelves</string>
     <string name="hide_quizzes_section">Hide quiz sections</string>
     <string name="hide_show_more_button">Hide Show more buttons</string>
@@ -350,10 +370,13 @@
     <string name="hide_comments_preview_comment">Hide comment previews</string>
     <string name="hide_comments_preview_comment_summary">Hides comment previews in feeds.</string>
     <string name="hide_comments_ask_teaser">Hide Ask in the comments card</string>
+    <string name="hide_comments_community_teaser">Hide Community in the comments card</string>
     <string name="hide_comments_hype_teaser">Hide Hype in the comments card</string>
     <string name="hide_comments_section">Hide comments</string>
     <string name="hide_comments_section_in_home_feed">Hide comments in the home feed</string>
     <string name="hide_comments_thanks_button">Hide Thanks buttons in comments</string>
+    <string name="hide_comments_topics">Hide Topics in comments</string>
+    <string name="hide_comments_topics_summary">Hides the button beside Top and Newest.</string>
     <string name="remove_comments_search_links">Remove search links from comments</string>
     <string name="remove_comments_search_links_summary">Words YouTube linked to a search become plain text.</string>
     <string name="translate_comments">Translate comments automatically</string>
@@ -368,12 +391,33 @@
     <string name="hide_keyword_content_comments_summary">Hides comment threads that match a phrase below.</string>
     <string name="hide_keyword_content_posts">Filter keywords in posts</string>
     <string name="hide_keyword_content_posts_summary">Hides posts that match a phrase below.</string>
+    <string name="blocked_channel_list">Blocked channels</string>
+    <string name="blocked_channels">Blocked channels</string>
+    <string name="blocked_channels_summary">Hides their videos, Shorts and posts in feeds and search.</string>
+    <string name="block_channel_menu_item">Block channel in video menus</string>
+    <string name="block_channel_menu_item_summary">Adds the channel to the list above.</string>
+    <string name="block_channel">Block channel</string>
+    <string name="channel_blocked">Blocked <xliff:g id="channel" example="YouTube">%1$s</xliff:g></string>
+    <string name="unblock_channel">Unblock channel</string>
+    <string name="channel_unblocked">Unblocked <xliff:g id="channel" example="YouTube">%1$s</xliff:g></string>
+    <string name="unblock">Unblock</string>
+    <string name="block">Block</string>
+    <string name="undo">Undo</string>
+    <string name="search_channels">Search channels</string>
+    <string name="search_to_block">Search for a channel to block it.</string>
+    <string name="searching_channels">Searching…</string>
+    <string name="channel_search_failed">Search failed. Check your connection.</string>
+    <string name="channel_search_results">Results</string>
+    <string name="import_block_tube">Import from BlockTube</string>
+    <string name="import_block_tube_summary">Takes the channels, video IDs and keywords from a file BlockTube exported. Filters for comments and regular expressions for channel names are left out.</string>
+    <string name="block_tube_unreadable">This is not a file from BlockTube</string>
+    <string name="block_tube_imported">Channels: <xliff:g id="channels" example="12">%1$d</xliff:g>. Keywords: <xliff:g id="words" example="8">%2$d</xliff:g>. Left out: <xliff:g id="skipped" example="3">%3$d</xliff:g>.</string>
     <string name="hide_videos_shorter_than">Hide videos shorter than (minutes)</string>
     <string name="hide_videos_shorter_than_summary">Feed and search videos below this length are hidden, or none at 0.</string>
     <string name="hide_videos_longer_than">Hide videos longer than (minutes)</string>
     <string name="hide_videos_longer_than_summary">Feed and search videos above this length are hidden, or none at 0. Live streams always show.</string>
     <string name="hide_keyword_content_phrases">Keyword phrases</string>
-    <string name="hide_keyword_content_phrases_summary">One phrase per line. Put a phrase in quotes to match whole words only.</string>
+    <string name="hide_keyword_content_phrases_summary">One phrase per line. Put a phrase in quotes to match whole words only, or between slashes to search titles with a regular expression. An i after the last slash ignores case.</string>
     <string name="hide_shorts_ai_button">Hide Shorts AI button</string>
     <string name="hide_shorts_ask_button">Hide Shorts Ask button</string>
     <string name="hide_shorts_auto_dubbed_label">Hide Shorts auto-dubbed label</string>
@@ -517,6 +561,7 @@
     <string name="hide_subscriptions_button">Hide subscriptions button</string>
     <string name="hide_notifications_button">Hide notifications button</string>
     <string name="hide_library_button">Hide You button</string>
+    <string name="long_press_you_for_accounts">Long press You to switch accounts</string>
     <string name="switch_create_with_notifications_button">Notifications in place of Create</string>
     <string name="hide_navigation_button_labels">Hide navigation button labels</string>
     <string name="narrow_navigation_buttons">Narrow navigation buttons</string>
@@ -598,7 +643,11 @@
     <string name="seekbar_custom_color_unplayed_summary">Color of the part you haven\'t watched yet.</string>
     <string name="hide_seekbar">Hide seekbar</string>
     <string name="hide_seekbar_thumbnail">Hide thumbnail progress bars</string>
-    <string name="hide_seekbar_thumbnail_summary">Hides the progress bars on video thumbnails.</string>
+    <string name="hide_seekbar_thumbnail_summary">Everywhere, your watch history included.</string>
+    <string name="hide_progress_in_home">Hide progress bars in Home</string>
+    <string name="hide_progress_in_subscriptions">Hide progress bars in Subscriptions</string>
+    <string name="hide_progress_in_search">Hide progress bars in search and related videos</string>
+    <string name="hide_progress_in_channels">Hide progress bars on channel pages and in playlists</string>
     <string name="slide_to_seek">Slide to seek</string>
     <string name="slide_to_seek_summary">Holding the player seeks instead of playing at 2x.</string>
     <string name="tap_to_seek">Tap to seek</string>
@@ -624,6 +673,19 @@
     <string name="external_downloader">External downloader button</string>
     <string name="external_downloader_summary">Adds a player button that sends the video to a downloader app.</string>
     <string name="external_downloader_action_button">Use external downloader for Download</string>
+    <string name="series_tracker">Series tracker</string>
+    <string name="series_tracker_summary">Follow a playlist in its page\'s menu. The menu of the You tab then shows where you are in each series. This stays on your device; YouTube is asked for the videos of followed playlists, without your account.</string>
+    <string name="series">Series</string>
+    <string name="series_follow">Follow as a series</string>
+    <string name="series_unfollow">Stop following</string>
+    <string name="series_followed">Following. Open it from the menu of the You tab.</string>
+    <string name="series_unfollowed">No longer following</string>
+    <string name="series_unreadable">Could not read the playlist. Private ones can\'t be followed.</string>
+    <string name="series_empty">Open a playlist and choose Follow as a series in its menu.</string>
+    <string name="series_next"><xliff:g id="number" example="4">%1$d</xliff:g> of <xliff:g id="count" example="12">%2$d</xliff:g> · <xliff:g id="title" example="The long night">%3$s</xliff:g></string>
+    <string name="series_finished">Watched to the end</string>
+    <string name="series_mark_watched">Mark this episode as watched</string>
+    <string name="series_start_over">Start over</string>
     <string name="unlock_queue">Allow queue</string>
     <string name="restore_cast_queue">Restore Cast Play/Queue dialog</string>
     <string name="restore_cast_queue_summary">Asks whether to play or queue a video while casting, and keeps the Cast session.</string>
@@ -748,7 +810,7 @@
     <string name="page_appearance_channel">Channel pages</string>
     <string name="page_appearance_channel_summary">Tabs and buttons on channels</string>
     <string name="page_appearance_filters">Content filters</string>
-    <string name="page_appearance_filters_summary">Hide videos by keyword or custom rule</string>
+    <string name="page_appearance_filters_summary">Hide videos by keyword, channel or custom rule</string>
     <string name="section_redirects">Redirects</string>
     <string name="section_watch_history">Watch history</string>
     <string name="section_codecs">Codecs</string>
@@ -767,6 +829,8 @@
     <string name="section_seekbar">Seekbar</string>
     <string name="section_age_restriction">Age restriction</string>
     <string name="section_swipe_controls">Swipe controls</string>
+    <string name="section_playlists">Playlists</string>
+    <string name="section_series">Series</string>
     <string name="section_queue">Queue</string>
     <string name="section_unlock_downloads">Allow downloads</string>
     <string name="section_external_downloader">External downloader</string>
@@ -799,6 +863,7 @@
     <string name="live_rings_open_channel">Live rings open the channel</string>
     <string name="live_rings_open_channel_summary">Tapping a live ring opens the channel instead of the live stream.</string>
     <string name="section_keyword_filter">Keyword filter</string>
+    <string name="section_blocked_channels">Blocked channels</string>
     <string name="section_video_length">Video length</string>
     <string name="section_custom_filter">Custom filter</string>
     <string name="section_player_overlay">Player overlay</string>

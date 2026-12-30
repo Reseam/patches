@@ -35,6 +35,7 @@ import app.reseam.patches.youtube.internal.overrideBooleanFeature
 import app.reseam.patches.youtube.internal.overrideClientContextOsName
 import app.reseam.patches.youtube.internal.overrideOptionalBooleanFeature
 import app.reseam.patches.youtube.internal.toolbarButtonIdentified
+import app.reseam.youtube.navbuttons.bindings.BottomBar
 import app.reseam.youtube.navbuttons.bindings.NavigationButtons
 import app.reseam.youtube.settings.AppearanceSettings
 import app.reseam.youtube.settings.YouTubeStrings
@@ -42,6 +43,7 @@ import app.reseam.youtube.settings.YouTubeStrings
 private const val PIVOT_BAR = "com.google.android.libraries.youtube.rendering.ui.pivotbar.PivotBar"
 private const val TEXT_VIEW = "android.widget.TextView"
 
+private const val TABS_HANDLE_LONG_PRESS = 45624413L
 private const val ANIMATED_NAVIGATION_TABS = 45680008L
 private const val TRANSLUCENT_STATUS_BAR = 45400535L
 private const val STATUS_BAR_FOLLOWS_HEADER = 45428748L
@@ -74,6 +76,7 @@ val navigationButtons = patch(YouTubePatchStrings.navigationButtons) {
             AppearanceSettings.hideSubscriptionsButton,
             AppearanceSettings.hideNotificationsButton,
             AppearanceSettings.hideLibraryButton,
+            AppearanceSettings.longPressYouForAccounts,
             AppearanceSettings.switchCreateWithNotificationsButton,
             AppearanceSettings.hideNavigationButtonLabels,
             AppearanceSettings.narrowNavigationButtons,
@@ -126,6 +129,7 @@ val navigationButtons = patch(YouTubePatchStrings.navigationButtons) {
             NavigationButtons.hideMessagesButton(capture("toolbarButton"), paramOfType("android.view.MenuItem"))
         }
 
+        overrideBooleanFeature(TABS_HANDLE_LONG_PRESS, BottomBar.handlesLongPress)
         overrideBooleanFeature(ANIMATED_NAVIGATION_TABS, NavigationButtons.useAnimatedNavigationButtons)
         // YouTube turns these on only along with the main flag; the status bar scrim reads them and crashes
         // when one is on without it.

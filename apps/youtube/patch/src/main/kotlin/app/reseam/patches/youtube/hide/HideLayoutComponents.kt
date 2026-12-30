@@ -10,13 +10,15 @@ import app.reseam.patches.youtube.YouTubePatchStrings
 import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.patches.youtube.core.YouTubeSettingsPages
 import app.reseam.patches.youtube.core.youTubeSettings
+import app.reseam.patches.youtube.internal.browsePageHook
 import app.reseam.patches.youtube.internal.engagementPanelHook
+import app.reseam.patches.youtube.internal.navigationBarHook
 import app.reseam.patches.youtubecommon.lithoFilter
 import app.reseam.patches.youtubecommon.registerLithoFilter
 import app.reseam.youtube.hidelayout.bindings.CommentsFilter
 import app.reseam.youtube.hidelayout.bindings.DescriptionComponentsFilter
 import app.reseam.youtube.hidelayout.bindings.DurationFilter
-import app.reseam.youtube.hidelayout.bindings.KeywordContentFilter
+import app.reseam.youtube.hidelayout.bindings.FeedVideosFilter
 import app.reseam.youtube.hidelayout.bindings.LayoutComponentsFilter
 import app.reseam.youtube.settings.ChannelSettings
 import app.reseam.youtube.settings.CommentsSettings
@@ -30,7 +32,7 @@ import app.reseam.youtubecommon.settings.YouTubeCommonSettings
 val hideLayoutComponents = patch(YouTubePatchStrings.hideLayoutComponents) {
     description(YouTubePatchStrings.hideLayoutComponentsDescription)
     compatibleWith(YOUTUBE)
-    dependsOn(lithoFilter, engagementPanelHook, app.reseam.patches.youtube.internal.navigationBarHook)
+    dependsOn(lithoFilter, engagementPanelHook, browsePageHook, navigationBarHook, keywordFilter)
     settings(
         youTubeSettings,
         section(
@@ -46,6 +48,7 @@ val hideLayoutComponents = patch(YouTubePatchStrings.hideLayoutComponents) {
             FeedSettings.hideDoodles,
             FeedSettings.hideEmergencyBox,
             FeedSettings.hideExpandableCard,
+            FeedSettings.hideFeaturedVideos,
             FeedSettings.hideFeedFlyoutMenu,
             FeedSettings.hideFeedFlyoutMenuFilterStrings,
             FeedSettings.hideFilterBarFeedInFeed,
@@ -63,8 +66,10 @@ val hideLayoutComponents = patch(YouTubePatchStrings.hideLayoutComponents) {
             FeedSettings.hideLatestVideosButton,
             FeedSettings.hideLiveChatReplayButton,
             FeedSettings.hideMedicalPanels,
+            FeedSettings.hideMembersOnlyVideos,
             FeedSettings.hideMixPlaylists,
             FeedSettings.hideMoviesSection,
+            FeedSettings.hidePastStreams,
             FeedSettings.hidePlayables,
             FeedSettings.hideSearchAskButton,
             FeedSettings.hideShowMoreButton,
@@ -104,11 +109,13 @@ val hideLayoutComponents = patch(YouTubePatchStrings.hideLayoutComponents) {
             CommentsSettings.hideCommentsCommunityGuidelines,
             CommentsSettings.hideCommentsCreateAShortButton,
             CommentsSettings.hideCommentsEmojiAndTimestampButtons,
+            CommentsSettings.hideCommentsCommunityTeaser,
             CommentsSettings.hideCommentsHypeTeaser,
             CommentsSettings.hideCommentsPreviewComment,
             CommentsSettings.hideCommentsSection,
             CommentsSettings.hideCommentsSectionInHomeFeed,
             CommentsSettings.hideCommentsThanksButton,
+            CommentsSettings.hideCommentsTopics,
             CommentsSettings.removeCommentsSearchLinks,
         ),
         section(
@@ -148,16 +155,6 @@ val hideLayoutComponents = patch(YouTubePatchStrings.hideLayoutComponents) {
             ChannelSettings.hideStoreButton,
             ChannelSettings.hideSubscribeButtonInChannelPage,
         ),
-        section(
-            YouTubeSettingsPages.Filters,
-            YouTubeStrings.sectionKeywordFilter,
-            FilterSettings.hideKeywordContentHome,
-            FilterSettings.hideKeywordContentSubscriptions,
-            FilterSettings.hideKeywordContentSearch,
-            FilterSettings.hideKeywordContentComments,
-            FilterSettings.hideKeywordContentPosts,
-            FilterSettings.hideKeywordContentPhrases,
-        ),
         section(YouTubeSettingsPages.Filters, YouTubeStrings.sectionVideoLength, FilterSettings.hideVideosShorterThan, FilterSettings.hideVideosLongerThan),
         section(YouTubeSettingsPages.Filters, YouTubeStrings.sectionCustomFilter, YouTubeCommonSettings.customFilter, YouTubeCommonSettings.customFilterStrings),
     )
@@ -166,8 +163,8 @@ val hideLayoutComponents = patch(YouTubePatchStrings.hideLayoutComponents) {
         registerLithoFilter(LayoutComponentsFilter)
         registerLithoFilter(DescriptionComponentsFilter)
         registerLithoFilter(CommentsFilter)
-        registerLithoFilter(KeywordContentFilter)
         registerLithoFilter(DurationFilter)
+        registerLithoFilter(FeedVideosFilter)
 
         hideShowMoreButton()
         hideSubscribedChannelsBar()

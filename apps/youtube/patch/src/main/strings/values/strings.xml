@@ -109,6 +109,14 @@
     <string name="change_tabs_description">Shows Subscriptions as a tab at the top of Home or as a button at the bottom.</string>
     <string name="glass_bottom_bar">Glass bottom bar</string>
     <string name="glass_bottom_bar_description">Adds YouTube\'s unreleased bottom bar, which floats over the page and shows it through.</string>
+    <string name="playlist_rows">Playlist rows</string>
+    <string name="playlist_rows_description">Moves videos in your playlists by holding them or from their menus, and adds Go to channel to those menus.</string>
+    <string name="track_series">Track series</string>
+    <string name="track_series_description">Follows playlists as series and shows which episode comes next. YouTube is asked for the videos of followed playlists, without your account.</string>
+    <string name="block_channels">Block channels</string>
+    <string name="block_channels_description">Hides the channels you block in feeds and search, and adds Block channel to video menus. YouTube is asked for the channel of a video, without your account.</string>
+    <string name="change_videos_per_row">Change videos per row</string>
+    <string name="change_videos_per_row_description">Chooses how many videos feeds show side by side, in portrait and in landscape.</string>
     <string name="change_video_cards">Change video cards</string>
     <string name="change_video_cards_description">Shows the videos in feeds as the new cards, with like, comment and save buttons, or as the old ones.</string>
     <string name="restore_old_you_tab">Restore old You tab</string>

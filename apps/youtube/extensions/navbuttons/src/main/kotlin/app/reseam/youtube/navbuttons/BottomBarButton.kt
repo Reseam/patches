@@ -20,9 +20,9 @@ private const val ACCESSIBILITY_DATA = 75730170
 private const val SUBSCRIPTIONS_ICON = 1155L
 
 /** The two messages YouTube sends a button in, and the fields that differ between them. */
-internal enum class ButtonFormat(val message: Int, val command: Int, val targetId: Int, val thumbnail: Int) {
-    LABELLED(message = 117501096, command = 2, targetId = 10, thumbnail = 15),
-    ICON_ONLY(message = 318370163, command = 3, targetId = 2, thumbnail = 10),
+internal enum class ButtonFormat(val message: Int, val command: Int, val targetId: Int, val thumbnail: Int, val longPress: Int) {
+    LABELLED(message = 117501096, command = 2, targetId = 10, thumbnail = 15, longPress = 17),
+    ICON_ONLY(message = 318370163, command = 3, targetId = 2, thumbnail = 10, longPress = 18),
 }
 
 internal class BottomBarButton(private val encoded: ByteArray) {
@@ -30,6 +30,12 @@ internal class BottomBarButton(private val encoded: ByteArray) {
     private val fields = Proto.fields(checkNotNull(message.bytes))
     val format = ButtonFormat.entries.firstOrNull { it.message == message.number }
     val button = NavigationButton.fromPage(fields.string(PAGE))
+
+    fun withLongPress(command: ByteArray): BottomBarButton {
+        if (format == null) return this
+        val renderer = Proto.replace(checkNotNull(message.bytes), mapOf(format.longPress to command))
+        return BottomBarButton(Proto.Writer().bytes(format.message, renderer).toByteArray())
+    }
 
     fun encodeAs(target: ButtonFormat): ByteArray {
         if (format == null || format == target) return encoded
@@ -39,6 +45,7 @@ internal class BottomBarButton(private val encoded: ByteArray) {
         move(format.command, target.command)
         move(format.targetId, target.targetId)
         move(format.thumbnail, target.thumbnail)
+        move(format.longPress, target.longPress)
         when (target) {
             ButtonFormat.LABELLED -> renderer.message(LABEL) { message(1) { string(1, spokenLabel()) } }
             ButtonFormat.ICON_ONLY -> renderer.number(STYLE, 1)

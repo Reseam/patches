@@ -15,11 +15,13 @@ object CommentsSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val hideCommentsCommunityGuidelines by toggle(default = true)
     val hideCommentsCreateAShortButton by toggle(default = true)
     val hideCommentsEmojiAndTimestampButtons by toggle(default = false)
+    val hideCommentsCommunityTeaser by toggle(default = false)
     val hideCommentsHypeTeaser by toggle(default = false)
     val hideCommentsPreviewComment by toggle(default = false)
     val hideCommentsSection by toggle(default = false)
     val hideCommentsSectionInHomeFeed by toggle(default = false)
     val hideCommentsThanksButton by toggle(default = true)
+    val hideCommentsTopics by toggle(default = false)
     val removeCommentsSearchLinks by toggle(default = false)
     val translateComments by toggle(default = false)
 }

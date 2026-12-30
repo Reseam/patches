@@ -9,7 +9,6 @@ import app.reseam.patch.MethodTarget
 import app.reseam.patch.Type
 import app.reseam.patch.addMethod
 import app.reseam.patch.after
-import app.reseam.patch.before
 import app.reseam.patch.classTarget
 import app.reseam.patch.dex.AccessFlags
 import app.reseam.patch.dex.Opcode
@@ -20,7 +19,6 @@ import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.point
 import app.reseam.patch.points
-import app.reseam.patch.replace
 import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.patches.youtubecommon.lithoColorHook
 import app.reseam.patches.youtubecommon.registerLithoColorHook
@@ -117,19 +115,10 @@ val seekbarColor = patch {
             .captureAs("color", Type.Int)
             .after { capture("color").assign(SeekbarColor.getVideoPlayerSeekbarColor(capture("color"))) }
 
-        val watchHistory = method("watchHistoryProgress") {
-            flags(AccessFlags.PUBLIC or AccessFlags.FINAL)
-            returns(Type.Void)
-            paramCount(1)
-            literals(-1712394514L)
-            calls { owner("Landroid/widget/ProgressBar;"); name("setMax") }
-        }
-        watchHistory.point { literal(-1712394514L) }
+        watchHistoryProgress.point { literal(-1712394514L) }
             .previous { opcode(Opcode.MOVE_RESULT) }
             .captureAs("progress", Type.Boolean)
             .after { capture("progress").assign(SeekbarColor.showWatchHistoryProgressDrawable(capture("progress"))) }
-        // YouTube hides the bar of a video without progress.
-        watchHistory.before { whenTrue(SeekbarColor.hidesThumbnailProgress()) { param(0).assign(nullObject) } }
 
         val playerGradient = method("playerLinearGradient") {
             flags(AccessFlags.PUBLIC or AccessFlags.STATIC)
@@ -190,4 +179,13 @@ val seekbarColor = patch {
             returnVoid()
         }
     }
+}
+
+/** Shows how much of a video was watched on a view of its own kind. It hides the bar of a video without progress. */
+internal val watchHistoryProgress = method("watchHistoryProgress") {
+    flags(AccessFlags.PUBLIC or AccessFlags.FINAL)
+    returns(Type.Void)
+    paramCount(1)
+    literals(-1712394514L)
+    calls { owner("Landroid/widget/ProgressBar;"); name("setMax") }
 }

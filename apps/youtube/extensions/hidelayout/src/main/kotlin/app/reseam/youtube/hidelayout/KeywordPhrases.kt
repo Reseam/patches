@@ -7,6 +7,7 @@ package app.reseam.youtube.hidelayout
 import app.reseam.bundle.Logger
 import app.reseam.youtube.core.debug
 import java.util.Locale
+import java.util.regex.PatternSyntaxException
 
 internal enum class KeywordMatch {
     SUBSTRING,
@@ -16,12 +17,29 @@ internal enum class KeywordMatch {
         this == SUBSTRING || isWholeWord(bytes, start, length)
 }
 
+// The flags are those of JavaScript, in which BlockTube exports its expressions.
+private val PATTERN = Regex("/(.+)/([dgimsuvy]*)")
+
+internal fun isPattern(line: String): Boolean = PATTERN.matches(line)
+
+/** The lines written as `/regular expression/`, with an `i` at the end to ignore case. */
+internal fun parsePatterns(raw: String): List<Regex> =
+    raw.lines().mapNotNull { PATTERN.matchEntire(it.trim()) }.mapNotNull { line ->
+        val (expression, flags) = line.destructured
+        try {
+            Regex(expression, if ('i' in flags) setOf(RegexOption.IGNORE_CASE) else emptySet())
+        } catch (invalid: PatternSyntaxException) {
+            Logger.debug(invalid) { "KeywordContentFilter ignored an invalid regular expression" }
+            null
+        }
+    }
+
 internal fun parseKeywords(raw: String): Map<String, KeywordMatch> {
     val keywords = linkedMapOf<String, KeywordMatch>()
     val conflicting = hashSetOf<String>()
     for (line in raw.split('\n')) {
         val trimmed = line.trimEnd { Character.isWhitespace(it) }
-        if (trimmed.isEmpty()) continue
+        if (trimmed.isEmpty() || isPattern(trimmed)) continue
         val wholeWord = trimmed.length >= 2 && trimmed.startsWith('"') && trimmed.endsWith('"')
         val match = if (wholeWord) KeywordMatch.WHOLE_WORD else KeywordMatch.SUBSTRING
         val phrase = if (wholeWord) trimmed.substring(1, trimmed.length - 1) else trimmed

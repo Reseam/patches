@@ -9,6 +9,7 @@ import app.reseam.bundle.Logger
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.debug
 import app.reseam.youtube.litho.ByteTrieSearch
+import app.reseam.youtube.litho.Card
 import app.reseam.youtube.litho.Filter
 import app.reseam.youtube.litho.FilterGroup.StringFilterGroup
 import app.reseam.youtube.litho.FilterRule
@@ -41,6 +42,7 @@ class KeywordContentFilter : Filter() {
     private val exceptions = StringTrieSearch<Unit>()
     @Volatile private var parsedText: String? = null
     @Volatile private var search = ByteTrieSearch<AtomicReference<String>>()
+    @Volatile private var titlePatterns = emptyList<Regex>()
     @Volatile private var resumeAt = 0L
     @Volatile private var filteredPercentage = 0f
 
@@ -59,10 +61,18 @@ class KeywordContentFilter : Filter() {
         if (!ownSetting && (!isEnabledForCurrentSurface() || exceptions.matches(component.path))) return false
         parseIfNeeded()
         val matched = AtomicReference<String>()
-        val filtered = search.matches(if (group === commentTeaser) component.elementBuffer else component.buffer, matched)
-        if (filtered) Logger.debug { "KeywordContentFilter matched keyword ${matched.get()}" }
-        updateBackoff(filtered)
-        return filtered
+        search.matches(if (group === commentTeaser) component.elementBuffer else component.buffer, matched)
+        val keyword = matched.get() ?: patternIn(component.buffer)
+        if (keyword != null) Logger.debug { "KeywordContentFilter matched keyword $keyword" }
+        updateBackoff(keyword != null)
+        return keyword != null
+    }
+
+    /** The first of the patterns that the title of the card matches. */
+    private fun patternIn(tree: ByteArray): String? {
+        if (titlePatterns.isEmpty()) return null
+        val title = Card.of(tree)?.title(tree) ?: return null
+        return titlePatterns.firstOrNull { it.containsMatchIn(title) }?.pattern
     }
 
     private fun isPaused(): Boolean {
@@ -104,6 +114,7 @@ class KeywordContentFilter : Filter() {
                     }
                 }
             }
+        titlePatterns = parsePatterns(raw)
         parsedText = raw
         resumeAt = 0
         filteredPercentage = 0f

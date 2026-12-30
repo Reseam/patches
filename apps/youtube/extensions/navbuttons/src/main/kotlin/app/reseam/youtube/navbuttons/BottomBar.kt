@@ -7,12 +7,15 @@ package app.reseam.youtube.navbuttons
 
 import app.reseam.bundle.appString
 import app.reseam.runtime.Export
+import app.reseam.youtube.core.Endpoints
 import app.reseam.youtube.core.Proto
 import app.reseam.youtube.core.YouTubeContext
 import app.reseam.youtube.navigation.NavigationBar.NavigationButton
 import app.reseam.youtube.settings.AppearanceSettings
 
 private const val BUTTONS = 1
+
+private val chooseAccount = Proto.Writer().message(Endpoints.SIGN_IN) { number(1, 1) }.toByteArray()
 
 private val glass
     get() = AppearanceSettings.bottomBar.value == "GLASS"
@@ -21,6 +24,8 @@ private val glass
 @Volatile
 internal var sentWithSubscriptions = true
     private set
+
+@Export fun handlesLongPress(original: Boolean): Boolean = original || AppearanceSettings.longPressYouForAccounts.value
 
 @Export fun useGlass(original: Boolean): Boolean = glass || original
 
@@ -37,7 +42,7 @@ fun keepsClear(original: Boolean, shortSpace: Int, openPage: Int): Boolean = ori
 /** The bar with its buttons in one format, and Subscriptions among them unless it is a tab. */
 @Export
 fun arrange(bar: ByteArray): ByteArray {
-    val sent = Proto.fields(bar).filter { it.number == BUTTONS }.map { BottomBarButton(checkNotNull(it.bytes)) }
+    val sent = Proto.fields(bar).filter { it.number == BUTTONS }.map { BottomBarButton(checkNotNull(it.bytes)).withAccounts() }
     // The app reads a bar from every section of the guide, and only one has it.
     if (sent.isEmpty()) return bar
     sentWithSubscriptions = sent.haveSubscriptions()
@@ -56,6 +61,9 @@ fun arrange(bar: ByteArray): ByteArray {
     return Proto.Writer().apply { shown.forEach { bytes(BUTTONS, it.encodeAs(format)) } }.toByteArray() +
         Proto.replace(bar, mapOf(BUTTONS to null))
 }
+
+private fun BottomBarButton.withAccounts() =
+    if (button == NavigationButton.LIBRARY && AppearanceSettings.longPressYouForAccounts.value) withLongPress(chooseAccount) else this
 
 private fun List<BottomBarButton>.haveSubscriptions() = any { it.button == NavigationButton.SUBSCRIPTIONS }
 

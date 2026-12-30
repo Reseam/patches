@@ -65,6 +65,7 @@ class CommentsFilter : Filter() {
             FilterRule(CommentsSettings.hideCommentsThanksButton, "super_thanks_button.e"),
         )
         addTreeRewrite("video_metadata_carousel", ::withoutHiddenPages)
+        addTreeRewrite("chip_bar", ::withoutTopics)
     }
 }
 
@@ -77,11 +78,13 @@ private const val PAGE = 2
 private const val PAGE_KIND = 15
 private const val KIND_ASK = 3L
 private const val KIND_HYPE = 11L
+private const val KIND_COMMUNITY = 21L
 
 private fun withoutHiddenPages(tree: ByteArray): ByteArray {
     val hidden = buildSet {
         if (CommentsSettings.hideCommentsAskTeaser.value) add(KIND_ASK)
         if (CommentsSettings.hideCommentsHypeTeaser.value) add(KIND_HYPE)
+        if (CommentsSettings.hideCommentsCommunityTeaser.value) add(KIND_COMMUNITY)
     }
     if (hidden.isEmpty()) return tree
     return ProtoTree.rewriteAt(tree, CAROUSEL_PAGES) { pages ->
@@ -95,3 +98,19 @@ private fun withoutHiddenPages(tree: ByteArray): ByteArray {
         }
     }
 }
+
+private const val CHIP_BAR = 400159923
+private const val CHIPS = 5
+// Every chip that sorts comments says how. Topics names the video instead.
+private val COMMENTS_FORM = listOf(2, 303917309, 1, 304456058)
+private const val SORTING = 1
+
+private fun withoutTopics(tree: ByteArray): ByteArray {
+    if (!CommentsSettings.hideCommentsTopics.value) return tree
+    return ProtoTree.rewriteDeep(tree) { number, value ->
+        if (number != CHIP_BAR) return@rewriteDeep null
+        ProtoTree.rewriteAt(value, listOf(CHIPS)) { chips -> Proto.rewriteLength(chips) { _, chip -> chip.takeUnless(::isTopics) } }
+    }
+}
+
+private fun isTopics(chip: ByteArray): Boolean = ProtoTree.bytesAt(chip, COMMENTS_FORM)?.let { Proto.bytes(it, SORTING) == null } == true
