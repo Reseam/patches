@@ -35,8 +35,8 @@ private val button = InstantsButton<Bitmap> { photo, onCamera ->
 }
 
 @Export
-fun attach(screen: Any, root: View, activity: Activity) =
-    button.attach(screen, root) {
+fun attach(screen: Any, root: View, page: Enum<*>, activity: Activity) =
+    button.attach(screen, root, page) {
         compoundDrawablePadding = resources.dpToPx(6)
         setOnClickListener { if (button.content == null) pickPhoto(activity) else button.content = null }
     }

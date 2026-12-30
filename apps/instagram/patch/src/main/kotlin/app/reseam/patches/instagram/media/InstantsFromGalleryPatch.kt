@@ -23,6 +23,7 @@ import app.reseam.patches.instagram.core.LONG
 import app.reseam.patches.instagram.core.instagramSettings
 import app.reseam.patches.instagram.core.signatureCheck
 import app.reseam.patches.instagram.internal.INSTANTS_CAMERA_MODEL
+import app.reseam.patches.instagram.internal.currentInstantsPage
 import app.reseam.patches.instagram.internal.instantsClosed
 import app.reseam.patches.instagram.internal.instantsOpened
 import app.reseam.patches.instagram.internal.instantsPageShown
@@ -40,7 +41,8 @@ val instantsFromGallery = patch(InstagramPatchStrings.instantsFromGallery) {
     execute {
         gate(MediaSettings.instantsFromGallery) {
             instantsOpened.after {
-                InstantsGallery.attach(thisObject, param(0), thisObject.callVirtual(FRAGMENT, "requireActivity", proto(FRAGMENT_ACTIVITY)))
+                val activity = thisObject.callVirtual(FRAGMENT, "requireActivity", proto(FRAGMENT_ACTIVITY))
+                InstantsGallery.attach(thisObject, param(0), currentInstantsPage(thisObject), activity)
             }
             instantsPageShown.after { InstantsGallery.showPage(param(1)) }
             instantsClosed.before { InstantsGallery.detach(thisObject) }

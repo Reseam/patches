@@ -19,6 +19,7 @@ import app.reseam.patches.instagram.core.INSTAGRAM
 import app.reseam.patches.instagram.core.USER_SESSION
 import app.reseam.patches.instagram.core.mediaModel
 import app.reseam.patches.instagram.core.userModel
+import app.reseam.patches.instagram.internal.currentInstantsPage
 import app.reseam.patches.instagram.internal.instantsClosed
 import app.reseam.patches.instagram.internal.instantsOpened
 import app.reseam.patches.instagram.internal.instantsPageShown
@@ -57,7 +58,7 @@ val downloadInstants = patch(InstagramPatchStrings.downloadInstants) {
 
     execute {
         instantsOpened.after {
-            InstantDownloader.attach(thisObject, param(0))
+            InstantDownloader.attach(thisObject, param(0), currentInstantsPage(thisObject))
         }
         renderInstant.before {
             val item = thisObject.fieldOfType(instantItem.descriptor)

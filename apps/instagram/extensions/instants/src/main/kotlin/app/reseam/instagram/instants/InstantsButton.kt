@@ -11,13 +11,14 @@ import android.view.ViewGroup
 import android.widget.FrameLayout
 import android.widget.TextView
 import app.reseam.bundle.dpToPx
+import app.reseam.bundle.statusBarHeight
+
+private const val INSTAGRAM_HEADER_DP = 56
 
 /** A button over the Instants screen, whose own controls are drawn by Compose, and the [content] it acts on. */
 class InstantsButton<T : Any>(private val show: TextView.(content: T?, onCamera: Boolean) -> Unit) {
     private var button: TextView? = null
-
-    // Instagram opens on the camera without reporting that page.
-    private var onCamera = true
+    private var onCamera = false
 
     var screen: Any? = null
         private set
@@ -28,9 +29,10 @@ class InstantsButton<T : Any>(private val show: TextView.(content: T?, onCamera:
             update()
         }
 
-    fun attach(screen: Any, root: View, setUp: TextView.() -> Unit) {
+    fun attach(screen: Any, root: View, page: Enum<*>, setUp: TextView.() -> Unit) {
         detach(this.screen)
         this.screen = screen
+        showPage(page)
         root.post {
             if (screen !== this.screen || !root.isAttachedToWindow) return@post
             button = overlayButton(root)?.apply(setUp)
@@ -49,7 +51,6 @@ class InstantsButton<T : Any>(private val show: TextView.(content: T?, onCamera:
         button = null
         this.screen = null
         content = null
-        onCamera = true
     }
 
     private fun update() {
@@ -78,7 +79,7 @@ private fun overlayButton(root: View): TextView? {
     val params =
         FrameLayout.LayoutParams(ViewGroup.LayoutParams.WRAP_CONTENT, ViewGroup.LayoutParams.WRAP_CONTENT, Gravity.TOP or Gravity.END).apply {
             val margin = resources.dpToPx(12)
-            setMargins(margin, resources.dpToPx(64), margin, 0)
+            setMargins(margin, root.statusBarHeight() + resources.dpToPx(INSTAGRAM_HEADER_DP), margin, 0)
         }
     parent.addView(button, params)
     return button

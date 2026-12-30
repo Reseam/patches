@@ -15,8 +15,8 @@ private val button = InstantsButton<Any> { media, onCamera ->
 }
 
 @Export
-fun attach(viewer: Any, root: View) =
-    button.attach(viewer, root) {
+fun attach(viewer: Any, root: View, page: Enum<*>) =
+    button.attach(viewer, root, page) {
         text = InstagramStrings.downloadLabel
         contentDescription = InstagramStrings.downloadInstantDescription
         setOnClickListener { button.content?.let { download(it, context) } }
