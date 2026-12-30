@@ -15,6 +15,7 @@ object InterfaceSettings : SettingsGroup(TikTokStrings) {
     val hideVideoSearchBar by toggle(default = false, icon = Vector.lucide("search-x"))
 
     val alwaysTranslateComments by toggle(default = false, icon = Vector.lucide("languages"))
+    val disableAutomaticKeyboard by toggle(default = false, icon = Vector.lucide("keyboard-off"))
     val hideCommentAnimations by toggle(default = false, icon = Vector.lucide("party-popper"))
     val hideCommentSuggestions by toggle(default = false, icon = Vector.lucide("sticker"))
     val hideQuickComments by toggle(default = false, icon = Vector.lucide("face-slightly-smiling-plus"))
