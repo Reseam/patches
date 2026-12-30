@@ -27,6 +27,7 @@ object FeedFilterSettings : SettingsGroup(TikTokStrings) {
     val hiddenAuthors by text(default = "", multiline = true, icon = Vector.lucide("user-x"))
     val hiddenHashtags by text(default = "", multiline = true, icon = Vector.lucide("tag"))
     val hiddenKeywords by text(default = "", multiline = true, icon = Vector.lucide("text-align-start"))
+    val hiddenSounds by text(default = "", multiline = true, icon = Vector.lucide("audio-lines"))
     val onlyRegions by text(default = "", icon = Vector.lucide("funnel"))
     val hiddenRegions by text(default = "", icon = Vector.lucide("funnel"))
     val minimumViews by text(default = "", icon = Vector.lucide("eye"))

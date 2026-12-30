@@ -15,6 +15,9 @@ private val TYPE_CARDS = setOf(104, 105)
 // The types TikTok's own AnchorBizUtils counts as shop anchors.
 private val SHOP_ANCHOR_TYPES = setOf(6, 33, 35)
 
+// How TikTok marks AI-made short dramas, which it labels without an AIGC label type.
+private const val AI_SHORT_DRAMA = "short_drama_aigc"
+
 internal enum class Rule(val matches: (Aweme) -> Boolean) {
     ADS({ it.isAd || it.isSoftAd }),
     LIVE({ it.awemeType == TYPE_LIVE }),
@@ -26,7 +29,10 @@ internal enum class Rule(val matches: (Aweme) -> Boolean) {
             isShopVideo(aweme.anchorsExtras)
     }),
     AI_GENERATED({ aweme ->
-        aweme.aigcInfo?.let { it.createByAI || it.aigcLabelType != 0 } == true
+        aweme.aigcInfo?.let { it.createByAI || it.aigcLabelType != 0 } == true ||
+            aweme.moderationAigcInfo?.let {
+                it.isSuspectedAI || it.moderationCreatorSegment == AI_SHORT_DRAMA
+            } == true
     }),
     PAID_PARTNERSHIPS({ (it.commerceVideoAuthInfo?.brandedContentType ?: 0L) != 0L }),
     SERIES({ it.isPaidContent || !it.mixInfo?.mixId.isNullOrEmpty() }),

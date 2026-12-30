@@ -18,6 +18,7 @@ private val LIMITS: Map<TextSetting, String> =
         FeedFilterSettings.hiddenAuthors to "AUTHORS",
         FeedFilterSettings.hiddenHashtags to "HASHTAGS",
         FeedFilterSettings.hiddenKeywords to "KEYWORDS",
+        FeedFilterSettings.hiddenSounds to "SOUNDS",
         FeedFilterSettings.onlyRegions to "ONLY_REGIONS",
         FeedFilterSettings.hiddenRegions to "HIDDEN_REGIONS",
         FeedFilterSettings.minimumViews to "MINIMUM_VIEWS",

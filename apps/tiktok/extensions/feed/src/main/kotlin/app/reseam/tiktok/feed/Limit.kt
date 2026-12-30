@@ -21,6 +21,7 @@ internal enum class Limit(val matches: (Aweme, String) -> Boolean) {
         hashtag.findAll(aweme.desc.orEmpty()).any { it.groupValues[1].lowercase() in hidden }
     }),
     KEYWORDS({ aweme, value -> containsAny(aweme.desc, value) }),
+    SOUNDS({ aweme, value -> containsAny(aweme.music?.musicName, value) }),
     ONLY_REGIONS({ aweme, value ->
         aweme.region.let { it != null && it.uppercase() !in regions(value) }
     }),

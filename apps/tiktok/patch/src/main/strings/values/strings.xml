@@ -21,7 +21,7 @@
     <string name="downloads">Downloads</string>
     <string name="downloads_description">Saves videos and photos without the watermark, even when the author turned saving off.</string>
     <string name="filter_feed">Filter feed</string>
-    <string name="filter_feed_description">Hides posts by account, hashtag, words, region, views, likes, age or length.</string>
+    <string name="filter_feed_description">Hides posts by account, hashtag, words, sound, region, views, likes, age or length.</string>
     <string name="hide_feed_content">Hide feed content</string>
     <string name="hide_feed_content_description">Hides chosen kinds of posts, such as LIVE, Shop or AI-generated posts.</string>
     <string name="inbox">Inbox</string>

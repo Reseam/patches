@@ -65,6 +65,8 @@
     <string name="hidden_hashtags_summary">One per line, without the #.</string>
     <string name="hidden_keywords">Hidden words</string>
     <string name="hidden_keywords_summary">Hides posts with these words, one per line.</string>
+    <string name="hidden_sounds">Hidden sounds</string>
+    <string name="hidden_sounds_summary">Hides posts whose sound has these words in its title, one per line.</string>
     <string name="only_regions">Only these regions</string>
     <string name="only_regions_summary">Country codes such as US or GB. Empty shows all.</string>
     <string name="hidden_regions">Hidden regions</string>
