@@ -23,6 +23,7 @@ val playingVideo = patch {
         }
         playerTimeMethod.before { PlayingVideo.setVideoTime(param(0), param(2), param(3), param(8)) }
         mediaSessionState.before { PlayingVideo.setPlaybackState(capture("session"), capture("playbackState")) }
+        mediaSessionMetadata.before { PlayingVideo.setMetadata(capture("metadata")) }
     }
 }
 
@@ -32,3 +33,8 @@ val mediaSessionState = method("mediaSessionStateSetter") {
 }.point { invokeVirtual { owner("android.media.session.MediaSession"); name("setPlaybackState") } }
     .captureArgumentAs("session", 0, "android.media.session.MediaSession")
     .captureArgumentAs("playbackState", 1, "android.media.session.PlaybackState")
+
+private val mediaSessionMetadata = method("mediaSessionMetadataSetter") {
+    calls { owner("android.media.session.MediaSession"); name("setMetadata") }
+}.point { invokeVirtual { owner("android.media.session.MediaSession"); name("setMetadata") } }
+    .captureArgumentAs("metadata", 1, "android.media.MediaMetadata")

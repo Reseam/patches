@@ -3,6 +3,7 @@
 
 package app.reseam.youtube.playback
 
+import android.media.MediaMetadata
 import android.media.session.MediaSession
 import android.media.session.PlaybackState
 import android.os.SystemClock
@@ -41,6 +42,10 @@ object PlayingVideo {
 
     /** Whether the video is meant to play, which it also is while it loads. */
     var started = false
+        private set
+
+    /** What the app tells Android about the video, null until it has. */
+    var details: Details? = null
         private set
 
     val time: Long?
@@ -94,6 +99,7 @@ object PlayingVideo {
             if (!follows()) return@post
             if (cpn != playback) {
                 playback = cpn
+                details = null
                 reported = false
                 length = 0
                 seek = null
@@ -123,6 +129,21 @@ object PlayingVideo {
 
     @Export
     @JvmStatic
+    fun setMetadata(current: MediaMetadata?) {
+        main.post {
+            details = current?.let {
+                Details(
+                    it.getString(MediaMetadata.METADATA_KEY_TITLE),
+                    it.getString(MediaMetadata.METADATA_KEY_ARTIST),
+                    it.getLong(MediaMetadata.METADATA_KEY_DURATION),
+                )
+            }
+            changed()
+        }
+    }
+
+    @Export
+    @JvmStatic
     fun setVideoTime(time: Long, windowStart: Long, windowEnd: Long, cpn: String?) {
         // Not when the main thread gets to it, which can be late.
         val clock = SystemClock.elapsedRealtime()
@@ -136,6 +157,8 @@ object PlayingVideo {
             changed()
         }
     }
+
+    class Details(val title: String?, val artist: String?, val length: Long)
 
     data class Report(val time: Long, val clock: Long)
 

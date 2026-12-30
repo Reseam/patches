@@ -5,5 +5,6 @@ dependencies {
     compileOnly(project(":apps:youtube-music:extensions:player"))
     compileOnly(project(":apps:youtube-music:extensions:queue"))
     compileOnly(project(":shared:bundle"))
+    compileOnly(project(":shared:discord-status"))
     compileOnly(project(":shared:youtube-common"))
 }

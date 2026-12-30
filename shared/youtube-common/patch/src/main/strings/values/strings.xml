@@ -6,4 +6,6 @@
     <string name="custom_branding_custom_name_description">Adds this name to the app name choices and makes it the default.</string>
     <string name="custom_branding_custom_icon">Custom icon</string>
     <string name="custom_branding_custom_icon_description">A folder with mipmap-mdpi to mipmap-xxxhdpi folders, each with foreground.png and background.png. Adds the icon to the choices and makes it the default.</string>
+    <string name="discord_status">Discord status</string>
+    <string name="discord_status_description">Shows others on Discord what you play, with title, artist or channel, and cover, through the installed Discord app.</string>
 </resources>

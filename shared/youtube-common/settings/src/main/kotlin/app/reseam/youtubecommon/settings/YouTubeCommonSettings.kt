@@ -4,6 +4,7 @@
 package app.reseam.youtubecommon.settings
 
 import app.reseam.patch.settings.SettingsGroup
+import app.reseam.patch.settings.TakesEffect
 import app.reseam.patch.settings.text
 import app.reseam.patch.settings.toggle
 
@@ -13,6 +14,7 @@ object YouTubeCommonSettings : SettingsGroup(YouTubeCommonStrings, "you_tube_set
     val customFilterStrings by text(default = "", multiline = true)
     val debugLogging by toggle(default = false)
     val sanitizeSharingLinks by toggle(default = true)
+    val discordStatus by toggle(default = false, takesEffect = TakesEffect.IMMEDIATELY)
     val forceOriginalAudio by toggle(default = true)
     val disableHdrVideo by toggle(default = false)
     val spoofHdrScreen by toggle(default = false)

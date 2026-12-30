@@ -7,6 +7,8 @@
     <string name="debug_logging_summary">Writes what Reseam does to the Android log.</string>
     <string name="sanitize_sharing_links">Clean share links</string>
     <string name="sanitize_sharing_links_summary">Removes tracking from the links you share.</string>
+    <string name="discord_status">Discord status</string>
+    <string name="discord_status_summary">Others can see on Discord what you play. The Discord app must be installed and signed in.</string>
     <string name="force_original_audio">Force original audio</string>
     <string name="force_original_audio_summary">Plays the original audio instead of a dubbed track.</string>
     <string name="disable_hdr_video">Disable HDR video</string>
@@ -52,6 +54,7 @@
     <string name="sb_track_skip_count_summary">Keeps statistics on this phone and reports your skips to SponsorBlock.</string>
     <string name="sb_min_segment_duration">Minimum segment duration (seconds)</string>
     <string name="sb_api_url" translatable="false">SponsorBlock API URL</string>
+    <string name="section_discord" translatable="false">Discord</string>
     <string name="section_sponsorblock">SponsorBlock</string>
     <string name="sponsorblock_category_sponsor">Sponsor</string>
     <string name="sponsorblock_category_selfpromo">Self promotion</string>
