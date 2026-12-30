@@ -1,14 +1,14 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-@file:Suppress("unused")
-
 package app.reseam.patches.tiktok.interaction
 
-import app.reseam.patch.after
+import app.reseam.patch.fieldOfType
+import app.reseam.patch.klass
+import app.reseam.patch.method
 import app.reseam.patch.patch
+import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
-import app.reseam.patch.settings.whenEnabled
 import app.reseam.patches.tiktok.TikTokPatchStrings
 import app.reseam.patches.tiktok.core.TIKTOK
 import app.reseam.patches.tiktok.core.TikTokSettingsPages
@@ -31,16 +31,34 @@ val alwaysTranslateComments =
         )
 
         execute {
-            // Runs TikTok's own Translate action once each comment's and reply's machine starts.
-            translationStarted.after {
-                whenEnabled(InterfaceSettings.alwaysTranslateComments) {
+            gate(InterfaceSettings.alwaysTranslateComments) {
+                translationStarted.after {
                     whenTrue(CommentTranslation.shouldTranslate(thisObject.fieldOfType(COMMENT))) {
                         thisObject.callVirtual(translationStarted.owner, "translate", "()V")
                     }
                 }
             }
-            log.info(
-                "Translate comments: ${translationStarted.descriptor} translates each translatable comment as its translation starts."
-            )
+        }
+    }
+
+private const val COMMENT = "com.ss.android.ugc.aweme.comment.model.Comment"
+private const val STATE_MACHINE = "CommentTranslationStateMachine"
+
+private val stateMachineTag =
+    method("stateMachineTag") {
+        name("getTag")
+        stringsContaining(STATE_MACHINE)
+    }
+
+private val stateSubscription =
+    method("stateSubscription") { stringsContaining(STATE_MACHINE, ".subscribe$1") }
+
+// The state machine ignores its translate action until this has run.
+private val translationStarted =
+    method("translationStarted") {
+        inClass(klass(stateMachineTag.owner))
+        calls {
+            owner(stateSubscription.owner)
+            name("<init>")
         }
     }

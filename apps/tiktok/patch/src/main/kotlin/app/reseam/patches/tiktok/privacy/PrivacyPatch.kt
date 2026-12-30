@@ -1,10 +1,15 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-@file:Suppress("unused")
-
 package app.reseam.patches.tiktok.privacy
 
+import app.reseam.patch.Type
+import app.reseam.patch.dex.AccessFlags
+import app.reseam.patch.dex.methodRef
+import app.reseam.patch.dex.parameterTypes
+import app.reseam.patch.klass
+import app.reseam.patch.method
+import app.reseam.patch.methods
 import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
@@ -14,6 +19,8 @@ import app.reseam.patches.tiktok.core.TikTokSettingsPages
 import app.reseam.patches.tiktok.core.tiktokSettings
 import app.reseam.tiktok.settings.PrivacySettings
 import app.reseam.tiktok.settings.TikTokStrings
+
+private const val COROUTINE_CONTEXT = "Lkotlin/coroutines/CoroutineContext;"
 
 val privacy =
     patch(TikTokPatchStrings.privacy) {
@@ -32,34 +39,39 @@ val privacy =
         )
 
         execute {
-            gate(PrivacySettings.disableTelemetry) {
-                telemetry.alwaysReturn()
-                log.info("Privacy: ${telemetry.descriptor} takes in no telemetry events.")
-            }
+            gate(PrivacySettings.disableTelemetry) { telemetry.alwaysReturn() }
             gate(PrivacySettings.disableWatchHistory) {
                 watchReports.all
                     .also {
                         check(it.size == 2) { "Expected two watch report calls, found ${it.size}" }
                     }
-                    .forEach { report ->
-                        report.alwaysReturn()
-                        log.info("Privacy: ${report.descriptor} reports no watched videos.")
-                    }
+                    .forEach { it.alwaysReturn() }
             }
-            gate(PrivacySettings.hideTypingIndicator) {
-                sendTyping.alwaysReturn()
-                log.info("Privacy: ${sendTyping.descriptor} sends no typing status.")
-            }
-            gate(PrivacySettings.disableSearchHistory) {
-                saveHistory.alwaysReturn()
-                log.info("Privacy: ${saveHistory.descriptor} saves no search history.")
-
-                if (bytecode.findClass(MANUAL_SEARCH_STORE) == null) {
-                    log.info("Privacy: this release keeps no manual search store.")
-                    return@gate
-                }
-                recordSearch.alwaysReturn()
-                log.info("Privacy: ${recordSearch.descriptor} records no searches.")
-            }
+            gate(PrivacySettings.hideTypingIndicator) { sendTyping.alwaysReturn() }
+            gate(PrivacySettings.disableSearchHistory) { saveHistory.alwaysReturn() }
         }
+    }
+
+private val telemetry = method("telemetry") { strings("receive data too big (>1MB)") }
+
+private val watchReports =
+    klass("com.ss.android.ugc.aweme.feed.api.AwemeStatsApi").methods("watchReports") {
+        flags(AccessFlags.STATIC)
+        paramCount(1)
+        returns(Type.Void)
+    }
+
+private val sendTyping =
+    method("sendTyping") {
+        inClass(klass("com.ss.android.ugc.aweme.im.typingindicator.timer.TypingStatusSenderTimer"))
+        params(Type.String)
+        returns(Type.Void)
+        custom { instructions.any { COROUTINE_CONTEXT in it.methodRef?.parameterTypes.orEmpty() } }
+    }
+
+private val saveHistory =
+    method("saveHistory") {
+        strings("block search history, source:")
+        params("com.ss.android.ugc.aweme.search.model.SearchHistory", Type.String)
+        returns(Type.Void)
     }

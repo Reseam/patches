@@ -1,18 +1,20 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-@file:Suppress("unused")
-
 package app.reseam.patches.tiktok.profile
 
-import app.reseam.patch.after
-import app.reseam.patch.before
+import app.reseam.patch.Type
+import app.reseam.patch.klass
+import app.reseam.patch.method
 import app.reseam.patch.patch
+import app.reseam.patch.point
+import app.reseam.patch.reserveLocal
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.tiktok.TikTokPatchStrings
 import app.reseam.patches.tiktok.core.TIKTOK
 import app.reseam.patches.tiktok.core.TikTokSettingsPages
+import app.reseam.patches.tiktok.core.resourceId
 import app.reseam.patches.tiktok.core.tiktokSettings
 import app.reseam.tiktok.profile.bindings.OldestPosts
 import app.reseam.tiktok.profile.bindings.OldestSortMenu
@@ -27,26 +29,61 @@ val sortProfilesByOldest =
             tiktokSettings,
             section(
                 TikTokSettingsPages.SearchAndApp,
-                TikTokStrings.sectionApp,
+                TikTokStrings.sectionProfile,
                 InterfaceSettings.sortProfilesByOldest,
             ),
         )
 
         execute {
+            val latestRow = resourceId("id", "update_date_item")
+            val latestTick = resourceId("id", "update_date_tick")
             gate(InterfaceSettings.sortProfilesByOldest) {
-                sortMenu.after { OldestSortMenu.addEntry(result) }
+                val layout = sortMenu.reserveLocal("layout", Type.Int)
+                sortMenuInflation.captureArgumentAs("layout", 0).before {
+                    local(layout).assign(capture("layout"))
+                }
+                sortMenu.after {
+                    val menu = result.cast("android.view.ViewGroup")
+                    OldestSortMenu.addEntry(menu, local(layout), int(latestRow), int(latestTick))
+                }
                 sortChoice.before { param(0).assign(OldestSortMenu.sortValue(param(0))) }
-                log.info(
-                    "Oldest sort: ${sortMenu.descriptor} lists Oldest, which picks its sort through ${sortChoice.descriptor}."
-                )
-
                 profileRequest.before {
                     val page = OldestPosts.page(thisObject, param(1), param(2))
                     whenNotNull(page) { returnValue(page) }
                 }
-                log.info(
-                    "Oldest sort: ${profileRequest.descriptor} loads the posts of the Oldest sort, oldest first."
-                )
             }
         }
     }
+
+private val sortMenu =
+    method("sortMenu") {
+        returns("android.view.View")
+        params(
+            "android.content.Context",
+            "com.ss.android.ugc.profile.platform.framework.aweme.profile.widget.awemepager.AwemePagerVM",
+        )
+    }
+
+private val sortMenuInflation =
+    sortMenu.point {
+        invokeStatic {
+            params(Type.Int, "android.view.LayoutInflater", "android.view.ViewGroup")
+        }
+    }
+
+private val latestChosen =
+    method("latestChosen") {
+        strings("upload_date")
+        calls { name("setState") }
+    }
+
+private val sortChoice =
+    method("sortChoice") {
+        calledBy(latestChosen)
+        name("<init>")
+        params(Type.Int, Type.Int)
+    }
+
+private val profileRequest =
+    klass("com.ss.android.ugc.aweme.services.ProfileDependentComponentImpl")
+        .method("apiExecuteGetJSONObject") { hasParam(Type.Int) }

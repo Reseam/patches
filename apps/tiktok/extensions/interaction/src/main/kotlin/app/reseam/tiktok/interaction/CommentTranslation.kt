@@ -1,23 +1,19 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-@file:Suppress("unused")
 @file:JvmName("CommentTranslation")
 
 package app.reseam.tiktok.interaction
 
 import app.reseam.runtime.Export
 import com.ss.android.ugc.aweme.comment.model.Comment
-import java.util.Collections
+import java.util.concurrent.ConcurrentHashMap
 
-// Comments already sent for translation, so See original stays on the original.
-private val requested: MutableSet<String> = Collections.synchronizedSet(HashSet())
+private val requested: MutableSet<String> = ConcurrentHashMap.newKeySet()
 
-/** True once for each comment TikTok can translate and has not translated yet. */
+/** True once per comment, so See original is not translated again. */
 @Export
-fun shouldTranslate(comment: Comment?): Boolean {
-    if (comment == null || comment.isTranslated() || comment.isCommentTranslatable() != true)
-        return false
-    val cid = comment.getCid() ?: return false
-    return requested.add(cid)
-}
+fun shouldTranslate(comment: Comment): Boolean =
+    !comment.isTranslated &&
+        comment.isCommentTranslatable() == true &&
+        comment.cid?.let(requested::add) == true

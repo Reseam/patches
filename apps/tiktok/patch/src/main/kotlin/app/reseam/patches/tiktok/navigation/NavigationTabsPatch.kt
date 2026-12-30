@@ -1,47 +1,32 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-@file:Suppress("unused")
-
 package app.reseam.patches.tiktok.navigation
 
 import app.reseam.patch.CodeScope
+import app.reseam.patch.Type
 import app.reseam.patch.ValueRef
 import app.reseam.patch.after
+import app.reseam.patch.fieldOfType
+import app.reseam.patch.klass
+import app.reseam.patch.method
 import app.reseam.patch.patch
+import app.reseam.patch.proto
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.tiktok.TikTokPatchStrings
+import app.reseam.patches.tiktok.core.AWEME_PACKAGE
 import app.reseam.patches.tiktok.core.TIKTOK
 import app.reseam.patches.tiktok.core.TikTokSettingsPages
+import app.reseam.patches.tiktok.core.hide
 import app.reseam.patches.tiktok.core.tiktokSettings
 import app.reseam.tiktok.navigation.bindings.NavigationLabels
 import app.reseam.tiktok.navigation.bindings.NavigationSlots
-import app.reseam.tiktok.settings.InterfaceSettings
+import app.reseam.tiktok.settings.NavigationSettings
 import app.reseam.tiktok.settings.TikTokStrings
 
-private const val GONE = 8
-private const val BOTTOM_SLOTS = 5
-private const val TOP_SLOTS = 8
-
-private val SLOTS =
-    with(InterfaceSettings) {
-        listOf(
-            navigationBarSlot1,
-            navigationBarSlot2,
-            navigationBarSlot3,
-            navigationBarSlot4,
-            navigationBarSlot5,
-            topBarSlot1,
-            topBarSlot2,
-            topBarSlot3,
-            topBarSlot4,
-            topBarSlot5,
-            topBarSlot6,
-            topBarSlot7,
-            topBarSlot8,
-        )
-    }
+private const val MAIN_FRAGMENT = "com.bytedance.tiktok.homepage.mainfragment"
+private const val PAIR = "kotlin.Pair"
 
 val navigationTabs =
     patch(TikTokPatchStrings.navigationTabs) {
@@ -50,102 +35,142 @@ val navigationTabs =
         settings(
             tiktokSettings,
             section(
-                TikTokSettingsPages.SearchAndApp,
+                TikTokSettingsPages.Navigation,
                 TikTokStrings.sectionNavigation,
-                *SLOTS.toTypedArray(),
-                InterfaceSettings.hideSearchButton,
-                InterfaceSettings.hideNavigationLabels,
+                NavigationSettings.navigationBarSlot1,
+                NavigationSettings.navigationBarSlot2,
+                NavigationSettings.navigationBarSlot3,
+                NavigationSettings.navigationBarSlot4,
+                NavigationSettings.navigationBarSlot5,
+                NavigationSettings.hideNavigationLabels,
+            ),
+            section(
+                TikTokSettingsPages.Navigation,
+                TikTokStrings.sectionTopBar,
+                NavigationSettings.topBarSlot1,
+                NavigationSettings.topBarSlot2,
+                NavigationSettings.topBarSlot3,
+                NavigationSettings.topBarSlot4,
+                NavigationSettings.topBarSlot5,
+                NavigationSettings.topBarSlot6,
+                NavigationSettings.topBarSlot7,
+                NavigationSettings.topBarSlot8,
+                NavigationSettings.hideSearchButton,
             ),
         )
 
         execute {
-            // Only the tabs change: TikTok checks the keys of both bars for duplicates.
+            NavigationSlots.bottomTab.implement {
+                returnValue(param(0).cast(bottomTabByKey.owner).call(bottomTabByKey, param(1)))
+            }
+            NavigationSlots.topTab.implement {
+                returnValue(param(0).cast(topTabByKey.owner).call(topTabByKey, param(1)))
+            }
+            // TikTok looks for duplicates among the layout's keys, so only its tabs change.
             bottomTabLayout.after {
-                whenNotNull(result) {
-                    val tabs =
-                        result.callVirtual("kotlin.Pair", "getSecond", "()Ljava/lang/Object;")
-                    val original = NavigationSlots.snapshot(tabs)
-                    val registry = thisObject.call(tabManagerOfLayout).call(tabRegistryOfManager)
-
-                    repeat(BOTTOM_SLOTS) { slot ->
-                        val key = NavigationSlots.bottomTab(int(slot))
-                        whenNotNull(key) {
-                            val tab = registry.call(bottomTabByKey, key)
-                            NavigationSlots.place(tabs, int(slot), tab)
-                        }
-                    }
-
-                    NavigationSlots.settleBottomSlots(tabs, original)
-                }
+                NavigationSlots.arrangeBottomTabs(result.tabs(), tabRegistry())
             }
-            log.info(
-                "Navigation: ${bottomTabLayout.descriptor} puts the chosen tab in each navigation bar slot."
-            )
-
-            topTabLayout.after {
-                whenNotNull(result) {
-                    val tabs =
-                        result.callVirtual("kotlin.Pair", "getSecond", "()Ljava/lang/Object;")
-                    val original = NavigationSlots.snapshot(tabs)
-                    val registry = thisObject.call(tabManagerOfLayout).call(tabRegistryOfManager)
-
-                    repeat(TOP_SLOTS) { slot ->
-                        val key = NavigationSlots.topTab(int(slot))
-                        whenNotNull(key) {
-                            val tab = registry.call(topTabByKey, key)
-                            NavigationSlots.place(tabs, int(slot), tab)
-                        }
-                    }
-
-                    NavigationSlots.settleTopSlots(tabs, original)
-                }
-            }
-            log.info(
-                "Navigation: ${topTabLayout.descriptor} puts the chosen tab in each top bar slot."
-            )
-
+            topTabLayout.after { NavigationSlots.arrangeTopTabs(result.tabs(), tabRegistry()) }
             topTabNodes.after {
                 whenNotNull(result) {
-                    NavigationSlots.removeEmptiedTopTabs(
-                        result.callVirtual("kotlin.Pair", "getFirst", "()Ljava/lang/Object;"),
-                        result.callVirtual("kotlin.Pair", "getSecond", "()Ljava/lang/Object;"),
-                    )
+                    NavigationSlots.removeEmptiedTopTabs(result.nodes(), result.tabs())
                 }
             }
-            log.info("Navigation: ${topTabNodes.descriptor} leaves emptied slots out of the top bar.")
-
-            // Removing a navigation bar tab makes TikTok rebuild both bars from other layouts, so
-            // an emptied slot only loses its button.
-            bottomTabViews.forEach { bottomTabView ->
-                bottomTabView.after {
-                    val tab = thisObject.fieldOfType(BOTTOM_TAB_PROTOCOL)
-                    whenTrue(NavigationSlots.inEmptiedBottomSlot(tab)) { hide(result) }
+            // Removing a bottom tab makes TikTok rebuild both bars from other layouts, so an
+            // emptied slot only loses its button.
+            BOTTOM_TAB_NODES.forEach { node ->
+                bottomTabView(node).after {
+                    val tab = thisObject.fieldOfType("$MAIN_FRAGMENT.BottomTabProtocol")
+                    whenTrue(NavigationSlots.isBottomTabEmptied(tab)) { hide(result) }
                 }
-                log.info(
-                    "Navigation: ${bottomTabView.descriptor} hides the button of an emptied slot."
-                )
             }
-
-            gate(InterfaceSettings.hideSearchButton) {
-                searchButtonEnabled.alwaysReturn(false)
-                log.info(
-                    "Navigation: ${searchButtonEnabled.descriptor} returns false: no search button."
-                )
-            }
-
             searchButtonEnabled.after {
-                whenTrue(NavigationSlots.showsDiscover()) { returnValue(bool(false)) }
+                whenTrue(NavigationSlots.hidesSearchButton()) { returnValue(bool(false)) }
             }
-            log.info(
-                "Navigation: ${searchButtonEnabled.descriptor} drops the search button while Discover is in the navigation bar."
-            )
-
-            gate(InterfaceSettings.hideNavigationLabels) {
+            gate(NavigationSettings.hideNavigationLabels) {
                 navigationLabel.after { NavigationLabels.hide(result) }
-                log.info("Navigation: ${navigationLabel.descriptor} hides its label and centers the icons.")
             }
         }
     }
 
-private fun CodeScope.hide(view: ValueRef) =
-    view.callVirtual("android.view.View", "setVisibility", "(I)V", int(GONE))
+private fun ValueRef.nodes() = callVirtual(PAIR, "getFirst", proto(Type.Object)).cast(Type.List)
+
+private fun ValueRef.tabs() = callVirtual(PAIR, "getSecond", proto(Type.Object)).cast(Type.List)
+
+private fun CodeScope.tabRegistry() = thisObject.call(tabManager).call(tabRegistry)
+
+private val bottomTabsBuilder = method("bottomTabsBuilder") { strings("collectBottomTabsV2: ") }
+
+private val bottomTabLayout =
+    method("bottomTabLayout") {
+        returns(PAIR)
+        calledBy(bottomTabsBuilder)
+    }
+
+private val bottomTabByKey =
+    method("bottomTabByKey") {
+        returns("$MAIN_FRAGMENT.BottomTabProtocol")
+        params(Type.String)
+        calledBy(bottomTabsBuilder)
+    }
+
+private val topTabNodes =
+    method("topTabNodes") {
+        returns(PAIR)
+        calls(klass("$AWEME_PACKAGE.hometab.base.TopTabNode").method("<init>"))
+    }
+
+private val topTabLayout =
+    method("topTabLayout") {
+        returns(PAIR)
+        strings("TopTabOperator")
+        calledBy(topTabNodes)
+    }
+
+private val topTabByKey =
+    method("topTabByKey") {
+        returns("$MAIN_FRAGMENT.TopTabProtocol")
+        params(Type.String)
+        calledBy(topTabLayout)
+    }
+
+private val tabRegistry =
+    method("tabRegistry") {
+        returns(bottomTabByKey.owner)
+        calledBy(bottomTabLayout)
+    }
+
+private val tabManager =
+    method("tabManager") {
+        returns(tabRegistry.owner)
+        calledBy(bottomTabLayout)
+    }
+
+// A tab with top tabs of its own, such as Home, is a group.
+private val BOTTOM_TAB_NODES = listOf("BottomTabNode", "BottomTabNodeGroup")
+
+private fun bottomTabView(node: String) =
+    method("bottomTabView$node") {
+        inClass(klass("$AWEME_PACKAGE.hometab.base.$node"))
+        paramCount(1)
+        returns("android.view.View")
+    }
+
+private val searchButtonEnabled =
+    method("searchButtonEnabled") {
+        name("enabled")
+        strings("homepage_hot", "homepage_follow")
+    }
+
+private val navigationLabel =
+    method("navigationLabel") {
+        returns("com.bytedance.tux.input.TuxTextView")
+        calls {
+            owner("android.widget.TextView")
+            name("setLetterSpacing")
+        }
+        calls {
+            owner("android.widget.TextView")
+            name("setEllipsize")
+        }
+    }

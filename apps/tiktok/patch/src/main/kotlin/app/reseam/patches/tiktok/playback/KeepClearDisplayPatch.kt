@@ -1,15 +1,16 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-@file:Suppress("unused")
-
 package app.reseam.patches.tiktok.playback
 
-import app.reseam.patch.after
+import app.reseam.patch.Type
+import app.reseam.patch.klass
+import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.tiktok.TikTokPatchStrings
+import app.reseam.patches.tiktok.core.AWEME
 import app.reseam.patches.tiktok.core.TIKTOK
 import app.reseam.patches.tiktok.core.TikTokSettingsPages
 import app.reseam.patches.tiktok.core.tiktokSettings
@@ -32,23 +33,53 @@ val keepClearDisplay =
         execute {
             gate(PlaybackSettings.keepClearDisplay) {
                 swipeResetsClearDisplay.alwaysReturn()
-                log.info(
-                    "Clear display: ${swipeResetsClearDisplay.descriptor} no longer turns it off when you swipe."
-                )
-
-                // TikTok only carries Clear display to the videos next to the one it was turned on
-                // in, so each video that comes on screen, ads aside, takes its feed's state.
+                // TikTok carries Clear display only to the videos next to the one it was turned on
+                // in.
                 videoSelected.after {
                     val video = thisObject.call(videoOfCell)
                     whenNotNull(video) { whenTrue(video.call(videoIsAd)) { returnVoid() } }
-                    val feed =
-                        thisObject.callVirtual(VIDEO_CELL, "getEventType", "()Ljava/lang/String;")
+                    val feed = thisObject.call(feedOfCell)
                     val clear = call(clearDisplayStates).call(feedInClearDisplay, feed)
                     thisObject.call(setVideoClearDisplay, clear, bool(false))
                 }
-                log.info(
-                    "Clear display: ${videoSelected.descriptor} applies its feed's state through ${setVideoClearDisplay.descriptor}."
-                )
             }
         }
     }
+
+private val resetClearDisplay =
+    method("resetClearDisplay") {
+        inClass(klass("com.ss.android.ugc.feed.platform.panel.clearmode.ClearModePanelComponent"))
+        strings("resetClearMode")
+    }
+
+private val swipeResetsClearDisplay =
+    method("swipeResetsClearDisplay") {
+        name("onPageUnSelected")
+        calls(resetClearDisplay)
+    }
+
+private val setVideoClearDisplay =
+    method("setVideoClearDisplay") {
+        inClass(videoCell)
+        strings("exit_clearmode")
+    }
+
+private val clearDisplayRequest =
+    method("clearDisplayRequest") { strings("request clear display from ") }
+
+private val feedInClearDisplay =
+    method("feedInClearDisplay") {
+        strings("scene_key_")
+        returns(Type.Boolean)
+        calledBy(clearDisplayRequest)
+    }
+
+private val clearDisplayStates =
+    method("clearDisplayStates") {
+        calledBy(clearDisplayRequest)
+        returns(feedInClearDisplay.owner)
+    }
+
+private val feedOfCell = videoCell.method("getEventType")
+
+private val videoIsAd = klass(AWEME).method("isAd")

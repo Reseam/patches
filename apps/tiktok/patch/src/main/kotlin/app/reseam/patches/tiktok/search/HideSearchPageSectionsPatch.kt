@@ -1,17 +1,19 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-@file:Suppress("unused")
-
 package app.reseam.patches.tiktok.search
 
+import app.reseam.patch.Type
 import app.reseam.patch.after
+import app.reseam.patch.klass
+import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
 import app.reseam.patches.tiktok.TikTokPatchStrings
 import app.reseam.patches.tiktok.core.TIKTOK
 import app.reseam.patches.tiktok.core.TikTokSettingsPages
+import app.reseam.patches.tiktok.core.lazyFlag
 import app.reseam.patches.tiktok.core.tiktokSettings
 import app.reseam.tiktok.search.bindings.SearchPage
 import app.reseam.tiktok.settings.InterfaceSettings
@@ -26,7 +28,6 @@ val hideSearchPageSections =
             section(
                 TikTokSettingsPages.SearchAndApp,
                 TikTokStrings.sectionSearch,
-                InterfaceSettings.hideSearchSuggestions,
                 InterfaceSettings.hideTrendingSearches,
                 InterfaceSettings.hidePopularLive,
                 InterfaceSettings.hideViralSongs,
@@ -39,29 +40,20 @@ val hideSearchPageSections =
         )
 
         execute {
-            gate(InterfaceSettings.hideSearchSuggestions) {
-                suggestionsLoad.alwaysReturn()
-                log.info(
-                    "Search page sections: ${suggestionsLoad.descriptor} loads no suggestions, cached or new."
-                )
-
-                searchPagePreload.alwaysReturn(false)
-                log.info(
-                    "Search page sections: ${searchPagePreload.descriptor} disables the search page preload."
-                )
-            }
-
-            lynxExperimentFlags.after {
-                returnValue(call(SearchPage.withoutHiddenSections, result))
-            }
-            log.info(
-                "Search page sections: ${lynxExperimentFlags.descriptor} turns off the flags of hidden sections."
-            )
-
+            lynxExperimentFlags.after { returnValue(SearchPage.withoutHiddenSections(result)) }
             gate(InterfaceSettings.hideVoiceSearch) { voiceSearchEnabled.alwaysReturn(false) }
-            log.info("Search page sections: ${voiceSearchEnabled.descriptor} turns off voice search.")
-
-            gate(InterfaceSettings.hideVisualSearch) { visionSearchEnabled.alwaysReturn(false) }
-            log.info("Search page sections: ${visionSearchEnabled.descriptor} turns off visual search.")
+            gate(InterfaceSettings.hideVisualSearch) { visualSearchEnabled.alwaysReturn(false) }
         }
     }
+
+private val lynxExperimentFlags =
+    method("lynxExperimentFlags") {
+        inClass(klass("com.ss.android.ugc.aweme.spark.SparkHostApiImpl"))
+        calls { owner("com.ss.android.ugc.aweme.settingsrequest.api.ISettingsRequestService") }
+    }
+
+private val voiceSearchEnabled =
+    lazyFlag("voiceSearchEnabled", "voice_search_entrance_style", Type.Boolean)
+
+private val visualSearchEnabled =
+    lazyFlag("visualSearchEnabled", "enable_vision_search", Type.Boolean)

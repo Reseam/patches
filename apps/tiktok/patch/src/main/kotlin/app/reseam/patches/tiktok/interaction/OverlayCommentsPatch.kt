@@ -1,10 +1,11 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-@file:Suppress("unused")
-
 package app.reseam.patches.tiktok.interaction
 
+import app.reseam.patch.Type
+import app.reseam.patch.klass
+import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
@@ -23,17 +24,19 @@ val overlayComments =
             tiktokSettings,
             section(
                 TikTokSettingsPages.Video,
-                TikTokStrings.sectionOverlay,
+                TikTokStrings.sectionComments,
                 InterfaceSettings.overlayComments,
             ),
         )
 
         execute {
-            gate(InterfaceSettings.overlayComments) {
-                videoShrinksForComments.alwaysReturn(false)
-                log.info(
-                    "Overlay comments: ${videoShrinksForComments.descriptor} no longer shrinks the video for the comments."
-                )
-            }
+            gate(InterfaceSettings.overlayComments) { videoShrinksForComments.alwaysReturn(false) }
         }
+    }
+
+private val videoShrinksForComments =
+    method("videoShrinksForComments") {
+        inClass(klass("com.ss.android.ugc.aweme.comment.service.CommentServiceImpl"))
+        params(Type.Int, Type.Int)
+        returns(Type.Boolean)
     }

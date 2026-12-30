@@ -4,12 +4,12 @@
     <string name="fix_login_description">Makes signing in with Google and Facebook work.</string>
     <string name="disable_forced_login">Disable forced login</string>
     <string name="disable_forced_login_description">Lets you watch without an account where TikTok requires signing in.</string>
-    <string name="disable_permission_nags">Disable permission nags</string>
+    <string name="disable_permission_nags">Block permission requests</string>
     <string name="disable_permission_nags_description">Stops TikTok from asking for the permissions you choose, such as contacts, location or notifications.</string>
     <string name="always_translate_comments">Always translate comments</string>
     <string name="always_translate_comments_description">Translates comments and replies in other languages automatically.</string>
     <string name="keep_video_paused">Keep videos paused</string>
-    <string name="keep_video_paused_description">Keeps a video you paused paused when you come back to it from another screen.</string>
+    <string name="keep_video_paused_description">Keeps a video you paused from playing again when you come back from another screen or app.</string>
     <string name="keep_clear_display">Keep Clear display</string>
     <string name="keep_clear_display_description">Keeps Clear display on as you swipe through videos, until you exit it.</string>
     <string name="hide_ads">Hide ads</string>
@@ -94,8 +94,10 @@
     <string name="hide_surveys_description">Hides the surveys that replace a post in the feed and the ones asking how you feel about the comments.</string>
     <string name="disable_search_autoplay">Disable search autoplay</string>
     <string name="disable_search_autoplay_description">Plays videos in search results only when you open them.</string>
+    <string name="hide_search_suggestions">Hide search suggestions</string>
+    <string name="hide_search_suggestions_description">Hides You may like on the search page.</string>
     <string name="hide_search_page_sections">Hide search page sections</string>
-    <string name="hide_search_page_sections_description">Adds settings to hide each section of the search page, such as Popular LIVE, and its voice and visual search buttons.</string>
+    <string name="hide_search_page_sections_description">Hides chosen parts of the search page, such as Popular LIVE and the voice search button.</string>
     <string name="sort_profiles_by_oldest">Sort profiles by oldest</string>
     <string name="sort_profiles_by_oldest_description">Adds Oldest to the sort menu on profiles, which shows a creator\'s first posts.</string>
 </resources>

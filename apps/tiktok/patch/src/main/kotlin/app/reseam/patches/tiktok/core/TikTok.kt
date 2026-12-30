@@ -12,7 +12,9 @@ const val TIKTOK_PACKAGE = "com.zhiliaoapp.musically"
 // read are listed.
 val TIKTOK: CompatiblePackage = TIKTOK_PACKAGE("48.3.3")
 
+const val AWEME_PACKAGE = "com.ss.android.ugc.aweme"
 const val AWEME = "com.ss.android.ugc.aweme.feed.model.Aweme"
 const val FEED_ITEM_LIST = "com.ss.android.ugc.aweme.feed.model.FeedItemList"
 const val VIDEO_ITEM_PARAMS = "com.ss.android.ugc.aweme.feed.model.VideoItemParams"
 const val FEED_AVATAR = "com.ss.android.ugc.aweme.feed.assem.avatar"
+const val INBOX_ROWS = "$AWEME_PACKAGE.inbox.widget.multi.MultiViewModel"

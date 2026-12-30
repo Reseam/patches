@@ -1,7 +1,6 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-@file:Suppress("unused")
 @file:JvmName("NavigationLabels")
 
 package app.reseam.tiktok.navigation
@@ -12,10 +11,7 @@ import android.widget.ImageView
 import android.widget.TextView
 import app.reseam.runtime.Export
 
-/**
- * Hides a navigation bar [label]. The icons stay pinned to the top of the tab, above where the
- * label was, so once the tab is shown its content moves down to the middle.
- */
+/** Hides a tab's [label] and centers its icons, which TikTok pins above the label. */
 @Export
 fun hide(label: TextView) {
     label.visibility = View.GONE
@@ -23,9 +19,8 @@ fun hide(label: TextView) {
         object : View.OnAttachStateChangeListener {
             override fun onViewAttachedToWindow(view: View) {
                 view.removeOnAttachStateChangeListener(this)
-                val tab = view.parent as? ViewGroup ?: return
+                val tab = view.parent as ViewGroup
                 tab.addOnLayoutChangeListener { _, _, _, _, _, _, _, _, _ -> center(tab) }
-                center(tab)
             }
 
             override fun onViewDetachedFromWindow(view: View) {}
@@ -33,18 +28,14 @@ fun hide(label: TextView) {
     )
 }
 
-// Pads the top of the tab so its visible icons sit in the middle. Badges keep their place on the
-// icons because the whole content moves.
 private fun center(tab: ViewGroup) {
-    val icons = (0 until tab.childCount).map(tab::getChildAt).filter {
-        it is ImageView && it.visibility == View.VISIBLE
-    }
-    if (icons.isEmpty() || tab.height == 0) return
-
-    val iconsMiddle = (icons.minOf { it.top } + icons.maxOf { it.bottom }) / 2
-
-    val paddingTop = (tab.paddingTop + tab.height / 2 - iconsMiddle).coerceAtLeast(0)
-    if (paddingTop == tab.paddingTop) return
-
-    tab.post { tab.setPadding(tab.paddingLeft, paddingTop, tab.paddingRight, tab.paddingBottom) }
+    val icons =
+        (0 until tab.childCount).map(tab::getChildAt).filter {
+            it is ImageView && it.visibility == View.VISIBLE
+        }
+    if (icons.isEmpty()) return
+    val middle = (icons.minOf { it.top } + icons.maxOf { it.bottom }) / 2
+    val top = (tab.paddingTop + tab.height / 2 - middle).coerceAtLeast(0)
+    if (top == tab.paddingTop) return
+    tab.post { tab.setPadding(tab.paddingLeft, top, tab.paddingRight, tab.paddingBottom) }
 }

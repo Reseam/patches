@@ -1,12 +1,17 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-@file:Suppress("unused")
-
 package app.reseam.patches.tiktok.playback
 
+import app.reseam.patch.Type
 import app.reseam.patch.before
+import app.reseam.patch.dex.AccessFlags
+import app.reseam.patch.dex.fieldRef
+import app.reseam.patch.field
+import app.reseam.patch.klass
+import app.reseam.patch.method
 import app.reseam.patch.patch
+import app.reseam.patch.point
 import app.reseam.patch.settings.section
 import app.reseam.patches.tiktok.TikTokPatchStrings
 import app.reseam.patches.tiktok.core.TIKTOK
@@ -15,6 +20,8 @@ import app.reseam.patches.tiktok.core.tiktokSettings
 import app.reseam.tiktok.playback.bindings.RefreshRate
 import app.reseam.tiktok.settings.PlaybackSettings
 import app.reseam.tiktok.settings.TikTokStrings
+
+private const val PREFERRED_REFRESH_RATE = "preferredRefreshRate"
 
 val keepRefreshRate =
     patch(TikTokPatchStrings.keepRefreshRate) {
@@ -30,11 +37,22 @@ val keepRefreshRate =
         )
 
         execute {
-            listOf(playerRateWrite, startupRateWrite).forEach {
-                it.before { capture("rate").assign(call(RefreshRate.preferredRate, capture("rate"))) }
-                log.info(
-                    "Keep refresh rate: ${it.method.descriptor} asks for the rate RefreshRate.preferredRate allows."
-                )
+            // Allow screenshots replaces the setAttributes calls, so the rate changes where it is
+            // set.
+            listOf(playerRefreshRate, startupRefreshRate).forEach {
+                it.point { field { name(PREFERRED_REFRESH_RATE) } }
+                    .captureArgumentAs("rate", 1, Type.Float)
+                    .before { capture("rate").assign(RefreshRate.preferredRate(capture("rate"))) }
             }
         }
     }
+
+private val playerRefreshRate =
+    method("playerRefreshRate") {
+        inClass(klass("com.ss.android.ugc.aweme.feed.controller.PlayerController"))
+        flags(AccessFlags.STATIC)
+        custom { instructions.any { it.fieldRef?.name == PREFERRED_REFRESH_RATE } }
+    }
+
+private val startupRefreshRate =
+    method("startupRefreshRate") { strings("setRefreshRateIfNeeded preferredRefreshRate:") }

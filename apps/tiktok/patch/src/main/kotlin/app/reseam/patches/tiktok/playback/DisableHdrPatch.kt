@@ -1,10 +1,12 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-@file:Suppress("unused")
-
 package app.reseam.patches.tiktok.playback
 
+import app.reseam.patch.Type
+import app.reseam.patch.klass
+import app.reseam.patch.method
+import app.reseam.patch.methods
 import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
@@ -32,14 +34,29 @@ val disableHdr =
         execute {
             gate(PlaybackSettings.disableHdr) {
                 forceHdrOff.alwaysReturn(true)
-                log.info("Disable HDR: ${forceHdrOff.descriptor} forces HDR off while enabled.")
-
-                // TikTok labels some HDR videos as SDR, so the switch above keeps them; the decoder
-                // tone-maps those to SDR instead.
-                decoderSetups.forEach {
-                    before { call(Hdr.requestSdr, paramOfType("android.media.MediaFormat")) }
-                    log.info("Disable HDR: $descriptor asks the video decoder for SDR output.")
-                }
+                // TikTok labels some HDR videos as SDR, which its own switch leaves alone.
+                decoderSetups.all
+                    .also { check(it.isNotEmpty()) { "No video decoder setups" } }
+                    .forEach { it.before { Hdr.requestSdr(param(0)) } }
             }
         }
+    }
+
+private val forceHdrOff =
+    klass("com.ss.android.ugc.aweme.video.simplayer.PlayerConfigImpl").method("isForceHdrOff") {
+        returns(Type.Boolean)
+    }
+
+private val playerCodec = klass("com.ss.ttm.player.UnifiedCodec.IMediaCodec")
+
+private val decoderSetup =
+    method("decoderSetup") {
+        inClass(playerCodec)
+        params("android.media.MediaFormat", "android.view.Surface", "android.media.MediaCrypto")
+    }
+
+private val decoderSetups =
+    methods("decoderSetups") {
+        name(decoderSetup.name)
+        custom { proto == decoderSetup.proto && playerCodec.descriptor in classDef.interfaces }
     }

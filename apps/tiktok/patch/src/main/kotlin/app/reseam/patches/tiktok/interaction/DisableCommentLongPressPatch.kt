@@ -1,10 +1,11 @@
 // SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app>
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-@file:Suppress("unused")
-
 package app.reseam.patches.tiktok.interaction
 
+import app.reseam.patch.Type
+import app.reseam.patch.klass
+import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
@@ -23,7 +24,7 @@ val disableCommentLongPress =
             tiktokSettings,
             section(
                 TikTokSettingsPages.Video,
-                TikTokStrings.sectionOverlay,
+                TikTokStrings.sectionVideoButtons,
                 InterfaceSettings.disableCommentLongPress,
             ),
         )
@@ -32,11 +33,33 @@ val disableCommentLongPress =
             gate(InterfaceSettings.disableCommentLongPress) {
                 commentLongPress.alwaysReturn()
                 commentLongClick.alwaysReturn(false)
-                // Like the Like button's, so holding Comments reaches the video's 2x speed.
                 commentLongPressArea.alwaysReturn(false)
-                log.info(
-                    "Comment long press: ${commentLongPressArea.descriptor} returns false: holding Comments passes to the video."
-                )
             }
         }
+    }
+
+private val videoCommentAssem = klass(COMMENT_BUTTON)
+
+// Both the long-click listener and the timed touch listener TikTok uses instead call this to open
+// the emoji options.
+private val commentLongPress =
+    method("commentLongPress") {
+        inClass(videoCommentAssem)
+        strings("video_comment_button_long_click")
+        params()
+        returns(Type.Void)
+    }
+
+private val commentLongClick =
+    method("commentLongClick") {
+        name("onLongClick")
+        calls(commentLongPress)
+    }
+
+// The feed ignores its hold for 2x speed while the touch is inside this area.
+private val commentLongPressArea =
+    method("commentLongPressArea") {
+        inClass(videoCommentAssem)
+        params(Type.Float, Type.Float)
+        returns(Type.Boolean)
     }
