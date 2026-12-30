@@ -209,7 +209,8 @@
     <string name="top_bar_slot6">Slot bilah atas 6</string>
     <string name="top_bar_slot7">Slot bilah atas 7</string>
     <string name="top_bar_slot8">Slot bilah atas 8</string>
-    <string name="slot_default">Tidak diubah</string>
+    <string name="slot_default">Default</string>
+    <string name="slot_default_tab"><xliff:g id="tab">%1$s</xliff:g> (Default)</string>
     <string name="slot_empty">Kosong</string>
     <string name="tab_home">Beranda</string>
     <string name="tab_friends">Teman</string>

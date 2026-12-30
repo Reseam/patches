@@ -209,7 +209,8 @@
     <string name="top_bar_slot6">Üst çubuk yuvası 6</string>
     <string name="top_bar_slot7">Üst çubuk yuvası 7</string>
     <string name="top_bar_slot8">Üst çubuk yuvası 8</string>
-    <string name="slot_default">Değişmedi</string>
+    <string name="slot_default">Varsayılan</string>
+    <string name="slot_default_tab"><xliff:g id="tab">%1$s</xliff:g> (Varsayılan)</string>
     <string name="slot_empty">Boş</string>
     <string name="tab_home">Ana Sayfa</string>
     <string name="tab_friends">Arkadaşlar</string>

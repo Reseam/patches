@@ -209,7 +209,8 @@
     <string name="top_bar_slot6">頂部列位置 6</string>
     <string name="top_bar_slot7">頂部列位置 7</string>
     <string name="top_bar_slot8">頂部列位置 8</string>
-    <string name="slot_default">不變</string>
+    <string name="slot_default">預設</string>
+    <string name="slot_default_tab"><xliff:g id="tab">%1$s</xliff:g>（預設）</string>
     <string name="slot_empty">空白</string>
     <string name="tab_home">首頁</string>
     <string name="tab_friends">朋友</string>

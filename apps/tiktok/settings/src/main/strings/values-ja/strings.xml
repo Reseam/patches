@@ -209,7 +209,8 @@
     <string name="top_bar_slot6">上部バーの枠 6</string>
     <string name="top_bar_slot7">上部バーの枠 7</string>
     <string name="top_bar_slot8">上部バーの枠 8</string>
-    <string name="slot_default">変更なし</string>
+    <string name="slot_default">デフォルト</string>
+    <string name="slot_default_tab"><xliff:g id="tab">%1$s</xliff:g>（デフォルト）</string>
     <string name="slot_empty">空</string>
     <string name="tab_home">ホーム</string>
     <string name="tab_friends">友達</string>

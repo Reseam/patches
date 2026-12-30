@@ -209,7 +209,8 @@
     <string name="top_bar_slot6">اوپری بار سلاٹ 6</string>
     <string name="top_bar_slot7">اوپری بار سلاٹ 7</string>
     <string name="top_bar_slot8">اوپری بار سلاٹ 8</string>
-    <string name="slot_default">بغیر تبدیلی</string>
+    <string name="slot_default">ڈیفالٹ</string>
+    <string name="slot_default_tab"><xliff:g id="tab">%1$s</xliff:g> (ڈیفالٹ)</string>
     <string name="slot_empty">خالی</string>
     <string name="tab_home">ہوم</string>
     <string name="tab_friends">Friends</string>

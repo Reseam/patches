@@ -209,7 +209,8 @@
     <string name="top_bar_slot6">ช่องแถบด้านบน 6</string>
     <string name="top_bar_slot7">ช่องแถบด้านบน 7</string>
     <string name="top_bar_slot8">ช่องแถบด้านบน 8</string>
-    <string name="slot_default">ไม่เปลี่ยน</string>
+    <string name="slot_default">ค่าเริ่มต้น</string>
+    <string name="slot_default_tab"><xliff:g id="tab">%1$s</xliff:g> (ค่าเริ่มต้น)</string>
     <string name="slot_empty">ว่าง</string>
     <string name="tab_home">หน้าแรก</string>
     <string name="tab_friends">เพื่อน</string>

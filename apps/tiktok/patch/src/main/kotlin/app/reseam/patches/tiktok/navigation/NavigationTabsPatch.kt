@@ -8,6 +8,8 @@ import app.reseam.patch.fieldOfType
 import app.reseam.patch.method
 import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
+import app.reseam.patch.settings.onShown
+import app.reseam.patch.settings.onSummary
 import app.reseam.patch.settings.section
 import app.reseam.patches.tiktok.TikTokPatchStrings
 import app.reseam.patches.tiktok.core.TIKTOK
@@ -19,6 +21,31 @@ import app.reseam.tiktok.navigation.bindings.NavigationSlots
 import app.reseam.tiktok.settings.NavigationSettings
 import app.reseam.tiktok.settings.TikTokStrings
 
+private val BOTTOM_SLOTS =
+    with(NavigationSettings) {
+        listOf(
+            navigationBarSlot1,
+            navigationBarSlot2,
+            navigationBarSlot3,
+            navigationBarSlot4,
+            navigationBarSlot5,
+        )
+    }
+
+private val TOP_SLOTS =
+    with(NavigationSettings) {
+        listOf(
+            topBarSlot1,
+            topBarSlot2,
+            topBarSlot3,
+            topBarSlot4,
+            topBarSlot5,
+            topBarSlot6,
+            topBarSlot7,
+            topBarSlot8,
+        )
+    }
+
 val navigationTabs =
     patch(TikTokPatchStrings.navigationTabs) {
         description(TikTokPatchStrings.navigationTabsDescription)
@@ -28,24 +55,13 @@ val navigationTabs =
             section(
                 TikTokSettingsPages.Navigation,
                 TikTokStrings.sectionNavigation,
-                NavigationSettings.navigationBarSlot1,
-                NavigationSettings.navigationBarSlot2,
-                NavigationSettings.navigationBarSlot3,
-                NavigationSettings.navigationBarSlot4,
-                NavigationSettings.navigationBarSlot5,
+                *BOTTOM_SLOTS.toTypedArray(),
                 NavigationSettings.hideNavigationLabels,
             ),
             section(
                 TikTokSettingsPages.Navigation,
                 TikTokStrings.sectionTopBar,
-                NavigationSettings.topBarSlot1,
-                NavigationSettings.topBarSlot2,
-                NavigationSettings.topBarSlot3,
-                NavigationSettings.topBarSlot4,
-                NavigationSettings.topBarSlot5,
-                NavigationSettings.topBarSlot6,
-                NavigationSettings.topBarSlot7,
-                NavigationSettings.topBarSlot8,
+                *TOP_SLOTS.toTypedArray(),
                 NavigationSettings.hideSearchButton,
             ),
         )
@@ -56,6 +72,14 @@ val navigationTabs =
             }
             NavigationSlots.topTab.implement {
                 returnValue(param(0).cast(topTabByKey.owner).call(topTabByKey, param(1)))
+            }
+            BOTTOM_SLOTS.forEachIndexed { slot, setting ->
+                onShown(setting) { returnValue(NavigationSlots.hasBottomSlot(int(slot))) }
+                onSummary(setting) { returnValue(NavigationSlots.describeBottomSlot(int(slot))) }
+            }
+            TOP_SLOTS.forEachIndexed { slot, setting ->
+                onShown(setting) { returnValue(NavigationSlots.hasTopSlot(int(slot))) }
+                onSummary(setting) { returnValue(NavigationSlots.describeTopSlot(int(slot))) }
             }
             // TikTok looks for duplicates among the layout's keys, so only its tabs change.
             bottomTabLayout.after {

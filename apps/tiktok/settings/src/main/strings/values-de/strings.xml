@@ -209,7 +209,8 @@
     <string name="top_bar_slot6">Obere Leiste: Platz 6</string>
     <string name="top_bar_slot7">Obere Leiste: Platz 7</string>
     <string name="top_bar_slot8">Obere Leiste: Platz 8</string>
-    <string name="slot_default">Unverändert</string>
+    <string name="slot_default">Standard</string>
+    <string name="slot_default_tab"><xliff:g id="tab">%1$s</xliff:g> (Standard)</string>
     <string name="slot_empty">Leer</string>
     <string name="tab_home">Startseite</string>
     <string name="tab_friends">Freunde</string>

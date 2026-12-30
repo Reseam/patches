@@ -209,7 +209,8 @@
     <string name="top_bar_slot6">상단 바 슬롯 6</string>
     <string name="top_bar_slot7">상단 바 슬롯 7</string>
     <string name="top_bar_slot8">상단 바 슬롯 8</string>
-    <string name="slot_default">변경 안 함</string>
+    <string name="slot_default">기본값</string>
+    <string name="slot_default_tab"><xliff:g id="tab">%1$s</xliff:g> (기본값)</string>
     <string name="slot_empty">비어 있음</string>
     <string name="tab_home">홈</string>
     <string name="tab_friends">친구</string>

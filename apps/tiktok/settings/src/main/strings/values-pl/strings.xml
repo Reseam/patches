@@ -209,7 +209,8 @@
     <string name="top_bar_slot6">Górny pasek: miejsce 6</string>
     <string name="top_bar_slot7">Górny pasek: miejsce 7</string>
     <string name="top_bar_slot8">Górny pasek: miejsce 8</string>
-    <string name="slot_default">Bez zmian</string>
+    <string name="slot_default">Domyślne</string>
+    <string name="slot_default_tab"><xliff:g id="tab">%1$s</xliff:g> (Domyślne)</string>
     <string name="slot_empty">Puste</string>
     <string name="tab_home">Strona główna</string>
     <string name="tab_friends">Znajomi</string>

@@ -209,7 +209,8 @@
     <string name="top_bar_slot6">Vị trí 6 trên thanh trên cùng</string>
     <string name="top_bar_slot7">Vị trí 7 trên thanh trên cùng</string>
     <string name="top_bar_slot8">Vị trí 8 trên thanh trên cùng</string>
-    <string name="slot_default">Không đổi</string>
+    <string name="slot_default">Mặc định</string>
+    <string name="slot_default_tab"><xliff:g id="tab">%1$s</xliff:g> (Mặc định)</string>
     <string name="slot_empty">Trống</string>
     <string name="tab_home">Trang chủ</string>
     <string name="tab_friends">Bạn bè</string>

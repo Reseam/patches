@@ -209,7 +209,8 @@
     <string name="top_bar_slot6">Верхня панель: місце 6</string>
     <string name="top_bar_slot7">Верхня панель: місце 7</string>
     <string name="top_bar_slot8">Верхня панель: місце 8</string>
-    <string name="slot_default">Без змін</string>
+    <string name="slot_default">За замовчуванням</string>
+    <string name="slot_default_tab"><xliff:g id="tab">%1$s</xliff:g> (За замовчуванням)</string>
     <string name="slot_empty">Порожньо</string>
     <string name="tab_home">Головна</string>
     <string name="tab_friends">Друзі</string>

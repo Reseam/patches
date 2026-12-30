@@ -209,7 +209,8 @@
     <string name="top_bar_slot6">Верхняя панель: место 6</string>
     <string name="top_bar_slot7">Верхняя панель: место 7</string>
     <string name="top_bar_slot8">Верхняя панель: место 8</string>
-    <string name="slot_default">Без изменений</string>
+    <string name="slot_default">По умолчанию</string>
+    <string name="slot_default_tab"><xliff:g id="tab">%1$s</xliff:g> (По умолчанию)</string>
     <string name="slot_empty">Пусто</string>
     <string name="tab_home">Главная</string>
     <string name="tab_friends">Друзья</string>

@@ -209,7 +209,8 @@
     <string name="top_bar_slot6">Barre du haut : emplacement 6</string>
     <string name="top_bar_slot7">Barre du haut : emplacement 7</string>
     <string name="top_bar_slot8">Barre du haut : emplacement 8</string>
-    <string name="slot_default">Inchangé</string>
+    <string name="slot_default">Par défaut</string>
+    <string name="slot_default_tab"><xliff:g id="tab">%1$s</xliff:g> (Par défaut)</string>
     <string name="slot_empty">Vide</string>
     <string name="tab_home">Accueil</string>
     <string name="tab_friends">Amis</string>

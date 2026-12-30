@@ -209,7 +209,8 @@
     <string name="top_bar_slot6">جایگاه 6 نوار بالا</string>
     <string name="top_bar_slot7">جایگاه 7 نوار بالا</string>
     <string name="top_bar_slot8">جایگاه 8 نوار بالا</string>
-    <string name="slot_default">بدون تغییر</string>
+    <string name="slot_default">پیش‌فرض</string>
+    <string name="slot_default_tab"><xliff:g id="tab">%1$s</xliff:g> (پیش‌فرض)</string>
     <string name="slot_empty">خالی</string>
     <string name="tab_home">خانه</string>
     <string name="tab_friends">دوستان</string>

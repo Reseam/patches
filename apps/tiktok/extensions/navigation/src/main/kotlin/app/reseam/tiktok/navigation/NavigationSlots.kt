@@ -51,6 +51,14 @@ fun arrangeBottomTabs(tabs: MutableList<Any>, registry: Any) = bottomBar.arrange
 
 @Export external fun topTab(registry: Any, key: String): Any?
 
+@Export fun describeBottomSlot(slot: Int): String? = bottomBar.describe(slot)
+
+@Export fun describeTopSlot(slot: Int): String? = topBar.describe(slot)
+
+@Export fun hasBottomSlot(slot: Int): Boolean = bottomBar.hasSlot(slot)
+
+@Export fun hasTopSlot(slot: Int): Boolean = topBar.hasSlot(slot)
+
 @Export fun isBottomTabEmptied(tab: Any?): Boolean = bottomBar.isEmptied(tab)
 
 /** Takes emptied tabs out of the top bar, except its last one: TikTok cannot show an empty bar. */

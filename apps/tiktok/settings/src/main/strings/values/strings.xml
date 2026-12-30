@@ -215,7 +215,8 @@
     <string name="top_bar_slot6">Top bar slot 6</string>
     <string name="top_bar_slot7">Top bar slot 7</string>
     <string name="top_bar_slot8">Top bar slot 8</string>
-    <string name="slot_default">Unchanged</string>
+    <string name="slot_default">Default</string>
+    <string name="slot_default_tab"><xliff:g id="tab">%1$s</xliff:g> (Default)</string>
     <string name="slot_empty">Empty</string>
     <string name="tab_home">Home</string>
     <string name="tab_friends">Friends</string>

@@ -209,7 +209,8 @@
     <string name="top_bar_slot6">ऊपरी बार स्लॉट 6</string>
     <string name="top_bar_slot7">ऊपरी बार स्लॉट 7</string>
     <string name="top_bar_slot8">ऊपरी बार स्लॉट 8</string>
-    <string name="slot_default">बिना बदलाव</string>
+    <string name="slot_default">डिफ़ॉल्ट</string>
+    <string name="slot_default_tab"><xliff:g id="tab">%1$s</xliff:g> (डिफ़ॉल्ट)</string>
     <string name="slot_empty">खाली</string>
     <string name="tab_home">होम</string>
     <string name="tab_friends">Friends</string>

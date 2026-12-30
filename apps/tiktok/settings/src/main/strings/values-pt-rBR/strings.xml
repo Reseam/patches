@@ -216,7 +216,8 @@
     <string name="top_bar_slot6">Posição 6 da barra superior</string>
     <string name="top_bar_slot7">Posição 7 da barra superior</string>
     <string name="top_bar_slot8">Posição 8 da barra superior</string>
-    <string name="slot_default">Sem alteração</string>
+    <string name="slot_default">Padrão</string>
+    <string name="slot_default_tab"><xliff:g id="tab">%1$s</xliff:g> (Padrão)</string>
     <string name="slot_empty">Vazia</string>
     <string name="tab_home">Início</string>
     <string name="tab_friends">Amigos</string>

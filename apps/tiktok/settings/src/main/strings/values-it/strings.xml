@@ -209,7 +209,8 @@
     <string name="top_bar_slot6">Barra superiore: posizione 6</string>
     <string name="top_bar_slot7">Barra superiore: posizione 7</string>
     <string name="top_bar_slot8">Barra superiore: posizione 8</string>
-    <string name="slot_default">Invariata</string>
+    <string name="slot_default">Predefinita</string>
+    <string name="slot_default_tab"><xliff:g id="tab">%1$s</xliff:g> (Predefinita)</string>
     <string name="slot_empty">Vuota</string>
     <string name="tab_home">Home</string>
     <string name="tab_friends">Amici</string>
