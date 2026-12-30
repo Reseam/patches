@@ -9,6 +9,7 @@ import app.reseam.patch.settings.toggle
 
 object InterfaceSettings : SettingsGroup(TikTokStrings) {
     val alwaysShowSeekBar by toggle(default = true, icon = Vector.lucide("sliders-horizontal"))
+    val easierPhotoProfileSwipe by toggle(default = false, icon = Vector.lucide("move-horizontal"))
     val hideLiveButton by toggle(default = false, icon = Vector.lucide("radio"))
     val hideRewardsIcon by toggle(default = false, icon = Vector.lucide("gift"))
     val hideVideoSearchBar by toggle(default = false, icon = Vector.lucide("search-x"))

@@ -62,6 +62,8 @@
     <string name="disable_caption_hashtags_description">Stops hashtags in captions from opening a page when tapped.</string>
     <string name="previous_like_animation">Restore old like animation</string>
     <string name="previous_like_animation_description">Brings back the like animation TikTok used before the colored hearts.</string>
+    <string name="easier_photo_profile_swipe">Swipe to profile on photos</string>
+    <string name="easier_photo_profile_swipe_description">Opens the author\'s profile with a quick swipe on photo posts, as on videos.</string>
     <string name="hide_quick_comments">Hide quick comments</string>
     <string name="hide_quick_comments_description">Hides the emoji bar under videos.</string>
     <string name="hide_story_ring">Hide story rings</string>
