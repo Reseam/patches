@@ -25,6 +25,7 @@ object NavigationSettings : SettingsGroup(TikTokStrings) {
     val topBarSlot7 by topTabChoice()
     val topBarSlot8 by topTabChoice()
     val hideSearchButton by toggle(default = false, icon = Vector.lucide("search-x"))
+    val translucentNavigationBar by toggle(default = false, icon = Vector.lucide("panel-bottom"))
 }
 
 private val keepTab = Choice("default", TikTokStrings.slotDefault)

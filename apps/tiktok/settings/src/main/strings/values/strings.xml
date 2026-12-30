@@ -232,6 +232,8 @@
     <string name="hide_search_button_summary">Removes the magnifier at the top of the feed.</string>
     <string name="hide_navigation_labels">Hide navigation bar labels</string>
     <string name="hide_navigation_labels_summary">Shows only the icons, centered in the bar.</string>
+    <string name="translucent_navigation_bar">Translucent navigation bar</string>
+    <string name="translucent_navigation_bar_summary">A tinted, floating bar without blur. Videos continue under it and may be enlarged slightly.</string>
 
     <string name="hide_inbox_stories">Hide stories</string>
     <string name="hide_inbox_suggestions">Hide suggested accounts</string>
