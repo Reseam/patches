@@ -38,8 +38,15 @@ val changePackageName = patch(UniversalPatchStrings.changePackageName) {
 
         // Code refers to permissions and authorities by literal, so whatever the manifest renames
         // has to be renamed in the bytecode too.
-        val literals = mutableSetOf<String>()
-        fun renameName(value: String) = rename(value)?.also { literals += value } ?: value
+        val names = mutableMapOf<String, String>()
+        fun renameName(value: String) = rename(value)?.also { names[value] = it } ?: value
+
+        // Only one installed app can have an authority, so one not named after the package needs a
+        // new name too. The Facebook SDK's ends in the app's ID, which its code appends.
+        fun renameAuthority(value: String): String {
+            if (rename(value) == null) listOf(value, value.trimEnd(Char::isDigit)).forEach { names[it] = "$renamed.$it" }
+            return names[value] ?: renameName(value)
+        }
 
         // A renamed value still starts with the original package, so a shared resource is renamed once.
         val renamedResources = mutableSetOf<UInt>()
@@ -62,7 +69,10 @@ val changePackageName = patch(UniversalPatchStrings.changePackageName) {
                 for (element in root.descendants()) {
                     if (element.tag in PERMISSION_DECLARATIONS) rewrite(element, "android:name")
                     PERMISSION_ATTRIBUTES.forEach { rewrite(element, it) }
-                    rewrite(element, "android:authorities") { it.split(";").joinToString(";", transform = ::renameName) }
+                }
+                // The authorities under <queries> are those of other apps.
+                for (element in root.children.filter { it.tag == "application" }.flatMap { it.children }) {
+                    rewrite(element, "android:authorities") { it.split(";").joinToString(";", transform = ::renameAuthority) }
                 }
             }
         }
@@ -98,12 +108,12 @@ val changePackageName = patch(UniversalPatchStrings.changePackageName) {
             }
         }
 
-        val count = literals.sumOf { old -> rename(old)?.let { bytecode.replaceAllStrings(old, it) } ?: 0 }
+        val count = names.entries.sumOf { (old, new) -> bytecode.replaceAllStrings(old, new) }
 
         // Code also reads them from string resources, the form a build-time resValue takes.
         val pooled = resources.components().map(resources::component).sumOf { table ->
-            table.poolStrings().filter { (_, value) -> value in literals }
-                .onEach { (index, value) -> table.poolSet(index, renameName(value)) }
+            table.poolStrings().filter { (_, value) -> value in names }
+                .onEach { (index, value) -> table.poolSet(index, names.getValue(value)) }
                 .count()
         }
 
@@ -120,11 +130,11 @@ val changePackageName = patch(UniversalPatchStrings.changePackageName) {
         val uris = bytecode.replaceStringsStartingWith("content://") { uri ->
             val rest = uri.removePrefix("content://")
             val authority = rest.takeWhile { it != '/' && it != '?' && it != '#' }
-            rename(authority)?.let { "content://$it${rest.removePrefix(authority)}" }
+            (names[authority] ?: rename(authority))?.let { "content://$it${rest.removePrefix(authority)}" }
         }
 
         log.info(
-            "Renamed $original to $renamed across ${literals.size} names, $count literals, $pooled resource strings, " +
+            "Renamed $original to $renamed across ${names.size} names, $count literals, $pooled resource strings, " +
                 "$uris content:// URIs, $intents intents and ${accountTypes.size} account types " +
                 "($typeLiterals literals)",
         )
