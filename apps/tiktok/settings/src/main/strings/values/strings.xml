@@ -197,6 +197,8 @@
     <string name="hide_region_popups_summary">Hides popups about features not in your region.</string>
     <string name="hide_surveys">Hide surveys</string>
     <string name="hide_surveys_summary">In the feed and in the comments.</string>
+    <string name="hide_profile_suggestions">Hide suggested accounts on profiles</string>
+    <string name="hide_profile_suggestions_summary">Also hides Find friends, the arrow beside Follow and the Suggested tab.</string>
     <string name="sort_profiles_by_oldest">Sort profiles by oldest</string>
     <string name="sort_profiles_by_oldest_summary">Adds Oldest to the sort menu on profiles. It shows the first posts.</string>
     <string name="sort_oldest">Oldest</string>

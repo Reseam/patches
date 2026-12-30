@@ -126,4 +126,6 @@
     <string name="hide_search_page_sections_description">Hides chosen parts of the search page, such as Popular LIVE and the voice search button.</string>
     <string name="sort_profiles_by_oldest">Sort profiles by oldest</string>
     <string name="sort_profiles_by_oldest_description">Adds Oldest to the sort menu on profiles, which shows a creator\'s first posts.</string>
+    <string name="hide_profile_suggestions">Hide suggested accounts on profiles</string>
+    <string name="hide_profile_suggestions_description">Hides suggested accounts, Find friends and the Suggested tab on profiles.</string>
 </resources>

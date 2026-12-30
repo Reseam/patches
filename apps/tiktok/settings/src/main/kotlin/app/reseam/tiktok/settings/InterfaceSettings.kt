@@ -58,6 +58,7 @@ object InterfaceSettings : SettingsGroup(TikTokStrings) {
     val hideRegionPopups by toggle(default = true, icon = Vector.lucide("triangle-alert"))
     val hideSurveys by toggle(default = true, icon = Vector.lucide("clipboard-x"))
 
+    val hideProfileSuggestions by toggle(default = false, icon = Vector.lucide("user-round-x"))
     val sortProfilesByOldest by toggle(default = true, icon = Vector.lucide("arrow-up-narrow-wide"))
 
     val disableSearchAutoplay by toggle(default = false, icon = Vector.lucide("circle-pause"))
