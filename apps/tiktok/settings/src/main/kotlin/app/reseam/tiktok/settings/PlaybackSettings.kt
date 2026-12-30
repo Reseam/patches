@@ -12,6 +12,7 @@ import app.reseam.patch.settings.text
 import app.reseam.patch.settings.toggle
 
 object PlaybackSettings : SettingsGroup(TikTokStrings) {
+    val dailyVideoLimit by text(default = "", icon = Vector.lucide("hourglass"))
     val disableHdr by toggle(default = false, icon = Vector.lucide("zap-off"))
     val disableLooping by toggle(default = false, icon = Vector.lucide("repeat-2"))
     val disableQuic by toggle(default = false, icon = Vector.lucide("cloud-off"))
