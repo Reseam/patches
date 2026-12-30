@@ -11,7 +11,7 @@ import app.reseam.runtime.TextValue
 import app.reseam.runtime.ToggleValue
 import com.ss.android.ugc.aweme.feed.model.Aweme
 import com.ss.android.ugc.aweme.feed.model.FeedItemList
-import com.ss.android.ugc.aweme.follow.presenter.FollowFeed
+import com.ss.android.ugc.aweme.follow.presenter.FollowFeedList
 import com.ss.android.ugc.aweme.friendstab.api.FriendsFeedResponse
 import com.ss.android.ugc.aweme.search.pages.result.topsearch.core.model.SearchMixFeedList
 import java.util.concurrent.ConcurrentHashMap
@@ -36,11 +36,11 @@ fun filter(list: FeedItemList?) {
     if (rules[Rule.ADS]?.value == true) list.preloadAds = null
 }
 
-/** Removes hidden posts in place: the following feed returns the list it keeps appending to. */
+/** The list stays mutable: TikTok appends later pages to it. */
 @Export
-fun filterFollowing(items: MutableList<FollowFeed?>?): MutableList<FollowFeed?>? {
-    items?.removeAll { isHidden(it?.aweme) }
-    return items
+fun filterFollowing(page: FollowFeedList?) {
+    page ?: return
+    page.items = page.items?.filterNotTo(ArrayList()) { isHidden(it?.aweme) }
 }
 
 @Export

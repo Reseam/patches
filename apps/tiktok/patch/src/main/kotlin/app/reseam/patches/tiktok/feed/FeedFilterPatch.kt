@@ -4,7 +4,6 @@
 package app.reseam.patches.tiktok.feed
 
 import app.reseam.patch.PatchRuntime
-import app.reseam.patch.Type
 import app.reseam.patch.after
 import app.reseam.patch.appEntry
 import app.reseam.patch.dex.AccessFlags
@@ -30,7 +29,8 @@ val feedFilter = patch {
             .also { check(it.isNotEmpty()) { "No For You feed loaders" } }
             .forEach { it.after { FeedFilter.filter(result) } }
         fetchFeedList.after { FeedFilter.filter(result) }
-        followingItems.after { returnValue(FeedFilter.filterFollowing(result)) }
+        followingPage.after { FeedFilter.filterFollowing(thisObject) }
+        cachedFollowingPage.after { FeedFilter.filterFollowing(result) }
         friendsPage.after { FeedFilter.filterFriends(result) }
         searchPage.after { FeedFilter.filterSearch(thisObject) }
     }
@@ -70,7 +70,13 @@ private val searchPage =
     klass("com.ss.android.ugc.aweme.search.pages.result.topsearch.core.model.SearchMixFeedList")
         .method("setRequestId")
 
-private val followingItems =
-    klass("com.ss.android.ugc.aweme.follow.presenter.FollowFeedList").method("getItems") {
-        returns(Type.List)
+private const val FOLLOW_FEED_LIST = "com.ss.android.ugc.aweme.follow.presenter.FollowFeedList"
+
+// The last step of reading a response, before any other thread has the page.
+private val followingPage = klass(FOLLOW_FEED_LIST).method("setRequestId")
+
+private val cachedFollowingPage =
+    method("cachedFollowingPage") {
+        strings("getFeedCacheFromFile error: ")
+        returns(FOLLOW_FEED_LIST)
     }
