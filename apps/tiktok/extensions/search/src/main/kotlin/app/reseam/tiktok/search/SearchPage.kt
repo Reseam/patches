@@ -5,6 +5,7 @@
 
 package app.reseam.tiktok.search
 
+import android.view.View
 import app.reseam.runtime.Export
 import app.reseam.tiktok.settings.InterfaceSettings
 
@@ -22,4 +23,10 @@ private val SECTION_FLAGS =
 fun withoutHiddenSections(flags: Map<*, *>): Map<*, *> {
     val hidden = SECTION_FLAGS.filter { (setting, flag) -> flag in flags && setting.value }.values
     return flags + hidden.associateWith { 0 }
+}
+
+/** TikTok makes the [row] visible again whenever the page opens. */
+@Export
+fun collapse(row: View) {
+    row.layoutParams.height = 0
 }

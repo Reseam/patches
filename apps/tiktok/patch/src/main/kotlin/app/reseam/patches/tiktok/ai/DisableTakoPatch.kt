@@ -4,6 +4,7 @@
 package app.reseam.patches.tiktok.ai
 
 import app.reseam.patch.Type
+import app.reseam.patch.field
 import app.reseam.patch.klass
 import app.reseam.patch.method
 import app.reseam.patch.patch
@@ -17,6 +18,9 @@ import app.reseam.patches.tiktok.core.tiktokSettings
 import app.reseam.tiktok.ai.bindings.InboxRows
 import app.reseam.tiktok.settings.InterfaceSettings
 import app.reseam.tiktok.settings.TikTokStrings
+
+// Ways a video's description opens, and the same ones without Tako's answer.
+private val DESCRIPTION_PANELS_WITHOUT_TAKO = mapOf(1 to 0, 3 to 2)
 
 val disableTako =
     patch(TikTokPatchStrings.disableTako) {
@@ -35,6 +39,13 @@ val disableTako =
             gate(InterfaceSettings.disableTako) {
                 takoEnabled.alwaysReturn(false)
                 showInboxRows.before { param(0).assign(InboxRows.withoutTako(param(0))) }
+                descriptionPanelInit.after {
+                    DESCRIPTION_PANELS_WITHOUT_TAKO.forEach { (withTako, plain) ->
+                        whenEqual(staticField(descriptionPanel), int(withTako)) {
+                            setStatic(descriptionPanel, int(plain))
+                        }
+                    }
+                }
             }
         }
     }
@@ -51,3 +62,11 @@ private val showInboxRows =
         params(Type.List)
         strings("bulletin_join_inline_enable")
     }
+
+private val descriptionPanelInit =
+    method("descriptionPanelInit") {
+        name("<clinit>")
+        strings("feed_title_panel_style")
+    }
+
+private val descriptionPanel = descriptionPanelInit.field("descriptionPanel") { type(Type.Int) }

@@ -26,7 +26,7 @@ private class WallpaperColor(
 // system color and an alpha is a file, which TikTok doesn't read.
 private val PALETTE =
     listOf(
-        WallpaperColor("system_neutral1_900", "#ff000000", "#ff101010", "#ff121212"),
+        WallpaperColor("black", "#ff000000", "#ff101010", "#ff121212"),
         WallpaperColor(
             "system_neutral1_800",
             "#ff191919",
