@@ -54,7 +54,7 @@ val audioOnlyPlayback = patch(YouTubeMusicPatchStrings.audioOnlyPlayback) {
 
 // Whether the account may play audio only. Data saving sets the visibility of its "Don't play
 // music videos" row from it, right after loading the row's key.
-private val audioOnlyAllowed = klass("com.google.android.apps.youtube.music.settings.fragment.DataSavingSettingsFragment")
+internal val audioOnlyAllowed = klass("com.google.android.apps.youtube.music.settings.fragment.DataSavingSettingsFragment")
     .method("onCreatePreferences")
     .point("dontPlayVideoRow") { string("pref_key_dont_play_video") }
     .next { invokeVirtual { params(); returns(Type.Boolean) } }

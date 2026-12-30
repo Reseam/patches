@@ -45,6 +45,7 @@ internal object Readings {
         get() = Translator.selected != null || LyricsSettings.romanizeLyrics.value
 
     @Volatile private var readings = emptyMap<String, String>()
+    @Volatile private var translatedLines = emptySet<String>()
 
     /** Gets the readings of [lines]. Blocks until the translation arrives, and leaves it out when it fails. */
     fun prepare(lines: List<String>) {
@@ -52,10 +53,13 @@ internal object Readings {
         val romanized = if (LyricsSettings.romanizeLyrics.value) romanized(languages) else emptyMap()
         val translated = Translator.selected?.let { translated(languages, it) }.orEmpty()
         readings = lines.associateWith { line -> listOfNotNull(line, romanized[line], translated[line]).distinct().joinToString("\n") }
+        translatedLines = translated.keys
     }
 
     /** The [line] with its readings below it, as far as they were prepared. */
     fun below(line: String): String = readings[line] ?: line
+
+    fun isTranslated(line: String): Boolean = line in translatedLines
 
     // Songs often mix English with a language in another script.
     private fun languages(lines: List<String>): Map<String, String?> =

@@ -19,6 +19,10 @@ private const val LINE_TEXT = 1
 private const val SOURCE = 2
 // The sheet that picks lines to share holds the lines once more.
 private const val LINE_PICKER = 15
+private const val TRANSLATE_BUTTON = 24
+// Tokens the button sends to get what it shows below the lines.
+private const val TRANSLATION = 25
+private const val PRONUNCIATION = 28
 
 /** [end] and [start] are null when the lyrics have no times. */
 internal class Line(val text: String, val start: Long?, val end: Long?)
@@ -36,7 +40,8 @@ internal object LyricsPanel {
 
     fun withLines(panel: ByteArray, lines: List<Line>, source: String?): ByteArray =
         ProtoTree.rewriteAt(panel, LYRICS) { lyrics ->
-            val others = Proto.replace(lyrics, mapOf(LINE to null, SOURCE to source?.encodeToByteArray(), LINE_PICKER to null))
+            val removed = listOf(LINE, LINE_PICKER, TRANSLATE_BUTTON, TRANSLATION, PRONUNCIATION).associateWith { null }
+            val others = Proto.replace(lyrics, removed + (SOURCE to source?.encodeToByteArray()))
             lines.foldIndexed(Proto.Writer()) { index, writer, line -> writer.message(LINE, encoded(line, index)) }.toByteArray() + others
         }
 
@@ -47,6 +52,13 @@ internal object LyricsPanel {
         val remaining = texts.iterator()
         return ProtoTree.rewriteAt(panel, LYRICS + LINE) { line -> Proto.rewriteLength(line) { number, value -> if (number == LINE_TEXT) remaining.next().encodeToByteArray() else value } }
     }
+
+    /** The [panel] without the app's own translation. Its button stays when it also shows the pronunciation. */
+    fun withoutTranslation(panel: ByteArray): ByteArray =
+        ProtoTree.rewriteAt(panel, LYRICS) { lyrics ->
+            val unused = if (Proto.bytes(lyrics, PRONUNCIATION) == null) listOf(TRANSLATION, TRANSLATE_BUTTON) else listOf(TRANSLATION)
+            Proto.replace(lyrics, unused.associateWith { null })
+        }
 
     private fun encoded(line: Line, index: Int): Proto.Writer {
         val writer = Proto.Writer().string(LINE_TEXT, line.text)

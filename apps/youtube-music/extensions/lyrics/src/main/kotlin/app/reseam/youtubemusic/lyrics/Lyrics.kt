@@ -9,7 +9,7 @@ import android.util.LruCache
 import app.reseam.bundle.appString
 import app.reseam.bundle.isMainThread
 import app.reseam.runtime.Export
-import app.reseam.youtube.core.InnerTube
+import app.reseam.youtube.core.MusicCatalog
 import app.reseam.youtube.core.YouTubeContext
 import app.reseam.youtubemusic.queue.ActionBar
 import app.reseam.youtubemusic.settings.LyricsSettings
@@ -64,7 +64,7 @@ fun beforePanelRequest(request: Any) {
     if (isMainThread()) return
     val found = foundLyrics()
     if (!Readings.isEnabled) return
-    val lines = found?.map(Line::text) ?: values.getOrNull(1)?.let { InnerTube.lyricLines(ActionBar.LYRICS_PANEL, it) }
+    val lines = found?.map(Line::text) ?: values.getOrNull(1)?.let { MusicCatalog.lyricLines(ActionBar.LYRICS_PANEL, it) }
     lines?.let(Readings::prepare)
 }
 
@@ -77,7 +77,9 @@ fun changed(panel: ByteArray): ByteArray? {
     val found = if (LyricsSettings.lyricsFromLrcLib.value) withFoundLyrics(panel) else null
     val current = found ?: panel
     val lines = LyricsPanel.texts(current)
-    return if (lines.isEmpty() || !Readings.isEnabled) found else LyricsPanel.withTexts(current, lines.map(Readings::below))
+    if (lines.isEmpty() || !Readings.isEnabled) return found
+    val read = LyricsPanel.withTexts(current, lines.map(Readings::below))
+    return if (lines.any(Readings::isTranslated)) LyricsPanel.withoutTranslation(read) else read
 }
 
 /** Null when the panel was not opened by a button from [withButton]. */

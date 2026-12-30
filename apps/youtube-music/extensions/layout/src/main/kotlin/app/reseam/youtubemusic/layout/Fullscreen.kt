@@ -5,6 +5,7 @@
 
 package app.reseam.youtubemusic.layout
 
+import android.app.Activity
 import android.view.View
 import app.reseam.bundle.identifier
 import app.reseam.bundle.postToMainThread
@@ -38,7 +39,9 @@ fun onStage(stage: Enum<*>) {
 }
 
 private fun exit() {
-    val activity = YouTubeContext.mainActivity ?: return
-    val button = activity.findViewById<View>(activity.identifier("exit_fullscreen_button", "id")) ?: return
-    if (button.visibility == View.VISIBLE) button.performClick()
+    YouTubeContext.mainActivity?.let(::exitFullscreenButton)?.performClick()
 }
+
+/** Null outside fullscreen. */
+internal fun exitFullscreenButton(activity: Activity): View? =
+    activity.findViewById<View>(activity.identifier("exit_fullscreen_button", "id"))?.takeIf { it.visibility == View.VISIBLE }

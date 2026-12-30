@@ -16,6 +16,7 @@ object YouTubeMusicSettings : SettingsGroup(YouTubeMusicStrings) {
     val backgroundPlayback by toggle(default = true)
 
     val audioOnlyPlayback by toggle(default = true)
+    val unlockSongVideoSwitch by toggle(default = false)
 
     val rememberShuffleAndRepeat by toggle(default = false)
 
@@ -119,6 +120,7 @@ object YouTubeMusicSettings : SettingsGroup(YouTubeMusicStrings) {
 
     val searchButton by toggle(default = false)
     val hideCastButton by toggle(default = false)
+    val hideAskMusicButton by toggle(default = false)
     val hideSearchButton by toggle(default = false)
     val hideHistoryButton by toggle(default = false)
     val hideActivityFeedButton by toggle(default = false)
@@ -127,6 +129,7 @@ object YouTubeMusicSettings : SettingsGroup(YouTubeMusicStrings) {
 
     val miniplayerPreviousButton by toggle(default = true)
     val miniplayerNextButton by toggle(default = true)
+    val miniplayerCoverColor by toggle(default = false)
 
     val hideMenuPlayNext by toggle(default = false)
     val hideMenuSaveToPlaylist by toggle(default = false)
@@ -148,6 +151,7 @@ object YouTubeMusicSettings : SettingsGroup(YouTubeMusicStrings) {
     val hideMenuSleepTimer by toggle(default = false)
 
     val exitFullscreenAtEnd by toggle(default = false)
+    val zoomVideos by toggle(default = false)
 
     val hideSpeedDial by toggle(default = false)
     val hideSongVideoSwitch by toggle(default = false)

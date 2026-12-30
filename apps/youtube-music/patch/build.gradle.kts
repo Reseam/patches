@@ -5,6 +5,7 @@ reseamStrings { objectName = "app.reseam.patches.youtubemusic.YouTubeMusicPatchS
 
 dependencies {
     compileOnly(project(":shared:bundle:patch"))
+    compileOnly(project(":shared:fonts:patch"))
     compileOnly(project(":shared:gmscore:patch"))
     compileOnly(project(":shared:save-to-device:patch"))
     compileOnly(project(":shared:youtube-cast:patch"))

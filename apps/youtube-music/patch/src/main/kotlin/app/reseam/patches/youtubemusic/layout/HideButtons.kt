@@ -20,6 +20,8 @@ import app.reseam.youtubemusic.layout.bindings.ToolbarButtons
 import app.reseam.youtubemusic.settings.YouTubeMusicSettings
 import app.reseam.youtubemusic.settings.YouTubeMusicStrings
 
+private val ASK_MUSIC_BUTTONS = listOf("ask_music_global_entry_button", "mini_player_ask_music_global_entry_button", "fullscreen_ask_music_global_entry_button")
+
 val hideButtons = patch(YouTubeMusicPatchStrings.hideButtons) {
     description(YouTubeMusicPatchStrings.hideButtonsDescription)
     compatibleWith(YOUTUBE_MUSIC)
@@ -27,7 +29,7 @@ val hideButtons = patch(YouTubeMusicPatchStrings.hideButtons) {
         youTubeMusicSettings,
         with(YouTubeMusicSettings) {
             section(YouTubeMusicSettingsPages.Interface, YouTubeMusicStrings.sectionButtons,
-                hideCastButton, hideSearchButton, hideHistoryButton, hideActivityFeedButton)
+                hideCastButton, hideAskMusicButton, hideSearchButton, hideHistoryButton, hideActivityFeedButton)
         },
     )
 
@@ -39,6 +41,7 @@ val hideButtons = patch(YouTubeMusicPatchStrings.hideButtons) {
                 thisObject.callVirtual("android.view.View", "setVisibility", "(I)V", int(VIEW_GONE))
             }
         }
+        ASK_MUSIC_BUTTONS.forEach { hideById(it, YouTubeMusicSettings.hideAskMusicButton) }
         hideById("action_search", YouTubeMusicSettings.hideSearchButton)
         hideById("history_menu_item", YouTubeMusicSettings.hideHistoryButton)
         // The lookups above hide each item once; pages show them again through setVisible.
