@@ -10,6 +10,7 @@ import app.reseam.patch.settings.choice
 import app.reseam.patch.settings.toggle
 
 object NavigationSettings : SettingsGroup(TikTokStrings) {
+    val hideHomeSidePanel by toggle(default = false, icon = Vector.lucide("panel-left"))
     val navigationBarSlot1 by bottomTabChoice()
     val navigationBarSlot2 by bottomTabChoice()
     val navigationBarSlot3 by bottomTabChoice()

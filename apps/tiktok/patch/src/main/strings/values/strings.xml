@@ -32,6 +32,8 @@
     <string name="navigation_tabs_description">Chooses the tab in each slot of the navigation bar and the top bar, and hides the search button and the navigation bar labels.</string>
     <string name="translucent_navigation_bar">Translucent navigation bar</string>
     <string name="translucent_navigation_bar_description">Makes the navigation bar a translucent, floating bar that videos continue under.</string>
+    <string name="hide_home_side_panel">Hide side panel on Home</string>
+    <string name="hide_home_side_panel_description">Removes the panel with rewards, orders and TikTok Minis that opens with a swipe from the edge of Home.</string>
     <string name="always_show_seek_bar">Always show the seekbar</string>
     <string name="always_show_seek_bar_description">Shows the seekbar on every video, not only long ones.</string>
     <string name="disable_like_long_press">Disable like long-press</string>
