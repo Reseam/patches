@@ -15,5 +15,11 @@ object InboxSettings : SettingsGroup(TikTokStrings) {
 }
 
 object MessageSettings : SettingsGroup(TikTokStrings) {
+    val hideStreakMessages by toggle(default = false, icon = Vector.lucide("flame"))
+    val disableStreakAnimation by toggle(default = false, icon = Vector.lucide("party-popper"))
+    val hideLikeMessages by toggle(default = false, icon = Vector.lucide("heart-off"))
+    val hideChatSuggestions by toggle(default = false, icon = Vector.lucide("lightbulb-off"))
+    val hideStickerSuggestions by toggle(default = false, icon = Vector.lucide("sticker"))
+    val hideMessageButtons by toggle(default = false, icon = Vector.lucide("reply"))
     val removeForwardLimit by toggle(default = false, icon = Vector.lucide("share-2"))
 }

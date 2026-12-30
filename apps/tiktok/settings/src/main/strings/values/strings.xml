@@ -249,6 +249,17 @@
 
     <string name="remove_forward_limit">Remove forward limit</string>
     <string name="remove_forward_limit_summary">Lets you share a post to more chats at once.</string>
+    <string name="hide_streak_messages">Hide streak messages</string>
+    <string name="hide_streak_messages_summary">Includes Streak Pet and the reminders before a streak ends.</string>
+    <string name="disable_streak_animation">Disable streak animation</string>
+    <string name="disable_streak_animation_summary">Stops the full-screen animation when a streak is unlocked.</string>
+    <string name="hide_like_messages">Hide like messages</string>
+    <string name="hide_like_messages_summary">Hides who liked a shared post.</string>
+    <string name="hide_chat_suggestions">Hide chat suggestions</string>
+    <string name="hide_chat_suggestions_summary">Hides prompts to play games, change the chat background and try other chat features.</string>
+    <string name="hide_sticker_suggestions">Hide recommended stickers</string>
+    <string name="hide_message_buttons">Hide buttons beside messages</string>
+    <string name="hide_message_buttons_summary">Forward and Reply stay in the menu when you hold a message.</string>
 
     <string name="disable_hdr">Disable HDR</string>
     <string name="disable_hdr_summary">Plays HDR videos as regular ones.</string>
