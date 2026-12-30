@@ -8,9 +8,8 @@ package app.reseam.x.profile
 import android.animation.ValueAnimator
 import android.app.Application
 import android.content.res.Resources
-import android.os.Build
-import android.view.WindowInsets
 import app.reseam.bundle.resumedActivity
+import app.reseam.bundle.statusBarHeight
 import app.reseam.bundle.trackResumedActivity
 import app.reseam.runtime.Export
 import app.reseam.x.settings.ProfileSettings
@@ -171,9 +170,5 @@ fun takeScroll(taken: Long): Long {
 
 private fun vertical(packed: Long): Float = Float.fromBits((packed and VERTICAL).toInt())
 
-private fun statusBarHeight(): Float {
-    val insets = resumedActivity()?.window?.decorView?.rootWindowInsets ?: return 0f
-    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) return insets.getInsets(WindowInsets.Type.statusBars()).top.toFloat()
-    @Suppress("DEPRECATION")
-    return insets.systemWindowInsetTop.toFloat()
-}
+private fun statusBarHeight(): Float =
+    resumedActivity()?.window?.decorView?.statusBarHeight()?.toFloat() ?: 0f
