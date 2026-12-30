@@ -15,7 +15,7 @@ import java.util.WeakHashMap
 import org.json.JSONObject
 
 /** A word or phrase the user muted in X. */
-internal class MutedWord(word: String, val sparesFollowed: Boolean) {
+internal class MutedWord(word: String) {
     // X mutes whole words. Scripts written without spaces have no word edges to look for.
     private val pattern =
         if (UNSPACED_SCRIPTS.containsMatchIn(word)) Regex(Regex.escape(word), RegexOption.IGNORE_CASE)
@@ -31,7 +31,6 @@ internal class MutedWord(word: String, val sparesFollowed: Boolean) {
 /** Each account's muted words, read from X's API and kept current by every answer that lists them. */
 internal object MutedWords : ApiObserver {
     private const val HOME = "home_timeline"
-    private const val FOLLOWED_EXEMPT = "exclude_following_accounts"
     private const val RETRY_MS = 5_000L
 
     override val path = "/1.1/mutes/keywords/"
@@ -58,8 +57,7 @@ internal object MutedWords : ApiObserver {
     @Synchronized
     override fun observe(answer: JSONObject) {
         val listed = answer.optJSONArray("muted_keywords") ?: return
-        // The rest are muted in notifications alone.
-        words[account] = listed.objects().filter { HOME in it.getJSONArray("mute_surfaces").strings() }
-            .map { MutedWord(it.getString("keyword"), FOLLOWED_EXEMPT in it.getJSONArray("mute_options").strings()) }
+        // The rest are muted in notifications alone, the only place where "From people you don't follow" applies.
+        words[account] = listed.objects().filter { HOME in it.getJSONArray("mute_surfaces").strings() }.map { MutedWord(it.getString("keyword")) }
     }
 }

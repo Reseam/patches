@@ -19,9 +19,8 @@ internal object MutedWordFilter : EntryFilter() {
 
     fun mutes(post: TimelinePost, texts: Collection<String>, response: GraphqlResponse): Boolean {
         if (post.author?.let { it in OwnAccounts } == true) return false
-        val followed = post.author?.isFollowed == true
         // Searching for a muted word asks to see it.
         val search = response.variables?.optString("query").orEmpty()
-        return MutedWords.get().any { word -> !(followed && word.sparesFollowed) && !word.isIn(search) && texts.any(word::isIn) }
+        return MutedWords.get().any { word -> !word.isIn(search) && texts.any(word::isIn) }
     }
 }
