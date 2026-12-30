@@ -18,6 +18,20 @@ object PlaybackSettings : SettingsGroup(TikTokStrings) {
     val keepClearDisplay by toggle(default = false, icon = Vector.lucide("fullscreen"))
     val keepRefreshRate by toggle(default = false, icon = Vector.lucide("monitor-up"))
     val keepVideoPaused by toggle(default = true, icon = Vector.lucide("circle-pause"))
+    val holdSpeed by
+        choice(
+            default = "2",
+            choices =
+                listOf(
+                    Choice("0.5", Verbatim("0.5x")),
+                    Choice("1.5", Verbatim("1.5x")),
+                    Choice("2", Verbatim("2x")),
+                    Choice("2.5", Verbatim("2.5x")),
+                    Choice("3", Verbatim("3x")),
+                ),
+            icon = Vector.lucide("fast-forward"),
+        )
+    val moreSpeeds by toggle(default = false, icon = Vector.lucide("gauge"))
     // Each value is the shorter side of TikTok's own quality tier; its 540p videos are 576 pixels
     // wide.
     val maximumQuality by

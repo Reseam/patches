@@ -88,6 +88,8 @@
     <string name="disable_hdr_description">Plays HDR videos as regular ones.</string>
     <string name="disable_looping">Disable looping</string>
     <string name="disable_looping_description">Stops videos at the end instead of replaying them.</string>
+    <string name="playback_speed">Playback speed</string>
+    <string name="playback_speed_description">Changes the speed while you hold the side of a video, and adds speeds to the speed menu.</string>
     <string name="disable_quic">Disable QUIC</string>
     <string name="disable_quic_description">Loads videos over HTTPS instead of QUIC.</string>
     <string name="keep_refresh_rate">Keep the refresh rate</string>

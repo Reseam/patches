@@ -252,6 +252,10 @@
     <string name="maximum_quality">Maximum quality</string>
     <string name="maximum_quality_summary">The highest quality TikTok may pick.</string>
     <string name="maximum_quality_auto">Automatic</string>
+    <string name="hold_speed">Hold speed</string>
+    <string name="hold_speed_summary">The speed while you hold the side of a video.</string>
+    <string name="more_speeds">Add playback speeds</string>
+    <string name="more_speeds_summary">0.8x, 1.2x, 2.5x and 3x in the speed menu.</string>
     <string name="disable_quic">Disable QUIC</string>
     <string name="disable_quic_summary">Loads videos over HTTPS. Can help on networks that block QUIC.</string>
 
