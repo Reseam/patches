@@ -20,6 +20,8 @@ object InterfaceSettings : SettingsGroup(TikTokStrings) {
     val overlayComments by toggle(default = false, icon = Vector.lucide("layers"))
     val showPollResults by toggle(default = false, icon = Vector.lucide("chart-no-axes-column"))
 
+    val disableCaptionHashtags by toggle(default = false, icon = Vector.lucide("link-2-off"))
+    val hideCaptionSearches by toggle(default = false, icon = Vector.lucide("text-search"))
     val showUploadDate by toggle(default = true, icon = Vector.lucide("clock"))
 
     val disableCommentLongPress by toggle(default = false, icon = Vector.lucide("message-circle-off"))

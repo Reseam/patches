@@ -144,6 +144,10 @@
     <string name="hide_sound_disc">Hide sound disc</string>
     <string name="hide_engagement_counts">Hide engagement counts</string>
     <string name="hide_engagement_counts_summary">Hides the numbers under Like, Comments, Save and Share.</string>
+    <string name="hide_caption_searches">Hide searches in captions</string>
+    <string name="hide_caption_searches_summary">Shows underlined search phrases in captions as normal text.</string>
+    <string name="disable_caption_hashtags">Disable hashtag links in captions</string>
+    <string name="disable_caption_hashtags_summary">Hashtags stay visible, but tapping one does nothing.</string>
     <string name="hide_quick_comments">Hide quick comments</string>
     <string name="hide_quick_comments_summary">Hides the emoji bar under videos.</string>
     <string name="always_show_seek_bar">Always show the seekbar</string>

@@ -56,6 +56,10 @@
     <string name="hide_video_buttons_description">Hides chosen buttons next to videos, such as Like, Share and the sound disc.</string>
     <string name="hide_engagement_counts">Hide engagement counts</string>
     <string name="hide_engagement_counts_description">Hides the numbers of likes, comments, saves and shares next to videos.</string>
+    <string name="hide_caption_searches">Hide searches in captions</string>
+    <string name="hide_caption_searches_description">Shows the underlined search phrases in captions as normal text.</string>
+    <string name="disable_caption_hashtags">Disable hashtag links in captions</string>
+    <string name="disable_caption_hashtags_description">Stops hashtags in captions from opening a page when tapped.</string>
     <string name="hide_quick_comments">Hide quick comments</string>
     <string name="hide_quick_comments_description">Hides the emoji bar under videos.</string>
     <string name="hide_story_ring">Hide story rings</string>
