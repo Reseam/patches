@@ -41,6 +41,7 @@ object InterfaceSettings : SettingsGroup(TikTokStrings) {
     val hideSaveButton by toggle(default = false, icon = Vector.lucide("bookmark-x"))
     val hideShareButton by toggle(default = false, icon = Vector.lucide("share-2"))
     val hideSoundDisc by toggle(default = false, icon = Vector.lucide("disc-3"))
+    val previousLikeAnimation by toggle(default = false, icon = Vector.lucide("heart"))
     val showExactCounts by toggle(default = false, icon = Vector.lucide("chart-no-axes-column"))
 
     val disableTako by
