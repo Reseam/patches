@@ -56,6 +56,8 @@ object ShortsSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val dimShortsOverlayImmersiveMode by toggle(default = true)
     val disableResumingShortsOnStartup by toggle(default = false)
     val playShortsAsVideos by toggle(default = false)
+    val thumbLikeButton by toggle(default = false)
+    val clearScreenButton by toggle(default = false)
     val holdToSpeedUpShorts by toggle(default = false)
     val keepShortsOutOfHistory by toggle(default = false)
     val turnOffShorts by

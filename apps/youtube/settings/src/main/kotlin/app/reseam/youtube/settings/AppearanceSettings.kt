@@ -12,6 +12,7 @@ import app.reseam.patch.settings.text
 import app.reseam.patch.settings.toggle
 
 object AppearanceSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
+    val sbTallSegments by toggle(default = false)
     val sbSponsorColor by color(default = 0xCC00D400, opacity = true)
     val sbSelfpromoColor by color(default = 0xCCFFFF00, opacity = true)
     val sbInteractionColor by color(default = 0xCCCC00FF, opacity = true)

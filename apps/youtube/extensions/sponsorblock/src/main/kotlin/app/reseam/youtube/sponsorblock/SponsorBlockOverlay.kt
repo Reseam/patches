@@ -10,9 +10,12 @@ import android.os.SystemClock
 import android.util.TypedValue
 import android.view.Gravity
 import android.view.View
+import android.view.ViewGroup
+import android.view.ViewTreeObserver
 import android.widget.Button
 import android.widget.FrameLayout
 import app.reseam.bundle.dpToPx
+import app.reseam.youtube.core.dp
 import app.reseam.youtube.player.PlayerType
 import app.reseam.youtube.settings.VideoSettings
 import app.reseam.youtube.settings.YouTubeStrings
@@ -51,16 +54,23 @@ internal class SponsorBlockOverlay(activity: Activity) : FrameLayout(activity) {
         skip.visibility = GONE
     }
 
+    private val area = PlayerArea(this)
+    private var panel: SegmentPanel? = null
+    private val corner = if (VideoSettings.sbSkipButtonPlace.value == "CORNER") CornerPlacement(skip, area) else null
+    // YouTube tells nobody when it moves its controls and captions.
+    private val placement = ViewTreeObserver.OnPreDrawListener {
+        corner?.update()
+        panel?.translationY = area.panelTop.toFloat()
+        true
+    }
+
     init {
         clipChildren = false
         addView(
             skip,
-            LayoutParams(
-                    LayoutParams.WRAP_CONTENT,
-                    LayoutParams.WRAP_CONTENT,
-                    Gravity.BOTTOM or Gravity.END,
-                )
-                .apply {
+            if (corner != null) LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT, Gravity.BOTTOM or Gravity.RIGHT)
+            else
+                LayoutParams(LayoutParams.WRAP_CONTENT, LayoutParams.WRAP_CONTENT, Gravity.BOTTOM or Gravity.END).apply {
                     marginStart = resources.dpToPx(16f)
                     topMargin = resources.dpToPx(16f)
                     marginEnd = resources.dpToPx(28f)
@@ -69,9 +79,38 @@ internal class SponsorBlockOverlay(activity: Activity) : FrameLayout(activity) {
         )
     }
 
-    fun showMenu() = showSponsorBlockMenu(this, draft)
+    override fun onAttachedToWindow() {
+        super.onAttachedToWindow()
+        viewTreeObserver.addOnPreDrawListener(placement)
+    }
 
-    fun markSegment() = if (VideoSettings.sbCreateNewSegment.value) draft.mark() else showMenu()
+    override fun onDetachedFromWindow() {
+        viewTreeObserver.removeOnPreDrawListener(placement)
+        super.onDetachedFromWindow()
+    }
+
+    fun showMenu() = showSponsorBlockMenu(this)
+
+    fun markSegment() {
+        if (!VideoSettings.sbCreateNewSegment.value) return showMenu()
+        openPanel()
+        draft.mark()
+    }
+
+    fun openPanel() {
+        if (panel != null) return
+        val bounds = LayoutParams(dp(344f), LayoutParams.WRAP_CONTENT, Gravity.TOP or Gravity.CENTER_HORIZONTAL)
+        panel = SegmentPanel(context, draft, ::closePanel).also { (parent as ViewGroup).addView(it, bounds) }
+    }
+
+    fun refreshPanel() {
+        panel?.refresh()
+    }
+
+    private fun closePanel() {
+        panel?.let((parent as ViewGroup)::removeView)
+        panel = null
+    }
 
     fun alignTo(player: View) {
         val parentView = parent as? View ?: return
@@ -96,6 +135,7 @@ internal class SponsorBlockOverlay(activity: Activity) : FrameLayout(activity) {
             removeCallbacks(dismiss)
             buttonState = ButtonState.Hidden
             skip.visibility = GONE
+            if (!playerVisible) closePanel()
             return
         }
         if (buttonState is ButtonState.Undo) return

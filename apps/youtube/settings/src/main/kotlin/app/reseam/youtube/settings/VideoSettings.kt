@@ -28,7 +28,34 @@ private val videoQualityChoices =
 object VideoSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val sbVotingButton by toggle(default = false)
     val sbCreateNewSegment by toggle(default = false)
+    val sbButtonIcon by
+        choice(
+            default = "SHIELD",
+            choices =
+                listOf(
+                    Choice("SHIELD", YouTubeStrings.sbButtonIconShield),
+                    Choice("LOGO", YouTubeStrings.sbButtonIconLogo),
+                ),
+        )
+    val sbButtonPlace by
+        choice(
+            default = "BOTTOM",
+            choices =
+                listOf(
+                    Choice("BOTTOM", YouTubeStrings.sbButtonPlaceBottom),
+                    Choice("TOP", YouTubeStrings.sbButtonPlaceTop),
+                ),
+        )
     val sbPrivateUserId by text(default = "", takesEffect = TakesEffect.IMMEDIATELY)
+    val sbSkipButtonPlace by
+        choice(
+            default = "RAISED",
+            choices =
+                listOf(
+                    Choice("RAISED", YouTubeStrings.sbSkipButtonPlaceRaised),
+                    Choice("CORNER", YouTubeStrings.sbSkipButtonPlaceCorner),
+                ),
+        )
     val sbCompactSkipButton by toggle(default = false)
     val sbSquareLayout by toggle(default = false)
     val sbAutoHideSkipButton by toggle(default = true)

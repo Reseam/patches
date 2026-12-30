@@ -49,6 +49,7 @@ internal object SponsorBlockSession {
         if (!session.open(id)) return
         SponsorBlockSkips.reset()
         updateOverlay(null)
+        refreshPanel()
         if (!SponsorBlockSettings.sbEnabled.value || VideoInformation.lastVideoIdIsShort) return
         session.load()
     }

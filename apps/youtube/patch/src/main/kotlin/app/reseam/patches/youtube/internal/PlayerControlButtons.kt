@@ -22,7 +22,9 @@ import app.reseam.youtube.controls.bindings.PlayerControls
 
 /** The white of icons on the player that have none of their own. The theme can give it another color. */
 internal const val BUTTON_COLOR = "reseam_player_button"
+
 internal fun PatchRuntime.addButtonColor() = resources.addColor(BUTTON_COLOR, "#FFFFFFFF")
+
 private const val AUTO_NS = "http://schemas.android.com/apk/res-auto"
 // Older releases inflate the support library's ConstraintLayout.
 private val CONSTRAINT_LAYOUTS = listOf(
@@ -40,10 +42,12 @@ private fun bundledResource(path: String): ByteArray =
     PlayerControls::class.java.getResourceAsStream(path)?.use { it.readBytes() } ?: error("$path is missing")
 
 private class BottomLayout(val thinResourcePath: String, val boldResourcePath: String, val idName: String, val position: Int)
+private class TopControl(val resourcePath: String, val idName: String, val initializer: ExtMethod)
 private class ButtonIcon(val name: String, val thinResourcePath: String, val boldResourcePath: String)
 
 private val bottomLayouts = RunList<BottomLayout>()
 private val bottomInitializers = RunList<ExtMethod>()
+private val topControls = RunList<TopControl>()
 private val buttonIcons = RunList<ButtonIcon>()
 
 /** Adds drawable [name], which a [PlayerControls] button shows in the style of the player's own buttons. */
@@ -62,6 +66,11 @@ fun registerPlayerControlLayout(thinResourcePath: String, boldResourcePath: Stri
 /** Registers the extension initializer corresponding to a previously registered XML fragment. */
 fun registerPlayerControlInitializer(initializer: ExtMethod) {
     bottomInitializers.add(initializer)
+}
+
+/** Registers a button for the row at the top of the player, before the autoplay switch. */
+fun registerTopPlayerControl(resourcePath: String, idName: String, initializer: ExtMethod) {
+    topControls.add(TopControl(resourcePath, idName, initializer))
 }
 
 internal fun bottomControlsInflate(bottomStub: Long) = method("bottom player controls inflate") {
@@ -101,6 +110,8 @@ internal fun PatchRuntime.addPlayerControlButtons() {
         } else addDrawable(icon.name, bundledResource(icon.thinResourcePath))
     }
 
+    topControls.values.forEach { addTopControl(it) }
+
     if (layouts.isEmpty()) return
     val thinButtons = layouts.map { it.idName to it.thinResourcePath }
     if (bold) {
@@ -109,6 +120,22 @@ internal fun PatchRuntime.addPlayerControlButtons() {
         addButtons("youtube_controls_bottom_ui_container", thinButtons, background = "@drawable/reseam_player_button_circle_thin")
         addButtons("youtube_video_exploder_controls_bottom_ui_container", layouts.map { it.idName to it.boldResourcePath })
     } else addButtons("youtube_controls_bottom_ui_container", thinButtons)
+}
+
+private fun PatchRuntime.addTopControl(control: TopControl) {
+    val autoplay = resources.id("autonav_toggle")
+    resources.editXml("layout", "youtube_controls_layout") {
+        val next = root.children.single { resourceRef(it["android:layout_toStartOf"].orEmpty())?.toLong() == autoplay }
+        XmlDocument.compile(bundledResource(control.resourcePath).toString(Charsets.UTF_8)).use { source ->
+            root.insertBefore(adopt(source.root), next)
+        }
+        next["android:layout_toStartOf"] = "@id/${control.idName}"
+    }
+    playerLayoutInitializer
+        .point("autoplay switch id") { literal(autoplay) }
+        .next { invokeVirtual { name("findViewById"); params(Type.Int); returns(Type.View) } }
+        .captureArgumentAs("controls", 0, Type.View)
+        .before { call(control.initializer, capture("controls")) }
 }
 
 private fun PatchRuntime.addDrawable(name: String, content: ByteArray) =

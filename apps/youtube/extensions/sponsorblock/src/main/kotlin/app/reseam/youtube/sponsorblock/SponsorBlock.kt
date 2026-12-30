@@ -11,11 +11,14 @@ import android.graphics.Paint
 import android.graphics.Rect
 import android.view.View
 import android.view.ViewGroup
+import app.reseam.bundle.identifier
 import app.reseam.bundle.mainThreadHandler
 import app.reseam.runtime.Export
 import app.reseam.youtube.controls.PlayerControls
 import app.reseam.youtube.controls.playerControlButton
+import app.reseam.youtube.core.dp
 import app.reseam.youtube.player.PlayerType
+import app.reseam.youtube.settings.AppearanceSettings
 import app.reseam.youtube.settings.VideoSettings
 import app.reseam.youtube.settings.YouTubeStrings
 import app.reseam.youtube.sponsorblock.common.Segment
@@ -64,23 +67,36 @@ fun playerView(view: View) {
 }
 
 @Export
-fun initializeMenuButton(root: View) {
+fun initializeMenuButton(root: View) = addMenuButton(root, "reseam_sponsorblock_button", "BOTTOM")
+
+@Export
+fun initializeTopMenuButton(root: View) = addMenuButton(root, "reseam_sponsorblock_top_button", "TOP")
+
+private fun addMenuButton(root: View, id: String, place: String) {
     playerControlButton(
         root,
-        "reseam_sponsorblock_button",
+        id,
         description = YouTubeStrings.sponsorblockMenuDescription,
         enabled = {
-            SponsorBlockPlayback.isActive &&
+            VideoSettings.sbButtonPlace.value == place &&
+                SponsorBlockPlayback.isActive &&
                 (VideoSettings.sbVotingButton.value || VideoSettings.sbCreateNewSegment.value)
         },
         longClick = { overlay.get()?.markSegment() },
     ) {
         overlay.get()?.showMenu()
+    }?.let { button ->
+        if (VideoSettings.sbButtonIcon.value == "LOGO")
+            button.setIcon(root.context.identifier("reseam_sponsorblock_logo", "drawable"))
     }
 }
 
 internal fun offerUndo(segment: Segment, from: Long, target: Long) {
     overlay.get()?.offerUndo(segment, from, target)
+}
+
+internal fun refreshPanel() {
+    overlay.get()?.refreshPanel()
 }
 
 internal fun updateOverlay(segment: Segment?) {
@@ -92,6 +108,7 @@ fun drawSegments(canvas: Canvas, bar: Rect?) {
     if (!SponsorBlockPlayback.isActive || bar == null || bar.isEmpty) return
     val length = VideoInformation.videoLength
     if (length <= 0) return
+    val overhang = if (AppearanceSettings.sbTallSegments.value) dp(1f) else 0
     SponsorBlockSession.segments
         .filterNot { it.isIgnored }
         .forEach { segment ->
@@ -100,9 +117,9 @@ fun drawSegments(canvas: Canvas, bar: Rect?) {
             paint.color = segment.category.color
             canvas.drawRect(
                 left,
-                bar.top.toFloat(),
+                (bar.top - overhang).toFloat(),
                 maxOf(left + 2, right),
-                bar.bottom.toFloat(),
+                (bar.bottom + overhang).toFloat(),
                 paint,
             )
         }

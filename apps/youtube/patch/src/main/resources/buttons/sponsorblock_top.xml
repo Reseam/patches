@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-FileCopyrightText: 2026 Reseam contributors <https://reseam.app> -->
+<!-- SPDX-License-Identifier: AGPL-3.0-or-later -->
+<com.google.android.libraries.youtube.common.ui.TouchImageView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/reseam_sponsorblock_top_button"
+    style="@style/YouTubePlayerButton"
+    android:layout_width="@dimen/controls_overlay_action_button_size"
+    android:layout_height="@dimen/controls_overlay_action_button_size"
+    android:layout_marginTop="2.0dp"
+    android:layout_alignParentTop="true"
+    android:layout_alignWithParentIfMissing="true"
+    android:layout_toStartOf="@+id/autonav_toggle"
+    android:scaleType="center"
+    android:src="@drawable/reseam_sponsorblock"
+    android:tint="@color/reseam_player_button"
+    android:visibility="gone" />

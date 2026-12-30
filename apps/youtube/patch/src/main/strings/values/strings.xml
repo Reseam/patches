@@ -58,6 +58,8 @@
     <string name="search_inside_channels_description">Searches made on a channel page show only that channel\'s videos.</string>
     <string name="seekbar">Seekbar</string>
     <string name="seekbar_description">Hides the seekbar or changes how seeking works.</string>
+    <string name="hide_seekbar_labels">Hide seekbar labels</string>
+    <string name="hide_seekbar_labels_description">Keeps the skipped seconds and the hold speed from covering the seekbar.</string>
     <string name="swipe_controls">Swipe controls</string>
     <string name="swipe_controls_description">Adds volume, brightness, speed and seek gestures in fullscreen, and swipes to the next or previous video.</string>
     <string name="unlock_downloads">Allow downloads</string>
@@ -90,6 +92,7 @@
     <string name="continue_watching_description">Shows or hides the miniplayer with your last unfinished video when YouTube starts.</string>
     <string name="disable_ambient_mode">Disable ambient mode</string>
     <string name="disable_ambient_mode_description">Stops the glow behind the player.</string>
+    <string name="ambient_mode_in_light_theme">Show ambient mode in light theme</string>
     <string name="ambient_mode_in_light_theme_description">Lets the glow behind the player show in light theme too.</string>
     <string name="disable_fullscreen_ambient_mode">Disable fullscreen ambient mode</string>
     <string name="disable_fullscreen_ambient_mode_description">Stops the glow behind the video in fullscreen.</string>
@@ -97,6 +100,10 @@
     <string name="disable_sign_in_to_tv_popup_description">Hides the prompt to sign in to a TV on your network.</string>
     <string name="miniplayer">Miniplayer</string>
     <string name="miniplayer_description">Changes the miniplayer\'s size, buttons and text, or turns it off.</string>
+    <string name="miniplayer_seek_buttons">Miniplayer seek buttons</string>
+    <string name="miniplayer_seek_buttons_description">Shows back and forward buttons in the miniplayer.</string>
+    <string name="miniplayer_style">Miniplayer style</string>
+    <string name="miniplayer_style_description">Lets you choose between the miniplayers YouTube has.</string>
     <string name="navigation_buttons">Navigation bar</string>
     <string name="navigation_buttons_description">Hides or changes the buttons of the navigation bar and the top bar.</string>
     <string name="open_videos_fullscreen">Open videos fullscreen</string>
@@ -215,6 +222,8 @@
     <string name="hide_player_overlay_buttons_description">Hides chosen buttons over the player.</string>
     <string name="hide_related_video_overlay">Hide related videos overlay</string>
     <string name="hide_related_video_overlay_description">Hides related videos over the player.</string>
+    <string name="round_more_videos_cards">Round More videos cards</string>
+    <string name="round_more_videos_cards_description">Rounds the corners of the related videos you open over a fullscreen video.</string>
     <string name="hide_timestamp">Hide timestamp</string>
     <string name="hide_timestamp_description">Hides the elapsed and remaining time in the player.</string>
     <string name="hide_video_action_buttons">Hide video action buttons</string>
@@ -229,6 +238,10 @@
     <string name="shorts_history_description">Keeps Shorts you watch out of your watch history. The views don\'t count for the creator either.</string>
     <string name="hold_to_speed_up_shorts">Hold to speed up Shorts</string>
     <string name="hold_to_speed_up_shorts_description">Plays a Short faster while you hold it.</string>
+    <string name="thumb_like_button">Thumbs up on the Shorts like button</string>
+    <string name="thumb_like_button_description">Shows a thumb instead of a heart on the like button of Shorts.</string>
+    <string name="clear_screen_button">Clear screen button in Shorts</string>
+    <string name="clear_screen_button_description">Adds a button to Shorts that hides everything over the video.</string>
     <string name="shorts_autoplay">Shorts autoplay</string>
     <string name="shorts_autoplay_description">Plays the next Short when one ends.</string>
     <string name="disable_resuming_playback_on_return">Stay paused</string>

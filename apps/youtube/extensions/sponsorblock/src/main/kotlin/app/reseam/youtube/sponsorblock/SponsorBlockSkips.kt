@@ -23,7 +23,17 @@ internal object SponsorBlockSkips {
     var reverted: Undo? = null
         private set
 
+    /** Marked but not submitted, so it is skipped once and not counted. */
+    var preview: LongRange? = null
+
+    fun skipPreview(now: Long) {
+        val marked = preview?.takeIf { now in it } ?: return
+        preview = null
+        VideoInformation.seekTo(marked.last)
+    }
+
     fun reset() {
+        preview = null
         skipped.clear()
         counted.clear()
         reverted = null

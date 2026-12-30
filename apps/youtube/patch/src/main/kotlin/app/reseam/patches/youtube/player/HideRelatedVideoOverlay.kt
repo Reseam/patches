@@ -3,6 +3,7 @@
 
 package app.reseam.patches.youtube.player
 
+import app.reseam.patch.PatchRuntime
 import app.reseam.patch.Type
 import app.reseam.patch.classTarget
 import app.reseam.patch.method
@@ -23,13 +24,8 @@ val hideRelatedVideoOverlay = patch(YouTubePatchStrings.hideRelatedVideoOverlay)
     settings(youTubeSettings, section(YouTubeSettingsPages.Overlay, YouTubeStrings.sectionEndScreen, PlayerOverlaySettings.hideRelatedVideoOverlay))
 
     execute {
-        val parent = method("related-video layout parent") {
-            returns(Type.Void)
-            literals(resources.id("layout", "app_related_endscreen_results")?.toLong()
-                ?: error("layout/app_related_endscreen_results is missing"))
-        }
         val owner = classTarget("related-video layout class") {
-            bytecode.findClass(parent.owner) ?: error("The related-video layout class is missing")
+            bytecode.findClass(relatedVideosInflation().owner) ?: error("The related-video layout class is missing")
         }
         // The app has one three-argument related-results renderer in this owner; all three
         // arguments are stable even though the renderer's name is obfuscated.
@@ -42,4 +38,13 @@ val hideRelatedVideoOverlay = patch(YouTubePatchStrings.hideRelatedVideoOverlay)
             renderer.before { returnVoid() }
         }
     }
+}
+
+internal val PatchRuntime.relatedVideosLayout: Long
+    get() = resources.id("layout", "app_related_endscreen_results")?.toLong()
+        ?: error("layout/app_related_endscreen_results is missing")
+
+internal fun PatchRuntime.relatedVideosInflation() = method("related-video layout parent") {
+    returns(Type.Void)
+    literals(relatedVideosLayout)
 }

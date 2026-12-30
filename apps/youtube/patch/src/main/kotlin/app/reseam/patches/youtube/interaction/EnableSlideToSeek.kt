@@ -14,6 +14,7 @@ import app.reseam.patch.point
 import app.reseam.patch.points
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
+import app.reseam.patch.settings.valueOf
 import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.patches.youtube.core.YouTubeSettingsPages
 import app.reseam.patches.youtube.core.youTubeSettings
@@ -23,7 +24,7 @@ import app.reseam.youtube.settings.YouTubeStrings
 
 val enableSlideToSeek = patch {
     compatibleWith(YOUTUBE)
-    settings(youTubeSettings, section(YouTubeSettingsPages.Controls, YouTubeStrings.sectionSeekbar, PlayerControlsSettings.slideToSeek))
+    settings(youTubeSettings, section(YouTubeSettingsPages.Controls, YouTubeStrings.sectionSeekbar, PlayerControlsSettings.slideToSeek, PlayerControlsSettings.slideToSeekAtSpeed))
 
     execute {
         val abCheck = slideToSeekMethod
@@ -45,7 +46,7 @@ val enableSlideToSeek = patch {
                 .next { invokeVirtual { params(); returns(Type.Boolean) } }
                 .next { resultOf(Type.Boolean) }
                 .captureAs("playing", Type.Boolean)
-                .after { capture("playing").assign(bool(false)) }
+                .after { whenFalse(valueOf(PlayerControlsSettings.slideToSeekAtSpeed)) { capture("playing").assign(bool(false)) } }
 
             fastForwardGesture
                 .point { invokeVirtual { returns(Type.Boolean); params() } }

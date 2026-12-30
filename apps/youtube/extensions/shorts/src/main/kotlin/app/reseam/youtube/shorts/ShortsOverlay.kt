@@ -10,11 +10,12 @@ import app.reseam.youtube.litho.FilterGroup.ByteArrayFilterGroup
 import app.reseam.youtube.settings.AdsSettings
 import app.reseam.youtube.settings.ShortsSettings
 
-private val OVERLAY = listOf(1, 168777401, 5, 413471385, 1, 2041)
+internal const val OVERLAY_TREE = "reel_player_overlay"
+internal val OVERLAY = listOf(1, 168777401, 5, 413471385, 1, 2041)
 private val METADATA = listOf(1, 1198)
-private val ACTION_BAR = listOf(3, 1092)
+internal val ACTION_BAR = listOf(3, 1092)
 private const val INFO_PANEL = 2
-private const val ENTRIES = 1
+internal const val ENTRIES = 1
 
 private const val BADGE = 1147
 private const val CHANNEL_BAR = 1213
@@ -26,10 +27,11 @@ private const val PRODUCT_STICKER = 1478
 private const val DISCLOSURES = 2225
 private const val CAROUSEL = 2252
 
-private const val LIKE_BUTTON = 484585818
+internal const val LIKE_BUTTON = 484585818
 private const val SOUND_BUTTON = 462463609
-private const val TOGGLE_BUTTON = 479644279
-private const val BUTTON = 461054335
+internal const val TOGGLE_BUTTON = 479644279
+internal const val BUTTON = 461054335
+internal const val BUTTON_ICON = 2
 private const val BUTTON_ACCESSIBILITY_ID = 17
 
 private val saveIcon = ByteArrayFilterGroup(null, "_bookmark_")

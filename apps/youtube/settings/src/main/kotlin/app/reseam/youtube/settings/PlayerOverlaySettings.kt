@@ -20,6 +20,7 @@ object PlayerOverlaySettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val hideEndScreenCards by toggle(default = false)
     val hideEndScreenSuggestedVideo by toggle(default = false)
     val hideRelatedVideoOverlay by toggle(default = false)
+    val roundMoreVideosCards by toggle(default = false)
     val hideTimestamp by toggle(default = false)
     val disablePlayerPopupPanels by toggle(default = false)
     val disableRollingNumberAnimations by toggle(default = false)

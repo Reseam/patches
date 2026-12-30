@@ -77,6 +77,7 @@ internal object SponsorBlockPlayback {
         }
         val now = estimatedTime
         SponsorBlockSkips.expireUndo(now)
+        SponsorBlockSkips.skipPreview(now)
         val decisions =
             SponsorBlockSession.segments.map { segment ->
                 when (val decision = segment.playbackDecision(now)) {

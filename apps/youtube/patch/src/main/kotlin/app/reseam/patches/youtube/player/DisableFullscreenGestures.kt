@@ -27,10 +27,10 @@ internal val disableFullscreenGestures = patch {
     }
 }
 
-private const val SCALE_GESTURE = "android.view.ScaleGestureDetector"
+internal const val SCALE_GESTURE = "android.view.ScaleGestureDetector"
 
 // The video zoom starts its pinch where the fingers are; no other pinch in the player reads that.
-private val videoZoomPinchStart = method("video zoom pinch start") {
+internal val videoZoomPinchStart = method("video zoom pinch start") {
     params(SCALE_GESTURE)
     returns(Type.Void)
     calls { owner(SCALE_GESTURE); name("getFocusX") }

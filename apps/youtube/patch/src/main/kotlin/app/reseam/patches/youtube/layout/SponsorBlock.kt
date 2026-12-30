@@ -32,13 +32,14 @@ val sponsorBlock = patch(YouTubePatchStrings.sponsorBlock) {
             SponsorBlockSettings.sbPoiHighlight, SponsorBlockSettings.sbIntro, SponsorBlockSettings.sbOutro,
             SponsorBlockSettings.sbPreview, SponsorBlockSettings.sbHook, SponsorBlockSettings.sbFiller,
             SponsorBlockSettings.sbMusicOfftopic,
-            VideoSettings.sbVotingButton, VideoSettings.sbCreateNewSegment, VideoSettings.sbPrivateUserId,
-            VideoSettings.sbCompactSkipButton, VideoSettings.sbSquareLayout,
+            VideoSettings.sbVotingButton, VideoSettings.sbCreateNewSegment,
+            VideoSettings.sbButtonIcon, VideoSettings.sbButtonPlace, VideoSettings.sbPrivateUserId,
+            VideoSettings.sbSkipButtonPlace, VideoSettings.sbCompactSkipButton, VideoSettings.sbSquareLayout,
             VideoSettings.sbAutoHideSkipButton, VideoSettings.sbAutoHideSkipButtonDuration, VideoSettings.sbUndoSkipButton,
             SponsorBlockSettings.sbToastOnSkip, SponsorBlockSettings.sbToastOnConnectionError,
             SponsorBlockSettings.sbTrackSkipCount, SponsorBlockSettings.sbMinSegmentDuration,
             VideoSettings.sbVideoLengthWithoutSegments, SponsorBlockSettings.sbApiUrl),
-        section(YouTubeSettingsPages.Appearance, YouTubeStrings.sectionSponsorblockColors, AppearanceSettings.sbSponsorColor,
+        section(YouTubeSettingsPages.Appearance, YouTubeStrings.sectionSponsorblockColors, AppearanceSettings.sbTallSegments, AppearanceSettings.sbSponsorColor,
             AppearanceSettings.sbSelfpromoColor, AppearanceSettings.sbInteractionColor, AppearanceSettings.sbPoiHighlightColor,
             AppearanceSettings.sbIntroColor, AppearanceSettings.sbOutroColor, AppearanceSettings.sbPreviewColor,
             AppearanceSettings.sbHookColor, AppearanceSettings.sbFillerColor, AppearanceSettings.sbMusicOfftopicColor))
@@ -46,9 +47,12 @@ val sponsorBlock = patch(YouTubePatchStrings.sponsorBlock) {
     execute {
         resources.addId("reseam_sponsorblock_button")
         registerPlayerControlIcon("reseam_sponsorblock", "/buttons/reseam_sponsorblock.xml", "/buttons/bold/reseam_sponsorblock.xml")
+        registerPlayerControlIcon("reseam_sponsorblock_logo", "/buttons/reseam_sponsorblock_logo.xml", "/buttons/reseam_sponsorblock_logo.xml")
         registerPlayerControlLayout("/buttons/sponsorblock.xml", "/buttons/bold/sponsorblock.xml",
             "reseam_sponsorblock_button", position = 6)
         registerPlayerControlInitializer(SponsorBlock.initializeMenuButton)
+        resources.addId("reseam_sponsorblock_top_button")
+        registerTopPlayerControl("/buttons/sponsorblock_top.xml", "reseam_sponsorblock_top_button", SponsorBlock.initializeTopMenuButton)
 
         videoStageEventConstructor.before {
             whenNotNull(param(1)) { SponsorBlockSession.setVideo(param(1).call(videoIdGetter), param(4)) }

@@ -25,6 +25,12 @@ object VideoQuality {
 
     const val AUTOMATIC = -2
 
+    private const val DEFAULT_FRAME_RATE = 30
+
+    /** Only names of faster qualities carry their frame rate. */
+    val frameRate: Int
+        get() = current?.patch_getQualityName()?.substringAfter('p')?.takeWhile(Char::isDigit)?.toIntOrNull() ?: DEFAULT_FRAME_RATE
+
     val onChange = Event<Option?>()
 
     private var menu: Menu? = null

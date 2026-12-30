@@ -16,16 +16,24 @@ import app.reseam.youtube.settings.PlayerSettings
 import java.lang.ref.WeakReference
 
 private const val DEFAULT_ZOOM_PERCENT = 125f
+private const val SMALLEST_SCALE = 0.25f
+private const val LARGEST_SHRUNK_SCALE = 0.9f
 
 private val main = mainThreadHandler()
 
 // The player can switch to fullscreen without laying the video out again.
 private var videoView = WeakReference<View>(null)
 
+// Outlives YouTube's own zoom, which ends with each video.
+private var keepsShrunk = false
+
 @Export
 fun initialize() {
     VideoState.onChange.add(::exitAtEnd)
-    PlayerType.onChange.add { main.post { videoView.get()?.let(::layoutVideo) } }
+    PlayerType.onChange.add { type ->
+        if (type != PlayerType.WATCH_WHILE_FULLSCREEN) keepsShrunk = false
+        main.post { videoView.get()?.let(::layoutVideo) }
+    }
 }
 
 private fun exitAtEnd(state: VideoState) {
@@ -50,9 +58,11 @@ fun layoutVideo(video: View) {
 private fun fullscreenScale(video: View, parent: View): Pair<Float, Float> {
     val widthScale = parent.width / video.width.toFloat()
     val heightScale = parent.height / video.height.toFloat()
+    // Above 1 while a pinch keeps the video smaller than the screen.
+    val shrunk = minOf(widthScale, heightScale).coerceAtLeast(1f)
     return when (PlayerSettings.fullscreenVideoSize.value) {
-        "FILL" -> maxOf(widthScale, heightScale).let { it to it }
-        "STRETCH" -> widthScale to heightScale
+        "FILL" -> (maxOf(widthScale, heightScale) / shrunk).let { it to it }
+        "STRETCH" -> widthScale / shrunk to heightScale / shrunk
         "ZOOM" -> {
             val percent = PlayerSettings.fullscreenVideoZoom.value.toFloatOrNull() ?: DEFAULT_ZOOM_PERCENT
             (percent.coerceIn(100f, 400f) / 100).let { it to it }
@@ -69,3 +79,23 @@ private fun fullscreenOffset(video: View, parent: View): Float {
         else -> 0f
     }
 }
+
+@Export
+fun smallestScale(original: Float): Float =
+    if (PlayerType.current == PlayerType.WATCH_WHILE_FULLSCREEN) SMALLEST_SCALE else original
+
+/** YouTube only keeps sizes above the full one, so a shrunk video has to compare as larger. */
+@Export
+fun compareToFullSize(original: Int, scale: Float): Int = if (scale < LARGEST_SHRUNK_SCALE) 1 else original
+
+@Export
+fun onPinch(scale: Float) {
+    keepsShrunk = scale < LARGEST_SHRUNK_SCALE
+}
+
+@Export
+fun onReset() {
+    keepsShrunk = false
+}
+
+@Export fun keepsShrunkSize(): Boolean = keepsShrunk
