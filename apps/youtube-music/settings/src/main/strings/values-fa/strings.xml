@@ -52,11 +52,13 @@
     <string name="force_portrait">اجبار به حالت عمودی</string>
     <string name="force_portrait_summary">با چرخاندن تلفن، برنامه را در حالت عمودی نگه می‌دارد.</string>
     <string name="hide_cast_button">پنهان کردن دکمهٔ ارسال محتوا</string>
+    <string name="hide_ask_music_button">پنهان کردن دکمهٔ «پرسیدن از Music»</string>
     <string name="hide_search_button">پنهان کردن دکمهٔ جستجو</string>
     <string name="hide_history_button">پنهان کردن دکمهٔ سابقه</string>
     <string name="hide_activity_feed_button">پنهان کردن دکمهٔ فید فعالیت</string>
     <string name="miniplayer_previous_button">دکمهٔ قبلی</string>
     <string name="miniplayer_next_button">دکمهٔ بعدی</string>
+    <string name="miniplayer_cover_color">استفاده از رنگ جلد</string>
     <string name="hide_menu_play_next">پنهان کردن «پخش بعدی»</string>
     <string name="hide_menu_save_to_playlist">پنهان کردن «ذخیره در فهرست پخش»</string>
     <string name="hide_menu_share">پنهان کردن «هم‌رسانی»</string>
@@ -109,7 +111,7 @@
     <string name="page_ads">تبلیغات</string>
     <string name="page_ads_summary">تبلیغات و درخواست‌های Premium</string>
     <string name="page_interface">رابط کاربری</string>
-    <string name="page_interface_summary">پیمایش، دکمه‌ها و صفحهٔ شروع</string>
+    <string name="page_interface_summary">پیمایش، دکمه‌ها، زمینه، قلم و صفحهٔ شروع</string>
     <string name="page_advanced">پیشرفته</string>
     <string name="page_advanced_summary">جریان‌ها، حریم خصوصی و عیب‌یابی</string>
     <string name="page_interface_menus">منوها</string>
@@ -162,7 +164,7 @@
     <string name="lyrics_from_lrc_lib_summary">برای آهنگ‌های بدون متن در YouTube Music. LRCLIB نام، هنرمند و مدت آهنگ را دریافت می‌کند.</string>
     <string name="section_lyrics">متن ترانه</string>
     <string name="lyrics_translator">ترجمهٔ متن ترانه</string>
-    <string name="lyrics_translator_summary">زیر هر سطر ترجمه‌ای نشان می‌دهد. سرویسی که انتخاب می‌کنید متن ترانه را دریافت می‌کند.</string>
+    <string name="lyrics_translator_summary">به‌جای دکمهٔ ترجمهٔ YouTube Music، زیر هر سطر ترجمه‌ای نشان می‌دهد. سرویسی که انتخاب می‌کنید متن ترانه را دریافت می‌کند.</string>
     <string name="lyrics_translator_none">هیچ‌کدام</string>
     <string name="lyrics_translator_ai">هوش مصنوعی با کلید خودتان</string>
     <string name="lyrics_language">ترجمه به</string>
@@ -186,7 +188,11 @@
     <string name="loop_part_start">تکرار</string>
     <string name="loop_part_stop">توقف تکرار</string>
     <string name="loop_part_invalid">پایانی را انتخاب کنید که دست‌کم یک ثانیه پس از آغاز باشد.</string>
+    <string name="unlock_song_video_switch">باز کردن جابه‌جایی بین آهنگ و ویدیو</string>
+    <string name="unlock_song_video_switch_summary">آهنگ‌ها و ویدیوهای هنرمندِ در حال پخش را بدون حساب شما از YouTube Music می‌پرسد. اگر هیچ‌کدام همان عنوان را نداشته باشد، دکمهٔ جابه‌جایی خاکستری می‌ماند.</string>
     <string name="exit_fullscreen_at_end">خروج از تمام‌صفحه پس از پایان ویدیو</string>
+    <string name="zoom_videos">بزرگ‌نمایی ویدیو با دو انگشت</string>
+    <string name="zoom_videos_summary">در حالت تمام‌صفحه. با دو انگشت می‌توانید ویدیو را جابه‌جا هم کنید.</string>
     <string name="cast_to_speakers">ارسال به بلندگو</string>
     <string name="cast_to_speakers_summary">برای ارسال محتوای خود برنامه که به GmsCore نیاز دارد. «ارسال محتوا بدون تبلیغ» هم با بلندگوها کار می‌کند.</string>
     <string name="section_casting">ارسال محتوا</string>
@@ -196,4 +202,11 @@
     <string name="section_network">شبکه</string>
     <string name="kids_miniplayer">پخش ویدیوهای کودکان در پخش‌کنندهٔ کوچک</string>
     <string name="kids_miniplayer_summary">YouTube Music ویدیوهای مخصوص کودکان را در آنجا مکث می‌کند.</string>
+    <string name="material_you">Material You</string>
+    <string name="material_you_summary">رنگ‌های پس‌زمینه را از کاغذدیواری شما می‌گیرد.</string>
+    <string name="section_theme">زمینه</string>
+    <string name="background">پس‌زمینه</string>
+    <string name="custom_background">پس‌زمینهٔ سفارشی</string>
+    <string name="text_color">متن و نمادها</string>
+    <string name="player_button_color">دکمه‌های پخش‌کننده</string>
 </resources>

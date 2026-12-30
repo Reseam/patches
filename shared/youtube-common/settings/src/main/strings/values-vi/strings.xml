@@ -7,6 +7,8 @@
     <string name="debug_logging_summary">Ghi lại hoạt động của Reseam vào nhật ký Android.</string>
     <string name="sanitize_sharing_links">Làm sạch đường liên kết chia sẻ</string>
     <string name="sanitize_sharing_links_summary">Xóa thông tin theo dõi khỏi đường liên kết bạn chia sẻ.</string>
+    <string name="discord_status">Trạng thái Discord</string>
+    <string name="discord_status_summary">Người khác có thể thấy trên Discord nội dung bạn đang phát. Ứng dụng Discord phải được cài đặt và đã đăng nhập.</string>
     <string name="force_original_audio">Buộc dùng âm thanh gốc</string>
     <string name="force_original_audio_summary">Phát âm thanh gốc thay vì bản lồng tiếng.</string>
     <string name="disable_hdr_video">Tắt video HDR</string>
@@ -18,6 +20,15 @@
     <string name="force_avc_codec">Buộc dùng bộ mã hóa AVC</string>
     <string name="force_avc_codec_summary">Tắt VP9 và AV1, giúp tiết kiệm pin và giới hạn video ở 1080p.</string>
     <string name="custom_branding_icon_custom">Tùy chỉnh</string>
+    <string name="background_default">Mặc định</string>
+    <string name="background_black">Đen tuyền</string>
+    <string name="background_graphite">Than chì</string>
+    <string name="background_navy">Xanh navy</string>
+    <string name="background_forest">Xanh rừng</string>
+    <string name="background_plum">Tím mận</string>
+    <string name="background_wine">Đỏ rượu vang</string>
+    <string name="background_coffee">Nâu cà phê</string>
+    <string name="background_custom">Tùy chỉnh</string>
     <string name="experiment_flags_saved">Đã lưu <xliff:g id="file_name">%1$s</xliff:g> vào Tệp đã tải xuống</string>
     <string name="experiment_flags_failed">Không lưu được cờ thử nghiệm</string>
     <string name="segment_behaviors_skip">Tự động bỏ qua</string>

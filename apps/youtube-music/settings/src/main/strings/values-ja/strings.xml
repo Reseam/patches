@@ -52,11 +52,13 @@
     <string name="force_portrait">縦向きに固定</string>
     <string name="force_portrait_summary">スマートフォンを回転させても、アプリを縦向きのままにします。</string>
     <string name="hide_cast_button">キャストボタンを非表示</string>
+    <string name="hide_ask_music_button">「Music リクエスト」ボタンを非表示</string>
     <string name="hide_search_button">検索ボタンを非表示</string>
     <string name="hide_history_button">履歴ボタンを非表示</string>
     <string name="hide_activity_feed_button">アクティビティフィードボタンを非表示</string>
     <string name="miniplayer_previous_button">前へボタン</string>
     <string name="miniplayer_next_button">次へボタン</string>
+    <string name="miniplayer_cover_color">ジャケットの色を使用</string>
     <string name="hide_menu_play_next">「次に再生」を非表示</string>
     <string name="hide_menu_save_to_playlist">「プレイリストに保存」を非表示</string>
     <string name="hide_menu_share">「共有」を非表示</string>
@@ -109,7 +111,7 @@
     <string name="page_ads">広告</string>
     <string name="page_ads_summary">広告と Premium の案内</string>
     <string name="page_interface">インターフェース</string>
-    <string name="page_interface_summary">ナビゲーション、ボタン、開始ページ</string>
+    <string name="page_interface_summary">ナビゲーション、ボタン、テーマ、フォント、開始ページ</string>
     <string name="page_advanced">詳細設定</string>
     <string name="page_advanced_summary">ストリーム、プライバシー、診断</string>
     <string name="page_interface_menus">メニュー</string>
@@ -162,7 +164,7 @@
     <string name="lyrics_from_lrc_lib_summary">YouTube Music に歌詞がない曲が対象です。曲名、アーティスト、長さが LRCLIB に送られます。</string>
     <string name="section_lyrics">歌詞</string>
     <string name="lyrics_translator">歌詞を翻訳</string>
-    <string name="lyrics_translator_summary">各行の下に翻訳を表示します。選んだサービスに歌詞が送られます。</string>
+    <string name="lyrics_translator_summary">YouTube Music の翻訳ボタンの代わりに、各行の下に翻訳を表示します。選んだサービスに歌詞が送られます。</string>
     <string name="lyrics_translator_none">なし</string>
     <string name="lyrics_translator_ai">自分のキーで使う AI</string>
     <string name="lyrics_language">翻訳先</string>
@@ -186,7 +188,11 @@
     <string name="loop_part_start">リピート</string>
     <string name="loop_part_stop">リピートを停止</string>
     <string name="loop_part_invalid">終了は開始の 1 秒以上後にしてください。</string>
+    <string name="unlock_song_video_switch">曲と動画の切り替えを利用可能にする</string>
+    <string name="unlock_song_video_switch_summary">再生中のアーティストの曲と動画を、アカウントなしで YouTube Music に問い合わせます。同じタイトルのものがない場合、切り替えボタンは灰色のままです。</string>
     <string name="exit_fullscreen_at_end">動画の終了時に全画面を終了</string>
+    <string name="zoom_videos">2 本の指で動画をズーム</string>
+    <string name="zoom_videos_summary">全画面で使えます。2 本の指で動画の移動もできます。</string>
     <string name="cast_to_speakers">スピーカーにキャスト</string>
     <string name="cast_to_speakers_summary">GmsCore が必要な、アプリ本来のキャスト用です。「広告なしでキャスト」もスピーカーで使えます。</string>
     <string name="section_casting">キャスト</string>
@@ -196,4 +202,11 @@
     <string name="section_network">ネットワーク</string>
     <string name="kids_miniplayer">子ども向け動画をミニプレーヤーで再生</string>
     <string name="kids_miniplayer_summary">YouTube Music はそこで子ども向け動画を一時停止します。</string>
+    <string name="material_you">Material You</string>
+    <string name="material_you_summary">壁紙から背景の色を取り込みます。</string>
+    <string name="section_theme">テーマ</string>
+    <string name="background">背景</string>
+    <string name="custom_background">カスタム背景</string>
+    <string name="text_color">テキストとアイコン</string>
+    <string name="player_button_color">プレーヤーのボタン</string>
 </resources>

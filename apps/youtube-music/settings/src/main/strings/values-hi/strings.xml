@@ -52,11 +52,13 @@
     <string name="force_portrait">हमेशा पोर्ट्रेट रखें</string>
     <string name="force_portrait_summary">फ़ोन घुमाने पर भी ऐप को पोर्ट्रेट में रखता है।</string>
     <string name="hide_cast_button">कास्ट बटन छिपाएँ</string>
+    <string name="hide_ask_music_button">“Music से कहें” बटन छिपाएँ</string>
     <string name="hide_search_button">खोज बटन छिपाएँ</string>
     <string name="hide_history_button">इतिहास बटन छिपाएँ</string>
     <string name="hide_activity_feed_button">एक्टिविटी फ़ीड बटन छिपाएँ</string>
     <string name="miniplayer_previous_button">पिछला बटन</string>
     <string name="miniplayer_next_button">अगला बटन</string>
+    <string name="miniplayer_cover_color">कवर का रंग इस्तेमाल करें</string>
     <string name="hide_menu_play_next">\"अगला चलाएँ\" छिपाएँ</string>
     <string name="hide_menu_save_to_playlist">\"प्लेलिस्ट में सेव करें\" छिपाएँ</string>
     <string name="hide_menu_share">\"शेयर करें\" छिपाएँ</string>
@@ -109,7 +111,7 @@
     <string name="page_ads">विज्ञापन</string>
     <string name="page_ads_summary">विज्ञापन और Premium के सुझाव</string>
     <string name="page_interface">इंटरफ़ेस</string>
-    <string name="page_interface_summary">नेविगेशन, बटन और शुरुआती पेज</string>
+    <string name="page_interface_summary">नेविगेशन, बटन, थीम, फ़ॉन्ट और शुरुआती पेज</string>
     <string name="page_advanced">एडवांस</string>
     <string name="page_advanced_summary">स्ट्रीम, निजता और डायग्नोस्टिक्स</string>
     <string name="page_interface_menus">मेन्यू</string>
@@ -162,7 +164,7 @@
     <string name="lyrics_from_lrc_lib_summary">YouTube Music पर बिना बोल वाले गानों के लिए। LRCLIB को गाने का नाम, कलाकार और अवधि मिलती है।</string>
     <string name="section_lyrics">बोल</string>
     <string name="lyrics_translator">बोल का अनुवाद करें</string>
-    <string name="lyrics_translator_summary">हर लाइन के नीचे अनुवाद दिखाता है। आपकी चुनी हुई सेवा को बोल मिलते हैं।</string>
+    <string name="lyrics_translator_summary">YouTube Music के अनुवाद बटन की जगह हर लाइन के नीचे अनुवाद दिखाता है। आपकी चुनी हुई सेवा को बोल मिलते हैं।</string>
     <string name="lyrics_translator_none">कोई नहीं</string>
     <string name="lyrics_translator_ai">आपकी अपनी key वाला AI</string>
     <string name="lyrics_language">इसमें अनुवाद करें</string>
@@ -186,7 +188,11 @@
     <string name="loop_part_start">दोहराएँ</string>
     <string name="loop_part_stop">दोहराना बंद करें</string>
     <string name="loop_part_invalid">अंत को शुरुआत से कम से कम एक सेकंड बाद चुनें।</string>
+    <string name="unlock_song_video_switch">गाने और वीडियो के बीच स्विच अनलॉक करें</string>
+    <string name="unlock_song_video_switch_summary">चल रहे कलाकार के गाने और वीडियो YouTube Music से आपके खाते के बिना पूछता है। अगर किसी का शीर्षक एक जैसा नहीं है, तो स्विच धूसर रहता है।</string>
     <string name="exit_fullscreen_at_end">वीडियो खत्म होने पर फ़ुल स्क्रीन से निकलें</string>
+    <string name="zoom_videos">दो उंगलियों से वीडियो ज़ूम करें</string>
+    <string name="zoom_videos_summary">फ़ुल स्क्रीन में। दो उंगलियों से वीडियो को खिसका भी सकते हैं।</string>
     <string name="cast_to_speakers">स्पीकर पर कास्ट करें</string>
     <string name="cast_to_speakers_summary">ऐप की अपनी कास्टिंग के लिए, जिसे GmsCore चाहिए। बिना विज्ञापन कास्ट करें भी स्पीकर पर काम करता है।</string>
     <string name="section_casting">कास्टिंग</string>
@@ -196,4 +202,11 @@
     <string name="section_network">नेटवर्क</string>
     <string name="kids_miniplayer">बच्चों के वीडियो मिनीप्लेयर में चलाएँ</string>
     <string name="kids_miniplayer_summary">YouTube Music वहाँ बच्चों के लिए बने वीडियो रोक देता है।</string>
+    <string name="material_you">Material You</string>
+    <string name="material_you_summary">बैकग्राउंड के रंग आपके वॉलपेपर से लेता है।</string>
+    <string name="section_theme">थीम</string>
+    <string name="background">बैकग्राउंड</string>
+    <string name="custom_background">कस्टम बैकग्राउंड</string>
+    <string name="text_color">टेक्स्ट और आइकॉन</string>
+    <string name="player_button_color">प्लेयर के बटन</string>
 </resources>

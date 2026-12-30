@@ -6,4 +6,6 @@
     <string name="custom_branding_custom_name_description">Добавляет это название в варианты названия приложения и делает его названием по умолчанию.</string>
     <string name="custom_branding_custom_icon">Свой значок</string>
     <string name="custom_branding_custom_icon_description">Папка с папками от mipmap-mdpi до mipmap-xxxhdpi, в каждой foreground.png и background.png. Добавляет значок в варианты и делает его значком по умолчанию.</string>
+    <string name="discord_status">Статус в Discord</string>
+    <string name="discord_status_description">Показывает другим в Discord, что вы слушаете или смотрите, с названием, исполнителем или каналом и обложкой, через установленное приложение Discord.</string>
 </resources>

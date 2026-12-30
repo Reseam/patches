@@ -6,4 +6,6 @@
     <string name="custom_branding_custom_name_description">Bu adı uygulama adı seçeneklerine ekler ve varsayılan yapar.</string>
     <string name="custom_branding_custom_icon">Özel simge</string>
     <string name="custom_branding_custom_icon_description">Her birinde foreground.png ve background.png bulunan mipmap-mdpi ile mipmap-xxxhdpi arası klasörleri içeren bir klasör. Simgeyi seçeneklere ekler ve varsayılan yapar.</string>
+    <string name="discord_status">Discord durumu</string>
+    <string name="discord_status_description">Oynattığınız içeriği başlık, sanatçı veya kanal ve kapakla birlikte, yüklü Discord uygulaması üzerinden Discord\'daki diğer kişilere gösterir.</string>
 </resources>

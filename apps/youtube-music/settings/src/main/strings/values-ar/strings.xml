@@ -52,11 +52,13 @@
     <string name="force_portrait">فرض الوضع العمودي</string>
     <string name="force_portrait_summary">يُبقي التطبيق في الوضع العمودي عند تدوير هاتفك.</string>
     <string name="hide_cast_button">إخفاء زر البث</string>
+    <string name="hide_ask_music_button">إخفاء زر «اطلب من Music»</string>
     <string name="hide_search_button">إخفاء زر البحث</string>
     <string name="hide_history_button">إخفاء زر السجلّ</string>
     <string name="hide_activity_feed_button">إخفاء زر خلاصة النشاط</string>
     <string name="miniplayer_previous_button">زر السابق</string>
     <string name="miniplayer_next_button">زر التالي</string>
+    <string name="miniplayer_cover_color">استخدام لون الغلاف</string>
     <string name="hide_menu_play_next">إخفاء «تشغيل التالي»</string>
     <string name="hide_menu_save_to_playlist">إخفاء «حفظ في قائمة تشغيل»</string>
     <string name="hide_menu_share">إخفاء «مشاركة»</string>
@@ -109,7 +111,7 @@
     <string name="page_ads">الإعلانات</string>
     <string name="page_ads_summary">الإعلانات ودعوات Premium</string>
     <string name="page_interface">الواجهة</string>
-    <string name="page_interface_summary">التنقل والأزرار وصفحة البدء</string>
+    <string name="page_interface_summary">التنقل والأزرار والمظهر والخط وصفحة البدء</string>
     <string name="page_advanced">متقدّم</string>
     <string name="page_advanced_summary">البث والخصوصية والتشخيص</string>
     <string name="page_interface_menus">القوائم</string>
@@ -162,7 +164,7 @@
     <string name="lyrics_from_lrc_lib_summary">للأغاني التي لا تتوفر كلماتها على YouTube Music. يتلقى LRCLIB عنوان الأغنية والفنان والمدة.</string>
     <string name="section_lyrics">كلمات الأغاني</string>
     <string name="lyrics_translator">ترجمة كلمات الأغاني</string>
-    <string name="lyrics_translator_summary">يعرض ترجمة أسفل كل سطر. تتلقى الخدمة التي تختارها كلمات الأغنية.</string>
+    <string name="lyrics_translator_summary">يعرض ترجمة أسفل كل سطر بدلًا من زر الترجمة في YouTube Music. تتلقى الخدمة التي تختارها كلمات الأغنية.</string>
     <string name="lyrics_translator_none">بلا</string>
     <string name="lyrics_translator_ai">ذكاء اصطناعي بمفتاحك الخاص</string>
     <string name="lyrics_language">الترجمة إلى</string>
@@ -186,7 +188,11 @@
     <string name="loop_part_start">تكرار</string>
     <string name="loop_part_stop">إيقاف التكرار</string>
     <string name="loop_part_invalid">اختر نهاية بعد البداية بثانية واحدة على الأقل.</string>
+    <string name="unlock_song_video_switch">فتح التبديل بين الأغنية والفيديو</string>
+    <string name="unlock_song_video_switch_summary">يطلب من YouTube Music أغاني الفنان الذي تستمع إليه وفيديوهاته دون حسابك. يبقى زر التبديل رماديًا إذا لم يكن لأيٍّ منها العنوان نفسه.</string>
     <string name="exit_fullscreen_at_end">الخروج من ملء الشاشة عند انتهاء الفيديو</string>
+    <string name="zoom_videos">تكبير الفيديوهات بإصبعين</string>
+    <string name="zoom_videos_summary">في وضع ملء الشاشة. يمكنك أيضًا تحريك الفيديو بإصبعين.</string>
     <string name="cast_to_speakers">البث إلى مكبرات الصوت</string>
     <string name="cast_to_speakers_summary">للبث الخاص بالتطبيق نفسه، الذي يحتاج إلى GmsCore. يصل «البث بدون إعلانات» إلى مكبرات الصوت أيضًا.</string>
     <string name="section_casting">البث</string>
@@ -196,4 +202,11 @@
     <string name="section_network">الشبكة</string>
     <string name="kids_miniplayer">تشغيل فيديوهات الأطفال في المشغّل المصغّر</string>
     <string name="kids_miniplayer_summary">يوقف YouTube Music هناك الفيديوهات المخصّصة للأطفال مؤقتًا.</string>
+    <string name="material_you">Material You</string>
+    <string name="material_you_summary">يأخذ ألوان الخلفية من خلفية شاشتك.</string>
+    <string name="section_theme">المظهر</string>
+    <string name="background">الخلفية</string>
+    <string name="custom_background">خلفية مخصصة</string>
+    <string name="text_color">النص والأيقونات</string>
+    <string name="player_button_color">أزرار المشغّل</string>
 </resources>

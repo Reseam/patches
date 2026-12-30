@@ -52,11 +52,13 @@
     <string name="force_portrait">Buộc hướng dọc</string>
     <string name="force_portrait_summary">Giữ ứng dụng ở hướng dọc khi bạn xoay điện thoại.</string>
     <string name="hide_cast_button">Ẩn nút truyền</string>
+    <string name="hide_ask_music_button">Ẩn nút Hỏi Music</string>
     <string name="hide_search_button">Ẩn nút tìm kiếm</string>
     <string name="hide_history_button">Ẩn nút nhật ký</string>
     <string name="hide_activity_feed_button">Ẩn nút nguồn cấp hoạt động</string>
     <string name="miniplayer_previous_button">Nút trước</string>
     <string name="miniplayer_next_button">Nút tiếp theo</string>
+    <string name="miniplayer_cover_color">Dùng màu của ảnh bìa</string>
     <string name="hide_menu_play_next">Ẩn Phát tiếp theo</string>
     <string name="hide_menu_save_to_playlist">Ẩn Lưu vào danh sách phát</string>
     <string name="hide_menu_share">Ẩn Chia sẻ</string>
@@ -109,7 +111,7 @@
     <string name="page_ads">Quảng cáo</string>
     <string name="page_ads_summary">Quảng cáo và lời nhắc Premium</string>
     <string name="page_interface">Giao diện người dùng</string>
-    <string name="page_interface_summary">Điều hướng, nút và trang bắt đầu</string>
+    <string name="page_interface_summary">Điều hướng, nút, giao diện, phông chữ và trang bắt đầu</string>
     <string name="page_advanced">Nâng cao</string>
     <string name="page_advanced_summary">Luồng phát, quyền riêng tư và chẩn đoán</string>
     <string name="page_interface_menus">Trình đơn</string>
@@ -162,7 +164,7 @@
     <string name="lyrics_from_lrc_lib_summary">Cho bài hát không có lời trên YouTube Music. LRCLIB nhận tên bài, nghệ sĩ và thời lượng.</string>
     <string name="section_lyrics">Lời bài hát</string>
     <string name="lyrics_translator">Dịch lời bài hát</string>
-    <string name="lyrics_translator_summary">Hiển thị bản dịch bên dưới mỗi dòng. Dịch vụ bạn chọn sẽ nhận lời bài hát.</string>
+    <string name="lyrics_translator_summary">Hiển thị bản dịch bên dưới mỗi dòng, thay cho nút dịch của YouTube Music. Dịch vụ bạn chọn sẽ nhận lời bài hát.</string>
     <string name="lyrics_translator_none">Không có</string>
     <string name="lyrics_translator_ai">AI dùng khóa của riêng bạn</string>
     <string name="lyrics_language">Dịch sang</string>
@@ -186,7 +188,11 @@
     <string name="loop_part_start">Lặp lại</string>
     <string name="loop_part_stop">Dừng lặp lại</string>
     <string name="loop_part_invalid">Chọn điểm kết thúc sau điểm bắt đầu ít nhất một giây.</string>
+    <string name="unlock_song_video_switch">Mở khóa chuyển đổi giữa bài hát và video</string>
+    <string name="unlock_song_video_switch_summary">Hỏi YouTube Music về bài hát và video của nghệ sĩ đang phát, không kèm tài khoản của bạn. Nút chuyển vẫn có màu xám khi không có mục nào trùng tên.</string>
     <string name="exit_fullscreen_at_end">Thoát toàn màn hình khi video kết thúc</string>
+    <string name="zoom_videos">Thu phóng video bằng hai ngón tay</string>
+    <string name="zoom_videos_summary">Ở chế độ toàn màn hình. Hai ngón tay cũng di chuyển được video.</string>
     <string name="cast_to_speakers">Truyền đến loa</string>
     <string name="cast_to_speakers_summary">Dành cho tính năng truyền của chính ứng dụng, cần GmsCore. Truyền không quảng cáo cũng dùng được với loa.</string>
     <string name="section_casting">Truyền</string>
@@ -196,4 +202,11 @@
     <string name="section_network">Mạng</string>
     <string name="kids_miniplayer">Phát video trẻ em trong trình phát thu nhỏ</string>
     <string name="kids_miniplayer_summary">YouTube Music tạm dừng video dành cho trẻ em ở đó.</string>
+    <string name="material_you">Material You</string>
+    <string name="material_you_summary">Lấy màu nền từ hình nền của bạn.</string>
+    <string name="section_theme">Giao diện</string>
+    <string name="background">Nền</string>
+    <string name="custom_background">Nền tùy chỉnh</string>
+    <string name="text_color">Văn bản và biểu tượng</string>
+    <string name="player_button_color">Nút trên trình phát</string>
 </resources>

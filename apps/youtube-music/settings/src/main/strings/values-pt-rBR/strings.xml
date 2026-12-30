@@ -52,11 +52,13 @@
     <string name="force_portrait">Forçar modo retrato</string>
     <string name="force_portrait_summary">Mantém o app em modo retrato quando você gira o celular.</string>
     <string name="hide_cast_button">Ocultar botão de transmitir</string>
+    <string name="hide_ask_music_button">Ocultar botão Pedir ao Music</string>
     <string name="hide_search_button">Ocultar botão de busca</string>
     <string name="hide_history_button">Ocultar botão de histórico</string>
     <string name="hide_activity_feed_button">Ocultar botão do feed de atividades</string>
     <string name="miniplayer_previous_button">Botão anterior</string>
     <string name="miniplayer_next_button">Botão próxima</string>
+    <string name="miniplayer_cover_color">Usar a cor da capa</string>
     <string name="hide_menu_play_next">Ocultar Tocar a seguir</string>
     <string name="hide_menu_save_to_playlist">Ocultar Salvar na playlist</string>
     <string name="hide_menu_share">Ocultar Compartilhar</string>
@@ -109,7 +111,7 @@
     <string name="page_ads">Anúncios</string>
     <string name="page_ads_summary">Anúncios e ofertas do Premium</string>
     <string name="page_interface">Interface</string>
-    <string name="page_interface_summary">Navegação, botões e página inicial</string>
+    <string name="page_interface_summary">Navegação, botões, tema, fonte e página inicial</string>
     <string name="page_advanced">Avançado</string>
     <string name="page_advanced_summary">Streams, privacidade e diagnóstico</string>
     <string name="page_interface_menus">Menus</string>
@@ -162,7 +164,7 @@
     <string name="lyrics_from_lrc_lib_summary">Para músicas sem letra no YouTube Music. O LRCLIB recebe o título, o artista e a duração.</string>
     <string name="section_lyrics">Letras</string>
     <string name="lyrics_translator">Traduzir letras</string>
-    <string name="lyrics_translator_summary">Mostra uma tradução abaixo de cada linha. O serviço escolhido recebe a letra.</string>
+    <string name="lyrics_translator_summary">Mostra uma tradução abaixo de cada linha, no lugar do botão de traduzir do YouTube Music. O serviço escolhido recebe a letra.</string>
     <string name="lyrics_translator_none">Nenhuma</string>
     <string name="lyrics_translator_ai">IA com sua própria chave</string>
     <string name="lyrics_language">Traduzir para</string>
@@ -186,7 +188,11 @@
     <string name="loop_part_start">Repetir</string>
     <string name="loop_part_stop">Parar de repetir</string>
     <string name="loop_part_invalid">Escolha um fim pelo menos um segundo depois do início.</string>
+    <string name="unlock_song_video_switch">Desbloquear a troca entre música e vídeo</string>
+    <string name="unlock_song_video_switch_summary">Pede ao YouTube Music as músicas e os vídeos do artista que está tocando, sem a sua conta. O botão de troca fica cinza quando nenhum tem o mesmo título.</string>
     <string name="exit_fullscreen_at_end">Sair da tela cheia quando um vídeo termina</string>
+    <string name="zoom_videos">Ampliar vídeos com dois dedos</string>
+    <string name="zoom_videos_summary">Em tela cheia. Com dois dedos também dá para mover o vídeo.</string>
     <string name="cast_to_speakers">Transmitir para alto-falantes</string>
     <string name="cast_to_speakers_summary">Para a transmissão do próprio app, que precisa do GmsCore. Transmitir sem anúncios também funciona com alto-falantes.</string>
     <string name="section_casting">Transmissão</string>
@@ -196,4 +202,11 @@
     <string name="section_network">Rede</string>
     <string name="kids_miniplayer">Reproduzir vídeos infantis no miniplayer</string>
     <string name="kids_miniplayer_summary">O YouTube Music pausa ali os vídeos feitos para crianças.</string>
+    <string name="material_you">Material You</string>
+    <string name="material_you_summary">Usa as cores do papel de parede nos fundos.</string>
+    <string name="section_theme">Tema</string>
+    <string name="background">Fundo</string>
+    <string name="custom_background">Fundo personalizado</string>
+    <string name="text_color">Texto e ícones</string>
+    <string name="player_button_color">Botões do player</string>
 </resources>

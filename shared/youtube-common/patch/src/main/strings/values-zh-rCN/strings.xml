@@ -6,4 +6,6 @@
     <string name="custom_branding_custom_name_description">将此名称加入应用名称选项，并设为默认。</string>
     <string name="custom_branding_custom_icon">自定义图标</string>
     <string name="custom_branding_custom_icon_description">一个包含 mipmap-mdpi 到 mipmap-xxxhdpi 文件夹的文件夹，每个文件夹中都有 foreground.png 和 background.png。会将该图标加入选项并设为默认。</string>
+    <string name="discord_status">Discord 状态</string>
+    <string name="discord_status_description">通过已安装的 Discord 应用，在 Discord 上向他人显示你正在播放的内容，包括标题、音乐人或频道以及封面。</string>
 </resources>

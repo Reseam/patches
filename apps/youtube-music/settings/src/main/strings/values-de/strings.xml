@@ -52,11 +52,13 @@
     <string name="force_portrait">Hochformat erzwingen</string>
     <string name="force_portrait_summary">Hält die App im Hochformat, wenn du dein Handy drehst.</string>
     <string name="hide_cast_button">Streamen-Schaltfläche ausblenden</string>
+    <string name="hide_ask_music_button">„Frag Music“ ausblenden</string>
     <string name="hide_search_button">Such-Schaltfläche ausblenden</string>
     <string name="hide_history_button">Verlauf-Schaltfläche ausblenden</string>
     <string name="hide_activity_feed_button">Schaltfläche für den Aktivitätsfeed ausblenden</string>
     <string name="miniplayer_previous_button">Zurück-Schaltfläche</string>
     <string name="miniplayer_next_button">Weiter-Schaltfläche</string>
+    <string name="miniplayer_cover_color">Farbe des Covers verwenden</string>
     <string name="hide_menu_play_next">„Als Nächstes abspielen“ ausblenden</string>
     <string name="hide_menu_save_to_playlist">„In Playlist speichern“ ausblenden</string>
     <string name="hide_menu_share">„Teilen“ ausblenden</string>
@@ -109,7 +111,7 @@
     <string name="page_ads">Werbung</string>
     <string name="page_ads_summary">Werbung und Premium-Hinweise</string>
     <string name="page_interface">Oberfläche</string>
-    <string name="page_interface_summary">Navigation, Schaltflächen und Startseite</string>
+    <string name="page_interface_summary">Navigation, Schaltflächen, Design, Schriftart und Startseite</string>
     <string name="page_advanced">Erweitert</string>
     <string name="page_advanced_summary">Streams, Datenschutz und Diagnose</string>
     <string name="page_interface_menus">Menüs</string>
@@ -162,7 +164,7 @@
     <string name="lyrics_from_lrc_lib_summary">Für Songs ohne Songtext auf YouTube Music. LRCLIB erhält Titel, Künstler und Länge.</string>
     <string name="section_lyrics">Songtexte</string>
     <string name="lyrics_translator">Songtexte übersetzen</string>
-    <string name="lyrics_translator_summary">Zeigt unter jeder Zeile eine Übersetzung. Der gewählte Dienst erhält den Songtext.</string>
+    <string name="lyrics_translator_summary">Zeigt unter jeder Zeile eine Übersetzung, anstelle der Übersetzen-Schaltfläche von YouTube Music. Der gewählte Dienst erhält den Songtext.</string>
     <string name="lyrics_translator_none">Keiner</string>
     <string name="lyrics_translator_ai">KI mit eigenem Schlüssel</string>
     <string name="lyrics_language">Übersetzen in</string>
@@ -186,7 +188,11 @@
     <string name="loop_part_start">Wiederholen</string>
     <string name="loop_part_stop">Wiederholung beenden</string>
     <string name="loop_part_invalid">Wähle ein Ende, das mindestens eine Sekunde nach dem Anfang liegt.</string>
+    <string name="unlock_song_video_switch">Wechsel zwischen Song und Video freischalten</string>
+    <string name="unlock_song_video_switch_summary">Fragt YouTube Music ohne dein Konto nach den Songs und Videos des laufenden Künstlers. Der Umschalter bleibt grau, wenn keines denselben Titel hat.</string>
     <string name="exit_fullscreen_at_end">Vollbild am Ende eines Videos verlassen</string>
+    <string name="zoom_videos">Videos mit zwei Fingern zoomen</string>
+    <string name="zoom_videos_summary">Im Vollbild. Mit zwei Fingern lässt sich das Video auch verschieben.</string>
     <string name="cast_to_speakers">Auf Lautsprecher streamen</string>
     <string name="cast_to_speakers_summary">Für das Streamen der App selbst, das GmsCore benötigt. „Ohne Werbung streamen“ erreicht auch Lautsprecher.</string>
     <string name="section_casting">Streamen</string>
@@ -196,4 +202,11 @@
     <string name="section_network">Netzwerk</string>
     <string name="kids_miniplayer">Videos für Kinder im Miniplayer abspielen</string>
     <string name="kids_miniplayer_summary">YouTube Music pausiert Videos für Kinder dort.</string>
+    <string name="material_you">Material You</string>
+    <string name="material_you_summary">Übernimmt die Hintergründe aus deinem Hintergrundbild.</string>
+    <string name="section_theme">Design</string>
+    <string name="background">Hintergrund</string>
+    <string name="custom_background">Eigener Hintergrund</string>
+    <string name="text_color">Text und Symbole</string>
+    <string name="player_button_color">Player-Schaltflächen</string>
 </resources>

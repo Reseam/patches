@@ -52,11 +52,13 @@
     <string name="force_portrait">บังคับแนวตั้ง</string>
     <string name="force_portrait_summary">คงแอปไว้ในแนวตั้งเมื่อคุณหมุนโทรศัพท์</string>
     <string name="hide_cast_button">ซ่อนปุ่มแคสต์</string>
+    <string name="hide_ask_music_button">ซ่อนปุ่ม Ask Music</string>
     <string name="hide_search_button">ซ่อนปุ่มค้นหา</string>
     <string name="hide_history_button">ซ่อนปุ่มประวัติ</string>
     <string name="hide_activity_feed_button">ซ่อนปุ่มฟีดกิจกรรม</string>
     <string name="miniplayer_previous_button">ปุ่มก่อนหน้า</string>
     <string name="miniplayer_next_button">ปุ่มถัดไป</string>
+    <string name="miniplayer_cover_color">ใช้สีของปก</string>
     <string name="hide_menu_play_next">ซ่อน \"เล่นถัดไป\"</string>
     <string name="hide_menu_save_to_playlist">ซ่อน \"บันทึกลงในเพลย์ลิสต์\"</string>
     <string name="hide_menu_share">ซ่อน \"แชร์\"</string>
@@ -109,7 +111,7 @@
     <string name="page_ads">โฆษณา</string>
     <string name="page_ads_summary">โฆษณาและข้อความชวน Premium</string>
     <string name="page_interface">อินเทอร์เฟซ</string>
-    <string name="page_interface_summary">การนำทาง ปุ่ม และหน้าเริ่มต้น</string>
+    <string name="page_interface_summary">การนำทาง ปุ่ม ธีม แบบอักษร และหน้าเริ่มต้น</string>
     <string name="page_advanced">ขั้นสูง</string>
     <string name="page_advanced_summary">สตรีม ความเป็นส่วนตัว และการวินิจฉัย</string>
     <string name="page_interface_menus">เมนู</string>
@@ -162,7 +164,7 @@
     <string name="lyrics_from_lrc_lib_summary">สำหรับเพลงที่ไม่มีเนื้อเพลงใน YouTube Music โดย LRCLIB จะได้รับชื่อเพลง ศิลปิน และความยาว</string>
     <string name="section_lyrics">เนื้อเพลง</string>
     <string name="lyrics_translator">แปลเนื้อเพลง</string>
-    <string name="lyrics_translator_summary">แสดงคำแปลใต้แต่ละบรรทัด บริการที่คุณเลือกจะได้รับเนื้อเพลง</string>
+    <string name="lyrics_translator_summary">แสดงคำแปลใต้แต่ละบรรทัดแทนปุ่มแปลของ YouTube Music บริการที่คุณเลือกจะได้รับเนื้อเพลง</string>
     <string name="lyrics_translator_none">ไม่มี</string>
     <string name="lyrics_translator_ai">AI ด้วยคีย์ของคุณเอง</string>
     <string name="lyrics_language">แปลเป็น</string>
@@ -186,7 +188,11 @@
     <string name="loop_part_start">วนซ้ำ</string>
     <string name="loop_part_stop">หยุดวนซ้ำ</string>
     <string name="loop_part_invalid">เลือกจุดจบหลังจุดเริ่มต้นอย่างน้อยหนึ่งวินาที</string>
+    <string name="unlock_song_video_switch">ปลดล็อกการสลับระหว่างเพลงกับวิดีโอ</string>
+    <string name="unlock_song_video_switch_summary">ขอเพลงและวิดีโอของศิลปินที่กำลังเล่นจาก YouTube Music โดยไม่ใช้บัญชีของคุณ ปุ่มสลับจะเป็นสีเทาหากไม่มีรายการใดที่ชื่อตรงกัน</string>
     <string name="exit_fullscreen_at_end">ออกจากโหมดเต็มหน้าจอเมื่อวิดีโอจบ</string>
+    <string name="zoom_videos">ซูมวิดีโอด้วยสองนิ้ว</string>
+    <string name="zoom_videos_summary">ในโหมดเต็มหน้าจอ ใช้สองนิ้วเลื่อนวิดีโอได้ด้วย</string>
     <string name="cast_to_speakers">แคสต์ไปยังลำโพง</string>
     <string name="cast_to_speakers_summary">สำหรับการแคสต์ของแอปเองซึ่งต้องใช้ GmsCore การแคสต์แบบไม่มีโฆษณาก็ใช้กับลำโพงได้เช่นกัน</string>
     <string name="section_casting">การแคสต์</string>
@@ -196,4 +202,11 @@
     <string name="section_network">เครือข่าย</string>
     <string name="kids_miniplayer">เล่นวิดีโอสำหรับเด็กในมินิเพลเยอร์</string>
     <string name="kids_miniplayer_summary">YouTube Music จะหยุดวิดีโอที่สร้างมาเพื่อเด็กชั่วคราวในนั้น</string>
+    <string name="material_you">Material You</string>
+    <string name="material_you_summary">ใช้สีพื้นหลังจากวอลเปเปอร์ของคุณ</string>
+    <string name="section_theme">ธีม</string>
+    <string name="background">พื้นหลัง</string>
+    <string name="custom_background">พื้นหลังที่กำหนดเอง</string>
+    <string name="text_color">ข้อความและไอคอน</string>
+    <string name="player_button_color">ปุ่มของโปรแกรมเล่น</string>
 </resources>

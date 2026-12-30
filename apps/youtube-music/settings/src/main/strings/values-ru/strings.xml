@@ -52,11 +52,13 @@
     <string name="force_portrait">Только портретный режим</string>
     <string name="force_portrait_summary">Оставляет приложение в портретном режиме, когда вы поворачиваете телефон.</string>
     <string name="hide_cast_button">Скрыть кнопку трансляции</string>
+    <string name="hide_ask_music_button">Скрыть кнопку «Попросить Music»</string>
     <string name="hide_search_button">Скрыть кнопку поиска</string>
     <string name="hide_history_button">Скрыть кнопку истории</string>
     <string name="hide_activity_feed_button">Скрыть кнопку ленты активности</string>
     <string name="miniplayer_previous_button">Кнопка «Назад»</string>
     <string name="miniplayer_next_button">Кнопка «Далее»</string>
+    <string name="miniplayer_cover_color">Использовать цвет обложки</string>
     <string name="hide_menu_play_next">Скрыть «Включить следующим»</string>
     <string name="hide_menu_save_to_playlist">Скрыть «Добавить в плейлист»</string>
     <string name="hide_menu_share">Скрыть «Поделиться»</string>
@@ -109,7 +111,7 @@
     <string name="page_ads">Реклама</string>
     <string name="page_ads_summary">Реклама и предложения Premium</string>
     <string name="page_interface">Интерфейс</string>
-    <string name="page_interface_summary">Навигация, кнопки и начальная страница</string>
+    <string name="page_interface_summary">Навигация, кнопки, тема, шрифт и начальная страница</string>
     <string name="page_advanced">Дополнительно</string>
     <string name="page_advanced_summary">Потоки, конфиденциальность и диагностика</string>
     <string name="page_interface_menus">Меню</string>
@@ -162,7 +164,7 @@
     <string name="lyrics_from_lrc_lib_summary">Для песен без текста в YouTube Music. LRCLIB получает название, исполнителя и длительность.</string>
     <string name="section_lyrics">Тексты песен</string>
     <string name="lyrics_translator">Переводить тексты песен</string>
-    <string name="lyrics_translator_summary">Показывает перевод под каждой строкой. Выбранный сервис получает текст песни.</string>
+    <string name="lyrics_translator_summary">Показывает перевод под каждой строкой вместо кнопки перевода YouTube Music. Выбранный сервис получает текст песни.</string>
     <string name="lyrics_translator_none">Нет</string>
     <string name="lyrics_translator_ai">ИИ с вашим ключом</string>
     <string name="lyrics_language">Переводить на</string>
@@ -186,7 +188,11 @@
     <string name="loop_part_start">Повторять</string>
     <string name="loop_part_stop">Остановить повтор</string>
     <string name="loop_part_invalid">Конец должен быть хотя бы на секунду позже начала.</string>
+    <string name="unlock_song_video_switch">Разблокировать переключение между треком и видео</string>
+    <string name="unlock_song_video_switch_summary">Запрашивает у YouTube Music треки и видео текущего исполнителя без вашего аккаунта. Переключатель остаётся серым, если ни у одного нет такого же названия.</string>
     <string name="exit_fullscreen_at_end">Выходить из полноэкранного режима в конце видео</string>
+    <string name="zoom_videos">Масштабировать видео двумя пальцами</string>
+    <string name="zoom_videos_summary">В полноэкранном режиме. Двумя пальцами видео можно и перемещать.</string>
     <string name="cast_to_speakers">Трансляция на колонки</string>
     <string name="cast_to_speakers_summary">Для собственной трансляции приложения, которой нужен GmsCore. «Трансляция без рекламы» тоже работает с колонками.</string>
     <string name="section_casting">Трансляция</string>
@@ -196,4 +202,11 @@
     <string name="section_network">Сеть</string>
     <string name="kids_miniplayer">Воспроизводить видео для детей в мини-плеере</string>
     <string name="kids_miniplayer_summary">YouTube Music ставит там видео для детей на паузу.</string>
+    <string name="material_you">Material You</string>
+    <string name="material_you_summary">Берёт цвета фона с ваших обоев.</string>
+    <string name="section_theme">Тема</string>
+    <string name="background">Фон</string>
+    <string name="custom_background">Свой фон</string>
+    <string name="text_color">Текст и значки</string>
+    <string name="player_button_color">Кнопки плеера</string>
 </resources>

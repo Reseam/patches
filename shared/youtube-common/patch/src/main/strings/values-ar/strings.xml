@@ -6,4 +6,6 @@
     <string name="custom_branding_custom_name_description">يضيف هذا الاسم إلى خيارات اسم التطبيق ويجعله الاسم الافتراضي.</string>
     <string name="custom_branding_custom_icon">أيقونة مخصصة</string>
     <string name="custom_branding_custom_icon_description">مجلد يحتوي على مجلدات من mipmap-mdpi إلى mipmap-xxxhdpi، في كل منها foreground.png وbackground.png. يضيف الأيقونة إلى الخيارات ويجعلها الافتراضية.</string>
+    <string name="discord_status">حالة Discord</string>
+    <string name="discord_status_description">يعرض للآخرين على Discord ما تشغّله، مع العنوان والفنان أو القناة والغلاف، عبر تطبيق Discord المثبّت.</string>
 </resources>

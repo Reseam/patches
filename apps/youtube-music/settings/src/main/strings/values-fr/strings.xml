@@ -52,11 +52,13 @@
     <string name="force_portrait">Forcer le mode portrait</string>
     <string name="force_portrait_summary">Garde l’application en portrait quand vous tournez votre téléphone.</string>
     <string name="hide_cast_button">Masquer le bouton de diffusion</string>
+    <string name="hide_ask_music_button">Masquer le bouton Demander à Music</string>
     <string name="hide_search_button">Masquer le bouton de recherche</string>
     <string name="hide_history_button">Masquer le bouton d’historique</string>
     <string name="hide_activity_feed_button">Masquer le bouton du fil d’activité</string>
     <string name="miniplayer_previous_button">Bouton précédent</string>
     <string name="miniplayer_next_button">Bouton suivant</string>
+    <string name="miniplayer_cover_color">Utiliser la couleur de la pochette</string>
     <string name="hide_menu_play_next">Masquer Lire ensuite</string>
     <string name="hide_menu_save_to_playlist">Masquer Enregistrer dans une playlist</string>
     <string name="hide_menu_share">Masquer Partager</string>
@@ -109,7 +111,7 @@
     <string name="page_ads">Publicités</string>
     <string name="page_ads_summary">Publicités et invites Premium</string>
     <string name="page_interface">Interface</string>
-    <string name="page_interface_summary">Navigation, boutons et page de démarrage</string>
+    <string name="page_interface_summary">Navigation, boutons, thème, police et page de démarrage</string>
     <string name="page_advanced">Avancé</string>
     <string name="page_advanced_summary">Flux, confidentialité et diagnostic</string>
     <string name="page_interface_menus">Menus</string>
@@ -162,7 +164,7 @@
     <string name="lyrics_from_lrc_lib_summary">Pour les titres sans paroles sur YouTube Music. LRCLIB reçoit leur nom, leur artiste et leur durée.</string>
     <string name="section_lyrics">Paroles</string>
     <string name="lyrics_translator">Traduire les paroles</string>
-    <string name="lyrics_translator_summary">Affiche une traduction sous chaque ligne. Le service choisi reçoit les paroles.</string>
+    <string name="lyrics_translator_summary">Affiche une traduction sous chaque ligne, à la place du bouton de traduction de YouTube Music. Le service choisi reçoit les paroles.</string>
     <string name="lyrics_translator_none">Aucun</string>
     <string name="lyrics_translator_ai">IA avec votre propre clé</string>
     <string name="lyrics_language">Traduire en</string>
@@ -186,7 +188,11 @@
     <string name="loop_part_start">Répéter</string>
     <string name="loop_part_stop">Arrêter de répéter</string>
     <string name="loop_part_invalid">Choisissez une fin au moins une seconde après le début.</string>
+    <string name="unlock_song_video_switch">Débloquer le passage entre titre et vidéo</string>
+    <string name="unlock_song_video_switch_summary">Demande à YouTube Music les titres et les vidéos de l’artiste en cours, sans votre compte. Le sélecteur reste gris si aucun ne porte le même titre.</string>
     <string name="exit_fullscreen_at_end">Quitter le plein écran à la fin d’une vidéo</string>
+    <string name="zoom_videos">Zoomer sur les vidéos avec deux doigts</string>
+    <string name="zoom_videos_summary">En plein écran. Deux doigts permettent aussi de déplacer la vidéo.</string>
     <string name="cast_to_speakers">Diffuser sur des enceintes</string>
     <string name="cast_to_speakers_summary">Pour la diffusion de l’application elle-même, qui nécessite GmsCore. Diffuser sans publicité fonctionne aussi avec les enceintes.</string>
     <string name="section_casting">Diffusion</string>
@@ -196,4 +202,11 @@
     <string name="section_network">Réseau</string>
     <string name="kids_miniplayer">Lire les vidéos pour enfants dans le mini-lecteur</string>
     <string name="kids_miniplayer_summary">YouTube Music y met en pause les vidéos conçues pour les enfants.</string>
+    <string name="material_you">Material You</string>
+    <string name="material_you_summary">Tire les arrière-plans de votre fond d’écran.</string>
+    <string name="section_theme">Thème</string>
+    <string name="background">Arrière-plan</string>
+    <string name="custom_background">Arrière-plan personnalisé</string>
+    <string name="text_color">Texte et icônes</string>
+    <string name="player_button_color">Boutons du lecteur</string>
 </resources>

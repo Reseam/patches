@@ -7,6 +7,8 @@
     <string name="debug_logging_summary">Reseam\'in yaptıklarını Android günlüğüne yazar.</string>
     <string name="sanitize_sharing_links">Paylaşım bağlantılarını temizle</string>
     <string name="sanitize_sharing_links_summary">Paylaştığınız bağlantılardan izlemeyi kaldırır.</string>
+    <string name="discord_status">Discord durumu</string>
+    <string name="discord_status_summary">Diğer kişiler ne oynattığınızı Discord\'da görebilir. Discord uygulaması yüklü ve oturum açılmış olmalıdır.</string>
     <string name="force_original_audio">Orijinal sesi zorla</string>
     <string name="force_original_audio_summary">Dublajlı ses yerine orijinal sesi çalar.</string>
     <string name="disable_hdr_video">HDR videoyu kapat</string>
@@ -18,6 +20,15 @@
     <string name="force_avc_codec">AVC kodekini zorla</string>
     <string name="force_avc_codec_summary">VP9 ve AV1\'i kapatır; bu pil tasarrufu sağlar ve videoları 1080p ile sınırlar.</string>
     <string name="custom_branding_icon_custom">Özel</string>
+    <string name="background_default">Varsayılan</string>
+    <string name="background_black">Saf siyah</string>
+    <string name="background_graphite">Grafit</string>
+    <string name="background_navy">Lacivert</string>
+    <string name="background_forest">Orman yeşili</string>
+    <string name="background_plum">Mürdüm</string>
+    <string name="background_wine">Şarap</string>
+    <string name="background_coffee">Kahve</string>
+    <string name="background_custom">Özel</string>
     <string name="experiment_flags_saved"><xliff:g id="file_name">%1$s</xliff:g> İndirilenler\'e kaydedildi</string>
     <string name="experiment_flags_failed">Deney bayrakları kaydedilemedi</string>
     <string name="segment_behaviors_skip">Otomatik atla</string>

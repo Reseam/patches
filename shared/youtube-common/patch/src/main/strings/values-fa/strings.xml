@@ -6,4 +6,6 @@
     <string name="custom_branding_custom_name_description">این نام را به گزینه‌های نام برنامه اضافه و آن را پیش‌فرض می‌کند.</string>
     <string name="custom_branding_custom_icon">نماد سفارشی</string>
     <string name="custom_branding_custom_icon_description">پوشه‌ای شامل پوشه‌های mipmap-mdpi تا mipmap-xxxhdpi که هرکدام foreground.png و background.png دارند. نماد را به گزینه‌ها اضافه و آن را پیش‌فرض می‌کند.</string>
+    <string name="discord_status">وضعیت Discord</string>
+    <string name="discord_status_description">آنچه را پخش می‌کنید، با عنوان، هنرمند یا کانال و جلد، از طریق برنامهٔ نصب‌شدهٔ Discord به دیگران در Discord نشان می‌دهد.</string>
 </resources>

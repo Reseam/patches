@@ -6,4 +6,6 @@
     <string name="custom_branding_custom_name_description">Dodaje tę nazwę do opcji nazwy aplikacji i ustawia ją jako domyślną.</string>
     <string name="custom_branding_custom_icon">Własna ikona</string>
     <string name="custom_branding_custom_icon_description">Folder z folderami od mipmap-mdpi do mipmap-xxxhdpi, z których każdy zawiera foreground.png i background.png. Dodaje ikonę do opcji i ustawia ją jako domyślną.</string>
+    <string name="discord_status">Status na Discordzie</string>
+    <string name="discord_status_description">Pokazuje innym na Discordzie, co odtwarzasz, z tytułem, wykonawcą lub kanałem i okładką, przez zainstalowaną aplikację Discord.</string>
 </resources>

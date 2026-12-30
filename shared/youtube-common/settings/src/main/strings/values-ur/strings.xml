@@ -7,6 +7,8 @@
     <string name="debug_logging_summary">Reseam کی سرگرمیاں Android لاگ میں لکھتا ہے۔</string>
     <string name="sanitize_sharing_links">شیئر لنکس صاف کریں</string>
     <string name="sanitize_sharing_links_summary">آپ کے شیئر کردہ لنکس سے ٹریکنگ ہٹاتا ہے۔</string>
+    <string name="discord_status">Discord اسٹیٹس</string>
+    <string name="discord_status_summary">دوسرے لوگ Discord پر دیکھ سکتے ہیں کہ آپ کیا چلا رہے ہیں۔ Discord ایپ کا انسٹال اور سائن ان ہونا ضروری ہے۔</string>
     <string name="force_original_audio">ہمیشہ اصل آڈیو</string>
     <string name="force_original_audio_summary">ڈب شدہ ٹریک کے بجائے اصل آڈیو چلاتا ہے۔</string>
     <string name="disable_hdr_video">HDR ویڈیو غیر فعال کریں</string>
@@ -18,6 +20,15 @@
     <string name="force_avc_codec">AVC کوڈیک لازمی کریں</string>
     <string name="force_avc_codec_summary">VP9 اور AV1 بند کرتا ہے، جس سے بیٹری بچتی ہے اور ویڈیوز 1080p تک محدود رہتی ہیں۔</string>
     <string name="custom_branding_icon_custom">حسب ضرورت</string>
+    <string name="background_default">ڈیفالٹ</string>
+    <string name="background_black">خالص سیاہ</string>
+    <string name="background_graphite">گریفائٹ</string>
+    <string name="background_navy">نیوی</string>
+    <string name="background_forest">جنگلی سبز</string>
+    <string name="background_plum">آلوچہ</string>
+    <string name="background_wine">وائن</string>
+    <string name="background_coffee">کافی</string>
+    <string name="background_custom">حسب ضرورت</string>
     <string name="experiment_flags_saved"><xliff:g id="file_name">%1$s</xliff:g> ڈاؤن لوڈز میں محفوظ ہو گیا</string>
     <string name="experiment_flags_failed">تجرباتی فلیگز محفوظ نہیں ہو سکے</string>
     <string name="segment_behaviors_skip">خودکار طور پر اسکپ کریں</string>

@@ -52,11 +52,13 @@
     <string name="force_portrait">Dikey modu zorla</string>
     <string name="force_portrait_summary">Telefonunuzu döndürdüğünüzde uygulamayı dikey modda tutar.</string>
     <string name="hide_cast_button">Yayınlama düğmesini gizle</string>
+    <string name="hide_ask_music_button">Ask Music düğmesini gizle</string>
     <string name="hide_search_button">Arama düğmesini gizle</string>
     <string name="hide_history_button">Geçmiş düğmesini gizle</string>
     <string name="hide_activity_feed_button">Etkinlik akışı düğmesini gizle</string>
     <string name="miniplayer_previous_button">Önceki düğmesi</string>
     <string name="miniplayer_next_button">Sonraki düğmesi</string>
+    <string name="miniplayer_cover_color">Kapağın rengini kullan</string>
     <string name="hide_menu_play_next">Sonra çal\'ı gizle</string>
     <string name="hide_menu_save_to_playlist">Oynatma listesine kaydet\'i gizle</string>
     <string name="hide_menu_share">Paylaş\'ı gizle</string>
@@ -109,7 +111,7 @@
     <string name="page_ads">Reklamlar</string>
     <string name="page_ads_summary">Reklamlar ve Premium istemleri</string>
     <string name="page_interface">Arayüz</string>
-    <string name="page_interface_summary">Gezinme, düğmeler ve başlangıç sayfası</string>
+    <string name="page_interface_summary">Gezinme, düğmeler, tema, yazı tipi ve başlangıç sayfası</string>
     <string name="page_advanced">Gelişmiş</string>
     <string name="page_advanced_summary">Akışlar, gizlilik ve tanılama</string>
     <string name="page_interface_menus">Menüler</string>
@@ -162,7 +164,7 @@
     <string name="lyrics_from_lrc_lib_summary">YouTube Music\'te sözleri olmayan şarkılar için. LRCLIB şarkının adını, sanatçısını ve süresini alır.</string>
     <string name="section_lyrics">Şarkı sözleri</string>
     <string name="lyrics_translator">Şarkı sözlerini çevir</string>
-    <string name="lyrics_translator_summary">Her satırın altında çeviri gösterir. Seçtiğiniz hizmet şarkı sözlerini alır.</string>
+    <string name="lyrics_translator_summary">YouTube Music\'in çeviri düğmesinin yerine her satırın altında çeviri gösterir. Seçtiğiniz hizmet şarkı sözlerini alır.</string>
     <string name="lyrics_translator_none">Hiçbiri</string>
     <string name="lyrics_translator_ai">Kendi anahtarınızla YZ</string>
     <string name="lyrics_language">Şu dile çevir</string>
@@ -186,7 +188,11 @@
     <string name="loop_part_start">Tekrarla</string>
     <string name="loop_part_stop">Tekrarı durdur</string>
     <string name="loop_part_invalid">Başlangıçtan en az bir saniye sonrasını bitiş olarak seçin.</string>
+    <string name="unlock_song_video_switch">Şarkı ve video geçişinin kilidini aç</string>
+    <string name="unlock_song_video_switch_summary">Çalan sanatçının şarkılarını ve videolarını hesabınız olmadan YouTube Music\'ten ister. Hiçbirinin adı aynı değilse geçiş düğmesi gri kalır.</string>
     <string name="exit_fullscreen_at_end">Video bitince tam ekrandan çık</string>
+    <string name="zoom_videos">Videoları iki parmakla yakınlaştır</string>
+    <string name="zoom_videos_summary">Tam ekranda. İki parmakla videoyu kaydırabilirsiniz de.</string>
     <string name="cast_to_speakers">Hoparlörlere yayınla</string>
     <string name="cast_to_speakers_summary">Uygulamanın GmsCore gerektiren kendi yayını içindir. Reklamsız yayınlama da hoparlörlere ulaşır.</string>
     <string name="section_casting">Yayınlama</string>
@@ -196,4 +202,11 @@
     <string name="section_network">Ağ</string>
     <string name="kids_miniplayer">Çocuk videolarını mini oynatıcıda oynat</string>
     <string name="kids_miniplayer_summary">YouTube Music çocuklara özel videoları orada duraklatır.</string>
+    <string name="material_you">Material You</string>
+    <string name="material_you_summary">Arka planları duvar kağıdınızdan alır.</string>
+    <string name="section_theme">Tema</string>
+    <string name="background">Arka plan</string>
+    <string name="custom_background">Özel arka plan</string>
+    <string name="text_color">Metin ve simgeler</string>
+    <string name="player_button_color">Oynatıcı düğmeleri</string>
 </resources>

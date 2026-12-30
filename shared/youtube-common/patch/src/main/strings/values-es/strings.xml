@@ -6,4 +6,6 @@
     <string name="custom_branding_custom_name_description">Añade este nombre a las opciones de nombre de la app y lo deja como predeterminado.</string>
     <string name="custom_branding_custom_icon">Icono personalizado</string>
     <string name="custom_branding_custom_icon_description">Una carpeta con carpetas de mipmap-mdpi a mipmap-xxxhdpi, cada una con foreground.png y background.png. Añade el icono a las opciones y lo deja como predeterminado.</string>
+    <string name="discord_status">Estado de Discord</string>
+    <string name="discord_status_description">Muestra a otros en Discord lo que reproduces, con título, artista o canal y portada, mediante la app de Discord instalada.</string>
 </resources>

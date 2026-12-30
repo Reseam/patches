@@ -52,11 +52,13 @@
     <string name="force_portrait">强制竖屏</string>
     <string name="force_portrait_summary">旋转手机时让应用保持竖屏。</string>
     <string name="hide_cast_button">隐藏投放按钮</string>
+    <string name="hide_ask_music_button">隐藏“问问 Music”按钮</string>
     <string name="hide_search_button">隐藏搜索按钮</string>
     <string name="hide_history_button">隐藏历史记录按钮</string>
     <string name="hide_activity_feed_button">隐藏动态按钮</string>
     <string name="miniplayer_previous_button">上一首按钮</string>
     <string name="miniplayer_next_button">下一首按钮</string>
+    <string name="miniplayer_cover_color">使用封面颜色</string>
     <string name="hide_menu_play_next">隐藏“接下来播放”</string>
     <string name="hide_menu_save_to_playlist">隐藏“保存到播放列表”</string>
     <string name="hide_menu_share">隐藏“分享”</string>
@@ -109,7 +111,7 @@
     <string name="page_ads">广告</string>
     <string name="page_ads_summary">广告和 Premium 提示</string>
     <string name="page_interface">界面</string>
-    <string name="page_interface_summary">导航、按钮和起始页面</string>
+    <string name="page_interface_summary">导航、按钮、主题、字体和起始页面</string>
     <string name="page_advanced">高级</string>
     <string name="page_advanced_summary">串流、隐私和诊断</string>
     <string name="page_interface_menus">菜单</string>
@@ -162,7 +164,7 @@
     <string name="lyrics_from_lrc_lib_summary">适用于 YouTube Music 上没有歌词的歌曲。LRCLIB 会收到歌名、音乐人和时长。</string>
     <string name="section_lyrics">歌词</string>
     <string name="lyrics_translator">翻译歌词</string>
-    <string name="lyrics_translator_summary">在每行下方显示翻译。你选择的服务会收到歌词。</string>
+    <string name="lyrics_translator_summary">在每行下方显示翻译，取代 YouTube Music 的翻译按钮。你选择的服务会收到歌词。</string>
     <string name="lyrics_translator_none">无</string>
     <string name="lyrics_translator_ai">使用自己密钥的 AI</string>
     <string name="lyrics_language">翻译成</string>
@@ -186,7 +188,11 @@
     <string name="loop_part_start">循环</string>
     <string name="loop_part_stop">停止循环</string>
     <string name="loop_part_invalid">结束时间至少要比开始时间晚一秒。</string>
+    <string name="unlock_song_video_switch">解锁歌曲与视频切换</string>
+    <string name="unlock_song_video_switch_summary">在不使用你账号的情况下，向 YouTube Music 查询正在播放的音乐人的歌曲和视频。没有同名内容时，切换按钮保持灰色。</string>
     <string name="exit_fullscreen_at_end">视频结束时退出全屏</string>
+    <string name="zoom_videos">用双指缩放视频</string>
+    <string name="zoom_videos_summary">在全屏模式下可用。双指还可以移动视频。</string>
     <string name="cast_to_speakers">投放到音箱</string>
     <string name="cast_to_speakers_summary">用于应用自带的投放功能，需要 GmsCore。“无广告投放”也支持音箱。</string>
     <string name="section_casting">投放</string>
@@ -196,4 +202,11 @@
     <string name="section_network">网络</string>
     <string name="kids_miniplayer">在迷你播放器中播放儿童视频</string>
     <string name="kids_miniplayer_summary">YouTube Music 会在那里暂停面向儿童的视频。</string>
+    <string name="material_you">Material You</string>
+    <string name="material_you_summary">从壁纸中提取背景颜色。</string>
+    <string name="section_theme">主题</string>
+    <string name="background">背景</string>
+    <string name="custom_background">自定义背景</string>
+    <string name="text_color">文字和图标</string>
+    <string name="player_button_color">播放器按钮</string>
 </resources>

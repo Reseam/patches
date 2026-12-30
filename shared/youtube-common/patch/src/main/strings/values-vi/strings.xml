@@ -6,4 +6,6 @@
     <string name="custom_branding_custom_name_description">Thêm tên này vào các lựa chọn tên ứng dụng và đặt làm mặc định.</string>
     <string name="custom_branding_custom_icon">Biểu tượng tùy chỉnh</string>
     <string name="custom_branding_custom_icon_description">Một thư mục chứa các thư mục mipmap-mdpi đến mipmap-xxxhdpi, mỗi thư mục có foreground.png và background.png. Thêm biểu tượng vào các lựa chọn và đặt làm mặc định.</string>
+    <string name="discord_status">Trạng thái Discord</string>
+    <string name="discord_status_description">Cho người khác trên Discord thấy nội dung bạn đang phát, kèm tiêu đề, nghệ sĩ hoặc kênh và ảnh bìa, qua ứng dụng Discord đã cài đặt.</string>
 </resources>

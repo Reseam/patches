@@ -6,4 +6,6 @@
     <string name="custom_branding_custom_name_description">Fügt diesen Namen der Auswahl der App-Namen hinzu und macht ihn zum Standard.</string>
     <string name="custom_branding_custom_icon">Eigenes Symbol</string>
     <string name="custom_branding_custom_icon_description">Ein Ordner mit den Ordnern mipmap-mdpi bis mipmap-xxxhdpi, jeweils mit foreground.png und background.png. Fügt das Symbol der Auswahl hinzu und macht es zum Standard.</string>
+    <string name="discord_status">Discord-Status</string>
+    <string name="discord_status_description">Zeigt anderen auf Discord über die installierte Discord-App, was du abspielst, mit Titel, Künstler oder Kanal und Cover.</string>
 </resources>

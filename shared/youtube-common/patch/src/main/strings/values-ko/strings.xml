@@ -6,4 +6,6 @@
     <string name="custom_branding_custom_name_description">이 이름을 앱 이름 선택지에 추가하고 기본값으로 지정합니다.</string>
     <string name="custom_branding_custom_icon">맞춤 아이콘</string>
     <string name="custom_branding_custom_icon_description">mipmap-mdpi부터 mipmap-xxxhdpi까지의 폴더가 있고 각 폴더에 foreground.png와 background.png가 있는 폴더입니다. 아이콘을 선택지에 추가하고 기본값으로 지정합니다.</string>
+    <string name="discord_status">Discord 상태</string>
+    <string name="discord_status_description">재생 중인 콘텐츠를 제목, 아티스트 또는 채널, 커버와 함께 설치된 Discord 앱을 통해 Discord의 다른 사용자에게 표시합니다.</string>
 </resources>

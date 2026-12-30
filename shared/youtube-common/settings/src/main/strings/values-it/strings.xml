@@ -7,6 +7,8 @@
     <string name="debug_logging_summary">Scrive nel log di Android quello che fa Reseam.</string>
     <string name="sanitize_sharing_links">Pulisci i link condivisi</string>
     <string name="sanitize_sharing_links_summary">Rimuove il tracciamento dai link che condividi.</string>
+    <string name="discord_status">Stato di Discord</string>
+    <string name="discord_status_summary">Gli altri possono vedere su Discord cosa riproduci. L’app Discord deve essere installata e con l’accesso effettuato.</string>
     <string name="force_original_audio">Forza l’audio originale</string>
     <string name="force_original_audio_summary">Riproduce l’audio originale invece di una traccia doppiata.</string>
     <string name="disable_hdr_video">Disattiva i video HDR</string>
@@ -18,6 +20,15 @@
     <string name="force_avc_codec">Forza il codec AVC</string>
     <string name="force_avc_codec_summary">Disattiva VP9 e AV1, risparmiando batteria e limitando i video a 1080p.</string>
     <string name="custom_branding_icon_custom">Personalizzato</string>
+    <string name="background_default">Predefinito</string>
+    <string name="background_black">Nero puro</string>
+    <string name="background_graphite">Grafite</string>
+    <string name="background_navy">Blu navy</string>
+    <string name="background_forest">Verde bosco</string>
+    <string name="background_plum">Prugna</string>
+    <string name="background_wine">Vino</string>
+    <string name="background_coffee">Caffè</string>
+    <string name="background_custom">Personalizzato</string>
     <string name="experiment_flags_saved"><xliff:g id="file_name">%1$s</xliff:g> salvato in Download</string>
     <string name="experiment_flags_failed">Impossibile salvare i flag sperimentali</string>
     <string name="segment_behaviors_skip">Salta automaticamente</string>

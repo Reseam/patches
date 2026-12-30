@@ -52,11 +52,13 @@
     <string name="force_portrait">세로 모드 강제</string>
     <string name="force_portrait_summary">휴대전화를 돌려도 앱을 세로 모드로 유지합니다.</string>
     <string name="hide_cast_button">전송 버튼 숨기기</string>
+    <string name="hide_ask_music_button">AI Music 검색 버튼 숨기기</string>
     <string name="hide_search_button">검색 버튼 숨기기</string>
     <string name="hide_history_button">기록 버튼 숨기기</string>
     <string name="hide_activity_feed_button">활동 피드 버튼 숨기기</string>
     <string name="miniplayer_previous_button">이전 버튼</string>
     <string name="miniplayer_next_button">다음 버튼</string>
+    <string name="miniplayer_cover_color">커버 색상 사용</string>
     <string name="hide_menu_play_next">\'다음 트랙으로 재생\' 숨기기</string>
     <string name="hide_menu_save_to_playlist">\'재생목록에 저장\' 숨기기</string>
     <string name="hide_menu_share">\'공유\' 숨기기</string>
@@ -109,7 +111,7 @@
     <string name="page_ads">광고</string>
     <string name="page_ads_summary">광고 및 Premium 안내</string>
     <string name="page_interface">인터페이스</string>
-    <string name="page_interface_summary">탐색, 버튼, 시작 페이지</string>
+    <string name="page_interface_summary">탐색, 버튼, 테마, 글꼴, 시작 페이지</string>
     <string name="page_advanced">고급</string>
     <string name="page_advanced_summary">스트림, 개인정보 보호, 진단</string>
     <string name="page_interface_menus">메뉴</string>
@@ -162,7 +164,7 @@
     <string name="lyrics_from_lrc_lib_summary">YouTube Music에 가사가 없는 노래용입니다. LRCLIB에 제목, 아티스트, 길이가 전달됩니다.</string>
     <string name="section_lyrics">가사</string>
     <string name="lyrics_translator">가사 번역</string>
-    <string name="lyrics_translator_summary">각 줄 아래에 번역을 표시합니다. 선택한 서비스에 가사가 전달됩니다.</string>
+    <string name="lyrics_translator_summary">YouTube Music의 번역 버튼 대신 각 줄 아래에 번역을 표시합니다. 선택한 서비스에 가사가 전달됩니다.</string>
     <string name="lyrics_translator_none">없음</string>
     <string name="lyrics_translator_ai">내 키로 사용하는 AI</string>
     <string name="lyrics_language">번역할 언어</string>
@@ -186,7 +188,11 @@
     <string name="loop_part_start">반복</string>
     <string name="loop_part_stop">반복 중지</string>
     <string name="loop_part_invalid">끝은 시작보다 1초 이상 뒤여야 합니다.</string>
+    <string name="unlock_song_video_switch">노래와 동영상 전환 잠금 해제</string>
+    <string name="unlock_song_video_switch_summary">계정 없이 YouTube Music에 재생 중인 아티스트의 노래와 동영상을 요청합니다. 제목이 같은 항목이 없으면 전환 버튼이 회색으로 유지됩니다.</string>
     <string name="exit_fullscreen_at_end">동영상이 끝나면 전체 화면 종료</string>
+    <string name="zoom_videos">두 손가락으로 동영상 확대</string>
+    <string name="zoom_videos_summary">전체 화면에서 사용할 수 있습니다. 두 손가락으로 동영상을 옮길 수도 있습니다.</string>
     <string name="cast_to_speakers">스피커로 전송</string>
     <string name="cast_to_speakers_summary">GmsCore가 필요한 앱 자체 전송에 적용됩니다. 광고 없이 전송도 스피커에서 사용할 수 있습니다.</string>
     <string name="section_casting">전송</string>
@@ -196,4 +202,11 @@
     <string name="section_network">네트워크</string>
     <string name="kids_miniplayer">미니 플레이어에서 아동용 동영상 재생</string>
     <string name="kids_miniplayer_summary">YouTube Music은 여기에서 아동용 동영상을 일시중지합니다.</string>
+    <string name="material_you">Material You</string>
+    <string name="material_you_summary">배경화면에서 배경 색상을 가져옵니다.</string>
+    <string name="section_theme">테마</string>
+    <string name="background">배경</string>
+    <string name="custom_background">사용자 지정 배경</string>
+    <string name="text_color">텍스트 및 아이콘</string>
+    <string name="player_button_color">플레이어 버튼</string>
 </resources>

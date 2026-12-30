@@ -6,4 +6,6 @@
     <string name="custom_branding_custom_name_description">เพิ่มชื่อนี้ในตัวเลือกชื่อแอปและตั้งเป็นค่าเริ่มต้น</string>
     <string name="custom_branding_custom_icon">ไอคอนที่กำหนดเอง</string>
     <string name="custom_branding_custom_icon_description">โฟลเดอร์ที่มีโฟลเดอร์ mipmap-mdpi ถึง mipmap-xxxhdpi โดยแต่ละโฟลเดอร์มี foreground.png และ background.png ระบบจะเพิ่มไอคอนในตัวเลือกและตั้งเป็นค่าเริ่มต้น</string>
+    <string name="discord_status">สถานะ Discord</string>
+    <string name="discord_status_description">แสดงให้ผู้อื่นบน Discord เห็นสิ่งที่คุณเล่น พร้อมชื่อ ศิลปินหรือช่อง และภาพปก ผ่านแอป Discord ที่ติดตั้งไว้</string>
 </resources>

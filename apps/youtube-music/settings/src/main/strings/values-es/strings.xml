@@ -52,11 +52,13 @@
     <string name="force_portrait">Forzar modo vertical</string>
     <string name="force_portrait_summary">Mantiene la app en vertical cuando giras el teléfono.</string>
     <string name="hide_cast_button">Ocultar botón de transmitir</string>
+    <string name="hide_ask_music_button">Ocultar botón Pide a Music</string>
     <string name="hide_search_button">Ocultar botón de búsqueda</string>
     <string name="hide_history_button">Ocultar botón de historial</string>
     <string name="hide_activity_feed_button">Ocultar botón de actividad</string>
     <string name="miniplayer_previous_button">Botón anterior</string>
     <string name="miniplayer_next_button">Botón siguiente</string>
+    <string name="miniplayer_cover_color">Usar el color de la carátula</string>
     <string name="hide_menu_play_next">Ocultar Reproducir a continuación</string>
     <string name="hide_menu_save_to_playlist">Ocultar Guardar en playlist</string>
     <string name="hide_menu_share">Ocultar Compartir</string>
@@ -109,7 +111,7 @@
     <string name="page_ads">Anuncios</string>
     <string name="page_ads_summary">Anuncios y avisos de Premium</string>
     <string name="page_interface">Interfaz</string>
-    <string name="page_interface_summary">Navegación, botones y página de inicio</string>
+    <string name="page_interface_summary">Navegación, botones, tema, fuente y página de inicio</string>
     <string name="page_advanced">Avanzado</string>
     <string name="page_advanced_summary">Transmisiones, privacidad y diagnóstico</string>
     <string name="page_interface_menus">Menús</string>
@@ -162,7 +164,7 @@
     <string name="lyrics_from_lrc_lib_summary">Para canciones sin letra en YouTube Music. LRCLIB recibe su título, artista y duración.</string>
     <string name="section_lyrics">Letras</string>
     <string name="lyrics_translator">Traducir letras</string>
-    <string name="lyrics_translator_summary">Muestra una traducción debajo de cada línea. El servicio que elijas recibe la letra.</string>
+    <string name="lyrics_translator_summary">Muestra una traducción debajo de cada línea, en lugar del botón de traducir de YouTube Music. El servicio que elijas recibe la letra.</string>
     <string name="lyrics_translator_none">Ninguna</string>
     <string name="lyrics_translator_ai">IA con tu propia clave</string>
     <string name="lyrics_language">Traducir a</string>
@@ -186,7 +188,11 @@
     <string name="loop_part_start">Repetir</string>
     <string name="loop_part_stop">Dejar de repetir</string>
     <string name="loop_part_invalid">Elige un final al menos un segundo después del inicio.</string>
+    <string name="unlock_song_video_switch">Desbloquear el cambio entre canción y video</string>
+    <string name="unlock_song_video_switch_summary">Pide a YouTube Music las canciones y los videos del artista que suena, sin tu cuenta. El botón de cambio queda en gris si ninguno tiene el mismo título.</string>
     <string name="exit_fullscreen_at_end">Salir de pantalla completa cuando termina un vídeo</string>
+    <string name="zoom_videos">Ampliar videos con dos dedos</string>
+    <string name="zoom_videos_summary">En pantalla completa. Con dos dedos también puedes mover el video.</string>
     <string name="cast_to_speakers">Transmitir a altavoces</string>
     <string name="cast_to_speakers_summary">Para la transmisión propia de la app, que necesita GmsCore. Transmitir sin anuncios también llega a los altavoces.</string>
     <string name="section_casting">Transmisión</string>
@@ -196,4 +202,11 @@
     <string name="section_network">Red</string>
     <string name="kids_miniplayer">Reproducir videos para niños en el minirreproductor</string>
     <string name="kids_miniplayer_summary">YouTube Music pausa ahí los videos creados para niños.</string>
+    <string name="material_you">Material You</string>
+    <string name="material_you_summary">Toma los fondos de tu fondo de pantalla.</string>
+    <string name="section_theme">Tema</string>
+    <string name="background">Fondo</string>
+    <string name="custom_background">Fondo personalizado</string>
+    <string name="text_color">Texto e iconos</string>
+    <string name="player_button_color">Botones del reproductor</string>
 </resources>

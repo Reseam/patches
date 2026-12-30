@@ -6,4 +6,6 @@
     <string name="custom_branding_custom_name_description">Menambahkan nama ini ke pilihan nama aplikasi dan menjadikannya default.</string>
     <string name="custom_branding_custom_icon">Ikon kustom</string>
     <string name="custom_branding_custom_icon_description">Folder berisi folder mipmap-mdpi sampai mipmap-xxxhdpi, masing-masing dengan foreground.png dan background.png. Menambahkan ikon ke pilihan dan menjadikannya default.</string>
+    <string name="discord_status">Status Discord</string>
+    <string name="discord_status_description">Menampilkan kepada orang lain di Discord apa yang Anda putar, dengan judul, artis atau channel, dan sampul, melalui aplikasi Discord yang terinstal.</string>
 </resources>

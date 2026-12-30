@@ -52,11 +52,13 @@
     <string name="force_portrait">Wymuś pionowo</string>
     <string name="force_portrait_summary">Utrzymuje aplikację w orientacji pionowej przy obracaniu telefonu.</string>
     <string name="hide_cast_button">Ukryj przycisk przesyłania</string>
+    <string name="hide_ask_music_button">Ukryj przycisk Zapytaj YouTube Music</string>
     <string name="hide_search_button">Ukryj przycisk wyszukiwania</string>
     <string name="hide_history_button">Ukryj przycisk historii</string>
     <string name="hide_activity_feed_button">Ukryj przycisk aktywności</string>
     <string name="miniplayer_previous_button">Przycisk poprzedni</string>
     <string name="miniplayer_next_button">Przycisk następny</string>
+    <string name="miniplayer_cover_color">Użyj koloru okładki</string>
     <string name="hide_menu_play_next">Ukryj Odtwórz następny</string>
     <string name="hide_menu_save_to_playlist">Ukryj Zapisz na playliście</string>
     <string name="hide_menu_share">Ukryj Udostępnij</string>
@@ -109,7 +111,7 @@
     <string name="page_ads">Reklamy</string>
     <string name="page_ads_summary">Reklamy i zachęty Premium</string>
     <string name="page_interface">Interfejs</string>
-    <string name="page_interface_summary">Nawigacja, przyciski i strona startowa</string>
+    <string name="page_interface_summary">Nawigacja, przyciski, motyw, czcionka i strona startowa</string>
     <string name="page_advanced">Zaawansowane</string>
     <string name="page_advanced_summary">Strumienie, prywatność i diagnostyka</string>
     <string name="page_interface_menus">Menu</string>
@@ -162,7 +164,7 @@
     <string name="lyrics_from_lrc_lib_summary">Dla utworów bez tekstu w YouTube Music. LRCLIB otrzymuje tytuł, wykonawcę i długość.</string>
     <string name="section_lyrics">Teksty utworów</string>
     <string name="lyrics_translator">Tłumacz teksty utworów</string>
-    <string name="lyrics_translator_summary">Pokazuje tłumaczenie pod każdym wersem. Wybrana usługa otrzymuje tekst utworu.</string>
+    <string name="lyrics_translator_summary">Pokazuje tłumaczenie pod każdym wersem zamiast przycisku tłumaczenia YouTube Music. Wybrana usługa otrzymuje tekst utworu.</string>
     <string name="lyrics_translator_none">Brak</string>
     <string name="lyrics_translator_ai">AI z własnym kluczem</string>
     <string name="lyrics_language">Tłumacz na</string>
@@ -186,7 +188,11 @@
     <string name="loop_part_start">Zapętl</string>
     <string name="loop_part_stop">Zatrzymaj zapętlanie</string>
     <string name="loop_part_invalid">Wybierz koniec co najmniej sekundę po początku.</string>
+    <string name="unlock_song_video_switch">Odblokuj przełączanie między utworem a teledyskiem</string>
+    <string name="unlock_song_video_switch_summary">Pyta YouTube Music o utwory i filmy odtwarzanego wykonawcy, bez Twojego konta. Przełącznik pozostaje szary, gdy żaden nie ma tego samego tytułu.</string>
     <string name="exit_fullscreen_at_end">Wychodź z pełnego ekranu po zakończeniu filmu</string>
+    <string name="zoom_videos">Powiększaj filmy dwoma palcami</string>
+    <string name="zoom_videos_summary">Na pełnym ekranie. Dwoma palcami można też przesuwać film.</string>
     <string name="cast_to_speakers">Przesyłanie na głośniki</string>
     <string name="cast_to_speakers_summary">Dotyczy przesyłania samej aplikacji, które wymaga GmsCore. Przesyłanie bez reklam też działa z głośnikami.</string>
     <string name="section_casting">Przesyłanie</string>
@@ -196,4 +202,11 @@
     <string name="section_network">Sieć</string>
     <string name="kids_miniplayer">Odtwarzaj filmy dla dzieci w miniodtwarzaczu</string>
     <string name="kids_miniplayer_summary">YouTube Music wstrzymuje tam filmy przeznaczone dla dzieci.</string>
+    <string name="material_you">Material You</string>
+    <string name="material_you_summary">Pobiera kolory tła z Twojej tapety.</string>
+    <string name="section_theme">Motyw</string>
+    <string name="background">Tło</string>
+    <string name="custom_background">Własne tło</string>
+    <string name="text_color">Tekst i ikony</string>
+    <string name="player_button_color">Przyciski odtwarzacza</string>
 </resources>

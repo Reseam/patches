@@ -6,4 +6,6 @@
     <string name="custom_branding_custom_name_description">यह नाम ऐप के नाम के विकल्पों में जोड़ता है और इसे डिफ़ॉल्ट बनाता है।</string>
     <string name="custom_branding_custom_icon">कस्टम आइकन</string>
     <string name="custom_branding_custom_icon_description">ऐसा फ़ोल्डर जिसमें mipmap-mdpi से mipmap-xxxhdpi तक के फ़ोल्डर हों, और हर एक में foreground.png और background.png हो। आइकन को विकल्पों में जोड़ता है और इसे डिफ़ॉल्ट बनाता है।</string>
+    <string name="discord_status">Discord स्टेटस</string>
+    <string name="discord_status_description">इंस्टॉल किए गए Discord ऐप्लिकेशन के ज़रिए Discord पर दूसरों को दिखाता है कि आप क्या चला रहे हैं, शीर्षक, कलाकार या चैनल और कवर के साथ।</string>
 </resources>

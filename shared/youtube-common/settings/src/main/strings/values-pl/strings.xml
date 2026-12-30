@@ -7,6 +7,8 @@
     <string name="debug_logging_summary">Zapisuje działania Reseam w logu Androida.</string>
     <string name="sanitize_sharing_links">Czyść udostępniane linki</string>
     <string name="sanitize_sharing_links_summary">Usuwa śledzenie z udostępnianych linków.</string>
+    <string name="discord_status">Status na Discordzie</string>
+    <string name="discord_status_summary">Inni mogą zobaczyć na Discordzie, co odtwarzasz. Aplikacja Discord musi być zainstalowana i zalogowana.</string>
     <string name="force_original_audio">Wymuś oryginalny dźwięk</string>
     <string name="force_original_audio_summary">Odtwarza oryginalny dźwięk zamiast ścieżki z dubbingiem.</string>
     <string name="disable_hdr_video">Wyłącz wideo HDR</string>
@@ -18,6 +20,15 @@
     <string name="force_avc_codec">Wymuś kodek AVC</string>
     <string name="force_avc_codec_summary">Wyłącza VP9 i AV1, co oszczędza baterię i ogranicza filmy do 1080p.</string>
     <string name="custom_branding_icon_custom">Własne</string>
+    <string name="background_default">Domyślne</string>
+    <string name="background_black">Czysta czerń</string>
+    <string name="background_graphite">Grafitowy</string>
+    <string name="background_navy">Granatowy</string>
+    <string name="background_forest">Leśna zieleń</string>
+    <string name="background_plum">Śliwkowy</string>
+    <string name="background_wine">Winny</string>
+    <string name="background_coffee">Kawowy</string>
+    <string name="background_custom">Własne</string>
     <string name="experiment_flags_saved">Zapisano <xliff:g id="file_name">%1$s</xliff:g> w folderze Pobrane</string>
     <string name="experiment_flags_failed">Nie udało się zapisać flag eksperymentów</string>
     <string name="segment_behaviors_skip">Pomijaj automatycznie</string>

@@ -7,6 +7,8 @@
     <string name="debug_logging_summary">将 Reseam 的操作写入 Android 日志。</string>
     <string name="sanitize_sharing_links">清理分享链接</string>
     <string name="sanitize_sharing_links_summary">移除你分享的链接中的跟踪参数。</string>
+    <string name="discord_status">Discord 状态</string>
+    <string name="discord_status_summary">其他人可以在 Discord 上看到你正在播放的内容。必须安装 Discord 应用并登录。</string>
     <string name="force_original_audio">强制原始音频</string>
     <string name="force_original_audio_summary">播放原始音频，而不是配音音轨。</string>
     <string name="disable_hdr_video">停用 HDR 视频</string>
@@ -18,6 +20,15 @@
     <string name="force_avc_codec">强制使用 AVC 编解码器</string>
     <string name="force_avc_codec_summary">关闭 VP9 和 AV1，可以省电，但视频最高只有 1080p。</string>
     <string name="custom_branding_icon_custom">自定义</string>
+    <string name="background_default">默认</string>
+    <string name="background_black">纯黑</string>
+    <string name="background_graphite">石墨</string>
+    <string name="background_navy">藏青</string>
+    <string name="background_forest">森林绿</string>
+    <string name="background_plum">梅紫</string>
+    <string name="background_wine">酒红</string>
+    <string name="background_coffee">咖啡</string>
+    <string name="background_custom">自定义</string>
     <string name="experiment_flags_saved">已将 <xliff:g id="file_name">%1$s</xliff:g> 保存到“下载”</string>
     <string name="experiment_flags_failed">无法保存实验开关</string>
     <string name="segment_behaviors_skip">自动跳过</string>

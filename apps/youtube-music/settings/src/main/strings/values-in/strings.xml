@@ -52,11 +52,13 @@
     <string name="force_portrait">Paksa potret</string>
     <string name="force_portrait_summary">Mempertahankan aplikasi dalam mode potret saat Anda memutar ponsel.</string>
     <string name="hide_cast_button">Sembunyikan tombol cast</string>
+    <string name="hide_ask_music_button">Sembunyikan tombol Minta Music</string>
     <string name="hide_search_button">Sembunyikan tombol pencarian</string>
     <string name="hide_history_button">Sembunyikan tombol histori</string>
     <string name="hide_activity_feed_button">Sembunyikan tombol feed aktivitas</string>
     <string name="miniplayer_previous_button">Tombol sebelumnya</string>
     <string name="miniplayer_next_button">Tombol berikutnya</string>
+    <string name="miniplayer_cover_color">Gunakan warna sampul</string>
     <string name="hide_menu_play_next">Sembunyikan Putar berikutnya</string>
     <string name="hide_menu_save_to_playlist">Sembunyikan Simpan ke playlist</string>
     <string name="hide_menu_share">Sembunyikan Bagikan</string>
@@ -109,7 +111,7 @@
     <string name="page_ads">Iklan</string>
     <string name="page_ads_summary">Iklan dan ajakan Premium</string>
     <string name="page_interface">Antarmuka</string>
-    <string name="page_interface_summary">Navigasi, tombol, dan halaman awal</string>
+    <string name="page_interface_summary">Navigasi, tombol, tema, font, dan halaman awal</string>
     <string name="page_advanced">Lanjutan</string>
     <string name="page_advanced_summary">Stream, privasi, dan diagnostik</string>
     <string name="page_interface_menus">Menu</string>
@@ -162,7 +164,7 @@
     <string name="lyrics_from_lrc_lib_summary">Untuk lagu tanpa lirik di YouTube Music. LRCLIB menerima judul, artis, dan durasinya.</string>
     <string name="section_lyrics">Lirik</string>
     <string name="lyrics_translator">Terjemahkan lirik</string>
-    <string name="lyrics_translator_summary">Menampilkan terjemahan di bawah setiap baris. Layanan yang Anda pilih menerima liriknya.</string>
+    <string name="lyrics_translator_summary">Menampilkan terjemahan di bawah setiap baris, sebagai pengganti tombol terjemahan YouTube Music. Layanan yang Anda pilih menerima liriknya.</string>
     <string name="lyrics_translator_none">Tidak ada</string>
     <string name="lyrics_translator_ai">AI dengan kunci Anda sendiri</string>
     <string name="lyrics_language">Terjemahkan ke</string>
@@ -186,7 +188,11 @@
     <string name="loop_part_start">Ulangi</string>
     <string name="loop_part_stop">Berhenti mengulangi</string>
     <string name="loop_part_invalid">Pilih akhir setidaknya satu detik setelah awal.</string>
+    <string name="unlock_song_video_switch">Buka tombol beralih lagu dan video</string>
+    <string name="unlock_song_video_switch_summary">Meminta lagu dan video artis yang sedang diputar dari YouTube Music, tanpa akun Anda. Tombol beralih tetap abu-abu jika tidak ada yang berjudul sama.</string>
     <string name="exit_fullscreen_at_end">Keluar dari layar penuh saat video selesai</string>
+    <string name="zoom_videos">Zoom video dengan dua jari</string>
+    <string name="zoom_videos_summary">Di layar penuh. Dua jari juga dapat menggeser video.</string>
     <string name="cast_to_speakers">Cast ke speaker</string>
     <string name="cast_to_speakers_summary">Untuk cast bawaan aplikasi, yang memerlukan GmsCore. Cast tanpa iklan juga bisa ke speaker.</string>
     <string name="section_casting">Cast</string>
@@ -196,4 +202,11 @@
     <string name="section_network">Jaringan</string>
     <string name="kids_miniplayer">Putar video anak-anak di miniplayer</string>
     <string name="kids_miniplayer_summary">YouTube Music menjeda video untuk anak-anak di sana.</string>
+    <string name="material_you">Material You</string>
+    <string name="material_you_summary">Mengambil warna latar belakang dari wallpaper Anda.</string>
+    <string name="section_theme">Tema</string>
+    <string name="background">Latar belakang</string>
+    <string name="custom_background">Latar belakang kustom</string>
+    <string name="text_color">Teks dan ikon</string>
+    <string name="player_button_color">Tombol pemutar</string>
 </resources>
