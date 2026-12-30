@@ -136,4 +136,6 @@
     <string name="sort_profiles_by_oldest_description">Adds Oldest to the sort menu on profiles, which shows a creator\'s first posts.</string>
     <string name="hide_profile_suggestions">Hide suggested accounts on profiles</string>
     <string name="hide_profile_suggestions_description">Hides suggested accounts, Find friends and the Suggested tab on profiles.</string>
+    <string name="material_you">Material You</string>
+    <string name="material_you_description">Uses colors from your wallpaper for backgrounds and the accent, on Android 12 and newer.</string>
 </resources>
