@@ -674,8 +674,8 @@
     <string name="hide_progress_in_channels">Приховати індикатори прогресу на сторінках каналів і в плейлистах</string>
     <string name="slide_to_seek">Перемотування проведенням</string>
     <string name="slide_to_seek_summary">Утримання плеєра перемотує замість відтворення зі швидкістю 2x.</string>
-    <string name="slide_to_seek_at_speed">Зберегти швидкість під час утримання з увімкненим «Перемотування проведенням»</string>
-    <string name="slide_to_seek_at_speed_summary">Утримання без руху пришвидшує відтворення, а проведення без відпускання перемотує.</string>
+    <string name="slide_to_seek_at_speed">Швидкість під час утримання та перемотування проведенням</string>
+    <string name="slide_to_seek_at_speed_summary">Утримання плеєра вмикає швидкість 2x, а проведення під час утримання перемотує.</string>
     <string name="tap_to_seek">Перемотування торканням</string>
     <string name="tap_to_seek_summary">Торкання повзунка переходить до цієї точки.</string>
     <string name="scrubbing_preview">Маленький перегляд перемотування</string>

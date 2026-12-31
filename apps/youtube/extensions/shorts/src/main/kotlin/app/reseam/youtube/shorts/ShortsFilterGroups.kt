@@ -6,6 +6,7 @@ package app.reseam.youtube.shorts
 
 import app.reseam.youtube.core.Endpoints
 import app.reseam.youtube.core.Proto
+import app.reseam.youtube.litho.Card
 import app.reseam.youtube.litho.FilterGroup.ByteArrayFilterGroup
 import app.reseam.youtube.litho.FilterRule
 import app.reseam.youtube.litho.LithoComponent
@@ -24,7 +25,7 @@ private val LithoComponent.isPlayerOverlay: Boolean
 private val LithoComponent.isCarouselPill: Boolean
     get() = endsAt("button.e")
 
-private val SHORTS_CARDS = listOf("compact_video", "video_lockup_with_attachment", "video_card")
+private val SHORTS_CARDS = listOf("compact_video", "video_lockup_with_attachment", "video_card", "lockup")
 
 private val feedSettings =
     listOf(
@@ -80,7 +81,7 @@ internal class ShortsFilterGroups {
 
     // Every component of a card is hidden with it, since a hidden card alone comes back when the feed is laid out
     // again. A card that is its own tree shares that tree with its components, so it is read once.
-    private val cardIsShort = TreeFact(::opensShortsPlayer)
+    private val cardIsShort = TreeFact { tree -> Card.of(tree)?.tap(tree)?.isShort == true }
 
     private fun cardOpensShortsPlayer(component: LithoComponent): Boolean {
         if (SHORTS_CARDS.none { component.identifier.startsWith("$it.e") }) return opensShortsPlayer(component.elementBuffer)

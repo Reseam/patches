@@ -674,8 +674,8 @@
     <string name="hide_progress_in_channels">ซ่อนแถบความคืบหน้าในหน้าช่องและเพลย์ลิสต์</string>
     <string name="slide_to_seek">เลื่อนเพื่อข้ามเวลา</string>
     <string name="slide_to_seek_summary">การกดโปรแกรมเล่นค้างไว้จะเลื่อนเวลาแทนการเล่นที่ความเร็ว 2x</string>
-    <string name="slide_to_seek_at_speed">คงความเร็วเมื่อกดค้างไว้เมื่อใช้ \"เลื่อนเพื่อข้ามเวลา\"</string>
-    <string name="slide_to_seek_at_speed_summary">กดค้างโดยไม่ขยับนิ้วจะเล่นเร็วขึ้น ส่วนการเลื่อนโดยไม่ปล่อยนิ้วจะเลื่อนเวลา</string>
+    <string name="slide_to_seek_at_speed">ความเร็วเมื่อกดค้างไว้และเลื่อนเพื่อข้ามเวลา</string>
+    <string name="slide_to_seek_at_speed_summary">การกดโปรแกรมเล่นค้างไว้จะเล่นที่ความเร็ว 2x และการเลื่อนขณะกดค้างจะเลื่อนเวลา</string>
     <string name="tap_to_seek">แตะเพื่อข้ามเวลา</string>
     <string name="tap_to_seek_summary">แตะแถบเลื่อนเพื่อข้ามไปยังจุดนั้น</string>
     <string name="scrubbing_preview">ตัวอย่างการเลื่อนขนาดเล็ก</string>

@@ -674,8 +674,8 @@
     <string name="hide_progress_in_channels">إخفاء أشرطة التقدم في صفحات القنوات وقوائم التشغيل</string>
     <string name="slide_to_seek">السحب للانتقال</string>
     <string name="slide_to_seek_summary">الضغط مع الاستمرار على المشغّل ينقلك في الفيديو بدلًا من التشغيل بسرعة 2x.</string>
-    <string name="slide_to_seek_at_speed">الاحتفاظ بسرعة الضغط مع الاستمرار مع «السحب للانتقال»</string>
-    <string name="slide_to_seek_at_speed_summary">إبقاء الإصبع ثابتًا يسرّع التشغيل، والسحب دون رفعه ينقلك في الفيديو.</string>
+    <string name="slide_to_seek_at_speed">سرعة الضغط مع الاستمرار والسحب للانتقال</string>
+    <string name="slide_to_seek_at_speed_summary">الضغط مع الاستمرار على المشغّل يشغّل الفيديو بسرعة 2x، والسحب أثناء الضغط ينقلك فيه.</string>
     <string name="tap_to_seek">النقر للانتقال</string>
     <string name="tap_to_seek_summary">النقر على شريط التقدم ينقلك إلى تلك النقطة.</string>
     <string name="scrubbing_preview">معاينة انتقال صغيرة</string>

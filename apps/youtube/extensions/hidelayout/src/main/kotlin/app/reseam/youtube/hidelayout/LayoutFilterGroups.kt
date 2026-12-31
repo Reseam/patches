@@ -12,7 +12,6 @@ import app.reseam.youtube.litho.FilterGroupList.StringFilterGroupList
 import app.reseam.youtube.litho.FilterRule
 import app.reseam.youtube.litho.LithoComponent
 import app.reseam.youtube.navigation.NavigationBar
-import app.reseam.youtube.player.EngagementPanel
 import app.reseam.youtube.player.PlayerType
 import app.reseam.youtube.settings.AdsSettings
 import app.reseam.youtube.settings.ChannelSettings
@@ -115,13 +114,10 @@ internal class LayoutFilterGroups(private val filtering: LayoutFiltering) {
                 }
             },
             FilterRule(PlayerSettings.hideNotifyMeButton, "set_reminder_button"),
-            FilterRule(PlayerSettings.hideRelatedVideos, "video_lockup_with_attachment.e", "compact_video.e") {
-                it.index == 0 && isWatchPage()
-            },
+            FilterRule(PlayerSettings.hideRelatedVideos, *relatedVideos) { it.index == 0 && isWatchPage() },
             FilterRule(PlayerSettings.hideRelatedVideos, *communityPosts) { isWatchPage() },
             feedRule(AdsSettings.hidePaidPromotionLabel, "paid_content_overlay"),
             feedRule(FeedSettings.hidePlayables, "horizontal_gaming_shelf.e", "mini_game_card.e"),
-            feedRule(PlayerSettings.hideFullscreenQuickActions, "quick_actions"),
             feedRule(PlayerSettings.hideMoreVideosButton, "fullscreen_related_videos"),
             FilterRule(PlayerSettings.hideInfoPanels, "single_item_information_panel") {
                 PlayerType.current.isMaximizedOrFullscreen || !NavigationBar.isSearchBarActive
@@ -175,10 +171,6 @@ private fun isChannelBrowsePage(): Boolean =
     NavigationBar.isBackButtonVisible &&
         !NavigationBar.isSearchBarActive &&
         PlayerType.current != PlayerType.WATCH_WHILE_MAXIMIZED
-
-// Related videos and the posts between them use the feeds' components; only the open watch page tells them apart.
-private fun isWatchPage(): Boolean =
-    PlayerType.current == PlayerType.WATCH_WHILE_MAXIMIZED && EngagementPanel.openPanelId.isEmpty()
 
 private data class HeaderAction(val marker: ByteArrayFilterGroup, val setting: ToggleValue)
 

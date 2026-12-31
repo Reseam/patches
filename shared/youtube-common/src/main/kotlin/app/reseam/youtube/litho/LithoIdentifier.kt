@@ -10,7 +10,7 @@ import app.reseam.youtube.core.debug
 // All component extensions (.eml, .eml-fe, .e-b, .eml-js, e-js-b) share this prefix.
 private val componentExtensionBytes = ".e".toByteArray(Charsets.US_ASCII)
 
-internal fun identifierOf(buffer: ByteArray): String? {
+fun identifierOf(buffer: ByteArray): String? {
     // Observed starts are <=50; bounding the search avoids scanning buffers up to 200kb.
     val lastIndex = minOf(500, buffer.size - componentExtensionBytes.size)
     var emlIndex = 0

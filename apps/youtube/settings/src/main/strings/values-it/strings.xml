@@ -674,8 +674,8 @@
     <string name="hide_progress_in_channels">Nascondi le barre di avanzamento nelle pagine dei canali e nelle playlist</string>
     <string name="slide_to_seek">Trascina per scorrere il video</string>
     <string name="slide_to_seek_summary">Tenere premuto il player scorre il video invece di riprodurlo a 2x.</string>
-    <string name="slide_to_seek_at_speed">Mantieni la velocità tenendo premuto con Trascina per scorrere il video</string>
-    <string name="slide_to_seek_at_speed_summary">Tenere fermo il dito riproduce più velocemente, trascinarlo senza lasciare scorre il video.</string>
+    <string name="slide_to_seek_at_speed">Velocità tenendo premuto e Trascina per scorrere il video</string>
+    <string name="slide_to_seek_at_speed_summary">Tenere premuto il player riproduce a 2x, trascinare senza lasciare scorre il video.</string>
     <string name="tap_to_seek">Tocca per scorrere il video</string>
     <string name="tap_to_seek_summary">Toccare la barra di avanzamento porta a quel punto.</string>
     <string name="scrubbing_preview">Anteprima piccola durante lo scorrimento</string>

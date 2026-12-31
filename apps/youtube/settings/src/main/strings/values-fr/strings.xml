@@ -674,8 +674,8 @@
     <string name="hide_progress_in_channels">Masquer les barres de progression sur les pages de chaîne et dans les playlists</string>
     <string name="slide_to_seek">Glisser pour avancer</string>
     <string name="slide_to_seek_summary">Maintenir le lecteur avance ou recule dans la vidéo au lieu de la lire en 2x.</string>
-    <string name="slide_to_seek_at_speed">Garder la vitesse de l’appui long avec Glisser pour avancer</string>
-    <string name="slide_to_seek_at_speed_summary">Garder le doigt immobile lit plus vite, le faire glisser sans relâcher avance ou recule.</string>
+    <string name="slide_to_seek_at_speed">Vitesse de l’appui long et Glisser pour avancer</string>
+    <string name="slide_to_seek_at_speed_summary">Maintenir le lecteur lit en 2x, et glisser sans relâcher avance ou recule.</string>
     <string name="tap_to_seek">Toucher pour avancer</string>
     <string name="tap_to_seek_summary">Toucher la barre de progression va à cet endroit.</string>
     <string name="scrubbing_preview">Petit aperçu pendant l’avance</string>

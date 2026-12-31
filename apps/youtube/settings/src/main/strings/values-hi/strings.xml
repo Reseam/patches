@@ -674,8 +674,8 @@
     <string name="hide_progress_in_channels">चैनल पेज और प्लेलिस्ट में प्रोग्रेस बार छिपाएँ</string>
     <string name="slide_to_seek">खिसकाकर आगे-पीछे करें</string>
     <string name="slide_to_seek_summary">प्लेयर को दबाए रखने पर वीडियो 2x पर चलने के बजाय आगे-पीछे होता है।</string>
-    <string name="slide_to_seek_at_speed">\"खिसकाकर आगे-पीछे करें\" के साथ दबाए रखने वाली स्पीड बनाए रखें</string>
-    <string name="slide_to_seek_at_speed_summary">उंगली स्थिर रखने पर वीडियो तेज़ चलता है और बिना छोड़े खिसकाने पर आगे-पीछे होता है।</string>
+    <string name="slide_to_seek_at_speed">दबाए रखने वाली स्पीड और खिसकाकर आगे-पीछे करें</string>
+    <string name="slide_to_seek_at_speed_summary">प्लेयर को दबाए रखने पर वीडियो 2x पर चलता है और दबाए हुए खिसकाने पर आगे-पीछे होता है।</string>
     <string name="tap_to_seek">टैप करके आगे-पीछे करें</string>
     <string name="tap_to_seek_summary">प्रोग्रेस बार पर टैप करने से वीडियो उसी जगह पहुँच जाता है।</string>
     <string name="scrubbing_preview">आगे-पीछे करते समय छोटी झलक</string>

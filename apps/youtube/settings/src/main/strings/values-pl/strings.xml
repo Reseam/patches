@@ -674,8 +674,8 @@
     <string name="hide_progress_in_channels">Ukryj paski postępu na stronach kanałów i playlistach</string>
     <string name="slide_to_seek">Przesuń, aby przewinąć</string>
     <string name="slide_to_seek_summary">Przytrzymanie odtwarzacza przewija zamiast odtwarzać z szybkością 2x.</string>
-    <string name="slide_to_seek_at_speed">Zachowaj szybkość przy przytrzymaniu z „Przesuń, aby przewinąć”</string>
-    <string name="slide_to_seek_at_speed_summary">Nieruchomy palec odtwarza szybciej, a przesunięcie bez odrywania przewija.</string>
+    <string name="slide_to_seek_at_speed">Szybkość przy przytrzymaniu i „Przesuń, aby przewinąć”</string>
+    <string name="slide_to_seek_at_speed_summary">Przytrzymanie odtwarzacza odtwarza z szybkością 2x, a przesunięcie podczas przytrzymania przewija.</string>
     <string name="tap_to_seek">Dotknij, aby przewinąć</string>
     <string name="tap_to_seek_summary">Dotknięcie paska przewijania przenosi do tego miejsca.</string>
     <string name="scrubbing_preview">Mały podgląd przewijania</string>

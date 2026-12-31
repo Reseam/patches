@@ -38,6 +38,7 @@ enum class Card(val tree: String, val element: List<Int>, private val tap: List<
         return CardTap(
             videoId = (watch ?: fields.bytes(Endpoints.REEL_WATCH))?.let { Proto.string(it, VIDEO_ID) },
             playlistId = watch?.let { Proto.string(it, Endpoints.WATCH_PLAYLIST_ID) },
+            isShort = watch == null,
         )
     }
 
@@ -72,4 +73,4 @@ enum class Card(val tree: String, val element: List<Int>, private val tap: List<
     }
 }
 
-class CardTap(val videoId: String?, val playlistId: String?)
+class CardTap(val videoId: String?, val playlistId: String?, val isShort: Boolean)

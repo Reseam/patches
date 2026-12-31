@@ -13,6 +13,7 @@ import app.reseam.patches.youtube.core.youTubeSettings
 import app.reseam.patches.youtube.internal.browsePageHook
 import app.reseam.patches.youtube.internal.engagementPanelHook
 import app.reseam.patches.youtube.internal.navigationBarHook
+import app.reseam.patches.youtubecommon.hideById
 import app.reseam.patches.youtubecommon.lithoFilter
 import app.reseam.patches.youtubecommon.registerLithoFilter
 import app.reseam.youtube.hidelayout.bindings.CommentsFilter
@@ -170,6 +171,8 @@ val hideLayoutComponents = patch(YouTubePatchStrings.hideLayoutComponents) {
         hideSubscribedChannelsBar()
         hidePlaylists()
         hideChannelWatermark()
+        hideRelatedVideos()
+        hideById("quick_actions_element_container", PlayerSettings.hideFullscreenQuickActions)
         hideFeedCards()
         hideFeedButtons()
         hideFeedSubtitle()

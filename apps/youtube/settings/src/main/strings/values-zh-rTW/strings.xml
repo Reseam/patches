@@ -674,8 +674,8 @@
     <string name="hide_progress_in_channels">隱藏頻道頁面和播放清單中的進度列</string>
     <string name="slide_to_seek">滑動跳轉</string>
     <string name="slide_to_seek_summary">按住播放器時拖曳跳轉，而不是以 2 倍速播放。</string>
-    <string name="slide_to_seek_at_speed">使用「滑動跳轉」時保留按住時的播放速度</string>
-    <string name="slide_to_seek_at_speed_summary">按住不動會加快播放，不放開並滑動則會跳轉。</string>
+    <string name="slide_to_seek_at_speed">按住時的播放速度和滑動跳轉</string>
+    <string name="slide_to_seek_at_speed_summary">按住播放器會以 2 倍速播放，按住時滑動則會跳轉。</string>
     <string name="tap_to_seek">輕觸跳轉</string>
     <string name="tap_to_seek_summary">輕觸進度列即可跳到該位置。</string>
     <string name="scrubbing_preview">小型拖曳預覽</string>

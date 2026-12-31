@@ -674,8 +674,8 @@
     <string name="hide_progress_in_channels">Ocultar barras de progresso nas páginas de canal e nas playlists</string>
     <string name="slide_to_seek">Deslizar para avançar</string>
     <string name="slide_to_seek_summary">Segurar o player avança o vídeo em vez de reproduzir em 2x.</string>
-    <string name="slide_to_seek_at_speed">Manter a velocidade ao tocar e segurar com Deslizar para avançar</string>
-    <string name="slide_to_seek_at_speed_summary">Manter o dedo parado reproduz mais rápido; deslizar sem soltar avança ou volta.</string>
+    <string name="slide_to_seek_at_speed">Velocidade ao tocar e segurar e Deslizar para avançar</string>
+    <string name="slide_to_seek_at_speed_summary">Segurar o player reproduz em 2x, e deslizar sem soltar avança ou volta.</string>
     <string name="tap_to_seek">Tocar para avançar</string>
     <string name="tap_to_seek_summary">Tocar na barra de progresso leva àquele ponto.</string>
     <string name="scrubbing_preview">Prévia pequena ao avançar</string>

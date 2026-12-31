@@ -674,8 +674,8 @@
     <string name="hide_progress_in_channels">Kanal sayfalarında ve oynatma listelerinde ilerleme çubuklarını gizle</string>
     <string name="slide_to_seek">Kaydırarak sar</string>
     <string name="slide_to_seek_summary">Oynatıcıya basılı tutmak 2x hızda oynatmak yerine sarar.</string>
-    <string name="slide_to_seek_at_speed">“Kaydırarak sar” ile basılı tutma hızını koru</string>
-    <string name="slide_to_seek_at_speed_summary">Parmağınızı oynatmadan basılı tutmak daha hızlı oynatır, bırakmadan kaydırmak sarar.</string>
+    <string name="slide_to_seek_at_speed">Basılı tutma hızı ve Kaydırarak sar</string>
+    <string name="slide_to_seek_at_speed_summary">Oynatıcıya basılı tutmak 2x hızda oynatır, basılı tutarken kaydırmak sarar.</string>
     <string name="tap_to_seek">Dokunarak sar</string>
     <string name="tap_to_seek_summary">İlerleme çubuğuna dokunmak o noktaya atlar.</string>
     <string name="scrubbing_preview">Küçük sarma önizlemesi</string>

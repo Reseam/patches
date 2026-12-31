@@ -674,8 +674,8 @@
     <string name="hide_progress_in_channels">Ẩn thanh tiến trình trên trang kênh và trong danh sách phát</string>
     <string name="slide_to_seek">Trượt để tua</string>
     <string name="slide_to_seek_summary">Giữ trình phát sẽ tua thay vì phát ở tốc độ 2x.</string>
-    <string name="slide_to_seek_at_speed">Giữ tốc độ phát khi nhấn giữ cùng với Trượt để tua</string>
-    <string name="slide_to_seek_at_speed_summary">Giữ yên ngón tay sẽ phát nhanh hơn, còn trượt mà không nhả ra sẽ tua.</string>
+    <string name="slide_to_seek_at_speed">Tốc độ phát khi nhấn giữ và Trượt để tua</string>
+    <string name="slide_to_seek_at_speed_summary">Giữ trình phát sẽ phát ở tốc độ 2x, còn trượt trong khi giữ sẽ tua.</string>
     <string name="tap_to_seek">Nhấn để tua</string>
     <string name="tap_to_seek_summary">Nhấn vào thanh tiến trình để chuyển đến điểm đó.</string>
     <string name="scrubbing_preview">Bản xem trước khi tua dạng nhỏ</string>

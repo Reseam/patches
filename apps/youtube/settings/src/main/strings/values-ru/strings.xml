@@ -674,8 +674,8 @@
     <string name="hide_progress_in_channels">Скрыть полосы прогресса на страницах каналов и в плейлистах</string>
     <string name="slide_to_seek">Перемотка движением пальца</string>
     <string name="slide_to_seek_summary">Удержание плеера перематывает, а не включает скорость 2x.</string>
-    <string name="slide_to_seek_at_speed">Сохранить скорость при удержании, когда включена «Перемотка движением пальца»</string>
-    <string name="slide_to_seek_at_speed_summary">Удержание без движения ускоряет воспроизведение, а движение пальца без отпускания перематывает.</string>
+    <string name="slide_to_seek_at_speed">Скорость при удержании и перемотка движением пальца</string>
+    <string name="slide_to_seek_at_speed_summary">Удержание плеера включает скорость 2x, а движение пальца при удержании перематывает.</string>
     <string name="tap_to_seek">Перемотка нажатием</string>
     <string name="tap_to_seek_summary">Нажатие на полосу перемотки переходит к этому месту.</string>
     <string name="scrubbing_preview">Маленькое превью при перемотке</string>

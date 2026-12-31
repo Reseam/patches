@@ -13,6 +13,7 @@ import app.reseam.patches.youtube.core.YOUTUBE
 import app.reseam.patches.youtube.core.YouTubeSettingsPages
 import app.reseam.patches.youtube.core.mainActivityOnCreate
 import app.reseam.patches.youtube.core.youTubeSettings
+import app.reseam.patches.youtube.internal.fixStatusBarRoom
 import app.reseam.youtube.misc.bindings.StatusBar
 import app.reseam.youtube.settings.AppearanceSettings
 import app.reseam.youtube.settings.YouTubeStrings
@@ -20,6 +21,7 @@ import app.reseam.youtube.settings.YouTubeStrings
 val hideStatusBar = patch(YouTubePatchStrings.hideStatusBar) {
     description(YouTubePatchStrings.hideStatusBarDescription)
     compatibleWith(YOUTUBE)
+    dependsOn(fixStatusBarRoom)
     settings(youTubeSettings, section(YouTubeSettingsPages.Appearance, YouTubeStrings.sectionGeneral, AppearanceSettings.hideStatusBar))
 
     execute {

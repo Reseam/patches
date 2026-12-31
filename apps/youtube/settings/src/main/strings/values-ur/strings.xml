@@ -674,8 +674,8 @@
     <string name="hide_progress_in_channels">چینل صفحات اور پلے لسٹس میں پیشرفت بارز چھپائیں</string>
     <string name="slide_to_seek">سیک کرنے کے لیے سلائیڈ کریں</string>
     <string name="slide_to_seek_summary">پلیئر کو دبائے رکھنے سے ویڈیو 2x پر چلنے کے بجائے آگے پیچھے ہوتی ہے۔</string>
-    <string name="slide_to_seek_at_speed">“سیک کرنے کے لیے سلائیڈ کریں” کے ساتھ دبائے رکھنے والی رفتار برقرار رکھیں</string>
-    <string name="slide_to_seek_at_speed_summary">انگلی نہ ہلانے پر ویڈیو تیز چلتی ہے، اور چھوڑے بغیر سلائیڈ کرنے پر آگے پیچھے ہوتی ہے۔</string>
+    <string name="slide_to_seek_at_speed">دبائے رکھنے والی رفتار اور سیک کرنے کے لیے سلائیڈ کریں</string>
+    <string name="slide_to_seek_at_speed_summary">پلیئر کو دبائے رکھنے سے ویڈیو 2x پر چلتی ہے، اور دبائے ہوئے سلائیڈ کرنے سے آگے پیچھے ہوتی ہے۔</string>
     <string name="tap_to_seek">سیک کرنے کے لیے تھپتھپائیں</string>
     <string name="tap_to_seek_summary">سیک بار پر تھپتھپانے سے ویڈیو اسی مقام پر پہنچ جاتی ہے۔</string>
     <string name="scrubbing_preview">چھوٹا اسکربنگ پیش منظر</string>

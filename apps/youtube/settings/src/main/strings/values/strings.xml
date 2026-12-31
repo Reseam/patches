@@ -681,8 +681,8 @@
     <string name="hide_progress_in_channels">Hide progress bars on channel pages and in playlists</string>
     <string name="slide_to_seek">Slide to seek</string>
     <string name="slide_to_seek_summary">Holding the player seeks instead of playing at 2x.</string>
-    <string name="slide_to_seek_at_speed">Keep the hold speed with Slide to seek</string>
-    <string name="slide_to_seek_at_speed_summary">Holding still plays faster, and sliding without letting go seeks.</string>
+    <string name="slide_to_seek_at_speed">Hold speed and Slide to seek</string>
+    <string name="slide_to_seek_at_speed_summary">Holding the player plays at 2x, and sliding while you hold seeks.</string>
     <string name="tap_to_seek">Tap to seek</string>
     <string name="tap_to_seek_summary">Tapping the seekbar jumps to that point.</string>
     <string name="scrubbing_preview">Small scrubbing preview</string>

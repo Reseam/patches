@@ -674,8 +674,8 @@
     <string name="hide_progress_in_channels">채널 페이지 및 재생목록의 진행률 표시줄 숨기기</string>
     <string name="slide_to_seek">밀어서 탐색</string>
     <string name="slide_to_seek_summary">플레이어를 길게 누르면 2배속으로 재생하지 않고 탐색합니다.</string>
-    <string name="slide_to_seek_at_speed">밀어서 탐색을 사용할 때 길게 누르기 속도 유지</string>
-    <string name="slide_to_seek_at_speed_summary">손가락을 움직이지 않고 누르고 있으면 더 빠르게 재생되고, 떼지 않고 밀면 탐색합니다.</string>
+    <string name="slide_to_seek_at_speed">길게 누르기 속도와 밀어서 탐색</string>
+    <string name="slide_to_seek_at_speed_summary">플레이어를 길게 누르면 2배속으로 재생하고, 누른 채로 밀면 탐색합니다.</string>
     <string name="tap_to_seek">탭하여 탐색</string>
     <string name="tap_to_seek_summary">탐색 바를 탭하면 해당 지점으로 이동합니다.</string>
     <string name="scrubbing_preview">작은 탐색 미리보기</string>

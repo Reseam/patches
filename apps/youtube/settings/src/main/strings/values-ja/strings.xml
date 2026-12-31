@@ -674,8 +674,8 @@
     <string name="hide_progress_in_channels">チャンネルページと再生リストのプログレスバーを非表示</string>
     <string name="slide_to_seek">スライドしてシーク</string>
     <string name="slide_to_seek_summary">プレーヤーを長押しすると、2 倍速で再生する代わりにシークします。</string>
-    <string name="slide_to_seek_at_speed">「スライドしてシーク」でも長押し中の再生速度を維持</string>
-    <string name="slide_to_seek_at_speed_summary">指を動かさずに長押しすると速く再生し、離さずにスライドするとシークします。</string>
+    <string name="slide_to_seek_at_speed">長押し中の再生速度とスライドしてシーク</string>
+    <string name="slide_to_seek_at_speed_summary">プレーヤーを長押しすると 2 倍速で再生し、長押ししたままスライドするとシークします。</string>
     <string name="tap_to_seek">タップしてシーク</string>
     <string name="tap_to_seek_summary">シークバーをタップすると、その位置へ移動します。</string>
     <string name="scrubbing_preview">小さなシークプレビュー</string>

@@ -674,8 +674,8 @@
     <string name="hide_progress_in_channels">Ocultar barras de progreso en páginas de canal y playlists</string>
     <string name="slide_to_seek">Deslizar para buscar</string>
     <string name="slide_to_seek_summary">Mantener pulsado el reproductor avanza o retrocede en lugar de reproducir a 2x.</string>
-    <string name="slide_to_seek_at_speed">Conservar la velocidad al mantener pulsado con Deslizar para buscar</string>
-    <string name="slide_to_seek_at_speed_summary">Si no mueves el dedo, se reproduce más rápido; si deslizas sin soltar, avanza o retrocede.</string>
+    <string name="slide_to_seek_at_speed">Velocidad al mantener pulsado y Deslizar para buscar</string>
+    <string name="slide_to_seek_at_speed_summary">Mantener pulsado el reproductor reproduce a 2x, y deslizar sin soltar avanza o retrocede.</string>
     <string name="tap_to_seek">Tocar para buscar</string>
     <string name="tap_to_seek_summary">Tocar la barra de progreso salta a ese punto.</string>
     <string name="scrubbing_preview">Vista previa pequeña al buscar</string>

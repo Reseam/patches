@@ -674,8 +674,8 @@
     <string name="hide_progress_in_channels">Fortschrittsbalken auf Kanalseiten und in Playlists ausblenden</string>
     <string name="slide_to_seek">Ziehen zum Spulen</string>
     <string name="slide_to_seek_summary">Gedrückthalten des Players spult, statt mit 2x abzuspielen.</string>
-    <string name="slide_to_seek_at_speed">Schnellere Wiedergabe mit „Ziehen zum Spulen“ behalten</string>
-    <string name="slide_to_seek_at_speed_summary">Stillhalten spielt schneller ab, Ziehen ohne loszulassen spult.</string>
+    <string name="slide_to_seek_at_speed">Schnellere Wiedergabe und Ziehen zum Spulen</string>
+    <string name="slide_to_seek_at_speed_summary">Gedrückthalten des Players spielt mit 2x ab, Ziehen beim Halten spult.</string>
     <string name="tap_to_seek">Tippen zum Spulen</string>
     <string name="tap_to_seek_summary">Antippen der Fortschrittsleiste springt an diese Stelle.</string>
     <string name="scrubbing_preview">Kleine Spulvorschau</string>

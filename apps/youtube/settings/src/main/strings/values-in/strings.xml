@@ -674,8 +674,8 @@
     <string name="hide_progress_in_channels">Sembunyikan bilah progres di halaman channel dan playlist</string>
     <string name="slide_to_seek">Geser untuk melompat</string>
     <string name="slide_to_seek_summary">Menahan pemutar akan menggeser posisi, bukan memutar dengan kecepatan 2x.</string>
-    <string name="slide_to_seek_at_speed">Pertahankan kecepatan tekan dan tahan dengan Geser untuk melompat</string>
-    <string name="slide_to_seek_at_speed_summary">Menahan jari tetap diam memutar lebih cepat, dan menggeser tanpa melepas akan melompat.</string>
+    <string name="slide_to_seek_at_speed">Kecepatan tekan dan tahan serta Geser untuk melompat</string>
+    <string name="slide_to_seek_at_speed_summary">Menahan pemutar memutar dengan kecepatan 2x, dan menggeser sambil menahan akan melompat.</string>
     <string name="tap_to_seek">Ketuk untuk melompat</string>
     <string name="tap_to_seek_summary">Mengetuk bilah putar akan melompat ke titik itu.</string>
     <string name="scrubbing_preview">Pratinjau scrubbing kecil</string>
