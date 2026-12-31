@@ -23,7 +23,10 @@ private const val RETRY_MILLIS = 2_000L
 /** Set when a sign-in waits for Reseam Keyring, and not just the app's start. */
 internal const val EXTRA_SIGN_IN = "signIn"
 
-/** Asks the user to let Reseam Keyring start and reach Google, and goes on with the sign-in that needed it once it does. */
+/**
+ * Asks the user to let Reseam Keyring start and reach Google, and goes on with the sign-in that needed it once it does.
+ * Phones that keep apps from starting each other's services still let them open screens, so that is tried before asking.
+ */
 @Export
 class KeyringBlockedActivity : Activity() {
     private val account = waitingAccount.also { waitingAccount = null }
@@ -31,15 +34,26 @@ class KeyringBlockedActivity : Activity() {
     private var start: KeyringStart? = null
     private var replacing = false
     private var resumed = false
+    private var opening = false
     private val handler = mainThreadHandler()
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         clearSystemBars()
+        if (savedInstanceState != null || !keyringBlocked) return
+        opening = true
+        @Suppress("DEPRECATION")
+        startActivityForResult(keyringScreen(), 0)
+    }
+
+    @Deprecated("Deprecated in Java")
+    override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+        opening = false
     }
 
     override fun onResume() {
         super.onResume()
+        if (opening) return
         explain()
         resumed = true
         start = KeyringStart(this) { keyringOffline?.let(::retry) ?: allowed() }
@@ -52,9 +66,7 @@ class KeyringBlockedActivity : Activity() {
             runOnUiThread {
                 when {
                     !resumed -> Unit
-                    reached && intent.getBooleanExtra(EXTRA_SIGN_IN, false) -> allowed()
-                    // The app stays on its offline screen after the failed tokens, until it starts again.
-                    reached -> restartApp()
+                    reached -> allowed()
                     else -> handler.postDelayed({ retry(request) }, RETRY_MILLIS)
                 }
             }
@@ -62,7 +74,9 @@ class KeyringBlockedActivity : Activity() {
     }
 
     private fun allowed() {
-        if (intent.getBooleanExtra(EXTRA_SIGN_IN, false)) account?.done() ?: addAccountAfterRestart(application)
+        // The app stays on its offline screen after the failed tokens, until it starts again.
+        if (!intent.getBooleanExtra(EXTRA_SIGN_IN, false)) return restartApp()
+        account?.done() ?: addAccountAfterRestart(application)
         finish()
     }
 

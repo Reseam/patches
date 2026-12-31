@@ -68,6 +68,9 @@ private fun Context.readShippedKeyring(): PackageInfo {
 
 internal fun keyringService() = Intent(AccountManager.ACTION_AUTHENTICATOR_INTENT).setPackage(KEYRING_PACKAGE)
 
+/** Keyring's sign-in screen, which closes at once when no sign-in was asked for. */
+internal fun keyringScreen() = Intent().setClassName(KEYRING_PACKAGE, "$KEYRING_PACKAGE.SignInActivity")
+
 /** Whether one Android prompt can let Reseam Keyring run in the background. Only copies that declare the permission get it. */
 internal fun Context.canExemptKeyring(): Boolean =
     packageManager.checkPermission(Manifest.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS, KEYRING_PACKAGE) ==
