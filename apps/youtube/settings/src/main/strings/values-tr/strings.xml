@@ -378,6 +378,8 @@
     <string name="hide_comments_ask_teaser">Yorum kartında Sor\'u gizle</string>
     <string name="hide_comments_community_teaser">Yorum kartında Topluluk\'u gizle</string>
     <string name="hide_comments_hype_teaser">Yorum kartında Hype\'ı gizle</string>
+    <string name="hide_comments_in_fullscreen">Tam ekranda yorum kartını gizle</string>
+    <string name="hide_comments_membership_teaser">Yorum kartında Kanal üyeliğini gizle</string>
     <string name="hide_comments_section">Yorumları gizle</string>
     <string name="hide_comments_section_in_home_feed">Ana Sayfa akışındaki yorumları gizle</string>
     <string name="hide_comments_thanks_button">Yorumlardaki Teşekkürler düğmelerini gizle</string>

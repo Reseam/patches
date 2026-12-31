@@ -378,6 +378,8 @@
     <string name="hide_comments_ask_teaser">Ẩn Hỏi trong thẻ bình luận</string>
     <string name="hide_comments_community_teaser">Ẩn Cộng đồng trong thẻ bình luận</string>
     <string name="hide_comments_hype_teaser">Ẩn Hype trong thẻ bình luận</string>
+    <string name="hide_comments_in_fullscreen">Ẩn thẻ bình luận khi toàn màn hình</string>
+    <string name="hide_comments_membership_teaser">Ẩn Hội viên trong thẻ bình luận</string>
     <string name="hide_comments_section">Ẩn bình luận</string>
     <string name="hide_comments_section_in_home_feed">Ẩn bình luận trong bảng feed Trang chủ</string>
     <string name="hide_comments_thanks_button">Ẩn nút Cảm ơn trong bình luận</string>

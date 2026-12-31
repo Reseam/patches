@@ -378,6 +378,8 @@
     <string name="hide_comments_ask_teaser">Sembunyikan Tanya di kartu komentar</string>
     <string name="hide_comments_community_teaser">Sembunyikan Komunitas di kartu komentar</string>
     <string name="hide_comments_hype_teaser">Sembunyikan Hype di kartu komentar</string>
+    <string name="hide_comments_in_fullscreen">Sembunyikan kartu komentar di layar penuh</string>
+    <string name="hide_comments_membership_teaser">Sembunyikan Keanggotaan di kartu komentar</string>
     <string name="hide_comments_section">Sembunyikan komentar</string>
     <string name="hide_comments_section_in_home_feed">Sembunyikan komentar di feed Beranda</string>
     <string name="hide_comments_thanks_button">Sembunyikan tombol Terima kasih di komentar</string>

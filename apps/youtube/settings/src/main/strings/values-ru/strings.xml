@@ -378,6 +378,8 @@
     <string name="hide_comments_ask_teaser">Скрыть «Спросить» в карточке комментариев</string>
     <string name="hide_comments_community_teaser">Скрыть сообщество в карточке комментариев</string>
     <string name="hide_comments_hype_teaser">Скрыть Hype в карточке комментариев</string>
+    <string name="hide_comments_in_fullscreen">Скрыть карточку комментариев в полноэкранном режиме</string>
+    <string name="hide_comments_membership_teaser">Скрыть спонсорство в карточке комментариев</string>
     <string name="hide_comments_section">Скрыть комментарии</string>
     <string name="hide_comments_section_in_home_feed">Скрыть комментарии в ленте главной</string>
     <string name="hide_comments_thanks_button">Скрыть кнопки «Спасибо» в комментариях</string>

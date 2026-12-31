@@ -378,6 +378,8 @@
     <string name="hide_comments_ask_teaser">Ocultar Preguntar en la tarjeta de comentarios</string>
     <string name="hide_comments_community_teaser">Ocultar Comunidad en la tarjeta de comentarios</string>
     <string name="hide_comments_hype_teaser">Ocultar Hype en la tarjeta de comentarios</string>
+    <string name="hide_comments_in_fullscreen">Ocultar la tarjeta de comentarios en pantalla completa</string>
+    <string name="hide_comments_membership_teaser">Ocultar Membresía en la tarjeta de comentarios</string>
     <string name="hide_comments_section">Ocultar comentarios</string>
     <string name="hide_comments_section_in_home_feed">Ocultar comentarios en el feed de Inicio</string>
     <string name="hide_comments_thanks_button">Ocultar botones Gracias en comentarios</string>

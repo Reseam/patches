@@ -378,6 +378,8 @@
     <string name="hide_comments_ask_teaser">Masquer Demander dans la carte des commentaires</string>
     <string name="hide_comments_community_teaser">Masquer Communauté dans la carte des commentaires</string>
     <string name="hide_comments_hype_teaser">Masquer Hype dans la carte des commentaires</string>
+    <string name="hide_comments_in_fullscreen">Masquer la carte des commentaires en plein écran</string>
+    <string name="hide_comments_membership_teaser">Masquer Souscription dans la carte des commentaires</string>
     <string name="hide_comments_section">Masquer les commentaires</string>
     <string name="hide_comments_section_in_home_feed">Masquer les commentaires dans le fil d’Accueil</string>
     <string name="hide_comments_thanks_button">Masquer les boutons Merci dans les commentaires</string>

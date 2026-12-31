@@ -378,6 +378,8 @@
     <string name="hide_comments_ask_teaser">कमेंट कार्ड में Ask छिपाएँ</string>
     <string name="hide_comments_community_teaser">कमेंट कार्ड में कम्यूनिटी छिपाएँ</string>
     <string name="hide_comments_hype_teaser">कमेंट कार्ड में Hype छिपाएँ</string>
+    <string name="hide_comments_in_fullscreen">फ़ुलस्क्रीन में कमेंट कार्ड छिपाएँ</string>
+    <string name="hide_comments_membership_teaser">कमेंट कार्ड में मेंबरशिप छिपाएँ</string>
     <string name="hide_comments_section">कमेंट छिपाएँ</string>
     <string name="hide_comments_section_in_home_feed">होम फ़ीड में कमेंट छिपाएँ</string>
     <string name="hide_comments_thanks_button">कमेंट में Thanks बटन छिपाएँ</string>

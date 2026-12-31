@@ -378,6 +378,8 @@
     <string name="hide_comments_ask_teaser">Nascondi Chiedi nella scheda dei commenti</string>
     <string name="hide_comments_community_teaser">Nascondi Community nella scheda dei commenti</string>
     <string name="hide_comments_hype_teaser">Nascondi Hype nella scheda dei commenti</string>
+    <string name="hide_comments_in_fullscreen">Nascondi la scheda dei commenti a schermo intero</string>
+    <string name="hide_comments_membership_teaser">Nascondi Abbonamento al canale nella scheda dei commenti</string>
     <string name="hide_comments_section">Nascondi i commenti</string>
     <string name="hide_comments_section_in_home_feed">Nascondi i commenti nel feed della Home</string>
     <string name="hide_comments_thanks_button">Nascondi i pulsanti Grazie nei commenti</string>

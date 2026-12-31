@@ -112,6 +112,8 @@ val hideLayoutComponents = patch(YouTubePatchStrings.hideLayoutComponents) {
             CommentsSettings.hideCommentsEmojiAndTimestampButtons,
             CommentsSettings.hideCommentsCommunityTeaser,
             CommentsSettings.hideCommentsHypeTeaser,
+            CommentsSettings.hideCommentsInFullscreen,
+            CommentsSettings.hideCommentsMembershipTeaser,
             CommentsSettings.hideCommentsPreviewComment,
             CommentsSettings.hideCommentsSection,
             CommentsSettings.hideCommentsSectionInHomeFeed,
@@ -173,6 +175,7 @@ val hideLayoutComponents = patch(YouTubePatchStrings.hideLayoutComponents) {
         hideChannelWatermark()
         hideRelatedVideos()
         hideById("quick_actions_element_container", PlayerSettings.hideFullscreenQuickActions)
+        hideFullscreenComments()
         hideFeedCards()
         hideFeedButtons()
         hideFeedSubtitle()

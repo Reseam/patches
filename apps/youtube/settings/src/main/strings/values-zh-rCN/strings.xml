@@ -378,6 +378,8 @@
     <string name="hide_comments_ask_teaser">隐藏评论卡片中的“提问”</string>
     <string name="hide_comments_community_teaser">隐藏评论卡片中的社区</string>
     <string name="hide_comments_hype_teaser">隐藏评论卡片中的 Hype</string>
+    <string name="hide_comments_in_fullscreen">隐藏全屏时的评论卡片</string>
+    <string name="hide_comments_membership_teaser">隐藏评论卡片中的会员</string>
     <string name="hide_comments_section">隐藏评论</string>
     <string name="hide_comments_section_in_home_feed">隐藏首页推荐流中的评论</string>
     <string name="hide_comments_thanks_button">隐藏评论中的“感谢”按钮</string>

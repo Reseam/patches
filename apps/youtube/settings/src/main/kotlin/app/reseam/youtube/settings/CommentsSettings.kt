@@ -17,6 +17,8 @@ object CommentsSettings : SettingsGroup(YouTubeStrings, YOUTUBE_KEYS) {
     val hideCommentsEmojiAndTimestampButtons by toggle(default = false)
     val hideCommentsCommunityTeaser by toggle(default = false)
     val hideCommentsHypeTeaser by toggle(default = false)
+    val hideCommentsInFullscreen by toggle(default = false)
+    val hideCommentsMembershipTeaser by toggle(default = false)
     val hideCommentsPreviewComment by toggle(default = false)
     val hideCommentsSection by toggle(default = false)
     val hideCommentsSectionInHomeFeed by toggle(default = false)

@@ -378,6 +378,8 @@
     <string name="hide_comments_ask_teaser">隱藏留言卡片中的「提問」</string>
     <string name="hide_comments_community_teaser">隱藏留言卡片中的社群</string>
     <string name="hide_comments_hype_teaser">隱藏留言卡片中的 Hype</string>
+    <string name="hide_comments_in_fullscreen">隱藏全螢幕時的留言卡片</string>
+    <string name="hide_comments_membership_teaser">隱藏留言卡片中的會員</string>
     <string name="hide_comments_section">隱藏留言</string>
     <string name="hide_comments_section_in_home_feed">隱藏首頁動態中的留言</string>
     <string name="hide_comments_thanks_button">隱藏留言中的「感謝」按鈕</string>

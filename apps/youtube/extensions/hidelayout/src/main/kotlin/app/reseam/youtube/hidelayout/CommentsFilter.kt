@@ -79,12 +79,14 @@ private const val PAGE_KIND = 15
 private const val KIND_ASK = 3L
 private const val KIND_HYPE = 11L
 private const val KIND_COMMUNITY = 21L
+private const val KIND_MEMBERSHIP = 24L
 
 private fun withoutHiddenPages(tree: ByteArray): ByteArray {
     val hidden = buildSet {
         if (CommentsSettings.hideCommentsAskTeaser.value) add(KIND_ASK)
         if (CommentsSettings.hideCommentsHypeTeaser.value) add(KIND_HYPE)
         if (CommentsSettings.hideCommentsCommunityTeaser.value) add(KIND_COMMUNITY)
+        if (CommentsSettings.hideCommentsMembershipTeaser.value) add(KIND_MEMBERSHIP)
     }
     if (hidden.isEmpty()) return tree
     return ProtoTree.rewriteAt(tree, CAROUSEL_PAGES) { pages ->

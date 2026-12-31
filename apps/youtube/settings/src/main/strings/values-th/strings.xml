@@ -378,6 +378,8 @@
     <string name="hide_comments_ask_teaser">ซ่อน \"ถาม\" ในการ์ดความคิดเห็น</string>
     <string name="hide_comments_community_teaser">ซ่อนชุมชนในการ์ดความคิดเห็น</string>
     <string name="hide_comments_hype_teaser">ซ่อน Hype ในการ์ดความคิดเห็น</string>
+    <string name="hide_comments_in_fullscreen">ซ่อนการ์ดความคิดเห็นในโหมดเต็มหน้าจอ</string>
+    <string name="hide_comments_membership_teaser">ซ่อนการเป็นสมาชิกในการ์ดความคิดเห็น</string>
     <string name="hide_comments_section">ซ่อนความคิดเห็น</string>
     <string name="hide_comments_section_in_home_feed">ซ่อนความคิดเห็นในฟีดหน้าแรก</string>
     <string name="hide_comments_thanks_button">ซ่อนปุ่ม \"ขอบคุณ\" ในความคิดเห็น</string>

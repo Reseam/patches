@@ -378,6 +378,8 @@
     <string name="hide_comments_ask_teaser">Ocultar Perguntar no cartão de comentários</string>
     <string name="hide_comments_community_teaser">Ocultar Comunidade no cartão de comentários</string>
     <string name="hide_comments_hype_teaser">Ocultar Hype no cartão de comentários</string>
+    <string name="hide_comments_in_fullscreen">Ocultar o cartão de comentários em tela cheia</string>
+    <string name="hide_comments_membership_teaser">Ocultar Clube de canais no cartão de comentários</string>
     <string name="hide_comments_section">Ocultar comentários</string>
     <string name="hide_comments_section_in_home_feed">Ocultar comentários no feed do Início</string>
     <string name="hide_comments_thanks_button">Ocultar botões Valeu nos comentários</string>

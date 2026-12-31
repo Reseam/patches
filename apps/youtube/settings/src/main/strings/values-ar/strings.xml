@@ -378,6 +378,8 @@
     <string name="hide_comments_ask_teaser">إخفاء «اسأل» في بطاقة التعليقات</string>
     <string name="hide_comments_community_teaser">إخفاء المنتدى في بطاقة التعليقات</string>
     <string name="hide_comments_hype_teaser">إخفاء Hype في بطاقة التعليقات</string>
+    <string name="hide_comments_in_fullscreen">إخفاء بطاقة التعليقات في ملء الشاشة</string>
+    <string name="hide_comments_membership_teaser">إخفاء العضوية في بطاقة التعليقات</string>
     <string name="hide_comments_section">إخفاء التعليقات</string>
     <string name="hide_comments_section_in_home_feed">إخفاء التعليقات في الخلاصة الرئيسية</string>
     <string name="hide_comments_thanks_button">إخفاء أزرار الشكر في التعليقات</string>

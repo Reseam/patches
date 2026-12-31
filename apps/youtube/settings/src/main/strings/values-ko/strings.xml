@@ -378,6 +378,8 @@
     <string name="hide_comments_ask_teaser">댓글 카드의 질문하기 숨기기</string>
     <string name="hide_comments_community_teaser">댓글 카드의 커뮤니티 숨기기</string>
     <string name="hide_comments_hype_teaser">댓글 카드의 Hype 숨기기</string>
+    <string name="hide_comments_in_fullscreen">전체 화면에서 댓글 카드 숨기기</string>
+    <string name="hide_comments_membership_teaser">댓글 카드의 멤버십 숨기기</string>
     <string name="hide_comments_section">댓글 숨기기</string>
     <string name="hide_comments_section_in_home_feed">홈 피드의 댓글 숨기기</string>
     <string name="hide_comments_thanks_button">댓글의 감사 버튼 숨기기</string>

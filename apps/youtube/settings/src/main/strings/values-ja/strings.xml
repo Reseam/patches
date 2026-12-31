@@ -378,6 +378,8 @@
     <string name="hide_comments_ask_teaser">コメントカードの質問を非表示</string>
     <string name="hide_comments_community_teaser">コメントカードのコミュニティを非表示</string>
     <string name="hide_comments_hype_teaser">コメントカードの Hype を非表示</string>
+    <string name="hide_comments_in_fullscreen">全画面のコメントカードを非表示</string>
+    <string name="hide_comments_membership_teaser">コメントカードのメンバーシップを非表示</string>
     <string name="hide_comments_section">コメントを非表示</string>
     <string name="hide_comments_section_in_home_feed">ホームフィードのコメントを非表示</string>
     <string name="hide_comments_thanks_button">コメントの Thanks ボタンを非表示</string>

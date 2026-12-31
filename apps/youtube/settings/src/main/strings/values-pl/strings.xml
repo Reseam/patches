@@ -378,6 +378,8 @@
     <string name="hide_comments_ask_teaser">Ukryj Zapytaj na karcie komentarzy</string>
     <string name="hide_comments_community_teaser">Ukryj Społeczność na karcie komentarzy</string>
     <string name="hide_comments_hype_teaser">Ukryj Hype na karcie komentarzy</string>
+    <string name="hide_comments_in_fullscreen">Ukryj kartę komentarzy na pełnym ekranie</string>
+    <string name="hide_comments_membership_teaser">Ukryj Wsparcie kanału na karcie komentarzy</string>
     <string name="hide_comments_section">Ukryj komentarze</string>
     <string name="hide_comments_section_in_home_feed">Ukryj komentarze na stronie głównej</string>
     <string name="hide_comments_thanks_button">Ukryj przyciski Dziękuję w komentarzach</string>
