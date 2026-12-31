@@ -23,6 +23,7 @@ import app.reseam.patch.patch
 import app.reseam.patch.settings.SettingsHost
 import app.reseam.patch.settings.SettingsPage
 import app.reseam.patch.settings.section
+import app.reseam.patches.bundle.queryPackage
 
 /**
  * [signature] is the SHA-1 of the certificate Google's servers know the app by. [settings] starts

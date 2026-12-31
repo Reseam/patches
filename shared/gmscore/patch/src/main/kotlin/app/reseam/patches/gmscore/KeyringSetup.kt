@@ -10,6 +10,7 @@ import app.reseam.gmscore.signin.bindings.SignInInstallReceiver
 import app.reseam.gmscore.signin.bindings.SignInSetup
 import app.reseam.gmscore.signin.bindings.SignInSetupActivity
 import app.reseam.patch.PatchRuntime
+import app.reseam.patches.bundle.queryPackage
 
 private const val KEYRING_PACKAGE = "app.reseam.keyring"
 private const val MANAGER_PACKAGE = "app.reseam.manager"

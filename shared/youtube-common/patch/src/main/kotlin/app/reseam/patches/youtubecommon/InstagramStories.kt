@@ -9,6 +9,7 @@ import app.reseam.patch.method
 import app.reseam.patch.point
 import app.reseam.patch.points
 import app.reseam.patch.skipWhen
+import app.reseam.patches.bundle.queryAction
 
 private const val INTENT = "android.content.Intent"
 private const val INSTAGRAM = "com.instagram.android"
@@ -17,11 +18,7 @@ private const val ADD_TO_STORY = "com.instagram.share.ADD_TO_STORY"
 /** Shares to the story of any installed Instagram, whatever its package name. Android asks which one when there are several. */
 fun PatchRuntime.shareStoriesToAnyInstagram() {
     manifest.edit {
-        val shareToStory = createElement("intent").apply {
-            appendChild(createElement("action").apply { this["android:name"] = ADD_TO_STORY })
-            appendChild(createElement("data").apply { this["android:mimeType"] = "image/*" })
-        }
-        findByTag("queries").first().appendChild(shareToStory)
+        queryAction(ADD_TO_STORY) { appendChild(createElement("data").apply { this["android:mimeType"] = "image/*" }) }
     }
     // Only newer versions name the package.
     pinnedPackage.forEach { skipWhen { bool(true) } }

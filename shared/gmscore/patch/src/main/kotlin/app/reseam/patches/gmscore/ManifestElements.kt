@@ -18,15 +18,6 @@ internal fun PatchRuntime.addRequestActivity(activity: ExtClass) = manifest.addA
 internal fun XmlDocument.application(): XmlElement =
     findByTag("application").firstOrNull() ?: error("manifest has no <application> element")
 
-internal fun XmlDocument.queryPackage(name: String) {
-    queries().appendChild(createElement("package").apply { this["android:name"] = name })
-}
-
-internal fun XmlDocument.action(name: String): XmlElement = createElement("action").apply { this["android:name"] = name }
-
-private fun XmlDocument.queries(): XmlElement =
-    findByTag("queries").firstOrNull() ?: createElement("queries").also { root.appendChild(it) }
-
 internal fun XmlDocument.component(tag: String, extension: ExtClass, exported: Boolean = false, block: XmlElement.() -> Unit = {}) =
     application().appendChild(
         createElement(tag).apply {

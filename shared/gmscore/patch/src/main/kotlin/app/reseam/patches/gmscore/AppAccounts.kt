@@ -8,6 +8,7 @@ import app.reseam.gmscore.signin.bindings.AppAccountsService
 import app.reseam.gmscore.signin.bindings.SignInAgainActivity
 import app.reseam.patch.PatchRuntime
 import app.reseam.patch.appEntry
+import app.reseam.patches.bundle.action
 
 private const val AUTHENTICATOR_XML = "reseam_google_authenticator"
 private const val AUTHENTICATOR = "android.accounts.AccountAuthenticator"

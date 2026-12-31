@@ -17,6 +17,7 @@ import app.reseam.patch.dex.Opcode
 import app.reseam.patch.methods
 import app.reseam.patch.point
 import app.reseam.patch.points
+import app.reseam.patches.bundle.queryPackage
 
 private const val PLAY_SERVICES = "com.google.android.gms"
 private const val TOKEN_SERVICE = "com.google.android.gms.auth.GetToken"
