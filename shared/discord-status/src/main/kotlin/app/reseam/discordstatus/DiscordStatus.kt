@@ -70,7 +70,7 @@ private var handledAt = 0L
 fun setDiscordStatus(context: Context, status: DiscordStatus) {
     val now = SystemClock.elapsedRealtime()
     if (handled?.isStill(status) == true && now - handledAt < REFRESH_MILLISECONDS) return
-    if (!bound) bound = context.bindService(Intent(SERVICE).setPackage(DISCORD), DiscordService, Context.BIND_AUTO_CREATE)
+    if (!bound) bound = bindDiscord(context)
     if (bound && service == null) return
     handled = status
     handledAt = now
@@ -88,6 +88,13 @@ fun clearDiscordStatus(context: Context) {
     bound = false
     service = null
     connection = null
+}
+
+/** Mods and renamed copies of Discord have package names of their own. */
+private fun bindDiscord(context: Context): Boolean {
+    val packages = context.packageManager.queryIntentServices(Intent(SERVICE), 0).map { it.serviceInfo.packageName }
+    val discord = if (DISCORD in packages) DISCORD else packages.firstOrNull() ?: return false
+    return context.bindService(Intent(SERVICE).setPackage(discord), DiscordService, Context.BIND_AUTO_CREATE)
 }
 
 private fun connect(discord: IBinder): IBinder? {

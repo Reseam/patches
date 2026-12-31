@@ -125,6 +125,10 @@ val changePackageName = patch(UniversalPatchStrings.changePackageName) {
                 .sumOf { it.method.replaceAllStrings(old, new) }
         }
 
+        // Elsewhere this URI tells others who the app is, such as the TV YouTube casts to.
+        val settingsLinks = methods { strings("package:$original"); stringsStartingWith("android.settings.") }.all
+            .sumOf { it.method.replaceAllStrings("package:$original", "package:$renamed") }
+
         // An authority also appears inside the content:// URI built around it, which a whole-string
         // replace cannot reach.
         val uris = bytecode.replaceStringsStartingWith("content://") { uri ->
@@ -135,7 +139,7 @@ val changePackageName = patch(UniversalPatchStrings.changePackageName) {
 
         log.info(
             "Renamed $original to $renamed across ${names.size} names, $count literals, $pooled resource strings, " +
-                "$uris content:// URIs, $intents intents and ${accountTypes.size} account types " +
+                "$uris content:// URIs, $settingsLinks settings links, $intents intents and ${accountTypes.size} account types " +
                 "($typeLiterals literals)",
         )
     }

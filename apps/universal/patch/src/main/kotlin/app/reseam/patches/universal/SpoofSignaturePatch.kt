@@ -15,12 +15,10 @@ val spoofSignature = patch(UniversalPatchStrings.spoofSignature) {
     description(UniversalPatchStrings.spoofSignatureDescription)
 
     execute {
-        val packageName = requireNotNull(manifest.packageName) { "The manifest names no package" }
         val certificates = files.signers()
         require(certificates.isNotEmpty()) { "The APK has no v2 or v3 signature to keep" }
         val encoded = certificates.joinToString(",") { certificate -> certificate.joinToString("") { "%02x".format(it) } }
 
-        OriginalSignature.ownPackage.implement { returnValue(string(packageName)) }
         OriginalSignature.certificates.implement { returnValue(string(encoded)) }
         val redirected = with(OriginalSignature) {
             bytecode.redirectInstanceCalls(

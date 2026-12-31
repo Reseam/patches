@@ -13,8 +13,6 @@ val reportPlayStoreInstaller = patch(UniversalPatchStrings.reportPlayStoreInstal
     description(UniversalPatchStrings.reportPlayStoreInstallerDescription)
 
     execute {
-        val packageName = requireNotNull(manifest.packageName) { "The manifest names no package" }
-        PlayStoreInstaller.ownPackage.implement { returnValue(string(packageName)) }
         val redirected = with(PlayStoreInstaller) {
             bytecode.redirectInstanceCalls(getInstallerPackageName, getInstallSourceInfo, getInstallingPackageName, getInitiatingPackageName)
         }

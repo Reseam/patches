@@ -7,6 +7,7 @@ package app.reseam.universal.installer
 
 import android.content.pm.InstallSourceInfo
 import android.content.pm.PackageManager
+import app.reseam.bundle.isThisApp
 import app.reseam.runtime.Export
 import java.util.Collections
 import java.util.WeakHashMap
@@ -17,18 +18,16 @@ private val own =
         Collections.newSetFromMap(WeakHashMap<InstallSourceInfo, Boolean>())
     )
 
-@Export fun ownPackage(): String? = null
-
 @Export
 fun getInstallerPackageName(manager: PackageManager, packageName: String): String? {
     val installer = manager.getInstallerPackageName(packageName)
-    return if (packageName == ownPackage()) PLAY_STORE else installer
+    return if (manager.isThisApp(packageName)) PLAY_STORE else installer
 }
 
 @Export
 @Throws(PackageManager.NameNotFoundException::class)
 fun getInstallSourceInfo(manager: PackageManager, packageName: String): InstallSourceInfo =
-    manager.getInstallSourceInfo(packageName).also { if (packageName == ownPackage()) own.add(it) }
+    manager.getInstallSourceInfo(packageName).also { if (manager.isThisApp(packageName)) own.add(it) }
 
 @Export
 fun getInstallingPackageName(info: InstallSourceInfo): String? =

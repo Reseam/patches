@@ -9,6 +9,7 @@ import app.reseam.patch.ReseamPatch
 import app.reseam.patch.patch
 import app.reseam.patch.settings.SettingsHost
 import app.reseam.patch.settings.SettingsSection
+import app.reseam.patches.bundle.queryAction
 
 /** [start] calls the app's extension that tells Discord what plays, and [hooks] are what that needs. */
 fun discordStatusFor(
@@ -24,9 +25,7 @@ fun discordStatusFor(
     settings(settings, section)
 
     execute {
-        manifest.edit {
-            findByTag("queries").first().appendChild(createElement("package").apply { this["android:name"] = "com.discord" })
-        }
+        manifest.edit { queryAction("com.discord.socialsdk.rpc.IDiscordRpcService") }
         start()
     }
 }

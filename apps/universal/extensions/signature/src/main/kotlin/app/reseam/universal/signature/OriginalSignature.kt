@@ -10,6 +10,7 @@ import android.content.pm.PackageManager
 import android.content.pm.Signature
 import android.content.pm.SigningInfo
 import android.os.Build
+import app.reseam.bundle.isThisApp
 import app.reseam.runtime.Export
 import java.security.MessageDigest
 import java.util.Collections
@@ -18,14 +19,12 @@ import java.util.WeakHashMap
 private val own =
     Collections.synchronizedSet(Collections.newSetFromMap(WeakHashMap<SigningInfo, Boolean>()))
 
-@Export fun ownPackage(): String? = null
-
 @Export fun certificates(): String? = null
 
 @Export
 @Throws(PackageManager.NameNotFoundException::class)
 fun getPackageInfo(manager: PackageManager, packageName: String, flags: Int): PackageInfo =
-    spoofed(manager.getPackageInfo(packageName, flags))
+    manager.getPackageInfo(packageName, flags).also { if (manager.isThisApp(packageName)) spoof(it) }
 
 @Export(name = "getPackageInfoWithFlags")
 @Throws(PackageManager.NameNotFoundException::class)
@@ -33,7 +32,7 @@ fun getPackageInfo(
     manager: PackageManager,
     packageName: String,
     flags: PackageManager.PackageInfoFlags,
-): PackageInfo = spoofed(manager.getPackageInfo(packageName, flags))
+): PackageInfo = manager.getPackageInfo(packageName, flags).also { if (manager.isThisApp(packageName)) spoof(it) }
 
 @Export
 fun hasSigningCertificate(
@@ -42,7 +41,7 @@ fun hasSigningCertificate(
     certificate: ByteArray,
     type: Int,
 ): Boolean {
-    if (packageName != ownPackage())
+    if (!manager.isThisApp(packageName))
         return manager.hasSigningCertificate(packageName, certificate, type)
     return originalSignatures.any { signature ->
         val bytes = signature.toByteArray()
@@ -63,11 +62,9 @@ fun getSigningCertificateHistory(info: SigningInfo): Array<Signature>? =
 fun hasMultipleSigners(info: SigningInfo): Boolean =
     if (info in own) originalSignatures.size > 1 else info.hasMultipleSigners()
 
-private fun spoofed(info: PackageInfo): PackageInfo {
-    if (checkNotNull(info.packageName) { "Package info has no name" } != ownPackage()) return info
+private fun spoof(info: PackageInfo) {
     if (info.signatures != null) info.signatures = originalSignatures.clone()
     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) info.signingInfo?.let(own::add)
-    return info
 }
 
 private val originalSignatures by lazy {
