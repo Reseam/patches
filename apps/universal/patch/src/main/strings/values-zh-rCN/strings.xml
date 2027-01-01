@@ -4,6 +4,10 @@
     <string name="allow_screenshots_description">允许截图和录制受保护的屏幕。</string>
     <string name="allow_split_screen">允许分屏</string>
     <string name="allow_split_screen_description">让应用可以在分屏和气泡中打开。</string>
+    <string name="change_font">更改字体</string>
+    <string name="change_font_description">以系统字体或你选择的字体显示应用，应用自行绘制的文字除外。</string>
+    <string name="change_font_font">字体</string>
+    <string name="change_font_font_description">包含一个 .ttf 或 .otf 文件的文件夹。留空则使用系统字体。</string>
     <string name="change_package_name">更改包名</string>
     <string name="change_package_name_description">以另一个包名安装应用，使其可以与原版并存。有些应用这样会无法正常工作。</string>
     <string name="change_package_name_package_name">包名</string>

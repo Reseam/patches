@@ -4,6 +4,10 @@
     <string name="allow_screenshots_description">Pozwala robić zrzuty i nagrania chronionych ekranów.</string>
     <string name="allow_split_screen">Zezwalaj na podzielony ekran</string>
     <string name="allow_split_screen_description">Pozwala otwierać aplikację na podzielonym ekranie i w dymkach.</string>
+    <string name="change_font">Zmień czcionkę</string>
+    <string name="change_font_description">Wyświetla aplikację czcionką systemową lub wybraną przez ciebie, z wyjątkiem miejsc, w których aplikacja sama rysuje tekst.</string>
+    <string name="change_font_font">Czcionka</string>
+    <string name="change_font_font_description">Folder z jednym plikiem .ttf lub .otf. Puste pole używa czcionki systemowej.</string>
     <string name="change_package_name">Zmień nazwę pakietu</string>
     <string name="change_package_name_description">Instaluje aplikację pod inną nazwą pakietu, aby działała obok oryginału. Niektóre aplikacje tak nie działają.</string>
     <string name="change_package_name_package_name">Nazwa pakietu</string>

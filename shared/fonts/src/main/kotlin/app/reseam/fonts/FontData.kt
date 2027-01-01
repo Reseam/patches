@@ -3,7 +3,10 @@
 
 package app.reseam.fonts
 
+import java.io.File
+import java.io.RandomAccessFile
 import java.nio.ByteBuffer
+import java.nio.channels.FileChannel
 
 /** What the font's own tables say about it: which characters it maps, its pitch and its axes. */
 internal class FontData(buffer: ByteBuffer, ttcIndex: Int) {
@@ -83,3 +86,5 @@ internal class FontData(buffer: ByteBuffer, ttcIndex: Int) {
         val SUPPORTED_FORMATS = setOf(4, 12)
     }
 }
+
+internal fun map(file: File): ByteBuffer = RandomAccessFile(file, "r").use { it.channel.map(FileChannel.MapMode.READ_ONLY, 0, it.length()) }

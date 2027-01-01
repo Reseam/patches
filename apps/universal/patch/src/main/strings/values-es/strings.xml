@@ -4,6 +4,10 @@
     <string name="allow_screenshots_description">Permite capturas y grabaciones de pantalla de pantallas protegidas.</string>
     <string name="allow_split_screen">Permitir pantalla dividida</string>
     <string name="allow_split_screen_description">Permite que la app se abra en pantalla dividida y en burbujas.</string>
+    <string name="change_font">Cambiar fuente</string>
+    <string name="change_font_description">Muestra la app con la fuente del sistema o con una fuente que elijas, excepto donde la app dibuja su propio texto.</string>
+    <string name="change_font_font">Fuente</string>
+    <string name="change_font_font_description">Una carpeta con un archivo .ttf u .otf. Vacío usa la fuente del sistema.</string>
     <string name="change_package_name">Cambiar nombre del paquete</string>
     <string name="change_package_name_description">Instala la app con otro nombre de paquete, para que funcione junto a la original. Algunas apps no funcionan así.</string>
     <string name="change_package_name_package_name">Nombre del paquete</string>

@@ -4,6 +4,10 @@
     <string name="allow_screenshots_description">محفوظ اسکرینز کے اسکرین شاٹس اور اسکرین ریکارڈنگز کی اجازت دیتا ہے۔</string>
     <string name="allow_split_screen">اسپلٹ اسکرین کی اجازت دیں</string>
     <string name="allow_split_screen_description">ایپ کو اسپلٹ اسکرین اور ببلز میں کھلنے دیتا ہے۔</string>
+    <string name="change_font">فونٹ تبدیل کریں</string>
+    <string name="change_font_description">ایپ کو سسٹم فونٹ یا آپ کے منتخب فونٹ میں دکھاتا ہے، سوائے وہاں جہاں ایپ اپنا متن خود بناتی ہے۔</string>
+    <string name="change_font_font">فونٹ</string>
+    <string name="change_font_font_description">ایک .ttf یا .otf فائل والا فولڈر۔ خالی ہو تو سسٹم فونٹ استعمال ہوتا ہے۔</string>
     <string name="change_package_name">پیکیج کا نام تبدیل کریں</string>
     <string name="change_package_name_description">ایپ کو دوسرے پیکیج نام کے تحت انسٹال کرتا ہے تاکہ یہ اصل ایپ کے ساتھ چل سکے۔ کچھ ایپس اس طرح کام نہیں کرتیں۔</string>
     <string name="change_package_name_package_name">پیکیج کا نام</string>

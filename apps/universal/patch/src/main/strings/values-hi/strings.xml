@@ -4,6 +4,10 @@
     <string name="allow_screenshots_description">सुरक्षित स्क्रीन के स्क्रीनशॉट और स्क्रीन रिकॉर्डिंग लेने देता है।</string>
     <string name="allow_split_screen">स्प्लिट स्क्रीन की अनुमति दें</string>
     <string name="allow_split_screen_description">ऐप को स्प्लिट स्क्रीन और बबल में खुलने देता है।</string>
+    <string name="change_font">फ़ॉन्ट बदलें</string>
+    <string name="change_font_description">ऐप को सिस्टम फ़ॉन्ट या आपके चुने फ़ॉन्ट में दिखाता है, सिवाय वहाँ जहाँ ऐप अपना टेक्स्ट खुद बनाता है।</string>
+    <string name="change_font_font">फ़ॉन्ट</string>
+    <string name="change_font_font_description">एक .ttf या .otf फ़ाइल वाला फ़ोल्डर। खाली रखने पर सिस्टम फ़ॉन्ट इस्तेमाल होता है।</string>
     <string name="change_package_name">पैकेज नाम बदलें</string>
     <string name="change_package_name_description">ऐप को दूसरे पैकेज नाम से इंस्टॉल करता है, ताकि वह असली ऐप के साथ चल सके। कुछ ऐप इस तरह काम नहीं करते।</string>
     <string name="change_package_name_package_name">पैकेज नाम</string>

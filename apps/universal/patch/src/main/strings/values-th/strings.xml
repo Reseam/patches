@@ -4,6 +4,10 @@
     <string name="allow_screenshots_description">อนุญาตให้จับภาพและบันทึกหน้าจอที่มีการป้องกัน</string>
     <string name="allow_split_screen">อนุญาตให้แยกหน้าจอ</string>
     <string name="allow_split_screen_description">ให้เปิดแอปในโหมดแยกหน้าจอและบับเบิลได้</string>
+    <string name="change_font">เปลี่ยนแบบอักษร</string>
+    <string name="change_font_description">แสดงแอปด้วยแบบอักษรของระบบหรือแบบอักษรที่คุณเลือก ยกเว้นส่วนที่แอปวาดข้อความเอง</string>
+    <string name="change_font_font">แบบอักษร</string>
+    <string name="change_font_font_description">โฟลเดอร์ที่มีไฟล์ .ttf หรือ .otf หนึ่งไฟล์ หากเว้นว่างจะใช้แบบอักษรของระบบ</string>
     <string name="change_package_name">เปลี่ยนชื่อแพ็กเกจ</string>
     <string name="change_package_name_description">ติดตั้งแอปด้วยชื่อแพ็กเกจอื่นเพื่อให้ทำงานควบคู่กับต้นฉบับ บางแอปใช้วิธีนี้ไม่ได้</string>
     <string name="change_package_name_package_name">ชื่อแพ็กเกจ</string>

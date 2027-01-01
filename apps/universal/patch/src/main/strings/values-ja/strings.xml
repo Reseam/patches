@@ -4,6 +4,10 @@
     <string name="allow_screenshots_description">保護された画面のスクリーンショットと画面録画を許可します。</string>
     <string name="allow_split_screen">分割画面を許可</string>
     <string name="allow_split_screen_description">アプリを分割画面やバブルで開けるようにします。</string>
+    <string name="change_font">フォントを変更</string>
+    <string name="change_font_description">アプリをシステムフォント、または選んだフォントで表示します（アプリが文字を独自に描画する部分を除く）。</string>
+    <string name="change_font_font">フォント</string>
+    <string name="change_font_font_description">.ttf または .otf ファイルが 1 つ入ったフォルダ。空欄の場合はシステムフォントを使います。</string>
     <string name="change_package_name">パッケージ名を変更</string>
     <string name="change_package_name_description">別のパッケージ名でアプリをインストールし、元のアプリと並べて使えるようにします。この方法では動作しないアプリもあります。</string>
     <string name="change_package_name_package_name">パッケージ名</string>

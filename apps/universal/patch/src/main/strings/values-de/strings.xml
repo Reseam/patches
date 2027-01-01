@@ -4,6 +4,10 @@
     <string name="allow_screenshots_description">Erlaubt Screenshots und Bildschirmaufnahmen von geschützten Bildschirmen.</string>
     <string name="allow_split_screen">Geteilten Bildschirm erlauben</string>
     <string name="allow_split_screen_description">Lässt die App im geteilten Bildschirm und in Bubbles öffnen.</string>
+    <string name="change_font">Schriftart ändern</string>
+    <string name="change_font_description">Zeigt die App in der Systemschriftart oder einer Schriftart deiner Wahl, außer wo die App ihren Text selbst zeichnet.</string>
+    <string name="change_font_font">Schriftart</string>
+    <string name="change_font_font_description">Ein Ordner mit einer .ttf- oder .otf-Datei. Leer verwendet die Systemschriftart.</string>
     <string name="change_package_name">Paketnamen ändern</string>
     <string name="change_package_name_description">Installiert die App unter einem anderen Paketnamen, sodass sie neben dem Original läuft. Manche Apps funktionieren so nicht.</string>
     <string name="change_package_name_package_name">Paketname</string>

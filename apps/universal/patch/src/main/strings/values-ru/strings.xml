@@ -4,6 +4,10 @@
     <string name="allow_screenshots_description">Разрешает скриншоты и запись экрана на защищённых экранах.</string>
     <string name="allow_split_screen">Разрешить разделение экрана</string>
     <string name="allow_split_screen_description">Позволяет открывать приложение в режиме разделения экрана и во всплывающих окнах.</string>
+    <string name="change_font">Изменить шрифт</string>
+    <string name="change_font_description">Показывает приложение системным шрифтом или шрифтом, который вы выберете, кроме мест, где приложение само рисует текст.</string>
+    <string name="change_font_font">Шрифт</string>
+    <string name="change_font_font_description">Папка с одним файлом .ttf или .otf. Если пусто, используется системный шрифт.</string>
     <string name="change_package_name">Изменить имя пакета</string>
     <string name="change_package_name_description">Устанавливает приложение под другим именем пакета, чтобы оно работало рядом с оригиналом. Некоторые приложения так не работают.</string>
     <string name="change_package_name_package_name">Имя пакета</string>

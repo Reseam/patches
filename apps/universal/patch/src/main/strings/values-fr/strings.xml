@@ -4,6 +4,10 @@
     <string name="allow_screenshots_description">Autorise les captures et les enregistrements d’écran des écrans protégés.</string>
     <string name="allow_split_screen">Autoriser l’écran partagé</string>
     <string name="allow_split_screen_description">Permet à l’application de s’ouvrir en écran partagé et en bulles.</string>
+    <string name="change_font">Changer la police</string>
+    <string name="change_font_description">Affiche l’application dans la police du système ou dans une police de votre choix, sauf là où l’application dessine son propre texte.</string>
+    <string name="change_font_font">Police</string>
+    <string name="change_font_font_description">Un dossier contenant un fichier .ttf ou .otf. Vide utilise la police du système.</string>
     <string name="change_package_name">Changer le nom du paquet</string>
     <string name="change_package_name_description">Installe l’application sous un autre nom de paquet, pour qu’elle fonctionne à côté de l’originale. Certaines applications ne fonctionnent pas ainsi.</string>
     <string name="change_package_name_package_name">Nom du paquet</string>

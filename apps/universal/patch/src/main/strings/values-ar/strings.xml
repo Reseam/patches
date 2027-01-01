@@ -4,6 +4,10 @@
     <string name="allow_screenshots_description">يسمح بلقطات الشاشة وتسجيل الشاشة في الشاشات المحمية.</string>
     <string name="allow_split_screen">السماح بتقسيم الشاشة</string>
     <string name="allow_split_screen_description">يتيح فتح التطبيق في وضع تقسيم الشاشة وفي الفقاعات.</string>
+    <string name="change_font">تغيير الخط</string>
+    <string name="change_font_description">يعرض التطبيق بخط النظام أو بخط تختاره، إلا حيث يرسم التطبيق نصوصه بنفسه.</string>
+    <string name="change_font_font">الخط</string>
+    <string name="change_font_font_description">مجلد فيه ملف واحد بصيغة .ttf أو .otf. تركه فارغًا يستخدم خط النظام.</string>
     <string name="change_package_name">تغيير اسم الحزمة</string>
     <string name="change_package_name_description">يثبّت التطبيق باسم حزمة آخر ليعمل بجانب التطبيق الأصلي. بعض التطبيقات لا تعمل بهذه الطريقة.</string>
     <string name="change_package_name_package_name">اسم الحزمة</string>

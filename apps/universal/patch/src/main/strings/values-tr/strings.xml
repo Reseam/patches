@@ -4,6 +4,10 @@
     <string name="allow_screenshots_description">Korumalı ekranların ekran görüntüsünü ve ekran kaydını almaya izin verir.</string>
     <string name="allow_split_screen">Bölünmüş ekrana izin ver</string>
     <string name="allow_split_screen_description">Uygulamanın bölünmüş ekranda ve baloncuklarda açılmasını sağlar.</string>
+    <string name="change_font">Yazı tipini değiştir</string>
+    <string name="change_font_description">Uygulamayı, metni kendisinin çizdiği yerler dışında, sistem yazı tipiyle veya seçtiğin bir yazı tipiyle gösterir.</string>
+    <string name="change_font_font">Yazı tipi</string>
+    <string name="change_font_font_description">İçinde bir .ttf veya .otf dosyası olan klasör. Boş bırakılırsa sistem yazı tipi kullanılır.</string>
     <string name="change_package_name">Paket adını değiştir</string>
     <string name="change_package_name_description">Uygulamayı başka bir paket adıyla yükler, böylece orijinalin yanında çalışır. Bazı uygulamalar bu şekilde çalışmaz.</string>
     <string name="change_package_name_package_name">Paket adı</string>

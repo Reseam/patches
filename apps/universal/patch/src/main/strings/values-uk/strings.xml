@@ -4,6 +4,10 @@
     <string name="allow_screenshots_description">Дозволяє знімки й записи захищених екранів.</string>
     <string name="allow_split_screen">Дозволити розділений екран</string>
     <string name="allow_split_screen_description">Дає змогу відкривати застосунок у розділеному екрані й спливних вікнах.</string>
+    <string name="change_font">Змінити шрифт</string>
+    <string name="change_font_description">Показує застосунок системним шрифтом або шрифтом, який ви виберете, крім місць, де застосунок сам малює текст.</string>
+    <string name="change_font_font">Шрифт</string>
+    <string name="change_font_font_description">Папка з одним файлом .ttf або .otf. Якщо порожньо, використовується системний шрифт.</string>
     <string name="change_package_name">Змінити назву пакета</string>
     <string name="change_package_name_description">Встановлює застосунок під іншою назвою пакета, щоб він працював поруч з оригіналом. Деякі застосунки так не працюють.</string>
     <string name="change_package_name_package_name">Назва пакета</string>

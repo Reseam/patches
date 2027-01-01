@@ -4,6 +4,10 @@
     <string name="allow_screenshots_description">گرفتن نماگرفت و ضبط صفحه را در صفحه‌های محافظت‌شده مجاز می‌کند.</string>
     <string name="allow_split_screen">مجاز کردن صفحهٔ دونیمه</string>
     <string name="allow_split_screen_description">امکان باز شدن برنامه در صفحهٔ دونیمه و حباب‌ها را فراهم می‌کند.</string>
+    <string name="change_font">تغییر قلم</string>
+    <string name="change_font_description">برنامه را با قلم سیستم یا قلمی که انتخاب می‌کنید نشان می‌دهد، مگر جایی که برنامه متن را خودش رسم می‌کند.</string>
+    <string name="change_font_font">قلم</string>
+    <string name="change_font_font_description">پوشه‌ای با یک فایل .ttf یا .otf. اگر خالی باشد، قلم سیستم استفاده می‌شود.</string>
     <string name="change_package_name">تغییر نام بسته</string>
     <string name="change_package_name_description">برنامه را با نام بستهٔ دیگری نصب می‌کند تا کنار نسخهٔ اصلی اجرا شود. برخی برنامه‌ها این‌طور کار نمی‌کنند.</string>
     <string name="change_package_name_package_name">نام بسته</string>

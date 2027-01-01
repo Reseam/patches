@@ -4,6 +4,10 @@
     <string name="allow_screenshots_description">Mengizinkan screenshot dan rekaman layar pada layar yang dilindungi.</string>
     <string name="allow_split_screen">Izinkan layar terpisah</string>
     <string name="allow_split_screen_description">Memungkinkan aplikasi terbuka di layar terpisah dan bubble.</string>
+    <string name="change_font">Ubah font</string>
+    <string name="change_font_description">Menampilkan aplikasi dengan font sistem atau font pilihanmu, kecuali di bagian yang teksnya digambar sendiri oleh aplikasi.</string>
+    <string name="change_font_font">Font</string>
+    <string name="change_font_font_description">Folder berisi satu file .ttf atau .otf. Jika kosong, font sistem digunakan.</string>
     <string name="change_package_name">Ubah nama paket</string>
     <string name="change_package_name_description">Memasang aplikasi dengan nama paket lain agar bisa berjalan di samping aplikasi aslinya. Beberapa aplikasi tidak berfungsi dengan cara ini.</string>
     <string name="change_package_name_package_name">Nama paket</string>

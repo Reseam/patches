@@ -4,6 +4,10 @@
     <string name="allow_screenshots_description">允許截圖和錄製受保護的畫面。</string>
     <string name="allow_split_screen">允許分割畫面</string>
     <string name="allow_split_screen_description">讓應用程式可在分割畫面和對話框泡泡中開啟。</string>
+    <string name="change_font">變更字型</string>
+    <string name="change_font_description">以系統字型或你選擇的字型顯示應用程式，應用程式自行繪製的文字除外。</string>
+    <string name="change_font_font">字型</string>
+    <string name="change_font_font_description">包含一個 .ttf 或 .otf 檔案的資料夾。留空則使用系統字型。</string>
     <string name="change_package_name">變更套件名稱</string>
     <string name="change_package_name_description">以另一個套件名稱安裝應用程式，使它能與原版並存。有些應用程式這樣會無法運作。</string>
     <string name="change_package_name_package_name">套件名稱</string>

@@ -4,6 +4,10 @@
     <string name="allow_screenshots_description">Cho phép chụp và quay màn hình đối với các màn hình được bảo vệ.</string>
     <string name="allow_split_screen">Cho phép chia đôi màn hình</string>
     <string name="allow_split_screen_description">Cho phép mở ứng dụng ở chế độ chia đôi màn hình và bong bóng.</string>
+    <string name="change_font">Đổi phông chữ</string>
+    <string name="change_font_description">Hiển thị ứng dụng bằng phông chữ hệ thống hoặc phông chữ bạn chọn, trừ những chỗ ứng dụng tự vẽ chữ.</string>
+    <string name="change_font_font">Phông chữ</string>
+    <string name="change_font_font_description">Thư mục có một tệp .ttf hoặc .otf. Để trống thì dùng phông chữ hệ thống.</string>
     <string name="change_package_name">Đổi tên gói</string>
     <string name="change_package_name_description">Cài ứng dụng với tên gói khác để chạy song song với bản gốc. Một số ứng dụng không hoạt động theo cách này.</string>
     <string name="change_package_name_package_name">Tên gói</string>

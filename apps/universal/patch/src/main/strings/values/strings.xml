@@ -4,6 +4,10 @@
     <string name="allow_screenshots_description">Allows screenshots and screen recordings of protected screens.</string>
     <string name="allow_split_screen">Allow split screen</string>
     <string name="allow_split_screen_description">Lets the app open in split screen and bubbles.</string>
+    <string name="change_font">Change font</string>
+    <string name="change_font_description">Shows the app in the system font or a font you choose, except where the app draws its own text.</string>
+    <string name="change_font_font">Font</string>
+    <string name="change_font_font_description">A folder with one .ttf or .otf file. Empty uses the system font.</string>
     <string name="change_package_name">Change package name</string>
     <string name="change_package_name_description">Installs the app under another package name, so it runs next to the original. Some apps don\'t work this way.</string>
     <string name="change_package_name_package_name">Package name</string>

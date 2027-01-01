@@ -9,13 +9,10 @@ import android.app.Activity
 import android.app.Application
 import android.graphics.Paint
 import android.graphics.Typeface
-import android.os.Build
 import android.widget.TextView
 import app.reseam.fonts.settings.FontSettings
 import app.reseam.runtime.Export
 import java.io.File
-import java.io.RandomAccessFile
-import java.nio.channels.FileChannel
 import java.util.WeakHashMap
 
 // AndroidX copies a font resource to such a file on Android 7.
@@ -24,6 +21,9 @@ private const val RESOURCE_COPY = ".font"
 private lateinit var app: Application
 private val dataDir by lazy { app.dataDir.canonicalPath + File.separator }
 
+/** What replaces the app's font while the settings leave it alone. */
+private var byDefault: () -> Replacement? = { null }
+
 @Volatile private var replacement: Replacement? = null
 @Volatile private var decided = false
 private val replaced = WeakHashMap<Typeface, Typeface>()
@@ -31,6 +31,18 @@ private val replaced = WeakHashMap<Typeface, Typeface>()
 @Export
 fun init(application: Application) {
     app = application
+}
+
+@Export
+fun useSystemFont(application: Application) {
+    byDefault = ::systemFont
+    init(application)
+}
+
+@Export
+fun usePackedFont(application: Application, asset: String) {
+    byDefault = { packedFont(application.assets, asset) }
+    init(application)
 }
 
 @Export fun pickFont(activity: Activity) = FontRequest().start(activity)
@@ -74,40 +86,12 @@ private fun replacement(): Replacement? {
     return synchronized(replaced) {
         if (!decided) {
             replacement = when (FontSettings.font.value) {
-                "system" -> Replacement { Typeface.DEFAULT }
-                "custom" -> fontFile().takeIf(File::exists)?.let(::custom)
-                else -> null
+                "system" -> systemFont()
+                "custom" -> fontFile().takeIf(File::exists)?.let(::fontFrom)
+                else -> byDefault()
             }
             decided = true
         }
         replacement
     }
 }
-
-private fun custom(file: File): Replacement =
-    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O && FontData(map(file), 0).weightAxis) {
-        Replacement { weight -> Typeface.Builder(file).setFontVariationSettings("'wght' $weight").setWeight(weight).build() }
-    } else {
-        val font = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) Typeface.Builder(file).build() else Typeface.createFromFile(file)
-        Replacement { font }
-    }
-
-internal fun map(file: File) = RandomAccessFile(file, "r").use { it.channel.map(FileChannel.MapMode.READ_ONLY, 0, it.length()) }
-
-/** The chosen font at each weight and slant, built from [base], which may already carry the weight. */
-private class Replacement(private val base: (Int) -> Typeface) {
-    private val styles = HashMap<Int, Typeface>()
-
-    fun like(original: Typeface): Typeface =
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
-            styled(original.weight, original.isItalic) { Typeface.create(it, original.weight, original.isItalic) }
-        } else {
-            styled(if (original.isBold) BOLD else NORMAL, original.isItalic) { Typeface.create(it, original.style) }
-        }
-
-    private fun styled(weight: Int, italic: Boolean, style: (Typeface) -> Typeface): Typeface =
-        synchronized(styles) { styles.getOrPut(weight * 2 + if (italic) 1 else 0) { style(base(weight)) } }
-}
-
-private const val NORMAL = 400
-private const val BOLD = 700
