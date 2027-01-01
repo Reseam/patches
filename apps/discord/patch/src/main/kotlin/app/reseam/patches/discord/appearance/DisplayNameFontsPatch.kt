@@ -19,6 +19,8 @@ val displayNameFonts = patch(DiscordPatchStrings.displayNameFonts) {
 
     execute {
         DisplayNameFonts.names.forEach { files.write("assets/fonts/$it.ttf", DisplayNameFonts.read(it)) }
+        val defaultFont = files.read("assets/fonts/ggsans-Normal.ttf") ?: error("assets/fonts/ggsans-Normal.ttf is missing")
+        DisplayNameFonts.withheld.forEach { files.write("assets/fonts/$it.ttf", defaultFont) }
         appEntry { setStatic(fontsAvailable, bool(true)) }
     }
 }
@@ -36,6 +38,9 @@ private object DisplayNameFonts {
         "Tempo-SemiBold",
         "Vampyre-Normal",
     )
+
+    // Their licenses don't allow shipping them, and before Android 10 a missing font crashes Discord.
+    val withheld = listOf("Medieval-Normal", "Pricedown-Bold")
 
     fun read(name: String) = javaClass.getResource("/fonts/$name.ttf")!!.readBytes()
 }
