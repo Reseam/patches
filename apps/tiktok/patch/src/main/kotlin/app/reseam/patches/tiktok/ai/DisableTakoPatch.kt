@@ -4,9 +4,11 @@
 package app.reseam.patches.tiktok.ai
 
 import app.reseam.patch.Type
+import app.reseam.patch.alwaysReturnNull
 import app.reseam.patch.field
 import app.reseam.patch.klass
 import app.reseam.patch.method
+import app.reseam.patch.methods
 import app.reseam.patch.patch
 import app.reseam.patch.settings.gate
 import app.reseam.patch.settings.section
@@ -38,6 +40,9 @@ val disableTako =
         execute {
             gate(InterfaceSettings.disableTako) {
                 takoEnabled.alwaysReturn(false)
+                descriptionSections.all
+                    .also { check(it.size == 2) { "Expected two Tako sections in descriptions, found ${it.size}" } }
+                    .forEach { it.alwaysReturnNull() }
                 showInboxRows.before { param(0).assign(InboxRows.withoutTako(param(0))) }
                 descriptionPanelInit.after {
                     DESCRIPTION_PANELS_WITHOUT_TAKO.forEach { (withTako, plain) ->
@@ -54,6 +59,11 @@ private val takoEnabled =
     method("takoEnabled") {
         calls { owner("com.ss.android.ugc.aweme.tako.experiment.ITakoDisableDiffProtocol") }
         returns(Type.Boolean)
+    }
+
+private val descriptionSections =
+    methods("descriptionSections") {
+        calls { owner("com.ss.android.ugc.aweme.search.df.api.title.ITitlePanelSmartSearchService") }
     }
 
 private val showInboxRows =
