@@ -22,6 +22,7 @@ import app.reseam.patches.youtube.internal.navigationBarHook
 import app.reseam.patches.youtube.internal.pageTabsHook
 import app.reseam.patches.youtube.internal.playerTypeHook
 import app.reseam.patches.youtube.internal.registerPageTabsHook
+import app.reseam.patches.youtube.shorts.hideShortsLensButton
 import app.reseam.patches.youtube.shorts.hideShortsLiveStreams
 import app.reseam.patches.youtubecommon.lithoFilter
 import app.reseam.patches.youtubecommon.registerLithoFilter
@@ -127,6 +128,7 @@ val hideShortsComponents = patch(YouTubePatchStrings.hideShortsComponents) {
         // Sound controls in this release are Litho components, filtered by ShortsFilter.
 
         hideSpeedHints()
+        hideShortsLensButton()
         hideShortsLiveStreams()
     }
 }

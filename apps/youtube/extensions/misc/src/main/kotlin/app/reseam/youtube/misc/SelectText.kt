@@ -9,7 +9,6 @@ import android.app.Activity
 import android.app.AlertDialog
 import android.graphics.Rect
 import android.graphics.drawable.Drawable
-import android.os.SystemClock
 import android.view.MotionEvent
 import android.view.View
 import android.view.ViewConfiguration
@@ -17,7 +16,6 @@ import android.widget.ScrollView
 import android.widget.TextView
 import app.reseam.bundle.copyToClipboard
 import app.reseam.bundle.mainThreadHandler
-import app.reseam.bundle.useReleasing
 import app.reseam.runtime.Export
 import app.reseam.youtube.core.dp
 import app.reseam.youtube.settings.AppearanceSettings
@@ -91,9 +89,7 @@ private fun select(activity: Activity) {
     if (generateSequence(host) { it.parent as? View }.any { it.isLongClickable }) return
     val content = text.content()?.toString().orEmpty().ifBlank { return }
     selecting = true
-    val now = SystemClock.uptimeMillis()
-    MotionEvent.obtain(now, now, MotionEvent.ACTION_CANCEL, 0f, 0f, 0)
-        .useReleasing(MotionEvent::recycle, activity.window::superDispatchTouchEvent)
+    cancelTouch(activity.window::superDispatchTouchEvent)
     val padding = dp(20f)
     AlertDialog.Builder(activity)
         .setView(ScrollView(activity).apply {

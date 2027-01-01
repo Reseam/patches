@@ -16,7 +16,9 @@ fun applyOpacity(overlay: ImageView?) {
     if (overlay == null) return
     val opacity = parseOpacity(PlayerOverlaySettings.playerOverlayOpacity.value)
     Logger.debug { "CustomPlayerOverlayOpacity: $opacity" }
-    overlay.imageAlpha = opacity * 255 / 100
+    val alpha = opacity * 255 / 100
+    overlay.imageAlpha = alpha
+    overlay.background?.mutate()?.alpha = alpha
 }
 
 private fun parseOpacity(value: String): Int {

@@ -38,5 +38,7 @@ fun held(helper: RowDragging, list: View, row: View) {
     if (!FeedSettings.holdToReorder.value) return
     val draggable = DraggableRow.of(list, row)?.takeIf { it.helper === helper } ?: return
     row.performHapticFeedback(HapticFeedbackConstants.LONG_PRESS)
+    // The row notices the long press too and would open its menu.
+    cancelTouch(row::dispatchTouchEvent)
     draggable.drag()
 }
